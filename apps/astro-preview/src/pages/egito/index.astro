@@ -1,0 +1,283 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { loadEgyptPreview } from "../../lib/egypt.js";
+
+const { document, stageSummary } = loadEgyptPreview();
+const { trip, visitGroups, routeStages, dayPlans, budgetItems, media, coverage } = document;
+const hero = media.find((item) => item.role === "hero");
+const bases = visitGroups.filter((item) => item.groupType === "base");
+const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
+const transitConnections = visitGroups.filter((item) => item.groupType === "transit_connection");
+const budget = budgetItems[0] as Record<string, unknown> | undefined;
+const formatDate = (value?: string) => {
+  if (!value) return "Data flexível";
+  const [year, month, day] = value.split("-").map(Number);
+  return new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" })
+    .format(new Date(Date.UTC(year, month - 1, day)));
+};
+const formatMoney = (value: unknown) => typeof value === "number"
+  ? new Intl.NumberFormat("pt-BR", { style: "currency", currency: String(budget?.currency ?? "BRL"), maximumFractionDigits: 0 }).format(value)
+  : "Não informado";
+const statusLabel = document.status === "partial" ? "Preview parcial" : document.status;
+const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
+  index: block.index,
+  start: block.sourceRange.startLine,
+  end: block.sourceRange.endLine,
+}));
+---
+<BaseLayout title="Egito — Preview Astro | Atlas Pessoal de Viagens" description="Preview técnico do roteiro do Egito usando dados canônicos e composição editorial isolada.">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Voltar ao início do preview">Atlas <span>·</span> Preview</a>
+      <span class="environment">Ambiente de validação</span>
+    </header>
+
+    {document.status === "withheld" ? (
+      <main class="withheld">
+        <p class="eyebrow">Publicação suspensa</p>
+        <h1>Este roteiro não está disponível para publicação.</h1>
+        <p>O manifesto ou o staging editorial não autoriza a exposição pública do conteúdo.</p>
+      </main>
+    ) : (
+      <main>
+        <section class="hero" aria-labelledby="trip-title">
+          <div class="hero-copy">
+            <p class="eyebrow">Atlas pessoal de viagens · Norte da África</p>
+            <h1 id="trip-title">{trip.title}</h1>
+            <p class="hero-subtitle">Entre as pirâmides e o Vale do Nilo</p>
+            <p class="hero-description">Uma rota pelo Cairo, Aswan e Luxor, com o Nilo como eixo e visitas organizadas a partir de bases definidas.</p>
+            <div class="hero-meta" aria-label="Resumo da viagem">
+              <span>{formatDate(trip.travelWindow?.start)} — {formatDate(trip.travelWindow?.end)}</span>
+              <span>{dayPlans.length} dias no calendário</span>
+              <span>{bases.length} cidades-base</span>
+            </div>
+          </div>
+          {hero && (
+            <figure class="hero-media">
+              <img src={hero.uri} alt={hero.alt} loading="eager" />
+              {hero.caption && <figcaption>{hero.caption}{hero.credit ? " · " + hero.credit : ""}{hero.license ? " · " + hero.license : ""}</figcaption>}
+            </figure>
+          )}
+        </section>
+
+        <section class="preview-notice" aria-labelledby="preview-status-title" data-testid="preview-status">
+          <div class="notice-heading">
+            <span class="status-dot" aria-hidden="true"></span>
+            <h2 id="preview-status-title">{statusLabel}</h2>
+          </div>
+          <p>Este é um ambiente de inspeção técnica, não uma publicação. Os dados estruturados já podem ser compostos; {coverage.selectedEditorialBlockCount} blocos editoriais públicos ainda não possuem representação tipada. Nenhum bloco HTML/Liquid legado é executado ou copiado para esta página.</p>
+          <dl class="coverage-stats">
+            <div><dt>Blocos públicos selecionados</dt><dd>{coverage.selectedEditorialBlockCount}</dd></div>
+            <div><dt>Fichas editoriais tipadas</dt><dd>{coverage.editorialRecordCount}</dd></div>
+            <div><dt>Blocos internos isolados</dt><dd>{stageSummary.internalBlockCount}</dd></div>
+          </dl>
+        </section>
+
+        <section class="content-section" aria-labelledby="route-title">
+          <div class="section-heading">
+            <p class="eyebrow">Deslocamento contínuo</p>
+            <h2 id="route-title">O percurso</h2>
+            <p>Etapas ordenadas pelos dados canônicos; a conexão final está identificada separadamente das bases turísticas.</p>
+          </div>
+          <ol class="route-list">
+            {routeStages.map((stage, index) => (
+              <li class="route-item">
+                <span class="route-number">{String(index + 1).padStart(2, "0")}</span>
+                <div class="route-copy">
+                  <strong>{stage.from.name} <span aria-hidden="true">→</span> {stage.to.name}</strong>
+                  <span>{stage.overnights ?? 0} pernoites previstos</span>
+                  {stage.notes && <p>{stage.notes}</p>}
+                </div>
+              </li>
+            ))}
+          </ol>
+          {transitConnections.map((connection) => (
+            <aside class="connection-note">
+              <strong>Conexão de trânsito · {connection.title}</strong>
+              <p>{connection.notes}</p>
+              <span>{connection.overnightCount ?? 0} pernoite logístico; não contabilizado como cidade-base turística.</span>
+            </aside>
+          ))}
+        </section>
+
+        <section class="content-section" aria-labelledby="bases-title">
+          <div class="section-heading">
+            <p class="eyebrow">Organização da estadia</p>
+            <h2 id="bases-title">Cidades-base</h2>
+          </div>
+          <div class="base-grid" data-testid="base-list">
+            {bases.map((base, index) => (
+              <article class="base-card" data-testid="base-card">
+                <span class="card-index">0{index + 1}</span>
+                <h3>{base.title}</h3>
+                <p>{base.notes}</p>
+                <span class="stay-length">{base.overnightCount ?? 0} pernoites</span>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section class="content-section" aria-labelledby="day-trips-title">
+          <div class="section-heading">
+            <p class="eyebrow">Visitas a partir das bases</p>
+            <h2 id="day-trips-title">Bate-voltas</h2>
+          </div>
+          <div class="day-trip-grid" data-testid="day-trip-list">
+            {dayTrips.map((tripGroup) => (
+              <article class="day-trip-card" data-testid="day-trip-card">
+                <h3>{tripGroup.title}</h3>
+                <p>{tripGroup.notes}</p>
+                <span>{tripGroup.places.map((place) => place.name).join(" · ")}</span>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section class="content-section" aria-labelledby="calendar-title">
+          <div class="section-heading">
+            <p class="eyebrow">Programa diário</p>
+            <h2 id="calendar-title">Calendário da viagem</h2>
+            <p>Os dias são apresentados na ordem explícita do modelo; não há inferência por headings ou HTML do roteiro antigo.</p>
+          </div>
+          <ol class="day-list" data-testid="day-list">
+            {dayPlans.map((day) => (
+              <li class="day-card" data-testid="day-card">
+                <div class="day-marker">
+                  <span>Dia</span>
+                  <strong>{String(day.dayNumber).padStart(2, "0")}</strong>
+                </div>
+                <div class="day-content">
+                  <div class="day-heading">
+                    <h3>{day.title}</h3>
+                    {day.localDate && <time datetime={day.localDate}>{formatDate(day.localDate)}</time>}
+                  </div>
+                  {day.summary && <p>{day.summary}</p>}
+                  <div class="day-meta">
+                    {day.base && <span>Base: {day.base.name}</span>}
+                    {day.overnightPlace && <span>Pernoite: {day.overnightPlace.name}</span>}
+                    <span>{day.kind}</span>
+                  </div>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        {budget && (
+          <section class="content-section" aria-labelledby="budget-title">
+            <div class="section-heading">
+              <p class="eyebrow">Estimativa financeira</p>
+              <h2 id="budget-title">Orçamento</h2>
+            </div>
+            <article class="budget-card">
+              <div>
+                <p>{String(budget.label ?? "Orçamento total")}</p>
+                <small>Estimativa para o grupo · não representa cotação ou reserva.</small>
+              </div>
+              <strong>{formatMoney(budget.amount_min)} — {formatMoney(budget.amount_max)}</strong>
+            </article>
+          </section>
+        )}
+
+        <section class="content-section editorial-coverage" aria-labelledby="editorial-title">
+          <div class="section-heading">
+            <p class="eyebrow">Migração editorial</p>
+            <h2 id="editorial-title">Conteúdo ainda não composto</h2>
+            <p>As ocorrências abaixo são referências de rastreabilidade. Seus conteúdos não são exibidos até que tenham representação tipada e revisão editorial.</p>
+          </div>
+          <ol class="coverage-list">
+            {editorialLines.map((item) => (
+              <li><strong>Bloco público {item.index}</strong><span>Linhas {item.start}–{item.end} da fonte editorial</span></li>
+            ))}
+          </ol>
+        </section>
+      </main>
+    )}
+
+    <footer class="footer">
+      <span>PoC de composição editorial · {trip.id}</span>
+      <span>Visibilidade: {trip.siteVisibility} · Estado: {document.status}</span>
+    </footer>
+  </div>
+</BaseLayout>
+
+<style>
+  .site-shell { width: min(100% - 2rem, 1180px); margin-inline: auto; }
+  .topbar { min-height: 4.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); }
+  .brand { color: var(--ds-semantic-color-text-primary); font-family: var(--ds-semantic-font-family-display); font-weight: var(--ds-semantic-font-weight-extrabold); text-decoration: none; }
+  .brand span { color: var(--ds-semantic-color-accent); }
+  .environment { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
+  main { padding-block: clamp(2rem, 5vw, 4rem); }
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, .9fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; padding-block: clamp(1rem, 3vw, 2.5rem) clamp(2.5rem, 5vw, 4rem); }
+  .eyebrow { margin-bottom: .7rem; color: var(--ds-semantic-color-accent); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-bold); letter-spacing: var(--ds-semantic-letter-spacing-label); text-transform: uppercase; }
+  h1 { max-width: 10ch; margin-bottom: .5rem; font-size: clamp(3.2rem, 8vw, 6.5rem); }
+  .hero-subtitle { margin-bottom: 1rem; color: var(--ds-semantic-color-text-secondary); font-family: var(--ds-semantic-font-family-display); font-size: clamp(1.1rem, 2vw, 1.5rem); font-weight: var(--ds-semantic-font-weight-medium); }
+  .hero-description { max-width: 52ch; color: var(--ds-semantic-color-text-secondary); }
+  .hero-meta { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.5rem; }
+  .hero-meta span, .day-meta span { padding: .35rem .7rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-pill); background: var(--ds-semantic-color-surface-card); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
+  .hero-media { margin: 0; }
+  .hero-media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-soft); }
+  figcaption { margin-top: .5rem; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
+  .preview-notice { margin-block: 0 clamp(3rem, 6vw, 5rem); padding: 1.4rem; border: 1px solid var(--ds-semantic-color-border-warning); border-left: 4px solid var(--ds-semantic-color-text-warning-strong); border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-warning); }
+  .notice-heading { display: flex; align-items: center; gap: .65rem; }
+  .notice-heading h2 { margin: 0; font-size: var(--ds-semantic-font-size-heading-subsection); }
+  .status-dot { width: .65rem; height: .65rem; flex: 0 0 auto; border-radius: 50%; background: var(--ds-semantic-color-text-warning-strong); }
+  .preview-notice > p { max-width: 85ch; margin-block: .8rem 1rem; }
+  .coverage-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; margin: 0; }
+  .coverage-stats div { padding: .75rem; border-radius: var(--ds-semantic-radius-sm); background: rgba(255,255,255,.55); }
+  .coverage-stats dt { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
+  .coverage-stats dd { margin: .2rem 0 0; font-family: var(--ds-semantic-font-family-display); font-size: 1.5rem; font-weight: var(--ds-semantic-font-weight-bold); }
+  .content-section { margin-block: clamp(3rem, 6vw, 5rem); }
+  .section-heading { max-width: 70ch; margin-bottom: 1.5rem; }
+  .section-heading .eyebrow { margin-bottom: .45rem; }
+  .section-heading h2 { margin-bottom: .6rem; font-size: var(--ds-semantic-font-size-heading-section); }
+  .section-heading > p:last-child { color: var(--ds-semantic-color-text-secondary); }
+  .route-list { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; }
+  .route-item { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); gap: .9rem; padding: 1rem 0; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); }
+  .route-number, .card-index { color: var(--ds-semantic-color-accent); font-family: var(--ds-semantic-font-family-display); font-size: var(--ds-semantic-font-size-sm); font-weight: var(--ds-semantic-font-weight-bold); }
+  .route-copy { display: grid; gap: .2rem; }
+  .route-copy > strong { font-family: var(--ds-semantic-font-family-display); font-size: 1.1rem; }
+  .route-copy > span, .route-copy p { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); }
+  .route-copy p { margin: .25rem 0 0; }
+  .connection-note { margin-top: 1rem; padding: 1rem 1.2rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-soft); }
+  .connection-note p { margin: .35rem 0; }
+  .connection-note span { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); }
+  .base-grid, .day-trip-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  .base-card, .day-trip-card { min-width: 0; padding: 1.2rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-card); box-shadow: var(--ds-semantic-shadow-card); }
+  .base-card h3, .day-trip-card h3 { margin: .35rem 0 .6rem; font-size: var(--ds-semantic-font-size-heading-card); }
+  .base-card p, .day-trip-card p { color: var(--ds-semantic-color-text-secondary); }
+  .stay-length, .day-trip-card > span { color: var(--ds-semantic-color-accent-strong); font-size: var(--ds-semantic-font-size-sm); font-weight: var(--ds-semantic-font-weight-semibold); }
+  .day-list { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
+  .day-card { display: grid; grid-template-columns: 4rem minmax(0, 1fr); gap: 1rem; padding: 1rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-card); }
+  .day-marker { display: grid; align-content: start; justify-items: center; gap: .1rem; padding: .45rem .2rem; border-radius: var(--ds-semantic-radius-sm); background: var(--ds-semantic-color-surface-soft); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
+  .day-marker strong { color: var(--ds-semantic-color-text-primary); font-family: var(--ds-semantic-font-family-display); font-size: 1.35rem; }
+  .day-content { min-width: 0; }
+  .day-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .35rem 1rem; }
+  .day-heading h3 { margin: 0; font-size: var(--ds-semantic-font-size-heading-subsection); }
+  .day-heading time { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
+  .day-content > p { margin: .5rem 0; color: var(--ds-semantic-color-text-secondary); }
+  .day-meta { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .budget-card { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.4rem; border: 1px solid var(--ds-semantic-color-border-subtle); border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-card); }
+  .budget-card p { margin-bottom: .2rem; font-weight: var(--ds-semantic-font-weight-semibold); }
+  .budget-card small { color: var(--ds-semantic-color-text-secondary); }
+  .budget-card > strong { font-family: var(--ds-semantic-font-family-display); font-size: clamp(1rem, 2.4vw, 1.4rem); text-align: right; }
+  .coverage-list { display: grid; gap: .55rem; margin: 0; padding: 0; list-style: none; }
+  .coverage-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding: .75rem 0; border-bottom: 1px solid var(--ds-semantic-color-border-subtle); }
+  .coverage-list span { color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); }
+  .footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; padding-block: 1.2rem 2rem; border-top: 1px solid var(--ds-semantic-color-border-subtle); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); }
+  .withheld { max-width: 700px; margin: 5rem auto; }
+  .withheld h1 { max-width: 18ch; font-size: clamp(2rem, 5vw, 3rem); }
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-media { grid-row: 1; }
+    h1 { font-size: clamp(3rem, 14vw, 5rem); }
+    .base-grid, .day-trip-grid { grid-template-columns: 1fr; }
+    .coverage-stats { grid-template-columns: 1fr; }
+    .budget-card { align-items: flex-start; flex-direction: column; }
+    .budget-card > strong { text-align: left; }
+    .day-card { grid-template-columns: 3.2rem minmax(0, 1fr); gap: .7rem; padding: .75rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; }
+  }
+</style>
