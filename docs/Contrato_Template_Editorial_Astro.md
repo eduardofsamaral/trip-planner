@@ -278,7 +278,7 @@ A implementação deve avançar em incrementos coerentes, não em sucessivas cor
 6. migrar os demais roteiros em lotes coerentes;
 7. executar o corte, remover Liquid/Jekyll substituídos e limpar código/workflows temporários.
 
-Cada incremento deve ter escopo fechado, critérios observáveis e testes executados antes de ser considerado concluído. Não abrir PRs fragmentadas para mudanças que pertencem ao mesmo fluxo funcional. Não fazer merge ou deploy sem autorização explícita.
+Cada incremento deve ter escopo fechado, critérios observáveis e testes executados antes de ser considerado concluído. A primeira implementação funcional deve entregar a composição compartilhada de ponta a ponta, não apenas componentes isolados sem integração ao template. Agrupar layout, navegação, seções e componentes necessários em entregas coerentes. Não abrir PRs fragmentadas para mudanças que pertencem ao mesmo fluxo funcional. Não fazer merge ou deploy sem autorização explícita.
 
 ---
 
