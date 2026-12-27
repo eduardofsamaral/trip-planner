@@ -1,0 +1,265 @@
+schema_version: 0.1.0
+trip_id: morocco-2027
+records:
+  - id: morocco-2027:evidence:attraction-madraca-ben-youssef
+    type: Evidence
+    claim: A ficha de Madraça Ben Youssef — Marrakech registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:madraca-ben-youssef
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.medersabenyoussef.ma/en/horaires-et-tarifs/
+      - https://www.medersabenyoussef.ma/en/billeterie/
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:attraction-palacio-bahia
+    type: Evidence
+    claim: A ficha de Palácio Bahia — Marrakech registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:palacio-bahia
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://e-services.minculture.gov.ma/en/tickets/palais-bahia
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:attraction-palacio-el-badi
+    type: Evidence
+    claim: A ficha de Palácio El Badi — Marrakech registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:palacio-el-badi
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://e-services.minculture.gov.ma/en/tickets/palais-badii
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:attraction-tumulos-saadianos
+    type: Evidence
+    claim: A ficha de Túmulos Saadianos — Marrakech registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:tumulos-saadianos
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://e-services.minculture.gov.ma/en/tickets/tombeaux-saadiens
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:attraction-jardim-majorelle
+    type: Evidence
+    claim: A ficha de Jardim Majorelle — Marrakech registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:jardim-majorelle
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.jardinmajorelle.com/en/thegarden/
+      - https://www.lbsca.ma/tickets/
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:attraction-madraca-al-attarine
+    type: Evidence
+    claim: A ficha de Madraça Al-Attarine — Fez registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:madraca-al-attarine
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.tourismefes.com/
+      - https://experiumorocco.com/en/al-attarine-madrasa-fez/
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:attraction-medina-de-fez-el-bali
+    type: Evidence
+    claim: A ficha de Medina de Fez el-Bali registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:medina-de-fez-el-bali
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://whc.unesco.org/en/list/170/
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:attraction-museu-al-batha-de-artes-islamicas
+    type: Evidence
+    claim: A ficha de Museu Al Batha de Artes Islâmicas — Fez registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:museu-al-batha-de-artes-islamicas
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.fnm.ma/museums/44
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:attraction-madraca-bou-inania
+    type: Evidence
+    claim: A ficha de Madraça Bou Inania — Fez registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:madraca-bou-inania
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.barcelo.com/guia-turismo/en/morocco/fez/things-to-do/madrasa-bou-inania/
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:attraction-curtumes-chouara
+    type: Evidence
+    claim: A ficha de Curtumes Chouara — Fez registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:curtumes-chouara
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.moroccotravelvibe.com/things-to-do-in-fes/
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:attraction-torre-hassan-e-mausoleu-de-mohammed-v
+    type: Evidence
+    claim: A ficha de Torre Hassan e Mausoléu de Mohammed V — Rabat registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:torre-hassan-e-mausoleu-de-mohammed-v
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.visitrabat.com/en/lieux/the-mausoleum-of-mohammed-v/
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:attraction-chellah-sitio-arqueologico-de-rabat
+    type: Evidence
+    claim: A ficha de Chellah — sítio arqueológico de Rabat registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:chellah-sitio-arqueologico-de-rabat
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.chellah.site/en/practical-information/
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:attraction-kasbah-dos-oudaias
+    type: Evidence
+    claim: A ficha de Kasbah dos Oudaias — Rabat registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:kasbah-dos-oudaias
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.visitrabat.com/en/lieux/the-kasbah-of-the-oudaias/
+      - https://www.fnm.ma/museums/39
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:attraction-mesquita-hassan-ii
+    type: Evidence
+    claim: A ficha de Mesquita Hassan II — Casablanca registra informações de acesso, funcionamento e visitação que devem ser reconfirmadas antes da viagem.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:mesquita-hassan-ii
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.fmh2.ma/en/mosque/visits/paid-guided-tour
+    notes: A fonte sustenta a informação publicada, mas não garante tarifa, horário ou operação na data da visita.
+  - id: morocco-2027:evidence:food-tajine
+    type: Evidence
+    claim: Fontes de referência e contexto culinário registrados para Tajine.
+    subject:
+      scope: trip
+      type: FoodExperience
+      id: morocco-2027:food-experience:tajine
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.visitmorocco.com/en/travel-info/food-drinks
+    notes: A descrição apresenta variantes regionais; confirmar ingredientes e oferta com o estabelecimento.
+  - id: morocco-2027:evidence:food-cha-marroquino-de-hortela
+    type: Evidence
+    claim: Fontes de referência e contexto culinário registrados para Chá marroquino de hortelã.
+    subject:
+      scope: trip
+      type: FoodExperience
+      id: morocco-2027:food-experience:cha-marroquino-de-hortela
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.visitmorocco.com/en/travel-info/food-drinks
+    notes: A descrição apresenta variantes regionais; confirmar ingredientes e oferta com o estabelecimento.
+  - id: morocco-2027:evidence:restaurant-argana
+    type: Evidence
+    claim: O site e o menu oficiais do Restaurant Argana identificam especialidades, preços publicados e horário de funcionamento.
+    subject:
+      scope: trip
+      type: Restaurant
+      id: morocco-2027:restaurant:restaurant-argana
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.restaurantargana.com/
+      - https://www.restaurantargana.com/menu.html
+      - https://commons.wikimedia.org/wiki/File:Marrakech_Restaurant_Argana.jpg
+    notes: Oferta, preços, horário e meios de pagamento devem ser reconfirmados diretamente antes da visita.
+  - id: morocco-2027:evidence:transport-marrakech
+    type: Evidence
+    claim: Fontes consultadas para o transporte local e as modalidades de circulação em marrakech.
+    subject:
+      scope: shared
+      type: Place
+      id: place:city:marrakech
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.visitmarrakech.com/en/transport
+    notes: Tarifas, frequências, linhas e condições operacionais devem ser reconfirmadas antes da viagem.
+  - id: morocco-2027:evidence:transport-fez
+    type: Evidence
+    claim: Fontes consultadas para o transporte local e as modalidades de circulação em fez.
+    subject:
+      scope: shared
+      type: Place
+      id: place:city:fez
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.riadjamai.com/en/organizing-your-trip/getting-around-fez/
+      - https://www.moroccomuseum.com/en/guides-inspirations/fes-comment-venir-se-deplacer
+    notes: Tarifas, frequências, linhas e condições operacionais devem ser reconfirmadas antes da viagem.
+  - id: morocco-2027:evidence:transport-rabat
+    type: Evidence
+    claim: Fontes consultadas para o transporte local e as modalidades de circulação em rabat.
+    subject:
+      scope: shared
+      type: Place
+      id: place:city:rabat
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.tram-way.ma/en/who-we-are/
+      - https://www.tram-way.ma/en/ticket-and-fines/
+      - https://www.tram-way.ma/en/tram-user-guide/
+    notes: Tarifas, frequências, linhas e condições operacionais devem ser reconfirmadas antes da viagem.
+  - id: morocco-2027:evidence:transport-casablanca
+    type: Evidence
+    claim: Fontes consultadas para o transporte local e as modalidades de circulação em casablanca.
+    subject:
+      scope: shared
+      type: Place
+      id: place:city:casablanca
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.casatramway.ma/
+      - https://www.ratpdev.com/fr/casablanca/
+    notes: Tarifas, frequências, linhas e condições operacionais devem ser reconfirmadas antes da viagem.

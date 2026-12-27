@@ -1,0 +1,94 @@
+schema_version: 0.1.0
+trip_id: egypt-2027
+records:
+  - id: egypt-2027:restaurant:koshary-abou-tarek
+    type: Restaurant
+    name: Koshary Abou Tarek
+    place:
+      scope: shared
+      type: Place
+      id: place:city:cairo-giza
+    price_level: unknown
+    certainty: fact
+  - id: egypt-2027:stay:obelisk-nile-hotel
+    type: Stay
+    name: Obelisk Nile Hotel
+    place:
+      scope: shared
+      type: Place
+      id: place:city:aswan
+    stay_type: hotel
+    certainty: suggestion
+    priority: recommended
+  - id: egypt-2027:stay:steigenberger-el-tahrir-initial
+    type: Stay
+    name: Steigenberger El Tahrir
+    place:
+      scope: shared
+      type: Place
+      id: place:city:cairo-giza
+    stay_type: hotel
+    price: 676
+    currency: USD
+    certainty: estimate
+    priority: alternative
+  - id: egypt-2027:stay:hapi-hotel
+    type: Stay
+    name: Hapi Hotel
+    place:
+      scope: shared
+      type: Place
+      id: place:city:aswan
+    stay_type: hotel
+    price: 223
+    currency: USD
+    certainty: estimate
+    priority: alternative
+  - id: egypt-2027:stay:basma-hotel-aswan
+    type: Stay
+    name: Basma Hotel Aswan
+    place:
+      scope: shared
+      type: Place
+      id: place:city:aswan
+    stay_type: hotel
+    price: 680
+    currency: USD
+    certainty: estimate
+    priority: lower_fit
+  - id: egypt-2027:stay:aracan-eatabe-luxor
+    type: Stay
+    name: Aracan Eatabe Luxor Hotel
+    place:
+      scope: shared
+      type: Place
+      id: place:city:luxor
+    stay_type: hotel
+    price: 262
+    currency: USD
+    certainty: estimate
+    priority: recommended
+  - id: egypt-2027:stay:iberotel-luxor
+    type: Stay
+    name: Iberotel Luxor Hotel
+    place:
+      scope: shared
+      type: Place
+      id: place:city:luxor
+    stay_type: hotel
+    price: 393
+    currency: USD
+    certainty: estimate
+    priority: alternative
+  - id: egypt-2027:stay:steigenberger-el-tahrir-final
+    type: Stay
+    name: Steigenberger El Tahrir
+    place:
+      scope: shared
+      type: Place
+      id: place:city:cairo-giza
+    stay_type: hotel
+    price: 162
+    currency: USD
+    certainty: estimate
+    priority: alternative

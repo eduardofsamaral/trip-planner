@@ -1,0 +1,555 @@
+schema_version: 0.1.0
+trip_id: morocco-2027
+records:
+  - id: morocco-2027:media-asset:attraction-madraca-ben-youssef
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg?width=960
+    media_type: image
+    credit: Marco Almbauer
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Medersa_Ben_Youssef_Madrasa_Marrakesh.jpg
+    alt_default: Pátio central da Madraça Ben Youssef em Marrakech
+  - id: morocco-2027:media-asset:attraction-palacio-bahia
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Bahia_Palace_001.jpg?width=960
+    media_type: image
+    credit: Adam Harangozó
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Bahia_Palace_001.jpg
+    alt_default: Pátio e arquitetura do Palácio Bahia, em Marrakech
+  - id: morocco-2027:media-asset:attraction-palacio-el-badi
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/El_Badi_Palace.jpg?width=960
+    media_type: image
+    credit: YassirZek
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:El_Badi_Palace.jpg
+    alt_default: Pátio e ruínas do Palácio El Badi em Marrakech
+  - id: morocco-2027:media-asset:attraction-tumulos-saadianos
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech,_Saadian_tombs.JPG?width=960
+    media_type: image
+    credit: Penyulap
+    license: CC BY-SA 3.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Marrakech,_Saadian_tombs.JPG
+    alt_default: Interior ornamentado dos Túmulos Saadianos em Marrakech
+  - id: morocco-2027:media-asset:attraction-jardim-majorelle
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/The_Jardin_Majorelle_marrakech.jpg?width=960
+    media_type: image
+    credit: Haimed mohamed
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:The_Jardin_Majorelle_marrakech.jpg
+    alt_default: Caminhos e vegetação do Jardim Majorelle em Marrakech
+  - id: morocco-2027:media-asset:attraction-dunas-de-erg-chebbi
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Erg_Chebbi.jpg?width=960
+    media_type: image
+    credit: ThartmannWiki
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Erg_Chebbi.jpg
+    alt_default: Dunas de Erg Chebbi, próximas a Merzouga
+  - id: morocco-2027:media-asset:attraction-madraca-al-attarine
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Al-Attarine%20Madrasa%2C%20Fez.jpg?width=960
+    media_type: image
+    credit: Aminkael
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Al-Attarine_Madrasa,_Fez.jpg
+    alt_default: Pátio da Madraça Al-Attarine em Fez, com decoração merínida
+  - id: morocco-2027:media-asset:attraction-medina-de-fez-el-bali
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Medina_of_Fez.jpg?width=960
+    media_type: image
+    credit: Yuliya Boda
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Medina_of_Fez.jpg
+    alt_default: Vista da medina histórica de Fez
+  - id: morocco-2027:media-asset:attraction-museu-al-batha-de-artes-islamicas
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Dar_Batha_DSCF2788.jpg?width=960
+    media_type: image
+    credit: R Prazeres
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Dar_Batha_DSCF2788.jpg
+    alt_default: Pátio e jardim do Dar Batha, atual Museu Al Batha em Fez
+  - id: morocco-2027:media-asset:attraction-madraca-bou-inania
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Bou_Inania_Madrasa_Fes.jpg?width=960
+    media_type: image
+    credit: JasmineartGallery
+    license: CC0 1.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Bou_Inania_Madrasa_Fes.jpg
+    alt_default: Detalhe de estuque e decoração da Madraça Bou Inania em Fez
+  - id: morocco-2027:media-asset:attraction-curtumes-chouara
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/La_Chouara_Tannery.jpg?width=960
+    media_type: image
+    credit: Houssain tork
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:La_Chouara_Tannery.jpg
+    alt_default: Tanques e estruturas do curtume Chouara na medina de Fez
+  - id: morocco-2027:media-asset:attraction-torre-hassan-e-mausoleu-de-mohammed-v
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Hassan_Tower_Rabat.jpg?width=960
+    media_type: image
+    credit: Abderrahmane ALAMRANI
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Hassan_Tower_Rabat.jpg
+    alt_default: Torre Hassan, marco histórico de Rabat
+  - id: morocco-2027:media-asset:attraction-chellah-sitio-arqueologico-de-rabat
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Chellah,_Rabat.jpg?width=960
+    media_type: image
+    credit: Sherif217
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Chellah,_Rabat.jpg
+    alt_default: Minarete e ruínas arqueológicas de Chellah em Rabat
+  - id: morocco-2027:media-asset:attraction-kasbah-dos-oudaias
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Morocco_-_Kasbah_of_the_Udayas.jpg?width=960
+    media_type: image
+    credit: P. Hughes
+    license: CC BY 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Morocco_-_Kasbah_of_the_Udayas.jpg
+    alt_default: Kasbah dos Oudaias, em Rabat
+  - id: morocco-2027:media-asset:attraction-mesquita-hassan-ii
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg?width=960
+    media_type: image
+    credit: Ayman.mesa25
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg
+    alt_default: Área externa da Mesquita Hassan II, em Casablanca
+  - id: morocco-2027:media-asset:attraction-arquitetura-art-deco-e-centro-historico
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Casablanca_Art_Deco_(5540363947).jpg?width=960
+    media_type: image
+    credit: Sandra Cohen-Rose e Colin Rose
+    license: CC BY-SA 2.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Casablanca_Art_Deco_(5540363947).jpg
+    alt_default: Fachadas de arquitetura Art Déco no centro de Casablanca
+  - id: morocco-2027:media-asset:food-tajine
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Tajine.JPG?width=960
+    media_type: image
+    credit: Anvar11
+    license: CC BY-SA 3.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Tajine.JPG
+    alt_default: Tajine marroquino servido em recipiente tradicional
+  - id: morocco-2027:media-asset:food-cha-marroquino-de-hortela
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Moroccan_Mint_Tea.jpg?width=960
+    media_type: image
+    credit: Tola Akindipe
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Moroccan_Mint_Tea.jpg
+    alt_default: Chá marroquino de hortelã servido em copo
+  - id: morocco-2027:media-asset:restaurant-argana
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Marrakech_Restaurant_Argana.jpg?width=960
+    media_type: image
+    credit: Manuel Heinemann
+    license: CC BY-SA 3.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Marrakech_Restaurant_Argana.jpg
+    alt_default: Restaurante Argana na praça Jemaa el-Fna, Marrakech
+  - id: morocco-2027:media-asset:cover
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Erg_Chebbi_Maroc.jpg?width=1200
+    media_type: image
+    license: CC BY-SA 2.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Erg_Chebbi_Maroc.jpg
+    alt_default: Dunas de areia do Erg Chebbi, no Saara marroquino
+    credit: Rosino
+  - id: morocco-2027:media-asset:gallery-1
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Koutoubia_Mosque_-_01.jpg?width=1200
+    media_type: image
+    credit: Maesi64 · CC0 1.0
+    license: CC0 1.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Koutoubia_Mosque_-_01.jpg
+    alt_default: Mesquita Koutoubia, marco arquitetônico de Marrakech
+  - id: morocco-2027:media-asset:gallery-2
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Ait_ben_hadou.jpg?width=1200
+    media_type: image
+    credit: Zuuhair · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Ait_ben_hadou.jpg
+    alt_default: Ksar fortificado de Aït Ben Haddou na encosta do vale do Ounila
+  - id: morocco-2027:media-asset:gallery-3
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Erg_Chebbi.jpg?width=1200
+    media_type: image
+    credit: ThartmannWiki · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Erg_Chebbi.jpg
+    alt_default: Dunas de areia do Erg Chebbi próximas a Merzouga
+  - id: morocco-2027:media-asset:gallery-4
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Medina_of_Fez.jpg?width=1200
+    media_type: image
+    credit: Yuliya Boda · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Medina_of_Fez.jpg
+    alt_default: Vista da medina histórica de Fez, com seus telhados e construções tradicionais
+  - id: morocco-2027:media-asset:gallery-5
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg?width=1200
+    media_type: image
+    credit: Ayman.mesa25 · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg
+    alt_default: Esplanada e arquitetura da Mesquita Hassan II à beira-mar em Casablanca
+  - id: morocco-2027:media-usage:attraction-madraca-ben-youssef
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-madraca-ben-youssef
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-madraca-ben-youssef
+    role: hero
+    position: 10
+    alt: Pátio central da Madraça Ben Youssef em Marrakech
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-palacio-bahia
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-palacio-bahia
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-palacio-bahia
+    role: hero
+    position: 11
+    alt: Pátio e arquitetura do Palácio Bahia, em Marrakech
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-palacio-el-badi
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-palacio-el-badi
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-palacio-el-badi
+    role: hero
+    position: 12
+    alt: Pátio e ruínas do Palácio El Badi em Marrakech
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-tumulos-saadianos
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-tumulos-saadianos
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-tumulos-saadianos
+    role: hero
+    position: 13
+    alt: Interior ornamentado dos Túmulos Saadianos em Marrakech
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-jardim-majorelle
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-jardim-majorelle
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-jardim-majorelle
+    role: hero
+    position: 14
+    alt: Caminhos e vegetação do Jardim Majorelle em Marrakech
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-dunas-de-erg-chebbi
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-dunas-de-erg-chebbi
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-dunas-de-erg-chebbi
+    role: hero
+    position: 15
+    alt: Dunas de Erg Chebbi, próximas a Merzouga
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-madraca-al-attarine
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-madraca-al-attarine
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-madraca-al-attarine
+    role: hero
+    position: 16
+    alt: Pátio da Madraça Al-Attarine em Fez, com decoração merínida
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-medina-de-fez-el-bali
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-medina-de-fez-el-bali
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-medina-de-fez-el-bali
+    role: hero
+    position: 17
+    alt: Vista da medina histórica de Fez
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-museu-al-batha-de-artes-islamicas
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-museu-al-batha-de-artes-islamicas
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-museu-al-batha-de-artes-islamicas
+    role: hero
+    position: 18
+    alt: Pátio e jardim do Dar Batha, atual Museu Al Batha em Fez
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-madraca-bou-inania
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-madraca-bou-inania
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-madraca-bou-inania
+    role: hero
+    position: 19
+    alt: Detalhe de estuque e decoração da Madraça Bou Inania em Fez
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-curtumes-chouara
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-curtumes-chouara
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-curtumes-chouara
+    role: hero
+    position: 20
+    alt: Tanques e estruturas do curtume Chouara na medina de Fez
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-torre-hassan-e-mausoleu-de-mohammed-v
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-torre-hassan-e-mausoleu-de-mohammed-v
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-torre-hassan-e-mausoleu-de-mohammed-v
+    role: hero
+    position: 21
+    alt: Torre Hassan, marco histórico de Rabat
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-chellah-sitio-arqueologico-de-rabat
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-chellah-sitio-arqueologico-de-rabat
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-chellah-sitio-arqueologico-de-rabat
+    role: hero
+    position: 22
+    alt: Minarete e ruínas arqueológicas de Chellah em Rabat
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-kasbah-dos-oudaias
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-kasbah-dos-oudaias
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-kasbah-dos-oudaias
+    role: hero
+    position: 23
+    alt: Kasbah dos Oudaias, em Rabat
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-mesquita-hassan-ii
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-mesquita-hassan-ii
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-mesquita-hassan-ii
+    role: hero
+    position: 24
+    alt: Área externa da Mesquita Hassan II, em Casablanca
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-arquitetura-art-deco-e-centro-historico
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-arquitetura-art-deco-e-centro-historico
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-arquitetura-art-deco-e-centro-historico
+    role: hero
+    position: 25
+    alt: Fachadas de arquitetura Art Déco no centro de Casablanca
+    visibility: public
+  - id: morocco-2027:media-usage:food-tajine
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:food-tajine
+    subject:
+      scope: trip
+      type: FoodEditorial
+      id: morocco-2027:editorial:food-tajine
+    role: hero
+    position: 26
+    alt: Tajine marroquino servido em recipiente tradicional
+    visibility: public
+  - id: morocco-2027:media-usage:food-cha-marroquino-de-hortela
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:food-cha-marroquino-de-hortela
+    subject:
+      scope: trip
+      type: FoodEditorial
+      id: morocco-2027:editorial:food-cha-marroquino-de-hortela
+    role: hero
+    position: 27
+    alt: Chá marroquino de hortelã servido em copo
+    visibility: public
+  - id: morocco-2027:media-usage:restaurant-argana
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:restaurant-argana
+    subject:
+      scope: trip
+      type: RestaurantEditorial
+      id: morocco-2027:editorial:restaurant-restaurant-argana
+    role: hero
+    position: 28
+    alt: Restaurante Argana na praça Jemaa el-Fna, Marrakech
+    visibility: public
+  - id: morocco-2027:media-usage:cover
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:cover
+    role: hero
+    position: 0
+    caption: Erg Chebbi · Saara marroquino
+    alt: Dunas de areia do Erg Chebbi, no Saara marroquino
+    visibility: public
+  - id: morocco-2027:media-usage:gallery-1
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:gallery-1
+    subject:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+    role: gallery
+    position: 1
+    caption: Marrakech · Mesquita Koutoubia
+    alt: Mesquita Koutoubia, marco arquitetônico de Marrakech
+    visibility: public
+  - id: morocco-2027:media-usage:gallery-2
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:gallery-2
+    subject:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+    role: gallery
+    position: 2
+    caption: Alto Atlas · Aït Ben Haddou
+    alt: Ksar fortificado de Aït Ben Haddou na encosta do vale do Ounila
+    visibility: public
+  - id: morocco-2027:media-usage:gallery-3
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:gallery-3
+    subject:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+    role: gallery
+    position: 3
+    caption: Saara · Erg Chebbi
+    alt: Dunas de areia do Erg Chebbi próximas a Merzouga
+    visibility: public
+  - id: morocco-2027:media-usage:gallery-4
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:gallery-4
+    subject:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+    role: gallery
+    position: 4
+    caption: Fez · Medina histórica
+    alt: Vista da medina histórica de Fez, com seus telhados e construções tradicionais
+    visibility: public
+  - id: morocco-2027:media-usage:gallery-5
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:gallery-5
+    subject:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+    role: gallery
+    position: 5
+    caption: Casablanca · Mesquita Hassan II
+    alt: Esplanada e arquitetura da Mesquita Hassan II à beira-mar em Casablanca
+    visibility: public

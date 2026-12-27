@@ -1,0 +1,195 @@
+schema_version: 0.1.0
+trip_id: morocco-2027
+records:
+  - id: morocco-2027:activity:day-01
+    type: Activity
+    title: Recife → Marrakech
+    activity_type: transfer
+    place:
+      scope: shared
+      type: Place
+      id: place:airport:rec
+    certainty: suggestion
+    notes: "Transporte: Voo internacional."
+  - id: morocco-2027:activity:day-02
+    type: Activity
+    title: Chegada a Marrakech
+    activity_type: free_time
+    place:
+      scope: shared
+      type: Place
+      id: place:city:marrakech
+    certainty: suggestion
+    notes: "Transporte: Aeroporto RAK → hospedagem."
+  - id: morocco-2027:activity:day-03
+    type: Activity
+    title: Medina, souks e Jemaa el-Fna
+    activity_type: attraction
+    place:
+      scope: shared
+      type: Place
+      id: place:city:marrakech
+    certainty: suggestion
+    notes: "Transporte: Caminhada na medina."
+  - id: morocco-2027:activity:day-04
+    type: Activity
+    title: Palácio Bahia, El Badi e monumentos
+    activity_type: attraction
+    place:
+      scope: shared
+      type: Place
+      id: place:city:marrakech
+    certainty: suggestion
+    notes: "Transporte: Caminhada e petit taxi."
+  - id: morocco-2027:activity:day-05
+    type: Activity
+    title: Marrakech → Alto Atlas → Aït Ben Haddou → Dades
+    activity_type: transfer
+    place:
+      scope: shared
+      type: Place
+      id: place:other:ait-ben-haddou
+    certainty: suggestion
+    notes: "Transporte: Excursão compartilhada com motorista. Dia longo, com 6–7 h potenciais de direção somadas às paradas. Local exato do pernoite ainda não identificado."
+  - id: morocco-2027:activity:day-06
+    type: Activity
+    title: Vale do Dades → Gargantas de Todra → Merzouga
+    activity_type: transfer
+    place:
+      scope: shared
+      type: Place
+      id: place:other:todra-gorges
+    certainty: suggestion
+    notes: "Transporte: Veículo do operador; camelo ou 4x4 conforme pacote. Confirmar banheiro privativo/compartilhado, água quente, eletricidade, roupa de cama e refeições no acampamento."
+  - id: morocco-2027:activity:day-07
+    type: Activity
+    title: Merzouga e Erg Chebbi
+    activity_type: transfer
+    place:
+      scope: shared
+      type: Place
+      id: place:city:merzouga
+    certainty: suggestion
+    notes: "Transporte: Veículo do operador; atividade no deserto a confirmar."
+  - id: morocco-2027:activity:day-08
+    type: Activity
+    title: Merzouga → Vale do Ziz → Midelt
+    activity_type: transfer
+    place:
+      scope: shared
+      type: Place
+      id: place:city:midelt
+    certainty: suggestion
+    notes: "Transporte: Veículo do operador. Pernoite em Midelt é requisito da proposta de cinco dias, ainda não contratado."
+  - id: morocco-2027:activity:day-09
+    type: Activity
+    title: Midelt → Ifrane → Fez
+    activity_type: transfer
+    place:
+      scope: shared
+      type: Place
+      id: place:city:ifrane
+    certainty: suggestion
+    notes: "Transporte: Veículo do operador. Confirmar duração efetiva, paradas e ponto final em Fez; chegada sem condução excessiva ou noturna."
+  - id: morocco-2027:activity:day-10
+    type: Activity
+    title: Fez el-Bali e principais monumentos
+    activity_type: attraction
+    place:
+      scope: shared
+      type: Place
+      id: place:city:fez
+    certainty: suggestion
+    notes: "Transporte: Caminhada na medina; petit taxi entre bairros."
+  - id: morocco-2027:activity:day-11
+    type: Activity
+    title: Museu Al Batha e bairros históricos
+    activity_type: attraction
+    place:
+      scope: shared
+      type: Place
+      id: place:city:fez
+    certainty: suggestion
+    notes: "Transporte: Caminhada e petit taxi."
+  - id: morocco-2027:activity:day-12
+    type: Activity
+    title: Meknes (Volubilis opcional)
+    activity_type: excursion
+    place:
+      scope: shared
+      type: Place
+      id: place:city:meknes
+    certainty: suggestion
+    notes: "Transporte: Motorista privado ou trem + táxi/transfer. Não marcar trem intermunicipal ou voo no mesmo dia. Meknes é a visita principal; Volubilis é opcional e só deve ser incluída se houver tempo, interesse e transporte rural com retorno previamente acordado."
+  - id: morocco-2027:activity:day-13
+    type: Activity
+    title: Fez → Rabat
+    activity_type: transfer
+    place:
+      scope: shared
+      type: Place
+      id: place:city:rabat
+    certainty: suggestion
+    notes: "Transporte: Trem ONCF."
+  - id: morocco-2027:activity:day-14
+    type: Activity
+    title: Kasbah dos Oudaias, Torre Hassan e Mausoléu
+    activity_type: attraction
+    place:
+      scope: shared
+      type: Place
+      id: place:city:rabat
+    certainty: suggestion
+    notes: "Transporte: Caminhada, tramway e petit taxi."
+  - id: morocco-2027:activity:day-15
+    type: Activity
+    title: Chellah e tempo livre em Rabat
+    activity_type: attraction
+    place:
+      scope: shared
+      type: Place
+      id: place:attraction:chellah-sitio-arqueologico-de-rabat
+    certainty: suggestion
+    notes: "Transporte: Táxi/tramway e caminhada local. Não combinar com a transferência para Casablanca. Confirmar horário sazonal e eventual ajuste durante o Ramadã antes de organizar a visita."
+  - id: morocco-2027:activity:day-16
+    type: Activity
+    title: Rabat → Casablanca e passeio leve
+    activity_type: transfer
+    place:
+      scope: shared
+      type: Place
+      id: place:city:casablanca
+    certainty: suggestion
+    notes: "Transporte: Trem ONCF e mobilidade urbana. A transferência ocorre depois do dia completo em Rabat; não há necessidade de encaixar Chellah e trem no mesmo dia."
+  - id: morocco-2027:activity:day-17
+    type: Activity
+    title: Mesquita Hassan II e Casablanca
+    activity_type: attraction
+    place:
+      scope: shared
+      type: Place
+      id: place:attraction:mesquita-hassan-ii
+    certainty: suggestion
+    notes: "Transporte: Tramway, petit taxi e caminhada. Manter o transfer para CMN no dia seguinte; confirmar antecedência recomendada pelo voo e condições de trânsito."
+  - id: morocco-2027:activity:day-18
+    type: Activity
+    title: Casablanca → Recife
+    activity_type: transfer
+    place:
+      scope: shared
+      type: Place
+      id: place:airport:casablanca-mohammed-v
+    certainty: suggestion
+    notes: "Transporte: Voo internacional."
+  - id: morocco-2027:activity:day-19
+    type: Activity
+    title: Margem para conexões ou atrasos
+    activity_type: free_time
+    certainty: suggestion
+    notes: Não incluir no calendário-base nem no orçamento sem necessidade real.
+  - id: morocco-2027:activity:day-20
+    type: Activity
+    title: Margem adicional de segurança
+    activity_type: free_time
+    certainty: suggestion
+    notes: Usar somente se a combinação de voos exigir; reconfirmar duração total abaixo do limite de 30 dias.

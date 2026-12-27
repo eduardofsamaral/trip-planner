@@ -1,0 +1,282 @@
+schema_version: 0.1.0
+trip_id: egypt-2027
+records:
+  - id: egypt-2027:evidence:koshary-aboutarek-official
+    type: Evidence
+    claim: O site oficial identifica a filial Shamblion/West El Balad como especializada em koshari e publica os canais oficiais de contato e endereço da unidade.
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.koshary-aboutarek.com/en/branches
+      - https://www.koshary-aboutarek.com/en/contact-us
+    notes: Dados de identidade, endereço e telefones reproduzidos na ficha editorial; reconfirmar antes da visita.
+  - id: egypt-2027:evidence:koshary-aboutarek-prices
+    type: Evidence
+    claim: Agregador de terceiros lista quatro tamanhos de koshari por EGP 55–110; valores não oficiais e não equivalem à faixa geral do restaurante.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-07T00:00:00Z
+    sources:
+      - https://menuwy.com/en/eg/cairo/koshary-abou-tarek
+    notes: Não converter os preços por tamanho em price_level ou faixa geral oficial.
+  - id: egypt-2027:evidence:obelisk-official-category-prices
+    type: Evidence
+    claim: O site oficial lista tarifas públicas por categoria para Standard Garden View (US$ 111,65/noite) e Obelisk Nile Shore Room (US$ 127,05/noite), sem vinculação às datas de 01–05/03/2027.
+    status: needs_reconfirmation
+    certainty: estimate
+    sources:
+      - https://obeliskhotels.com/room-list/
+    notes: A identidade Obelisk Nile Hotel deve permanecer distinta de Obelisk Nile Towers; não transferir comodidades entre as propriedades nem tratar estas tarifas como cotação para as datas.
+  - id: egypt-2027:evidence:giza-plateau-admission
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:giza-plateau
+    claim: A tabela oficial de ingressos consultada lista EGP 700 por adulto estrangeiro para entrada geral no Planalto de Gizé e EGP 1.000 adicionais para entrada no interior da Pirâmide de Quéops; o bilhete geral não inclui o interior das pirâmides.
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf
+      - https://egymonuments.gov.eg/archaeological-sites/giza-plateau/
+    notes: Valores reproduzidos da referência oficial registrada na fonte legada. Não representam cotação para a data da viagem; reconfirmar no portal oficial antes da visita. O adicional de Quéops é opcional e separado da entrada geral.
+  - id: egypt-2027:evidence:giza-plateau-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:giza-plateau
+    claim: O Ministério do Turismo e Antiguidades e a tabela oficial consultada indicam funcionamento diário das 07h às 17h.
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://egymonuments.gov.eg/archaeological-sites/giza-plateau/
+      - https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf
+    notes: A última entrada não está informada separadamente de forma inequívoca; não planejar chegada perto do fechamento e reconfirmar horários e regras antes da visita.
+  - id: egypt-2027:evidence:gem-admission
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:grand-egyptian-museum
+    claim: A fonte legada registra EGP 1.830 para adulto estrangeiro desde 01/11/2026; notícia publicada em 29/10/2026 informa tarifa padrão de US$ 35 para visitantes estrangeiros a partir da mesma data. O portal oficial é a referência para preço final por nacionalidade, categoria e data.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://tickets.gem.eg/
+      - https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=581222
+    notes: O valor em EGP é preservado como referência registrada na fonte legada, não como tarifa oficial numericamente confirmada pelo snapshot do portal. Reconfirmar a categoria e o total no checkout oficial para a data da visita.
+  - id: egypt-2027:evidence:gem-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:grand-egyptian-museum
+    claim: O portal oficial informa horário do complexo de 08h30–19h aos domingos, segundas, terças, quintas e sextas, e 08h30–22h às quartas e sábados; galerias funcionam 09h–18h e 09h–21h, respectivamente, com última entrada uma hora antes do fechamento das galerias.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://tickets.gem.eg/
+      - https://gem.eg/faqs
+    notes: Horários confirmados nas páginas oficiais consultadas em 27/12/2026; verificar novamente o slot de entrada e eventuais alterações antes da visita.
+  - id: egypt-2027:evidence:cairo-citadel-admission-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:cairo-citadel
+    claim: O Ministério do Turismo e Antiguidades publica entrada de área por EGP 550 para adulto estrangeiro e funcionamento diário das 08h às 17h. A entrada de área não comprova inclusão de todos os edifícios, museus ou espaços internos.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/en/archaeological-sites/cairo-citadel
+    notes: Última entrada não aparece separada. Confirmar quais mesquitas, museus e edifícios estarão abertos e se exigem bilhete adicional.
+  - id: egypt-2027:evidence:saqqara-admission
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:saqqara-necropolis
+    claim: O Ministério publica EGP 600 para a entrada geral de Saqqara e EGP 1.400 para o bilhete inclusivo, que abrange o sítio, Museu Imhotep e tumbas especificadas. A plataforma oficial de ingressos apresenta a entrada geral por EGP 600.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/archaeological-sites/saqqara/
+      - https://egymonuments.com/details/SaqqaraMonuments
+    notes: O bilhete inclusivo e o bilhete geral são opções distintas; confirmar no checkout quais tumbas e áreas estarão abertas.
+  - id: egypt-2027:evidence:saqqara-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:saqqara-necropolis
+    claim: A página do Ministério informa 08h–16h diariamente. A plataforma oficial de ingressos informa última entrada às 16h em verão/inverno e 15h30 durante o Ramadan.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/archaeological-sites/saqqara/
+      - https://egymonuments.com/details/SaqqaraMonuments
+    notes: A viagem está planejada para o período do Ramadan; considerar 15h30 como última entrada publicada na plataforma e reconfirmar o calendário operacional.
+  - id: egypt-2027:evidence:memphis-admission-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:memphis-mit-rahina
+    claim: A plataforma oficial de ingressos lista EGP 200 para adulto estrangeiro e horários 08h–16h em verão/inverno e 09h–15h durante o Ramadan.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://egymonuments.com/locations/details/Memphis
+      - https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/
+    notes: A página patrimonial do Ministério documenta a antiga capital e a necrópole; a tarifa e os horários operacionais vêm da bilheteria oficial.
+  - id: egypt-2027:evidence:philae-admission-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:philae-temple
+    claim: O Ministério e a bilheteria oficial listam EGP 550 para adulto estrangeiro. A plataforma oficial informa abertura diária às 07h e última entrada às 15h; o barco até a ilha é serviço separado.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/archaeological-sites/philae/
+      - https://egymonuments.com/details/PhilaeTemple
+    notes: O ingresso do sítio não inclui a travessia de barco; preço, espera e último retorno devem ser confirmados com o operador do embarcadouro.
+  - id: egypt-2027:evidence:abu-simbel-admission
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:abu-simbel
+    claim: A bilheteria oficial apresenta EGP 822 para adulto estrangeiro no ingresso padrão. A página do Ministério e a tabela ministerial consultadas ainda exibem EGP 750; para orçamento, prevalece provisoriamente o valor atual do checkout oficial.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://egymonuments.com/locations/details/AbuSimbel
+      - https://egymonuments.gov.eg/archaeological-sites/abu-simbel/
+      - https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf
+    notes: Há divergência entre o canal oficial de venda (EGP 822) e páginas/tabela ministeriais (EGP 750). Usar EGP 822 como referência de compra, reconfirmando o checkout e a categoria na data.
+  - id: egypt-2027:evidence:abu-simbel-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:abu-simbel
+    claim: O Ministério informa 06h–17h diariamente; a bilheteria oficial informa abertura às 06h e última entrada às 16h.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/archaeological-sites/abu-simbel/
+      - https://egymonuments.com/locations/details/AbuSimbel
+    notes: Planejar chegada até 16h conforme última entrada da bilheteria oficial; reconfirmar eventuais horários especiais do festival solar.
+  - id: egypt-2027:evidence:karnak-admission-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:karnak-temple
+    claim: O Ministério publica ingresso de EGP 600 para adulto estrangeiro e funcionamento diário 06h–17h. A bilheteria oficial indica última entrada às 16h.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/archaeological-sites/karnak/
+      - https://egymonuments.com/details/KarnakTemple
+    notes: O ingresso geral inclui o Templo de Karnak e o Museu a Céu Aberto; o Templo de Mut tem bilhete separado (EGP 200 adulto estrangeiro).
+  - id: egypt-2027:evidence:luxor-temple-admission-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:luxor-temple
+    claim: O Ministério lista ingresso de EGP 500 e horário 07h–20h. A bilheteria oficial também lista EGP 500, mas informa abertura às 06h e última entrada às 19h.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/monuments/luxor-temple/
+      - https://egymonuments.com/details/LuxorTemple
+    notes: Há divergência de uma hora entre os horários publicados. Para evitar chegada fora da admissão, usar 19h como limite de última entrada e reconfirmar o horário do dia.
+  - id: egypt-2027:evidence:valley-of-the-kings-admission-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:valley-of-the-kings
+    claim: O Ministério lista EGP 750 para adulto estrangeiro e funcionamento diário 06h–17h para a entrada geral do Vale dos Reis. Tumbas especiais são cobradas separadamente.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings
+    notes: O bilhete geral cobre três tumbas conforme a regra publicada; a seleção de tumbas abertas varia e bilhetes especiais exigem tarifa e disponibilidade próprias.
+  - id: egypt-2027:evidence:hatshepsut-admission-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:hatshepsut-temple
+    claim: A bilheteria oficial lista EGP 440 para adulto estrangeiro; a página do Ministério lista EGP 360. O Ministério publica funcionamento 06h–17h, enquanto a bilheteria informa última entrada às 16h no inverno/Ramadan e 17h no verão.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://egymonuments.com/details/HatshepsutTemple
+      - https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari
+    notes: Para orçamento, usar provisoriamente o valor do checkout oficial (EGP 440) e reconfirmar; não ocultar a divergência com a página ministerial.
+  - id: egypt-2027:evidence:egypt-evisa-brazilian-tourism
+    type: Evidence
+    claim: O portal oficial de e-Visa lista o Brasil entre as nacionalidades elegíveis para solicitação eletrônica; a tarifa publicada é US$ 30 para turismo de entrada única e US$ 65 para múltiplas entradas. O portal exige passaporte válido por pelo menos seis meses na chegada, impressão do e-Visa, itinerário e dados da hospedagem.
+    status: current
+    certainty: fact
+    sources:
+      - https://www.visa2egypt.gov.eg/eVisa/FAQ
+      - https://visa2egypt.gov.eg/
+    notes: Informação oficial consultada em 27/12/2026. A elegibilidade e as condições devem ser reconfirmadas antes da solicitação e do embarque; emissão do e-Visa não garante admissão na fronteira.
+  - id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
+    type: Evidence
+    claim: "A tabela oficial do Ministério do Turismo e Antiguidades publica, para visitantes estrangeiros adultos, as seguintes tarifas de referência: Necrópole de Gizé EGP 700; pirâmide de Quéops EGP 1.000 adicionais; ingresso abrangente de Saqqara EGP 1.400; Cidadela de Saladino EGP 550; Karnak EGP 600; Templo de Luxor EGP 500; Vale dos Reis EGP 750; Templo de Hatshepsut EGP 440; Philae EGP 550; Abu Simbel EGP 750. A mesma tabela apresenta horários de visita, sujeitos a calendário e alterações operacionais."
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf
+    notes: Tabela oficial consultada em 27/12/2026. As tarifas são valores publicados de referência, não promessa de manutenção até fevereiro/março de 2027. A tabela consultada não esclarece de forma uniforme todas as regras de compra, categorias especiais e eventuais exigências de horário marcado; confirmar no portal oficial do sítio antes da visita.
+  - id: egypt-2027:evidence:enr-foreign-nationality-booking
+    type: Evidence
+    claim: O portal oficial da Egyptian National Railways informa que a reserva online está disponível apenas para cidadãos egípcios e que a reserva para outras nacionalidades está em desenvolvimento.
+    status: current
+    certainty: fact
+    sources:
+      - https://enr.gov.eg/o-city/obs/enr/railway/en/booktickets
+    notes: Consultado em 27/12/2026. Isso limita o canal de compra online direto, mas não invalida o trem como alternativa de planejamento para viajantes estrangeiros; pesquisar agente autorizado e confirmar condições antes da viagem.
+  - id: egypt-2027:evidence:rec-cai-flight-network-dec-2026
+    type: Evidence
+    claim: A malha consultada não apresenta voo direto Recife (REC)–Cairo (CAI); identifica rota com uma escala em Madri (MAD), com segmentos operados por Azul/Iberia e Iberia/EgyptAir conforme a combinação publicada. Agregadores exibem amostras próximas com duração total aproximada de 18–23 horas, mas não confirmam a combinação exata de 23/02/2027.
+    status: needs_reconfirmation
+    certainty: estimate
+    sources:
+      - https://www.flightconnections.com/flights-from-rec-to-cai
+      - https://www.flightroutes.com/REC-CAI
+      - https://br.trip.com/flights/recife-to-cairo/airfares-rec-cai/
+    notes: Pesquisa consultada em 27/12/2026. As amostras de tarifas e horários disponíveis nas páginas não correspondem de forma comprovada ao par exato 23/02/2027–09/03/2027, nem demonstram proteção de conexão, bagagem despachada ou emissão única. Não tratar como cotação ou voo disponível para as datas do roteiro.
+  - id: egypt-2027:evidence:hotel-price-snapshot-dec-15-2026
+    type: Evidence
+    claim: "O inventário editorial legado preserva um snapshot de tarifas para dois adultos e um quarto: Steigenberger El Tahrir US$ 676/5 noites no Cairo inicial e US$ 162/1 noite no Cairo final; Hapi Hotel US$ 223/4 noites; Basma Hotel US$ 680/4 noites; Aracan Eatabe US$ 262/3 noites; Iberotel Luxor US$ 393/3 noites. São valores observados em canais diferentes, com condições, categorias e inclusão de taxas não uniformes."
+    status: needs_reconfirmation
+    certainty: estimate
+    sources:
+      - https://helloaxel.com/en/hotels/aswan/hapi-hotel-1068062
+      - https://helloaxel.com/en/hotels/aswan/basma-hotel-aswan-1042380
+      - https://helloaxel.com/en/hotels/luxor/aracan-eatabe-luxor-hotel-1218706
+      - https://helloaxel.com/en/hotels/luxor/iberotel-luxor-hotel-1044239
+    notes: Snapshot legado consultado em 15/12/2026. A fonte direta recuperável das tarifas do Cairo não está identificada no inventário. Não somar canais como uma proposta única nem tratar valores como disponibilidade atual. Reabrir preços, categoria, banheiro privativo, impostos, cancelamento e condições para as datas finais antes de recomendar elegibilidade.

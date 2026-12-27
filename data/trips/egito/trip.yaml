@@ -11,9 +11,7 @@ records:
         type: Place
         id: place:city:cairo-giza
     overnight_count: 5
-    notes: Entre as pirâmides de Gizé, os grandes museus e as margens do Nilo, Cairo
-      revela os contrastes do Egito contemporâneo e a escala extraordinária de
-      sua história antiga.
+    notes: Entre as pirâmides de Gizé, os grandes museus e as margens do Nilo, Cairo revela os contrastes do Egito contemporâneo e a escala extraordinária de sua história antiga.
   - id: egypt-2027:visit-group:aswan
     type: VisitGroup
     group_type: base
@@ -24,9 +22,7 @@ records:
         type: Place
         id: place:city:aswan
     overnight_count: 4
-    notes: Às margens do Nilo, Aswan combina paisagens de ilhas e cataratas,
-      patrimônio núbio, templos históricos e uma atmosfera mais tranquila que
-      marca o sul do Egito.
+    notes: Às margens do Nilo, Aswan combina paisagens de ilhas e cataratas, patrimônio núbio, templos históricos e uma atmosfera mais tranquila que marca o sul do Egito.
   - id: egypt-2027:visit-group:luxor
     type: VisitGroup
     group_type: base
@@ -37,9 +33,7 @@ records:
         type: Place
         id: place:city:luxor
     overnight_count: 3
-    notes: Luxor reúne alguns dos mais impressionantes testemunhos do Egito
-      faraônico, entre templos monumentais, tumbas reais e sítios arqueológicos
-      distribuídos pelas duas margens do Nilo.
+    notes: Luxor reúne alguns dos mais impressionantes testemunhos do Egito faraônico, entre templos monumentais, tumbas reais e sítios arqueológicos distribuídos pelas duas margens do Nilo.
   - id: egypt-2027:visit-group:cairo-connection
     type: VisitGroup
     group_type: transit_connection
@@ -64,8 +58,7 @@ records:
     from: *a2
     to: *a3
     overnights: 3
-    notes: Trem diurno direto ou transfer rodoviário; alternativas em avaliação, sem
-      modalidade selecionada.
+    notes: Trem diurno direto ou transfer rodoviário; alternativas em avaliação, sem modalidade selecionada.
   - id: egypt-2027:route-stage:03
     type: RouteStage
     sequence: 3
@@ -73,32 +66,19 @@ records:
     to: *a4
     overnights: 1
     notes: Voo doméstico previsto; pernoite logístico antes do retorno internacional.
-  - id: egypt-2027:activity:day-01
-    type: Activity
-    title: Recife → Cairo
-    activity_type: transfer
-    certainty: suggestion
-    notes: "Modalidade indicada: voo internacional."
   - id: egypt-2027:day:01
     type: DayPlan
     day_number: 1
     local_date: 2027-02-23
     kind: transit
     title: Recife → Cairo
-    summary: "Saída de Recife (REC), com conexão(ões) internacional(is). Data
-      operacional de referência: 23/02/2027."
+    summary: "Saída de Recife (REC), com conexão(ões) internacional(is). Data operacional de referência: 23/02/2027."
     entries:
       - sequence: 1
         item_ref:
           scope: trip
           type: Activity
           id: egypt-2027:activity:day-01
-  - id: egypt-2027:activity:day-02
-    type: Activity
-    title: Chegada ao Egito
-    activity_type: transfer
-    certainty: suggestion
-    notes: "Modalidade indicada: aeroporto → hospedagem."
   - id: egypt-2027:day:02
     type: DayPlan
     day_number: 2
@@ -107,20 +87,13 @@ records:
     overnight_place: *a1
     kind: transit
     title: Chegada ao Egito
-    summary: Imigração, retirada de bagagem, transfer para a hospedagem e descanso.
-      Manter o restante do dia livre. Durante o Ramadã, confirmar horário de
-      funcionamento e opções de refeição após a chegada.
+    summary: Imigração, retirada de bagagem, transfer para a hospedagem e descanso. Manter o restante do dia livre. Durante o Ramadã, confirmar horário de funcionamento e opções de refeição após a chegada.
     entries:
       - sequence: 1
         item_ref:
           scope: trip
           type: Activity
           id: egypt-2027:activity:day-02
-  - id: egypt-2027:activity:day-03
-    type: Activity
-    title: Planalto de Gizé e Esfinge
-    activity_type: attraction
-    certainty: suggestion
   - id: egypt-2027:day:03
     type: DayPlan
     day_number: 3
@@ -136,11 +109,6 @@ records:
           scope: trip
           type: Activity
           id: egypt-2027:activity:day-03
-  - id: egypt-2027:activity:day-04
-    type: Activity
-    title: Grande Museu Egípcio
-    activity_type: attraction
-    certainty: suggestion
   - id: egypt-2027:day:04
     type: DayPlan
     day_number: 4
@@ -149,20 +117,13 @@ records:
     overnight_place: *a1
     kind: base
     title: Grande Museu Egípcio
-    summary: Dedicar o dia ao museu, respeitando o tempo necessário para as coleções
-      e pausas. Evitar acrescentar outra atração distante.
+    summary: Dedicar o dia ao museu, respeitando o tempo necessário para as coleções e pausas. Evitar acrescentar outra atração distante.
     entries:
       - sequence: 1
         item_ref:
           scope: trip
           type: Activity
           id: egypt-2027:activity:day-04
-  - id: egypt-2027:activity:day-05
-    type: Activity
-    title: Saqqara e Mênfis
-    activity_type: excursion
-    certainty: suggestion
-    notes: "Modalidade indicada: motorista/guia ou excursão."
   - id: egypt-2027:day:05
     type: DayPlan
     day_number: 5
@@ -171,19 +132,13 @@ records:
     overnight_place: *a1
     kind: excursion
     title: Saqqara e Mênfis
-    summary: Excursão de dia inteiro com transporte organizado entre os sítios. Não
-      acrescentar Dahshur automaticamente.
+    summary: Excursão de dia inteiro com transporte organizado entre os sítios. Não acrescentar Dahshur automaticamente.
     entries:
       - sequence: 1
         item_ref:
           scope: trip
           type: Activity
           id: egypt-2027:activity:day-05
-  - id: egypt-2027:activity:day-06
-    type: Activity
-    title: Cidadela, Mesquita de Muhammad Ali e Khan el-Khalili
-    activity_type: attraction
-    certainty: suggestion
   - id: egypt-2027:day:06
     type: DayPlan
     day_number: 6
@@ -192,22 +147,13 @@ records:
     overnight_place: *a1
     kind: base
     title: Cidadela, Mesquita de Muhammad Ali e Khan el-Khalili
-    summary: Combinar a Cidadela e a mesquita com um trecho delimitado do Cairo
-      histórico e Khan el-Khalili, conforme ritmo, trânsito e condições locais.
+    summary: Combinar a Cidadela e a mesquita com um trecho delimitado do Cairo histórico e Khan el-Khalili, conforme ritmo, trânsito e condições locais.
     entries:
       - sequence: 1
         item_ref:
           scope: trip
           type: Activity
           id: egypt-2027:activity:day-06
-  - id: egypt-2027:transport-leg:cairo-aswan
-    type: TransportLeg
-    mode: flight
-    from: *a1
-    to: *a2
-    certainty: suggestion
-    notes: "Cairo → Aswan · previsto no planejamento; operação e horários a
-      confirmar. Estado: pending. Não representa reserva ou horário confirmado."
   - id: egypt-2027:day:07
     type: DayPlan
     day_number: 7
@@ -216,20 +162,13 @@ records:
     overnight_place: *a2
     kind: transit
     title: Cairo → Aswan
-    summary: Voo doméstico, transfer e check-in. Passeio leve somente se o horário
-      de chegada e a disposição permitirem.
+    summary: Voo doméstico, transfer e check-in. Passeio leve somente se o horário de chegada e a disposição permitirem.
     entries:
       - sequence: 1
         item_ref:
           scope: trip
           type: TransportLeg
           id: egypt-2027:transport-leg:cairo-aswan
-  - id: egypt-2027:activity:day-08
-    type: Activity
-    title: Philae, Nilo e centro de Aswan
-    activity_type: attraction
-    certainty: suggestion
-    notes: "Modalidade indicada: transfer local e barco para philae."
   - id: egypt-2027:day:08
     type: DayPlan
     day_number: 8
@@ -238,29 +177,13 @@ records:
     overnight_place: *a2
     kind: base
     title: Philae, Nilo e centro de Aswan
-    summary: Visita ao Templo de Philae, passeio pelo Nilo e tempo no centro de
-      Aswan. Ajustar a ordem aos barcos e à disponibilidade local.
+    summary: Visita ao Templo de Philae, passeio pelo Nilo e tempo no centro de Aswan. Ajustar a ordem aos barcos e à disponibilidade local.
     entries:
       - sequence: 1
         item_ref:
           scope: trip
           type: Activity
           id: egypt-2027:activity:day-08
-  - id: egypt-2027:excursion:abu-simbel
-    type: Excursion
-    title: Abu Simbel
-    departure_base: *a2
-    destinations:
-      - scope: shared
-        type: Place
-        id: place:attraction:abu-simbel
-    transport_mode: bus
-    overnight_count: 0
-    certainty: estimate
-    exception_code: F04
-    exception_justification: "Exceção F04 aprovada: excursão compartilhada desde
-      Aswan, com retorno à mesma base e sem pernoite. A fonte informa cerca de
-      10 horas totais, sem decomposição confiável por sentido."
   - id: egypt-2027:day:09
     type: DayPlan
     day_number: 9
@@ -269,22 +192,14 @@ records:
     overnight_place: *a2
     kind: excursion
     title: Abu Simbel
-    summary: Excursão compartilhada organizada, com saída muito cedo, visita aos
-      dois templos conforme ingresso e tempo contratado e retorno a Aswan.
-      Jornada estimada em cerca de 10 h; não marcar outra atividade.
+    summary: Excursão compartilhada organizada, com saída muito cedo, visita aos dois templos conforme ingresso e tempo contratado e retorno a Aswan. Jornada estimada em cerca de 10 h; não marcar outra atividade.
     entries:
       - sequence: 1
         item_ref:
           scope: trip
           type: Excursion
           id: egypt-2027:excursion:abu-simbel
-    notes: Dia longo. Confirmar operador, duração, inclusões e retorno antes de
-      considerar a visita definida.
-  - id: egypt-2027:activity:day-10
-    type: Activity
-    title: Dia flexível em Aswan
-    activity_type: free_time
-    certainty: suggestion
+    notes: Dia longo. Confirmar operador, duração, inclusões e retorno antes de considerar a visita definida.
   - id: egypt-2027:day:10
     type: DayPlan
     day_number: 10
@@ -293,8 +208,7 @@ records:
     overnight_place: *a2
     kind: rest
     title: Dia flexível em Aswan
-    summary: Dia de recuperação após Abu Simbel e margem para alterações da excursão
-      ou descanso. Visitas locais apenas se houver disposição.
+    summary: Dia de recuperação após Abu Simbel e margem para alterações da excursão ou descanso. Visitas locais apenas se houver disposição.
     entries:
       - sequence: 1
         item_ref:
@@ -302,12 +216,6 @@ records:
           type: Activity
           id: egypt-2027:activity:day-10
     is_rest_day: true
-  - id: egypt-2027:activity:day-11
-    type: Activity
-    title: Aswan → Luxor
-    activity_type: transfer
-    certainty: suggestion
-    notes: "Modalidade indicada: trem ou transfer."
   - id: egypt-2027:day:11
     type: DayPlan
     day_number: 11
@@ -316,10 +224,7 @@ records:
     overnight_place: *a3
     kind: transit
     title: Aswan → Luxor
-    summary: Trem diurno direto ou transfer rodoviário organizado. A alternativa
-      opcional de transfer com paradas segue Aswan → Kom Ombo → Edfu → Luxor,
-      com chegada à hospedagem em Luxor; não programar atração com horário
-      rígido na chegada.
+    summary: Trem diurno direto ou transfer rodoviário organizado. A alternativa opcional de transfer com paradas segue Aswan → Kom Ombo → Edfu → Luxor, com chegada à hospedagem em Luxor; não programar atração com horário rígido na chegada.
     entries:
       - sequence: 1
         item_ref:
@@ -327,11 +232,6 @@ records:
           type: Activity
           id: egypt-2027:activity:day-11
     notes: Alternativas de transporte ainda em avaliação.
-  - id: egypt-2027:activity:day-12
-    type: Activity
-    title: "Margem leste: Karnak e Templo de Luxor"
-    activity_type: attraction
-    certainty: suggestion
   - id: egypt-2027:day:12
     type: DayPlan
     day_number: 12
@@ -340,20 +240,13 @@ records:
     overnight_place: *a3
     kind: base
     title: "Margem leste: Karnak e Templo de Luxor"
-    summary: Dedicar o dia aos dois grandes complexos da margem leste, ajustando a
-      ordem ao calor, aos horários e ao ritmo da visita.
+    summary: Dedicar o dia aos dois grandes complexos da margem leste, ajustando a ordem ao calor, aos horários e ao ritmo da visita.
     entries:
       - sequence: 1
         item_ref:
           scope: trip
           type: Activity
           id: egypt-2027:activity:day-12
-  - id: egypt-2027:activity:day-13
-    type: Activity
-    title: "Margem oeste: Vale dos Reis e Hatshepsut"
-    activity_type: attraction
-    certainty: suggestion
-    notes: "Modalidade indicada: motorista/guia recomendado."
   - id: egypt-2027:day:13
     type: DayPlan
     day_number: 13
@@ -362,22 +255,13 @@ records:
     overnight_place: *a3
     kind: base
     title: "Margem oeste: Vale dos Reis e Hatshepsut"
-    summary: Visitar o Vale dos Reis, o Templo de Hatshepsut e os Colossos de Memnon
-      com transporte coordenado entre os sítios. Começar cedo.
+    summary: Visitar o Vale dos Reis, o Templo de Hatshepsut e os Colossos de Memnon com transporte coordenado entre os sítios. Começar cedo.
     entries:
       - sequence: 1
         item_ref:
           scope: trip
           type: Activity
           id: egypt-2027:activity:day-13
-  - id: egypt-2027:transport-leg:luxor-cairo
-    type: TransportLeg
-    mode: flight
-    from: *a3
-    to: *a4
-    certainty: suggestion
-    notes: "Luxor → Cairo · previsto no planejamento; operação e horários a
-      confirmar. Estado: pending. Não representa reserva ou horário confirmado."
   - id: egypt-2027:day:14
     type: DayPlan
     day_number: 14
@@ -386,41 +270,26 @@ records:
     overnight_place: *a4
     kind: transit
     title: Luxor → Cairo
-    summary: Voo doméstico, transfer e noite de proteção antes do voo internacional.
-      Preservar esta margem.
+    summary: Voo doméstico, transfer e noite de proteção antes do voo internacional. Preservar esta margem.
     entries:
       - sequence: 1
         item_ref:
           scope: trip
           type: TransportLeg
           id: egypt-2027:transport-leg:luxor-cairo
-  - id: egypt-2027:activity:day-15
-    type: Activity
-    title: Cairo → Recife
-    activity_type: transfer
-    certainty: suggestion
-    notes: "Modalidade indicada: voo internacional."
   - id: egypt-2027:day:15
     type: DayPlan
     day_number: 15
     local_date: 2027-03-09
     kind: transit
     title: Cairo → Recife
-    summary: Voo internacional de retorno, conforme bilhete e conexões. A data de
-      referência (09/03) pode coincidir com o Eid al-Fitr esperado entre 09 e
-      11/03; confirmar calendário oficial, operação aeroportuária, transfer e
-      horários com antecedência.
+    summary: Voo internacional de retorno, conforme bilhete e conexões. A data de referência (09/03) pode coincidir com o Eid al-Fitr esperado entre 09 e 11/03; confirmar calendário oficial, operação aeroportuária, transfer e horários com antecedência.
     entries:
       - sequence: 1
         item_ref:
           scope: trip
           type: Activity
           id: egypt-2027:activity:day-15
-  - id: egypt-2027:activity:day-16
-    type: Activity
-    title: Chegada a Recife
-    activity_type: transfer
-    certainty: suggestion
   - id: egypt-2027:day:16
     type: DayPlan
     day_number: 16
@@ -446,8 +315,7 @@ records:
       - scope: shared
         type: Place
         id: place:other:saqqara-e-menfis
-    notes: Circuito arqueológico ao sul da capital, com retorno à mesma hospedagem.
-      · Dia inteiro
+    notes: Circuito arqueológico ao sul da capital, com retorno à mesma hospedagem. · Dia inteiro
     parent_group:
       scope: trip
       type: VisitGroup
@@ -460,8 +328,7 @@ records:
       - scope: shared
         type: Place
         id: place:attraction:abu-simbel
-    notes: Excursão rodoviária longa, considerada no planejamento com retorno a
-      Aswan. · Dia inteiro
+    notes: Excursão rodoviária longa, considerada no planejamento com retorno a Aswan. · Dia inteiro
     parent_group:
       scope: trip
       type: VisitGroup
@@ -474,152 +341,8 @@ records:
       - scope: shared
         type: Place
         id: place:other:dendera
-    notes: Bate-volta opcional de 5–6 h porta a porta. Abydos + Dendera exigiria
-      10–11 h e não é recomendado para o calendário atual. · Meio dia longo
+    notes: Bate-volta opcional de 5–6 h porta a porta. Abydos + Dendera exigiria 10–11 h e não é recomendado para o calendário atual. · Meio dia longo
     parent_group:
       scope: trip
       type: VisitGroup
       id: egypt-2027:visit-group:luxor
-  - id: egypt-2027:budget-item:trip-total
-    type: BudgetItem
-    label: Orçamento total estimado para duas pessoas (inclui contingência de 10%)
-    amount_min: 37200
-    amount_max: 54000
-    currency: BRL
-    cost_scope: per_group
-    certainty: estimate
-    category: trip_total
-  - id: egypt-2027:media-asset:cover
-    type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=1200
-    media_type: image
-    credit: Ahmedalbadawy
-    license: CC BY-SA 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg
-    alt_default: Panorama das Pirâmides de Gizé no deserto
-  - id: egypt-2027:media-usage:cover
-    type: MediaUsage
-    asset:
-      scope: trip
-      type: MediaAsset
-      id: egypt-2027:media-asset:cover
-    role: hero
-    position: 0
-    caption: Egito
-    alt: Panorama das Pirâmides de Gizé no deserto
-    visibility: public
-  - id: egypt-2027:media-asset:gallery-1
-    type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=1200
-    media_type: image
-    credit: Ahmedalbadawy · CC BY-SA 4.0
-    license: CC BY-SA 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg
-    alt_default: Panorama das Pirâmides de Gizé no deserto
-  - id: egypt-2027:media-usage:gallery-1
-    type: MediaUsage
-    asset:
-      scope: trip
-      type: MediaAsset
-      id: egypt-2027:media-asset:gallery-1
-    role: gallery
-    position: 1
-    caption: Pirâmides de Gizé
-    alt: Panorama das Pirâmides de Gizé no deserto
-    visibility: public
-    subject:
-      scope: shared
-      type: Place
-      id: place:attraction:pyramids-giza
-  - id: egypt-2027:media-asset:gallery-2
-    type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Egyptian_Museum_Facade.jpg?width=960
-    media_type: image
-    credit: Slyronit · CC BY-SA 4.0
-    license: CC BY-SA 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg
-    alt_default: Fachada do Grande Museu Egípcio
-  - id: egypt-2027:media-usage:gallery-2
-    type: MediaUsage
-    asset:
-      scope: trip
-      type: MediaAsset
-      id: egypt-2027:media-asset:gallery-2
-    role: gallery
-    position: 2
-    caption: Grande Museu Egípcio
-    alt: Fachada do Grande Museu Egípcio
-    visibility: public
-    subject:
-      scope: shared
-      type: Place
-      id: place:attraction:grand-egyptian-museum
-  - id: egypt-2027:media-asset:gallery-3
-    type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_temple_at_Luxor.jpg?width=960
-    media_type: image
-    credit: Mmelouk · CC BY-SA 4.0
-    license: CC BY-SA 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Karnak_temple_at_Luxor.jpg
-    alt_default: Vista do complexo de templos de Karnak em Luxor
-  - id: egypt-2027:media-usage:gallery-3
-    type: MediaUsage
-    asset:
-      scope: trip
-      type: MediaAsset
-      id: egypt-2027:media-asset:gallery-3
-    role: gallery
-    position: 3
-    caption: Templo de Karnak
-    alt: Vista do complexo de templos de Karnak em Luxor
-    visibility: public
-    subject:
-      scope: shared
-      type: Place
-      id: place:attraction:karnak-temple
-  - id: egypt-2027:media-asset:gallery-4
-    type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel_Temple_Egypt.jpg?width=960
-    media_type: image
-    credit: Myousry6666 · CC BY-SA 4.0
-    license: CC BY-SA 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Abu_Simbel_Temple_Egypt.jpg
-    alt_default: Fachada monumental dos templos de Abu Simbel esculpidos na rocha
-  - id: egypt-2027:media-usage:gallery-4
-    type: MediaUsage
-    asset:
-      scope: trip
-      type: MediaAsset
-      id: egypt-2027:media-asset:gallery-4
-    role: gallery
-    position: 4
-    caption: Abu Simbel · visita opcional
-    alt: Fachada monumental dos templos de Abu Simbel esculpidos na rocha
-    visibility: public
-    subject:
-      scope: shared
-      type: Place
-      id: place:attraction:abu-simbel
-  - id: egypt-2027:media-asset:gallery-5
-    type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/The_Philae_temple.jpg?width=960
-    media_type: image
-    credit: Mohamed abdelzaher · CC BY-SA 4.0
-    license: CC BY-SA 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg
-    alt_default: Templo de Philae na ilha de Agilkia, em Aswan
-  - id: egypt-2027:media-usage:gallery-5
-    type: MediaUsage
-    asset:
-      scope: trip
-      type: MediaAsset
-      id: egypt-2027:media-asset:gallery-5
-    role: gallery
-    position: 5
-    caption: Templo de Philae
-    alt: Templo de Philae na ilha de Agilkia, em Aswan
-    visibility: public
-    subject:
-      scope: shared
-      type: Place
-      id: place:attraction:philae-temple

@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { loadTripDataset } from "../../../../packages/domain/src/dataset-loader.js";
 import { composePublicationDocument } from "../../../../packages/domain/src/publication-composition.js";
@@ -7,37 +7,52 @@ import { parsePublicationPlan } from "../../../../packages/domain/src/publicatio
 
 const repositoryRoot = resolve(process.cwd(), "../..");
 const readRepositoryFile = (path: string) => readFileSync(resolve(repositoryRoot, path), "utf8");
+function readEditorialTree(directory: string): string[] {
+  return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const path = resolve(directory, entry.name);
+    if (entry.isDirectory()) return readEditorialTree(path);
+    return entry.isFile() && entry.name.endsWith(".md") ? [readFileSync(path, "utf8")] : [];
+  });
+}
 
-/** Loads Morocco from structured aggregates only; the Markdown source is never read by Astro. */
+/** Loads Morocco from global catalogs, responsibility-split trip data and editorial Markdown. */
 export function loadMoroccoPreview() {
   const validators = createDomainSchemaValidators(resolve(repositoryRoot, "packages/domain/schemas"));
   const loaded = loadTripDataset({
     manifestYaml: readRepositoryFile("data/trips/marrocos/manifest.yaml"),
-    sharedAggregateYamls: [readRepositoryFile("data/trips/marrocos/shared.yaml")],
+    sharedAggregateYamls: [
+      readRepositoryFile("data/shared/countries.yaml"),
+      readRepositoryFile("data/shared/places.yaml"),
+      readRepositoryFile("data/shared/experiences.yaml"),
+    ],
     aggregateYamls: [
       readRepositoryFile("data/trips/marrocos/trip.yaml"),
-      readRepositoryFile("data/trips/marrocos/domain.yaml"),
-      readRepositoryFile("data/trips/marrocos/editorial.yaml"),
+      readRepositoryFile("data/trips/marrocos/itinerary.yaml"),
+      readRepositoryFile("data/trips/marrocos/experiences.yaml"),
+      readRepositoryFile("data/trips/marrocos/transport.yaml"),
+      readRepositoryFile("data/trips/marrocos/stays-and-food.yaml"),
+      readRepositoryFile("data/trips/marrocos/budget.yaml"),
+      readRepositoryFile("data/trips/marrocos/preparation.yaml"),
+      readRepositoryFile("data/trips/marrocos/evidence.yaml"),
+      readRepositoryFile("data/trips/marrocos/decisions.yaml"),
+      readRepositoryFile("data/trips/marrocos/media.yaml"),
     ],
+    editorialMarkdowns: readEditorialTree(resolve(repositoryRoot, "editorial/trips/morocco-2027")),
   }, validators);
-
-  const blockingIssues = loaded.issues.filter((issue) => issue.severity === "blocking");
+  const blockingIssues = loaded.issues.filter((item) => item.severity === "blocking");
   if (!loaded.dataset || blockingIssues.length > 0) {
-    throw new Error("Dataset canônico de Marrocos inválido: " + blockingIssues.map((issue) => issue.message).join("; "));
+    throw new Error("Dataset canônico de Morocco inválido: " + blockingIssues.map((item) => item.message).join("; "));
   }
-
   const planResult = parsePublicationPlan(
     readRepositoryFile("data/trips/marrocos/publication.yaml"),
     validators.get("https://trip-planner.local/schemas/publication-plan.schema.json"),
   );
   if (!planResult.plan || planResult.issues.length > 0) {
-    throw new Error("Publication Plan de Marrocos inválido: " + planResult.issues.map((issue) => issue.message).join("; "));
+    throw new Error("Publication Plan de Morocco inválido: " + planResult.issues.map((item) => item.message).join("; "));
   }
-
   const document = composePublicationDocument(loaded.dataset, planResult.plan);
   if (document.status === "blocked") {
-    throw new Error("Composição de Marrocos bloqueada: " + document.issues.map((issue) => issue.message).join("; "));
+    throw new Error("Composição de Morocco bloqueada: " + document.issues.map((item) => item.message).join("; "));
   }
-
   return { document, publicationPlan: planResult.plan };
 }

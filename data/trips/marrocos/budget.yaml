@@ -1,0 +1,229 @@
+schema_version: 0.1.0
+trip_id: morocco-2027
+records:
+  - id: morocco-2027:budget:admission-madraca-ben-youssef
+    type: BudgetItem
+    label: Ingresso · Madraça Ben Youssef — Marrakech
+    amount_min: 50
+    amount_max: 50
+    currency: MAD
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:madraca-ben-youssef
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:attraction-madraca-ben-youssef
+    booking_status: not_booked
+  - id: morocco-2027:budget:admission-palacio-bahia
+    type: BudgetItem
+    label: Ingresso · Palácio Bahia — Marrakech
+    amount_min: 100
+    amount_max: 100
+    currency: MAD
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:palacio-bahia
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:attraction-palacio-bahia
+    booking_status: not_booked
+  - id: morocco-2027:budget:admission-palacio-el-badi
+    type: BudgetItem
+    label: Ingresso · Palácio El Badi — Marrakech
+    amount_min: 100
+    amount_max: 100
+    currency: MAD
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:palacio-el-badi
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:attraction-palacio-el-badi
+    booking_status: not_booked
+  - id: morocco-2027:budget:admission-tumulos-saadianos
+    type: BudgetItem
+    label: Ingresso · Túmulos Saadianos — Marrakech
+    amount_min: 100
+    amount_max: 100
+    currency: MAD
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:tumulos-saadianos
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:attraction-tumulos-saadianos
+    booking_status: not_booked
+  - id: morocco-2027:budget:admission-jardim-majorelle
+    type: BudgetItem
+    label: Ingresso · Jardim Majorelle — Marrakech
+    amount_min: 170
+    amount_max: 170
+    currency: MAD
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:jardim-majorelle
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:attraction-jardim-majorelle
+    booking_status: not_booked
+  - id: morocco-2027:budget:admission-madraca-al-attarine
+    type: BudgetItem
+    label: Ingresso · Madraça Al-Attarine — Fez
+    amount_min: 60
+    amount_max: 60
+    currency: MAD
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:madraca-al-attarine
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:attraction-madraca-al-attarine
+    booking_status: not_booked
+  - id: morocco-2027:budget:admission-museu-al-batha-de-artes-islamicas
+    type: BudgetItem
+    label: Ingresso · Museu Al Batha de Artes Islâmicas — Fez
+    amount_min: 60
+    amount_max: 60
+    currency: MAD
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:museu-al-batha-de-artes-islamicas
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:attraction-museu-al-batha-de-artes-islamicas
+    booking_status: not_booked
+  - id: morocco-2027:budget:admission-madraca-bou-inania
+    type: BudgetItem
+    label: Ingresso · Madraça Bou Inania — Fez
+    amount_min: 20
+    amount_max: 20
+    currency: MAD
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:madraca-bou-inania
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:attraction-madraca-bou-inania
+    booking_status: not_booked
+  - id: morocco-2027:budget:admission-chellah-sitio-arqueologico-de-rabat
+    type: BudgetItem
+    label: Ingresso · Chellah — sítio arqueológico de Rabat
+    amount_min: 70
+    amount_max: 70
+    currency: MAD
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:chellah-sitio-arqueologico-de-rabat
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:attraction-chellah-sitio-arqueologico-de-rabat
+    booking_status: not_booked
+  - id: morocco-2027:budget:admission-mesquita-hassan-ii
+    type: BudgetItem
+    label: Ingresso · Mesquita Hassan II — Casablanca
+    amount_min: 140
+    amount_max: 140
+    currency: MAD
+    cost_scope: per_person
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:mesquita-hassan-ii
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:attraction-mesquita-hassan-ii
+    booking_status: not_booked
+  - id: morocco-2027:budget:restaurant-argana-tajine
+    type: BudgetItem
+    label: Tajine · Restaurant Argana
+    amount_min: 70
+    amount_max: 110
+    currency: MAD
+    cost_scope: per_item
+    certainty: fact
+    category: dining
+    related_entity:
+      scope: trip
+      type: Restaurant
+      id: morocco-2027:restaurant:restaurant-argana
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:restaurant-argana
+    booking_status: not_booked
+  - id: morocco-2027:budget:trip-total
+    type: BudgetItem
+    label: Orçamento total preliminar · duas pessoas · inclui contingência de 10%
+    amount_min: 31600
+    amount_max: 41500
+    currency: BRL
+    cost_scope: per_group
+    certainty: estimate
+    category: trip_total
+    booking_status: not_booked
+  - id: morocco-2027:budget:restaurant-argana-tanjia
+    type: BudgetItem
+    label: Tanjia marrakchia · Restaurant Argana
+    amount_min: 150
+    amount_max: 150
+    currency: MAD
+    cost_scope: per_item
+    certainty: fact
+    category: dining
+    related_entity:
+      scope: trip
+      type: Restaurant
+      id: morocco-2027:restaurant:restaurant-argana
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:restaurant-argana
+    booking_status: not_booked
