@@ -14,7 +14,7 @@ describe("Egypt typed editorial aggregate", () => {
   it("loads the three city fiches with resolved Place and VisitGroup relations", () => {
     const loaded = loadTripDataset({
       manifestYaml: read("data/trips/egito/manifest.yaml"),
-      sharedAggregateYamls: [read("data/trips/egito/shared.yaml")],
+      sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
       aggregateYamls: [
         read("data/trips/egito/trip.yaml"),
         read("data/trips/egito/domain.yaml"),
@@ -45,7 +45,7 @@ describe("Egypt typed editorial aggregate", () => {
   it("keeps the trip partial until every selected public block is composed", () => {
     const loaded = loadTripDataset({
       manifestYaml: read("data/trips/egito/manifest.yaml"),
-      sharedAggregateYamls: [read("data/trips/egito/shared.yaml")],
+      sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
       aggregateYamls: [
         read("data/trips/egito/trip.yaml"),
         read("data/trips/egito/domain.yaml"),
@@ -100,7 +100,7 @@ describe("Egypt typed editorial aggregate", () => {
   it("loads the first migrated PUBLIC-01 food, restaurant and stay records with canonical links", () => {
     const loaded = loadTripDataset({
       manifestYaml: read("data/trips/egito/manifest.yaml"),
-      sharedAggregateYamls: [read("data/trips/egito/shared.yaml")],
+      sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
       aggregateYamls: [
         read("data/trips/egito/trip.yaml"),
         read("data/trips/egito/domain.yaml"),
@@ -172,7 +172,7 @@ describe("Egypt typed editorial aggregate", () => {
   it("loads the Giza and Sphinx attraction as one editorial fiche over distinct Places and the planned Activity", () => {
     const loaded = loadTripDataset({
       manifestYaml: read("data/trips/egito/manifest.yaml"),
-      sharedAggregateYamls: [read("data/trips/egito/shared.yaml")],
+      sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
       aggregateYamls: [
         read("data/trips/egito/trip.yaml"),
         read("data/trips/egito/domain.yaml"),
@@ -235,7 +235,7 @@ describe("Egypt typed editorial aggregate", () => {
   it("loads the Grand Egyptian Museum attraction with its existing Place, planned Activity, evidence and media", () => {
     const loaded = loadTripDataset({
       manifestYaml: read("data/trips/egito/manifest.yaml"),
-      sharedAggregateYamls: [read("data/trips/egito/shared.yaml")],
+      sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
       aggregateYamls: [
         read("data/trips/egito/trip.yaml"),
         read("data/trips/egito/domain.yaml"),
@@ -306,7 +306,7 @@ describe("Egypt typed editorial aggregate", () => {
   it("loads every remaining PUBLIC-01 attraction fiche with distinct canonical Places, existing Activities, evidence, budgets and licensed media", () => {
     const loaded = loadTripDataset({
       manifestYaml: read("data/trips/egito/manifest.yaml"),
-      sharedAggregateYamls: [read("data/trips/egito/shared.yaml")],
+      sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
       aggregateYamls: [
         read("data/trips/egito/trip.yaml"),
         read("data/trips/egito/domain.yaml"),
