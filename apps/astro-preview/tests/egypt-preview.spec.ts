@@ -61,6 +61,12 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".trip-hero .trip-fact, .trip-hero .financial-indicator, .trip-hero .trip-facts")).toHaveCount(0);
   await expect(page.locator(".trip-summary-chips").locator("xpath=..")).not.toHaveClass(/trip-facts/);
   await expect(page.locator("[data-tab-trigger]")).toHaveCount(3);
+  // Every city-base panel must render its city context exactly once.
+  for (const panelId of ["city-base-panel-cairo-gize", "city-base-panel-aswan", "city-base-panel-luxor"]) {
+    const panel = page.locator(`#${panelId}`);
+    await expect(panel.locator(".city-editorial-context")).toHaveCount(1);
+    await expect(panel.getByRole("heading", { name: "Sobre a cidade", exact: true })).toHaveCount(1);
+  }
   await page.getByRole("tab", { name: "Aswan" }).click();
   await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
   await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toContainText("Núbia");
