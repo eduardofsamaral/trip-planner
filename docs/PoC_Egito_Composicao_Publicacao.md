@@ -1,7 +1,7 @@
 # Composição editorial de publicação — PoC do Egito
 
-**Versão:** 0.1  
-**Status:** adaptador estrutural implementado em PR; preview Astro ainda não iniciado.  
+**Versão:** 0.2  
+**Status:** adaptador e preview Astro isolado implementados e integrados pela PR #422; migração das fichas editoriais ainda não iniciada.  
 **Base de referência:** `main` em `8749a3255b6caff0ed325b5d679120d84268f37a7cc0ffe1f268613be1780f78`.
 
 ## Objetivo
@@ -69,6 +69,10 @@ Não contém ainda registros AttractionEditorial, FoodEditorial, RestaurantEdito
 7. `withheld` não expõe dados de página.
 8. Testes sintéticos cobrem ordenação, referências, visibilidade e ausência de cópia do legado; teste de integração valida o dataset real do Egito.
 
+## Implementação integrada — PR #422
+
+O preview Astro isolado está em `apps/astro-preview/` e consome o modelo de composição. O calendário resolve `DayPlan.entries[].item_ref` para Activity, TransportLeg e Excursion, sem copiar fatos para o DayPlan. O preview continua explicitamente `partial`: cinco blocos PUBLIC ainda não possuem representação editorial tipada. O estado parcial não é paridade nem autorização para migrar Marrocos/outros roteiros.
+
 ## Próximo gate
 
-Criar um preview Astro isolado que consuma este modelo e apresente claramente o estado parcial, sem deploy, sem tocar Jekyll/GitHub Pages e sem executar Liquid. Em paralelo, planejar a migração explícita das cinco áreas editoriais do Egito para os schemas tipados, com rastreabilidade por ocorrência. O preview parcial é ferramenta de inspeção técnica, não evidência de paridade nem autorização para migrar Marrocos/outros roteiros.
+Usar o [Mapa de publicação e transformação editorial — PoC do Egito](PoC_Egito_Mapa_Publicacao_Editorial.md) para executar um recorte pequeno de PUBLIC-01, com matriz por ocorrência, conversão em memória/dry-run, proveniência e validação de schemas/relações. Só depois da revisão de paridade poderá ser proposta a persistência de registros editoriais. Não alterar a fonte legada, o site Jekyll/GitHub Pages ou o deploy.

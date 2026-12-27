@@ -1,12 +1,14 @@
 # Matriz de rastreabilidade — PoC de migração do Egito
 
-**Versão:** 0.3 — revisão dos 37 grupos de ocorrências contra os contratos e validadores integrados, sem migração  
+**Versão:** 0.4 — revisão dos 37 grupos e crosswalk dos cinco blocos PUBLIC, sem migração  
 **Base analisada:** `main` em `8ce082ca9c7d98e1c9c0b7bae87f2c13bc42eeb2442e60a688482d375cc6c5b1`  
 **Fonte:** `trips/egito.md`  
 **SHA da fonte:** `f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d` (idêntico ao baseline)  
 **Relatório de impacto relacionado:** `docs/PoC_Egito_Relatorio_Impacto.md`
 
 ## 1. Objetivo e limites
+
+O crosswalk entre os 37 grupos e os cinco blocos PUBLIC foi detalhado em [Mapa de publicação e transformação editorial — PoC do Egito](PoC_Egito_Mapa_Publicacao_Editorial.md). A matriz permanece o inventário dos grupos temáticos; o mapa novo explicita a fronteira de publicação, a classificação por família e a sequência de transformação.
 
 Esta matriz detalha ocorrências identificáveis na fonte, propõe destinos dentro dos schemas existentes e registra lacunas. Ela **não cria registros canônicos**, não converte conteúdo e não altera `trips/egito.md`.
 
