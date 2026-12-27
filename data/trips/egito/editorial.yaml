@@ -12,8 +12,7 @@ records:
         type: VisitGroup
         id: egypt-2027:visit-group:cairo-gize
     sections:
-      heritage:
-        - "Cairo é a capital política e cultural do Egito e uma das grandes metrópoles históricas do mundo árabe. Às margens do Nilo, reúne camadas de história islâmica, copta e moderna; ao lado, Gizé amplia esse contexto com a paisagem monumental da antiga realeza egípcia."
+      context: "Cairo é a capital política e cultural do Egito e uma das grandes metrópoles históricas do mundo árabe. Às margens do Nilo, reúne camadas de história islâmica, copta e moderna; ao lado, Gizé amplia esse contexto com a paisagem monumental da antiga realeza egípcia."
   - id: egypt-2027:editorial:aswan
     type: CityEditorial
     title: Aswan
@@ -25,8 +24,7 @@ records:
         type: VisitGroup
         id: egypt-2027:visit-group:aswan
     sections:
-      heritage:
-        - "Situada no sul do Egito, às margens do Nilo e próxima à antiga fronteira da Núbia, Aswan teve papel estratégico nas rotas comerciais e na circulação entre o vale do Nilo e o território núbio. A paisagem fluvial, as ilhas e a presença cultural núbia dão à cidade uma identidade própria no percurso egípcio."
+      context: "Situada no sul do Egito, às margens do Nilo e próxima à antiga fronteira da Núbia, Aswan teve papel estratégico nas rotas comerciais e na circulação entre o vale do Nilo e o território núbio. A paisagem fluvial, as ilhas e a presença cultural núbia dão à cidade uma identidade própria no percurso egípcio."
   - id: egypt-2027:editorial:luxor
     type: CityEditorial
     title: Luxor
@@ -38,8 +36,7 @@ records:
         type: VisitGroup
         id: egypt-2027:visit-group:luxor
     sections:
-      heritage:
-        - "Luxor ocupa parte do território da antiga Tebas, capital religiosa e política do Egito em períodos decisivos do Império Novo. A cidade e as margens do Nilo concentram um dos mais importantes conjuntos arqueológicos do país, articulando áreas de culto, necrópoles e paisagens monumentais."
+      context: "Luxor ocupa parte do território da antiga Tebas, capital religiosa e política do Egito em períodos decisivos do Império Novo. A cidade e as margens do Nilo concentram um dos mais importantes conjuntos arqueológicos do país, articulando áreas de culto, necrópoles e paisagens monumentais."
   - id: egypt-2027:editorial:koshari
     type: FoodEditorial
     title: Koshari (كشري)
