@@ -57,7 +57,7 @@ layout: default
       </div>
       {% include trip/map.html %}
       {% if page.route_stages %}
-        <div class="trip-bases trip-bases--route" aria-label="Sequência geográfica das cidades-base e circuitos">
+        <div class="trip-bases trip-bases--route" role="region" aria-roledescription="carrossel" aria-label="Sequência geográfica das cidades-base e circuitos" tabindex="0">
           {% for stage in page.route_stages %}
             <article class="trip-base{% if stage.type == 'circuit' %} trip-base--circuit{% endif %}">
               <div class="trip-base__topline">
