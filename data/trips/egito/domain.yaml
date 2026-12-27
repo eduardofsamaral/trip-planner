@@ -762,7 +762,6 @@ records:
   - id: egypt-2027:media-usage:trip-cover
     type: MediaUsage
     asset: { scope: trip, type: MediaAsset, id: egypt-2027:media-asset:trip-cover }
-    subject: { scope: shared, type: Place, id: place:city:cairo-giza }
     role: hero
     position: 0
     caption: "Pirâmides de Gizé"
