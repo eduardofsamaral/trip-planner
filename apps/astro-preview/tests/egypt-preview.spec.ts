@@ -24,6 +24,13 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(pageBackground).toBe("rgb(247, 246, 242)");
 
   await expect(page.locator(".experience-card")).toHaveCount(9);
+  const gemAttraction = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Grande Museu Egípcio" }).first();
+  await expect(gemAttraction.locator('[data-indicator="duration"]')).toContainText("Duração estimada");
+  await expect(gemAttraction.locator('[data-indicator="hours"]')).toContainText("Horários");
+  await expect(gemAttraction.getByTestId("attraction-indicator").filter({ hasText: "EGP" })).toHaveCount(2);
+  await expect(gemAttraction).not.toContainText("Estimated Duration");
+  await expect(gemAttraction).not.toContainText("access:");
+  await expect(gemAttraction).not.toContainText("notes:");
   const firstAttraction = page.getByTestId("editorial-card-AttractionEditorial").first();
   await expect(firstAttraction.locator(":scope > .experience-card__photo")).toHaveCount(1);
   await expect(firstAttraction.locator(":scope > .experience-card__header")).toHaveCount(1);
@@ -54,6 +61,12 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".trip-hero .trip-fact, .trip-hero .financial-indicator, .trip-hero .trip-facts")).toHaveCount(0);
   await expect(page.locator(".trip-summary-chips").locator("xpath=..")).not.toHaveClass(/trip-facts/);
   await expect(page.locator("[data-tab-trigger]")).toHaveCount(3);
+  // Every city-base panel must render its city context exactly once.
+  for (const panelId of ["city-base-panel-cairo-gize", "city-base-panel-aswan", "city-base-panel-luxor"]) {
+    const panel = page.locator(`#${panelId}`);
+    await expect(panel.locator(".city-editorial-context")).toHaveCount(1);
+    await expect(panel.locator('[data-testid="editorial-group-CityEditorial"] > .catalog-heading h2')).toHaveText("Sobre a cidade");
+  }
   await page.getByRole("tab", { name: "Aswan" }).click();
   await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
   await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toContainText("Núbia");

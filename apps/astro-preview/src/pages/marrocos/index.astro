@@ -134,7 +134,7 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
     )}
 
     <div id="editorial-content" data-testid="editorial-content">
-      <EditorialSections items={editorialItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} sections={publicationPlan.sections} />
+      <EditorialSections items={editorialItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections} />
     </div>
 
     <section class="trip-route" aria-labelledby="budget-title">
