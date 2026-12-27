@@ -8,7 +8,7 @@ inventory_note: >-
   dessas fichas não declara o bloco PUBLIC-01 nem os demais blocos como completos.
 sections:
   - id: city-context
-    title: Contexto das cidades
+    title: Sobre a cidade
     sequence: 1
     content_type: CityEditorial
     units:
