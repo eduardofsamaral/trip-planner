@@ -149,7 +149,7 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
     const result = run(input);
     expect(result.blocking, JSON.stringify(result.issues)).toBe(false);
     const byPath = new Map(result.units.filter((unit) => unit.selector.kind === "frontmatter").map((unit) => [unit.selector.value, unit]));
-    expect(byPath.get("/metadata/key~1with~0chars")?.value).toBe("valor literal");
+    expect(byPath.get("/metadata/key~1with~0chars")?.value, JSON.stringify([...byPath.entries()].map(([key, unit]) => [key, unit.value]))).toBe("valor literal");
     expect(byPath.get("/metadata/enabled")?.value).toBe(true);
     expect(byPath.get("/metadata/count")?.value).toBe(42);
     expect(byPath.get("/metadata/ratio")?.value).toBe(3.14);
@@ -169,8 +169,8 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
       "publication: marked\\ndefaults: &defaults {locale: pt-BR, enabled: true}\\ncopy: *defaults\\n",
     );
     const result = run(input);
-    expect(result.blocking).toBe(true);
-    expect(result.issues.some((issue) => issue.code === "semantic-frontmatter-alias" && issue.path === "/copy")).toBe(true);
+    expect(result.blocking, JSON.stringify({ issues: result.issues, frontmatter: result.units.filter((unit) => unit.selector.kind === "frontmatter").map((unit) => [unit.selector.value, unit.value]) })).toBe(true);
+    expect(result.issues.some((issue) => issue.code === "semantic-frontmatter-alias" && issue.path === "/copy"), JSON.stringify(result.issues)).toBe(true);
     expect(result.envelopes).toBeUndefined();
   });
 
@@ -180,8 +180,8 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
       "publication: marked\\ndefaults: &defaults {locale: pt-BR}\\nsettings:\\n  <<: *defaults\\n  enabled: true\\n",
     );
     const result = run(input);
-    expect(result.blocking).toBe(true);
-    expect(result.issues.some((issue) => issue.code === "semantic-frontmatter-merge-key" && issue.path === "/settings/<<")).toBe(true);
+    expect(result.blocking, JSON.stringify({ issues: result.issues, frontmatter: result.units.filter((unit) => unit.selector.kind === "frontmatter").map((unit) => [unit.selector.value, unit.value]) })).toBe(true);
+    expect(result.issues.some((issue) => issue.code === "semantic-frontmatter-merge-key" && issue.path === "/settings/<<"), JSON.stringify(result.issues)).toBe(true);
     expect(result.envelopes).toBeUndefined();
   });
 
@@ -192,7 +192,7 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
     );
     const parsed = parseHybridSource(input, origin);
     const result = run(input);
-    expect(parsed.issues.some((issue) => issue.code === "frontmatter-yaml-invalid" && issue.severity === "blocking")).toBe(true);
+    expect(parsed.issues.some((issue) => issue.code === "frontmatter-yaml-invalid" && issue.severity === "blocking"), JSON.stringify({ issues: parsed.issues, frontmatter: parsed.frontMatter })).toBe(true);
     expect(result.blocking).toBe(true);
     expect(result.envelopes).toBeUndefined();
   });
