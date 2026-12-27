@@ -48,5 +48,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: egypt-canonical-artifacts
-          path: ../../data/trips/egito/
+          path: data/trips/egito/
           if-no-files-found: error
