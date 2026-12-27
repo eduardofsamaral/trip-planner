@@ -58,7 +58,7 @@ describe("composePublicationDocument", () => {
     expect(document.dayPlans.map((item) => item.dayNumber)).toEqual([1, 2]);
     expect(document.dayPlans[0]?.entries).toMatchObject([{ kind: "activity", title: "Atividade de chegada", activityType: "transfer", certainty: "suggestion", notes: "Detalhe de transporte." }]);
     expect(document.dayPlans[1]?.entries.map((entry) => entry.kind)).toEqual(["transport", "excursion"]);
-    expect(document.dayPlans[1]?.entries[0]).toMatchObject({ from: { name: "Origem" }, to: { name: "Destino" }, mode: "flight" });
+    expect(document.dayPlans[1]?.entries[0]).toMatchObject({ title: "Origem → Destino", from: { name: "Origem" }, to: { name: "Destino" }, mode: "flight" });
     expect(document.dayPlans[1]?.entries[1]).toMatchObject({ departureBase: { name: "Origem" }, destinations: [{ name: "Destino" }], transportMode: "bus", exceptionCode: "F04" });
     expect(document.budgetItems).toHaveLength(1);
     expect(document.editorialItems).toHaveLength(1);
