@@ -119,20 +119,13 @@ const routeMap = {
   ]
 };
 const budgetSummary = document.budgetSummary as Record<string, any> | undefined;
-const budgetIncludedIds = new Set((Array.isArray(budgetSummary?.included_item_refs) ? budgetSummary.included_item_refs : []).map((ref: any) => ref.id));
-const budgetOptionalIds = new Set((Array.isArray(budgetSummary?.optional_item_refs) ? budgetSummary.optional_item_refs : []).map((ref: any) => ref.id));
-const publishedBudgetItems = budgetItems.filter((item) => budgetIncludedIds.has(item.id) || budgetOptionalIds.has(item.id));
+const includedBudgetItems = document.includedBudgetItems;
+const optionalBudgetItems = document.optionalBudgetItems;
+const budgetOptionalIds = new Set(optionalBudgetItems.map((item) => item.id));
+const publishedBudgetItems = [...includedBudgetItems, ...optionalBudgetItems];
+const budgetCurrencyTotals = document.budgetSubtotals;
 const budget = budgetSummary;
 const budgetPartySize = typeof budgetSummary?.party_size === "number" ? `${budgetSummary.party_size} pessoas` : undefined;
-const includedBudgetItems = publishedBudgetItems.filter((item) => budgetIncludedIds.has(item.id));
-const budgetCurrencyTotals = Object.entries(includedBudgetItems.reduce((totals, item) => {
-  const currency = String(item.currency ?? "");
-  const quantity = typeof item.quantity === "number" ? item.quantity : 0;
-  if (!currency || quantity <= 0 || typeof item.amount_min !== "number" || typeof item.amount_max !== "number") return totals;
-  const current = totals[currency] ?? { min: 0, max: 0 };
-  totals[currency] = { min: current.min + item.amount_min * quantity, max: current.max + item.amount_max * quantity };
-  return totals;
-}, {} as Record<string, { min: number; max: number }>));
 const plannedStayGroups = visitGroups.filter((group) => ["base", "transit_connection", "independent_overnight"].includes(group.groupType) && (group.overnightCount ?? 0) > 0);
 const totalNights = plannedStayGroups.reduce((sum, group) => sum + (group.overnightCount ?? 0), 0);
 const formatDate = (value?: string) => {
