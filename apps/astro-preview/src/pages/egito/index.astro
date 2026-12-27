@@ -364,7 +364,7 @@ const transportModeLabel = (value?: string) => ({
                 <small>{budgetSummary?.duration_days ?? "—"} dias e {budgetSummary?.duration_nights ?? "—"} noites · contingência prevista de {budgetSummary?.contingency_percent ?? 0}% · valores não são cotações nem reservas.</small>
                 {budgetCurrencyTotals.length > 0 && <div class="trip-budget-currency-totals">
                   <strong>Subtotal dos custos estruturados incluídos</strong>
-                  {budgetCurrencyTotals.map(([currency, total]) => <p>{formatMoney(total.min, currency)}{total.min !== total.max ? `–${formatMoney(total.max, currency)}` : ""} · {currency}</p>)}
+                  {budgetCurrencyTotals.map((total) => <p>{formatMoney(total.amountMin, total.currency)}{total.amountMin !== total.amountMax ? `–${formatMoney(total.amountMax, total.currency)}` : ""} · {total.currency}</p>)}
                 </div>}
                 {Array.isArray(budgetSummary?.missing_categories) && budgetSummary.missing_categories.length > 0 && <small>Consolidação pendente: {budgetSummary.missing_categories.map((item: string) => budgetCategoryLabel(item)).join(", ")}.</small>}
               </div>
