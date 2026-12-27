@@ -216,7 +216,6 @@ const transportModeLabel = (value?: string) => ({
         <p>O manifesto não autoriza a exposição pública do conteúdo.</p>
       </main>
     ) : (
-      <main class="trip-page trip-page--egypt">
       <TripPageTemplate pageClass="trip-page--egypt" testId="egypt-preview">
         <Fragment slot="opening">
         <section class="trip-hero" aria-labelledby="trip-title">
@@ -255,11 +254,7 @@ const transportModeLabel = (value?: string) => ({
         </aside>
 
 
-        <aside class="trip-hero__status" aria-labelledby="preview-status-title" data-testid="preview-status">
-          <p class="trip-status-tag" id="preview-status-title">{statusLabel} · Ambiente de validação</p>
-          <p>Este preview é composto pelo Publication Plan estruturado. {coverage.migratedEditorialUnitCount} fichas editoriais migradas são exibidas; {coverage.pendingEditorialUnitCount} unidades declaradas permanecem pendentes. O inventário editorial continua {coverage.inventoryStatus === "complete" ? "completo" : "incompleto"}; conteúdo ainda não mapeado não é tratado como concluído nem publicado.</p>
-          <p class="trip-facts__note">{coverage.publicEditorialUnitCount} unidades editoriais públicas previstas · {coverage.migratedEditorialUnitCount} migradas · {coverage.pendingEditorialUnitCount} pendentes · {coverage.excludedEditorialUnitCount} excluídas com justificativa.</p>
-        </aside>
+
 
 
         </Fragment>
@@ -339,99 +334,9 @@ const transportModeLabel = (value?: string) => ({
         </section>
 
 
-        <section class="day-trip-overview" aria-labelledby="day-trips-title">
-          <div class="day-trip-overview__heading">
-            <p class="section-eyebrow">Visitas a partir das bases</p>
-            <h3 id="day-trips-title">Bate-voltas</h3>
-          </div>
-          <div class="day-trip-overview__grid" data-testid="day-trip-list">
-            {dayTrips.map((tripGroup) => (
-              <article class="day-trip-overview__card" data-testid="day-trip-card">
-                <div class="day-trip-overview__topline"><h4>{tripGroup.title}</h4></div>
-                <p>{tripGroup.notes}</p>
-                <span class="day-trip-overview__route">{tripGroup.places.map((place) => place.name).join(" · ")}</span>
-              </article>
-            ))}
-          </div>
-        </section>
 
 
-        {transversalItems.length > 0 && (
-          <section class="trip-route" aria-label="Conteúdo editorial transversal" data-testid="editorial-content">
-            <EditorialSections items={transversalItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["gastronomy", "restaurants", "accommodation"].includes(section.id))} />
-          </section>
-        )}
 
-
-        </Fragment>
-        <Fragment slot="execution">
-        <section class="trip-route" aria-labelledby="calendar-title">
-          <div class="catalog-heading">
-            <div><h2 id="calendar-title">Calendário da viagem</h2><p>Sequência diária organizada por base, deslocamentos e excursões.</p></div>
-          </div>
-          <ol class="trip-timeline" data-testid="day-list">
-            {dayPlans.map((day) => (
-              <li class:list={["trip-timeline__item", day.kind === "circuit" && "trip-timeline__item--circuit"]} data-testid="day-card">
-                <span class="trip-timeline__marker" aria-label={`Dia ${day.dayNumber}`}>{String(day.dayNumber).padStart(2, "0")}</span>
-                <div class="trip-timeline__card">
-                  <div class="trip-timeline__header">
-                    <div>
-                      <p class="trip-timeline__eyebrow">{day.kind === "transit" ? "Deslocamento" : day.kind === "excursion" ? "Excursão" : "Dia de visita"}</p>
-                      <h5>{day.title}</h5>
-                    </div>
-                    {day.localDate && <time class="trip-timeline__day-label" datetime={day.localDate}>{formatDate(day.localDate)}</time>}
-                  </div>
-                  {day.summary && <p class="trip-timeline__summary">{day.summary}</p>}
-                  {day.entries.length > 0 && (
-                    <div class="trip-timeline__periods">
-                      {day.entries.map((entry) => (
-                        <div class="trip-timeline__period">
-                          <span class="trip-timeline__period-label">
-                            {entry.kind === "activity" && entry.activityType ? activityTypeLabel(entry.activityType) : entry.kind === "transport" ? `Transporte · ${transportModeLabel(entry.mode)}` : entry.kind === "excursion" ? `Excursão · ${transportModeLabel(entry.transportMode)}` : "Atividade"}
-                            {entry.certainty ? ` · ${certaintyLabel(entry.certainty)}` : ""}
-                          </span>
-                          {entry.title !== day.title && <p><strong>{entry.title}</strong></p>}
-                          {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " pernoites" : ""}</p>}
-                          {entry.kind === "excursion" && entry.exceptionCode && <p>{entry.exceptionCode}: {entry.exceptionJustification}</p>}
-                          {entry.notes && entry.notes !== day.summary && <p>{entry.notes}</p>}
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                  <div class="trip-timeline__transport">
-                    {day.base && <span>Base: {day.base.name}</span>}
-                    {day.overnightPlace && <span> · Pernoite: {day.overnightPlace.name}</span>}
-                  </div>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </section>
-
-
-        </Fragment>
-        <Fragment slot="budget">
-        {budget && (
-          <section class="trip-route" aria-labelledby="budget-title">
-            <div class="catalog-heading"><div><h2 id="budget-title">Orçamento</h2><p>Estimativa global de planejamento, sem caráter de cotação ou reserva.</p></div></div>
-            <div class="trip-facts">
-              <div class="trip-facts__grid">
-                <div class="financial-indicator">
-                  <div class="financial-indicator__content">
-                    <span class="financial-indicator__label">{String(budget.label ?? "Orçamento total")}</span>
-                    <strong class="financial-indicator__value">{formatMoney(budget.amount_min)} — {formatMoney(budget.amount_max)}</strong>
-                    <small class="financial-indicator__note">Estimativa para o grupo · não representa cotação ou reserva.</small>
-                  </div>
-                  <img class="financial-indicator__icon" src="/trip-planner/assets/icons/price-tag.svg" alt="" aria-hidden="true" />
-                </div>
-              </div>
-            </div>
-          </section>
-        )}
-
-
-        </Fragment>
-        <Fragment slot="diagnostics">
         {editorialPreviewItems.length > 0 && (
           <section class="trip-route editorial-coverage" aria-labelledby="editorial-preview-title" data-testid="editorial-validation-preview">
             <div class="catalog-heading"><div><h2 id="editorial-preview-title">Fichas em validação — não publicáveis</h2><p>As fichas abaixo são exibidas somente neste ambiente técnico para inspeção. Continuam pendentes no Publication Plan e não integram o conteúdo público.</p></div></div>
