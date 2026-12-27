@@ -39,7 +39,7 @@ VISUAL_PROPERTIES = {
     "animation-duration", "transform-origin",
 }
 SOURCE_SUFFIXES = {".scss", ".css"}
-SOURCE_DIRS = ("assets",)
+SOURCE_DIRS = ("assets", "apps/astro-preview/src/components")
 INLINE_DIRS = ("_includes", "_layouts")
 ASTRO_DIR = "apps/astro-preview"
 
