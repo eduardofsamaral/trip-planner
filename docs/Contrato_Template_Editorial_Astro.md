@@ -6,7 +6,7 @@ permalink: /metodo/template-editorial-astro/
 
 # Contrato do Template Editorial Compartilhado — Astro
 
-**Versão:** 1.2  
+**Versão:** 1.3  
 **Status:** normativo para a implementação Astro  
 **Escopo:** todos os roteiros atuais e futuros do Planejador de Viagens.
 
@@ -131,7 +131,7 @@ Distinguir esta seção do Percurso e mapa: aqui o foco é calendário e operaç
 
 ### 3.7 Orçamento detalhado
 
-`TripBudgetSummary` é o componente independente do resumo financeiro da viagem. Recebe o registro agregado e as somatórias por categoria já calculadas pela composição de publicação. Apresenta o total global conforme o estado do resumo e as nove categorias definidas no contrato semântico: voos internacionais, hospedagem, alimentação, transporte interno, excursões, ingressos e atrações, vistos, seguro viagem e outras despesas. Moedas diferentes permanecem separadas; itens opcionais não entram nas somatórias do cenário-base. A abertura consome o mesmo registro `TripBudgetSummary` pelo indicador financeiro, sem duplicar o painel.
+`TripBudgetSummary` é o componente independente do resumo financeiro da viagem. Recebe o registro agregado e as somatórias por categoria já calculadas pela composição de publicação. Apresenta o total global conforme o estado do resumo e as nove categorias definidas no contrato semântico: voos internacionais, hospedagem, alimentação, transporte interno, excursões, ingressos e atrações, vistos, seguro viagem e outras despesas. As somatórias de categoria são convertidas para a moeda-base somente com taxas datadas e sustentadas por Evidence; os subtotais originais por moeda permanecem disponíveis para auditoria. Itens opcionais não entram nas somatórias do cenário-base. O total global inclui a contingência declarada. A abertura consome o mesmo registro `TripBudgetSummary` pelo indicador financeiro, sem duplicar o painel.
 
 O detalhamento dos `BudgetItem` é outro componente e outra função editorial. Ele apresenta os itens individuais nas seções específicas do orçamento; não repete o resumo global nem substitui as somatórias por categoria.
 
@@ -211,7 +211,7 @@ Não compartilhar implementação Liquid. Não duplicar regras de domínio no co
 
 - O layout Astro controla a sequência global da página.
 - Componentes de seção organizam conteúdo e navegação de uma função editorial.
-- `TripBudgetSummary/TripBudgetSummary.astro` e `TripBudgetSummary.css` formam o componente do resumo financeiro. Recebe `TripBudgetSummary` e somatórias por categoria já compostas; não consulta dados, resolve referências nem recalcula agregados.
+- `TripBudgetSummary/TripBudgetSummary.astro` e `TripBudgetSummary.css` formam o componente do resumo financeiro. Recebe `TripBudgetSummary` e somatórias por categoria já compostas na moeda-base; não consulta dados, resolve referências, converte moedas nem recalcula agregados.
 - `Budget/Budget.astro` e `Budget.css` formam outro componente, destinado ao detalhamento dos itens individuais em seções específicas. Não repete o resumo nem recalcula somatórias. Nenhuma página de destino mantém markup ou formatação financeira desses componentes.
 - Componentes de domínio apresentam fichas específicas sem apagar seus campos próprios.
 - Componentes primitivos implementam padrões visuais compartilhados quando houver contrato e reutilização real.
