@@ -135,7 +135,7 @@ Uma segunda fixture complexa amplia a cobertura para:
 
 Os testes não usam dados de roteiro real e não comprovam ainda a cobertura de todas as famílias do domínio.
 
-**Validação automatizada da versão anterior:** TypeScript aprovado; Vitest aprovado com 9 arquivos e 134 testes; suíte Python geral aprovada com 169 testes, dos quais 17 integrações com fontes reais foram ignoradas pelo gate de `trips/**`; fiscalização de Design Tokens e governança de Skills aprovadas. A validação da versão 0.2 será registrada após a execução dos workflows desta PR. Pages, DOM de roteiro e Playwright não são aplicáveis enquanto não houver alteração de fontes de viagem ou apresentação.
+**Validação automatizada da versão 0.2:** `npm ci --no-audit --no-fund` aprovado; `npm run typecheck` aprovado; Vitest aprovado com 10 arquivos e 140 testes; suíte Python geral aprovada com 169 testes, dos quais 17 integrações com fontes reais foram ignoradas pelo gate de `trips/**`; fiscalização de Design Tokens aprovada; Required Skills evidence aprovada. A detecção confirmou `trips_changed=false`. Pages, DOM de roteiro e Playwright não são aplicáveis enquanto não houver alteração de fontes de viagem ou apresentação.
 
 ## 8. Limitações conhecidas
 
