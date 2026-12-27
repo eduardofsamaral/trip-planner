@@ -91,3 +91,16 @@ O staging por marcadores permanece documentado apenas para explicar a implementa
 5. preservar os marcadores do site legado até o corte autorizado.
 
 Os números e estados registrados acima descrevem a implementação no momento deste snapshot; não devem ser reutilizados como inventário atual sem consultar o dataset e o plano vigentes.
+
+
+## Implementação posterior — PR #434
+
+A implementação transitória descrita neste snapshot foi substituída no preview Astro pela composição `DomainDataset + PublicationPlan`.
+
+- O plano editorial está em `data/trips/egito/publication.yaml`.
+- O schema e o validador semântico garantem IDs únicos, referências tipadas, correspondência de família, estados de visibilidade e cobertura declarada.
+- As 15 fichas editoriais atualmente conhecidas permanecem `pending`; o inventário está explicitamente `incomplete`.
+- O preview mostra fichas pendentes somente para inspeção técnica. Elas não entram em `editorialItems`, reservado às unidades migradas.
+- `apps/astro-preview/src/lib/egypt.ts` não lê mais `trips/egito.md`, não executa parser híbrido e não chama staging por marcadores.
+
+O escopo do Publication Plan v1 é editorial. Os dados canônicos de rota, bases, calendário, orçamento e mídia continuam sendo compostos diretamente do dataset; sua inclusão no controle integral de publicação ainda precisa ser concluída antes de qualquer corte público. Esta implementação não altera o Jekyll, os marcadores legados ou o conteúdo Markdown.
