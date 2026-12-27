@@ -1561,9 +1561,7 @@ O Catálogo de Componentes é a fonte do contrato visual; esta Skill orienta a c
 - Para roteiros maduros, define cinco imagens relevantes e licenciadas como padrão de abertura: uma protagonista e quatro complementares, cobrindo diferentes destinos e experiências da rota-base.
 - A quantidade não autoriza imagens genéricas, repetidas ou sem licença verificável; quando não houver cinco imagens adequadas, registrar a pendência e publicar somente as validadas.
 
-### 5.65 — 18/12/2026: paridade visual e cor exclusiva para circuitos itinerantes\n
-- Determina que cabeçalhos de circuitos usem a mesma escala de título e dimensões das cidades-base.
-- Distingue circuitos por identidade cromática própria, diferente das cidades-base e dos bate-voltas, com tokens semânticos e contraste acessível.\n\n### 5.64 — 18/12/2026: relevância contextual obrigatória das imagens
+### 5.65 — 18/12/2026: paridade visual e cor exclusiva para circuitos itinerantes\n\n- Determina que cabeçalhos de circuitos usem a mesma escala de título e dimensões das cidades-base.\n- Distingue circuitos por identidade cromática própria, diferente das cidades-base e dos bate-voltas, com tokens semânticos e contraste acessível.\n\n### 5.64 — 18/12/2026: relevância contextual obrigatória das imagens
 
 - A seleção de imagens passa a exigir correspondência específica e verificável com a rota-base: identificar o que a fotografia mostra, onde fica e por que representa aquele destino ou experiência.
 - Galerias devem comunicar a diversidade geográfica e temática do itinerário; imagens bonitas, mas genéricas ou intercambiáveis entre destinos, são reprovadas.
@@ -1811,8 +1809,7 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 ### RegionCard, VisaCard e DayTripOverview — estados semânticos
 
 - RegionCard exige `role` explícito entre `primary`, `alternative`, `conditional`, `not_recommended` e `experience`; não usar alternativa como fallback. Rótulo e tom são resolvidos pelo componente e apresentados via ClassificationBadge.
-- VisaCard exige `requirement_state` explícito entre `required`, `exempt`, `conditional` e `unconfirmed`. O badge comunica a exigência de entrada, não a situação pessoal de solicitação/emissão do viajante. Usar “Visto obrigatório” em warning e “Dispensa de visto” em positive; não incluir “não solicitado” ou “em solicitação” nos roteiros.
-- DayTripOverview exige `status_state` (`primary`, `optional` ou `suggestion`). O renderer deriva rótulo e variante exclusivamente desse estado; não lê `status` textual. Estado ausente ou inválido não recebe rótulo nem variante.
+- VisaCard exige `requirement_state` explícito entre `required`, `exempt`, `conditional` e `unconfirmed`. O badge comunica a exigência de entrada, não a situação pessoal de solicitação/emissão do viajante. Usar “Visto obrigatório” em warning e “Dispensa de visto” em positive; não incluir “não solicitado” ou “em solicitação” nos roteiros.\n- DayTripOverview exige `status_state` (`primary`, `optional` ou `suggestion`). O renderer deriva rótulo e variante exclusivamente desse estado; não lê `status` textual. Estado ausente ou inválido não recebe rótulo nem variante.
 - Não alterar dados existentes dos roteiros sem justificativa factual/editorial. Preservar conteúdo e particularidades.
 
 ### 6.01 — 25/12/2026: tipografia compartilhada dos headings dos pilotos
@@ -1826,11 +1823,7 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 
 - VisaCard comunica a exigência de visto aplicável ao planejamento, sem representar a situação pessoal de solicitação ou emissão do viajante.
 - ClassificationBadge adota sentence case, preservando nomes próprios, siglas e grafias oficiais.
-\n\n### 6.03 — 26/12/2026: estados explícitos de DayTripOverview e fechamento dos contratos RegionCard/VisaCard\n
-- DayTripOverview passa a usar `status_state` com os valores `primary`, `optional` e `suggestion`; rótulo e variante deixam de depender do texto livre.
-- RegionCard mantém `role` obrigatório e vocabulário fechado; valores ausentes ou inválidos não recebem badge nem classe de variante.
-- VisaCard usa `requirement_state` no renderer e nos pilotos; a Skill não representa andamento de solicitação individual.
-- StayCard: não foram encontradas ocorrências de `evidence_state`, `quote_state` ou `eligibility_state` nos 16 roteiros; não criar enums ou migrações sem literais reais.\n
+\n\n### 6.03 — 26/12/2026: estados explícitos de DayTripOverview e fechamento dos contratos RegionCard/VisaCard\n\n- DayTripOverview passa a usar `status_state` com os valores `primary`, `optional` e `suggestion`; rótulo e variante deixam de depender do texto livre.\n- RegionCard mantém `role` obrigatório e vocabulário fechado; valores ausentes ou inválidos não recebem badge nem classe de variante.\n- VisaCard usa `requirement_state` no renderer e nos pilotos; a Skill não representa andamento de solicitação individual.\n- StayCard: não foram encontradas ocorrências de `evidence_state`, `quote_state` ou `eligibility_state` nos 16 roteiros; não criar enums ou migrações sem literais reais.\n
 
 ### 6.04 — 26/12/2026: apresentação editorial das cidades-base
 
