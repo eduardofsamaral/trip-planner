@@ -46,6 +46,12 @@ const routeMap = {
 const budget = budgetItems.find((item) => item.category === "trip_total") as Record<string, unknown> | undefined;
 const plannedStayGroups = visitGroups.filter((group) => ["base", "transit_connection", "independent_overnight"].includes(group.groupType) && (group.overnightCount ?? 0) > 0);
 const totalNights = plannedStayGroups.reduce((sum, group) => sum + (group.overnightCount ?? 0), 0);
+const formatDate = (value?: string) => {
+  if (!value) return "Data flexível";
+  const [year, month, day] = value.split("-").map(Number);
+  return new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" })
+    .format(new Date(Date.UTC(year, month - 1, day)));
+};
 const formatPeriod = (start?: string, end?: string) => {
   if (!start || !end) return "Datas flexíveis";
   const format = (value: string) => {
