@@ -58,6 +58,10 @@ export interface SemanticSourceUnit {
   review_state: ReviewState;
   target_refs: TypedReference[];
   attributes?: Array<{ name: string; value: string | true }>;
+  depth?: number;
+  level?: number;
+  language?: string;
+  table_rows?: string[][];
   rule_id?: string;
 }
 
@@ -112,6 +116,18 @@ export interface DomainEnvelopeSet {
   };
 }
 
+export interface SemanticFieldProvenance {
+  target: SemanticFieldTarget;
+  source_unit_id: string;
+  source_selector: SourceSelector;
+  source_kind: string;
+  source_sha256: string;
+  source_location: SourceLocation;
+  rule_id: string;
+  rule_version: string;
+  extractor: SourceValueExtractor;
+}
+
 export interface SemanticAdapterResult {
   source: {
     source_id: string;
@@ -119,6 +135,7 @@ export interface SemanticAdapterResult {
     sha256: string;
   };
   units: SemanticSourceUnit[];
+  field_provenance: SemanticFieldProvenance[];
   dataset: DomainDataset;
   envelopes?: DomainEnvelopeSet;
   coverage: {
@@ -126,21 +143,27 @@ export interface SemanticAdapterResult {
     classified_units: number;
     reviewed_units: number;
     mapped_units: number;
+    mapped_fields: number;
+    field_mappings_total: number;
+    field_mappings_with_provenance: number;
     classification_percent: number;
     review_percent: number;
+    provenance_percent: number;
   };
   issues: SemanticAdapterIssue[];
   blocking: boolean;
 }
 
+type YamlPairLike = {
+  key?: YamlNodeLike;
+  value?: YamlNodeLike;
+  range?: number[];
+};
+
 type YamlNodeLike = {
   value?: unknown;
   range?: number[];
-  items?: Array<{
-    key?: YamlNodeLike;
-    value?: YamlNodeLike;
-    range?: number[];
-  }>;
+  items?: Array<YamlNodeLike | YamlPairLike>;
 };
 
 const schemaByType: Record<string, string> = {
@@ -203,7 +226,7 @@ function nodeText(node: SourceNode): string {
   return (node.children ?? []).map(nodeText).join("");
 }
 
-function defaultClassification(sourceKind: string, frontmatter: boolean): {
+function defaultClassification(sourceKind: string, frontmatter: boolean, sourceTag?: string): {
   classification: SourceClassification;
   reviewState: ReviewState;
 } {
@@ -220,6 +243,9 @@ function defaultClassification(sourceKind: string, frontmatter: boolean): {
     case "thematic-break":
       return { classification: "editorial-narrative", reviewState: "preserved-editorial" };
     case "html-element":
+      if (["thead", "tbody", "tr", "th", "td", "caption", "colgroup", "col"].includes(sourceTag ?? "")) {
+        return { classification: "editorial-narrative", reviewState: "preserved-editorial" };
+      }
       return { classification: "presentation-markup", reviewState: "needs-review" };
     case "link":
       return { classification: "evidence-source", reviewState: "needs-review" };
@@ -232,6 +258,30 @@ function defaultClassification(sourceKind: string, frontmatter: boolean): {
     default:
       return { classification: "pending", reviewState: "needs-review" };
   }
+}
+
+function pointerParts(pointer: string): string[] {
+  if (!pointer.startsWith("/")) return [];
+  return pointer.slice(1).split("/").map((part) => part.replace(/~1/g, "/").replace(/~0/g, "~"));
+}
+
+function getJsonPointerValue(root: unknown, pointer: string): unknown {
+  let current = root;
+  for (const part of pointerParts(pointer)) {
+    if (Array.isArray(current)) {
+      if (!/^(0|[1-9]\\d*)$/.test(part)) return undefined;
+      current = current[Number(part)];
+    } else if (typeof current === "object" && current !== null) {
+      current = (current as Record<string, unknown>)[part];
+    } else {
+      return undefined;
+    }
+  }
+  return current;
+}
+
+function isYamlPair(item: YamlNodeLike | YamlPairLike): item is YamlPairLike {
+  return Object.hasOwn(item, "key");
 }
 
 function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIssue[]): SemanticSourceUnit[] {
@@ -271,37 +321,63 @@ function frontmatterUnits(parsed: ParsedHybridSource, issues: SemanticAdapterIss
   const values = document.toJS() as Record<string, unknown> | null;
   if (!root || !Array.isArray(root.items) || !values || typeof values !== "object") return [];
 
-  return root.items.flatMap((pair) => {
-    const key = pair.key?.value;
-    if (typeof key !== "string") {
-      issues.push({
-        code: "semantic-frontmatter-key",
-        severity: "blocking",
-        path: "frontmatter",
-        message: "A adaptação exige chaves YAML de primeiro nível textuais.",
-      });
-      return [];
-    }
-    const start = yamlStart + (pair.key?.range?.[0] ?? pair.range?.[0] ?? 0);
-    const end = yamlStart + (pair.value?.range?.[2] ?? pair.value?.range?.[1] ?? pair.range?.[2] ?? pair.range?.[1] ?? 0);
-    const selector: SourceSelector = { kind: "frontmatter", value: "/" + escapePointerToken(key) };
-    const value = values[key];
+  const units: SemanticSourceUnit[] = [];
+  const addUnit = (pointer: string, node: YamlNodeLike, start: number, end: number) => {
+    const selector: SourceSelector = { kind: "frontmatter", value: pointer };
+    const value = getJsonPointerValue(values, pointer);
     const defaults = defaultClassification("frontmatter-field", true);
-    return [{
+    const safeText = typeof value === "string" ? value : JSON.stringify(value ?? null) ?? String(value);
+    units.push({
       id: parsed.origin.sourceId + "@" + parsed.sha256.slice(0, 12) + ":" + selectorKey(selector),
       selector,
       source_kind: "frontmatter-field",
-      raw: rawFrontMatter.slice(start, end),
+      raw: rawFrontMatter.slice(yamlStart + start, yamlStart + end),
       value,
-      text: typeof value === "string" ? value : JSON.stringify(value ?? null),
-      location: locationAt(parsed.raw, start, end),
+      text: safeText,
+      location: locationAt(parsed.raw, yamlStart + start, yamlStart + end),
       heading_ancestors: [],
-      visibility: "not-applicable" as const,
+      visibility: "not-applicable",
       classification: defaults.classification,
       review_state: defaults.reviewState,
       target_refs: [],
-    }];
-  });
+    });
+  };
+
+  const visit = (node: YamlNodeLike, pointer: string) => {
+    if (!Array.isArray(node.items)) return;
+    if (node.items.some(isYamlPair)) {
+      for (const rawPair of node.items) {
+        if (!isYamlPair(rawPair)) continue;
+        const key = rawPair.key?.value;
+        if (typeof key !== "string" || !rawPair.value) {
+          issues.push({
+            code: "semantic-frontmatter-key",
+            severity: "blocking",
+            path: pointer || "frontmatter",
+            message: "A adaptação exige chaves YAML textuais e valores localizáveis.",
+          });
+          continue;
+        }
+        const childPointer = pointer + "/" + escapePointerToken(key);
+        const start = rawPair.range?.[0] ?? rawPair.key?.range?.[0] ?? 0;
+        const end = rawPair.range?.[2] ?? rawPair.range?.[1] ?? rawPair.value.range?.[2] ?? rawPair.value.range?.[1] ?? start;
+        addUnit(childPointer, rawPair.value, start, end);
+        visit(rawPair.value, childPointer);
+      }
+      return;
+    }
+
+    for (const [index, child] of node.items.entries()) {
+      const childPointer = pointer + "/" + index;
+      const start = child.range?.[0] ?? 0;
+      const end = child.range?.[2] ?? child.range?.[1] ?? start;
+      addUnit(childPointer, child, start, end);
+      visit(child, childPointer);
+    }
+  };
+
+  visit(root, "");
+  return units;
 }
 
 function nodeUnits(
@@ -321,7 +397,7 @@ function nodeUnits(
 
   const addTree = (node: SourceNode, visibility: SourceVisibility) => {
     const selector: SourceSelector = { kind: "node", value: node.path };
-    const defaults = defaultClassification(node.type, false);
+    const defaults = defaultClassification(node.type, false, node.value);
     units.push({
       id: parsed.origin.sourceId + "@" + parsed.sha256.slice(0, 12) + ":" + selectorKey(selector),
       selector,
@@ -336,6 +412,10 @@ function nodeUnits(
       review_state: defaults.reviewState,
       target_refs: [],
       ...(node.attributes ? { attributes: structuredClone(node.attributes) } : {}),
+      ...(node.depth === undefined ? {} : { depth: node.depth }),
+      ...(node.level === undefined ? {} : { level: node.level }),
+      ...(node.language === undefined ? {} : { language: node.language }),
+      ...(node.tableRows ? { table_rows: structuredClone(node.tableRows) } : {}),
     });
     for (const child of node.children ?? []) addTree(child, visibility);
   };
@@ -425,20 +505,42 @@ function readValue(unit: SemanticSourceUnit, extractor: SourceValueExtractor): u
 
 function setJsonPointer(target: Record<string, unknown>, pointer: string, value: unknown): boolean {
   if (!pointer.startsWith("/") || pointer === "/") return false;
-  const parts = pointer.slice(1).split("/").map((part) => part.replace(/~1/g, "/").replace(/~0/g, "~"));
-  if (parts.some((part) => ["__proto__", "prototype", "constructor"].includes(part))) return false;
-  let current: Record<string, unknown> = target;
+  const parts = pointerParts(pointer);
+  if (parts.length === 0 || parts.some((part) => ["__proto__", "prototype", "constructor"].includes(part))) return false;
+
+  let current: unknown = target;
   for (const part of parts.slice(0, -1)) {
-    const existing = current[part];
-    if (existing === undefined || existing === null) current[part] = {};
-    if (typeof current[part] !== "object" || Array.isArray(current[part])) return false;
-    current = current[part] as Record<string, unknown>;
+    if (Array.isArray(current)) {
+      if (!/^(0|[1-9]\\d*)$/.test(part)) return false;
+      const index = Number(part);
+      if (index >= current.length) return false;
+      current = current[index];
+      continue;
+    }
+    if (typeof current !== "object" || current === null) return false;
+    const object = current as Record<string, unknown>;
+    if (object[part] === undefined || object[part] === null) object[part] = {};
+    current = object[part];
   }
+
   const finalKey = parts.at(-1)!;
   if (["id", "type", "scope", "trip_id", "schema_version"].includes(finalKey)) return false;
-  const existing = current[finalKey];
-  if (existing !== undefined && existing !== null && existing !== "" && JSON.stringify(existing) !== JSON.stringify(value)) return false;
-  current[finalKey] = value;
+  if (Array.isArray(current)) {
+    if (!/^(0|[1-9]\\d*)$/.test(finalKey)) return false;
+    const index = Number(finalKey);
+    if (index >= current.length) return false;
+    const existing = current[index];
+    if (existing !== undefined && existing !== null && existing !== "" &&
+        JSON.stringify(existing) !== JSON.stringify(value)) return false;
+    current[index] = value;
+    return true;
+  }
+  if (typeof current !== "object" || current === null) return false;
+  const object = current as Record<string, unknown>;
+  const existing = object[finalKey];
+  if (existing !== undefined && existing !== null && existing !== "" &&
+      JSON.stringify(existing) !== JSON.stringify(value)) return false;
+  object[finalKey] = value;
   return true;
 }
 
@@ -527,6 +629,8 @@ export function adaptHybridSourceToDomain(
   const allRecords = [...sharedRecords, ...tripRecords];
   const appliedSelectors = new Set<string>();
   const assignedFields = new Map<string, string>();
+  const fieldProvenance: SemanticFieldProvenance[] = [];
+  let fieldMappingsTotal = 0;
 
   const seenRuleIds = new Set<string>();
   for (const rule of plan.rules) {
@@ -567,6 +671,7 @@ export function adaptHybridSourceToDomain(
     unit.rule_id = rule.id;
 
     for (const mapping of rule.field_mappings ?? []) {
+      fieldMappingsTotal += 1;
       const value = readValue(unit, mapping.extract);
       if (value === undefined) {
         issues.push({
@@ -646,6 +751,17 @@ export function adaptHybridSourceToDomain(
         continue;
       }
       assignedFields.set(targetKey, serializedValue);
+      fieldProvenance.push({
+        target: structuredClone(mapping.target),
+        source_unit_id: unit.id,
+        source_selector: structuredClone(unit.selector),
+        source_kind: unit.source_kind,
+        source_sha256: parsed.sha256,
+        source_location: structuredClone(unit.location),
+        rule_id: rule.id,
+        rule_version: rule.version,
+        extractor: structuredClone(mapping.extract),
+      });
     }
   }
 
@@ -715,7 +831,9 @@ export function adaptHybridSourceToDomain(
 
   const classifiedUnits = units.filter((unit) => unit.classification !== "pending").length;
   const reviewedUnits = units.filter((unit) => unit.review_state !== "needs-review").length;
-  const mappedUnits = units.filter((unit) => unit.target_refs.length > 0).length;
+  const mappedUnitIds = new Set(fieldProvenance.map((item) => item.source_unit_id));
+  const mappedUnits = units.filter((unit) => unit.target_refs.length > 0 || mappedUnitIds.has(unit.id)).length;
+  const mappedFields = fieldProvenance.length;
   const blocking = issues.some((item) => item.severity === "blocking");
   return {
     source: {
@@ -724,6 +842,7 @@ export function adaptHybridSourceToDomain(
       sha256: parsed.sha256,
     },
     units,
+    field_provenance: fieldProvenance,
     dataset,
     ...(blocking ? {} : { envelopes: { shared: sharedEnvelope, trip: tripEnvelope } }),
     coverage: {
@@ -731,8 +850,12 @@ export function adaptHybridSourceToDomain(
       classified_units: classifiedUnits,
       reviewed_units: reviewedUnits,
       mapped_units: mappedUnits,
+      mapped_fields: mappedFields,
+      field_mappings_total: fieldMappingsTotal,
+      field_mappings_with_provenance: mappedFields,
       classification_percent: units.length ? Math.round(classifiedUnits / units.length * 10000) / 100 : 100,
       review_percent: units.length ? Math.round(reviewedUnits / units.length * 10000) / 100 : 100,
+      provenance_percent: fieldMappingsTotal ? Math.round(mappedFields / fieldMappingsTotal * 10000) / 100 : 100,
     },
     issues,
     blocking,

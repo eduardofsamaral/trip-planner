@@ -37,7 +37,7 @@ describe("semantic adapter — explicit synthetic mappings", () => {
     });
     expect(result.coverage.classification_percent).toBe(100);
     expect(result.coverage.review_percent).toBe(100);
-    expect(result.coverage.mapped_units).toBe(2);
+    expect(result.coverage.mapped_units).toBe(5);
   });
 
   it("keeps PUBLIC and INTERNAL visibility distinct and does not expose internal prose in the envelope", () => {
