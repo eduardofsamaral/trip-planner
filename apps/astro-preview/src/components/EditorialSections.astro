@@ -185,6 +185,17 @@ const editorialComponents = {
 
       if (!entries.length) return null;
 
+      const orderedEntries = group.type === "StayEditorial"
+        ? [...entries].sort((a, b) => {
+            const priority = ["recommended", "alternative", "less_suitable", "excluded"];
+            const rank = (value: unknown) => {
+              const index = priority.indexOf(String(value ?? ""));
+              return index < 0 ? priority.length : index;
+            };
+            return rank(a.classification) - rank(b.classification);
+          })
+        : entries;
+
       if (group.type === "CityEditorial") {
         return entries.map((item) => {
           const props = {
@@ -267,7 +278,7 @@ const editorialComponents = {
             </div>
           )}
 
-          {entries.map((item) => {
+          {orderedEntries.map((item) => {
             const props = {
               item,
               images: mediaFor(item),
