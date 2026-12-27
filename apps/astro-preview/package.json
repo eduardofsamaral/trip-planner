@@ -1,0 +1,26 @@
+{
+  "name": "@trip-planner/astro-preview",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "predev": "node scripts/extract-design-tokens.mjs",
+    "dev": "astro dev",
+    "precheck": "node scripts/extract-design-tokens.mjs",
+    "check": "astro check",
+    "prebuild": "node scripts/extract-design-tokens.mjs",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test:e2e": "playwright test",
+    "test": "npm run check && npm run build && npm run test:e2e"
+  },
+  "dependencies": {
+    "astro": "7.5.3"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.10.2",
+    "@astrojs/check": "0.9.4",
+    "@playwright/test": "1.57.0",
+    "typescript": "5.8.3"
+  }
+}
