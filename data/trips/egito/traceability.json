@@ -10,10 +10,10 @@
     "publication_markers": 12,
     "links_and_media_references": 197,
     "shared_records": 16,
-    "trip_records": 55,
+    "trip_records": 65,
     "records_by_type": {
       "Activity": 13,
-      "BudgetItem": 1,
+      "BudgetItem": 11,
       "DayPlan": 16,
       "Excursion": 1,
       "MediaAsset": 6,
