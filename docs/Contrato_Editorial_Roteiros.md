@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 3.0  
+**Versão:** 3.1  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -169,7 +169,7 @@ As tabs compartilham o mesmo contrato visual, interação, hierarquia e acessibi
 
 ### 3.2 Conteúdo de cada tipo de agrupamento
 
-**Cidade-base** — apresentar, conforme a pesquisa disponível e a utilidade local, um parágrafo obrigatório e objetivo sobre a cidade: sua importância histórica, cultural, geográfica ou seu papel no percurso. Esse contexto deve tratar da cidade como um todo, sem repetir a descrição de monumentos ou experiências detalhadas em fichas de atrações. O cabeçalho da cidade já informa sua função e permanência; não repetir em um texto de perfil a mesma logística, quantidade de noites ou justificativa do agrupamento. O contexto é apresentado diretamente como parágrafo, sem subseção histórica ou lista de experiências.
+**Cidade-base** — `CityEditorial.sections.context` é obrigatório e deve conter um único parágrafo objetivo sobre a cidade: sua importância histórica, cultural, geográfica ou seu papel no percurso. Esse contexto deve tratar da cidade como um todo, sem repetir a descrição de monumentos ou experiências detalhadas em fichas de atrações. O parágrafo deve explicar a importância histórica, cultural, geográfica ou o papel urbano da cidade. Não repetir a descrição de monumentos ou experiências detalhadas em fichas de atrações. O cabeçalho da cidade já informa sua função e quantidade de noites; não criar texto de perfil que repita a logística, a permanência ou a justificativa do agrupamento. Apresentar o contexto diretamente, sem subseção histórica, listas de experiências ou subtítulos.
 
 No modelo editorial estruturado, `CityEditorial` pode registrar `profile`, `arrival_and_mobility` e `local_transport`; `FoodEditorial` declara `category_label`; `RestaurantEditorial` e `StayEditorial` declaram `area_label` quando houver localização pesquisada. Esses rótulos são dados editoriais, não texto fixo do renderer. Os campos são condicionais: preservar o conteúdo efetivamente pesquisado sem criar blocos vazios nem misturar transporte local com o circuito interurbano.
 1. Contexto objetivo da cidade; logística de chegada/permanência somente quando acrescentar informação que não esteja no cabeçalho.
