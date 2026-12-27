@@ -750,3 +750,89 @@ records:
     caption: "Panorama do Vale dos Reis"
     alt: "Panorama do Vale dos Reis, em Luxor"
     visibility: public
+
+  - id: egypt-2027:media-asset:trip-cover
+    type: MediaAsset
+    uri: "https://commons.wikimedia.org/wiki/Special:FilePath/Giza-Pyramids.jpg?width=1200"
+    media_type: image
+    credit: "Ahmedalbadawy"
+    license: "CC BY-SA 4.0"
+    source_uri: "https://commons.wikimedia.org/wiki/File:Giza-Pyramids.jpg"
+    alt_default: "Panorama das Pirâmides de Gizé no deserto"
+  - id: egypt-2027:media-usage:trip-cover
+    type: MediaUsage
+    asset: { scope: trip, type: MediaAsset, id: egypt-2027:media-asset:trip-cover }
+    subject: { scope: shared, type: Place, id: place:city:cairo-giza }
+    role: hero
+    position: 0
+    caption: "Pirâmides de Gizé"
+    alt: "Panorama das Pirâmides de Gizé no deserto"
+    visibility: public
+  - id: egypt-2027:media-asset:gallery-gem
+    type: MediaAsset
+    uri: "https://commons.wikimedia.org/wiki/Special:FilePath/Grand_Egyptian_Museum_Facade.jpg?width=960"
+    media_type: image
+    credit: "Slyronit"
+    license: "CC BY-SA 4.0"
+    source_uri: "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum_Facade.jpg"
+    alt_default: "Fachada do Grande Museu Egípcio"
+  - id: egypt-2027:media-usage:gallery-gem
+    type: MediaUsage
+    asset: { scope: trip, type: MediaAsset, id: egypt-2027:media-asset:gallery-gem }
+    subject: { scope: shared, type: Place, id: place:attraction:grand-egyptian-museum }
+    role: gallery
+    position: 1
+    caption: "Grande Museu Egípcio"
+    alt: "Fachada do Grande Museu Egípcio"
+    visibility: public
+  - id: egypt-2027:media-asset:gallery-karnak
+    type: MediaAsset
+    uri: "https://commons.wikimedia.org/wiki/Special:FilePath/Karnak_temple_at_Luxor.jpg?width=960"
+    media_type: image
+    credit: "Mmelouk"
+    license: "CC BY-SA 4.0"
+    source_uri: "https://commons.wikimedia.org/wiki/File:Karnak_temple_at_Luxor.jpg"
+    alt_default: "Vista do complexo de templos de Karnak em Luxor"
+  - id: egypt-2027:media-usage:gallery-karnak
+    type: MediaUsage
+    asset: { scope: trip, type: MediaAsset, id: egypt-2027:media-asset:gallery-karnak }
+    subject: { scope: shared, type: Place, id: place:attraction:karnak-temple }
+    role: gallery
+    position: 2
+    caption: "Templo de Karnak"
+    alt: "Vista do complexo de templos de Karnak em Luxor"
+    visibility: public
+  - id: egypt-2027:media-asset:gallery-abu-simbel
+    type: MediaAsset
+    uri: "https://commons.wikimedia.org/wiki/Special:FilePath/Abu_Simbel_Temple_Egypt.jpg?width=960"
+    media_type: image
+    credit: "Myousry6666"
+    license: "CC BY-SA 4.0"
+    source_uri: "https://commons.wikimedia.org/wiki/File:Abu_Simbel_Temple_Egypt.jpg"
+    alt_default: "Fachada monumental dos templos de Abu Simbel esculpidos na rocha"
+  - id: egypt-2027:media-usage:gallery-abu-simbel
+    type: MediaUsage
+    asset: { scope: trip, type: MediaAsset, id: egypt-2027:media-asset:gallery-abu-simbel }
+    subject: { scope: shared, type: Place, id: place:attraction:abu-simbel }
+    role: gallery
+    position: 3
+    caption: "Abu Simbel · visita opcional"
+    alt: "Fachada monumental dos templos de Abu Simbel esculpidos na rocha"
+    visibility: public
+  - id: egypt-2027:media-asset:gallery-philae
+    type: MediaAsset
+    uri: "https://commons.wikimedia.org/wiki/Special:FilePath/The_Philae_temple.jpg?width=960"
+    media_type: image
+    credit: "Mohamed abdelzaher"
+    license: "CC BY-SA 4.0"
+    source_uri: "https://commons.wikimedia.org/wiki/File:The_Philae_temple.jpg"
+    alt_default: "Templo de Philae na ilha de Agilkia, em Aswan"
+  - id: egypt-2027:media-usage:gallery-philae
+    type: MediaUsage
+    asset: { scope: trip, type: MediaAsset, id: egypt-2027:media-asset:gallery-philae }
+    subject: { scope: shared, type: Place, id: place:attraction:philae-temple }
+    role: gallery
+    position: 4
+    caption: "Templo de Philae"
+    alt: "Templo de Philae na ilha de Agilkia, em Aswan"
+    visibility: public
