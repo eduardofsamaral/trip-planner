@@ -52,6 +52,7 @@ function fixtureDataset(): DomainDataset {
       ] },
       { scope: "trip", id: "day:01", type: "DayPlan", day_number: 1, kind: "transit", title: "Primeiro dia", entries: [{ sequence: 1, item_ref: { scope: "trip", type: "Activity", id: "activity:01" } }] },
       { scope: "trip", id: "budget:total", type: "BudgetItem", label: "Total", amount_min: 100, amount_max: 200, currency: "BRL" },
+      { scope: "trip", id: "budget:summary", type: "TripBudgetSummary", party_size: 2, duration_days: 16, duration_nights: 13, base_currency: "BRL", status: "incomplete", contingency_percent: 10, included_item_refs: [{ scope: "trip", type: "BudgetItem", id: "budget:total" }], optional_item_refs: [], missing_categories: ["international_airfare"] },
       { scope: "trip", id: "editorial:city", type: "CityEditorial", title: "Destino", subject_refs: [{ scope: "shared", type: "Place", id: "place:city:destination" }] },
     ],
   };
@@ -71,6 +72,7 @@ describe("composePublicationDocument", () => {
     expect(document.dayPlans[1]?.entries[0]).toMatchObject({ title: "Origem → Destino", from: { name: "Origem" }, to: { name: "Destino" }, mode: "flight" });
     expect(document.dayPlans[1]?.entries[1]).toMatchObject({ departureBase: { name: "Origem" }, destinations: [{ name: "Destino" }], transportMode: "bus", exceptionCode: "F04" });
     expect(document.budgetItems).toHaveLength(1);
+    expect(document.budgetSummary).toMatchObject({ id: "budget:summary", status: "incomplete", party_size: 2 });
     expect(document.editorialItems.map((item) => item.id)).toEqual(["editorial:city"]);
     expect(document.editorialPreviewItems).toEqual([]);
     expect(document.coverage).toMatchObject({ inventoryStatus: "complete", publicEditorialUnitCount: 1, migratedEditorialUnitCount: 1, pendingEditorialUnitCount: 0 });
