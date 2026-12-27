@@ -105,15 +105,8 @@ jobs:
           Path("_data/build.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
           PY
 
-      - name: Preparar conteúdo destinado à publicação
-        run: python3 scripts/prepare_public_content.py
-
-      - name: Construir site
-        uses: actions/jekyll-build-pages@v1
-        with:
-          source: ./
-          destination: ./_site
-
+      # O preview consome os marcadores PUBLIC da fonte original. Gere-o antes
+      # do filtro de publicação, que transforma trips/*.md no workspace do CI.
       - name: Configurar Node.js para o preview Astro
         uses: actions/setup-node@v4
         with:
@@ -134,6 +127,15 @@ jobs:
       - name: Construir preview editorial do Egito
         run: npm run build
         working-directory: apps/astro-preview
+
+      - name: Preparar conteúdo destinado à publicação
+        run: python3 scripts/prepare_public_content.py
+
+      - name: Construir site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
 
       - name: Incorporar preview ao site em rota isolada
         run: |
