@@ -152,7 +152,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
                   <details class="experience-card__disclosure">
                     <summary class="experience-card__disclosure-summary">Detalhes da visita e contexto</summary>
                     <div class="experience-card__details">
-                      {foodDetails.map(([key, value]) => (
+                      {details.map(([key, value]) => (
                         <section class="info-section experience-card__detail">
                           <h5 class="info-section__title">{titleFor(key)}</h5>
                           <div class="info-section__content">
@@ -206,7 +206,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
                     <summary>Ingredientes, experiência e onde encontrar</summary>
                     <div class="food-card__more-content">
                       <div class="food-card__details">
-                        {restaurantDetails.map(([key, value]) => (
+                        {foodDetails.map(([key, value]) => (
                           <section class="info-section food-card__detail">
                             <h6 class="info-section__title">{titleFor(key)}</h6>
                             <div class="info-section__content">
@@ -254,7 +254,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
                     <summary>Menu e informações práticas</summary>
                     <div class="restaurant-card__more-content">
                       <div class="restaurant-card__details">
-                        {details.map(([key, value]) => (
+                        {restaurantDetails.map(([key, value]) => (
                           <section class="info-section restaurant-card__detail">
                             <h6 class="info-section__title">{titleFor(key)}</h6>
                             <div class="info-section__content">
