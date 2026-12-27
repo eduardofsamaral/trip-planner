@@ -1,7 +1,7 @@
 # Preview Astro isolado — PoC do Egito
 
 **Versão:** 0.1  
-**Status:** implementação inicial em PR; sem publicação e sem troca do site atual.  
+**Status:** implementação inicial em PR; sem publicação e sem troca do site atual. CI usa runner Ubuntu 24.04 para compatibilidade com Playwright 1.57.  
 **Roteiro:** `egypt-2027`.
 
 ## Objetivo e isolamento
