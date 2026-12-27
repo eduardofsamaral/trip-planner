@@ -100,3 +100,20 @@ Será o segundo piloto para validar agrupamentos distintos, incluindo cidade-bas
 ## Histórico
 
 Esta ADR substitui, como direção-alvo da nova publicação, a dependência transitória de staging por marcadores descrita na PoC de composição v0.3. O staging permanece apenas como ferramenta histórica de inspeção durante a transição; não é contrato de publicação futuro.
+
+
+## Estado da implementação — PR #434
+
+A primeira fatia implementa o contrato de publicação editorial sem antecipar o corte do site:
+
+- `packages/domain/schemas/publication-plan.schema.json` define o schema versionado; `scope: editorial` explicita o escopo da cobertura v1.
+- `packages/domain/src/publication-plan.ts` faz parsing/schema validation e valida IDs, sequências, referências tipadas, famílias, visibilidade, duplicações, exclusões e completude do inventário.
+- `composePublicationDocument` recebe `DomainDataset + PublicationPlan`; `PublicationStage` deixa de fazer parte da API de composição.
+- O loader Astro do Egito lê os agregados canônicos/editoriais e `data/trips/egito/publication.yaml`; não lê `trips/egito.md` nem importa parser/staging Markdown.
+- O plano inicial declara as 15 fichas editoriais já conhecidas, todas como `pending`, porque a conciliação integral ainda não foi aprovada. O inventário permanece `incomplete`; não há promoção automática para publicação.
+- O preview técnico pode inspecionar fichas pendentes em uma área identificada como não publicável. A coleção `editorialItems` contém somente unidades `migrated`.
+- O renderer recebe a ordem e os títulos dos grupos editoriais do plano, em vez de reconstruí-los localmente.
+
+**Limite explícito desta fatia:** o Publication Plan v1 governa as famílias editoriais. Rota, cidades-base, calendário, orçamento e mídia continuam compostos a partir dos registros canônicos e das regras de visibilidade existentes. A cobertura desses dados operacionais deve ser incorporada/validada antes do corte público definitivo; portanto, esta PR não declara a arquitetura de publicação completa.
+
+**Pilotos:** o plano do Egito está criado e permanece parcial. O plano de Marrocos, a migração narrativa restante, a paridade integral e a validação de CI continuam pendentes.
