@@ -1,4 +1,5 @@
 ---
+import "./CityEditorial.css";
 interface Props { item: Record<string, any>; compact?: boolean; title: string; titleFor: (key: string) => string; plainLines: (value: unknown) => string[]; detailEntries: (value: Record<string, unknown>, excluded?: string[]) => [string, unknown][]; }
 const { item, compact = false, title, titleFor, plainLines, detailEntries } = Astro.props;
 const citySections = detailEntries(item.sections ?? {}, ["context"]);

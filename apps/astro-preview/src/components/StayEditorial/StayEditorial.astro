@@ -1,4 +1,5 @@
 ---
+import "./StayEditorial.css";
 interface Props { item: Record<string, any>; images: Record<string, any>[]; priority?: Record<string, any>; summary: string; details: [string, unknown][]; titleFor: (key: string) => string; plainLines: (value: unknown) => string[]; classification: (value: unknown) => any; }
 const { item, images, priority, summary, details, titleFor, plainLines, classification } = Astro.props; const sections = item.sections ?? {}; const stayPriority = priority ?? classification("recommended");
 ---
