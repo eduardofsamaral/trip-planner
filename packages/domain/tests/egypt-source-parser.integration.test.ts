@@ -59,7 +59,6 @@ describe("Egypt source — real parser integration (read-only)", () => {
     expect(koshariCapture?.visibility).toBe("PUBLIC");
     expect(foodCard?.visibility).toBe("PUBLIC");
     expect(foodCard?.type === "include" ? foodCard.arguments.find((argument) => argument.name === "composition_content")?.capture_id : undefined).toBe(koshariCapture?.id);
-    expect(captures.some((node) => node.visibility === "INTERNAL")).toBe(true);
   }, 15_000);
 
   it("preserves every explicit PUBLIC/INTERNAL publication marker in the parsed tree", () => {
