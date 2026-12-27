@@ -228,7 +228,7 @@ Regras semânticas:
 6. A contingência não transforma estimativas em cotações nem itens opcionais em custos do cenário-base.
 7. O renderer consome o resumo e os itens por referência; não seleciona IDs fixos nem interpreta conteúdo legado.
 
-A composição de publicação expõe `budgetSummary` e `budgetItems` separadamente. O preview deve mostrar todos os itens referenciados, discriminar incluídos e opcionais, preservar moeda e escopo e sinalizar as categorias pendentes. O chip do orçamento usa o mesmo resumo; enquanto incompleto, apresenta “Não consolidado”, sem copiar um total editorial legado.
+A composição de publicação expõe `budgetSummary`, `includedBudgetItems`, `optionalBudgetItems` e `budgetSubtotals` separados. A composição resolve referências e calcula subtotais por moeda; o preview apenas apresenta os dados compostos, discrimina incluídos/opcionais, preserva moeda e escopo e sinaliza categorias pendentes. O chip do orçamento usa o mesmo resumo; enquanto incompleto, apresenta “Não consolidado”, sem copiar um total editorial legado.
 
 ## 6. Contatos de emergência — `EmergencyContact`
 
