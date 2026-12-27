@@ -37,13 +37,28 @@ describe("Egypt committed canonical artifacts", () => {
     const loaded = loadTripDataset({
       manifestYaml: readFileSync(canonicalPath("manifest.yaml"), "utf8"),
       sharedAggregateYamls: [readFileSync(canonicalPath("shared.yaml"), "utf8")],
-      aggregateYamls: [readFileSync(canonicalPath("trip.yaml"), "utf8")],
+      aggregateYamls: [readFileSync(canonicalPath("trip.yaml"), "utf8"), readFileSync(canonicalPath("domain.yaml"), "utf8")],
     });
     const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
     expect(loaded.dataset?.manifest.trip_id).toBe("egypt-2027");
     expect(loaded.dataset?.records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
     expect(loaded.dataset?.records.filter((record) => record.type === "TransportLeg")).toHaveLength(2);
-    expect(loaded.dataset?.records.filter((record) => record.type === "BudgetItem")).toHaveLength(1);
+    const budgetItems = loaded.dataset?.records.filter((record) => record.type === "BudgetItem") ?? [];
+    expect(budgetItems.filter((record) => record.category === "trip_total")).toHaveLength(1);
+    const publishedBudgetIds = [
+      "egypt-2027:budget:trip-total",
+      "egypt-2027:budget:giza-plateau-admission",
+      "egypt-2027:budget:khufu-pyramid-admission",
+      "egypt-2027:budget:saqqara-combined-admission",
+      "egypt-2027:budget:valley-of-kings-admission",
+    ];
+    expect(budgetItems.filter((record) => publishedBudgetIds.includes(record.id))).toHaveLength(5);
+    expect(budgetItems.filter((record) => publishedBudgetIds.includes(record.id)).map((record) => record.id).sort()).toEqual([...publishedBudgetIds].sort());
+    for (const item of budgetItems.filter((record) => publishedBudgetIds.includes(record.id) && record.category !== "trip_total")) {
+      expect(item.currency).toBe("EGP");
+      expect(item.cost_scope).toBe("per_person");
+      expect(item.evidence_refs).toEqual(expect.arrayContaining([expect.objectContaining({ scope: "trip", type: "Evidence" })]));
+    }
   });
 });
