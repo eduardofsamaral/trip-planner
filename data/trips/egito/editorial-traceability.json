@@ -468,6 +468,179 @@
         "block_composition": "incomplete",
         "eligible": false
       }
+    },
+    {
+      "id": "egypt-2027:editorial:giza-plateau-and-sphinx",
+      "type": "AttractionEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Cairo/Gizé > Atrações e experiências > Gizé e entorno",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 584,
+            "end_line": 587
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 543,
+            "end_line": 545
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.experience[0]": {
+          "source_range": {
+            "start_line": 546,
+            "end_line": 548
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.observation": {
+          "source_range": {
+            "start_line": 549,
+            "end_line": 553
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.experience[1]": {
+          "source_range": {
+            "start_line": 554,
+            "end_line": 558
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.access_and_cost": {
+          "source_range": {
+            "start_line": 559,
+            "end_line": 563
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.precautions": {
+          "source_range": {
+            "start_line": 564,
+            "end_line": 566
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.itinerary_integration": {
+          "source_range": {
+            "start_line": 567,
+            "end_line": 569
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.opening_hours": {
+          "source_range": {
+            "start_line": 570,
+            "end_line": 572
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.estimated_duration": {
+          "source_range": {
+            "start_line": 573,
+            "end_line": 575
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.when_to_visit": {
+          "source_range": {
+            "start_line": 578,
+            "end_line": 579
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.access_and_cost.cost_refs": {
+          "source_range": {
+            "start_line": 580,
+            "end_line": 581
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 540,
+            "end_line": 542
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "priority": {
+          "source_range": {
+            "start_line": 587,
+            "end_line": 587
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:pyramids-giza"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:giza-plateau"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:attraction:great-sphinx"
+        },
+        {
+          "scope": "trip",
+          "type": "Activity",
+          "id": "egypt-2027:activity:day-03"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:giza-plateau-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:giza-plateau-hours"
+        },
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-2027:budget:giza-general-admission"
+        },
+        {
+          "scope": "trip",
+          "type": "BudgetItem",
+          "id": "egypt-2027:budget:great-pyramid-khufu-interior"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:giza-plateau-experience"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "incomplete",
+        "eligible": false
+      }
     }
   ],
   "coverage": {
@@ -482,13 +655,13 @@
       4,
       5
     ],
-    "structured_editorial_record_count": 6,
+    "structured_editorial_record_count": 7,
     "internal_content_included": false,
     "publication_status": "partial",
     "publication_eligible": false
   },
   "limitations": [
-    "Esta entrega amplia parcialmente o PUBLIC-01: três fichas CityEditorial e as fichas de Koshari, Koshary Abou Tarek e Obelisk Nile Hotel estão persistidas. Atrações e demais unidades do bloco continuam sem conversão.",
+    "Esta entrega amplia parcialmente o PUBLIC-01: três fichas CityEditorial, FoodEditorial, RestaurantEditorial, StayEditorial e AttractionEditorial do Planalto de Gizé/Esfinge estão persistidas. Outras unidades do bloco continuam sem conversão.",
     "A recomendação territorial Centro/Corniche permanece distinta da propriedade Obelisk Nile Hotel; a StayEditorial registra a adequação territorial sem promover a propriedade a seleção, disponibilidade ou reserva.",
     "Os registros não possuem visibilidade genérica individual: a elegibilidade continua subordinada à seleção PUBLIC, à composição integral dos blocos e à validação da publicação.",
     "Atributos canônicos de Place e VisitGroup não foram copiados para as fichas editoriais."
