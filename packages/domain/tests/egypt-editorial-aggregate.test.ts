@@ -63,7 +63,7 @@ describe("Egypt typed editorial aggregate", () => {
     expect(stage.selectedBlocks).toHaveLength(5);
     expect(publication.status).toBe("partial");
     expect(publication.coverage.uncomposedEditorialBlocks).toHaveLength(5);
-    expect(publication.coverage.editorialRecordCount).toBe(6);
+    expect(publication.coverage.editorialRecordCount).toBe(7);
   }, 20000);
   it("reports PUBLIC-01 as partially structured, not fully structured", () => {
     const traceability = JSON.parse(read("data/trips/egito/editorial-traceability.json")) as {
@@ -87,12 +87,12 @@ describe("Egypt typed editorial aggregate", () => {
       fully_structured_public_blocks: [],
       partially_structured_public_blocks: [1],
       unstructured_public_blocks: [2, 3, 4, 5],
-      structured_editorial_record_count: 6,
+      structured_editorial_record_count: 7,
       internal_content_included: false,
       publication_status: "partial",
       publication_eligible: false,
     });
-    expect(traceability.records).toHaveLength(6);
+    expect(traceability.records).toHaveLength(7);
     expect(traceability.records.every((record) => record.source_block === 1 && record.publication.eligible === false)).toBe(true);
   });
 
