@@ -2,6 +2,7 @@
 @import "./design-tokens.generated.css";
 @import "./budget.css";
 @import "./preview-components.css";
+@import "./editorial-contracts.css";
 
 :root {
   color-scheme: light;
