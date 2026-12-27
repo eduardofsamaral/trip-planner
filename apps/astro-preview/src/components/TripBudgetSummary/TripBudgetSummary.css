@@ -16,7 +16,7 @@
   gap: var(--ds-semantic-space-md);
   padding: var(--ds-semantic-space-xl);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-xl);
+  border-radius: var(--ds-semantic-radius-lg);
   background: var(--ds-semantic-color-surface-soft);
 }
 
