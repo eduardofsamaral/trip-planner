@@ -585,7 +585,7 @@ A arquitetura distingue tokens primitivos, tokens semânticos, papéis de tema e
 ### 12.2 Regra para valores locais
 
 Não tratar toda declaração literal como violação. Classificar antes de migrar:
-- **Estrutura/geométrica:** grids, breakpoints, proporções e dimensões de mídia, posicionamento, recorte, overflow, largura/altura intrínseca e alinhamentos próprios podem ser específicos do componente, mas devem ser declarados na folha centralizada; em Astro, nunca no próprio arquivo `.astro`.
+- **Estrutura/geométrica:** grids, breakpoints, proporções e dimensões de mídia, posicionamento, recorte, overflow, largura/altura intrínseca e alinhamentos próprios podem ser específicos do componente e devem ser declarados no arquivo `.css` próprio, separado do `.astro`.
 - **Composição contextual:** espaçamentos e dimensões pontuais podem permanecer locais quando definem uma composição única; recorrência com a mesma intenção exige avaliar tokens existentes.
 - **Linguagem visual compartilhada:** cores, papéis tipográficos, raios, bordas, sombras, foco e movimento recorrentes devem consumir tokens semânticos. Novos valores literais exigem justificativa documentada.
 - **Exceção visual localizada:** gradientes, overlays e efeitos específicos podem permanecer locais quando não houver papel semântico adequado, desde que seletor, finalidade, consumidor e motivo sejam registrados.
