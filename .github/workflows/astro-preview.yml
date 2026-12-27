@@ -1,4 +1,4 @@
-name: Astro isolated preview
+name: Astro isolated preview — independent of Jekyll
 
 on:
   pull_request:
@@ -52,22 +52,17 @@ jobs:
         run: npm run check && npm run build
         working-directory: apps/astro-preview
 
-      - name: Prepare public content for the shared Jekyll stylesheet
-        run: python3 scripts/prepare_public_content.py
-
-      - name: Build the existing Jekyll site and its canonical stylesheet
-        uses: actions/jekyll-build-pages@v1
-        with:
-          source: ./
-          destination: ./_site
+      - name: Verify Astro stylesheet is self-contained
+        run: |
+          test -f src/styles/global.css
+          ! grep -R 'main.css' src/layouts src/pages
+        working-directory: apps/astro-preview
 
       - name: Assemble the preview under the real Pages base path
         run: |
           sudo chown -R "$(id -u):$(id -g)" _site
           mkdir -p _site/preview
           cp -R apps/astro-preview/dist/. _site/preview/
-          mkdir -p _site/preview/assets
-          cp _site/assets/main.css _site/preview/assets/main.css
           mkdir -p _site/trip-planner
           ln -sfn ../preview _site/trip-planner/preview
           ln -sfn ../assets _site/trip-planner/assets
