@@ -30,9 +30,6 @@ records:
         id: egypt-2027:budget:philae-admission
       - scope: trip
         type: BudgetItem
-        id: egypt-2027:budget:abu-simbel-admission
-      - scope: trip
-        type: BudgetItem
         id: egypt-2027:budget:karnak-admission
       - scope: trip
         type: BudgetItem
@@ -50,6 +47,9 @@ records:
       - scope: trip
         type: BudgetItem
         id: egypt-2027:budget:khufu-pyramid-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:abu-simbel-admission
     missing_categories:
       - international_airfare
       - domestic_transport
