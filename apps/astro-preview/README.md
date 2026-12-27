@@ -14,7 +14,7 @@ Este app é deliberadamente independente do build e deploy Jekyll/GitHub Pages.
 cd packages/domain
 npm ci
 cd ../../apps/astro-preview
-npm install
+npm ci
 npm run dev
 ```
 
