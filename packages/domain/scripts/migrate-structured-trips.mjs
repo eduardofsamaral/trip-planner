@@ -137,6 +137,17 @@ const outputFiles = [
   "evidence.yaml", "decisions.yaml", "media.yaml",
 ];
 
+const migrationAlreadyComplete = trips.every((trip) =>
+  outputFiles.every((name) => existsSync(join(root, "data/trips", trip.folder, name))) &&
+  !existsSync(join(root, "data/trips", trip.folder, "domain.yaml")) &&
+  !existsSync(join(root, "data/trips", trip.folder, "editorial.yaml")) &&
+  !existsSync(join(root, "data/trips", trip.folder, "shared.yaml"))
+);
+if (migrationAlreadyComplete) {
+  console.log("Egito e Marrocos já estão na estrutura por responsabilidade; nenhuma alteração necessária.");
+  process.exit(0);
+}
+
 const sharedRecords = [];
 for (const trip of trips) {
   const tripDir = join(root, "data/trips", trip.folder);
@@ -229,6 +240,13 @@ for (const trip of trips) {
   }
   console.log(trip.id + ": " + domain.length + " registros de domínio, " + editorial.length +
     " fichas editoriais, " + outputFiles.length + " arquivos YAML.");
+}
+for (const trip of trips) {
+  const tripDir = join(root, "data/trips", trip.folder);
+  for (const legacy of ["domain.yaml", "editorial.yaml", "shared.yaml", "shared-editorial.yaml"]) {
+    const path = join(tripDir, legacy);
+    if (existsSync(path)) rmSync(path);
+  }
 }
 console.log("Catálogos globais: " + countries.length + " países, " + places.length +
   " lugares e " + nonPlaceShared.length + " experiências compartilhadas.");

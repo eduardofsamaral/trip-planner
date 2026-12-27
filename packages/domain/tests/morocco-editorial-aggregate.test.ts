@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { loadTripDataset } from "../src/dataset-loader.js";
@@ -11,14 +11,27 @@ const root = new URL("../../../", import.meta.url);
 const read = (path: string) => readFileSync(fileURLToPath(new URL(path, root)), "utf8");
 
 describe("Morocco structured publication aggregate", () => {
+  function readEditorialTree(directory: string): string[] {
+    const absolute = fileURLToPath(new URL(directory, root));
+    return readdirSync(absolute, { withFileTypes: true }).flatMap((entry) => {
+      const path = absolute + "/" + entry.name;
+      if (entry.isDirectory()) return readEditorialTree(directory + "/" + entry.name);
+      return entry.isFile() && entry.name.endsWith(".md") ? [readFileSync(path, "utf8")] : [];
+    });
+  }
   const load = () => loadTripDataset({
     manifestYaml: read("data/trips/marrocos/manifest.yaml"),
-    sharedAggregateYamls: [read("data/trips/marrocos/shared.yaml")],
-    aggregateYamls: [
-      read("data/trips/marrocos/trip.yaml"),
-      read("data/trips/marrocos/domain.yaml"),
-      read("data/trips/marrocos/editorial.yaml"),
+    sharedAggregateYamls: [
+      read("data/shared/countries.yaml"),
+      read("data/shared/places.yaml"),
+      read("data/shared/experiences.yaml"),
     ],
+    aggregateYamls: [
+      "trip.yaml", "itinerary.yaml", "experiences.yaml", "transport.yaml",
+      "stays-and-food.yaml", "budget.yaml", "preparation.yaml",
+      "evidence.yaml", "decisions.yaml", "media.yaml",
+    ].map((name) => read("data/trips/marrocos/" + name)),
+    editorialMarkdowns: readEditorialTree("editorial/trips/morocco-2027"),
   });
 
   it("loads the canonical route, circuit, bases, day trips and editorial records without blocking issues", () => {

@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { loadTripDataset } from "../src/dataset-loader.js";
@@ -10,17 +10,32 @@ import { parsePublicationPlan } from "../src/publication-plan.js";
 const root = new URL("../../../", import.meta.url);
 const read = (path: string) => readFileSync(fileURLToPath(new URL(path, root)), "utf8");
 
+function readEditorialTree(directory: string): string[] {
+  const absolute = fileURLToPath(new URL(directory, root));
+  return readdirSync(absolute, { withFileTypes: true }).flatMap((entry) => {
+    const path = absolute + "/" + entry.name;
+    if (entry.isDirectory()) return readEditorialTree(directory + "/" + entry.name);
+    return entry.isFile() && entry.name.endsWith(".md") ? [readFileSync(path, "utf8")] : [];
+  });
+}
+const loadEgypt = () => loadTripDataset({
+  manifestYaml: read("data/trips/egito/manifest.yaml"),
+  sharedAggregateYamls: [
+    read("data/shared/countries.yaml"),
+    read("data/shared/places.yaml"),
+    read("data/shared/experiences.yaml"),
+  ],
+  aggregateYamls: [
+    "trip.yaml", "itinerary.yaml", "experiences.yaml", "transport.yaml",
+    "stays-and-food.yaml", "budget.yaml", "preparation.yaml",
+    "evidence.yaml", "decisions.yaml", "media.yaml",
+  ].map((name) => read("data/trips/egito/" + name)),
+  editorialMarkdowns: readEditorialTree("editorial/trips/egypt-2027"),
+});
+
 describe("Egypt typed editorial aggregate", () => {
   it("loads the three city fiches with resolved Place and VisitGroup relations", () => {
-    const loaded = loadTripDataset({
-      manifestYaml: read("data/trips/egito/manifest.yaml"),
-      sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
-      aggregateYamls: [
-        read("data/trips/egito/trip.yaml"),
-        read("data/trips/egito/domain.yaml"),
-        read("data/trips/egito/editorial.yaml"),
-      ],
-    });
+    const loaded = loadEgypt();
     const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
     const attractionPlaces = (loaded.dataset!.sharedRecords ?? []).filter((record) => record.type === "Place" && ["place:attraction:pyramids-giza", "place:attraction:giza-plateau", "place:attraction:great-sphinx"].includes(record.id));
@@ -43,15 +58,7 @@ describe("Egypt typed editorial aggregate", () => {
   });
 
   it("publishes the 21 migrated Egypt fiches while keeping the wider inventory partial", () => {
-    const loaded = loadTripDataset({
-      manifestYaml: read("data/trips/egito/manifest.yaml"),
-      sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
-      aggregateYamls: [
-        read("data/trips/egito/trip.yaml"),
-        read("data/trips/egito/domain.yaml"),
-        read("data/trips/egito/editorial.yaml"),
-      ],
-    });
+    const loaded = loadEgypt();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
     const parsedPlan = parsePublicationPlan(
@@ -131,15 +138,7 @@ describe("Egypt typed editorial aggregate", () => {
 
   
   it("loads the first migrated PUBLIC-01 food, restaurant and stay records with canonical links", () => {
-    const loaded = loadTripDataset({
-      manifestYaml: read("data/trips/egito/manifest.yaml"),
-      sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
-      aggregateYamls: [
-        read("data/trips/egito/trip.yaml"),
-        read("data/trips/egito/domain.yaml"),
-        read("data/trips/egito/editorial.yaml"),
-      ],
-    });
+    const loaded = loadEgypt();
     const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
     const records = loaded.dataset!.records;
@@ -203,15 +202,7 @@ describe("Egypt typed editorial aggregate", () => {
   });
 
   it("loads the Giza and Sphinx attraction as one editorial fiche over distinct Places and the planned Activity", () => {
-    const loaded = loadTripDataset({
-      manifestYaml: read("data/trips/egito/manifest.yaml"),
-      sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
-      aggregateYamls: [
-        read("data/trips/egito/trip.yaml"),
-        read("data/trips/egito/domain.yaml"),
-        read("data/trips/egito/editorial.yaml"),
-      ],
-    });
+    const loaded = loadEgypt();
     const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
     const records = loaded.dataset!.records;
@@ -266,15 +257,7 @@ describe("Egypt typed editorial aggregate", () => {
 
 
   it("loads the Grand Egyptian Museum attraction with its existing Place, planned Activity, evidence and media", () => {
-    const loaded = loadTripDataset({
-      manifestYaml: read("data/trips/egito/manifest.yaml"),
-      sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
-      aggregateYamls: [
-        read("data/trips/egito/trip.yaml"),
-        read("data/trips/egito/domain.yaml"),
-        read("data/trips/egito/editorial.yaml"),
-      ],
-    });
+    const loaded = loadEgypt();
     const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
     const records = loaded.dataset!.records;
@@ -337,15 +320,7 @@ describe("Egypt typed editorial aggregate", () => {
 
 
   it("loads every remaining PUBLIC-01 attraction fiche with distinct canonical Places, existing Activities, evidence, budgets and licensed media", () => {
-    const loaded = loadTripDataset({
-      manifestYaml: read("data/trips/egito/manifest.yaml"),
-      sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
-      aggregateYamls: [
-        read("data/trips/egito/trip.yaml"),
-        read("data/trips/egito/domain.yaml"),
-        read("data/trips/egito/editorial.yaml"),
-      ],
-    });
+    const loaded = loadEgypt();
     const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
     const records = loaded.dataset!.records;

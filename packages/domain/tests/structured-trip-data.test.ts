@@ -1,4 +1,4 @@
-import { readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { loadTripDataset } from "../src/dataset-loader.js";
@@ -44,6 +44,9 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     const sharedRecords = result.dataset?.sharedRecords ?? [];
     expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(21);
     expect(records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
+    expect(records.filter((record) => record.type === "Activity")).toHaveLength(26);
+    expect(records.filter((record) => record.type === "TransportLeg")).toHaveLength(2);
+    expect(records.filter((record) => record.type === "Excursion")).toHaveLength(2);
     expect(records.filter((record) => record.type === "CityEditorial")).toHaveLength(3);
     expect(sharedRecords.filter((record) => record.type === "Place").length).toBeGreaterThan(50);
     const keys = [...sharedRecords, ...records].map((record) => String(record.scope) + ":" + record.type + ":" + record.id);
@@ -58,6 +61,8 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     const sharedRecords = result.dataset?.sharedRecords ?? [];
     expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(23);
     expect(records.filter((record) => record.type === "DayPlan")).toHaveLength(20);
+    expect(records.filter((record) => record.type === "Activity")).toHaveLength(20);
+    expect(records.filter((record) => record.type === "RouteStage")).toHaveLength(6);
     expect(records.filter((record) => record.type === "CityEditorial")).toHaveLength(4);
     expect(sharedRecords.filter((record) => record.type === "Place").length).toBeGreaterThan(50);
     const keys = [...sharedRecords, ...records].map((record) => String(record.scope) + ":" + record.type + ":" + record.id);
@@ -86,6 +91,9 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
   it("keeps ten responsibility files per trip and global catalogs separate", () => {
     for (const folder of ["egito", "marrocos"]) {
       for (const name of files) expect(() => read("data/trips/" + folder + "/" + name)).not.toThrow();
+      for (const legacy of ["domain.yaml", "editorial.yaml", "shared.yaml", "shared-editorial.yaml"]) {
+        expect(existsSync(fileURLToPath(new URL("data/trips/" + folder + "/" + legacy, root)))).toBe(false);
+      }
     }
     for (const name of ["countries.yaml", "places.yaml", "experiences.yaml"]) {
       expect(() => read("data/shared/" + name)).not.toThrow();

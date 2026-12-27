@@ -1,16 +1,25 @@
 import { spawnSync } from "node:child_process";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
 import { loadTripDataset } from "../src/dataset-loader.js";
 
 const root = new URL("../../../", import.meta.url);
 const canonicalPath = (name: string) =>
-  fileURLToPath(new URL(`data/trips/egito/${name}`, root));
+  fileURLToPath(new URL("data/trips/egito/" + name, root));
+const repositoryPath = (name: string) => fileURLToPath(new URL(name, root));
+function readEditorialTree(directory: string): string[] {
+  const absolute = repositoryPath(directory);
+  return readdirSync(absolute, { withFileTypes: true }).flatMap((entry) => {
+    const path = absolute + "/" + entry.name;
+    if (entry.isDirectory()) return readEditorialTree(directory + "/" + entry.name);
+    return entry.isFile() && entry.name.endsWith(".md") ? [readFileSync(path, "utf8")] : [];
+  });
+}
 const converterPath = fileURLToPath(new URL("../scripts/migrate-egypt.mjs", import.meta.url));
 
 describe("Egypt committed canonical artifacts", () => {
-  it("keeps all persisted artifacts byte-identical to the deterministic converter output", () => {
+  it("preserves deterministic source provenance and validates the responsibility-split artifacts", () => {
     const converted = spawnSync(process.execPath, [converterPath, "--check"], {
       cwd: fileURLToPath(new URL("..", import.meta.url)),
       encoding: "utf8",
@@ -29,18 +38,22 @@ describe("Egypt committed canonical artifacts", () => {
 
     expect(generated.sourceSha).toBe("be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750");
     expect(readFileSync(canonicalPath("manifest.yaml"), "utf8")).toBe(generated.manifestYaml);
-    expect(readFileSync(canonicalPath("shared.yaml"), "utf8")).toBe(generated.sharedYaml);
-    expect(readFileSync(canonicalPath("trip.yaml"), "utf8")).toBe(generated.tripYaml);
     expect(readFileSync(canonicalPath("editorial-source.md"), "utf8")).toBe(generated.editorialMarkdown);
     expect(readFileSync(canonicalPath("traceability.json"), "utf8")).toBe(generated.traceabilityJson);
 
     const loaded = loadTripDataset({
       manifestYaml: readFileSync(canonicalPath("manifest.yaml"), "utf8"),
       sharedAggregateYamls: [
-        readFileSync(canonicalPath("shared.yaml"), "utf8"),
-        readFileSync(canonicalPath("shared-editorial.yaml"), "utf8"),
+        readFileSync(repositoryPath("data/shared/countries.yaml"), "utf8"),
+        readFileSync(repositoryPath("data/shared/places.yaml"), "utf8"),
+        readFileSync(repositoryPath("data/shared/experiences.yaml"), "utf8"),
       ],
-      aggregateYamls: [readFileSync(canonicalPath("trip.yaml"), "utf8"), readFileSync(canonicalPath("domain.yaml"), "utf8")],
+      aggregateYamls: [
+        "trip.yaml", "itinerary.yaml", "experiences.yaml", "transport.yaml",
+        "stays-and-food.yaml", "budget.yaml", "preparation.yaml",
+        "evidence.yaml", "decisions.yaml", "media.yaml",
+      ].map((name) => readFileSync(canonicalPath(name), "utf8")),
+      editorialMarkdowns: readEditorialTree("editorial/trips/egypt-2027"),
     });
     const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
