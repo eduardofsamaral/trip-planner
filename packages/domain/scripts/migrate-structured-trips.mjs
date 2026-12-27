@@ -138,7 +138,10 @@ const outputFiles = [
 ];
 
 const migrationAlreadyComplete = trips.every((trip) =>
-  outputFiles.every((name) => existsSync(join(root, "data/trips", trip.folder, name)))
+  outputFiles.every((name) => existsSync(join(root, "data/trips", trip.folder, name))) &&
+  !["domain.yaml", "editorial.yaml", "shared.yaml", "shared-editorial.yaml"].some((name) =>
+    existsSync(join(root, "data/trips", trip.folder, name))
+  )
 );
 if (migrationAlreadyComplete) {
   for (const trip of trips) {
