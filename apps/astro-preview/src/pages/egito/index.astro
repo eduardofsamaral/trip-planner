@@ -31,6 +31,14 @@ const certaintyLabel = (value?: string) => ({
   suggestion: "Sugestão",
   planned: "Planejada",
   confirmed: "Confirmada",
+  estimate: "Estimativa",
+}[value ?? ""] ?? value ?? "");
+const transportModeLabel = (value?: string) => ({
+  flight: "Aéreo",
+  bus: "Ônibus",
+  train: "Trem",
+  car: "Carro",
+  ferry: "Barco",
 }[value ?? ""] ?? value ?? "");
 const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
   index: block.index,
@@ -169,9 +177,14 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
                     <div class="activity-detail">
                       {entry.title !== day.title && <strong>{entry.title}</strong>}
                       <div class="activity-tags">
-                        {entry.activityType && <span>{activityTypeLabel(entry.activityType)}</span>}
+                        {entry.kind === "activity" && entry.activityType && <span>{activityTypeLabel(entry.activityType)}</span>}
+                        {entry.kind === "transport" && <span>Transporte · {transportModeLabel(entry.mode)}</span>}
+                        {entry.kind === "excursion" && <span>Excursão · {transportModeLabel(entry.transportMode)}</span>}
                         {entry.certainty && <span>{certaintyLabel(entry.certainty)}</span>}
                       </div>
+                      {entry.kind === "transport" && <p>{entry.from.name} → {entry.to.name}</p>}
+                      {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " pernoites" : ""}</p>}
+                      {entry.kind === "excursion" && entry.exceptionCode && <p>{entry.exceptionCode}: {entry.exceptionJustification}</p>}
                       {entry.notes && entry.notes !== day.summary && <p>{entry.notes}</p>}
                     </div>
                   ))}
