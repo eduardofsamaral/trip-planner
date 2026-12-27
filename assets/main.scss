@@ -792,6 +792,16 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .trip-gallery__item figcaption strong { font-family: var(--ds-semantic-font-family-display); font-size: 1.02rem; }
 .trip-gallery__item figcaption small { font-size: var(--ds-semantic-font-size-xs); opacity: .95; line-height: 1.35; }
 .trip-gallery__item figcaption a { color: white; text-decoration: underline; }
+.trip-summary-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ds-semantic-space-sm);
+  margin-top: var(--ds-semantic-space-lg);
+}
+.trip-summary-chips .atlas-chip {
+  flex: 0 1 auto;
+}
 .trip-facts {
   margin-block: var(--ds-semantic-space-xl);
   padding: var(--ds-semantic-space-lg);

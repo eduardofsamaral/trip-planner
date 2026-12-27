@@ -38,6 +38,16 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("[data-tab-panel]")).toHaveCount(3);
   await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
   await expect(page.locator(".trip-gallery__item")).toHaveCount(5);
+  const summaryChips = page.locator(".trip-summary-chips [data-summary-chip]");
+  await expect(summaryChips).toHaveCount(4);
+  await expect(summaryChips.nth(0)).toContainText("Período");
+  await expect(summaryChips.nth(0)).toContainText("23 fev. – 10 mar. 2027");
+  await expect(summaryChips.nth(1)).toHaveText("13 noites");
+  await expect(summaryChips.nth(2)).toHaveText("4 hospedagens");
+  await expect(summaryChips.nth(3)).toContainText("Orçamento");
+  await expect(summaryChips.nth(3)).toContainText("R$ 37.200–54.000 · casal");
+  await expect(page.locator(".trip-hero .trip-fact, .trip-hero .financial-indicator, .trip-hero .trip-facts")).toHaveCount(0);
+  await expect(page.locator(".trip-summary-chips").locator("xpath=..")).not.toHaveClass(/trip-facts/);
   await expect(page.locator("[data-tab-trigger]")).toHaveCount(3);
   await page.getByRole("tab", { name: "Aswan" }).click();
   await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
@@ -85,7 +95,7 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
 
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page.getByTestId("day-card")).toHaveCount(16);
-  await expect(page.locator(".trip-facts--chips .atlas-chip")).toHaveCount(4);
+  await expect(page.locator(".trip-summary-chips .atlas-chip")).toHaveCount(4);
   const dimensions = await page.evaluate(() => ({
     viewport: document.documentElement.clientWidth,
     content: document.documentElement.scrollWidth,
