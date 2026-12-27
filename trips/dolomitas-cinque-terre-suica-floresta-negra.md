@@ -529,7 +529,7 @@ Distribuição de referência compatível com as 18 noites-base atuais. É um es
 | Deslocamento + dias locais | Zurique — 3 noites | La Spezia → Zurique pelo EuroCity direto previsto no horário 2027; passeios urbanos e Vaduz apenas se confirmado como bate-volta dentro do limite. |
 | Deslocamento + dias locais | Lucerna — 2 noites | Zurique → Lucerna de trem; cidade e entorno lacustre/montanhoso, conforme operação e clima. |
 | Deslocamento + dias locais | Freiburg — 3 noites | Lucerna → Freiburg por trem com conexão; Freiburg e pontos escolhidos da Floresta Negra. |
-| Retorno internacional | Em trânsito | Freiburg → BSL, FRA ou ZRH; voo para Recife. Considerar pernoite técnica próxima ao aeroporto se o horário exigir. |
+| Retorno internacional | Em trânsito | Freiburg → BSL, FRA ou ZRH; voo para Recife. Considerar noite técnica próxima ao aeroporto se o horário exigir. |
 
 **Contagem:** as seis bases somam 18 noites. A estimativa é de 22–26 dias porta a porta sem noites técnicas e 24–28 dias com até duas noites técnicas, sujeita à simulação real. O calendário definitivo deverá indicar manhã/tarde/noite, deslocamentos, base e atrações com horário marcado.
 
@@ -606,13 +606,13 @@ A sequência continua **logisticamente coerente e geograficamente contínua**. A
 - **Ortisei → La Spezia → Zurique:** mantém a rota contínua e aproveita o EuroCity direto na segunda etapa, ao custo de dois dias longos de trem em etapas diferentes.
 - **Começar por La Spezia → Suíça → Alemanha → Dolomitas:** não recomendado como sequência-base, pois desloca Ortisei para depois de Freiburg e cria uma etapa Freiburg–Ortisei estimada em cerca de 10h de trem, seguida de outro deslocamento para sair da Itália. Isso é menos eficiente do que manter as Dolomitas antes de Cinque Terre.
 
-**Conclusão logística provisória:** manter Ortisei → Florença → La Spezia → Zurique → Lucerna → Freiburg como sequência interna preferencial. A ordem aproveita La Spezia–Zurique e insere Florença no corredor entre as Dolomitas e a Ligúria. Ainda falta comparar, em datas reais, REC–VCE/MXP/FLR e a saída por BSL/FRA/ZRH antes de fixar o primeiro e o último pernoite.
+**Conclusão logística provisória:** manter Ortisei → Florença → La Spezia → Zurique → Lucerna → Freiburg como sequência interna preferencial. A ordem aproveita La Spezia–Zurique e insere Florença no corredor entre as Dolomitas e a Ligúria. Ainda falta comparar, em datas reais, REC–VCE/MXP/FLR e a saída por BSL/FRA/ZRH antes de fixar o primeiro e o último noite.
 
 ### Retorno internacional — Freiburg e aeroportos BSL × FRA × ZRH
 
 - **Origem e retorno:** Recife (REC).
 - **Entrada em estudo:** comparar REC–Veneza (VCE) com uma escala versus REC–Milão (MXP). VCE tem transferência pública estimada em 5h21 até Ortisei; MXP, aproximadamente 6h36 ou mais. Florença (FLR) fica como alternativa secundária, pois se encaixa melhor entre Ortisei e La Spezia.
-- **Saída em estudo:** Freiburg não tem aeroporto comercial internacional de grande porte. FRA é a primeira opção de pesquisa, com trem direto em cerca de 2h11–2h13; ZRH é alternativa com ligação ferroviária em torno de 2h; BSL é o mais próximo, com ônibus direto de cerca de 60 min, mas menor oferta intercontinental. Comparar FRA/ZRH/BSL–REC porta a porta. Se o voo for cedo, considerar pernoite perto do aeroporto de saída.
+- **Saída em estudo:** Freiburg não tem aeroporto comercial internacional de grande porte. FRA é a primeira opção de pesquisa, com trem direto em cerca de 2h11–2h13; ZRH é alternativa com ligação ferroviária em torno de 2h; BSL é o mais próximo, com ônibus direto de cerca de 60 min, mas menor oferta intercontinental. Comparar FRA/ZRH/BSL–REC porta a porta. Se o voo for cedo, considerar noite perto do aeroporto de saída.
 - **Vistos e trânsito:** verificar requisitos de entrada e de todas as conexões aéreas para passaporte brasileiro comum antes de selecionar tarifas.
 - **Status:** nenhuma passagem, hospedagem ou excursão reservada.
 
@@ -621,7 +621,7 @@ A sequência continua **logisticamente coerente e geograficamente contínua**. A
 | Aeroporto | Acesso desde Freiburg | Conectividade Recife (REC) observada em dezembro/2026 | Leitura preliminar |
 |---|---|---|---|
 | **EuroAirport Basel (BSL/MLH)** | Aproximadamente 1h de ônibus direto em condições usuais; confirmar serviço, terminal e horários | REC–BSL aparece com alternativas de uma escala via Lisboa, Madri ou Porto | Mais próximo e potencialmente mais cômodo no dia de saída, mas com malha intercontinental menor; verificar se o bilhete completo é protegido e se há conexão adequada para REC. |
-| **Frankfurt (FRA)** | Trem Freiburg–Frankfurt Airport em cerca de 2h11–2h13 nas referências DB consultadas; há também serviços diretos em parte dos horários | REC–FRA aparece com várias opções de uma escala, como Lisboa, Porto, Madri ou Ilha do Sal | Melhor candidato inicial para comparar conectividade e robustez de malha; exige deslocamento ferroviário no dia do voo ou pernoite de segurança conforme horário. |
+| **Frankfurt (FRA)** | Trem Freiburg–Frankfurt Airport em cerca de 2h11–2h13 nas referências DB consultadas; há também serviços diretos em parte dos horários | REC–FRA aparece com várias opções de uma escala, como Lisboa, Porto, Madri ou Ilha do Sal | Melhor candidato inicial para comparar conectividade e robustez de malha; exige deslocamento ferroviário no dia do voo ou noite de segurança conforme horário. |
 | **Zurique (ZRH)** | Cerca de 2h–2h30 de trem, conforme conexão | REC–ZRH aparece com opções de uma escala via Lisboa, Madri, Porto ou Ilha do Sal | Boa alternativa, especialmente se a tarifa e a conexão forem melhores; não é automaticamente mais simples que FRA. |
 
 **Recomendação de trabalho:** manter Freiburg como última cidade de visita, mas não presumir que o retorno será por Frankfurt. Comparar BSL, FRA e ZRH em bilhetes REC–aeroporto, duração porta a porta, preço total com bagagem, horário do voo, número e proteção das conexões, e custo de chegar ao aeroporto. Se a saída for cedo, considerar uma noite final próxima ao aeroporto escolhido; se for BSL, testar o ônibus direto; se for FRA, avaliar trem no mesmo dia apenas com margem confortável. Não comprar bilhetes ferroviários não reembolsáveis antes de confirmar o voo.
@@ -654,7 +654,7 @@ As rotas publicadas por FlightConnections são um retrato de dezembro de 2026, e
 
 **Controle de duração:** com duas noites em Florença, o roteiro passa a 18 noites-base e estimativa porta a porta de 22–26 dias. Uma noite técnica acrescentaria aproximadamente um dia; duas noites técnicas, mais dois. O cenário com duas noites técnicas ficaria em cerca de **24–28 dias**, ainda dentro do limite de 30 dias, mas com margem reduzida para atrasos, alterações de voo ou deslocamentos adicionais. O cálculo definitivo será refeito com datas e voos concretos, contando todos os dias desde a saída de REC até o retorno a REC.
 
-**Recomendação provisória:** manter Freiburg como última base; usar FRA como primeira opção de pesquisa, BSL como alternativa de conveniência terrestre e ZRH como terceira comparação. Não adicionar pernoite técnica ao roteiro-base antes de conhecer os horários dos voos.
+**Recomendação provisória:** manter Freiburg como última base; usar FRA como primeira opção de pesquisa, BSL como alternativa de conveniência terrestre e ZRH como terceira comparação. Não adicionar noite técnica ao roteiro-base antes de conhecer os horários dos voos.
 
 ### 15. Orçamento detalhado e premissas
 
@@ -741,7 +741,7 @@ As páginas das companhias consultadas exibem tarifas de ida e volta para itiner
 - **Passaporte:** verificar validade exigida para cada país e para eventuais conexões antes da compra; prazo mínimo e páginas disponíveis a confirmar em fonte oficial.
 - **Espaço Schengen:** Itália, Suíça e Alemanha integram o espaço Schengen. Confirmar, em fonte oficial, as regras de entrada aplicáveis a brasileiros para turismo, duração permitida, contagem de permanência, passaporte, seguro e eventuais autorizações eletrônicas que estejam vigentes na data da viagem.
 - **ETIAS/EES:** verificar situação de implantação, data de início e aplicabilidade ao passaporte brasileiro antes da viagem. Não assumir que sistemas anunciados já estarão operacionais ou que regras futuras permanecerão inalteradas.
-- **Trânsito aéreo:** verificar requisitos de trânsito de todos os países de conexão, inclusive se houver troca de aeroporto, bilhetes separados, pernoite, retirada/re-despacho de bagagem ou passagem pelo controle migratório. Priorizar bilhete único/conexão protegida e evitar conexão que exija visto não disponível.
+- **Trânsito aéreo:** verificar requisitos de trânsito de todos os países de conexão, inclusive se houver troca de aeroporto, bilhetes separados, noite, retirada/re-despacho de bagagem ou passagem pelo controle migratório. Priorizar bilhete único/conexão protegida e evitar conexão que exija visto não disponível.
 - **Suíça:** confirmar regras de entrada e permanência, embora participe do espaço Schengen; verificar também exigências específicas de fronteira e alfândega.
 - **Seguro viagem:** confirmar cobertura exigida para entrada Schengen e comparar cobertura médica, acidentes em trilhas, evacuação/traslado, bagagem, cancelamento e assistência 24h.
 - **Documentos de apoio:** manter passagens de ida/volta, comprovantes de hospedagem, meios financeiros, seguro e roteiro acessíveis em formato digital e offline, conforme exigências vigentes.
@@ -866,7 +866,7 @@ Consulta realizada em **11/12/2026**. Os tempos abaixo são referências de plan
 5. Confirmar a sequência Lucerna–Freiburg e a margem de chegada ao aeroporto internacional.
 6. Definir vilas/trilhas de Cinque Terre e verificar restrições, passe e tempos de deslocamento.
 7. Selecionar pontos da Floresta Negra e confirmar se cabem em bate-voltas de até três horas por sentido.
-8. Validar Vaduz como bate-volta porta a porta; se exceder três horas por sentido, retirar da classificação de bate-volta e avaliar se merece pernoite ou exclusão.
+8. Validar Vaduz como bate-volta porta a porta; se exceder três horas por sentido, retirar da classificação de bate-volta e avaliar se merece noite ou exclusão.
 9. Pesquisar hospedagens compatíveis com privacidade, localização prática, conforto e segurança; atualizar orçamento se necessário.
 10. Atualizar preços de teleféricos, passes, trens, barcos, atrações, seguro e câmbio para datas representativas de cada janela sazonal.
 11. Confirmar regras Schengen, ETIAS/EES, trânsito aéreo e contatos consulares/emergência em fontes oficiais.
