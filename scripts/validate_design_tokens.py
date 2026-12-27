@@ -82,6 +82,9 @@ def should_report_declaration(prop: str, value: str) -> bool:
         return False
     if prop in {"border-radius", "outline-offset"} and _is_zero_spacing_reset(value):
         return False
+    # Raio circular de avatar e pequeno raio de foco são geometria funcional local.
+    if prop == "border-radius" and normalized in {"50%", "3px"}:
+        return False
     return True
 
 

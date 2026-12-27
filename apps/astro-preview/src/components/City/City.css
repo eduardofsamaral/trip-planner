@@ -37,21 +37,21 @@
   color: var(--ds-semantic-color-text-on-circuit);
 }
 .trip-city-chapter--circuit .trip-city-chapter__nights {
-  border-color: rgba(251,249,255,.55);
-  background: rgba(251,249,255,.08);
+  border-color: var(--ds-semantic-color-border-accent-overlay);
+  background: var(--ds-semantic-color-surface-accent-overlay-subtle);
 }
 .trip-city-chapter--circuit .trip-city-chapter__arrival {
-  border-color: rgba(251,249,255,.35);
-  background: rgba(251,249,255,.10);
+  border-color: var(--ds-semantic-color-border-accent-overlay-subtle);
+  background: var(--ds-semantic-color-surface-accent-overlay);
 }
 .trip-city-chapter--circuit .trip-city-chapter__route-chip {
   display: inline-flex;
   width: fit-content;
   max-width: 100%;
   margin-top: var(--ds-semantic-space-md);
-  border-color: rgba(251,249,255,.35);
+  border-color: var(--ds-semantic-color-border-accent-overlay-subtle);
   color: var(--ds-semantic-color-text-on-circuit);
-  background: rgba(251,249,255,.10);
+  background: var(--ds-semantic-color-surface-accent-overlay);
 }
 .trip-city-chapter--circuit .trip-city-chapter__route-chip .atlas-chip__value {
   color: inherit;

@@ -106,7 +106,7 @@
   list-style: none;
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-bold);
-  line-height: 1.4;
+  line-height: var(--ds-semantic-line-height-compact);
 }
 
 .food-card--dish .food-card__more summary::-webkit-details-marker { display: none; }

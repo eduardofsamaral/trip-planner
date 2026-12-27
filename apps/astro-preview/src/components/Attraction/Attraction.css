@@ -52,7 +52,7 @@
   margin: 0;
   overflow: hidden;
   border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: 12px;
+  border-radius: var(--ds-semantic-radius-md);
   background: var(--ds-semantic-color-surface-card);
 }
 
@@ -68,7 +68,7 @@
   max-height: none;
   object-fit: cover;
   border-radius: inherit;
-  transition: transform .25s ease;
+  transition: transform var(--ds-semantic-motion-fast) ease;
 }
 
 .experience-card__gallery a:hover img { transform: scale(1.025); }
@@ -82,8 +82,8 @@
 .experience-card__gallery figcaption {
   padding: .55rem .7rem .65rem;
   color: var(--ds-semantic-color-text-secondary);
-  font-size: .73rem;
-  line-height: 1.4;
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-compact);
 }
 
 .experience-card__gallery figcaption a { display: inline; color: inherit; text-decoration: underline; }
@@ -203,9 +203,9 @@
   gap: .8rem;
   padding: .9rem 0 .15rem;
   color: var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent));
-  font-size: .88rem;
-  font-weight: 750;
-  line-height: 1.4;
+  font-size: var(--ds-semantic-font-size-md);
+  font-weight: var(--ds-semantic-font-weight-bold);
+  line-height: var(--ds-semantic-line-height-compact);
   cursor: pointer;
   list-style: none;
 }
@@ -216,7 +216,7 @@
   content: "+";
   flex: 0 0 auto;
   color: var(--ds-semantic-color-text-secondary);
-  font-size: 1.25rem;
+  font-size: var(--ds-semantic-font-size-heading-subsection);
   font-weight: var(--ds-semantic-font-weight-medium);
   transition: transform .18s ease;
 }
@@ -227,7 +227,7 @@
 
 .experience-card__disclosure-summary:focus-visible {
   outline: 2px solid var(--ds-semantic-color-accent);
-  outline-offset: 4px;
+  outline-offset: var(--ds-semantic-focus-offset);
   border-radius: 3px;
 }
 
