@@ -99,6 +99,10 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Aracan Eatabe Luxor Hotel" })).toContainText("forte adequação territorial");
   await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(9);
   await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(1);
+  const foodImageAttribution = page.getByTestId("editorial-card-FoodEditorial").getByTestId("food-image-attribution");
+  await expect(foodImageAttribution).toContainText("Basma");
+  await expect(foodImageAttribution).toContainText("CC BY-SA 4.0");
+  await expect(foodImageAttribution.getByRole("link", { name: "Fonte e licença" })).toHaveAttribute("href", /commons\.wikimedia\.org\/wiki\/File:/);
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
   await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(7);
   await expect(page.getByTestId("day-trip-card")).toHaveCount(3);

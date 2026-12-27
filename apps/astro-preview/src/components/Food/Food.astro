@@ -22,6 +22,15 @@ const {
 } = Astro.props;
 
 const sections = item.sections ?? {};
+const image = images[0];
+const imageCredit = [image?.credit, image?.license]
+  .filter((value, index, values) =>
+    typeof value === "string" &&
+    value.trim() &&
+    values.indexOf(value) === index &&
+    !(index === 1 && typeof values[0] === "string" && values[0].includes(value)),
+  )
+  .join(" · ");
 ---
 
 <article
@@ -52,10 +61,23 @@ const sections = item.sections ?? {};
       )
     }
     {
-      (images[0]?.caption || images[0]?.credit) && (
-        <figcaption>
-          {images[0].caption}
-          {images[0].credit ? ` · ${images[0].credit}` : ""}
+      (image?.caption || imageCredit) && (
+        <figcaption data-testid="food-image-attribution">
+          {image.caption}
+          {imageCredit && (
+            <>
+              {image.caption ? " · " : ""}
+              {imageCredit}
+            </>
+          )}
+          {image.source_uri && (
+            <>
+              {" · "}
+              <a href={image.source_uri} target="_blank" rel="noreferrer">
+                Fonte e licença
+              </a>
+            </>
+          )}
         </figcaption>
       )
     }
