@@ -586,14 +586,6 @@
           },
           "method": "include-argument",
           "review_state": "mapped"
-        },
-        "activity": {
-          "source_range": {
-            "start_line": 604,
-            "end_line": 604
-          },
-          "method": "existing-domain-reference",
-          "review_state": "mapped"
         }
       },
       "relations": [
