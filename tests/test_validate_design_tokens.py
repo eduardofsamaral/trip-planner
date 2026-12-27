@@ -4,7 +4,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts.validate_design_tokens import (
-    Finding, TOKEN_RE, VISUAL_PROPERTIES, scan_inline_styles, scan_stylesheet,
+    Finding, TOKEN_RE, VISUAL_PROPERTIES, scan_astro_local_styles, scan_inline_styles, scan_stylesheet,
 )
 
 
@@ -115,6 +115,35 @@ class DesignTokenEnforcementTests(unittest.TestCase):
             ("color", "#222"),
             ("padding", "1rem"),
         ])
+
+
+    def test_astro_style_blocks_and_inline_style_attributes_are_rejected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            page = root / "apps" / "astro-preview" / "src" / "components"
+            page.mkdir(parents=True)
+            (page / "Fixture.astro").write_text(
+                '<div style="color: red"></div>\\n<style is:global> .x { color: red; } </style>',
+                encoding="utf-8",
+            )
+            with patch("scripts.validate_design_tokens.ROOT", root):
+                findings = scan_astro_local_styles()
+        self.assertEqual(
+            [finding.property for finding in findings],
+            ["astro-style-block", "astro-inline-style"],
+        )
+
+    def test_astro_component_without_local_styles_is_accepted(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            page = root / "apps" / "astro-preview" / "src" / "components"
+            page.mkdir(parents=True)
+            (page / "Fixture.astro").write_text(
+                '<section class="trip-route"><slot /></section>',
+                encoding="utf-8",
+            )
+            with patch("scripts.validate_design_tokens.ROOT", root):
+                self.assertEqual(scan_astro_local_styles(), [])
 
     def test_geometry_properties_are_not_misclassified_as_visual_tokens(self):
         self.assertNotIn("width", VISUAL_PROPERTIES)
