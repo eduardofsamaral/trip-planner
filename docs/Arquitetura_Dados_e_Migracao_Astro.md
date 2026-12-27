@@ -121,6 +121,8 @@ Não fixar caminhos como `_data/trips/` ou `src/content/` antes dessa avaliaçã
 
 **Estado atualizado:** os contratos de domínio e as primeiras famílias editoriais já estão implementados na PoC. O foco remanescente desta fase é fechar o Publication Plan estruturado e retirar a dependência de staging Markdown do caminho Astro. Não reiniciar o inventário global já realizado.
 
+**Implementação em andamento na PR #434:** schema `PublicationPlan`, parser/validador semântico, composição `DomainDataset + PublicationPlan`, plano editorial inicial do Egito e loader Astro sem dependência de Markdown. A versão v1 cobre as unidades editoriais; rota, calendário, orçamento e mídia ainda são compostos dos registros canônicos e precisam entrar na validação completa antes do corte público. O plano do Egito declara 15 fichas conhecidas como pendentes e inventário incompleto; não representa paridade.
+
 - [ ] Aprovar o Contrato Universal de Dados e seu dicionário de dados.
 - [ ] Definir IDs, relações, tipos, unidades, vocabulários e estados de evidência.
 - [ ] Definir a separação entre dados canônicos, narrativa Markdown e metadados editoriais.
