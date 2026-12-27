@@ -81,7 +81,7 @@ A pesquisa inicial passa a considerar três funções distintas: (1) porta de en
 | **Frankfurt (FRA)** | Sim, durante todo o ano | Icelandair: cerca de 14 voos/semana | Hub de grande conectividade; comparar duração total e proteção da conexão desde Recife. |
 | **Paris (CDG)** | Sim, durante todo o ano | Icelandair: cerca de 21 voos/semana | Frequência elevada para KEF e boa alternativa de entrada/saída. |
 | **Londres (LHR)** | Sim, durante todo o ano | Icelandair: cerca de 14 voos/semana | Muitas opções, mas verificar aeroporto, imigração/trânsito no Reino Unido e se a conexão exige mudança de terminal ou aeroporto. |
-| **Lisboa (LIS)** | Sim, durante todo o ano | Icelandair: cerca de 2 voos/semana | Vantagem de voo direto desde Recife, mas frequência limitada para KEF; pode impor espera longa ou pernoite. |
+| **Lisboa (LIS)** | Sim, durante todo o ano | Icelandair: cerca de 2 voos/semana | Vantagem de voo direto desde Recife, mas frequência limitada para KEF; pode impor espera longa ou noite. |
 | **Madri (MAD)** | Sim, em parte do calendário | Icelandair: cerca de 3 voos/semana, sazonal em 2027 | Voo direto desde Recife, mas a rota KEF–MAD publicada para 2027 não cobre todo o inverno; não tratar como solução garantida para janeiro/fevereiro. |
 
 As frequências acima são referências do calendário publicado pela Icelandair para 2026/27, não promessa de operação em 2027/28. A lista do aeroporto KEF também mostra destinos servidos por outras companhias; frequências, dias da semana e sazonalidade variam. Reconfirmar quando as datas da viagem estiverem definidas.
@@ -126,7 +126,7 @@ A alternativa de inverter Islândia e Lapônia permanece apenas como contingênc
 
 | Etapa | Base / deslocamento | Papel no roteiro | Avaliação logística |
 |---|---|---|---|
-| 1 | **Oslo** | Entrada europeia, adaptação ao fuso e visita urbana curta | REC–OSL exige conexão. OSL–TOS tem vários voos diretos por dia, com cerca de 1h50–2h. Considerar 1–2 noites em Oslo, ou apenas pernoite técnico se os voos favorecerem. |
+| 1 | **Oslo** | Entrada europeia, adaptação ao fuso e visita urbana curta | REC–OSL exige conexão. OSL–TOS tem vários voos diretos por dia, com cerca de 1h50–2h. Considerar 1–2 noites em Oslo, ou apenas noite técnico se os voos favorecerem. |
 | 2 | **Tromsø** | Base norueguesa para aurora e experiências árticas | Reservar cerca de 4 noites como hipótese inicial. Não há trem para Tromsø; chegada/saída principal por avião. |
 | 3 | **Reykjavík (Islândia)** | Segunda grande região de aurora e paisagens | A Icelandair publicou TOS–KEF direto 2 vezes por semana no calendário 2026/27, sazonal de 23/10/2026 a 05/04/2027. A rota é o principal facilitador da sequência, mas as datas precisam coincidir com os dias de operação. Estudar 4–5 noites, inicialmente com Reykjavík como base logística e excursões flexíveis; avaliar uma segunda base somente se o tempo total permitir. |
 | 4 | **Helsinki (conexão)** | Entrada/saída da Lapônia após a Islândia | KEF–HEL tem voo direto publicado durante todo o ano (9 frequências semanais na programação 2026/27). Não precisa virar uma estadia longa nesta passagem; evitar conexão apertada se os bilhetes forem separados. |
@@ -151,7 +151,7 @@ A alternativa de inverter Islândia e Lapônia permanece apenas como contingênc
 | Helsinki | 1–2 |
 | **Total no destino** | **14–18** |
 
-O total acima é uma primeira estrutura de ritmo, não orçamento nem calendário confirmado. Com os voos desde/para Recife, conexões e eventuais pernoites técnicos, testar cenário de aproximadamente 18–23 dias porta a porta. Manter margem para atrasos e mau tempo e nunca ultrapassar 30 dias corridos.
+O total acima é uma primeira estrutura de ritmo, não orçamento nem calendário confirmado. Com os voos desde/para Recife, conexões e eventuais noites técnicos, testar cenário de aproximadamente 18–23 dias porta a porta. Manter margem para atrasos e mau tempo e nunca ultrapassar 30 dias corridos.
 
 
 
@@ -168,7 +168,7 @@ O total acima é uma primeira estrutura de ritmo, não orçamento nem calendári
 | **Korouoma (cachoeiras congeladas)** | Excursões guiadas de aproximadamente 6–7h, incluindo deslocamento, caminhada e pausa. Não há ônibus público direto até os acessos principais. | Bate-volta organizado | **Prioridade alta para paisagem natural**, desde que condições da trilha e esforço físico sejam adequados. |
 | **Luosto e mina de ametista Lampivaara** | Ônibus Rovaniemi–Luosto/Pyhä disponível na temporada; a visita à mina exige transporte especial de neve e horário marcado. | Bate-volta possível, dia cheio | **Boa opção**, mas sincronizar ônibus regional e horário da mina; não improvisar no mesmo dia. |
 | **Kemi e quebra-gelo** | Excursão de dia inteiro, normalmente 10–11h com traslados; alternativa por trem exige compatibilizar horários e transfer até o porto. | Bate-volta longo | **Opcional**, apenas se a experiência do quebra-gelo for prioridade. |
-| **Levi** | Aproximadamente 170 km por estrada; ônibus disponíveis, mas o deslocamento consome boa parte do dia no inverno. | Não recomendado como bate-volta | Se Levi for importante, considerar pernoite; não encaixar como passeio de rotina. |
+| **Levi** | Aproximadamente 170 km por estrada; ônibus disponíveis, mas o deslocamento consome boa parte do dia no inverno. | Não recomendado como bate-volta | Se Levi for importante, considerar noite; não encaixar como passeio de rotina. |
 | **Inari e Museu Siida** | Aproximadamente 340 km; ônibus pode levar cerca de 5h por trecho. | Não é bate-volta viável | **Não incluir como bate-volta**; exigiria ao menos uma noite e reorganização da rota. |
 
 **Leitura:** Rovaniemi permite preencher 2–3 dias com passeios diferentes sem trocar de hospedagem. Priorizar Vila do Papai Noel, Ranua e escolher entre Korouoma ou Luosto conforme o interesse. Kemi é uma extensão opcional; Levi e Inari não devem ser forçadas como bate-voltas. Fontes: Visit Rovaniemi (transporte local e Ranua), operadores listados pela Visit Rovaniemi (Korouoma), Luosto (ônibus regional) e referências de transporte regional.
@@ -220,12 +220,12 @@ A escolha busca um compromisso entre os três destinos: Tromsø mantém temporad
 
 1. Manter fim de fevereiro/início de março de 2028 como janela-base; só reabrir a comparação sazonal se as malhas aéreas ou os custos tornarem o circuito inviável.
 2. Simular REC–HEL, REC–OSL e REC–KEF com datas equivalentes, incluindo opções via LIS, MAD, CPH, AMS, FRA e CDG.
-3. Comparar bilhetes protegidos e multicidades, duração porta a porta, número de escalas, frequência, bagagem, pernoites técnicos e risco de conexão.
+3. Comparar bilhetes protegidos e multicidades, duração porta a porta, número de escalas, frequência, bagagem, noites técnicos e risco de conexão.
 4. Para a Islândia, comparar Reykjavík/Reykjanes, sul/sudeste e norte/Mývatn; para a Noruega, Tromsø versus eventual extensão a Lofoten; para a Finlândia, Rovaniemi versus Saariselkä/Inari.
 5. Validar se o voo direto TOS–KEF opera nas datas pretendidas e alinhar os dias de permanência em Tromsø.
 6. Comparar a rota principal com a alternativa Tromsø–Rovaniemi por voo ou ônibus antes da Islândia.
 7. Definir se a Lapônia será Rovaniemi ou uma base mais ao norte (Saariselkä/Inari), e calcular transfer terrestre.
-8. Simular bilhetes multicidades REC–OSL e HEL–REC, além das pernas europeias, incluindo bagagem, conexões protegidas e pernoites técnicos.
+8. Simular bilhetes multicidades REC–OSL e HEL–REC, além das pernas europeias, incluindo bagagem, conexões protegidas e noites técnicos.
 9. Fechar calendário porta a porta com margem operacional, respeitando o máximo de 30 dias desde Recife.
 
 ## 7. Fontes consultadas nesta rodada
