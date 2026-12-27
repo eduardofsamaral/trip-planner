@@ -27,7 +27,7 @@ test("renders canonical Egypt data using the existing site design system", async
   const gemAttraction = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Grande Museu Egípcio" });
   await expect(gemAttraction.locator('[data-indicator="duration"]')).toContainText("Duração estimada");
   await expect(gemAttraction.locator('[data-indicator="hours"]')).toContainText("Horários");
-  await expect(gemAttraction.getByTestId("attraction-indicator")).toContainText("EGP");
+  await expect(gemAttraction.getByTestId("attraction-indicator").filter({ hasText: "EGP" })).toHaveCount(1);
   await expect(gemAttraction).not.toContainText("Estimated Duration");
   await expect(gemAttraction).not.toContainText("access:");
   await expect(gemAttraction).not.toContainText("notes:");
