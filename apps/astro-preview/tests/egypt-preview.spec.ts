@@ -19,6 +19,8 @@ test("renders canonical Egypt data using the existing site design system", async
 
   await expect(page.locator(".experience-card")).toHaveCount(9);
   await expect(page.locator(".trip-city-chapter")).toHaveCount(6);
+  await expect(page.locator(".trip-bases .trip-base")).toHaveCount(3);
+  await expect(page.locator(".trip-bases .trip-transfer")).toHaveCount(4);
   await expect(page.locator(".food-card")).toHaveCount(1);
   await expect(page.locator(".restaurant-card")).toHaveCount(1);
   await expect(page.locator(".stay-card")).toHaveCount(1);
@@ -36,6 +38,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByRole("heading", { name: "Cidades-base" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Orçamento" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Contexto das cidades" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Atrações e experiências" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Conciliação editorial pendente" })).toBeVisible();
   await expect(page.locator(".editorial-card, .site-shell, .topbar")).toHaveCount(0);
