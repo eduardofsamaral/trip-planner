@@ -849,6 +849,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   margin-top: .85rem;
 }
 .trip-base {
+  box-sizing: border-box;
   width: 100%;
   max-width: 480px;
   min-width: 0;
@@ -858,6 +859,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   background: var(--ds-semantic-color-surface-card);
 }
 .trip-transfer {
+  box-sizing: border-box;
   display: flex;
   width: 100%;
   max-width: 480px;
