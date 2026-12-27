@@ -72,6 +72,10 @@
   color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm);
 }
 .daily-timeline__logistics strong { color: var(--ds-semantic-color-text-primary); }
+.daily-timeline__mobility-legend {
+  display: inline-flex; align-items: center; gap: var(--ds-semantic-space-2xs);
+  color: var(--ds-semantic-color-text-secondary); font-weight: var(--ds-semantic-font-weight-semibold);
+}
 .daily-timeline__item--circuit .daily-timeline__marker {
   border-color: var(--ds-semantic-color-circuit); background: var(--ds-semantic-color-surface-soft); color: var(--ds-semantic-color-circuit);
 }
