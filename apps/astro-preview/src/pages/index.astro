@@ -1,0 +1,43 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+<BaseLayout title="Preview Astro — Atlas Pessoal de Viagens">
+  <main class="landing">
+    <p class="eyebrow">Ambiente isolado · sem publicação</p>
+    <h1>Preview da nova arquitetura</h1>
+    <p>Este ambiente consome os dados canônicos e a composição editorial independente do renderer.</p>
+    <a class="link-card" href="/egito/">
+      <span>
+        <strong>Egito</strong>
+        <small>Primeiro roteiro de validação · conteúdo parcialmente migrado</small>
+      </span>
+      <span aria-hidden="true">↗</span>
+    </a>
+  </main>
+</BaseLayout>
+<style>
+  .landing { width: min(100% - 2rem, 760px); margin: clamp(3rem, 10vh, 7rem) auto; }
+  .eyebrow {
+    color: var(--ds-semantic-color-accent);
+    font-size: var(--ds-semantic-font-size-xs);
+    font-weight: var(--ds-semantic-font-weight-bold);
+    letter-spacing: var(--ds-semantic-letter-spacing-label);
+    text-transform: uppercase;
+  }
+  h1 { max-width: 14ch; font-size: clamp(2.2rem, 6vw, 4rem); }
+  .link-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding: 1.25rem;
+    border: 1px solid var(--ds-semantic-color-border-subtle);
+    border-radius: var(--ds-semantic-radius-lg);
+    background: var(--ds-semantic-color-surface-card);
+    text-decoration: none;
+  }
+  .link-card span:first-child { display: grid; gap: .25rem; }
+  .link-card strong { font-family: var(--ds-semantic-font-family-display); font-size: 1.2rem; }
+  .link-card small { color: var(--ds-semantic-color-text-secondary); }
+</style>

@@ -1,12 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { createDomainSchemaValidators } from "../src/schema-validation.js";
+import { createDomainSchemaValidators, schemaDirectoryPath } from "../src/schema-validation.js";
 
 const validators = createDomainSchemaValidators();
 const schema = (name: string) => validators.get("https://trip-planner.local/schemas/" + name + ".schema.json");
 
 describe("JSON Schema validation with Ajv 2020-12", () => {
-  it("loads and compiles every modular schema", () => {
+  it("loads and compiles every modular schema from the default and an explicit root", () => {
     expect(validators.size).toBeGreaterThanOrEqual(22);
+    expect(createDomainSchemaValidators(schemaDirectoryPath()).size).toBe(validators.size);
   });
 
   it("validates namespaced IDs and typed references", () => {

@@ -23,7 +23,7 @@ O adaptador organiza dados já tipados em coleções de apresentação:
 - locais;
 - cidades-base, bate-voltas e demais VisitGroups;
 - etapas de rota ordenadas por `sequence`;
-- DayPlans ordenados por `day_number`;
+- DayPlans ordenados por `day_number`, com cada entrada `item_ref` resolvida para Activity, TransportLeg ou Excursion tipada (sequência, modalidade, locais, certeza, notas e exceções quando aplicáveis);
 - itens de orçamento;
 - fichas editoriais tipadas;
 - mídia cuja visibilidade é explicitamente `public`, resolvida por MediaUsage → MediaAsset.
@@ -62,7 +62,7 @@ Não contém ainda registros AttractionEditorial, FoodEditorial, RestaurantEdito
 
 1. A função é independente do renderer e não importa Astro, Liquid, HTML, CSS ou filesystem.
 2. Apenas dados do dataset e blocos explicitamente selecionados pelo staging podem participar da composição.
-3. Ordenação de rota e calendário usa campos tipados (`sequence`, `day_number`).
+3. Ordenação de rota, calendário e atividades usa campos tipados (`sequence`, `day_number`).\n4. Referências de Activity, TransportLeg ou Excursion não resolvidas bloqueiam a composição.
 4. Referências de Place e ativos de mídia não resolvidas bloqueiam a composição.
 5. Mídia interna/retida não é incluída.
 6. Blocos PUBLIC sem representação tipada aparecem na cobertura e mantêm estado `partial`; o conteúdo legado não é copiado.

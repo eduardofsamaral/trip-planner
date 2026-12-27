@@ -27,6 +27,41 @@ export interface PublicationRouteStage {
   notes?: string;
 }
 
+interface PublicationDayEntryBase {
+  id: string;
+  sequence: number;
+  title: string;
+  certainty?: string;
+  notes?: string;
+}
+
+export interface PublicationActivityEntry extends PublicationDayEntryBase {
+  kind: "activity";
+  activityType?: string;
+}
+
+export interface PublicationTransportEntry extends PublicationDayEntryBase {
+  kind: "transport";
+  mode?: string;
+  from: PublicationPlace;
+  to: PublicationPlace;
+}
+
+export interface PublicationExcursionEntry extends PublicationDayEntryBase {
+  kind: "excursion";
+  departureBase: PublicationPlace;
+  destinations: PublicationPlace[];
+  transportMode?: string;
+  overnightCount?: number;
+  exceptionCode?: string;
+  exceptionJustification?: string;
+}
+
+export type PublicationDayEntry =
+  | PublicationActivityEntry
+  | PublicationTransportEntry
+  | PublicationExcursionEntry;
+
 export interface PublicationDayPlan {
   id: string;
   dayNumber: number;
@@ -36,7 +71,7 @@ export interface PublicationDayPlan {
   kind: string;
   base?: PublicationPlace;
   overnightPlace?: PublicationPlace;
-  entries: unknown[];
+  entries: PublicationDayEntry[];
   notes?: string;
 }
 
@@ -135,6 +170,81 @@ function resolvePlace(
     return undefined;
   }
   return toPlace(record);
+}
+
+function resolveDayEntry(
+  value: unknown,
+  index: Map<string, DomainRecord>,
+  path: string,
+  issues: PublicationCompositionIssue[],
+): PublicationDayEntry | undefined {
+  if (!isObject(value)) {
+    issues.push({ code: "publication-day-entry-invalid", message: "A entrada do dia precisa conter uma referência tipada.", path });
+    return undefined;
+  }
+  const reference = asReference(value.item_ref);
+  if (!reference || !["Activity", "TransportLeg", "Excursion"].includes(reference.type)) {
+    issues.push({ code: "publication-day-entry-reference-invalid", message: "A entrada do dia exige uma referência tipada a Activity, TransportLeg ou Excursion.", path });
+    return undefined;
+  }
+  const record = index.get(referenceKey(reference));
+  if (!record || record.type !== reference.type) {
+    issues.push({ code: "publication-day-entry-reference-unresolved", message: "O registro referenciado pela entrada do dia não foi encontrado no dataset.", path });
+    return undefined;
+  }
+  const sequence = asNumber(value.sequence) ?? 0;
+  const title = asString(record.title) ?? record.id;
+  const certainty = asString(record.certainty);
+  const notes = asString(record.notes);
+
+  if (reference.type === "Activity") {
+    return {
+      kind: "activity",
+      id: record.id,
+      sequence,
+      title,
+      ...(asString(record.activity_type) ? { activityType: asString(record.activity_type) } : {}),
+      ...(certainty ? { certainty } : {}),
+      ...(notes ? { notes } : {}),
+    };
+  }
+
+  if (reference.type === "TransportLeg") {
+    const from = resolvePlace(record.from, index, path + ".from", issues);
+    const to = resolvePlace(record.to, index, path + ".to", issues);
+    if (!from || !to) return undefined;
+    return {
+      kind: "transport",
+      id: record.id,
+      sequence,
+      title: asString(record.title) ?? (from.name + " → " + to.name),
+      mode: asString(record.mode),
+      from,
+      to,
+      ...(certainty ? { certainty } : {}),
+      ...(notes ? { notes } : {}),
+    };
+  }
+
+  const departureBase = resolvePlace(record.departure_base, index, path + ".departure_base", issues);
+  const destinations = (Array.isArray(record.destinations) ? record.destinations : [])
+    .map((destination, position) => resolvePlace(destination, index, path + ".destinations[" + position + "]", issues))
+    .filter((place): place is PublicationPlace => place !== undefined);
+  if (!departureBase) return undefined;
+  return {
+    kind: "excursion",
+    id: record.id,
+    sequence,
+    title,
+    departureBase,
+    destinations,
+    ...(asString(record.transport_mode) ? { transportMode: asString(record.transport_mode) } : {}),
+    ...(asNumber(record.overnight_count) !== undefined ? { overnightCount: asNumber(record.overnight_count) } : {}),
+    ...(certainty ? { certainty } : {}),
+    ...(notes ? { notes } : {}),
+    ...(asString(record.exception_code) ? { exceptionCode: asString(record.exception_code) } : {}),
+    ...(asString(record.exception_justification) ? { exceptionJustification: asString(record.exception_justification) } : {}),
+  };
 }
 
 const editorialTypes = new Set([
@@ -246,7 +356,10 @@ export function composePublicationDocument(
       ...(asString(record.summary) ? { summary: asString(record.summary) } : {}),
       ...(base ? { base } : {}),
       ...(overnightPlace ? { overnightPlace } : {}),
-      entries: Array.isArray(record.entries) ? record.entries : [],
+      entries: (Array.isArray(record.entries) ? record.entries : [])
+        .map((entry, position) => resolveDayEntry(entry, index, `DayPlan[${record.id}].entries[${position}]`, issues))
+        .filter((entry): entry is PublicationDayEntry => entry !== undefined)
+        .sort((a, b) => a.sequence - b.sequence),
       ...(asString(record.notes) ? { notes: asString(record.notes) } : {}),
     };
   }).sort((a, b) => a.dayNumber - b.dayNumber);

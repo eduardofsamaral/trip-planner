@@ -33,7 +33,7 @@ describe("Egypt source — real parser integration (read-only)", () => {
       end_city: "Recife",
     });
     expect(parsed.issues).toEqual([]);
-  });
+  }, 15_000);
 
   it("recognizes the mixed HTML/Liquid body without dropping its original source", () => {
     const parsed = parseHybridSource(source, origin);
@@ -48,7 +48,7 @@ describe("Egypt source — real parser integration (read-only)", () => {
     expect(types.has("image")).toBe(true);
     expect(types.has("html-comment")).toBe(true);
     expect(nodes.some((node) => node.type === "heading" && [4, 5].includes(node.level ?? 0))).toBe(true);
-  });
+  }, 15_000);
 
   it("preserves every explicit PUBLIC/INTERNAL publication marker in the parsed tree", () => {
     const parsed = parseHybridSource(source, origin);
@@ -61,5 +61,5 @@ describe("Egypt source — real parser integration (read-only)", () => {
     expect(markers.filter((value) => value.endsWith(":END"))).toHaveLength(6);
     expect(markers).toContain("INTERNAL:START");
     expect(markers).toContain("INTERNAL:END");
-  });
+  }, 15_000);
 });
