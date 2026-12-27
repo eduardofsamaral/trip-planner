@@ -96,8 +96,8 @@
 .experience-card__photo img {
   display: block;
   width: 100%;
-  height: auto;
-  max-height: 430px;
+  height: clamp(220px, 30vw, 560px);
+  max-height: none;
   object-fit: cover;
   border-radius: var(--ds-semantic-radius-md);
 }
