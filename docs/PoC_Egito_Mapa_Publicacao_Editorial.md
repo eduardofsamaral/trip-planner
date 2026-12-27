@@ -1,8 +1,8 @@
 # Mapa de publicação e transformação editorial — PoC do Egito
 
-**Versão:** 0.1 — inventário dos cinco blocos PUBLIC e classificação origem → destino  
+**Versão:** 0.2 — inventário dos cinco blocos PUBLIC e atualização do estado após o primeiro agregado editorial  
 **Data:** 27/12/2026  
-**Base:** `main` após PR #422, commit `1d641830505dd6aae8dfe871049500cd5df6b6b2e53648298f51007c21dff145`  
+**Base:** `main` após PR #424, commit `5473ebcc2746a847f6aaab2020793495014987035ed998677824e687d5c36784`  
 **Fonte protegida:** `trips/egito.md`, SHA-256 `421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e`  
 **Corpo editorial versionado:** `data/trips/egito/editorial-source.md`, 215.571 caracteres; conferido byte a byte com o corpo de `trips/egito.md` após o front matter.  
 **Escopo:** somente Egito; sem alteração da fonte, dos dados canônicos, da publicação ou do deploy.
@@ -96,7 +96,7 @@ Não se deve executar Liquid, renderizar HTML legado, inferir dados por heading/
 | E | Composição dos registros editoriais no preview | Cinco blocos cobertos, estado deixa de ser partial somente quando cobertura estiver completa e validada |
 | F | Comparação editorial/funcional e inspeção visual | DOM, acessibilidade, responsividade e conteúdo equivalentes; sem deploy nesta PoC |
 
-A primeira implementação deverá começar por PUBLIC-01, por conter as cinco famílias editoriais já contratadas e os três agrupamentos turísticos. O escopo inicial será um recorte pequeno e representativo, com fichas completas de atrações, gastronomia, restaurantes, hospedagem e cidade; não se deve converter todas as ocorrências em um único lote.
+A primeira implementação começou parcialmente pelo PUBLIC-01: a PR #424 persistiu três fichas `CityEditorial` ligadas a Place/VisitGroup, mas não estruturou o bloco integralmente. O recorte representativo, os localizadores por ocorrência e os bloqueios para o dry-run estão detalhados em [Recorte de ocorrências — PUBLIC-01](PoC_Egito_Public01_Recorte.md). Não converter todas as ocorrências em um único lote.
 
 ## 7. Critérios de conclusão deste mapa
 
@@ -105,4 +105,4 @@ A primeira implementação deverá começar por PUBLIC-01, por conter as cinco f
 - Cada família foi classificada como dado canônico, ficha editorial tipada, narrativa, evidência ou metadado de publicação.
 - Ausências contratuais e limites de agregação foram explicitados; não se introduziu um tipo genérico de conteúdo.
 - Fonte legada, dataset canônico, schemas, componentes, site e deploy permanecem inalterados nesta etapa.
-- Nenhuma conversão real foi executada ou autorizada por este documento.
+- A PR #424 persistiu apenas três fichas CityEditorial; nenhuma conversão real de atração, gastronomia, restaurante, hospedagem ou dos blocos PUBLIC-02–05 foi executada. A fonte legada permanece inalterada.
