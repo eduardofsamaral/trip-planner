@@ -14,6 +14,8 @@ test("renders canonical Egypt data and makes partial publication explicit", asyn
   await expect(page.getByTestId("day-card")).toHaveCount(16);
   await expect(page.locator(".activity-detail")).toHaveCount(16);
   await expect(page.getByText("Atração", { exact: true }).first()).toBeVisible();
+  await expect(page.getByText("Transporte · Aéreo", { exact: true })).toBeVisible();
+  await expect(page.getByText("Excursão · Ônibus", { exact: true })).toBeVisible();
   await expect(page.getByRole("heading", { name: "O percurso" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Cidades-base" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
