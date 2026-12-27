@@ -139,7 +139,8 @@ records:
   - id: egypt-2027:editorial:giza-plateau-and-sphinx
     type: AttractionEditorial
     title: Planalto de Gizé e Esfinge
-    summary: Gizé é a grande necrópole real da IV Dinastia. O conjunto reúne as pirâmides de Quéops, Quéfren e Miquerinos, templos associados aos complexos funerários, mastabas de integrantes da elite e a Grande Esfinge. Não é apenas um conjunto de monumentos isolados: a implantação no planalto revela a organização de uma paisagem funerária ligada à realeza.
+    summary: >-
+      Gizé é a grande necrópole real da IV Dinastia. O conjunto reúne as pirâmides de Quéops, Quéfren e Miquerinos, templos associados aos complexos funerários, mastabas de integrantes da elite e a Grande Esfinge. Não é apenas um conjunto de monumentos isolados: a implantação no planalto revela a organização de uma paisagem funerária ligada à realeza.
     subject_refs:
       - scope: shared
         type: Place
