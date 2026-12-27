@@ -95,7 +95,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(executionSubtitle).toHaveCSS("text-wrap", "pretty");
   const firstDay = page.getByTestId("day-card").first();
   await expect(firstDay.locator(".trip-timeline__summary")).toContainText("Saída de Recife (REC)");
-  await expect(firstDay.locator(".trip-timeline__period p")).toContainText("Modalidade indicada: Voo internacional.");
+  await expect(firstDay.locator(".trip-timeline__period p")).toContainText("Modalidade indicada: voo internacional.");
   await expect(firstDay.locator(".trip-timeline__period p")).not.toContainText("Saída de Recife (REC)");
   await expect(page.getByRole("heading", { name: "Orçamento detalhado" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Contexto das cidades" })).toBeVisible();
