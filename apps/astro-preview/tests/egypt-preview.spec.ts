@@ -33,7 +33,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("#city-base-panel-luxor")).toBeVisible();
   await page.getByRole("tab", { name: "Cairo/Gizé" }).click();
   await expect(page.locator(".trip-map")).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Abu Simbel — templos de Ramsés II e Nefertari" })).toHaveCount(1);
+  await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" })).toHaveCount(1);
   await expect(page.locator(".trip-bases .trip-base")).toHaveCount(3);
   await expect(page.locator(".trip-bases .trip-transfer")).toHaveCount(4);
   await expect(page.locator(".food-card")).toHaveCount(1);

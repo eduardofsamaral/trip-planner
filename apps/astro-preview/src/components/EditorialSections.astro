@@ -2,6 +2,7 @@
 interface Props {
   items: Array<Record<string, any>>;
   media: Array<Record<string, any>>;
+  compactCityHeader?: boolean;
   sections: Array<{
     id: string;
     title: string;
@@ -10,7 +11,7 @@ interface Props {
     units: Array<{ reference?: { scope: string; type: string; id: string } }>;
   }>;
 }
-const { items, media, sections } = Astro.props;
+const { items, media, sections, compactCityHeader = false } = Astro.props;
 
 const groups = [...sections]
   .sort((a, b) => a.sequence - b.sequence)
@@ -108,9 +109,20 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
           {entries.map((item) => {
             const sections = asRecord(item.sections);
             return (
-              <article class="city-editorial-context">
+              <article>
+                {!compactCityHeader && (
+                  <header class="trip-city-chapter">
+                    <div class="trip-city-chapter__topline"><p class="trip-city-chapter__eyebrow">Cidade-base</p></div>
+                    <div class="trip-city-chapter__identity">
+                      <div class="trip-city-chapter__copy">
+                        <h3>{item.title}</h3>
+                        {sections.route_role && <p>{plainLines(sections.route_role).join(" ")}</p>}
+                      </div>
+                    </div>
+                  </header>
+                )}
                 <div class="trip-city-section__editorial">
-                  {sections.route_role && <p class="city-editorial-context__route-role">{plainLines(sections.route_role).join(" ")}</p>}
+                  {compactCityHeader && sections.route_role && <p class="city-editorial-context__route-role">{plainLines(sections.route_role).join(" ")}</p>}
                   {detailEntries(sections, ["route_role"]).map(([key, value]) => (
                     <section class="info-section">
                       <h5 class="info-section__title">{titleFor(key)}</h5>
