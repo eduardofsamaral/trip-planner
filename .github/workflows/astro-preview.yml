@@ -63,6 +63,7 @@ jobs:
 
       - name: Assemble the preview under the real Pages base path
         run: |
+          sudo chown -R "$(id -u):$(id -g)" _site
           mkdir -p _site/preview
           cp -R apps/astro-preview/dist/. _site/preview/
           mkdir -p _site/preview/assets
