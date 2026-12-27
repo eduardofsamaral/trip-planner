@@ -1,6 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
 @import "./design-tokens.generated.css";
 @import "./budget.css";
+@import "./preview-components.css";
 
 :root {
   color-scheme: light;
@@ -37,3 +38,4 @@ h1, h2, h3 {
   line-height: var(--ds-semantic-line-height-tight);
 }
 ::selection { color: var(--ds-semantic-color-text-on-accent); background: var(--ds-semantic-color-accent); }
+@import "./preview-components.css";

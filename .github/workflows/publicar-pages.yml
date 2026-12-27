@@ -144,8 +144,6 @@ jobs:
           sudo chown -R "$(id -u):$(id -g)" _site
           mkdir -p _site/preview
           cp -R apps/astro-preview/dist/. _site/preview/
-          mkdir -p _site/preview/assets
-          cp _site/assets/main.css _site/preview/assets/main.css
 
       - name: Validar DOM e capítulos do Egito
         if: needs.detect-trip-changes.outputs.trips_changed == 'true'
