@@ -1,5 +1,6 @@
 schema_version: 1.0.0
 trip_id: egypt-2027
+scope: editorial
 inventory_status: incomplete
 inventory_note: >-
   Inventário editorial ainda incompleto: os registros estruturados conhecidos
