@@ -101,7 +101,8 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(7);
   await expect(page.getByTestId("day-trip-card")).toHaveCount(3);
   await expect(page.getByTestId("day-card")).toHaveCount(16);
-  await expect(page.locator(".daily-timeline__entry")).toHaveCount(16);
+  await expect(page.locator(".daily-timeline__entry:not(:has(p))")).toHaveCount(0);
+  await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Atração · Sugestão" })).toHaveCount(0);
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Aéreo" }).first()).toBeVisible();
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Ônibus" }).first()).toBeVisible();
   const timeline = page.locator(".daily-timeline");
