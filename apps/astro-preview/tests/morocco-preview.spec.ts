@@ -14,7 +14,7 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
 
   await expect(page.locator(".trip-bases .trip-base")).toHaveCount(5);
   await expect(page.locator(".trip-timeline__item")).toHaveCount(20);
-  await expect(page.getByTestId("day-trip-card")).toHaveCount(1);
+  await expect(page.getByTestId("day-trip-card")).toHaveCount(2);
   await expect(page.locator(".experience-card")).toHaveCount(16);
   await expect(page.locator(".food-card")).toHaveCount(2);
   await expect(page.locator(".restaurant-card")).toHaveCount(1);

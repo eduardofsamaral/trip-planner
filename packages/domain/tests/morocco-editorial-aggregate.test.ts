@@ -42,7 +42,7 @@ describe("Morocco structured publication aggregate", () => {
     const groups = records.filter((record) => record.type === "VisitGroup");
     expect(groups.filter((record) => record.group_type === "base")).toHaveLength(4);
     expect(groups.filter((record) => record.group_type === "itinerary_circuit")).toHaveLength(1);
-    expect(groups.filter((record) => record.group_type === "day_trip")).toHaveLength(1);
+    expect(groups.filter((record) => record.group_type === "day_trip")).toHaveLength(2);
     expect(groups.filter((record) => ["base", "itinerary_circuit"].includes(String(record.group_type)))
       .reduce((sum, record) => sum + Number(record.overnight_count ?? 0), 0)).toBe(16);
 
@@ -82,7 +82,9 @@ describe("Morocco structured publication aggregate", () => {
     expect(publication.dayPlans).toHaveLength(20);
     expect(publication.dayPlans.map((day) => day.dayNumber)).toEqual(Array.from({ length: 20 }, (_, index) => index + 1));
     expect(publication.dayPlans.filter((day) => day.dayNumber > 18).every((day) => !day.overnightPlace)).toBe(true);
-    expect(publication.routeStages.map((stage) => stage.sequence)).toEqual([1, 2, 3]);
+    expect(publication.routeStages.map((stage) => stage.sequence)).toEqual([1, 2, 3, 4, 5, 6]);
+    const circuit = groups.find((record) => record.group_type === "itinerary_circuit");
+    expect(circuit?.stage_refs).toHaveLength(4);
     expect(publication.media).toHaveLength(25);
     expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total"))).toBe(true);
   });

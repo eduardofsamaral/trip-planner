@@ -120,23 +120,40 @@
         }
       ],
       "overnight_count": 4,
-      "notes": "Travessia itinerante de cinco dias e quatro noites entre Marrakech e Fez. A pernoite do primeiro dia permanece na região de Dades/Ouarzazate, ainda sem propriedade identificada; duas noites são previstas em Merzouga e uma em Midelt. Operador, padrão do acampamento, transporte de bagagem e horários permanecem pendentes."
+      "notes": "Travessia itinerante de cinco dias e quatro noites entre Marrakech e Fez. A pernoite do primeiro dia permanece na região de Dades/Ouarzazate, ainda sem propriedade identificada; duas noites são previstas em Merzouga e uma em Midelt. Operador, padrão do acampamento, transporte de bagagem e horários permanecem pendentes.",
+      "stage_refs": [
+        {
+          "scope": "trip",
+          "type": "RouteStage",
+          "id": "morocco-2027:route-stage:atlas-dades"
+        },
+        {
+          "scope": "trip",
+          "type": "RouteStage",
+          "id": "morocco-2027:route-stage:dades-merzouga"
+        },
+        {
+          "scope": "trip",
+          "type": "RouteStage",
+          "id": "morocco-2027:route-stage:merzouga-midelt"
+        },
+        {
+          "scope": "trip",
+          "type": "RouteStage",
+          "id": "morocco-2027:route-stage:midelt-fez"
+        }
+      ]
     },
     {
-      "id": "morocco-2027:visit-group:meknes-volubilis",
+      "id": "morocco-2027:visit-group:meknes",
       "type": "VisitGroup",
       "group_type": "day_trip",
-      "title": "Meknes (Volubilis opcional)",
+      "title": "Meknes",
       "places": [
         {
           "scope": "shared",
           "type": "Place",
           "id": "place:city:meknes"
-        },
-        {
-          "scope": "shared",
-          "type": "Place",
-          "id": "place:other:volubilis"
         }
       ],
       "overnight_count": 0,
@@ -145,63 +162,7 @@
         "type": "VisitGroup",
         "id": "morocco-2027:visit-group:fez"
       },
-      "notes": "Meknes é o bate-volta prioritário. Volubilis é extensão opcional, somente se houver interesse e transporte rural de ida e volta previamente confirmado."
-    },
-    {
-      "id": "morocco-2027:route-stage:atlas-sahara",
-      "type": "RouteStage",
-      "sequence": 1,
-      "from": {
-        "scope": "shared",
-        "type": "Place",
-        "id": "place:city:marrakech"
-      },
-      "to": {
-        "scope": "shared",
-        "type": "Place",
-        "id": "place:city:fez"
-      },
-      "overnights": 4,
-      "group": {
-        "scope": "trip",
-        "type": "VisitGroup",
-        "id": "morocco-2027:visit-group:atlas-sahara"
-      },
-      "notes": "Travessia de cinco dias e quatro noites pelo Alto Atlas, Aït Ben Haddou, Dades/Todra, Merzouga, Vale do Ziz, Midelt e Ifrane. O circuito termina em Fez sem regressar a Marrakech."
-    },
-    {
-      "id": "morocco-2027:route-stage:fez-rabat",
-      "type": "RouteStage",
-      "sequence": 2,
-      "from": {
-        "scope": "shared",
-        "type": "Place",
-        "id": "place:city:fez"
-      },
-      "to": {
-        "scope": "shared",
-        "type": "Place",
-        "id": "place:city:rabat"
-      },
-      "overnights": 0,
-      "notes": "Trem ONCF preferencial; estação, horário, duração e tarifa devem ser confirmados no bilhete."
-    },
-    {
-      "id": "morocco-2027:route-stage:rabat-casablanca",
-      "type": "RouteStage",
-      "sequence": 3,
-      "from": {
-        "scope": "shared",
-        "type": "Place",
-        "id": "place:city:rabat"
-      },
-      "to": {
-        "scope": "shared",
-        "type": "Place",
-        "id": "place:city:casablanca"
-      },
-      "overnights": 0,
-      "notes": "Trem ONCF preferencial; confirmar estação de chegada, horário e ligação à hospedagem."
+      "notes": "Bate-volta prioritário a partir de Fez. Volubilis é uma extensão opcional separada e só deve ser incluída se houver interesse e transporte rural de ida e volta previamente confirmado."
     },
     {
       "id": "morocco-2027:day:01",
@@ -755,6 +716,148 @@
       ],
       "notes": "Usar somente se a combinação de voos exigir; reconfirmar duração total abaixo do limite de 30 dias.",
       "is_rest_day": true
+    },
+    {
+      "id": "morocco-2027:visit-group:volubilis",
+      "type": "VisitGroup",
+      "group_type": "day_trip",
+      "title": "Volubilis (extensão opcional)",
+      "places": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:other:volubilis"
+        }
+      ],
+      "overnight_count": 0,
+      "parent_group": {
+        "scope": "trip",
+        "type": "VisitGroup",
+        "id": "morocco-2027:visit-group:fez"
+      },
+      "notes": "Extensão rural opcional do bate-volta de Meknes. Não integra o percurso-base; incluir apenas após confirmar transporte de ida e volta, duração e acesso ao sítio arqueológico."
+    },
+    {
+      "id": "morocco-2027:route-stage:atlas-dades",
+      "type": "RouteStage",
+      "sequence": 1,
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:marrakech"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:region:dades-ouarzazate"
+      },
+      "overnights": 1,
+      "group": {
+        "scope": "trip",
+        "type": "VisitGroup",
+        "id": "morocco-2027:visit-group:atlas-sahara"
+      },
+      "notes": "Marrakech → Alto Atlas → Aït Ben Haddou → Ouarzazate → região de Dades. Primeira noite do circuito; propriedade ainda não selecionada."
+    },
+    {
+      "id": "morocco-2027:route-stage:dades-merzouga",
+      "type": "RouteStage",
+      "sequence": 2,
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:region:dades-ouarzazate"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:merzouga"
+      },
+      "overnights": 2,
+      "group": {
+        "scope": "trip",
+        "type": "VisitGroup",
+        "id": "morocco-2027:visit-group:atlas-sahara"
+      },
+      "notes": "Dades → Gargantas de Todra → Merzouga. Duas noites previstas em Merzouga, incluindo a experiência nas dunas de Erg Chebbi."
+    },
+    {
+      "id": "morocco-2027:route-stage:merzouga-midelt",
+      "type": "RouteStage",
+      "sequence": 3,
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:merzouga"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:midelt"
+      },
+      "overnights": 1,
+      "group": {
+        "scope": "trip",
+        "type": "VisitGroup",
+        "id": "morocco-2027:visit-group:atlas-sahara"
+      },
+      "notes": "Merzouga → Vale do Ziz / Errachidia → Midelt. Uma noite prevista em Midelt."
+    },
+    {
+      "id": "morocco-2027:route-stage:midelt-fez",
+      "type": "RouteStage",
+      "sequence": 4,
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:midelt"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      },
+      "overnights": 0,
+      "group": {
+        "scope": "trip",
+        "type": "VisitGroup",
+        "id": "morocco-2027:visit-group:atlas-sahara"
+      },
+      "notes": "Midelt → Ifrane → Fez. Conclusão do circuito no quinto dia, sem retorno a Marrakech."
+    },
+    {
+      "id": "morocco-2027:route-stage:fez-rabat",
+      "type": "RouteStage",
+      "sequence": 5,
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:fez"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      },
+      "overnights": 0,
+      "notes": "Trem ONCF preferencial; estação, horário, duração e tarifa devem ser confirmados no bilhete."
+    },
+    {
+      "id": "morocco-2027:route-stage:rabat-casablanca",
+      "type": "RouteStage",
+      "sequence": 6,
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:rabat"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:casablanca"
+      },
+      "overnights": 0,
+      "notes": "Trem ONCF preferencial; confirmar estação de chegada, horário e ligação à hospedagem."
     }
   ]
 }

@@ -9,6 +9,8 @@ const hero = media.find((item) => item.role === "hero");
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const circuit = visitGroups.find((item) => item.groupType === "itinerary_circuit");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
+const circuitStages = routeStages.filter((stage) => stage.sequence <= 4);
+const intercityStages = routeStages.filter((stage) => stage.sequence > 4);
 const routeOrder = ["marrakech", "atlas-sahara", "fez", "rabat", "casablanca"];
 const routeGroups = routeOrder.flatMap((id) => { const group = visitGroups.find((item) => item.id.endsWith(":" + id)); return group ? [group] : []; });
 const gallery = media.filter((item) => item.role === "gallery");
@@ -77,11 +79,12 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
             </div>
             <h3>{group.title}</h3>
             <p>{group.notes}</p>
+            {group.groupType === "itinerary_circuit" && <ol class="trip-circuit-stages">{circuitStages.map((stage) => <li><strong>{stage.from.name} → {stage.to.name}</strong><span>{stage.notes}</span></li>)}</ol>}
           </article>
         ))}
       </div>
       <div class="trip-route__stages">
-        {routeStages.map((stage) => (
+        {intercityStages.map((stage) => (
           <p class="trip-transfer"><strong>{stage.from.name} → {stage.to.name}</strong><span>{stage.notes}</span></p>
         ))}
       </div>

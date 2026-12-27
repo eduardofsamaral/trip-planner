@@ -886,11 +886,6 @@
         "type": "MediaAsset",
         "id": "morocco-2027:media-asset:cover"
       },
-      "subject": {
-        "scope": "shared",
-        "type": "Place",
-        "id": "place:country:morocco"
-      },
       "role": "hero",
       "position": 0,
       "caption": "Erg Chebbi · Saara marroquino",

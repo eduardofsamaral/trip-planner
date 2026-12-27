@@ -15,8 +15,8 @@ permalink: /metodo/poc-marrocos-publicacao-estruturada/
 
 - Manifesto `morocco-2027`, com Recife como origem e retorno e Marrocos como destino.
 - 37 lugares canônicos, incluindo quatro cidades-base, aeroportos, localidades do circuito e 16 atrações.
-- 6 grupos de visita: quatro bases, um circuito itinerante e um bate-volta.
-- 3 etapas de rota e 20 planos diários; 18 dias-base e dois dias opcionais de contingência.
+- 7 grupos de visita: quatro bases, um circuito itinerante e dois bate-voltas (Meknes prioritário e Volubilis opcional).
+- 6 etapas de rota (quatro no circuito e duas ligações ferroviárias) e 20 planos diários; 18 dias-base e dois dias opcionais de contingência.
 - 20 atividades tipadas, ligadas aos dias por referências estáveis.
 - 23 fichas editoriais migradas: 4 cidades (incluindo perfil, chegada/circulação e transporte local), 16 atrações, 2 experiências gastronômicas e 1 restaurante.
 - 25 ativos e usos de mídia com texto alternativo, créditos e licenças quando presentes na fonte.
