@@ -4,6 +4,7 @@ import { loadEgyptPreview } from "../../lib/egypt.js";
 import EditorialSections from "../../components/EditorialSections.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
+import Budget from "../../components/Budget/Budget.astro";
 
 const { document, publicationPlan } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, editorialPreviewItems, media, coverage, places } = document;
@@ -121,8 +122,6 @@ const routeMap = {
 const budgetSummary = document.budgetSummary as Record<string, any> | undefined;
 const includedBudgetItems = document.includedBudgetItems;
 const optionalBudgetItems = document.optionalBudgetItems;
-const budgetOptionalIds = new Set(optionalBudgetItems.map((item) => item.id));
-const publishedBudgetItems = [...includedBudgetItems, ...optionalBudgetItems];
 const budgetCurrencyTotals = document.budgetSubtotals;
 const budget = budgetSummary;
 const budgetPartySize = typeof budgetSummary?.party_size === "number" ? `${budgetSummary.party_size} pessoas` : undefined;
@@ -151,38 +150,6 @@ const formatBudgetRange = (min: unknown, max: unknown) => {
     .formatToParts(0).filter((part) => part.type === "currency").map((part) => part.value).join("");
   const amount = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 });
   return `${currencySymbol} ${amount.format(min)}–${amount.format(max)}`;
-};
-const formatMoney = (value: unknown, currency: unknown = "BRL") => typeof value === "number"
-  ? new Intl.NumberFormat("pt-BR", { style: "currency", currency: String(currency), maximumFractionDigits: 0 }).format(value)
-  : "Não informado";
-const budgetCategoryLabel = (category: unknown) => ({
-  visa: "Visto",
-  attraction_admission: "Ingresso de atração",
-  optional_attraction_admission: "Ingresso opcional",
-  international_airfare: "Passagens internacionais",
-  domestic_transport: "Voos domésticos",
-  intercity_transport: "Transporte entre cidades",
-  accommodation: "Hospedagem",
-  meals: "Alimentação",
-  local_transport: "Transporte local",
-  excursions: "Excursões",
-  travel_insurance: "Seguro viagem",
-  connectivity: "Internet e conectividade",
-  currency_conversion: "Conversão cambial",
-}[String(category ?? "")] ?? "Outro custo");
-const budgetScopeLabel = (scope: unknown) => ({
-  per_person: "por pessoa", per_group: "por grupo", per_night: "por noite", per_day: "por dia", per_item: "por unidade",
-}[String(scope ?? "")] ?? "por unidade");
-const formatBudgetItem = (item: Record<string, unknown>) => {
-  const min = item.amount_min;
-  const max = item.amount_max;
-  const currency = item.currency;
-  if (typeof min !== "number" || typeof max !== "number") return "Valor não informado";
-  const unit = min === max ? formatMoney(min, currency) : formatMoney(min, currency) + "–" + formatMoney(max, currency);
-  const quantity = typeof item.quantity === "number" ? item.quantity : 1;
-  const scope = budgetScopeLabel(item.cost_scope);
-  const total = min === max ? formatMoney(min * quantity, currency) : formatMoney(min * quantity, currency) + "–" + formatMoney(max * quantity, currency);
-  return quantity > 1 ? unit + " " + scope + " × " + quantity + " = " + total : unit + " " + scope;
 };
 const statusLabel = document.status === "partial" ? "Preview parcial" : document.status;
 const activityTypeLabel = (value?: string) => ({
@@ -354,35 +321,8 @@ const transportModeLabel = (value?: string) => ({
 
         </Fragment>
         <Fragment slot="budget">
-        {publishedBudgetItems.length > 0 && budgetSummary && (
-          <section class="trip-route" aria-labelledby="budget-title" data-testid="budget-section">
-            <div class="catalog-heading"><div><h2 id="budget-title">Orçamento detalhado</h2><p>Resumo calculado a partir dos itens canônicos incluídos no escopo. Valores preservam moedas, quantidades e evidências; itens opcionais ficam separados.</p></div></div>
-            <div class="trip-budget-panel">
-              <div class="trip-budget-total" data-testid="budget-summary" data-budget-status={String(budgetSummary?.status ?? "missing")}>
-                <span>Orçamento · {budgetPartySize ?? "grupo não definido"} · {budgetSummary?.status === "complete" ? "estimativa consolidada" : "estimativa parcial"}</span>
-                <strong>{budgetSummary?.status === "complete" ? `${formatMoney(budgetSummary.amount_min, budgetSummary.base_currency)}–${formatMoney(budgetSummary.amount_max, budgetSummary.base_currency)}` : "Total em BRL ainda não consolidado"}</strong>
-                <small>{budgetSummary?.duration_days ?? "—"} dias e {budgetSummary?.duration_nights ?? "—"} noites · contingência prevista de {budgetSummary?.contingency_percent ?? 0}% · valores não são cotações nem reservas.</small>
-                {budgetCurrencyTotals.length > 0 && <div class="trip-budget-currency-totals">
-                  <strong>Subtotal dos custos estruturados incluídos</strong>
-                  {budgetCurrencyTotals.map((total) => <p>{formatMoney(total.amountMin, total.currency)}{total.amountMin !== total.amountMax ? `–${formatMoney(total.amountMax, total.currency)}` : ""} · {total.currency}</p>)}
-                </div>}
-                {Array.isArray(budgetSummary?.missing_categories) && budgetSummary.missing_categories.length > 0 && <small>Consolidação pendente: {budgetSummary.missing_categories.map((item: string) => budgetCategoryLabel(item)).join(", ")}.</small>}
-              </div>
-              {publishedBudgetItems.map((item) => {
-                const isOptional = budgetOptionalIds.has(item.id);
-                return (
-                  <article class="trip-budget-category" data-testid="budget-item" data-budget-id={item.id} data-budget-kind={isOptional ? "optional" : "included"} data-budget-category={String(item.category ?? "")}>
-                    <div class="trip-budget-category__heading">
-                      <img src="/trip-planner/assets/icons/ticket.svg" alt="" aria-hidden="true" />
-                      <span>{String(item.label ?? budgetCategoryLabel(item.category))}</span>
-                    </div>
-                    <strong>{formatBudgetItem(item as Record<string, unknown>)}</strong>
-                    <small>{isOptional ? "Opcional · fora do subtotal principal" : budgetCategoryLabel(item.category)} · {item.certainty === "estimate" ? "Estimativa" : "Referência registrada"}</small>
-                  </article>
-                );
-              })}
-            </div>
-          </section>
+        {budgetSummary && (includedBudgetItems.length > 0 || optionalBudgetItems.length > 0) && (
+          <Budget summary={budgetSummary} includedItems={includedBudgetItems} optionalItems={optionalBudgetItems} subtotals={budgetCurrencyTotals} />
         )}
         </Fragment>
         <Fragment slot="diagnostics">
