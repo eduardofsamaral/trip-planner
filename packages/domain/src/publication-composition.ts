@@ -111,11 +111,11 @@ export interface PublicationDocument {
   media: PublicationMedia[];
   coverage: {
     inventoryStatus: "complete" | "incomplete";
-    publicUnitCount: number;
-    migratedUnitCount: number;
-    pendingUnitCount: number;
-    excludedUnitCount: number;
-    internalUnitCount: number;
+    publicEditorialUnitCount: number;
+    migratedEditorialUnitCount: number;
+    pendingEditorialUnitCount: number;
+    excludedEditorialUnitCount: number;
+    internalEditorialUnitCount: number;
     editorialRecordCount: number;
   };
   issues: PublicationCompositionIssue[];
@@ -376,7 +376,7 @@ export function composePublicationDocument(
       }];
     }).sort((a, b) => (a.position ?? Number.MAX_SAFE_INTEGER) - (b.position ?? Number.MAX_SAFE_INTEGER));
 
-  const hasPendingPublication = planResult.coverage.pendingUnitCount > 0 ||
+  const hasPendingPublication = planResult.coverage.pendingEditorialUnitCount > 0 ||
     planResult.coverage.inventoryStatus === "incomplete";
   const status = issues.length > 0 ? "blocked" : hasPendingPublication ? "partial" : "ready";
 
