@@ -4,6 +4,7 @@ import { loadEgyptPreview } from "../../lib/egypt.js";
 import EditorialSections from "../../components/EditorialSections.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
+import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 
 const { document, publicationPlan } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, editorialPreviewItems, media, coverage, places } = document;
@@ -308,43 +309,7 @@ const transportModeLabel = (value?: string) => ({
           <div class="catalog-heading">
             <div><h2 id="calendar-title">Execução detalhada</h2><p>Calendário da viagem: sequência diária organizada por base, deslocamentos e excursões.</p></div>
           </div>
-          <ol class="trip-timeline" data-testid="day-list">
-            {dayPlans.map((day) => (
-              <li class:list={["trip-timeline__item", day.kind === "circuit" && "trip-timeline__item--circuit"]} data-testid="day-card">
-                <span class="trip-timeline__marker" aria-label={`Dia ${day.dayNumber}`}>{String(day.dayNumber).padStart(2, "0")}</span>
-                <div class="trip-timeline__card">
-                  <div class="trip-timeline__header">
-                    <div>
-                      <p class="trip-timeline__eyebrow">{day.kind === "transit" ? "Deslocamento" : day.kind === "excursion" ? "Excursão" : "Dia de visita"}</p>
-                      <h5>{day.title}</h5>
-                    </div>
-                    {day.localDate && <time class="trip-timeline__day-label" datetime={day.localDate}>{formatDate(day.localDate)}</time>}
-                  </div>
-                  {day.summary && <p class="trip-timeline__summary">{day.summary}</p>}
-                  {day.entries.length > 0 && (
-                    <div class="trip-timeline__periods">
-                      {day.entries.map((entry) => (
-                        <div class="trip-timeline__period">
-                          <span class="trip-timeline__period-label">
-                            {entry.kind === "activity" && entry.activityType ? activityTypeLabel(entry.activityType) : entry.kind === "transport" ? `Transporte · ${transportModeLabel(entry.mode)}` : entry.kind === "excursion" ? `Excursão · ${transportModeLabel(entry.transportMode)}` : "Atividade"}
-                            {entry.certainty ? ` · ${certaintyLabel(entry.certainty)}` : ""}
-                          </span>
-                          {entry.title !== day.title && <p><strong>{entry.title}</strong></p>}
-                          {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " noites" : ""}</p>}
-                          {entry.kind === "excursion" && entry.exceptionCode && <p>{entry.exceptionCode}: {entry.exceptionJustification}</p>}
-                          {entry.notes && <p>{entry.notes}</p>}
-                        </div>
-                      ))}
-                    </div>
-                  )}
-                  <div class="trip-timeline__transport">
-                    {day.base && <span>Base: {day.base.name}</span>}
-                    {day.overnightPlace && <span> · Noite em: {day.overnightPlace.name}</span>}
-                  </div>
-                </div>
-              </li>
-            ))}
-          </ol>
+          <DailyTimeline days={dayPlans} formatDate={formatDate} activityTypeLabel={activityTypeLabel} certaintyLabel={certaintyLabel} transportModeLabel={transportModeLabel} />
         </section>
 
 
