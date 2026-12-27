@@ -98,8 +98,11 @@ describe("composePublicationDocument", () => {
 
   it("does not expose internal or explicitly excluded units", () => {
     const internalRecord = { scope: "trip" as const, type: "CityEditorial", id: "editorial:internal" };
-    const dataset = fixtureDataset();
-    dataset.records.push({ ...internalRecord, title: "Interno" });
+    const baseDataset = fixtureDataset();
+    const dataset: DomainDataset = {
+      ...baseDataset,
+      records: [...baseDataset.records, { ...internalRecord, title: "Interno" }],
+    };
     const value = plan({
       sections: [{
         id: "city-context",
@@ -145,8 +148,11 @@ describe("composePublicationDocument", () => {
         units: [{ id: "wrong", kind: "editorial_record", visibility: "public", status: "migrated", reference: { scope: "trip", type: "FoodEditorial", id: "editorial:food" } }],
       }],
     });
-    const mismatchDataset = fixtureDataset();
-    mismatchDataset.records.push({ scope: "trip", id: "editorial:food", type: "FoodEditorial", title: "Prato" });
+    const baseMismatchDataset = fixtureDataset();
+    const mismatchDataset: DomainDataset = {
+      ...baseMismatchDataset,
+      records: [...baseMismatchDataset.records, { scope: "trip", id: "editorial:food", type: "FoodEditorial", title: "Prato" }],
+    };
     const mismatched = composePublicationDocument(mismatchDataset, wrongFamily);
     expect(mismatched.status).toBe("blocked");
     expect(mismatched.issues.map((item) => item.code)).toContain("publication-section-type-mismatch");
