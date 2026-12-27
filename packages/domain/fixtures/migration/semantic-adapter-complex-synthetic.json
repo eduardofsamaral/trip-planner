@@ -627,7 +627,7 @@
         }
       ],
       "summary": "",
-      "sections": {}
+      "sections": { "context": "Cidade sintética usada para validar o contrato de contexto editorial." }
     }
   ],
   "rules": [
