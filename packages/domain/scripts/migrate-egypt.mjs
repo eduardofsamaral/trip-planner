@@ -55,6 +55,8 @@ function convert(raw) {
     place('place:city:aswan', 'Aswan', 'city', 'EG', shared('Place', 'place:country:egypt')),
     place('place:city:luxor', 'Luxor', 'city', 'EG', shared('Place', 'place:country:egypt')),
     place('place:attraction:pyramids-giza', 'Pirâmides de Gizé', 'attraction', 'EG', shared('Place', 'place:city:cairo-giza')),
+    place('place:attraction:giza-plateau', 'Planalto de Gizé', 'attraction', 'EG', shared('Place', 'place:city:cairo-giza')),
+    place('place:attraction:great-sphinx', 'Grande Esfinge de Gizé', 'attraction', 'EG', shared('Place', 'place:city:cairo-giza')),
     place('place:attraction:grand-egyptian-museum', 'Grande Museu Egípcio', 'attraction', 'EG', shared('Place', 'place:city:cairo-giza')),
     place('place:attraction:karnak-temple', 'Templo de Karnak', 'attraction', 'EG', shared('Place', 'place:city:luxor')),
     place('place:attraction:abu-simbel', 'Abu Simbel', 'attraction', 'EG', shared('Place', 'place:country:egypt')),

@@ -1,8 +1,8 @@
 # Composição editorial de publicação — PoC do Egito
 
-**Versão:** 0.2  
-**Status:** adaptador e preview Astro isolado implementados e integrados pela PR #422; migração das fichas editoriais ainda não iniciada.  
-**Base de referência:** `main` em `8749a3255b6caff0ed325b5d679120d84268f37a7cc0ffe1f268613be1780f78`.
+**Versão:** 0.3  
+**Status:** adaptador e preview Astro isolado integrados pela PR #422; três fichas `CityEditorial` parcialmente migradas pela PR #424. PUBLIC-01 permanece incompleto e a composição continua `partial`.  
+**Base de referência:** `main` após PR #424, commit `5473ebcc2746a847f6aaab2020793495014987035ed998677824e687d5c36784`.
 
 ## Objetivo
 
@@ -56,7 +56,7 @@ O dataset persistido contém:
 - 1 BudgetItem;
 - 6 MediaAssets e 6 MediaUsage.
 
-Não contém ainda registros AttractionEditorial, FoodEditorial, RestaurantEditorial, StayEditorial ou CityEditorial. O corpo editorial legado tem cinco blocos PUBLIC selecionados. A inspeção do corpo completo identificou 94 chamadas Liquid `include` em 17 famílias de componentes e 167 blocos `capture`. Portanto, a composição atual deve permanecer `partial`; não há equivalência editorial nem autorização para reutilizar essas chamadas como template.
+Contém três registros `CityEditorial` (Cairo/Gizé, Aswan e Luxor), com referências resolvidas a `Place` e `VisitGroup`. Não contém ainda registros `AttractionEditorial`, `FoodEditorial`, `RestaurantEditorial` ou `StayEditorial`. As três fichas de cidade representam apenas parte do PUBLIC-01; não tornam o bloco integralmente estruturado. O corpo editorial legado tem cinco blocos PUBLIC selecionados. A inspeção do corpo completo identificou 94 chamadas Liquid `include` em 17 famílias de componentes e 167 blocos `capture`. Portanto, a composição atual deve permanecer `partial`; não há equivalência editorial nem autorização para reutilizar essas chamadas como template.
 
 ## Critérios de aceite desta fronteira
 
@@ -71,8 +71,8 @@ Não contém ainda registros AttractionEditorial, FoodEditorial, RestaurantEdito
 
 ## Implementação integrada — PR #422
 
-O preview Astro isolado está em `apps/astro-preview/` e consome o modelo de composição. O calendário resolve `DayPlan.entries[].item_ref` para Activity, TransportLeg e Excursion, sem copiar fatos para o DayPlan. O preview continua explicitamente `partial`: cinco blocos PUBLIC ainda não possuem representação editorial tipada. O estado parcial não é paridade nem autorização para migrar Marrocos/outros roteiros.
+O preview Astro isolado está em `apps/astro-preview/` e consome o modelo de composição. O calendário resolve `DayPlan.entries[].item_ref` para Activity, TransportLeg e Excursion, sem copiar fatos para o DayPlan. O preview continua explicitamente `partial`: os cinco blocos PUBLIC ainda têm conteúdo não composto; o PUBLIC-01 contém somente a camada parcial de cidades-base, e os PUBLIC-02–05 ainda não têm representação tipada. O estado parcial não é paridade nem autorização para migrar Marrocos/outros roteiros.
 
 ## Próximo gate
 
-Usar o [Mapa de publicação e transformação editorial — PoC do Egito](PoC_Egito_Mapa_Publicacao_Editorial.md) para executar um recorte pequeno de PUBLIC-01, com matriz por ocorrência, conversão em memória/dry-run, proveniência e validação de schemas/relações. Só depois da revisão de paridade poderá ser proposta a persistência de registros editoriais. Não alterar a fonte legada, o site Jekyll/GitHub Pages ou o deploy.
+A PR #424 integrou apenas três fichas `CityEditorial`; a rastreabilidade precisa distinguir bloco parcialmente estruturado de bloco integralmente estruturado. O próximo recorte de PUBLIC-01 deve mapear ocorrências de atração, gastronomia, restaurante e hospedagem, além de reutilizar a ficha de cidade existente. Antes do dry-run, o parser/adaptador precisa reconhecer de forma não executável e rastreável os blocos Liquid `{% capture %}` e as chamadas `{% include %}`; não usar texto bruto nem executar templates como substituto. A conversão deve ocorrer em memória, com IDs canônicos resolvidos, proveniência por campo e validação de schemas/relações. Só depois da revisão de paridade poderá ser proposta persistência em PR separada. Não alterar a fonte legada, o site Jekyll/GitHub Pages ou o deploy.

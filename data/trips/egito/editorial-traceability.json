@@ -59,14 +59,16 @@
   ],
   "coverage": {
     "selected_public_blocks": 5,
-    "structured_public_blocks": [1],
+    "fully_structured_public_blocks": [],
+    "partially_structured_public_blocks": [1],
     "unstructured_public_blocks": [2, 3, 4, 5],
+    "structured_editorial_record_count": 3,
     "internal_content_included": false,
     "publication_status": "partial",
     "publication_eligible": false
   },
   "limitations": [
-    "Esta entrega estrutura apenas a camada editorial de cidade das três bases; não declara concluídas as atrações, gastronomia, restaurantes ou hospedagens.",
+    "Esta entrega estrutura parcialmente o PUBLIC-01: somente três fichas CityEditorial estão persistidas. Atrações, gastronomia, restaurantes, hospedagem e demais unidades do bloco continuam sem conversão.",
     "A recomendação territorial de hospedagem permanece na fonte e não foi reinterpretada como CityEditorial porque seu contrato atual não possui campo próprio para recomendação de bairro.",
     "Os registros não possuem visibilidade genérica individual: a elegibilidade continua subordinada à seleção PUBLIC, à composição integral dos blocos e à validação da publicação.",
     "Atributos canônicos de Place e VisitGroup não foram copiados para as fichas editoriais."
