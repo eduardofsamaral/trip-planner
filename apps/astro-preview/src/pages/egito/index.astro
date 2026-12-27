@@ -3,6 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { loadEgyptPreview } from "../../lib/egypt.js";
 import EditorialSections from "../../components/EditorialSections.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
+import IntercityRoute from "../../components/IntercityRoute.astro";
 
 const { document, publicationPlan } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, editorialPreviewItems, media, coverage, places } = document;
@@ -56,6 +57,33 @@ const cityBasePanels = bases.map((base) => {
   };
 });
 const routeSequenceGroups = [...bases, ...transitConnections];
+const intercityRouteItems = bases.flatMap((base, index) => {
+  const card = {
+    kind: "base" as const,
+    id: base.id,
+    title: base.title,
+    meta: `${base.overnightCount ?? 0} noites`,
+    description: base.notes,
+    icon: ({ "Cairo/Gizé": "🏛️", Aswan: "⛵", Luxor: "🏛️" }[base.title] ?? "📍"),
+  };
+  const stage = routeStages[index];
+  return stage ? [card, {
+    kind: "transfer" as const,
+    id: stage.id,
+    title: `${stage.from.name} → ${stage.to.name}`,
+    route: `${stage.from.name} → ${stage.to.name}`,
+    label: "Deslocamento",
+    icon: stage.notes.toLowerCase().includes("trem") ? "🚆" : "✈️",
+    detail: stage.notes,
+  }] : [card];
+}).concat(transitConnections.map((connection) => ({
+  kind: "connection" as const,
+  id: connection.id,
+  title: connection.title,
+  meta: `${connection.overnightCount ?? 0} noite logística`,
+  description: connection.notes,
+  icon: "✈️",
+})));
 const routeMapPoints = routeSequenceGroups.flatMap((group) => {
   const place = places.find((candidate) => candidate.id === group.places[0]?.id);
   if (!place?.coordinates) return [];
@@ -251,34 +279,7 @@ const transportModeLabel = (value?: string) => ({
               <p>Conexões entre as cidades-base e a etapa logística de retorno, conforme os dados canônicos.</p>
             </div>
           </div>
-          <div class="trip-bases" aria-label="Sequência de cidades-base e deslocamentos">
-            {bases.map((base, index) => (
-              <>
-                <article class="trip-base">
-                  <div class="trip-base__topline">
-                    <span class="trip-base__route">Base {String(index + 1).padStart(2, "0")}</span>
-                    <span class="trip-base__nights">{base.overnightCount ?? 0} pernoites</span>
-                  </div>
-                  <h3>{base.title}</h3>
-                </article>
-                {routeStages[index] && (
-                  <div class="trip-transfer">
-                    <span class="trip-transfer__label">Deslocamento</span>
-                    <span class="trip-transfer__route">{routeStages[index].from.name} → {routeStages[index].to.name}</span>
-                    <span class="trip-transfer__detail">{routeStages[index].notes}</span>
-                  </div>
-                )}
-              </>
-            ))}
-            {transitConnections.map((connection) => (
-              <div class="trip-transfer trip-transfer--pending">
-                <span class="trip-transfer__label">Conexão de trânsito</span>
-                <span class="trip-transfer__route">{connection.title}</span>
-                <span class="trip-transfer__detail">{connection.notes}</span>
-                <small>{connection.overnightCount ?? 0} pernoite logístico; não contabilizado como cidade-base turística.</small>
-              </div>
-            ))}
-          </div>
+          <IntercityRoute items={intercityRouteItems} label="Sequência geográfica de cidades-base e deslocamentos no Egito" />
         </section>
 
 
