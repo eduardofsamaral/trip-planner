@@ -17,7 +17,8 @@ test("renders canonical Egypt data using the existing site design system", async
 
   await expect(page.locator(".site-header")).toBeVisible();
   await expect(page.locator(".site-title")).toHaveText("Atlas Pessoal de Viagens");
-  await expect(page.locator('link[href="/trip-planner/preview/assets/main.css"]')).toHaveCount(1);
+  await expect(page.locator('link[rel="stylesheet"][href*="/_astro/"]')).toHaveCount(1);
+  await expect(page.locator('link[href*="main.css"]')).toHaveCount(0);
   const pageBackground = await page.locator("body").evaluate((element) => getComputedStyle(element).backgroundColor);
   expect(pageBackground).toBe("rgb(247, 246, 242)");
 
