@@ -52,7 +52,7 @@ function envelope(records, tripId) {
   return {
     schema_version: "0.1.0",
     ...(tripId ? { trip_id: tripId } : {}),
-    records: records.sort((a, b) => (a.type + ":" + a.id).localeCompare(b.type + ":" + b.id)),
+    records,
   };
 }
 function yaml(value) {
