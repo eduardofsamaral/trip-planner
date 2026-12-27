@@ -282,7 +282,7 @@ records:
     notes: Snapshot legado consultado em 15/12/2026. A fonte direta recuperável das tarifas do Cairo não está identificada no inventário. Não somar canais como uma proposta única nem tratar valores como disponibilidade atual. Reabrir preços, categoria, banheiro privativo, impostos, cancelamento e condições para as datas finais antes de recomendar elegibilidade.
   - id: egypt-2027:evidence:fx-rates-2026-12-27
     type: Evidence
-    claim: Taxas médias de referência consultadas em 27/12/2026: 1 EGP = R$ 0,104848 e 1 USD = R$ 5,6492. As taxas são usadas para converter os custos locais e o e-Visa do orçamento estimado; não incluem spread, IOF ou tarifas de cartão.
+    claim: "Taxas médias de referência consultadas em 27/12/2026: 1 EGP = R$ 0,104848 e 1 USD = R$ 5,6492. As taxas são usadas para converter os custos locais e o e-Visa do orçamento estimado; não incluem spread, IOF ou tarifas de cartão."
     status: current
     certainty: fact
     observed_at: 2026-12-27T00:00:00Z
