@@ -1,0 +1,74 @@
+{
+  "version": "1.0.0",
+  "trip_id": "egypt-2027",
+  "source": {
+    "path": "trips/egito.md",
+    "git_blob_sha": "f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d",
+    "sha256": "421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e"
+  },
+  "aggregate": "data/trips/egito/editorial.yaml",
+  "records": [
+    {
+      "id": "egypt-2027:editorial:cairo-gize",
+      "type": "CityEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Cairo/Gizé",
+      "field_provenance": {
+        "sections.route_role": {"source_range": {"start_line": 532, "end_line": 532}, "method": "exact-text", "review_state": "mapped"},
+        "sections.heritage[0]": {"source_range": {"start_line": 544, "end_line": 544}, "method": "exact-text", "review_state": "mapped"},
+        "sections.experiences[0]": {"source_range": {"start_line": 547, "end_line": 547}, "method": "exact-text", "review_state": "mapped"}
+      },
+      "relations": [
+        {"scope": "shared", "type": "Place", "id": "place:city:cairo-giza"},
+        {"scope": "trip", "type": "VisitGroup", "id": "egypt-2027:visit-group:cairo-gize"}
+      ],
+      "publication": {"source_visibility": "PUBLIC", "record_status": "structured", "block_composition": "incomplete", "eligible": false}
+    },
+    {
+      "id": "egypt-2027:editorial:aswan",
+      "type": "CityEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Aswan",
+      "field_provenance": {
+        "sections.route_role": {"source_range": {"start_line": 1024, "end_line": 1024}, "method": "exact-text", "review_state": "mapped"},
+        "sections.heritage[0]": {"source_range": {"start_line": 1034, "end_line": 1034}, "method": "exact-text", "review_state": "mapped"},
+        "sections.experiences[0]": {"source_range": {"start_line": 1036, "end_line": 1036}, "method": "exact-text", "review_state": "mapped"}
+      },
+      "relations": [
+        {"scope": "shared", "type": "Place", "id": "place:city:aswan"},
+        {"scope": "trip", "type": "VisitGroup", "id": "egypt-2027:visit-group:aswan"}
+      ],
+      "publication": {"source_visibility": "PUBLIC", "record_status": "structured", "block_composition": "incomplete", "eligible": false}
+    },
+    {
+      "id": "egypt-2027:editorial:luxor",
+      "type": "CityEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Luxor",
+      "field_provenance": {
+        "sections.route_role": {"source_range": {"start_line": 1440, "end_line": 1440}, "method": "exact-text", "review_state": "mapped"},
+        "sections.heritage[0]": {"source_range": {"start_line": 1452, "end_line": 1452}, "method": "exact-text", "review_state": "mapped"},
+        "sections.experiences[0]": {"source_range": {"start_line": 1455, "end_line": 1455}, "method": "exact-text", "review_state": "mapped"}
+      },
+      "relations": [
+        {"scope": "shared", "type": "Place", "id": "place:city:luxor"},
+        {"scope": "trip", "type": "VisitGroup", "id": "egypt-2027:visit-group:luxor"}
+      ],
+      "publication": {"source_visibility": "PUBLIC", "record_status": "structured", "block_composition": "incomplete", "eligible": false}
+    }
+  ],
+  "coverage": {
+    "selected_public_blocks": 5,
+    "structured_public_blocks": [1],
+    "unstructured_public_blocks": [2, 3, 4, 5],
+    "internal_content_included": false,
+    "publication_status": "partial",
+    "publication_eligible": false
+  },
+  "limitations": [
+    "Esta entrega estrutura apenas a camada editorial de cidade das três bases; não declara concluídas as atrações, gastronomia, restaurantes ou hospedagens.",
+    "A recomendação territorial de hospedagem permanece na fonte e não foi reinterpretada como CityEditorial porque seu contrato atual não possui campo próprio para recomendação de bairro.",
+    "Os registros não possuem visibilidade genérica individual: a elegibilidade continua subordinada à seleção PUBLIC, à composição integral dos blocos e à validação da publicação.",
+    "Atributos canônicos de Place e VisitGroup não foram copiados para as fichas editoriais."
+  ]
+}
