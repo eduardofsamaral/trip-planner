@@ -225,18 +225,11 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Responsividade/acessibilidade:** preservar ordem e recorte; texto alternativo contextual; crédito e origem acessíveis; carregamento prioritário apenas para imagem principal quando justificado.
 - **Relações:** parte do `TripHero`; não confundir com galerias internas de `HighlightCard`.
 
-#### TripFacts — resumo estruturado da viagem
-- **Natureza:** componente de domínio.
-- **Estado e referência:** implementado em `_includes/trip/trip-facts.html`; componente de domínio que compõe `TripFact` (`_includes/trip/trip-fact.html`) e `FinancialIndicator` (`_includes/trip/financial-indicator.html`).
-- **Finalidade/contexto:** resumir informações essenciais de qualquer roteiro, sem introduzir regras específicas de destino.
-- **Estrutura e hierarquia:** grade fixa de seis fatos, na ordem duração total, hospedagem, cidades-base, período, origem e retorno e orçamento; observação orçamentária opcional após a grade.
-- **Dados/variações:** cada fato recebe chave semântica estável (`duration`, `accommodation`, `base-cities`, `period`, `origin-return`, `budget`), rótulo, valor e nota opcional. A chave determina o ícone e o componente visual, nunca o texto do rótulo ou a posição fornecida no front matter.
-- **Ícones:** duração `clock.svg`; hospedagem `bed.svg`; cidades-base `map-pin.svg`; período `calendar-check.svg`; origem/retorno `route.svg`; orçamento `price-tag.svg`.
-- **Tokens e apresentação:** os cinco fatos não financeiros usam `TripFact` e o orçamento usa `FinancialIndicator`; ambos compartilham a mesma apresentação informativa compacta, superfície, borda, tipografia e espaçamento. A distinção financeira é semântica e permanece no rótulo, no valor e na ressalva, não em destaque visual. A grade permanece responsabilidade de `TripFacts`.
-- **Estados/interação:** informativo e não interativo; estimativas e provisões devem manter suas ressalvas.
-- **Responsividade/acessibilidade:** ordem semântica fixa; grade reduz colunas sem inverter leitura nem truncar valores; ícones são decorativos e ocultos de leitores de tela.
-- **Relações:** compõe cinco instâncias de `TripFact` e uma de `FinancialIndicator`; não reutiliza `Indicator` para o orçamento global. Os dois componentes mantêm contratos semânticos próprios, mas compartilham o mesmo tratamento visual. A observação de orçamento permanece fora da grade.
-
+#### TripFacts — contrato legado, não usado na abertura atual
+- **Estado:** implementação anterior mantida apenas por compatibilidade com páginas e chamadas legadas; não usar no hero dos roteiros migrados.
+- **Substituição editorial:** a abertura usa `SummaryChips`, com quatro itens simples e sem painel envolvente: Período → Noites → Hospedagens → Orçamento.
+- **Não compor na abertura:** TripFact, FinancialIndicator, grade de seis fatos, duração em dias, cidades-base ou origem/retorno. O orçamento detalhado continua na seção própria do roteiro.
+- **Migração:** remover chamadas antigas de TripFacts quando cada roteiro passar ao template estruturado; não manter os fatos antigos em paralelo aos chips.
 #### SectionHeader
 - **Estado e referência:** padrão documentado; títulos e introduções de seção aparecem em layouts e conteúdo.
 - **Finalidade/contexto:** introduzir uma seção e organizar hierarquia de leitura.
