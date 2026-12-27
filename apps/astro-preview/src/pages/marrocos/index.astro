@@ -10,8 +10,8 @@ const hero = media.find((item) => item.role === "hero");
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const circuit = visitGroups.find((item) => item.groupType === "itinerary_circuit");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
-const circuitStages = routeStages.filter((stage) => stage.sequence <= 4);
 const intercityStages = routeStages.filter((stage) => stage.sequence > 4);
+const routeIconByCity: Record<string, string> = { Marrakech: "🕌", Fez: "🏛️", Rabat: "🏰", Casablanca: "🕌" };
 const intercityRouteItems = routeGroups.flatMap((group) => {
   const isCircuit = group.groupType === "itinerary_circuit";
   const card = {
@@ -20,7 +20,7 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
     title: group.title,
     meta: isCircuit ? "5 dias · 4 noites" : `${group.overnightCount ?? 0} noites`,
     description: group.notes,
-    icon: isCircuit ? "🧭" : ({ Marrakech: "🕌", Fez: "🏛️", Rabat: "🏰", Casablanca: "🕌" }[group.title] ?? "📍"),
+    icon: isCircuit ? "🧭" : (routeIconByCity[group.title] ?? "📍"),
   };
   const transfer = intercityStages.find((stage) => stage.from.name === group.title);
   return transfer ? [card, {
