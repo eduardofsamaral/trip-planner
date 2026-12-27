@@ -333,29 +333,29 @@ const transportModeLabel = (value?: string) => ({
         {publishedBudgetItems.length === 5 && budget && (
           <section class="trip-route" aria-labelledby="budget-title" data-testid="budget-section">
             <div class="catalog-heading"><div><h2 id="budget-title">Orçamento detalhado</h2><p>Estimativa global e ingressos selecionados. Valores preservam suas moedas e escopos; não representam cotação ou reserva.</p></div></div>
-            <div class="trip-facts">
-              <div class="trip-facts__grid">
-                {publishedBudgetItems.map((item) => {
-                  const isTotal = item.category === "trip_total";
-                  return (
-                    <article class="financial-indicator" data-testid="budget-item" data-budget-id={item.id} data-budget-category={String(item.category ?? "")}>
-                      <div class="financial-indicator__content">
-                        <span class="financial-indicator__label">{String(item.label ?? budgetCategoryLabel(item.category))}</span>
-                        <strong class="financial-indicator__value">{isTotal
-                          ? formatMoney(item.amount_min, item.currency) + " — " + formatMoney(item.amount_max, item.currency)
-                          : formatBudgetItem(item as Record<string, unknown>)}</strong>
-                        <small class="financial-indicator__note">{budgetCategoryLabel(item.category)} · {item.certainty === "estimate" ? "Estimativa" : "Referência registrada"}{isTotal ? " · valor para o grupo" : ""}</small>
-                      </div>
-                      <img class="financial-indicator__icon" src="/trip-planner/assets/icons/price-tag.svg" alt="" aria-hidden="true" />
-                    </article>
-                  );
-                })}
-              </div>
+            <div class="trip-budget-panel">
+              {publishedBudgetItems.map((item) => {
+                const isTotal = item.category === "trip_total";
+                return isTotal ? (
+                  <div class="trip-budget-total" data-testid="budget-item" data-budget-id={item.id} data-budget-category={String(item.category ?? "")}>
+                    <span>Orçamento · 2 pessoas · estimativa preliminar</span>
+                    <strong>{formatMoney(item.amount_min, item.currency)}–{formatMoney(item.amount_max, item.currency)}</strong>
+                    <small>Faixa de planejamento para 16 dias e 13 noites · inclui contingência de 10% · não é cotação.</small>
+                  </div>
+                ) : (
+                  <article class="trip-budget-category" data-testid="budget-item" data-budget-id={item.id} data-budget-category={String(item.category ?? "")}>
+                    <div class="trip-budget-category__heading">
+                      <img src="/trip-planner/assets/icons/ticket.svg" alt="" aria-hidden="true" />
+                      <span>{String(item.label ?? budgetCategoryLabel(item.category))}</span>
+                    </div>
+                    <strong>{formatBudgetItem(item as Record<string, unknown>)}</strong>
+                    <small>{budgetCategoryLabel(item.category)} · {item.certainty === "estimate" ? "Estimativa" : "Referência registrada"}</small>
+                  </article>
+                );
+              })}
             </div>
           </section>
         )}
-
-
         </Fragment>
         <Fragment slot="diagnostics">
           <p class="trip-facts__note" data-testid="visa-migration-gap">A sinalização de visto na abertura aguarda a migração dos requisitos documentais para dados estruturados; a informação legada não é lida pelo renderer Astro.</p>
@@ -371,3 +371,5 @@ const transportModeLabel = (value?: string) => ({
     )}
   </div>
 </BaseLayout>
+
+
