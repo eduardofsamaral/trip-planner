@@ -114,7 +114,7 @@ A galeria representa o Monte Fuji, a paisagem urbana de Takayama, os templos his
 - [Estimativa de custos no Japão](#estimativa-de-custos-no-japão)
 - [Voos internacionais desde Recife](#voos-internacionais-desde-recife)
 - [Total estimado da viagem](#total-estimado-da-viagem)
-- [Decisão sobre pernoites adicionais](#decisão-sobre-pernoites-adicionais)
+- [Decisão sobre noites adicionais](#decisão-sobre-noites-adicionais)
 - [Sazonalidade e preços](#sazonalidade-e-preços)
 - [16. Documentos, vistos e regras de entrada](#16-documentos-vistos-e-regras-de-entrada)
 - [Entrada, passaporte e conexões](#entrada-passaporte-e-conexões)
@@ -154,7 +154,7 @@ A viagem combina cidades históricas e cultura tradicional com natureza e uma ex
 - **Nara, Hiroshima e Miyajima:** patrimônio religioso, história moderna e memória histórica.
 - **Kawaguchiko/Monte Fuji e Hakone:** paisagem, possibilidade de observação do Fuji e uma noite de ryokan/onsen.
 - **Tóquio e Osaka:** grandes centros urbanos, museus, bairros e logística de chegada/saída.
-- **Shirakawa-go:** parada diurna de passagem entre Takayama e Kanazawa, sem pernoite nesta versão.
+- **Shirakawa-go:** parada diurna de passagem entre Takayama e Kanazawa, sem hospedagem nesta versão.
 
 A escolha sazonal vigente é o outono/koyo de novembro de 2027; a primavera/sakura permanece como referência de uma experiência futura, não como substituição aprovada.
 
@@ -268,8 +268,8 @@ A rota mantém o fluxo oeste após a região do Fuji e termina em Kansai, sem re
 | Tóquio | 2 | adaptação, bairros históricos, museus e jardins | Manter compacta; não concorrer com o circuito histórico. |
 | Kawaguchiko | 2 | Monte Fuji, lagos e mirantes | Duas noites são importantes para ter duas janelas meteorológicas. |
 | Hakone | 1 | ryokan, onsen e paisagem | Uma noite; manter como transição, não como retorno a Tóquio. |
-| **Nagoya** | **1** | Castelo, patrimônio da cidade-castelo, jardins/museus e gastronomia regional | **Pernoite de conexão recomendado.** Divide o deslocamento Hakone–Takayama em duas etapas confortáveis; a noite permite passeio de fim de tarde e jantar, mas não uma visita completa a todas as atrações. |
-| Takayama | 2 | centro histórico, casas tradicionais e mercados | Pernoite recomendado. |
+| **Nagoya** | **1** | Castelo, patrimônio da cidade-castelo, jardins/museus e gastronomia regional | **Noite de conexão recomendado.** Divide o deslocamento Hakone–Takayama em duas etapas confortáveis; a noite permite passeio de fim de tarde e jantar, mas não uma visita completa a todas as atrações. |
+| Takayama | 2 | centro histórico, casas tradicionais e mercados | Noite recomendado. |
 | Kanazawa | 2 | Kenrokuen, Nagamachi, Higashi Chaya | Base histórica importante. |
 | Kyoto | 5 | templos, santuários, jardins e cultura tradicional | Principal base cultural; Nara (dia inteiro) e Uji (meio dia) como bate-voltas. |
 | Hiroshima | 2 | Parque/Museu da Paz e Miyajima | Um dia para Hiroshima e um dia para Miyajima, em bate-volta de trem + ferry. |
@@ -315,7 +315,7 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 | Cidade-base | Bate-volta / destino | Foco | Tempo estimado por sentido | Avaliação |
 |---|---|---|---|---|
 | Kyoto | **Nara** | Parque de Nara, Todai-ji, Kasuga Taisha e Naramachi; patrimônio da antiga capital | Trem: cerca de 34–41 min entre estações principais; estimar **1h–1h20 porta a porta** desde hospedagem central | **Recomendado — dia inteiro.** Combina muito bem com a base de Kyoto, sem bagagem nem troca de hotel. Começar cedo e agrupar Parque/Todai-ji/Kasuga; não tentar incluir muitas áreas distantes no mesmo dia. |
-| Kyoto | **Uji** | Byodo-in, Ujigami-jinja, rio Uji, história do período Heian e cultura do chá/matcha | JR Kyoto–Uji: cerca de 17 min; estimar **40–60 min porta a porta** | **Recomendado — meio dia a dia leve.** A área central é caminhável e o foco cultural complementa Kyoto. Reservar a manhã ou tarde; não é necessário pernoite. Pode ocupar o dia 14 do calendário, deixando o restante para Kyoto. |
+| Kyoto | **Uji** | Byodo-in, Ujigami-jinja, rio Uji, história do período Heian e cultura do chá/matcha | JR Kyoto–Uji: cerca de 17 min; estimar **40–60 min porta a porta** | **Recomendado — meio dia a dia leve.** A área central é caminhável e o foco cultural complementa Kyoto. Reservar a manhã ou tarde; não é necessário noite. Pode ocupar o dia 14 do calendário, deixando o restante para Kyoto. |
 | Hiroshima | **Miyajima** | Santuário Itsukushima, torii, vila histórica e paisagem insular | JR Hiroshima–Miyajimaguchi: cerca de 27 min + caminhada curta + ferry de cerca de 10 min; estimar **1h–1h20 porta a porta** | **Recomendado — dia inteiro.** Já está previsto no calendário e justifica a segunda noite em Hiroshima. Verificar horários do ferry, maré e tempo disponível na ilha. |
 | Osaka | **Himeji** | Castelo de Himeji (Patrimônio Mundial), jardim Koko-en e, se houver tempo, Monte Shosha/Engyo-ji | Shinkansen: cerca de 50 min; trem local: aproximadamente 1h30; estimar **1h15–1h45 porta a porta** usando Shinkansen | **Possível, com prioridade cultural alta — dia inteiro.** Vale se o castelo for uma prioridade forte; porém ocupa praticamente o único dia completo de Osaka. Tratar como alternativa ao dia urbano de Osaka, não como acréscimo automático. |
 | Osaka | **Kobe** | Bairro histórico Kitano/Ijinkan, porto, Chinatown e jardins/teleférico de Nunobiki | JR Osaka–Sannomiya: cerca de 25 min; estimar **45–75 min porta a porta** | **Opcional — meio dia a dia inteiro.** Acesso fácil e bom contraste portuário/arquitetônico, mas, dado o foco em história tradicional, fica atrás de Himeji. Escolher Kobe ou Himeji, não presumir que ambos cabem no mesmo dia livre. |
@@ -323,7 +323,7 @@ Esta seção fica imediatamente após **Cidades-base e noites** para permitir a 
 
 ### Destinos que não devem virar bate-volta neste roteiro
 
-- **Kawaguchiko / Monte Fuji:** manter duas noites. A pernoite cria mais de uma janela de observação e reduz a dependência de um único período de céu limpo; não substituir por excursão de ida e volta desde Tóquio.
+- **Kawaguchiko / Monte Fuji:** manter duas noites. A noite cria mais de uma janela de observação e reduz a dependência de um único período de céu limpo; não substituir por excursão de ida e volta desde Tóquio.
 - **Hakone:** manter uma noite entre Kawaguchiko e Takayama, como transição e experiência de ryokan/onsen; não voltar a Tóquio para visitá-la.
 - **Tóquio:** com apenas duas noites e chegada internacional, não acrescentar Kamakura ou Nikko nesta versão. Priorizar adaptação e atrações selecionadas da própria cidade.
 - **Shirakawa-go:** já foi posicionada como parada de passagem. Fazer também a ida e volta desde Takayama ou Kanazawa duplicaria deslocamento.
@@ -396,13 +396,13 @@ O catálogo abaixo combina o conteúdo por cidade com fichas visuais das atraç�
 
 ### Uji — bate-volta de meio dia desde Kyoto
 - Byodo-in, Ujigami-jinja, rio Uji, lojas tradicionais de chá e referências literárias do período Heian.
-- Priorizar a área central, que pode ser percorrida a pé a partir das estações; manter como passeio opcional de meio dia, sem pernoite.
+- Priorizar a área central, que pode ser percorrida a pé a partir das estações; manter como passeio opcional de meio dia, sem hospedagem.
 - Fonte de acesso e contexto: [JNTO — Uji](https://www.japan.travel/en/spot/2017/).
 
 ### Hiroshima e Miyajima
 - Hiroshima: Parque Memorial da Paz e museu, com tempo para visita respeitosa e sem pressa.
 - Miyajima: santuário Itsukushima e área histórica; excursão de dia inteiro, considerando trem local e ferry.
-- Um ou dois pernoites em Hiroshima, conforme a inclusão de Miyajima e horários.
+- Um ou dois noites em Hiroshima, conforme a inclusão de Miyajima e horários.
 
 ### Osaka
 - Estadia curta para gastronomia, bairros e atrações selecionadas.
@@ -821,11 +821,11 @@ Hakone permanece **entre Kawaguchiko e Takayama**, sem retorno a Tóquio.
 
 ### Trecho Takayama — Shirakawa-go — Kanazawa
 
-**Decisão para esta versão:** manter ônibus rodoviário em sentido único, com parada de algumas horas em Shirakawa-go, evitando voltar pelo mesmo caminho. Não incluir hospedagem na vila: Nagoya é a única parada adicional com pernoite aprovada. O guia oficial de Kanazawa apresenta serviços Kanazawa–Shirakawa-go–Takayama, horários de exemplo, tarifas indicativas e informa que muitos serviços exigem reserva: [Visit Kanazawa — ônibus para Shirakawa-go e Takayama](https://visitkanazawa.jp/en/activities/detail_989.html). A Nohi Bus também descreve o acesso de Takayama a Shirakawa-go e conexões para Kanazawa/Toyama: [Nohi Bus — Takayama/Shirakawago/Kanazawa](https://www.nouhibus.co.jp/highwaybus/toyama_en/).
+**Decisão para esta versão:** manter ônibus rodoviário em sentido único, com parada de algumas horas em Shirakawa-go, evitando voltar pelo mesmo caminho. Não incluir hospedagem na vila: Nagoya é a única parada adicional com noite aprovada. O guia oficial de Kanazawa apresenta serviços Kanazawa–Shirakawa-go–Takayama, horários de exemplo, tarifas indicativas e informa que muitos serviços exigem reserva: [Visit Kanazawa — ônibus para Shirakawa-go e Takayama](https://visitkanazawa.jp/en/activities/detail_989.html). A Nohi Bus também descreve o acesso de Takayama a Shirakawa-go e conexões para Kanazawa/Toyama: [Nohi Bus — Takayama/Shirakawago/Kanazawa](https://www.nouhibus.co.jp/highwaybus/toyama_en/).
 
 - Confirmar horários e tarifas para o ano efetivo da viagem; os dados publicados podem mudar.
 - Verificar reserva obrigatória, limite de bagagem e guarda/envio de malas.
-- Se a parada em Shirakawa-go tornar o dia excessivo com malas, avaliar envio de bagagem entre hotéis ou serviço de guarda-volumes; não acrescentar pernoite na vila nesta versão.
+- Se a parada em Shirakawa-go tornar o dia excessivo com malas, avaliar envio de bagagem entre hotéis ou serviço de guarda-volumes; não acrescentar noite na vila nesta versão.
 
 ### Comparação porta a porta preliminar
 
@@ -892,12 +892,12 @@ Hakone permanece **entre Kawaguchiko e Takayama**, sem retorno a Tóquio.
 | Viagem em padrão confortável, sem compras, antes da contingência | R$27.200–38.450 | R$54.400–76.900 |
 | **Com reserva de segurança de 10%** | **R$30.000–42.300** | **R$60.000–84.600** |
 
-**Referência de planejamento arredondada:** **R$30–42 mil por pessoa** ou **R$60–85 mil para duas pessoas compartilhando quarto**. A faixa é ampla porque Kyoto em novembro, o ryokan de Hakone e a tarifa aérea open jaw podem alterar bastante o total. Não inclui compras, upgrades de classe ou restaurantes especiais. A estimativa considera exclusivamente as 19 noites do roteiro-base, com Nagoya como única parada adicional com pernoite.
+**Referência de planejamento arredondada:** **R$30–42 mil por pessoa** ou **R$60–85 mil para duas pessoas compartilhando quarto**. A faixa é ampla porque Kyoto em novembro, o ryokan de Hakone e a tarifa aérea open jaw podem alterar bastante o total. Não inclui compras, upgrades de classe ou restaurantes especiais. A estimativa considera exclusivamente as 19 noites do roteiro-base, com Nagoya como única parada adicional com noite.
 
-### Decisão sobre pernoites adicionais
-- **Nagoya — única parada adicional com pernoite:** manter 1 noite entre Hakone e Takayama. Essa é a única alteração de hospedagem aprovada nesta revisão; a noite já está incluída nas 19 noites e no orçamento-base.
-- **Shirakawa-go — somente parada diurna de passagem:** manter a visita de algumas horas no trecho Takayama → Shirakawa-go → Kanazawa. Não incluir pernoite em minshuku nesta versão e não acrescentar custo ou noite adicional.
-- **Tsuruga — somente conexão ferroviária:** manter a troca de trem entre Kanazawa e Kyoto, sem visita programada nem pernoite.
+### Decisão sobre noites adicionais
+- **Nagoya — única parada adicional com noite:** manter 1 noite entre Hakone e Takayama. Essa é a única alteração de hospedagem aprovada nesta revisão; a noite já está incluída nas 19 noites e no orçamento-base.
+- **Shirakawa-go — somente parada diurna de passagem:** manter a visita de algumas horas no trecho Takayama → Shirakawa-go → Kanazawa. Não incluir noite em minshuku nesta versão e não acrescentar custo ou noite adicional.
+- **Tsuruga — somente conexão ferroviária:** manter a troca de trem entre Kanazawa e Kyoto, sem visita programada nem noite.
 
 ### Sazonalidade e preços
 Novembro é período de procura elevada, especialmente em Kyoto. Dados de 2026 indicaram diária média estimada de ¥25.800 em Kyoto e ¥18.700 em Tóquio; outro levantamento apontou preços listados em Kyoto cerca de 1,7 vez maiores em novembro do que em agosto. São referências de mercado, não preços de 2027. Reservar hospedagens canceláveis com antecedência e revalidar o calendário de koyo antes de travar a sequência. [HotelBank — ADR de novembro de 2026](https://en.hotelbank.jp/seasonal-events/november-2026-three-day-weekend-autumn-leaves-demand/); [HotelBank — sazonalidade de hospedagem em Kyoto](https://en.hotelbank.jp/travel-styles/japan-autumn-leaves-2026-peak-dates-kyoto-hotels-1-72x/).
@@ -915,9 +915,9 @@ Novembro é período de procura elevada, especialmente em Kyoto. Dados de 2026 i
 ### Entrada, passaporte e conexões
 
 - Confirmar regras de entrada para brasileiros em fontes oficiais japonesas e validade do passaporte antes da compra.
-- Verificar eventuais requisitos de trânsito de cada país de conexão, inclusive em conexão airside, bilhetes separados, troca de aeroporto, pernoite e retirada de bagagem.
+- Verificar eventuais requisitos de trânsito de cada país de conexão, inclusive em conexão airside, bilhetes separados, troca de aeroporto, noite e retirada de bagagem.
 
-**Ponto a confirmar:** o texto-fonte ainda não traz uma determinação final de visto/isenção para brasileiros. Antes de comprar, consultar fonte oficial japonesa e confirmar validade do passaporte, condições de entrada e eventuais procedimentos aplicáveis. Para cada escala, verificar país de trânsito, bilhete único ou separado, troca de aeroporto, pernoite, retirada de bagagem e possibilidade de sair da área internacional. Não presumir que conexão airside dispense visto.
+**Ponto a confirmar:** o texto-fonte ainda não traz uma determinação final de visto/isenção para brasileiros. Antes de comprar, consultar fonte oficial japonesa e confirmar validade do passaporte, condições de entrada e eventuais procedimentos aplicáveis. Para cada escala, verificar país de trânsito, bilhete único ou separado, troca de aeroporto, noite, retirada de bagagem e possibilidade de sair da área internacional. Não presumir que conexão airside dispense visto.
 
 ### 17. Segurança, saúde, cultura, contatos e contingências
 
@@ -1016,7 +1016,7 @@ Esta seção é uma referência de destino desejado, não uma decisão de datas,
 - [ ] Conferir previsão do tempo e câmeras de Kawaguchiko próximo à partida; manter as duas noites para aumentar oportunidades, sem promessa de vista.
 - [ ] Validar horários de Tóquio–Kawaguchiko e Kawaguchiko–Hakone via Gotemba para as datas selecionadas.
 - [ ] Validar os horários Hakone–Odawara–Nagoya e Nagoya–Takayama, preservando a noite de conexão proposta em Nagoya; confirmar serviço Hikari que pare em Odawara e assentos no Limited Express Hida.
-- [ ] Validar reserva e bagagem no trecho Takayama–Shirakawa-go–Kanazawa; manter a visita diurna sem pernoite e organizar envio/guarda de bagagem se necessário.
+- [ ] Validar reserva e bagagem no trecho Takayama–Shirakawa-go–Kanazawa; manter a visita diurna sem hospedagem e organizar envio/guarda de bagagem se necessário.
 - [ ] Validar Kanazawa–Tsuruga–Kyoto e os demais horários ferroviários.
 - [ ] Reconfirmar tempos porta a porta e horários dos bate-voltas Kyoto–Nara, Kyoto–Uji e Hiroshima–Miyajima.
 - [ ] Decidir se o único dia livre de Osaka será dedicado à cidade, a Himeji (prioridade histórica) ou a Kobe; não assumir que os dois bate-voltas cabem juntos.
@@ -1032,7 +1032,7 @@ Esta seção é uma referência de destino desejado, não uma decisão de datas,
 - **12/12/2026 — aplicação editorial da Skill 1.33:** atrações e gastronomia separadas; classificação de acesso/excursões reposicionada; galeria de abertura e imagens culinárias atualizadas; fotografias de atrações transferidas para a seção de atrações; créditos e licenças revisados. Rotas, bases, noites e decisões preservadas.
 
 - **12/12/2026 — revisão editorial:** alinhadas as janelas comparativas de primavera e outono a 19 noites (25/03–13/04/2027 e 08–27/11/2027, respectivamente), mantendo a primavera como cenário ilustrativo e o outono como estação principal. O comparativo detalhado passou a subtítulo da seção sazonal; mapas e fotografias foram retirados do índice de fontes, pois já têm seções próprias de mapas e créditos. Nenhuma rota, base ou reserva foi alterada.
-- **11/12/2026 — conexões e orçamento:** após revisão do deslocamento Hakone–Takayama, foi criada uma **variante de planejamento** com 1 noite em Nagoya, dividindo a viagem em Hakone–Odawara–Nagoya e Nagoya–Takayama. A rota passa a 19 noites (08–27/11/2027) e 23 dias porta a porta no cenário-base. Shirakawa-go continua como parada diurna, com uma noite em minshuku avaliada como extensão opcional; Tsuruga permanece conexão ferroviária, sem pernoite recomendado. Nenhuma dessas alterações deve ser tratada como reserva ou decisão final até confirmação do usuário.
+- **11/12/2026 — conexões e orçamento:** após revisão do deslocamento Hakone–Takayama, foi criada uma **variante de planejamento** com 1 noite em Nagoya, dividindo a viagem em Hakone–Odawara–Nagoya e Nagoya–Takayama. A rota passa a 19 noites (08–27/11/2027) e 23 dias porta a porta no cenário-base. Shirakawa-go continua como parada diurna, com uma noite em minshuku avaliada como extensão opcional; Tsuruga permanece conexão ferroviária, sem hospedagem recomendado. Nenhuma dessas alterações deve ser tratada como reserva ou decisão final até confirmação do usuário.
 - **11/12/2026 — orçamento:** incluído orçamento preliminar para duas pessoas compartilhando quarto e equivalente por pessoa: R$60–85 mil para duas pessoas com contingência de 10%, incluindo voos estimados desde Recife, 19 noites, transporte, alimentação, atrações, seguro e internet. A tarifa aérea open jaw ainda não foi localizada como cotação exata; foi usada uma referência REC–Tóquio de ida e volta como base de provisão. Compras não incluídas.
 
 
@@ -1042,9 +1042,9 @@ Esta seção é uma referência de destino desejado, não uma decisão de datas,
 
 - **11/12/2026 — apresentação visual:** adicionada galeria fotográfica de Tóquio, Fuji, Hakone, Takayama, Shirakawa-go, Kanazawa, Kyoto, Nara, Hiroshima e Osaka, com créditos, links de origem e licenças Creative Commons. A Skill foi atualizada para padronizar o uso responsável de fotografias nos documentos das viagens.
 
-- **11/12/2026 — seção de bate-voltas:** adicionada seção específica logo após a tabela de cidades-base e noites. Nara e Uji foram avaliadas desde Kyoto; Miyajima desde Hiroshima; Himeji e Kobe como alternativas desde Osaka; Shirakawa-go foi mantida como parada de passagem entre Takayama e Kanazawa. Kawaguchiko e Hakone permanecem com pernoite. Uji foi incluída como opção de meio dia no calendário, sem aumentar noites nem alterar a rota principal.
+- **11/12/2026 — seção de bate-voltas:** adicionada seção específica logo após a tabela de cidades-base e noites. Nara e Uji foram avaliadas desde Kyoto; Miyajima desde Hiroshima; Himeji e Kobe como alternativas desde Osaka; Shirakawa-go foi mantida como parada de passagem entre Takayama e Kanazawa. Kawaguchiko e Hakone permanecem com noite. Uji foi incluída como opção de meio dia no calendário, sem aumentar noites nem alterar a rota principal.
 
-- **11/12/2026 — decisão sobre paradas adicionais:** o usuário confirmou incluir somente Nagoya como parada adicional com pernoite. Manter 1 noite em Nagoya entre Hakone e Takayama; Shirakawa-go permanece exclusivamente como parada diurna de passagem no trecho Takayama–Kanazawa, sem hospedagem; Tsuruga permanece somente conexão ferroviária Kanazawa–Kyoto. O roteiro continua com 19 noites e o orçamento-base não recebe noites/custos extras. Não há reservas.
+- **11/12/2026 — decisão sobre paradas adicionais:** o usuário confirmou incluir somente Nagoya como parada adicional com noite. Manter 1 noite em Nagoya entre Hakone e Takayama; Shirakawa-go permanece exclusivamente como parada diurna de passagem no trecho Takayama–Kanazawa, sem hospedagem; Tsuruga permanece somente conexão ferroviária Kanazawa–Kyoto. O roteiro continua com 19 noites e o orçamento-base não recebe noites/custos extras. Não há reservas.
 
 **11/12/2026 — padronização conforme Skill v1.21.** Reorganizadas as informações existentes na sequência universal de 16 seções; incluída classificação preliminar A–E; ampliados critérios de hospedagem por base, mantendo quarto e banheiro privativos como requisitos; reunidos mapas e galeria; separados transportes, orçamento, documentos, segurança, fontes e pendências. Preservados o outono/2027 como estação principal, a variante com uma noite em Nagoya, Shirakawa-go como parada diurna, Tsuruga como conexão, 19 noites no Japão, orçamento existente e Okinawa como viagem futura/alternativa. Nenhuma reserva, nova cidade-base ou mudança de estação foi aprovada.
 
