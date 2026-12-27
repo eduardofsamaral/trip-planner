@@ -269,7 +269,7 @@ function getJsonPointerValue(root: unknown, pointer: string): unknown {
   let current = root;
   for (const part of pointerParts(pointer)) {
     if (Array.isArray(current)) {
-      if (!/^(0|[1-9]\\d*)$/.test(part)) return undefined;
+      if (!/^(0|[1-9]\d*)$/.test(part)) return undefined;
       current = current[Number(part)];
     } else if (typeof current === "object" && current !== null) {
       current = (current as Record<string, unknown>)[part];
@@ -561,7 +561,7 @@ function setJsonPointer(target: Record<string, unknown>, pointer: string, value:
   let current: unknown = target;
   for (const part of parts.slice(0, -1)) {
     if (Array.isArray(current)) {
-      if (!/^(0|[1-9]\\d*)$/.test(part)) return false;
+      if (!/^(0|[1-9]\d*)$/.test(part)) return false;
       const index = Number(part);
       if (index >= current.length) return false;
       current = current[index];
@@ -576,7 +576,7 @@ function setJsonPointer(target: Record<string, unknown>, pointer: string, value:
   const finalKey = parts.at(-1)!;
   if (["id", "type", "scope", "trip_id", "schema_version"].includes(finalKey)) return false;
   if (Array.isArray(current)) {
-    if (!/^(0|[1-9]\\d*)$/.test(finalKey)) return false;
+    if (!/^(0|[1-9]\d*)$/.test(finalKey)) return false;
     const index = Number(finalKey);
     if (index >= current.length) return false;
     const existing = current[index];
