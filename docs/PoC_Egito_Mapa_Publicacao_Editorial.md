@@ -1,6 +1,6 @@
 # Mapa de publicação e transformação editorial — PoC do Egito
 
-**Versão:** 0.2 — inventário dos cinco blocos PUBLIC e atualização do estado após o primeiro agregado editorial  
+**Versão:** 0.3 — publicação individual das 15 fichas tipadas, mantendo a cobertura global parcial  
 **Data:** 27/12/2026  
 **Base:** `main` após PR #424, commit `5473ebcc2746a847f6aaab2020793495014987035ed998677824e687d5c36784`  
 **Fonte protegida:** `trips/egito.md`, SHA-256 `421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e`  
@@ -96,7 +96,7 @@ Não se deve executar Liquid, renderizar HTML legado, inferir dados por heading/
 | E | Composição dos registros editoriais no preview | Cinco blocos cobertos, estado deixa de ser partial somente quando cobertura estiver completa e validada |
 | F | Comparação editorial/funcional e inspeção visual | DOM, acessibilidade, responsividade e conteúdo equivalentes; sem deploy nesta PoC |
 
-A primeira implementação começou parcialmente pelo PUBLIC-01: a PR #424 persistiu três fichas `CityEditorial` ligadas a Place/VisitGroup, mas não estruturou o bloco integralmente. O recorte representativo, os localizadores por ocorrência e os bloqueios para o dry-run estão detalhados em [Recorte de ocorrências — PUBLIC-01](PoC_Egito_Public01_Recorte.md). Não converter todas as ocorrências em um único lote.
+A implementação atual persiste e publica individualmente 15 fichas tipadas de PUBLIC-01: 3 `CityEditorial`, 9 `AttractionEditorial`, 1 `FoodEditorial`, 1 `RestaurantEditorial` e 1 `StayEditorial`. As 15 unidades estão marcadas como `migrated` no Publication Plan, com referências tipadas e proveniência. Isso não conclui PUBLIC-01: logística local, outras fichas, narrativa e conteúdo comparativo ainda precisam de conciliação. PUBLIC-02–05 continuam sem migração estruturada. O preview exibe as 15 fichas e mantém o inventário global em `partial`.
 
 ## 7. Critérios de conclusão deste mapa
 
@@ -105,4 +105,4 @@ A primeira implementação começou parcialmente pelo PUBLIC-01: a PR #424 persi
 - Cada família foi classificada como dado canônico, ficha editorial tipada, narrativa, evidência ou metadado de publicação.
 - Ausências contratuais e limites de agregação foram explicitados; não se introduziu um tipo genérico de conteúdo.
 - Fonte legada, dataset canônico, schemas, componentes, site e deploy permanecem inalterados nesta etapa.
-- A PR #424 persistiu apenas três fichas CityEditorial; nenhuma conversão real de atração, gastronomia, restaurante, hospedagem ou dos blocos PUBLIC-02–05 foi executada. A fonte legada permanece inalterada.
+- As 15 fichas tipadas existentes foram promovidas individualmente após validação de schema, referências e proveniência; 9 atrações, 3 cidades, 1 ficha gastronômica, 1 restaurante e 1 hospedagem aparecem no preview. A cobertura de PUBLIC-01 permanece parcial e PUBLIC-02–05 continuam pendentes. A fonte legada permanece inalterada.

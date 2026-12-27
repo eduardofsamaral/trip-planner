@@ -42,7 +42,7 @@ describe("Egypt typed editorial aggregate", () => {
     }
   });
 
-  it("composes the explicit Egypt Publication Plan without reading Markdown or using marker counts", () => {
+  it("publishes the 15 individually migrated Egypt fiches while keeping the wider inventory partial", () => {
     const loaded = loadTripDataset({
       manifestYaml: read("data/trips/egito/manifest.yaml"),
       sharedAggregateYamls: [read("data/trips/egito/shared.yaml"), read("data/trips/egito/shared-editorial.yaml")],
@@ -66,15 +66,22 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "incomplete",
       publicEditorialUnitCount: 15,
-      migratedEditorialUnitCount: 0,
-      pendingEditorialUnitCount: 15,
+      migratedEditorialUnitCount: 15,
+      pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 0,
+      editorialRecordCount: 15,
     });
-    expect(publication.editorialItems).toHaveLength(0);
-    expect(publication.editorialPreviewItems).toHaveLength(15);
-    expect(publication.editorialPreviewItems.every((record) => record.type.endsWith("Editorial"))).toBe(true);
+    expect(publication.editorialItems).toHaveLength(15);
+    expect(publication.editorialItems.every((record) => record.type.endsWith("Editorial"))).toBe(true);
+    expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
+      CityEditorial: 3,
+      AttractionEditorial: 9,
+      FoodEditorial: 1,
+      RestaurantEditorial: 1,
+      StayEditorial: 1,
+    });
+    expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.trip.id).toBe("egypt-2027");
     expect(publication.visitGroups.filter((item) => item.groupType === "base")).toHaveLength(3);
     expect(publication.visitGroups.filter((item) => item.groupType === "transit_connection")).toHaveLength(1);

@@ -59,7 +59,7 @@ O plano organiza conteúdo, mas não contém HTML, Liquid, classes CSS, nomes de
 
 ### Egito
 
-O dataset já contém registros canônicos, três fichas CityEditorial e registros editoriais iniciais de atração, gastronomia, restaurante e hospedagem. A migração pública permanece incompleta. O plano estruturado deverá representar individualmente o conteúdo migrado e as unidades ainda pendentes dos cinco blocos públicos, sem usar os marcadores como fonte de cobertura.
+O dataset contém registros canônicos e 15 fichas editoriais tipadas: 3 CityEditorial, 9 AttractionEditorial, 1 FoodEditorial, 1 RestaurantEditorial e 1 StayEditorial. As 15 unidades estão migradas e são exibidas individualmente no preview. A cobertura global permanece parcial: PUBLIC-01 ainda contém conteúdo sem conciliação, e PUBLIC-02–05 precisam ser migrados para estruturas tipadas/narrativas. O estado `ready` continua bloqueado até a cobertura integral, sem usar os marcadores Markdown como fonte de seleção.
 
 ### Marrocos
 
