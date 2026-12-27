@@ -36,58 +36,33 @@ A sequência abaixo é a ordem de referência. Seções condicionais podem ser o
 
 ## 3. Ordem canônica da página
 
-### 3.1 Abertura da viagem
+A ordem prioriza a compreensão da viagem como experiência antes do aprofundamento de decisões e execução. O template compartilhado controla esta sequência; o Publication Plan declara a presença e a disponibilidade dos blocos, sem permitir que o renderer deduza ordem a partir do Markdown.
 
-A abertura é o primeiro bloco da página e apresenta, nesta ordem:
+### 3.1 Abertura
 
-1. Galeria principal com **cinco imagens** relevantes à identidade e ao percurso da viagem, quando houver mídia pública suficiente. Aplicar fallback documentado quando não houver cinco imagens válidas; não repetir imagens apenas para completar a quantidade.
+Apresentar, nesta ordem:
+1. Galeria principal, preferencialmente com cinco imagens relevantes quando houver mídia pública suficiente; não repetir imagens para completar quantidade.
 2. Título da viagem.
-3. Subtítulo e descrição editorial concisa, quando disponíveis.
-4. Exatamente quatro chips simples, sem card, painel ou contêiner visual envolvendo o conjunto, nesta ordem fixa:
-   - **Período:** datas de início e término;
-   - **Noites:** total de pernoites efetivamente planejados;
-   - **Hospedagens:** quantidade de estadias planejadas;
-   - **Orçamento:** faixa ou total estimado, com moeda explícita e escopo do grupo quando necessário.
+3. Descrição/síntese editorial.
+4. Exatamente quatro chips simples, sem card ou painel envolvendo o conjunto, nesta ordem: **Período**, **Noites**, **Hospedagens** e **Orçamento**.
 
-Os valores devem ser curtos e inequívocos (por exemplo, “13 noites”, “4 hospedagens” e “R$ 37.200–54.000 · casal”). Os dados devem ser derivados de fontes estruturadas e rastreáveis. Não acrescentar nesta faixa duração em dias, cidades-base, origem/retorno, estados de pesquisa ou outros indicadores. Não renderizar TripFacts ou indicadores antigos em paralelo.
+A situação de visto para brasileiros deve aparecer próxima aos chips como aviso compacto ou indicador secundário, sem criar um quinto chip nem substituir um dos quatro. A mensagem deve distinguir visto obrigatório, dispensa, autorização eletrônica ou outra modalidade conforme dados estruturados e fontes atuais. Procedimentos, documentos, custos, validade e ressalvas ficam em Preparação e informações práticas. Não inferir nem hardcodear a situação documental no componente; sem registro estruturado confiável, não exibir uma conclusão e manter a lacuna no inventário de migração.
 
-A galeria pode ser omitida apenas quando não houver mídia pública válida; os quatro chips continuam sujeitos à disponibilidade real dos dados. Não inventar valores para completar a abertura.
+### 3.2 Percurso e mapa
 
-### 3.2 Decisão sazonal
-
-Quando a sazonalidade for relevante e houver comparação suficientemente pesquisada, apresentar a decisão sazonal logo após a abertura:
-- janela recomendada e alternativa principal;
-- vantagens e desvantagens decisivas;
-- recomendação explícita e justificativa;
-- riscos, limitações ou dependências que possam alterar a escolha.
-
-Usar o comparativo visual compacto definido pela Skill. Não publicar inventário extenso de critérios nem repetir a decisão em vários pontos da página. Quando a seção não se aplicar ou a evidência for insuficiente, omiti-la sem placeholder.
-
-### 3.3 Percurso e mapa
-
-Apresentar a visão geográfica global antes dos detalhes locais:
-- mapa incorporado com os locais e agrupamentos relevantes;
-- sequência real do percurso, respeitando a ordem de visita;
+Apresentar a visão geográfica panorâmica antes dos detalhes locais:
+- mapa global com os locais e agrupamentos relevantes;
+- sequência real do percurso;
 - cidades-base, circuitos itinerantes e agrupamentos regionais identificados como tipos distintos;
-- resumo visual da rota e das conexões necessárias.
+- resumo de conexões e distribuição de noites apenas quando contribuir para compreender a configuração da viagem.
 
-O mapa e a sequência devem refletir os dados estruturados. Não inferir coordenadas, ordem ou duração a partir de texto. O circuito itinerante é uma etapa própria do percurso, não uma cidade-base nem um simples transfer entre bases.
+Esta seção responde por onde a viagem passa e como seus destinos se relacionam. Não é o calendário nem a logística operacional detalhada. O mapa e a sequência devem refletir dados estruturados; não inferir coordenadas, ordem ou duração a partir de texto.
 
-O resumo global de bate-voltas e extensões, quando útil, é panorâmico: origem, destino, retorno, período e estado explícito. A ficha completa, logística, duração porta a porta, custos e alternativas permanecem no agrupamento da cidade-base de origem.
+Bate-voltas e extensões podem aparecer em síntese panorâmica quando isso ajudar a entender a rota. A ficha completa, logística, duração porta a porta, custos e alternativas permanecem no agrupamento da cidade-base de origem.
 
-### 3.4 Informações transversais do percurso
+### 3.3 Agrupamentos
 
-Depois do mapa e antes dos detalhes por agrupamento, apresentar os blocos operacionais que atravessam a viagem:
-- voos internacionais de ida e retorno;
-- transfers e deslocamentos intermunicipais entre agrupamentos;
-- resumo consolidado de transporte e conexões;
-- avisos transversais de logística que afetem mais de uma etapa.
-
-Não colocar aqui o transporte urbano de uma cidade nem os detalhes de um circuito itinerante: pertencem aos respectivos agrupamentos. O resumo pode sintetizar conexões, mas não duplicar suas fichas completas. Omitir blocos sem conteúdo relevante.
-
-### 3.5 Agrupamentos de visita — cidades-base, circuitos e regiões
-
-Os agrupamentos são apresentados em um único conjunto de tabs de primeiro nível, na ordem real do percurso, quando houver dois ou mais agrupamentos principais. Com apenas um agrupamento, apresentar o conteúdo diretamente, sem criar tabs artificiais.
+Apresentar cidades-base, circuitos itinerantes e regiões em um único conjunto de abas de primeiro nível, na ordem real do percurso, quando houver dois ou mais agrupamentos principais. Com apenas um agrupamento, apresentar o conteúdo diretamente, sem tabs artificiais.
 
 Tipos possíveis:
 - cidade-base;
@@ -97,12 +72,11 @@ Tipos possíveis:
 
 Bate-voltas pertencem à cidade-base de origem. Paradas de passagem permanecem associadas à etapa correspondente. Conexões técnicas não se tornam agrupamentos turísticos apenas por envolverem pernoite.
 
-Cada tab possui cabeçalho próprio, com título, descrição/função e metadados compatíveis com seu tipo. Cidade-base e circuito compartilham hierarquia e escala de cabeçalho, mas mantêm identidade visual e conteúdo específicos. O circuito deve ter identidade cromática semântica própria, usando tokens acessíveis.
+Cada agrupamento mantém conteúdo e composição próprios, conforme seu tipo. A ordem interna dos agrupamentos é definida abaixo e pelos contratos editoriais de domínio; a ordem global não autoriza achatar fichas nem duplicar conteúdo local.
 
 #### Ordem interna da cidade-base
 
-O cabeçalho da cidade-base apresenta perfil, função no roteiro, permanência e logística de chegada/permanência. Abaixo dele, os blocos seguem esta ordem:
-
+O cabeçalho apresenta perfil, função no roteiro, permanência e logística de chegada/permanência. Os blocos seguem esta ordem:
 1. **Atrações e experiências.**
 2. **Gastronomia.**
 3. **Restaurantes**, como subseção própria e condicional.
@@ -110,38 +84,54 @@ O cabeçalho da cidade-base apresenta perfil, função no roteiro, permanência 
 5. **Bate-voltas e excursões**, vinculados à base de origem.
 6. **Transporte local**, quando houver informação operacional relevante.
 
-Atrações e experiências sempre precedem gastronomia. Pratos e experiências culinárias pertencem a Gastronomia; estabelecimentos pesquisados pertencem a Restaurantes. Hospedagem mantém fichas e critérios comparáveis próprios. Bate-voltas e excursões mantêm sua logística junto à base de origem, sem duplicação na visão global. Blocos sem conteúdo útil são omitidos, sem alterar a ordem relativa dos demais.
+Pratos e experiências culinárias pertencem a Gastronomia; estabelecimentos pesquisados pertencem a Restaurantes. Blocos sem conteúdo útil são omitidos sem alterar a ordem relativa dos demais.
 
 #### Ordem interna do circuito itinerante
 
 O circuito usa composição própria, sem simular uma cidade-base:
-1. perfil, função e duração total;
+1. perfil, função e duração;
 2. sequência de etapas e deslocamentos;
 3. atrações e experiências vinculadas à etapa geográfica correta;
-4. pernoites e hospedagens do percurso;
+4. pernoites e hospedagens;
 5. alimentação e serviços incluídos, quando relevantes;
 6. transporte, operador, veículo, bagagem, segurança e contingências;
 7. integração com os agrupamentos de entrada e saída.
 
-A ordem pode ser ajustada para refletir a sequência operacional real do circuito, desde que preserve a lógica cronológica e a rastreabilidade. Não criar bairros, transporte urbano ou subseções sem pertinência.
+A sequência deve preservar a lógica cronológica e a rastreabilidade.
 
 #### Agrupamento regional
 
-A estrutura deve refletir a geografia e a lógica de visita reais, identificar localidades, pernoites e origem dos deslocamentos, sem fingir que existe uma cidade-base dominante. Aplicar a precedência de atrações sobre gastronomia quando ambas estiverem presentes.
+A estrutura reflete a geografia e a lógica de visita reais, identifica localidades, pernoites e origem dos deslocamentos, sem simular uma cidade-base dominante.
 
-### 3.6 Execução detalhada da viagem
+### 3.4 Decisão sazonal
 
-Depois dos agrupamentos, apresentar as informações consolidadas necessárias para executar o roteiro:
+Quando houver análise relevante e suficientemente pesquisada, apresentar período recomendado, justificativa, alternativa principal, vantagens, desvantagens, riscos e dependências. Esta seção vem depois dos agrupamentos: a abertura, o percurso e o conteúdo turístico já terão apresentado o que a viagem oferece.
+
+Se não houver comparação útil ou evidência suficiente, omitir a seção sem placeholder. Não transformar a decisão sazonal em inventário metodológico nem repetir a mesma justificativa em vários pontos.
+
+### 3.5 Informações transversais
+
+Reunir informações que atravessam mais de um agrupamento ou afetam a viagem como um todo, conforme aplicável:
+- voos internacionais de ida e retorno;
+- deslocamentos e transfers entre cidades-base, circuitos ou regiões;
+- requisitos e decisões comuns a mais de uma etapa;
+- comparações consolidadas que realmente envolvam vários agrupamentos.
+
+Não incluir transporte urbano de uma cidade nem detalhes operacionais internos de um circuito; esses conteúdos pertencem aos agrupamentos. Omitir blocos sem conteúdo relevante.
+
+### 3.6 Execução detalhada
+
+Apresentar como realizar a viagem:
 - calendário ou roteiro dia a dia, quando disponível e útil;
 - sequência cronológica e referências às atividades e trechos;
-- detalhes consolidados de transporte que não pertençam exclusivamente a um agrupamento;
-- comparações transversais necessárias à decisão.
+- logística operacional integrada;
+- mapas complementares necessários à execução.
 
-O calendário referencia atividades, excursões e trechos tipados; não duplica suas fichas editoriais. Se uma informação já estiver detalhada em um agrupamento, o calendário apresenta apenas a síntese e a referência correspondente.
+Distinguir esta seção do Percurso e mapa: aqui o foco é calendário e operação, não a visão geográfica panorâmica. O calendário referencia atividades, excursões e trechos; não duplica suas fichas editoriais. Quando um detalhe já estiver em um agrupamento, apresentar síntese e referência.
 
 ### 3.7 Orçamento detalhado
 
-Apresentar a consolidação financeira depois da visão de percurso e dos detalhes dos agrupamentos:
+Apresentar custos consolidados depois da configuração da viagem e da execução:
 - total estimado e escopo do grupo;
 - categorias e subtotais;
 - moeda, premissas, inclusões e exclusões;
@@ -149,24 +139,17 @@ Apresentar a consolidação financeira depois da visão de percurso e dos detalh
 - estados de confirmação, estimativa ou pendência;
 - fontes e data de consulta relevantes.
 
-O chip da abertura é apenas uma síntese. Não repetir a mesma faixa como um segundo painel resumido antes da seção detalhada. O orçamento não deve anteceder a apresentação da viagem.
+O chip da abertura é apenas síntese. A seção detalhada não deve repetir um segundo painel resumido antes da decomposição financeira.
 
 ### 3.8 Preparação e informações práticas
 
-Reunir as orientações transversais que ajudam o viajante a preparar e executar a viagem:
-- documentos, vistos e regras de entrada;
-- saúde e segurança;
-- cultura, etiqueta e cuidados locais;
-- acessibilidade e necessidades específicas, quando pesquisadas;
-- contatos de emergência e assistência consular;
-- conectividade, pagamentos e outros serviços práticos, quando relevantes;
-- contingências, alertas e pendências acionáveis.
+Reunir documentos, vistos e procedimentos de entrada, seguro, saúde, segurança, cultura, acessibilidade, contatos de emergência, conectividade, pagamentos e contingências, conforme aplicável.
 
-Organizar por tema, com hierarquia clara. Alertas críticos ou condições que alterem uma decisão devem aparecer também junto ao trecho afetado, com referência à informação completa aqui quando necessário. Não presumir ausência de risco, acessibilidade ou exigência documental.
+A sinalização compacta de visto na abertura não substitui os detalhes aqui. Alertas críticos que alterem uma decisão ou a execução também podem ser contextualizados junto ao trecho afetado, com referência à informação completa. Não presumir ausência de risco ou exigência documental.
 
 ### 3.9 Fontes e pendências
 
-Fontes, proveniência e data de consulta devem acompanhar a informação a que dão suporte e, quando necessário, integrar uma área final de referências. Pendências públicas só aparecem quando tiverem consequência prática para o viajante. Inventários de migração, notas de auditoria, histórico editorial e metadados internos não fazem parte da página pública.
+Permanece ao final. As fontes, proveniência e datas de consulta acompanham as informações correspondentes e podem ser consolidadas aqui quando necessário. Pendências públicas só aparecem quando tiverem consequência prática para o viajante. Inventários de migração, histórico editorial e metadados internos não integram a página pública.
 
 ## 4. Regras de alocação e não duplicação
 
