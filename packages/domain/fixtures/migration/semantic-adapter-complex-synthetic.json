@@ -596,6 +596,45 @@
       "overnight": false,
       "connection_minutes": 90,
       "notes": "Conexão sintética; duração acima do mínimo."
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:route-stage:alpha-delta",
+      "type": "RouteStage",
+      "sequence": 1,
+      "from": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-alpha"
+      },
+      "to": {
+        "scope": "shared",
+        "type": "Place",
+        "id": "place:city:sample-delta"
+      },
+      "notes": ""
+    },
+    {
+      "scope": "trip",
+      "id": "synthetic-rich:editorial:city-alpha",
+      "type": "CityEditorial",
+      "title": "Cidade Alfa",
+      "subject_refs": [
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:sample-alpha"
+        }
+      ],
+      "summary": "",
+      "sections": {
+        "cultural_identity": "",
+        "heritage": [],
+        "atmosphere": "",
+        "gastronomy": [],
+        "experiences": [],
+        "route_role": ""
+      }
     }
   ],
   "rules": [
@@ -2895,6 +2934,532 @@
               "id": "synthetic-rich:emergency-contact:consular"
             },
             "path": "/verification_date"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-city-operations",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "route-city-operations-route_stage",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/route_stage"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "route-city-operations-route_stage-sequence",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/route_stage/sequence"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "RouteStage",
+          "id": "synthetic-rich:route-stage:alpha-delta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "RouteStage",
+              "id": "synthetic-rich:route-stage:alpha-delta"
+            },
+            "path": "/sequence"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-city-operations-route_stage-from",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/route_stage/from"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "RouteStage",
+          "id": "synthetic-rich:route-stage:alpha-delta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "RouteStage",
+              "id": "synthetic-rich:route-stage:alpha-delta"
+            },
+            "path": "/from"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-city-operations-route_stage-from-scope",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/route_stage/from/scope"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "route-city-operations-route_stage-from-type",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/route_stage/from/type"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "route-city-operations-route_stage-from-id",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/route_stage/from/id"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "route-city-operations-route_stage-to",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/route_stage/to"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "RouteStage",
+          "id": "synthetic-rich:route-stage:alpha-delta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "RouteStage",
+              "id": "synthetic-rich:route-stage:alpha-delta"
+            },
+            "path": "/to"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-city-operations-route_stage-to-scope",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/route_stage/to/scope"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "route-city-operations-route_stage-to-type",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/route_stage/to/type"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "route-city-operations-route_stage-to-id",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/route_stage/to/id"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "route-city-operations-route_stage-notes",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/route_stage/notes"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "RouteStage",
+          "id": "synthetic-rich:route-stage:alpha-delta"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "RouteStage",
+              "id": "synthetic-rich:route-stage:alpha-delta"
+            },
+            "path": "/notes"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-city-operations-city_editorial",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/city_editorial"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "route-city-operations-city_editorial-title",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/city_editorial/title"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "CityEditorial",
+          "id": "synthetic-rich:editorial:city-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "CityEditorial",
+              "id": "synthetic-rich:editorial:city-alpha"
+            },
+            "path": "/title"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-city-operations-city_editorial-summary",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/city_editorial/summary"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "CityEditorial",
+          "id": "synthetic-rich:editorial:city-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "CityEditorial",
+              "id": "synthetic-rich:editorial:city-alpha"
+            },
+            "path": "/summary"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-city-operations-city_editorial-sections",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/city_editorial/sections"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "route-city-operations-city_editorial-sections-cultural_identity",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/city_editorial/sections/cultural_identity"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "CityEditorial",
+          "id": "synthetic-rich:editorial:city-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "CityEditorial",
+              "id": "synthetic-rich:editorial:city-alpha"
+            },
+            "path": "/sections/cultural_identity"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-city-operations-city_editorial-sections-heritage",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/city_editorial/sections/heritage"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "CityEditorial",
+          "id": "synthetic-rich:editorial:city-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "CityEditorial",
+              "id": "synthetic-rich:editorial:city-alpha"
+            },
+            "path": "/sections/heritage"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-city-operations-city_editorial-sections-heritage-0",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/city_editorial/sections/heritage/0"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "route-city-operations-city_editorial-sections-atmosphere",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/city_editorial/sections/atmosphere"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "CityEditorial",
+          "id": "synthetic-rich:editorial:city-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "CityEditorial",
+              "id": "synthetic-rich:editorial:city-alpha"
+            },
+            "path": "/sections/atmosphere"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-city-operations-city_editorial-sections-gastronomy",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/city_editorial/sections/gastronomy"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "CityEditorial",
+          "id": "synthetic-rich:editorial:city-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "CityEditorial",
+              "id": "synthetic-rich:editorial:city-alpha"
+            },
+            "path": "/sections/gastronomy"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-city-operations-city_editorial-sections-gastronomy-0",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/city_editorial/sections/gastronomy/0"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "route-city-operations-city_editorial-sections-experiences",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/city_editorial/sections/experiences"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "CityEditorial",
+          "id": "synthetic-rich:editorial:city-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "CityEditorial",
+              "id": "synthetic-rich:editorial:city-alpha"
+            },
+            "path": "/sections/experiences"
+          },
+          "extract": {
+            "kind": "value"
+          }
+        }
+      ]
+    },
+    {
+      "id": "route-city-operations-city_editorial-sections-experiences-0",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/city_editorial/sections/experiences/0"
+      },
+      "classification": "editorial-metadata",
+      "review_state": "preserved-editorial"
+    },
+    {
+      "id": "route-city-operations-city_editorial-sections-route_role",
+      "version": "1.0",
+      "selector": {
+        "kind": "frontmatter",
+        "value": "/operations/city_editorial/sections/route_role"
+      },
+      "classification": "structured-data",
+      "review_state": "approved-manually",
+      "target_refs": [
+        {
+          "scope": "trip",
+          "type": "CityEditorial",
+          "id": "synthetic-rich:editorial:city-alpha"
+        }
+      ],
+      "field_mappings": [
+        {
+          "target": {
+            "kind": "record",
+            "reference": {
+              "scope": "trip",
+              "type": "CityEditorial",
+              "id": "synthetic-rich:editorial:city-alpha"
+            },
+            "path": "/sections/route_role"
           },
           "extract": {
             "kind": "value"
