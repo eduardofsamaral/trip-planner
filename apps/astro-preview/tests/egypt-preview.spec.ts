@@ -140,7 +140,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByTestId("budget-summary")).toContainText("US$");
   await expect(page.getByTestId("budget-summary")).toContainText("16.684");
   await expect(page.getByTestId("budget-summary")).toContainText("60");
-  await expect(budgetItems.filter({ hasText: "Orçamento · 2 pessoas · estimativa preliminar" })).toHaveCount(1);
+  await expect(page.getByTestId("budget-summary")).toContainText("Orçamento · 2 pessoas · estimativa parcial");
   await expect(budgetItems.filter({ hasText: "Ingresso de visitante estrangeiro adulto — Necrópole de Gizé" })).toContainText("EGP");
   await expect(budgetItems.filter({ hasText: "Adicional de visitante estrangeiro adulto — interior da Pirâmide de Quéops" })).toContainText("EGP");
   await expect(budgetItems.filter({ hasText: "Ingresso abrangente de visitante estrangeiro adulto — Saqqara e Museu Imhotep" })).toContainText("EGP");
