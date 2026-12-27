@@ -1,7 +1,7 @@
 # Composição editorial de publicação — PoC do Egito
 
-**Versão:** 0.3  
-**Status:** adaptador e preview Astro isolado integrados pela PR #422; três fichas `CityEditorial` parcialmente migradas pela PR #424. PUBLIC-01 permanece incompleto e a composição continua `partial`.  
+**Versão:** 0.3 — registro histórico da primeira fronteira de composição  
+**Status do snapshot:** adaptador e preview Astro isolado integrados pelas PRs #422–#433; o staging por marcadores foi uma fronteira transitória. A direção-alvo foi substituída pela [ADR de Publicação Estruturada](./ADR_Publicacao_Estruturada_Independente_do_Markdown.md). A migração pública do Egito permanece incompleta.  
 **Base de referência:** `main` após PR #424, commit `5473ebcc2746a847f6aaab2020793495014987035ed998677824e687d5c36784`.
 
 ## Objetivo
@@ -76,3 +76,18 @@ O preview Astro isolado está em `apps/astro-preview/` e consome o modelo de com
 ## Próximo gate
 
 A PR #424 integrou apenas três fichas `CityEditorial`; a rastreabilidade precisa distinguir bloco parcialmente estruturado de bloco integralmente estruturado. O próximo recorte de PUBLIC-01 deve mapear ocorrências de atração, gastronomia, restaurante e hospedagem, além de reutilizar a ficha de cidade existente. Antes do dry-run, o parser/adaptador precisa reconhecer de forma não executável e rastreável os blocos Liquid `{% capture %}` e as chamadas `{% include %}`; não usar texto bruto nem executar templates como substituto. A conversão deve ocorrer em memória, com IDs canônicos resolvidos, proveniência por campo e validação de schemas/relações. Só depois da revisão de paridade poderá ser proposta persistência em PR separada. Não alterar a fonte legada, o site Jekyll/GitHub Pages ou o deploy.
+
+
+## Decisão arquitetural posterior — Publication Plan estruturado
+
+A partir da ADR [Publicação estruturada independente do Markdown](./ADR_Publicacao_Estruturada_Independente_do_Markdown.md), o modelo descrito neste snapshot deixa de ser a direção-alvo para seleção e cobertura. A composição Astro deverá receber `DomainDataset + PublicationPlan`, sem `PublicationStage`.
+
+O staging por marcadores permanece documentado apenas para explicar a implementação transitória e o site Jekyll legado. Ele não será expandido como mecanismo da nova publicação. As próximas entregas devem:
+
+1. definir e validar o schema do Publication Plan;
+2. declarar unidades públicas por ocorrência, com estado migrado/pendente e referências tipadas;
+3. calcular cobertura pelo plano, não pela quantidade ou faixa de blocos Markdown;
+4. migrar o loader e o renderer Astro para consumir somente o modelo estruturado;
+5. preservar os marcadores do site legado até o corte autorizado.
+
+Os números e estados registrados acima descrevem a implementação no momento deste snapshot; não devem ser reutilizados como inventário atual sem consultar o dataset e o plano vigentes.
