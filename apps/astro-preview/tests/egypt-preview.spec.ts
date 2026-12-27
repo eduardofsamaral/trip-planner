@@ -134,13 +134,19 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(cityNames.every((name) => name.trim().length > 0)).toBe(true);
   await expect(page.locator(".city-editorial-context p")).toHaveCount(3);
   const budgetItems = page.getByTestId("budget-item");
-  await expect(budgetItems).toHaveCount(5);
+  await expect(budgetItems).toHaveCount(13);
+  await expect(page.getByTestId("budget-summary")).toHaveAttribute("data-budget-status", "incomplete");
+  await expect(page.getByTestId("budget-summary")).toContainText("Total em BRL ainda não consolidado");
+  await expect(page.getByTestId("budget-summary")).toContainText("R$");
+  await expect(page.getByTestId("budget-summary")).toContainText("US$");
   await expect(budgetItems.filter({ hasText: "Orçamento · 2 pessoas · estimativa preliminar" })).toHaveCount(1);
   await expect(budgetItems.filter({ hasText: "Ingresso de visitante estrangeiro adulto — Necrópole de Gizé" })).toContainText("EGP");
   await expect(budgetItems.filter({ hasText: "Adicional de visitante estrangeiro adulto — interior da Pirâmide de Quéops" })).toContainText("EGP");
   await expect(budgetItems.filter({ hasText: "Ingresso abrangente de visitante estrangeiro adulto — Saqqara e Museu Imhotep" })).toContainText("EGP");
   await expect(budgetItems.filter({ hasText: "Ingresso de visitante estrangeiro adulto — Vale dos Reis" })).toContainText("EGP");
-  await expect(page.locator('[data-budget-category="trip_total"]')).toHaveCount(1);
+  await expect(budgetItems.filter({ hasText: "e-Visa turístico" })).toContainText("USD");
+  await expect(page.locator('[data-budget-kind="optional"]')).toHaveCount(1);
+  await expect(page.locator('[data-budget-category="trip_total"]')).toHaveCount(0);
 
   await expect(page.getByRole("heading", { name: "Atrações e experiências" }).first()).toBeVisible();
   await expect(page.locator(".editorial-card, .site-shell, .topbar")).toHaveCount(0);
