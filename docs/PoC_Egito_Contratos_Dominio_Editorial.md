@@ -1,6 +1,6 @@
 # Proposta de contratos — domínio e conteúdo editorial da PoC do Egito
 
-**Versão:** 1.2 — contratos, validadores, fixture sintética e plano de transformação especificado  
+**Versão:** 1.3 — TripBudgetSummary e validação de escopo agregado  
 **Data:** 26/12/2026  
 **Base documental:** matriz v0.2 integrada à `main` pela PR #396; SHA da `main` após o merge: `0ae7c0cb27dadf0cfed241b5c0c1782e3eee42e8dcae18a74a1432e450e66c4e`  
 **Matriz de origem:** `docs/PoC_Egito_Matriz_Rastreabilidade.md` v0.2  
@@ -203,6 +203,32 @@ Regras:
 ```
 
 Os números acima são ilustrativos de uma divergência citada na matriz, não uma tarifa validada nem um preço atual. A implementação deve manter cada fonte e sua data; uma faixa não deve ocultar a divergência entre fontes.
+
+### 5.3 Contrato agregado — `TripBudgetSummary`
+
+O total da viagem não é um `BudgetItem`. `BudgetItem` permanece como custo unitário, com faixa, moeda, escopo, quantidade, certeza e evidências. O agregado é um registro próprio `TripBudgetSummary`, referenciado e validado separadamente.
+
+Campos:
+- `party_size`, `duration_days` e `duration_nights`: escopo quantitativo do planejamento.
+- `base_currency`: moeda em que o total consolidado poderá ser apresentado.
+- `status`: `incomplete` ou `complete`.
+- `contingency_percent`: contingência prevista, aplicada somente quando a consolidação estiver completa.
+- `included_item_refs`: lista explícita de custos incluídos no cenário-base.
+- `optional_item_refs`: custos opcionais, separados do subtotal principal.
+- `missing_categories`: categorias ainda não modeladas ou sem dados suficientes.
+- `exchange_rates`: taxas datadas e sustentadas por Evidence para conversões entre moedas.
+- `amount_min`/`amount_max`: total consolidado na moeda-base; obrigatórios somente quando `status: complete`.
+
+Regras semânticas:
+1. No máximo um resumo por viagem.
+2. Referências incluídas/opcionais devem apontar para `BudgetItem`, sem duplicidade nem sobreposição.
+3. Custos incluídos exigem `quantity` explícita; para `per_person`, a quantidade deve corresponder a `party_size`.
+4. Moedas distintas não podem ser somadas sem taxa explícita, data e Evidence.
+5. Resumo incompleto não publica total consolidado; pode apresentar subtotais separados por moeda.
+6. A contingência não transforma estimativas em cotações nem itens opcionais em custos do cenário-base.
+7. O renderer consome o resumo e os itens por referência; não seleciona IDs fixos nem interpreta conteúdo legado.
+
+A composição de publicação expõe `budgetSummary` e `budgetItems` separadamente. O preview deve mostrar todos os itens referenciados, discriminar incluídos e opcionais, preservar moeda e escopo e sinalizar as categorias pendentes. O chip do orçamento usa o mesmo resumo; enquanto incompleto, apresenta “Não consolidado”, sem copiar um total editorial legado.
 
 ## 6. Contatos de emergência — `EmergencyContact`
 
