@@ -107,7 +107,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
           </div>
           {entries.map((item) => {
             const sections = asRecord(item.sections);
-            const context = plainLines(sections.heritage);
+            const context = plainLines(sections.context);
             return (
               <article>
                 {!compactCityHeader && (
