@@ -1,0 +1,284 @@
+import { createHash } from 'node:crypto';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parse, stringify } from 'yaml';
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '../../..');
+const sourcePath = resolve(root, 'trips/egito.md');
+const outputDir = resolve(root, 'data/trips/egito');
+const expectedSha = '421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e';
+const tripId = 'egypt-2027';
+const ref = (scope, type, id) => ({ scope, type, id });
+const shared = (type, id) => ref('shared', type, id);
+const trip = (type, id) => ref('trip', type, id);
+const recordId = (kind, key) => tripId + ':' + kind + ':' + key;
+const slug = (value) => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const dateIso = (value) => {
+  const match = typeof value === 'string' && value.match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+  return match ? match[3] + '-' + match[2] + '-' + match[1] : undefined;
+};
+const place = (id, name, placeType, countryCode, parent) => ({
+  scope: 'shared', id, type: 'Place', name, place_type: placeType,
+  ...(countryCode ? { country_code: countryCode } : {}),
+  ...(parent ? { parent } : {}),
+});
+const pointer = (parts) => '/' + parts.map((part) => String(part).replace(/~/g, '~0').replace(/\//g, '~1')).join('/');
+const flatten = (value, parts = []) => {
+  if (Array.isArray(value)) return value.flatMap((item, index) => flatten(item, [...parts, index]));
+  if (value && typeof value === 'object') return Object.entries(value).flatMap(([key, item]) => flatten(item, [...parts, key]));
+  return [{ source_pointer: pointer(parts), source_value: value }];
+};
+const must = (value, name) => {
+  if (value === undefined || value === null || value === '') throw new Error('Campo obrigatório ausente: ' + name);
+  return value;
+};
+function convert(raw) {
+  const sha = createHash('sha256').update(raw, 'utf8').digest('hex');
+  if (sha !== expectedSha) throw new Error('SHA-256 inesperado para trips/egito.md: ' + sha);
+  const match = raw.match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/);
+  if (!match) throw new Error('Front matter YAML não encontrado.');
+  const fm = parse(match[1], { uniqueKeys: true, prettyErrors: true });
+  const body = raw.slice(match[0].length);
+  const bases = must(fm.bases, 'bases');
+  const days = must(fm.days, 'days');
+  const transfers = must(fm.transfers, 'transfers');
+  const gallery = must(fm.gallery, 'gallery');
+  if (![bases, days, transfers, gallery].every(Array.isArray)) throw new Error('Estrutura do front matter incompatível.');
+
+  const sharedRecords = [
+    place('place:country:brazil', 'Brasil', 'country', 'BR'),
+    place('place:country:egypt', 'Egito', 'country', 'EG'),
+    place('place:city:recife', 'Recife', 'city', 'BR', shared('Place', 'place:country:brazil')),
+    place('place:city:cairo-giza', 'Cairo/Gizé', 'city', 'EG', shared('Place', 'place:country:egypt')),
+    place('place:city:aswan', 'Aswan', 'city', 'EG', shared('Place', 'place:country:egypt')),
+    place('place:city:luxor', 'Luxor', 'city', 'EG', shared('Place', 'place:country:egypt')),
+    place('place:attraction:pyramids-giza', 'Pirâmides de Gizé', 'attraction', 'EG', shared('Place', 'place:city:cairo-giza')),
+    place('place:attraction:grand-egyptian-museum', 'Grande Museu Egípcio', 'attraction', 'EG', shared('Place', 'place:city:cairo-giza')),
+    place('place:attraction:karnak-temple', 'Templo de Karnak', 'attraction', 'EG', shared('Place', 'place:city:luxor')),
+    place('place:attraction:abu-simbel', 'Abu Simbel', 'attraction', 'EG', shared('Place', 'place:country:egypt')),
+    place('place:attraction:philae-temple', 'Templo de Philae', 'attraction', 'EG', shared('Place', 'place:city:aswan')),
+  ];
+  const cities = {
+    'Cairo/Gizé': shared('Place', 'place:city:cairo-giza'),
+    'Cairo': shared('Place', 'place:city:cairo-giza'),
+    'Aswan': shared('Place', 'place:city:aswan'),
+    'Luxor': shared('Place', 'place:city:luxor'),
+    'Recife': shared('Place', 'place:city:recife'),
+  };
+  const records = [];
+  const add = (record) => records.push({ scope: 'trip', ...record });
+  const groupByName = new Map();
+  for (const base of bases) {
+    const placeRef = cities[base.name];
+    if (!placeRef) throw new Error('Cidade-base sem Place explícito: ' + base.name);
+    const transit = base.name === 'Cairo' && base.nights === 1;
+    const groupId = recordId('visit-group', slug(base.name) + (transit ? '-connection' : ''));
+    groupByName.set(base.name, trip('VisitGroup', groupId));
+    add({
+      id: groupId, type: 'VisitGroup', group_type: transit ? 'transit_connection' : 'base',
+      title: base.name, places: [placeRef], overnight_count: base.nights, notes: base.role || '',
+    });
+  }
+
+  const stages = [
+    ['Cairo/Gizé', 'Aswan', 4, 'Voo doméstico previsto; operação e horários a confirmar.'],
+    ['Aswan', 'Luxor', 3, 'Trem diurno direto ou transfer rodoviário; alternativas em avaliação, sem modalidade selecionada.'],
+    ['Luxor', 'Cairo', 1, 'Voo doméstico previsto; pernoite logístico antes do retorno internacional.'],
+  ];
+  stages.forEach((stage, index) => add({
+    id: recordId('route-stage', String(index + 1).padStart(2, '0')), type: 'RouteStage',
+    sequence: index + 1, from: cities[stage[0]], to: cities[stage[1]], overnights: stage[2], notes: stage[3],
+  }));
+
+  const transferByDay = new Map([[7, transfers[0]], [11, transfers[1]], [14, transfers[2]]]);
+  for (const day of days) {
+    const n = Number(day.day);
+    const key = String(n).padStart(2, '0');
+    let itemRef;
+    if (n === 7 || n === 14) {
+      const transfer = transferByDay.get(n);
+      const legId = recordId('transport-leg', n === 7 ? 'cairo-aswan' : 'luxor-cairo');
+      add({
+        id: legId, type: 'TransportLeg', mode: 'flight',
+        from: n === 7 ? cities['Cairo/Gizé'] : cities.Luxor,
+        to: n === 7 ? cities.Aswan : cities.Cairo,
+        certainty: 'suggestion',
+        notes: transfer.detail + ' Estado: ' + transfer.status_state + '. Não representa reserva ou horário confirmado.',
+      });
+      itemRef = trip('TransportLeg', legId);
+    } else if (n === 9) {
+      const excursionId = recordId('excursion', 'abu-simbel');
+      add({
+        id: excursionId, type: 'Excursion', title: day.title,
+        departure_base: cities.Aswan,
+        destinations: [shared('Place', 'place:attraction:abu-simbel')],
+        transport_mode: 'bus', overnight_count: 0, certainty: 'estimate',
+        exception_code: 'F04',
+        exception_justification: 'Exceção F04 aprovada: excursão compartilhada desde Aswan, com retorno à mesma base e sem pernoite. A fonte informa cerca de 10 horas totais, sem decomposição confiável por sentido.',
+      });
+      itemRef = trip('Excursion', excursionId);
+    } else {
+      const activityId = recordId('activity', 'day-' + key);
+      const kind = /excursão/i.test(day.kind || '') ? 'excursion'
+        : /visita|museu|história|arqueológica/i.test(day.kind || '') ? 'attraction'
+        : /transfer|deslocamento|mudança de base|retorno internacional|chegada/i.test(day.kind || '') ? 'transfer'
+        : /flexível|recuperação/i.test(day.kind || '') ? 'free_time' : 'other';
+      add({
+        id: activityId, type: 'Activity', title: must(day.title, 'days.' + key + '.title'),
+        activity_type: kind,
+        ...(cities[day.base] ? { place: cities[day.base] } : {}),
+        certainty: 'suggestion',
+        notes: [day.summary, day.note, day.transport ? 'Transporte descrito na fonte: ' + day.transport + '.' : undefined].filter(Boolean).join(' '),
+      });
+      itemRef = trip('Activity', activityId);
+    }
+    const dayKind = /excursão/i.test(day.kind || '') ? 'excursion'
+      : /flexível|recuperação/i.test(day.kind || '') ? 'rest'
+      : /deslocamento|mudança de base|retorno|chegada|trânsito/i.test((day.kind || '') + ' ' + (day.base || '')) ? 'transit' : 'base';
+    add({
+      id: recordId('day', key), type: 'DayPlan', day_number: n,
+      ...(dateIso(day.date) ? { local_date: dateIso(day.date) } : {}),
+      ...(cities[day.base] ? { base_ref: cities[day.base] } : {}),
+      ...(cities[day.overnight] ? { overnight_place: cities[day.overnight] } : {}),
+      kind: dayKind, title: day.title, summary: day.summary,
+      entries: [{ sequence: 1, item_ref: itemRef }],
+      ...(n === 10 ? { is_rest_day: true } : {}),
+      ...(day.note ? { notes: day.note } : {}),
+    });
+  }
+
+  for (const [index, item] of (fm.day_trip_summaries || []).entries()) {
+    const placeId = item.destination === 'Abu Simbel' ? 'place:attraction:abu-simbel' : 'place:other:' + slug(item.destination);
+    if (item.destination !== 'Abu Simbel') sharedRecords.push(place(placeId, item.destination, 'other', 'EG', shared('Place', 'place:country:egypt')));
+    if (!cities[item.origin]) throw new Error('Origem de bate-volta sem Place: ' + item.origin);
+    add({
+      id: recordId('visit-group', 'day-trip-' + (index + 1)), type: 'VisitGroup', group_type: 'day_trip',
+      title: item.title, places: [shared('Place', placeId)],
+      notes: [item.summary, item.period].filter(Boolean).join(' · '),
+      ...(item.destination === 'Abu Simbel' ? { parent_group: groupByName.get('Aswan') } : {}),
+    });
+  }
+
+  const budget = (fm.facts || []).find((fact) => fact.key === 'budget');
+  if (budget) {
+    const match = String(budget.value).match(/R\$\s*([\d.]+)\s*[–-]\s*([\d.]+)/);
+    if (!match) throw new Error('Faixa de orçamento não pôde ser interpretada sem ambiguidade.');
+    add({
+      id: recordId('budget-item', 'trip-total'), type: 'BudgetItem',
+      label: 'Orçamento total estimado para duas pessoas (inclui contingência de 10%)',
+      amount_min: Number(match[1].replace(/\./g, '')), amount_max: Number(match[2].replace(/\./g, '')),
+      currency: 'BRL', cost_scope: 'per_group', certainty: 'estimate', category: 'trip_total',
+    });
+  }
+
+  const media = [
+    { ...fm, src: fm.cover_image, alt: fm.cover_alt, caption: fm.editorial_title, credit: fm.cover_credit, source: fm.cover_source, license: fm.cover_license, role: 'hero', key: 'cover' },
+    ...gallery.map((item, index) => ({ ...item, role: 'gallery', key: 'gallery-' + (index + 1) })),
+  ];
+  const mediaRefs = [];
+  const subjectByCaption = {
+    'Pirâmides de Gizé': 'place:attraction:pyramids-giza',
+    'Grande Museu Egípcio': 'place:attraction:grand-egyptian-museum',
+    'Templo de Karnak': 'place:attraction:karnak-temple',
+    'Abu Simbel · visita opcional': 'place:attraction:abu-simbel',
+    'Templo de Philae': 'place:attraction:philae-temple',
+  };
+  media.forEach((item, index) => {
+    if (!item.src) return;
+    const assetId = recordId('media-asset', item.key);
+    const usageId = recordId('media-usage', item.key);
+    add({
+      id: assetId, type: 'MediaAsset', uri: item.src, media_type: 'image',
+      ...(item.credit ? { credit: item.credit } : {}),
+      ...(item.license ? { license: item.license } : {}),
+      ...(item.source ? { source_uri: item.source } : {}),
+      ...(item.alt ? { alt_default: item.alt } : {}),
+    });
+    const caption = item.caption || item.alt || '';
+    const usage = {
+      id: usageId, type: 'MediaUsage', asset: trip('MediaAsset', assetId),
+      role: item.role, position: index, caption, ...(item.alt ? { alt: item.alt } : {}),
+      visibility: 'public',
+      ...(subjectByCaption[caption] ? { subject: shared('Place', subjectByCaption[caption]) } : {}),
+    };
+    add(usage);
+    if (!usage.subject) mediaRefs.push(trip('MediaUsage', usageId));
+  });
+
+  const manifest = {
+    schema_version: '0.1.0', trip_id: tripId, title: must(fm.title, 'title'),
+    planning_status: 'research', site_visibility: 'public',
+    origin: cities.Recife, destination: shared('Place', 'place:country:egypt'), return: cities.Recife,
+    travel_window: { start: '2027-02-23', end: '2027-03-10', flexible: true },
+    media_refs: mediaRefs,
+  };
+  const sharedEnvelope = { schema_version: '0.1.0', records: sharedRecords.map(({ scope, ...record }) => record) };
+  const tripEnvelope = { schema_version: '0.1.0', trip_id: tripId, records: records.map(({ scope, ...record }) => record) };
+
+  const frontmatterUnits = flatten(fm).map((unit) => ({
+    ...unit, source_kind: 'frontmatter',
+    classification: /^(\/days|\/bases|\/transfers)/.test(unit.source_pointer) ? 'structured-data'
+      : /gallery|cover_/.test(unit.source_pointer) ? 'media-reference'
+      : /international_flights|visa_status/.test(unit.source_pointer) ? 'evidence-or-editorial'
+      : /facts|editorial_|budget_note|status_label/.test(unit.source_pointer) ? 'editorial-metadata'
+      : 'structured-data',
+    review_state: 'mapped-or-preserved',
+  }));
+  const markers = [...body.matchAll(/<!--\s*(PUBLIC|INTERNAL):(START|END)\s*-->/g)];
+  const stack = [];
+  for (const marker of markers) {
+    if (marker[2] === 'START') {
+      if (stack.length) throw new Error('Marcadores PUBLIC/INTERNAL aninhados não são suportados.');
+      stack.push(marker[1]);
+    } else if (stack.pop() !== marker[1]) throw new Error('Marcadores PUBLIC/INTERNAL incompatíveis.');
+  }
+  if (stack.length) throw new Error('Marcador PUBLIC/INTERNAL sem fechamento.');
+  const refs = [...body.matchAll(/(?:href|src)\s*=\s*["']([^"']+)["']|!\[[^\]]*\]\(([^)]+)\)|\[[^\]]+\]\((https?:\/\/[^)]+)\)/g)]
+    .map((m) => ({ uri: m[1] || m[2] || m[3], source_line: body.slice(0, m.index).split('\n').length }));
+  const report = {
+    report_version: '1.0.0', trip_id: tripId, source_file: 'trips/egito.md',
+    source_sha256: sha, source_preserved: true,
+    summary: {
+      frontmatter_units: frontmatterUnits.length, editorial_body_bytes: Buffer.byteLength(body, 'utf8'),
+      publication_markers: markers.length, links_and_media_references: refs.length,
+      shared_records: sharedRecords.length, trip_records: records.length,
+      records_by_type: Object.fromEntries([...new Set(records.map((r) => r.type))].sort().map((type) => [type, records.filter((r) => r.type === type).length])),
+    },
+    frontmatter_units: frontmatterUnits,
+    editorial_body: {
+      output_file: 'editorial-source.md', classification: 'editorial-source-preserved',
+      preservation: 'Corpo original preservado integralmente, sem reescrita; HTML/Liquid permanece apenas como fonte editorial legada, não como template da apresentação futura.',
+      publication_markers: markers.map((m) => ({ marker: m[0], source_line: body.slice(0, m.index).split('\n').length })),
+      references: refs,
+    },
+    explicit_non_mappings: [
+      'Opções de voos internacionais permanecem alternativas de pesquisa; nenhum TransportLeg internacional foi selecionado.',
+      'Aswan–Luxor permanece alternativa entre trem e transporte rodoviário; nenhuma modalidade foi inferida.',
+      'A faixa total do orçamento é preservada como estimativa por grupo; não há rateio por pessoa nem detalhamento de categorias.',
+      'A duração total de Abu Simbel não foi dividida em horas por sentido.',
+      'Coordenadas e metadados do mapa permanecem na origem rastreada; não foram atribuídos a centroides urbanos.',
+    ],
+    pending: frontmatterUnits.filter((u) => u.classification === 'evidence-or-editorial').map((u) => u.source_pointer),
+  };
+  return {
+    manifestYaml: stringify(manifest), sharedYaml: stringify(sharedEnvelope), tripYaml: stringify(tripEnvelope),
+    editorialMarkdown: body, traceabilityJson: JSON.stringify(report, null, 2) + '\n', sourceSha: sha,
+  };
+}
+
+const raw = await readFile(sourcePath, 'utf8');
+const artifacts = convert(raw);
+if (process.argv.includes('--check')) {
+  process.stdout.write(JSON.stringify(artifacts));
+} else {
+  await mkdir(outputDir, { recursive: true });
+  await Promise.all([
+    writeFile(resolve(outputDir, 'manifest.yaml'), artifacts.manifestYaml, 'utf8'),
+    writeFile(resolve(outputDir, 'shared.yaml'), artifacts.sharedYaml, 'utf8'),
+    writeFile(resolve(outputDir, 'trip.yaml'), artifacts.tripYaml, 'utf8'),
+    writeFile(resolve(outputDir, 'editorial-source.md'), artifacts.editorialMarkdown, 'utf8'),
+    writeFile(resolve(outputDir, 'traceability.json'), artifacts.traceabilityJson, 'utf8'),
+  ]);
+  process.stdout.write('Migração Egito gerada em ' + outputDir + '\nSHA-256: ' + artifacts.sourceSha + '\n');
+}
