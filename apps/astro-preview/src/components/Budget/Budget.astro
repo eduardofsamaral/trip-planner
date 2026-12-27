@@ -1,0 +1,126 @@
+---
+import "./Budget.css";
+
+interface BudgetItem {
+  id: string;
+  category?: string;
+  label?: string;
+  amount_min?: number;
+  amount_max?: number;
+  currency?: string;
+  quantity?: number;
+  cost_scope?: string;
+  certainty?: string;
+}
+
+interface BudgetSummary {
+  status?: string;
+  party_size?: number;
+  duration_days?: number;
+  duration_nights?: number;
+  base_currency?: string;
+  amount_min?: number;
+  amount_max?: number;
+  contingency_percent?: number;
+  missing_categories?: string[];
+}
+
+interface BudgetSubtotal {
+  currency: string;
+  amountMin: number;
+  amountMax: number;
+  itemCount: number;
+}
+
+interface Props {
+  summary: BudgetSummary;
+  includedItems: BudgetItem[];
+  optionalItems: BudgetItem[];
+  subtotals: BudgetSubtotal[];
+}
+
+const { summary, includedItems, optionalItems, subtotals } = Astro.props;
+const categoryLabels: Record<string, string> = {
+  visa: "Visto",
+  attraction_admission: "Ingresso de atração",
+  optional_attraction_admission: "Ingresso opcional",
+  international_airfare: "Passagens internacionais",
+  domestic_transport: "Voos domésticos",
+  intercity_transport: "Transporte entre cidades",
+  accommodation: "Hospedagem",
+  meals: "Alimentação",
+  local_transport: "Transporte local",
+  excursions: "Excursões",
+  travel_insurance: "Seguro viagem",
+  connectivity: "Internet e conectividade",
+  currency_conversion: "Conversão cambial",
+};
+const categoryLabel = (category?: string) => categoryLabels[category ?? ""] ?? "Outro custo";
+const formatMoney = (value?: number, currency = "BRL") => typeof value === "number"
+  ? new Intl.NumberFormat("pt-BR", { style: "currency", currency, maximumFractionDigits: 0 }).format(value)
+  : "Não informado";
+const scopeLabels: Record<string, string> = {
+  per_person: "por pessoa",
+  per_group: "por grupo",
+  per_night: "por noite",
+  per_day: "por dia",
+  per_item: "por unidade",
+};
+const formatItem = (item: BudgetItem) => {
+  if (typeof item.amount_min !== "number" || typeof item.amount_max !== "number") return "Valor não informado";
+  const currency = item.currency ?? "BRL";
+  const quantity = typeof item.quantity === "number" ? item.quantity : 1;
+  const scope = scopeLabels[item.cost_scope ?? ""] ?? "por unidade";
+  const unit = item.amount_min === item.amount_max
+    ? formatMoney(item.amount_min, currency)
+    : `${formatMoney(item.amount_min, currency)}–${formatMoney(item.amount_max, currency)}`;
+  const total = item.amount_min === item.amount_max
+    ? formatMoney(item.amount_min * quantity, currency)
+    : `${formatMoney(item.amount_min * quantity, currency)}–${formatMoney(item.amount_max * quantity, currency)}`;
+  return quantity > 1 ? `${unit} ${scope} × ${quantity} = ${total}` : `${unit} ${scope}`;
+};
+const isComplete = summary.status === "complete" && typeof summary.amount_min === "number" && typeof summary.amount_max === "number";
+const allItems = [
+  ...includedItems.map((item) => ({ item, optional: false })),
+  ...optionalItems.map((item) => ({ item, optional: true })),
+];
+---
+
+<section class="trip-route budget" aria-labelledby="budget-title" data-testid="budget-section">
+  <div class="catalog-heading">
+    <div>
+      <h2 id="budget-title">Orçamento detalhado</h2>
+      <p>Custos estruturados por categoria, com moedas, quantidades e escopos preservados. Itens opcionais ficam fora do cenário-base.</p>
+    </div>
+  </div>
+
+  <div class="trip-budget-panel">
+    <div class="trip-budget-total" data-testid="budget-summary" data-budget-status={String(summary.status ?? "missing")}>
+      <span>Orçamento · {summary.party_size ?? "Grupo não definido"} {typeof summary.party_size === "number" ? "pessoas" : ""} · {isComplete ? "estimativa consolidada" : "estimativa parcial"}</span>
+      <strong>{isComplete ? `${formatMoney(summary.amount_min, summary.base_currency)}–${formatMoney(summary.amount_max, summary.base_currency)}` : "Total ainda não consolidado"}</strong>
+      <small>{summary.duration_days ?? "—"} dias e {summary.duration_nights ?? "—"} noites · contingência prevista de {summary.contingency_percent ?? 0}% · valores não são cotações nem reservas.</small>
+      {subtotals.length > 0 && (
+        <div class="trip-budget-currency-totals">
+          <strong>Subtotal dos custos estruturados incluídos</strong>
+          {subtotals.map((total) => (
+            <p>{formatMoney(total.amountMin, total.currency)}{total.amountMin !== total.amountMax ? `–${formatMoney(total.amountMax, total.currency)}` : ""} · {total.currency}</p>
+          ))}
+        </div>
+      )}
+      {Array.isArray(summary.missing_categories) && summary.missing_categories.length > 0 && (
+        <small>Consolidação pendente: {summary.missing_categories.map(categoryLabel).join(", ")}.</small>
+      )}
+    </div>
+
+    {allItems.map(({ item, optional }) => (
+      <article class="trip-budget-category" data-testid="budget-item" data-budget-id={item.id} data-budget-kind={optional ? "optional" : "included"} data-budget-category={String(item.category ?? "")}>
+        <div class="trip-budget-category__heading">
+          <img src="/trip-planner/assets/icons/ticket.svg" alt="" aria-hidden="true" />
+          <span>{item.label ?? categoryLabel(item.category)}</span>
+        </div>
+        <strong>{formatItem(item)}</strong>
+        <small>{optional ? "Opcional · fora do subtotal principal" : categoryLabel(item.category)} · {item.certainty === "estimate" ? "Estimativa" : "Referência registrada"}</small>
+      </article>
+    ))}
+  </div>
+</section>
