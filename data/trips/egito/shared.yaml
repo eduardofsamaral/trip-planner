@@ -108,6 +108,7 @@ records:
     name: Abu Simbel
     place_type: attraction
     country_code: EG
+    coordinates: { latitude: 22.3372, longitude: 31.6258 }
     parent:
       scope: shared
       type: Place

@@ -22,4 +22,4 @@ travel_window:
 media_refs:
   - scope: trip
     type: MediaUsage
-    id: egypt-2027:media-usage:cover
+    id: egypt-2027:media-usage:trip-cover

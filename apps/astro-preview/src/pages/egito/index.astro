@@ -4,7 +4,10 @@ import { loadEgyptPreview } from "../../lib/egypt.js";
 import EditorialSections from "../../components/EditorialSections.astro";
 
 const { document, publicationPlan } = loadEgyptPreview();
-const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, editorialPreviewItems, media, coverage } = document;
+const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, editorialPreviewItems, media, coverage, places } = document;
+const bases = visitGroups.filter((item) => item.groupType === "base");
+const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
+const transitConnections = visitGroups.filter((item) => item.groupType === "transit_connection");
 const hero = media.find((item) => item.id === "egypt-2027:media-usage:trip-cover");
 const gallery = media.filter((item) => item.role === "gallery").sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
 const cityEditorialItems = editorialItems.filter((item) => item.type === "CityEditorial");
@@ -24,20 +27,22 @@ const cityBasePanels = bases.map((base) => {
   });
   return { ...base, cityEditorial: city, editorialItems: [...(city ? [city] : []), ...attractions] };
 });
+const routeSequenceGroups = [...bases, ...transitConnections];
+const routeMapPoints = routeSequenceGroups.flatMap((group) => {
+  const place = places.find((candidate) => candidate.id === group.places[0]?.id);
+  if (!place?.coordinates) return [];
+  return [{ name: group.title, lat: place.coordinates.latitude, lon: place.coordinates.longitude, note: group.notes ?? "" }];
+});
+const optionalMapPlace = places.find((place) => place.id === "place:attraction:abu-simbel");
 const routeMap = {
   description: "Rota principal: Cairo/Gizé → Aswan → Luxor → Cairo. Abu Simbel é uma excursão opcional a partir de Aswan.",
-  sequence: ["Cairo/Gizé", "Aswan", "Luxor", "Cairo"],
-  route: [[29.9792, 31.1342], [24.0889, 32.8998], [25.6872, 32.6396], [29.9792, 31.1342]],
+  sequence: routeSequenceGroups.map((group) => group.title),
+  route: routeMapPoints.map((point) => [point.lat, point.lon]),
   points: [
-    { name: "Cairo/Gizé", lat: 29.9792, lon: 31.1342, note: "Base inicial e conexão para o retorno." },
-    { name: "Aswan", lat: 24.0889, lon: 32.8998, note: "Base para Philae e excursão opcional a Abu Simbel." },
-    { name: "Luxor", lat: 25.6872, lon: 32.6396, note: "Templos e sítios arqueológicos nas duas margens do Nilo." },
-    { name: "Abu Simbel", lat: 22.3372, lon: 31.6258, note: "Extensão opcional desde Aswan; não integra a rota principal.", optional: true }
+    ...routeMapPoints,
+    ...(optionalMapPlace?.coordinates ? [{ name: optionalMapPlace.name, lat: optionalMapPlace.coordinates.latitude, lon: optionalMapPlace.coordinates.longitude, note: "Extensão opcional desde Aswan; não integra a rota principal.", optional: true }] : [])
   ]
 };
-const bases = visitGroups.filter((item) => item.groupType === "base");
-const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
-const transitConnections = visitGroups.filter((item) => item.groupType === "transit_connection");
 const budget = budgetItems[0] as Record<string, unknown> | undefined;
 const formatDate = (value?: string) => {
   if (!value) return "Data flexível";
