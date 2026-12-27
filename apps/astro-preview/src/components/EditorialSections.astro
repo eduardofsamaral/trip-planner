@@ -2,16 +2,19 @@
 interface Props {
   items: Array<Record<string, any>>;
   media: Array<Record<string, any>>;
+  sections: Array<{
+    id: string;
+    title: string;
+    sequence: number;
+    content_type: string;
+    units: Array<{ reference?: { scope: string; type: string; id: string } }>;
+  }>;
 }
-const { items, media } = Astro.props;
+const { items, media, sections } = Astro.props;
 
-const groups = [
-  { type: "CityEditorial", title: "Contexto das cidades" },
-  { type: "AttractionEditorial", title: "Atrações e experiências" },
-  { type: "FoodEditorial", title: "Gastronomia" },
-  { type: "RestaurantEditorial", title: "Restaurantes" },
-  { type: "StayEditorial", title: "Hospedagem" },
-];
+const groups = [...sections]
+  .sort((a, b) => a.sequence - b.sequence)
+  .map((section) => ({ id: section.id, type: section.content_type, title: section.title, units: section.units }));
 
 const asRecord = (value: unknown): Record<string, any> =>
   typeof value === "object" && value !== null && !Array.isArray(value)
@@ -82,7 +85,16 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
 ---
 <div class="editorial-sections">
   {groups.map((group) => {
-    const entries = items.filter((item) => item.type === group.type);
+    const entries = group.units.flatMap((unit) => {
+      const reference = unit.reference;
+      if (!reference) return [];
+      const item = items.find((candidate) =>
+        candidate.scope === reference.scope &&
+        candidate.type === reference.type &&
+        candidate.id === reference.id,
+      );
+      return item ? [item] : [];
+    });
     if (!entries.length) return null;
 
     if (group.type === "CityEditorial") {

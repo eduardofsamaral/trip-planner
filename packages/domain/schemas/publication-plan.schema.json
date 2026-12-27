@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/publication-plan.schema.json",
+  "title": "Trip publication plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "trip_id", "scope", "inventory_status", "sections"],
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "trip_id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+    "scope": { "const": "editorial" },
+    "inventory_status": { "enum": ["complete", "incomplete"] },
+    "inventory_note": { "type": "string", "minLength": 1 },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "sequence", "content_type", "units"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+          "title": { "type": "string", "minLength": 1 },
+          "sequence": { "type": "integer", "minimum": 1 },
+          "content_type": {
+            "enum": ["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial"]
+          },
+          "units": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "kind", "visibility", "status"],
+              "properties": {
+                "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+                "kind": { "const": "editorial_record" },
+                "visibility": { "enum": ["public", "internal"] },
+                "status": { "enum": ["migrated", "pending", "excluded"] },
+                "reference": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["scope", "type", "id"],
+                  "properties": {
+                    "scope": { "enum": ["shared", "trip"] },
+                    "type": { "type": "string", "minLength": 1 },
+                    "id": { "type": "string", "minLength": 1 }
+                  }
+                },
+                "source": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["path", "heading"],
+                  "properties": {
+                    "path": { "type": "string", "minLength": 1 },
+                    "heading": { "type": "string", "minLength": 1 },
+                    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+                  }
+                },
+                "exclusion_reason": { "type": "string", "minLength": 1 }
+              },
+              "allOf": [
+                {
+                  "if": { "properties": { "status": { "const": "migrated" } }, "required": ["status"] },
+                  "then": { "properties": { "reference": {} }, "required": ["reference"] }
+                },
+                {
+                  "if": { "properties": { "status": { "const": "excluded" } }, "required": ["status"] },
+                  "then": { "properties": { "exclusion_reason": {} }, "required": ["exclusion_reason"] }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

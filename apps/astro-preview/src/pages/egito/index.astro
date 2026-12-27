@@ -3,8 +3,8 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { loadEgyptPreview } from "../../lib/egypt.js";
 import EditorialSections from "../../components/EditorialSections.astro";
 
-const { document, stageSummary } = loadEgyptPreview();
-const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } = document;
+const { document, publicationPlan } = loadEgyptPreview();
+const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, editorialPreviewItems, media, coverage } = document;
 const hero = media.find((item) => item.role === "hero");
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
@@ -41,11 +41,6 @@ const transportModeLabel = (value?: string) => ({
   car: "Carro",
   ferry: "Barco",
 }[value ?? ""] ?? value ?? "");
-const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
-  index: block.index,
-  start: block.sourceRange.startLine,
-  end: block.sourceRange.endLine,
-}));
 ---
 <BaseLayout title="Egito — Preview Astro | Atlas Pessoal de Viagens" description="Preview técnico do roteiro do Egito usando dados canônicos e composição editorial isolada.">
   <div>
@@ -53,7 +48,7 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
       <main class="trip-page trip-page--egypt withheld">
         <p class="trip-hero__eyebrow">Publicação suspensa</p>
         <h1>Este roteiro não está disponível para publicação.</h1>
-        <p>O manifesto ou o staging editorial não autoriza a exposição pública do conteúdo.</p>
+        <p>O manifesto não autoriza a exposição pública do conteúdo.</p>
       </main>
     ) : (
       <main class="trip-page trip-page--egypt">
@@ -81,8 +76,8 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
 
         <aside class="trip-hero__status" aria-labelledby="preview-status-title" data-testid="preview-status">
           <p class="trip-status-tag" id="preview-status-title">{statusLabel} · Ambiente de validação</p>
-          <p>As fichas tipadas estão em revisão de composição. {coverage.selectedEditorialBlockCount} blocos da fonte ainda aguardam conciliação explícita com as fichas e validação de cobertura integral. Nenhum bloco HTML/Liquid legado é executado ou copiado para esta página.</p>
-          <p class="trip-facts__note">{coverage.selectedEditorialBlockCount} blocos públicos selecionados · {coverage.editorialRecordCount} fichas tipadas · {stageSummary.internalBlockCount} blocos internos isolados.</p>
+          <p>Este preview é composto pelo Publication Plan estruturado. {coverage.pendingEditorialUnitCount} unidades editoriais públicas aguardam conciliação editorial e não são elegíveis para publicação. O inventário está {coverage.inventoryStatus === "complete" ? "completo" : "incompleto"}; nenhuma fonte Markdown é lida pelo build Astro.</p>
+          <p class="trip-facts__note">{coverage.publicEditorialUnitCount} unidades editoriais públicas previstas · {coverage.migratedEditorialUnitCount} migradas · {coverage.pendingEditorialUnitCount} pendentes · {coverage.excludedEditorialUnitCount} excluídas com justificativa.</p>
         </aside>
 
         <section class="trip-route" aria-labelledby="route-title">
@@ -220,16 +215,18 @@ const editorialLines = coverage.uncomposedEditorialBlocks.map((block) => ({
           </section>
         )}
 
-        <section class="trip-route" aria-label="Conteúdo editorial estruturado" data-testid="editorial-content">
-          <EditorialSections items={editorialItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} />
-        </section>
+        {editorialItems.length > 0 && (
+          <section class="trip-route" aria-label="Conteúdo editorial publicado" data-testid="editorial-content">
+            <EditorialSections items={editorialItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} sections={publicationPlan.sections} />
+          </section>
+        )}
 
-        <section class="trip-route editorial-coverage" aria-labelledby="editorial-coverage-title">
-          <div class="catalog-heading"><div><h2 id="editorial-coverage-title">Conciliação editorial pendente</h2><p>As fichas estruturadas são exibidas, mas os blocos de origem ainda precisam de conciliação integral antes de a composição ser considerada pronta para publicação.</p></div></div>
-          <div class="trip-route__note">
-            {editorialLines.map((item) => <p><strong>Bloco público {item.index}</strong> · Linhas {item.start}–{item.end} da fonte editorial</p>)}
-          </div>
-        </section>
+        {editorialPreviewItems.length > 0 && (
+          <section class="trip-route editorial-coverage" aria-labelledby="editorial-preview-title" data-testid="editorial-validation-preview">
+            <div class="catalog-heading"><div><h2 id="editorial-preview-title">Fichas em validação — não publicáveis</h2><p>As fichas abaixo são exibidas somente neste ambiente técnico para inspeção. Continuam pendentes no Publication Plan e não integram o conteúdo público.</p></div></div>
+            <EditorialSections items={editorialPreviewItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} sections={publicationPlan.sections} />
+          </section>
+        )}
       </main>
     )}
 

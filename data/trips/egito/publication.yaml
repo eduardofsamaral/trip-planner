@@ -1,0 +1,125 @@
+schema_version: 1.0.0
+trip_id: egypt-2027
+scope: editorial
+inventory_status: incomplete
+inventory_note: >-
+  Inventário editorial ainda incompleto: os registros estruturados conhecidos
+  cobrem parcialmente o primeiro conjunto editorial; há conteúdo público
+  adicional ainda sem unidades tipadas. Nenhum registro pendente é elegível
+  para publicação até a conciliação integral de conteúdo, campos e proveniência.
+sections:
+  - id: city-context
+    title: Contexto das cidades
+    sequence: 1
+    content_type: CityEditorial
+    units:
+      - id: cairo-gize-context
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: CityEditorial, id: egypt-2027:editorial:cairo-gize }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+      - id: aswan-context
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: CityEditorial, id: egypt-2027:editorial:aswan }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+      - id: luxor-context
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: CityEditorial, id: egypt-2027:editorial:luxor }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+  - id: attractions
+    title: Atrações e experiências
+    sequence: 2
+    content_type: AttractionEditorial
+    units:
+      - id: giza-plateau-and-sphinx
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:giza-plateau-and-sphinx }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Atrações e experiências > Gizé e entorno", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+      - id: grand-egyptian-museum
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:grand-egyptian-museum }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Atrações e experiências > Grande Museu Egípcio", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+      - id: cairo-citadel-and-historic-cairo
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:cairo-citadel-and-historic-cairo }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Atrações e experiências > Cairo histórico > Cidadela de Saladino e Cairo histórico", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+      - id: saqqara-and-memphis
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:saqqara-and-memphis }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Bate-voltas e excursões > Saqqara e Mênfis", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+      - id: philae-temple
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:philae-temple }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Atrações e experiências > Templo de Philae", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+      - id: abu-simbel
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:abu-simbel }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Bate-voltas e excursões > Abu Simbel", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+      - id: karnak
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:karnak }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Atrações e experiências > Margem leste > Karnak", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+      - id: luxor-temple
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:luxor-temple }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Atrações e experiências > Margem leste > Templo de Luxor", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+      - id: valley-of-the-kings-and-hatshepsut
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:valley-of-the-kings-and-hatshepsut }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Atrações e experiências > Margem oeste > Vale dos Reis e Templo de Hatshepsut", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+  - id: gastronomy
+    title: Gastronomia
+    sequence: 3
+    content_type: FoodEditorial
+    units:
+      - id: koshari
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: FoodEditorial, id: egypt-2027:editorial:koshari }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Gastronomia > Koshari", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+  - id: restaurants
+    title: Restaurantes
+    sequence: 4
+    content_type: RestaurantEditorial
+    units:
+      - id: koshary-abou-tarek
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: RestaurantEditorial, id: egypt-2027:editorial:koshary-abou-tarek }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Restaurantes > Koshary Abou Tarek", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }
+  - id: accommodation
+    title: Hospedagem
+    sequence: 5
+    content_type: StayEditorial
+    units:
+      - id: obelisk-nile-hotel
+        kind: editorial_record
+        visibility: public
+        status: pending
+        reference: { scope: trip, type: StayEditorial, id: egypt-2027:editorial:obelisk-nile-hotel }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Bairros e hospedagem > Comparação de hospedagens", sha256: 421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e }

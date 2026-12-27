@@ -6,7 +6,7 @@ permalink: /metodo/arquitetura-dados-astro/
 
 # Arquitetura de Dados e Migração para Astro
 
-**Status:** decisão arquitetural aprovada; definições e migração ainda não iniciadas  
+**Status:** arquitetura de domínio e PoC implementadas; migração editorial e consolidação da publicação estruturada em andamento  
 **Escopo:** todos os roteiros atuais e futuros do Planejador de Viagens
 
 ## 1. Decisão aprovada
@@ -38,6 +38,22 @@ A arquitetura será documentada por contratos complementares:
 4. **Contrato de Publicação:** como a aplicação monta páginas, navegação, rotas, metadados, imagens, mapas, conteúdo público e conteúdo interno. Deve ser implementável sem acoplar os contratos de dados ao gerador.
 
 Nenhum desses contratos deve usar CSS, classes, HTML ou sintaxe de template como representação do domínio.
+
+## 3.1 Fronteira de publicação estruturada
+
+A publicação Astro consome um **Publication Plan** validado junto ao dataset da viagem. O plano declara seções semânticas, unidades de conteúdo, ordem, visibilidade, estado de migração e referências tipadas. Ele é independente do Markdown e do gerador de site.
+
+O caminho de build/publicação não pode ler `trips/*.md` para selecionar, ordenar, classificar ou renderizar conteúdo. Marcadores PUBLIC/INTERNAL, headings, classes, includes e HTML legado não são contratos de publicação. Durante a transição, os documentos Markdown permanecem preservados como fonte histórica/de planejamento e evidência de proveniência; localizadores de origem nunca funcionam como seletores do renderer.
+
+O plano distingue unidades públicas migradas, pendentes e explicitamente excluídas, além de unidades internas. A cobertura é calculada sobre essas unidades:
+- `ready`: todas as unidades públicas estão migradas, resolvidas e validadas;
+- `partial`: há unidades públicas pendentes;
+- `withheld`: a viagem foi explicitamente retirada da publicação;
+- `blocked`: plano, schema, referência ou regra de visibilidade inválidos.
+
+Conteúdo narrativo publicado deve ser representado por blocos narrativos estruturados, com semântica própria. Fichas de atrações, gastronomia, restaurantes, hospedagem e cidades continuam sendo registros editoriais específicos, ligados a entidades canônicas por referências estáveis. O plano não contém HTML, CSS, Liquid ou nomes de componentes visuais.
+
+A decisão detalhada, os estados, as regras de proveniência e os critérios de aceite estão em [ADR — Publicação estruturada independente do Markdown](./ADR_Publicacao_Estruturada_Independente_do_Markdown.md).
 
 ## 4. Escopo mínimo do Trip Data Model
 
@@ -103,10 +119,15 @@ Não fixar caminhos como `_data/trips/` ou `src/content/` antes dessa avaliaçã
 
 ### Fase B — Definição do modelo e dos contratos (entregável da primeira etapa)
 
+**Estado atualizado:** os contratos de domínio e as primeiras famílias editoriais já estão implementados na PoC. O foco remanescente desta fase é fechar o Publication Plan estruturado e retirar a dependência de staging Markdown do caminho Astro. Não reiniciar o inventário global já realizado.
+
+**Implementação em andamento na PR #434:** schema `PublicationPlan`, parser/validador semântico, composição `DomainDataset + PublicationPlan`, plano editorial inicial do Egito e loader Astro sem dependência de Markdown. A versão v1 cobre as unidades editoriais; rota, calendário, orçamento e mídia ainda são compostos dos registros canônicos e precisam entrar na validação completa antes do corte público. O plano do Egito declara 15 fichas conhecidas como pendentes e inventário incompleto; não representa paridade.
+
 - [ ] Aprovar o Contrato Universal de Dados e seu dicionário de dados.
 - [ ] Definir IDs, relações, tipos, unidades, vocabulários e estados de evidência.
 - [ ] Definir a separação entre dados canônicos, narrativa Markdown e metadados editoriais.
-- [ ] Aprovar os contratos Editorial, Componentes/Apresentação e Publicação como camadas independentes.
+- [x] Aprovar os contratos Editorial, Componentes/Apresentação e Publicação como camadas independentes.
+- [ ] Implementar o Publication Plan estruturado como autoridade de seleção, visibilidade, ordem e cobertura; ver ADR.
 - [ ] Definir schemas e testes de integridade, com fixtures sintéticas.
 - [ ] Escolher formato e organização física dos dados, justificando a decisão.
 - [ ] Definir a política de conteúdo público/interno e a preservação do histórico.
@@ -126,7 +147,8 @@ Não fixar caminhos como `_data/trips/` ou `src/content/` antes dessa avaliaçã
 
 ### Fase D — Migração e validação progressiva
 
-- [ ] Migrar Egito como piloto e Marrocos como segundo caso, cobrindo cidade-base e circuito itinerante.
+- [ ] Concluir a migração editorial do Egito sob o Publication Plan estruturado.
+- [ ] Validar Marrocos como segundo caso, cobrindo cidade-base e circuito itinerante, sem exceções ad hoc.
 - [ ] Comparar dados, conteúdo, rotas, navegação, DOM, acessibilidade, responsividade e apresentação com o site atual.
 - [ ] Executar testes de integridade, regressão visual e links/fontes.
 - [ ] Migrar os demais roteiros em lotes, sem alterar decisões de viagem.

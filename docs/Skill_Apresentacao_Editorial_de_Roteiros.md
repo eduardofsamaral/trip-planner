@@ -6,7 +6,22 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.05
+**Versão:** 6.06
+
+## Diretriz de migração para a publicação estruturada
+
+A arquitetura-alvo de Astro usa o Publication Plan validado como autoridade de seleção, ordem, visibilidade e cobertura. O caminho de build não lê Markdown para decidir o que publicar. Esta regra prevalece sobre instruções históricas desta Skill que descrevem Jekyll/Liquid, front matter legado ou marcadores PUBLIC/INTERNAL.
+
+Durante a migração:
+- o Markdown legado permanece preservado como fonte histórica/de planejamento e evidência de proveniência;
+- os localizadores do Markdown servem apenas para rastrear e comparar conteúdo, nunca para selecionar ou renderizar unidades;
+- fatos e relações vão para registros canônicos; fichas ricas permanecem tipadas por família; narrativa genuína vai para blocos narrativos estruturados;
+- o Publication Plan declara cada unidade pública, interna, pendente ou explicitamente excluída;
+- nenhuma unidade pública pendente pode desaparecer silenciosamente; ela mantém a publicação em estado parcial;
+- o renderer consome o modelo de publicação e os contratos semânticos, sem interpretar headings, classes, HTML, Liquid ou texto livre;
+- os marcadores existentes continuam intactos enquanto o Jekyll publicado depender deles. Não removê-los durante a migração do conteúdo.
+
+As seções desta Skill que descrevem includes, Liquid, HTML híbrido e marcadores são regras de manutenção do site legado, não a arquitetura-alvo. Em caso de conflito, prevalecem o Contrato Editorial atualizado e a [ADR de Publicação Estruturada](./ADR_Publicacao_Estruturada_Independente_do_Markdown.md).
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
@@ -142,23 +157,25 @@ A PR deve anexar a matriz de ordem e o mapa de redundância (podem estar no corp
 
 ## 1. Princípio arquitetural: conteúdo e apresentação separados
 
-O projeto mantém duas camadas com responsabilidades diferentes:
+O projeto separa responsabilidades em quatro camadas:
 
-| Camada | Tecnologia | Responsabilidade |
-|---|---|---|
-| Fonte de planejamento | Markdown em `trips/*.md` | Pesquisa, decisões, alternativas, pendências, custos, fontes, histórico e conteúdo integral |
-| Publicação editorial | Jekyll, Liquid, HTML, CSS e JavaScript | Hierarquia visual, composição, navegação, componentes, mapas e experiência responsiva |
+| Camada | Responsabilidade |
+|---|---|
+| Dados canônicos | Identidade, fatos, relações, decisões estruturáveis, estados e evidências |
+| Conteúdo editorial | Fichas tipadas por família e narrativa contextual estruturada |
+| Publication Plan | Seleção semântica, ordem, visibilidade, estado de migração e referências publicáveis |
+| Renderer | Hierarquia visual, componentes, navegação, mapas e experiência responsiva |
 
-O Markdown é a fonte oficial dos fatos e decisões da viagem. A publicação não deve copiar manualmente informações que já estejam estruturadas no arquivo-fonte.
+O Markdown em `trips/*.md` permanece preservado durante a transição como fonte histórica/de planejamento e evidência de proveniência. Ele não é autoridade do build Astro nem controlador indireto da apresentação. Fatos migrados passam a ser governados pelos registros canônicos; fichas e narrativas publicadas passam a ser governadas pelos registros editoriais/narrativos e pelo Publication Plan.
 
-O HTML/CSS não deve determinar como o planejamento é escrito. Da mesma forma, a ordem dos títulos, listas, tabelas ou blocos do Markdown não obriga a página publicada a repetir a mesma organização visual.
+O HTML/CSS não determina como os dados são escritos. A ordem dos títulos, listas, tabelas ou blocos do Markdown não obriga a página publicada a repetir a mesma organização visual.
 
 ### 1.1 Fonte única e transformação
 
 - Cada roteiro mantém um único documento de planejamento em Markdown.
 - Metadados editoriais necessários à publicação podem ser estruturados no front matter, desde que sejam dados específicos da viagem e não uma segunda versão do planejamento.
 - O layout Jekyll e os includes compartilhados transformam esses dados em componentes HTML.
-- O conteúdo selecionado para publicação continua sendo delimitado explicitamente pelos marcadores `PUBLIC:START` e `PUBLIC:END`, até que uma etapa futura substitua esse mecanismo por uma seleção estruturada equivalente. O front matter deve declarar `publication: "marked"` para ativar o filtro.
+- Na arquitetura-alvo, a seleção pública é declarada pelo Publication Plan estruturado. Os marcadores `PUBLIC:START/END` e `INTERNAL:START/END` são mantidos somente para o site Jekyll legado até o corte autorizado; não podem controlar a composição Astro.
 - Usar blocos públicos separados para visão geral, agrupamentos, planejamento operacional e preparação prática. Incluir o título de seção dentro do bloco correspondente; não criar blocos aninhados.
 - Inventários editoriais, auditorias internas, matrizes de triagem e notas de implementação permanecem fora dos blocos públicos, salvo quando forem convertidos em informação útil ao viajante. Preservar esses dados na fonte Markdown, sem expô-los na página.
 - O processamento de publicação pode transformar títulos, remover identificadores técnicos e reorganizar a apresentação sem modificar o arquivo Markdown original.
