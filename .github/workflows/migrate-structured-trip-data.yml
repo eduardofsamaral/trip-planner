@@ -22,7 +22,7 @@ jobs:
       - name: Checkout da branch de migração
         uses: actions/checkout@v4
         with:
-          ref: \${{ github.ref_name }}
+          ref: refactor/structured-trip-data-egypt-morocco
           fetch-depth: 0
 
       - name: Configurar Node.js
@@ -49,4 +49,4 @@ jobs:
             exit 0
           fi
           git commit -m "refactor: split Egypt and Morocco trip data"
-          git push origin "HEAD:\${GITHUB_REF_NAME}"
+          git push origin "HEAD:refactor/structured-trip-data-egypt-morocco"
