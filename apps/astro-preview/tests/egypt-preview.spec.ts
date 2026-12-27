@@ -8,7 +8,13 @@ test("renders canonical Egypt data and makes partial publication explicit", asyn
   await expect(page).toHaveTitle(/Egito — Preview Astro/);
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
-  await expect(page.getByTestId("preview-status")).toContainText("5 blocos editoriais públicos");
+  await expect(page.getByTestId("preview-status")).toContainText("5 blocos da fonte");
+  await expect(page.getByTestId("editorial-content")).toBeVisible();
+  await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(9);
+  await expect(page.getByTestId("editorial-card-CityEditorial")).toHaveCount(3);
+  await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(1);
+  await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
+  await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(1);
   await expect(page.getByTestId("base-card")).toHaveCount(3);
   await expect(page.getByTestId("day-trip-card")).toHaveCount(3);
   await expect(page.getByTestId("day-card")).toHaveCount(16);
@@ -16,10 +22,12 @@ test("renders canonical Egypt data and makes partial publication explicit", asyn
   await expect(page.getByText("Atração", { exact: true }).first()).toBeVisible();
   await expect(page.locator(".activity-tags").filter({ hasText: "Transporte" }).first()).toContainText("Aéreo");
   await expect(page.locator(".activity-tags").filter({ hasText: "Ônibus" }).first()).toBeVisible();
-  await expect(page.getByRole("heading", { name: "O percurso" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "O percurso", exact: true })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Cidades-base" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Orçamento" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Atrações e experiências" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Conciliação editorial pendente" })).toBeVisible();
 
   const bodyText = await page.locator("body").innerText();
   expect(bodyText).not.toContain("PUBLIC:START");
