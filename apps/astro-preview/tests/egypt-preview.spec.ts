@@ -72,7 +72,7 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
 
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page.getByTestId("day-card")).toHaveCount(16);
-  await expect(page.locator(".atlas-chip")).toHaveCount(4);
+  await expect(page.locator(".trip-facts--chips .atlas-chip")).toHaveCount(4);
   const dimensions = await page.evaluate(() => ({
     viewport: document.documentElement.clientWidth,
     content: document.documentElement.scrollWidth,
