@@ -11,6 +11,8 @@ const bases = visitGroups.filter((item) => item.groupType === "base");
 const circuit = visitGroups.find((item) => item.groupType === "itinerary_circuit");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const intercityStages = routeStages.filter((stage) => stage.sequence > 4);
+const routeOrder = ["marrakech", "atlas-sahara", "fez", "rabat", "casablanca"];
+const routeGroups = routeOrder.flatMap((id) => { const group = visitGroups.find((item) => item.id.endsWith(":" + id)); return group ? [group] : []; });
 const routeIconByCity: Record<string, string> = { Marrakech: "🕌", Fez: "🏛️", Rabat: "🏰", Casablanca: "🕌" };
 const intercityRouteItems = routeGroups.flatMap((group) => {
   const isCircuit = group.groupType === "itinerary_circuit";
@@ -34,8 +36,6 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
     status: "Horários a confirmar",
   }] : [card];
 });
-const routeOrder = ["marrakech", "atlas-sahara", "fez", "rabat", "casablanca"];
-const routeGroups = routeOrder.flatMap((id) => { const group = visitGroups.find((item) => item.id.endsWith(":" + id)); return group ? [group] : []; });
 const gallery = media.filter((item) => item.role === "gallery");
 const totalNights = bases.reduce((sum, item) => sum + (item.overnightCount ?? 0), 0) + (circuit?.overnightCount ?? 0);
 const contingencyDays = dayPlans.filter((day) => day.dayNumber > 18).length;
