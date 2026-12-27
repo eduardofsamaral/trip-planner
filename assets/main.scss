@@ -2622,7 +2622,7 @@ blockquote, .site-footer, .site-footer p, .site-footer li, .site-footer .p-name 
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: minmax(220px, clamp(220px, 62vw, 300px));
     min-height: 0;
-    margin-bottom: 1.2rem;
+    margin-bottom: var(--ds-semantic-space-xl);
   }
   .trip-gallery--single .trip-gallery__item--lead { grid-row: auto; }
 }
