@@ -155,17 +155,17 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
 
           if (group.type === "AttractionEditorial") {
             return (
-              <article class="experience-card experience-card--feature" data-testid="editorial-card-AttractionEditorial">
-                <header class="experience-card__header">
-                  <h4 class="experience-card__title">{item.title}</h4>
-                  {priority && <span class:list={["experience-card__priority", `experience-card__priority--${priority.className}`]}>{priority.label}</span>}
-                </header>
+              <article class="experience-card experience-card--feature experience-card--image-first" data-testid="editorial-card-AttractionEditorial">
                 {images[0] && (
                   <figure class="experience-card__photo experience-card__photo--wide">
                     <img src={images[0].uri} alt={images[0].alt ?? item.title} loading="lazy" />
                     {(images[0].caption || images[0].credit) && <figcaption>{images[0].caption}{images[0].credit ? ` · ${images[0].credit}` : ""}</figcaption>}
                   </figure>
                 )}
+                <header class="experience-card__header">
+                  <h4 class="experience-card__title">{item.title}</h4>
+                  {priority && <span class:list={["experience-card__priority", `experience-card__priority--${priority.className}`]}>{priority.label}</span>}
+                </header>
                 {summary && <div class="experience-card__intro"><p>{summary}</p></div>}
                 {details.length > 0 && (
                   <details class="experience-card__disclosure">

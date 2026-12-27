@@ -13,7 +13,15 @@
   {%- assign content_key = detail_id | append: "_content" -%}
   {%- if include[content_key] -%}{%- assign has_details = true -%}{%- endif -%}
 {%- endfor -%}
-<article class="experience-card experience-card--feature">
+<article class="experience-card experience-card--feature experience-card--image-first">
+  {% if include.gallery %}
+    <div class="experience-card__gallery">{{ include.gallery }}</div>
+  {% elsif include.image %}
+    <figure class="experience-card__photo experience-card__photo--wide">
+      <img src="{{ include.image | escape }}" alt="{{ include.image_alt | default: include.title | escape }}" loading="lazy">
+      {% if include.image_caption %}<figcaption>{{ include.image_caption }}</figcaption>{% endif %}
+    </figure>
+  {% endif %}
   <header class="experience-card__header">
     <h{{ heading_level }} class="experience-card__title">{{ include.title | escape }}</h{{ heading_level }}>
     <span class="experience-card__priority experience-card__priority--{{ priority_label }}">
@@ -24,14 +32,6 @@
       {%- endcase -%}
     </span>
   </header>
-  {% if include.gallery %}
-    <div class="experience-card__gallery">{{ include.gallery }}</div>
-  {% elsif include.image %}
-    <figure class="experience-card__photo experience-card__photo--wide">
-      <img src="{{ include.image | escape }}" alt="{{ include.image_alt | default: include.title | escape }}" loading="lazy">
-      {% if include.image_caption %}<figcaption>{{ include.image_caption }}</figcaption>{% endif %}
-    </figure>
-  {% endif %}
   {% if include.intro or include.essential %}
     <div class="experience-card__intro">
       {% if include.intro %}{{ include.intro | markdownify }}{% endif %}
