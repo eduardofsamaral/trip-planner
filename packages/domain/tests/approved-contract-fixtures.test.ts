@@ -24,7 +24,7 @@ const entry = (sequence:number,type:string,id:string) => ({sequence,item_ref:ref
 const manifestSchema=validators.get("https://trip-planner.local/schemas/trip-manifest.schema.json");
 const manifest = {schema_version:"0.1.0",trip_id:"egypt",title:"Egito",planning_status:"research",site_visibility:"public",origin:ref("Place","place:airport:rec","shared"),destination:ref("Place","place:country:egypt","shared"),return:ref("Place","place:airport:rec","shared")};
 
-describe("24 synthetic contract fixtures — schema layer and explicit semantic deferrals", () => {
+describe("25 synthetic contract fixtures — schema layer and explicit semantic deferrals", () => {
   it("01 attraction editorial with Place and Activity",()=>expect(domain("editorial-content")?.(attraction)).toBe(true));
   it("02 editorial without canonical subject",()=>expect(domain("editorial-content")?.({...attraction,subject_refs:[]})).toBe(false));
   it("03 editorial with incompatible subject type",()=>expect(domain("editorial-content")?.({...attraction,subject_refs:[ref("Restaurant","egypt:restaurant:x")]})).toBe(false));
