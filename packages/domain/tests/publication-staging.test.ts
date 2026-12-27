@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { spawnSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { parse as parseYaml } from "yaml";
 import { describe, expect, it } from "vitest";
@@ -120,7 +121,6 @@ describe("stageMarkedPublication", () => {
       logicalPath: "trips/egito.md",
     });
     const converterPath = fileURLToPath(new URL("../scripts/migrate-egypt.mjs", import.meta.url));
-    const { spawnSync } = require("node:child_process");
     const converted = spawnSync(process.execPath, [converterPath, "--check"], {
       encoding: "utf8",
       maxBuffer: 10 * 1024 * 1024,
