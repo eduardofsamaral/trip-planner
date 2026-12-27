@@ -80,6 +80,16 @@ const budgetPartySize = (() => {
 })();
 const plannedStayGroups = visitGroups.filter((group) => ["base", "transit_connection", "independent_overnight"].includes(group.groupType) && (group.overnightCount ?? 0) > 0);
 const totalNights = plannedStayGroups.reduce((sum, group) => sum + (group.overnightCount ?? 0), 0);
+const distinctEntryNote = (note?: string, summary?: string) => {
+  if (!note?.trim()) return "";
+  let detail = note.replace(/\\s+/g, " ").trim();
+  const normalizedSummary = summary?.replace(/\\s+/g, " ").trim();
+  if (normalizedSummary && detail.startsWith(normalizedSummary)) {
+    detail = detail.slice(normalizedSummary.length).replace(/^[\\s.;·—-]+/, "");
+  }
+  detail = detail.replace(/^Transporte descrito na fonte:\\s*/i, "Modalidade indicada: ");
+  return detail.trim();
+};
 const formatDate = (value?: string) => {
   if (!value) return "Data flexível";
   const [year, month, day] = value.split("-").map(Number);
@@ -285,7 +295,7 @@ const transportModeLabel = (value?: string) => ({
                           {entry.title !== day.title && <p><strong>{entry.title}</strong></p>}
                           {entry.kind === "excursion" && <p>Saída de {entry.departureBase.name}{entry.destinations.length ? " · " + entry.destinations.map((place) => place.name).join(", ") : ""}{entry.overnightCount !== undefined ? " · " + entry.overnightCount + " pernoites" : ""}</p>}
                           {entry.kind === "excursion" && entry.exceptionCode && <p>{entry.exceptionCode}: {entry.exceptionJustification}</p>}
-                          {entry.notes && entry.notes !== day.summary && <p>{entry.notes}</p>}
+                          {distinctEntryNote(entry.notes, day.summary) && <p>{distinctEntryNote(entry.notes, day.summary)}</p>}
                         </div>
                       ))}
                     </div>
