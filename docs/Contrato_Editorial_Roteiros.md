@@ -168,6 +168,8 @@ As tabs compartilham o mesmo contrato visual, interação, hierarquia e acessibi
 ### 3.2 Conteúdo de cada tipo de agrupamento
 
 **Cidade-base** — apresentar, conforme a pesquisa disponível e a utilidade local:
+
+No modelo editorial estruturado, `CityEditorial` pode registrar `profile`, `arrival_and_mobility` e `local_transport`; `FoodEditorial` declara `category_label`; `RestaurantEditorial` e `StayEditorial` declaram `area_label` quando houver localização pesquisada. Esses rótulos são dados editoriais, não texto fixo do renderer. Os campos são condicionais: preservar o conteúdo efetivamente pesquisado sem criar blocos vazios nem misturar transporte local com o circuito interurbano.
 1. Perfil e logística de chegada/permanência.
 2. Atrações e experiências locais.
 3. Bate-voltas e excursões vinculados à base, com duração porta a porta e comparação de transporte junto à excursão específica.

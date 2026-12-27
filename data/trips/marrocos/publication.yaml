@@ -1,0 +1,472 @@
+{
+  "schema_version": "0.1.0",
+  "trip_id": "morocco-2027",
+  "scope": "editorial",
+  "inventory_status": "incomplete",
+  "inventory_note": "As 4 fichas CityEditorial, 16 AttractionEditorial, 2 FoodEditorial e 1 RestaurantEditorial foram migradas com referências tipadas, mídias e proveniência. Permanecem pendentes a ficha estruturada do bate-volta Meknes/Volubilis e as quatro fichas de orientação territorial de hospedagem. Voos, vistos, orçamento detalhado, transportes do circuito e confirmação de conexões ferroviárias, contatos e preparação ainda exigem conciliação operacional; o inventário global não está completo.",
+  "sections": [
+    {
+      "id": "city-context",
+      "title": "Contexto das cidades-base",
+      "sequence": 1,
+      "content_type": "CityEditorial",
+      "units": [
+        {
+          "id": "city-marrakech",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "CityEditorial",
+            "id": "morocco-2027:editorial:city-marrakech"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "Cidade-base · Marrakech",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "city-fez",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "CityEditorial",
+            "id": "morocco-2027:editorial:city-fez"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "Cidade-base · Fez",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "city-rabat",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "CityEditorial",
+            "id": "morocco-2027:editorial:city-rabat"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "Cidade-base · Rabat",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "city-casablanca",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "CityEditorial",
+            "id": "morocco-2027:editorial:city-casablanca"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "Cidade-base · Casablanca",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        }
+      ]
+    },
+    {
+      "id": "attractions",
+      "title": "Atrações e experiências",
+      "sequence": 2,
+      "content_type": "AttractionEditorial",
+      "units": [
+        {
+          "id": "attraction-madraca-ben-youssef",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-madraca-ben-youssef"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Madraça Ben Youssef — Marrakech",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-palacio-bahia",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-palacio-bahia"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Palácio Bahia — Marrakech",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-palacio-el-badi",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-palacio-el-badi"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Palácio El Badi — Marrakech",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-tumulos-saadianos",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-tumulos-saadianos"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Túmulos Saadianos — Marrakech",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-jardim-majorelle",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-jardim-majorelle"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Jardim Majorelle — Marrakech",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-dunas-de-erg-chebbi",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-dunas-de-erg-chebbi"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Dunas de Erg Chebbi — Saara",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-madraca-al-attarine",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-madraca-al-attarine"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Madraça Al-Attarine — Fez",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-medina-de-fez-el-bali",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-medina-de-fez-el-bali"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Medina de Fez el-Bali",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-museu-al-batha-de-artes-islamicas",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-museu-al-batha-de-artes-islamicas"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Museu Al Batha de Artes Islâmicas — Fez",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-madraca-bou-inania",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-madraca-bou-inania"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Madraça Bou Inania — Fez",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-curtumes-chouara",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-curtumes-chouara"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Curtumes Chouara — Fez",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-torre-hassan-e-mausoleu-de-mohammed-v",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-torre-hassan-e-mausoleu-de-mohammed-v"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Torre Hassan e Mausoléu de Mohammed V — Rabat",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-chellah-sitio-arqueologico-de-rabat",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-chellah-sitio-arqueologico-de-rabat"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Chellah — sítio arqueológico de Rabat",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-kasbah-dos-oudaias",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-kasbah-dos-oudaias"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Kasbah dos Oudaias — Rabat",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-mesquita-hassan-ii",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-mesquita-hassan-ii"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Mesquita Hassan II — Casablanca",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-arquitetura-art-deco-e-centro-historico",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-arquitetura-art-deco-e-centro-historico"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Arquitetura Art Déco e centro histórico — Casablanca",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "attraction-meknes-volubilis",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "pending",
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Meknes (Volubilis opcional)",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gastronomy",
+      "title": "Gastronomia local",
+      "sequence": 3,
+      "content_type": "FoodEditorial",
+      "units": [
+        {
+          "id": "food-tajine",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "FoodEditorial",
+            "id": "morocco-2027:editorial:food-tajine"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "Gastronomia · Tajine",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "food-cha-marroquino-de-hortela",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "FoodEditorial",
+            "id": "morocco-2027:editorial:food-cha-marroquino-de-hortela"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "Gastronomia · Chá marroquino de hortelã",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        }
+      ]
+    },
+    {
+      "id": "restaurants",
+      "title": "Restaurantes",
+      "sequence": 4,
+      "content_type": "RestaurantEditorial",
+      "units": [
+        {
+          "id": "restaurant-argana",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "RestaurantEditorial",
+            "id": "morocco-2027:editorial:restaurant-restaurant-argana"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "##### Restaurant Argana — Marrakech",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stay-regions",
+      "title": "Bairros e hospedagem",
+      "sequence": 5,
+      "content_type": "StayEditorial",
+      "units": [
+        {
+          "id": "stay-region-marrakech",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "pending",
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "Bairros e hospedagem · Medina · acesso prático por portão",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "stay-region-fez",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "pending",
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "Bairros e hospedagem · Fez el-Bali · proximidade de portão e táxi",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "stay-region-rabat",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "pending",
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "Bairros e hospedagem · Centro de Rabat · estação e patrimônio",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        },
+        {
+          "id": "stay-region-casablanca",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "pending",
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "Bairros e hospedagem · Área central · Casa Voyageurs e Mesquita Hassan II",
+            "sha256": "646a6516833051790c9b213483c4aa32f8cfaafb28eb24b3c9e0bb7db692f710"
+          }
+        }
+      ]
+    }
+  ]
+}

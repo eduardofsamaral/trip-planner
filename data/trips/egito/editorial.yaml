@@ -62,6 +62,7 @@ records:
         type: MediaUsage
         id: egypt-2027:media-usage:koshari
     sections:
+      category_label: Gastronomia egípcia
       context: Culinária nacional · comida urbana.
       consumption: Pergunte o tamanho da porção e se o molho picante é servido separadamente. É uma refeição substancial.
       where_to_find:
@@ -94,6 +95,7 @@ records:
         type: Evidence
         id: egypt-2027:evidence:koshary-aboutarek-prices
     sections:
+      area_label: Downtown Cairo · Cairo, Egito
       context: Restaurante especializado em koshari; o site oficial identifica a filial Shamblion/West El Balad.
       specialties:
         - Koshari · especialidade da casa
@@ -120,6 +122,7 @@ records:
         type: Evidence
         id: egypt-2027:evidence:obelisk-official-category-prices
     sections:
+      area_label: Corniche El Nile · Aswan, Egito
       profile: Hotel indicado como candidato para a base de Aswan; recomendação editorial não significa seleção, disponibilidade ou reserva.
       location_and_surroundings: Corniche El Nile, margem leste central. Comparar a caminhada real até souk, estação e ponto de pickup.
       rooms_and_services:
