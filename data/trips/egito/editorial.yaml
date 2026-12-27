@@ -540,3 +540,178 @@ records:
       estimated_duration: "4–5 h nos sítios; transfers podem ampliar a visita para dia inteiro."
       when_to_visit: "Outubro–março, com saída cedo; abril avançado e verão são menos confortáveis."
     classification: must_see
+  - id: egypt-2027:editorial:steigenberger-el-tahrir-initial
+    type: StayEditorial
+    title: Steigenberger El Tahrir — Cairo inicial
+    summary: Candidato de referência para as cinco noites iniciais no Cairo; o snapshot de preço é preliminar e a unidade tarifada ainda precisa ser verificada.
+    subject_refs:
+      - scope: trip
+        type: Stay
+        id: egypt-2027:stay:steigenberger-el-tahrir-initial
+      - scope: shared
+        type: Place
+        id: place:city:cairo-giza
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:hotel-price-snapshot-dec-15-2026
+    sections:
+      profile: Hotel candidato no setor de Tahrir/Downtown, associado ao bloco inicial de cinco noites.
+      location_and_surroundings: Região central do Cairo; validar percursos porta a porta para os polos previstos e o acesso ao aeroporto.
+      advantages:
+        - Referência de localização central para combinar museus e Cairo histórico.
+        - Valor observado abaixo do teto preliminar de US$ 1.000 para o bloco.
+      limitations:
+        - Categoria, configuração de camas e banheiro privativo da tarifa não foram confirmados.
+        - Impostos, taxas finais e condições da cotação precisam ser reabertos.
+      price_and_conditions: US$ 676 por cinco noites, dois adultos e um quarto, snapshot de 15/12/2026; tarifa descrita como reembolsável, mas condições completas não foram preservadas.
+      suitability: Candidato de comparação, não seleção final. Só considerar elegível após validar unidade, banheiro privativo, climatização, total final e percurso real.
+      area_label: Tahrir / Downtown
+    classification: reference
+
+  - id: egypt-2027:editorial:hapi-hotel
+    type: StayEditorial
+    title: Hapi Hotel — Aswan
+    summary: Alternativa econômica e central, ainda não elegível até confirmar a categoria da tarifa e as condições da unidade.
+    subject_refs:
+      - scope: trip
+        type: Stay
+        id: egypt-2027:stay:hapi-hotel
+      - scope: shared
+        type: Place
+        id: place:city:aswan
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:hotel-price-snapshot-dec-15-2026
+    sections:
+      profile: Hotel simples de padrão econômico, no centro de Aswan.
+      location_and_surroundings: 10 Abtal El Tahrir, próximo ao souk e à Corniche; micro-localização conveniente para serviços cotidianos.
+      advantages:
+        - Menor total observado entre as propriedades comparadas no bloco de Aswan.
+        - Localização central, próxima ao souk e à Corniche.
+      limitations:
+        - Padrão simples, não equivalente em conforto ao Obelisk ou ao Basma.
+        - Categoria vinculada à tarifa, banheiro privativo, climatização e política documental precisam de confirmação.
+        - Relatos de ruído devem ser verificados em avaliações recentes.
+      price_and_conditions: US$ 223 por quatro noites (01–05/03/2027), dois adultos e um quarto; snapshot de 15/12/2026. Revalidar taxas, cancelamento e disponibilidade.
+      suitability: Alternativa econômica; manter apenas se a unidade tarifada cumprir os requisitos eliminatórios.
+      area_label: Centro de Aswan
+    classification: alternative
+
+  - id: egypt-2027:editorial:basma-hotel-aswan
+    type: StayEditorial
+    title: Basma Hotel Aswan
+    summary: Alternativa de conforto e paisagem, com menor conveniência cotidiana que a região central.
+    subject_refs:
+      - scope: trip
+        type: Stay
+        id: egypt-2027:stay:basma-hotel-aswan
+      - scope: shared
+        type: Place
+        id: place:city:aswan
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:hotel-price-snapshot-dec-15-2026
+    sections:
+      profile: Hotel em área elevada ao sul do centro, no entorno do Museu Núbio.
+      location_and_surroundings: A posição elevada e ao sul tende a exigir táxi para souk, estação e serviços centrais.
+      advantages:
+        - Alternativa de conforto e paisagem.
+        - Valor observado dentro do teto preliminar de US$ 800 para Aswan.
+      limitations:
+        - Categoria, banheiro privativo, climatização e configuração de cama não confirmados.
+        - Menor caminhabilidade e maior dependência de táxi.
+        - Taxas finais e cancelamento precisam ser verificados.
+      price_and_conditions: US$ 680 por quatro noites (01–05/03/2027), dois adultos e um quarto; snapshot Axel de 15/12/2026, sem confirmação de encargos finais.
+      suitability: Alternativa de menor adequação territorial; não substituir a prioridade por localização central sem comparar o custo e tempo dos táxis.
+      area_label: Sul do centro / Museu Núbio
+    classification: less_suitable
+
+  - id: egypt-2027:editorial:aracan-eatabe-luxor
+    type: StayEditorial
+    title: Aracan Eatabe Luxor Hotel
+    summary: Candidato com forte adequação territorial pela localização central na margem leste; unidade e condições tarifárias ainda pendentes.
+    subject_refs:
+      - scope: trip
+        type: Stay
+        id: egypt-2027:stay:aracan-eatabe-luxor
+      - scope: shared
+        type: Place
+        id: place:city:luxor
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:hotel-price-snapshot-dec-15-2026
+    sections:
+      profile: Hotel na Corniche El Nile, centro da margem leste.
+      location_and_surroundings: Próximo ao Templo de Luxor, Museu, ferry e serviços centrais.
+      advantages:
+        - Melhor aderência territorial entre os candidatos de Luxor pesquisados.
+        - Valor observado abaixo do teto preliminar de US$ 600 para o bloco.
+      limitations:
+        - Avaliações intermediárias exigem leitura recente de manutenção, limpeza e ruído.
+        - Categoria tarifada, banheiro privativo, climatização e taxas finais não confirmados.
+      price_and_conditions: US$ 262 por três noites (05–08/03/2027), dois adultos e um quarto, snapshot Axel de 15/12/2026. Referências anteriores de Booking eram de outro canal e não devem ser somadas ou confundidas.
+      suitability: Recomendação preliminar por localização, condicionada à validação dos requisitos eliminatórios e do total final.
+      area_label: Centro da margem leste / Corniche central
+    classification: recommended
+
+  - id: egypt-2027:editorial:iberotel-luxor
+    type: StayEditorial
+    title: Iberotel Luxor Hotel
+    summary: Alternativa na margem leste, com tarifa reembolsável observada, mas unidade e micro-localização ainda precisam ser verificadas.
+    subject_refs:
+      - scope: trip
+        type: Stay
+        id: egypt-2027:stay:iberotel-luxor
+      - scope: shared
+        type: Place
+        id: place:city:luxor
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:hotel-price-snapshot-dec-15-2026
+    sections:
+      profile: Hotel na Corniche do Nilo, margem leste de Luxor.
+      location_and_surroundings: Comparar percurso real a pé até o Templo de Luxor, estação e restaurantes com o Aracan.
+      advantages:
+        - Valor observado abaixo do teto preliminar de US$ 600 para o bloco.
+        - Tarifa do snapshot descrita como reembolsável, com cancelamento grátis até 25/02/2027.
+      limitations:
+        - Banheiro privativo, climatização e configuração da cama da unidade tarifada ainda não confirmados.
+        - Taxas finais e condições completas precisam ser reabertas.
+      price_and_conditions: US$ 393 por três noites (05–08/03/2027), dois adultos e um quarto, snapshot de 15/12/2026.
+      suitability: Alternativa comparável ao Aracan; não supera automaticamente a vantagem territorial do candidato central.
+      area_label: Corniche do Nilo / margem leste
+    classification: alternative
+
+  - id: egypt-2027:editorial:steigenberger-el-tahrir-final
+    type: StayEditorial
+    title: Steigenberger El Tahrir — Cairo final
+    summary: Referência de hospedagem para proteger a conexão internacional na última noite; não representa seleção ou reserva.
+    subject_refs:
+      - scope: trip
+        type: Stay
+        id: egypt-2027:stay:steigenberger-el-tahrir-final
+      - scope: shared
+        type: Place
+        id: place:city:cairo-giza
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:hotel-price-snapshot-dec-15-2026
+    sections:
+      profile: Candidato de referência para uma noite no Cairo antes do retorno internacional.
+      location_and_surroundings: Região de Tahrir/Downtown; comparar acesso porta a porta ao aeroporto no horário do voo.
+      advantages:
+        - Repetir a propriedade do Cairo inicial pode simplificar a logística, se o preço e a localização forem adequados.
+        - Valor observado abaixo do teto preliminar de US$ 200 para a última noite.
+      limitations:
+        - Categoria, banheiro privativo, impostos e taxas da tarifa não confirmados.
+        - Não há confirmação de disponibilidade para a data do bloco.
+      price_and_conditions: US$ 162 por uma noite (08–09/03/2027), dois adultos e um quarto, snapshot de 15/12/2026; não há fonte direta da cotação recuperada no inventário.
+      suitability: Referência comparativa; escolher somente após comparar acesso ao aeroporto e total final.
+      area_label: Tahrir / Downtown
+    classification: reference
