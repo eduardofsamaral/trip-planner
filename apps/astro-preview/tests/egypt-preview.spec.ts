@@ -111,6 +111,14 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(firstDay.locator(".trip-timeline__period p")).toContainText("Modalidade indicada: voo internacional.");
   await expect(firstDay.locator(".trip-timeline__period p")).not.toContainText("Saída de Recife (REC)");
   await expect(page.getByRole("heading", { name: "Orçamento detalhado" })).toBeVisible();
+  const budgetItems = page.getByTestId("budget-item");
+  await expect(budgetItems).toHaveCount(5);
+  await expect(budgetItems.filter({ hasText: "Orçamento total estimado para duas pessoas" })).toHaveCount(1);
+  await expect(budgetItems.filter({ hasText: "Ingresso de visitante estrangeiro adulto — Necrópole de Gizé" })).toContainText("EGP");
+  await expect(budgetItems.filter({ hasText: "Adicional de visitante estrangeiro adulto — interior da Pirâmide de Quéops" })).toContainText("EGP");
+  await expect(budgetItems.filter({ hasText: "Ingresso abrangente de visitante estrangeiro adulto — Saqqara e Museu Imhotep" })).toContainText("EGP");
+  await expect(budgetItems.filter({ hasText: "Ingresso de visitante estrangeiro adulto — Vale dos Reis" })).toContainText("EGP");
+  await expect(page.locator('[data-budget-category="trip_total"]')).toHaveCount(1);
   await expect(page.getByRole("heading", { name: "Contexto das cidades" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Atrações e experiências" }).first()).toBeVisible();
   await expect(page.locator(".editorial-card, .site-shell, .topbar")).toHaveCount(0);
