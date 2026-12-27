@@ -1,4 +1,5 @@
 import type { DomainDataset, DomainRecord } from "./semantic-validation.js";
+import type { TypedReference } from "./references.js";
 import { validatePublicationPlan, type PublicationPlan } from "./publication-plan.js";
 
 export interface PublicationPlace {
