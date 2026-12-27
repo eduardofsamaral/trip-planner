@@ -185,6 +185,31 @@ const editorialComponents = {
 
       if (!entries.length) return null;
 
+      if (group.type === "CityEditorial") {
+        return entries.map((item) => {
+          const props = {
+            item,
+            images: mediaFor(item),
+            priority: classification(item.classification),
+            summary:
+              typeof item.summary === "string" ? item.summary : "",
+            details: detailEntries(asRecord(item.sections)),
+            titleFor,
+            plainLines,
+            detailEntries,
+            classification,
+          };
+
+          return (
+            <City
+              {...props}
+              title={group.title}
+              compact={compactCityHeader}
+            />
+          );
+        });
+      }
+
       return (
         <section
           class="trip-route"
@@ -212,16 +237,6 @@ const editorialComponents = {
               detailEntries,
               classification,
             };
-
-            if (group.type === "CityEditorial") {
-              return (
-                <City
-                  {...props}
-                  title={group.title}
-                  compact={compactCityHeader}
-                />
-              );
-            }
 
             const Component =
               editorialComponents[
