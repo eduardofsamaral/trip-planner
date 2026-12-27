@@ -55,11 +55,13 @@ test("renders canonical Egypt data using the existing site design system", async
   await page.getByRole("tab", { name: "Aswan" }).click();
   await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
   await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toContainText("Núbia");
+  await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-aswan .city-editorial-context").locator("p")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-cairo-gize")).toBeHidden();
   await page.getByRole("tab", { name: "Luxor" }).click();
   await expect(page.locator("#city-base-panel-luxor")).toBeVisible();
   await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toContainText("antiga Tebas");
+  await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-luxor .city-editorial-context").locator("p")).toHaveCount(1);
   await page.getByRole("tab", { name: "Cairo/Gizé" }).click();
   await expect(page.locator(".trip-map")).toBeVisible();
@@ -116,6 +118,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(firstDay.locator(".trip-timeline__period p")).not.toContainText("Saída de Recife (REC)");
   await expect(page.getByRole("heading", { name: "Orçamento detalhado" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Sobre a cidade" })).toBeVisible();
+  await expect(page.locator(".city-editorial-context p")).toHaveCount(3);
   const budgetItems = page.getByTestId("budget-item");
   await expect(budgetItems).toHaveCount(5);
   await expect(budgetItems.filter({ hasText: "Orçamento total estimado para duas pessoas" })).toHaveCount(1);
