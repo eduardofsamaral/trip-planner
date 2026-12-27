@@ -338,9 +338,6 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
       if (matches.length !== 1)
         add("egypt-budget-item-cardinality", "blocking", `records[${requiredBudgetIds[index]}]`, "O orçamento publicado exige exatamente um registro para cada um dos cinco itens selecionados.");
     }
-    const totals = budgetRecords.filter((item) => item.category === "trip_total");
-    if (totals.length !== 1)
-      add("egypt-budget-total-cardinality", "blocking", "records[BudgetItem:trip_total]", "O orçamento do Egito deve conter exatamente um item de total para evitar duplicação.");
     for (const id of requiredBudgetIds.slice(1)) {
       const item = budgetRecords.find((candidate) => candidate.id === id);
       if (item && (item.currency !== "EGP" || item.cost_scope !== "per_person" || !Array.isArray(item.evidence_refs) || item.evidence_refs.length === 0))
