@@ -34,13 +34,13 @@ O preview não tenta reproduzir a página legada integral. A ausência de fichas
 
 ## Execução local
 
-A instalação do domínio e do preview ocorre em diretórios independentes:
+A instalação do domínio e do preview ocorre em diretórios independentes, cada um com lockfile versionado:
 
 ```bash
 cd packages/domain
 npm ci
 cd ../../apps/astro-preview
-npm install
+npm ci
 npm run dev
 ```
 
