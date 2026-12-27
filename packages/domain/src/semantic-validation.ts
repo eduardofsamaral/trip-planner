@@ -480,6 +480,29 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     if (summary.status === "incomplete" && (summary.amount_min !== undefined || summary.amount_max !== undefined)) {
       add("budget-summary-premature-total", "blocking", path, "Resumo incompleto não pode publicar um total consolidado.");
     }
+    const exchangeRates = asArray(summary.exchange_rates).filter((rate): rate is Record<string, unknown> => typeof rate === "object" && rate !== null);
+    for (const rate of exchangeRates) {
+      const evidenceRef = asReference(rate.evidence_ref);
+      if (!evidenceRef || evidenceRef.type !== "Evidence") {
+        add("budget-summary-fx-evidence", "blocking", path, "Cada taxa cambial precisa referenciar Evidence.");
+      } else {
+        const evidence = resolveRecord(evidenceRef);
+        if (!evidence || evidence.type !== "Evidence" || evidence.status !== "current") {
+          add("budget-summary-fx-evidence-current", "blocking", path, "A taxa cambial precisa de Evidence vigente.");
+        }
+      }
+      if (rate.from_currency === rate.to_currency) {
+        add("budget-summary-fx-currency-pair", "blocking", path, "A origem e o destino da taxa cambial devem ser moedas diferentes.");
+      }
+    }
+    if (summary.status === "complete") {
+      const currencies = new Set(includedIds.map((ref) => resolveRecord(ref)?.currency).filter((value): value is string => typeof value === "string"));
+      for (const currency of currencies) {
+        if (currency !== summary.base_currency && !exchangeRates.some((rate) => rate.from_currency === currency && rate.to_currency === summary.base_currency)) {
+          add("budget-summary-fx-rate-missing", "blocking", path, `Falta taxa cambial sustentada para ${currency} → ${String(summary.base_currency)}.`);
+        }
+      }
+    }
     if (typeof summary.amount_min === "number" && typeof summary.amount_max === "number" && summary.amount_min > summary.amount_max) {
       add("budget-summary-range-order", "blocking", `${path}.amount_min`, "amount_min não pode ser maior que amount_max.");
     }
