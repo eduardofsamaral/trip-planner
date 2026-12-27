@@ -107,7 +107,8 @@ describe("composePublicationDocument", () => {
     expect(document.status).toBe("partial");
     expect(document.trip.id).toBe("egypt-2027");
     expect(document.trip.title).toBe("Egito");
-    expect(document.visitGroups.filter((item) => item.groupType === "base")).toHaveLength(4);
+    expect(document.visitGroups.filter((item) => item.groupType === "base")).toHaveLength(3);
+    expect(document.visitGroups.filter((item) => item.groupType === "transit_connection")).toHaveLength(1);
     expect(document.visitGroups.filter((item) => item.groupType === "day_trip")).toHaveLength(3);
     expect(document.routeStages.map((item) => item.sequence)).toEqual([1, 2, 3]);
     expect(document.dayPlans).toHaveLength(16);
