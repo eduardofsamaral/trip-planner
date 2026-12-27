@@ -40,7 +40,7 @@ cover_license: "CC BY-SA 4.0"
 | Ushuaia | Parque Nacional Tierra del Fuego | Natureza | Prioridade de pesquisa |
 | Ushuaia | Canal Beagle | Passeio de barco / natureza | Pesquisar operadores e condições sazonais |
 | El Calafate | Glaciar Perito Moreno | Natureza | Prioridade de pesquisa |
-| El Calafate | El Chaltén | Trilhas / natureza | Avaliar duração real do deslocamento; pernoite pode ser preferível |
+| El Calafate | El Chaltén | Trilhas / natureza | Avaliar duração real do deslocamento; noite pode ser preferível |
 
 ## Pontos prioritários de pesquisa
 
