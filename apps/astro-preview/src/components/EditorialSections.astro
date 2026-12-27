@@ -1,4 +1,10 @@
 ---
+import City from "./City/City.astro";
+import Attraction from "./Attraction/Attraction.astro";
+import Food from "./Food/Food.astro";
+import Restaurant from "./Restaurant/Restaurant.astro";
+import Stay from "./Stay/Stay.astro";
+
 interface Props {
   items: Array<Record<string, any>>;
   media: Array<Record<string, any>>;
@@ -8,14 +14,31 @@ interface Props {
     title: string;
     sequence: number;
     content_type: string;
-    units: Array<{ reference?: { scope: string; type: string; id: string } }>;
+    units: Array<{
+      reference?: {
+        scope: string;
+        type: string;
+        id: string;
+      };
+    }>;
   }>;
 }
-const { items, media, sections, compactCityHeader = false } = Astro.props;
+
+const {
+  items,
+  media,
+  sections,
+  compactCityHeader = false,
+} = Astro.props;
 
 const groups = [...sections]
   .sort((a, b) => a.sequence - b.sequence)
-  .map((section) => ({ id: section.id, type: section.content_type, title: section.title, units: section.units }));
+  .map((section) => ({
+    id: section.id,
+    type: section.content_type,
+    title: section.title,
+    units: section.units,
+  }));
 
 const asRecord = (value: unknown): Record<string, any> =>
   typeof value === "object" && value !== null && !Array.isArray(value)
@@ -24,7 +47,9 @@ const asRecord = (value: unknown): Record<string, any> =>
 
 const mediaFor = (item: Record<string, any>) =>
   (Array.isArray(item.media_refs) ? item.media_refs : [])
-    .map((reference: Record<string, any>) => media.find((asset) => asset.id === reference.id))
+    .map((reference: Record<string, any>) =>
+      media.find((asset) => asset.id === reference.id),
+    )
     .filter((asset): asset is Record<string, any> => Boolean(asset));
 
 const sectionTitles: Record<string, string> = {
@@ -60,105 +85,151 @@ const titleFor = (key: string) =>
 
 const plainLines = (value: unknown): string[] => {
   if (typeof value === "string" && value.trim()) return [value];
-  if (Array.isArray(value)) return value.filter((entry): entry is string => typeof entry === "string" && Boolean(entry.trim()));
+
+  if (Array.isArray(value)) {
+    return value.filter(
+      (entry): entry is string =>
+        typeof entry === "string" && Boolean(entry.trim()),
+    );
+  }
+
   if (value && typeof value === "object") {
     return Object.entries(value as Record<string, unknown>)
-      .filter(([key, entry]) => !key.endsWith("_refs") && typeof entry === "string" && Boolean(entry.trim()))
+      .filter(
+        ([key, entry]) =>
+          !key.endsWith("_refs") &&
+          typeof entry === "string" &&
+          Boolean(entry.trim()),
+      )
       .map(([key, entry]) => `${titleFor(key)}: ${entry}`);
   }
+
   return [];
 };
 
 const classification = (value: unknown) => {
   const key = String(value ?? "");
-  const map: Record<string, { label: string; className: string; tone: string }> = {
-    must_see: { label: "Imperdível", className: "must-see", tone: "emphasis" },
-    recommended: { label: "Recomendada", className: "recommended", tone: "positive" },
-    complementary: { label: "Complementar", className: "complementary", tone: "muted" },
-    alternative: { label: "Alternativa", className: "alternative", tone: "info" },
-    less_suitable: { label: "Menor adequação", className: "less-suitable", tone: "warning" },
-    excluded: { label: "Excluída da comparação", className: "excluded", tone: "neutral" },
+  const map: Record<
+    string,
+    { label: string; className: string; tone: string }
+  > = {
+    must_see: {
+      label: "Imperdível",
+      className: "must-see",
+      tone: "emphasis",
+    },
+    recommended: {
+      label: "Recomendada",
+      className: "recommended",
+      tone: "positive",
+    },
+    complementary: {
+      label: "Complementar",
+      className: "complementary",
+      tone: "muted",
+    },
+    alternative: {
+      label: "Alternativa",
+      className: "alternative",
+      tone: "info",
+    },
+    less_suitable: {
+      label: "Menor adequação",
+      className: "less-suitable",
+      tone: "warning",
+    },
+    excluded: {
+      label: "Excluída da comparação",
+      className: "excluded",
+      tone: "neutral",
+    },
   };
+
   return map[key];
 };
 
-const detailEntries = (sections: Record<string, unknown>, excluded: string[] = []) =>
-  Object.entries(sections).filter(([key, value]) => !excluded.includes(key) && plainLines(value).length > 0);
+const detailEntries = (
+  sections: Record<string, unknown>,
+  excluded: string[] = [],
+) =>
+  Object.entries(sections).filter(
+    ([key, value]) =>
+      !excluded.includes(key) && plainLines(value).length > 0,
+  );
 
-import City from "./City/City.astro";
-import Attraction from "./Attraction/Attraction.astro";
-import Food from "./Food/Food.astro";
-import Restaurant from "./Restaurant/Restaurant.astro";
-import Stay from "./Stay/Stay.astro";
-const groups = [...sections].sort((a,b)=>a.sequence-b.sequence).map((section)=>({id:section.id,type:section.content_type,title:section.title,units:section.units}));
-const asRecord=(value:unknown):Record<string,any>=>typeof value==="object"&&value!==null&&!Array.isArray(value)?value as Record<string,any>:{};
-const mediaFor=(item:Record<string,any>)=>(Array.isArray(item.media_refs)?item.media_refs:[]).map((reference:Record<string,any>)=>media.find((asset)=>asset.id===reference.id)).filter((asset):asset is Record<string,any>=>Boolean(asset));
-const asRecord = (value: unknown): Record<string, any> =>
-  typeof value === "object" && value !== null && !Array.isArray(value)
-    ? value as Record<string, any>
-    : {};
-
-const mediaFor = (item: Record<string, any>) =>
-  (Array.isArray(item.media_refs) ? item.media_refs : [])
-    .map((reference: Record<string, any>) => media.find((asset) => asset.id === reference.id))
-    .filter((asset): asset is Record<string, any> => Boolean(asset));
-
-const sectionTitles: Record<string, string> = {
-  experiences: "Experiências",
-  route_role: "Papel no percurso",
-  arrival_and_mobility: "Chegada e circulação",
-  local_transport: "Transporte local",
-  observation: "O que observar",
-  experience: "Percurso e experiência",
-  access_and_cost: "Acesso e custo",
-  opening_hours: "Horários",
-  precautions: "Cuidados",
-  itinerary_integration: "Integração ao roteiro",
-  context: "Contexto",
-  consumption: "Consumo e experiência",
-  where_to_find: "Onde encontrar",
-  caveats: "Ressalvas",
-  specialties: "Especialidades",
-  price_range: "Preços",
-  payment_methods: "Meios de pagamento",
-  location_access: "Localização e contato",
-  suitability: "Adequação",
-  profile: "Perfil da base",
-  location_and_surroundings: "Localização e entorno",
-  rooms_and_services: "Quartos e serviços",
-  advantages: "Vantagens",
-  limitations: "Limitações",
-  price_and_conditions: "Preço e condições",
+const editorialComponents = {
+  AttractionEditorial: Attraction,
+  FoodEditorial: Food,
+  RestaurantEditorial: Restaurant,
+  StayEditorial: Stay,
 };
-
-const titleFor = (key: string) =>
-  sectionTitles[key] ?? key.replaceAll("_", " ");
-
-const plainLines = (value: unknown): string[] => {
-  if (typeof value === "string" && value.trim()) return [value];
-  if (Array.isArray(value)) return value.filter((entry): entry is string => typeof entry === "string" && Boolean(entry.trim()));
-  if (value && typeof value === "object") {
-    return Object.entries(value as Record<string, unknown>)
-      .filter(([key, entry]) => !key.endsWith("_refs") && typeof entry === "string" && Boolean(entry.trim()))
-      .map(([key, entry]) => `${titleFor(key)}: ${entry}`);
-  }
-  return [];
-};
-
-const classification = (value: unknown) => {
-  const key = String(value ?? "");
-  const map: Record<string, { label: string; className: string; tone: string }> = {
-    must_see: { label: "Imperdível", className: "must-see", tone: "emphasis" },
-    recommended: { label: "Recomendada", className: "recommended", tone: "positive" },
-    complementary: { label: "Complementar", className: "complementary", tone: "muted" },
-    alternative: { label: "Alternativa", className: "alternative", tone: "info" },
-    less_suitable: { label: "Menor adequação", className: "less-suitable", tone: "warning" },
-    excluded: { label: "Excluída da comparação", className: "excluded", tone: "neutral" },
-  };
-  return map[key];
-};
-
-const detailEntries = (sections: Record<string, unknown>, excluded: string[] = []) =>
-  Object.entries(sections).filter(([key, value]) => !excluded.includes(key) && plainLines(value).length > 0);
 ---
-<div class="editorial-sections">{groups.map((group)=>{const entries=group.units.flatMap((unit)=>{const reference=unit.reference;if(!reference)return[];const item=items.find((candidate)=>candidate.scope===reference.scope&&candidate.type===reference.type&&candidate.id===reference.id);return item?[item]:[];});if(!entries.length)return null;return <section class="trip-route" aria-label={group.title} data-testid={`editorial-group-${group.type}`}><div class="catalog-heading"><div><h2>{group.title}</h2></div></div>{entries.map((item)=>{const props={item,images:mediaFor(item),priority:classification(item.classification),summary:typeof item.summary==="string"?item.summary:"",details:detailEntries(asRecord(item.sections)) ,titleFor,plainLines,detailEntries,classification};if(group.type==="CityEditorial")return <City {...props} title={group.title} compact={compactCityHeader}/>;const Component=editorialComponents[group.type as keyof typeof editorialComponents];return Component?<Component {...props}/>:null;})}</section>;})}</div>
+
+<div class="editorial-sections">
+  {
+    groups.map((group) => {
+      const entries = group.units.flatMap((unit) => {
+        const reference = unit.reference;
+
+        if (!reference) return [];
+
+        const item = items.find(
+          (candidate) =>
+            candidate.scope === reference.scope &&
+            candidate.type === reference.type &&
+            candidate.id === reference.id,
+        );
+
+        return item ? [item] : [];
+      });
+
+      if (!entries.length) return null;
+
+      return (
+        <section
+          class="trip-route"
+          aria-label={group.title}
+          data-testid={`editorial-group-${group.type}`}
+        >
+          <div class="catalog-heading">
+            <div>
+              <h2>{group.title}</h2>
+            </div>
+          </div>
+
+          {entries.map((item) => {
+            const props = {
+              item,
+              images: mediaFor(item),
+              priority: classification(item.classification),
+              summary:
+                typeof item.summary === "string" ? item.summary : "",
+              details: detailEntries(asRecord(item.sections)),
+              titleFor,
+              plainLines,
+              detailEntries,
+              classification,
+            };
+
+            if (group.type === "CityEditorial") {
+              return (
+                <City
+                  {...props}
+                  title={group.title}
+                  compact={compactCityHeader}
+                />
+              );
+            }
+
+            const Component =
+              editorialComponents[
+                group.type as keyof typeof editorialComponents
+              ];
+
+            return Component ? <Component {...props} /> : null;
+          })}
+        </section>
+      );
+    })
+  }
+</div>
