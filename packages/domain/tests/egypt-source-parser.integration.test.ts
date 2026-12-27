@@ -48,6 +48,18 @@ describe("Egypt source — real parser integration (read-only)", () => {
     expect(types.has("image")).toBe(true);
     expect(types.has("html-comment")).toBe(true);
     expect(nodes.some((node) => node.type === "heading" && [4, 5].includes(node.level ?? 0))).toBe(true);
+
+    expect(parsed.liquidIssues).toEqual([]);
+    const captures = parsed.liquidNodes.filter((node) => node.type === "capture");
+    const includes = parsed.liquidNodes.filter((node) => node.type === "include");
+    expect(captures).toHaveLength(167);
+    expect(includes).toHaveLength(94);
+    const koshariCapture = captures.find((node) => node.type === "capture" && node.name === "food_egypt_koshari_composition");
+    const foodCard = includes.find((node) => node.type === "include" && node.template === "trip/food-card.html" && node.arguments.some((argument) => argument.name === "composition_content" && argument.value === "food_egypt_koshari_composition"));
+    expect(koshariCapture?.visibility).toBe("PUBLIC");
+    expect(foodCard?.visibility).toBe("PUBLIC");
+    expect(foodCard?.type === "include" ? foodCard.arguments.find((argument) => argument.name === "composition_content")?.capture_id : undefined).toBe(koshariCapture?.id);
+    expect(captures.some((node) => node.visibility === "INTERNAL")).toBe(true);
   }, 15_000);
 
   it("preserves every explicit PUBLIC/INTERNAL publication marker in the parsed tree", () => {
