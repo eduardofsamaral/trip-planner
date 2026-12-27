@@ -736,7 +736,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 }
 
 /* Editorial layout for individual trip publications */
-.trip-page { width: 100%; max-width: 1180px; min-width: 0; box-sizing: border-box; margin: 0 auto; }
+.trip-page { width: 100%; max-width: 1180px; min-width: 0; box-sizing: border-box; margin-inline: auto; }
 .trip-page > * { min-width: 0; }
 .trip-hero { grid-template-columns: minmax(0, 1fr); }
 .trip-hero > * { min-width: 0; }
