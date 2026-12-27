@@ -178,3 +178,5 @@
   z-index: 0;
 }
 @media (max-width: 640px) { .trip-map { min-height: 330px; } }
+
+.catalog-heading p { max-width: none; text-wrap: pretty; }
