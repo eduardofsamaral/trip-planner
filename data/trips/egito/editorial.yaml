@@ -1,0 +1,51 @@
+schema_version: 0.1.0
+trip_id: egypt-2027
+records:
+  - id: egypt-2027:editorial:cairo-gize
+    type: CityEditorial
+    title: Cairo/Gizé
+    subject_refs:
+      - scope: shared
+        type: Place
+        id: place:city:cairo-giza
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:cairo-gize
+    sections:
+      heritage:
+        - "Gizé é a grande necrópole real da IV Dinastia. O conjunto reúne as pirâmides de Quéops, Quéfren e Miquerinos, templos associados aos complexos funerários, mastabas de integrantes da elite e a Grande Esfinge. Não é apenas um conjunto de monumentos isolados: a implantação no planalto revela a organização de uma paisagem funerária ligada à realeza."
+      experiences:
+        - "observar como as três pirâmides, os templos e a Esfinge formam um mesmo território cerimonial e funerário — uma leitura que a visita externa já permite fazer muito bem."
+      route_role: "Perfil: cinco noites em uma única hospedagem para combinar Cairo central, museus, Gizé e Saqqara. Esta é a base turística principal do roteiro; a pernoite final no Cairo é tratada separadamente como conexão internacional, sem programação turística."
+  - id: egypt-2027:editorial:aswan
+    type: CityEditorial
+    title: Aswan
+    subject_refs:
+      - scope: shared
+        type: Place
+        id: place:city:aswan
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:aswan
+    sections:
+      heritage:
+        - "Além do valor religioso do culto de Ísis, Philae é exemplo importante de cooperação internacional para preservar patrimônio ameaçado pela elevação das águas do Nilo."
+      experiences:
+        - "pavilhões, colunatas, relevos e paisagem da ilha."
+      route_role: "Perfil: quatro noites em uma única base para organizar a visita a Philae e a excursão compartilhada a Abu Simbel, além de embarques, transfers e deslocamentos ferroviários/aéreos. A logística de saída cedo torna importante a confirmação do pick-up e do acesso do hotel."
+  - id: egypt-2027:editorial:luxor
+    type: CityEditorial
+    title: Luxor
+    subject_refs:
+      - scope: shared
+        type: Place
+        id: place:city:luxor
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:luxor
+    sections:
+      heritage:
+        - "Karnak foi grande centro de culto de Amon e recebeu ampliações sucessivas ao longo de muitos séculos. É um conjunto de recintos, eixos processionais, obeliscos e espaços cerimoniais, não um templo isolado."
+      experiences:
+        - "avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições."
+      route_role: "Perfil: três noites em uma única base, com visitas distribuídas entre as margens leste e oeste e deslocamento posterior para a próxima etapa. A margem oeste deve ser tratada como excursão/transfer, não como extensão caminhável da margem leste."
