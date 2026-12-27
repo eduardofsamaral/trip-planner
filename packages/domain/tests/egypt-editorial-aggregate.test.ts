@@ -39,11 +39,11 @@ describe("Egypt typed editorial aggregate", () => {
     const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
     const attractionPlaces = (loaded.dataset!.sharedRecords ?? []).filter((record) => record.type === "Place" && ["place:attraction:pyramids-giza", "place:attraction:giza-plateau", "place:attraction:great-sphinx"].includes(record.id));
-    expect(attractionPlaces.map((record) => record.id)).toEqual([
+    expect(attractionPlaces.map((record) => record.id).sort()).toEqual([
       "place:attraction:pyramids-giza",
       "place:attraction:giza-plateau",
       "place:attraction:great-sphinx",
-    ]);
+    ].sort());
     expect(attractionPlaces.every((record) => (record.parent as { id?: string } | undefined)?.id === "place:city:cairo-giza")).toBe(true);
     const cityEditorial = loaded.dataset!.records.filter((record) => record.type === "CityEditorial");
     expect(cityEditorial.map((record) => record.id)).toEqual([

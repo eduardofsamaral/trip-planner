@@ -16,8 +16,12 @@ const cityEditorialItems = editorialItems.filter((item) => item.type === "CityEd
 const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
 const transversalItems = editorialItems.filter((item) => ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)));
 const cityBasePanels = bases.map((base) => {
-  const city = cityEditorialItems.find((item) => Array.isArray(item.subject_refs) && item.subject_refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id));
   const basePlaceId = base.places[0]?.id;
+  const city = cityEditorialItems.find((item) =>
+    Array.isArray(item.subject_refs) && item.subject_refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id)
+  ) ?? cityEditorialItems.find((item) =>
+    Array.isArray(item.subject_refs) && item.subject_refs.some((ref) => ref.type === "Place" && ref.id === basePlaceId)
+  );
   const attractions = attractionItems.filter((item) => {
     const refs = Array.isArray(item.subject_refs) ? item.subject_refs : [];
     const activityIds = refs.filter((ref) => ref.type === "Activity").map((ref) => ref.id);
