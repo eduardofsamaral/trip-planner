@@ -65,7 +65,7 @@ test("renders canonical Egypt data using the existing site design system", async
   for (const panelId of ["city-base-panel-cairo-gize", "city-base-panel-aswan", "city-base-panel-luxor"]) {
     const panel = page.locator(`#${panelId}`);
     await expect(panel.locator(".city-editorial-context")).toHaveCount(1);
-    await expect(panel.locator(".catalog-heading h2")).toHaveText("Sobre a cidade");
+    await expect(panel.locator('[data-testid="editorial-group-CityEditorial"] > .catalog-heading h2')).toHaveText("Sobre a cidade");
   }
   await page.getByRole("tab", { name: "Aswan" }).click();
   await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
