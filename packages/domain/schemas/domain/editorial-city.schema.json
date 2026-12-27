@@ -134,6 +134,51 @@
     "about": {
       "type": "string",
       "minLength": 1
+    },
+    "sections": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cultural_identity": {
+          "type": "string"
+        },
+        "heritage": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "atmosphere": {
+          "type": "string"
+        },
+        "gastronomy": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "experiences": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "route_role": {
+          "type": "string"
+        },
+        "profile": {
+          "type": "string"
+        },
+        "arrival_and_mobility": {
+          "type": "string"
+        },
+        "local_transport": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
     }
   }
 }
