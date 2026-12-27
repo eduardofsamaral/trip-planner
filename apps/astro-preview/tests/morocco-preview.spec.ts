@@ -21,7 +21,7 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(16);
   await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(2);
   await expect(page.getByText("Gastronomia marroquina").first()).toBeVisible();
-  await expect(page.getByText("Jemaa el-Fna · Marrakech, Marrocos")).toBeVisible();
+  await expect(page.getByText("Jemaa el-Fna · Marrakech, Marrocos").first()).toBeVisible();
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
   await expect(page.locator(".trip-city-chapter")).toHaveCount(4);
   await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(5);
