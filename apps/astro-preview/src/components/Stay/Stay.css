@@ -31,7 +31,7 @@
 
 .stay-card__facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; margin: .8rem 0; }
 
-.stay-card--recommended { border-color: var(--ds-semantic-color-border-strong); background: var(--ds-semantic-color-surface-success); }
+.stay-card--recommended { border-color: var(--ds-semantic-color-border-strong); }
 
 .stay-card__identity { display: flex; align-items: flex-start; gap: .65rem; min-width: 0; }
 
