@@ -127,7 +127,6 @@ function convert(raw) {
       add({
         id: activityId, type: 'Activity', title: must(day.title, 'days.' + key + '.title'),
         activity_type: kind,
-        ...(cities[day.base] ? { place: cities[day.base] } : {}),
         certainty: 'suggestion',
         notes: [day.summary, day.note, day.transport ? 'Transporte descrito na fonte: ' + day.transport + '.' : undefined].filter(Boolean).join(' '),
       });
