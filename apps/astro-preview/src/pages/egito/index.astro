@@ -22,7 +22,7 @@ const cityBasePanels = bases.map((base) => {
     const dayBaseMatch = dayPlans.some((day) => day.base?.id === basePlaceId && day.entries.some((entry) => activityIds.includes(entry.id)));
     const placeIds = refs.filter((ref) => ref.type === "Place").map((ref) => ref.id);
     const parentMatch = places.some((place) => placeIds.includes(place.id) && place.parentId === basePlaceId);
-    const excursionMatch = dayTrips.some((group) => group.places.some((place) => place.id === basePlaceId) && group.places.some((place) => placeIds.includes(place.id)));
+    const excursionMatch = dayTrips.some((group) => group.parentGroupId === base.id && group.places.some((place) => placeIds.includes(place.id)));
     return dayBaseMatch || parentMatch || excursionMatch;
   });
   return { ...base, cityEditorial: city, editorialItems: [...(city ? [city] : []), ...attractions] };
