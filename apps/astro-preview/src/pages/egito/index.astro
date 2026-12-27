@@ -72,6 +72,12 @@ const routeMap = {
   ]
 };
 const budget = budgetItems.find((item) => item.category === "trip_total") as Record<string, unknown> | undefined;
+const budgetPartySize = (() => {
+  const match = String(budget?.label ?? "").match(/para\s+(uma|duas|três|quatro|cinco|seis|sete|oito|nove|dez|\d+)\s+pessoas/i);
+  if (!match) return undefined;
+  const numberWords: Record<string, string> = { uma: "1", duas: "2", três: "3", quatro: "4", cinco: "5", seis: "6", sete: "7", oito: "8", nove: "9", dez: "10" };
+  return `${numberWords[match[1].toLowerCase()] ?? match[1]} pessoas`;
+})();
 const plannedStayGroups = visitGroups.filter((group) => ["base", "transit_connection", "independent_overnight"].includes(group.groupType) && (group.overnightCount ?? 0) > 0);
 const totalNights = plannedStayGroups.reduce((sum, group) => sum + (group.overnightCount ?? 0), 0);
 const formatDate = (value?: string) => {
@@ -87,7 +93,7 @@ const formatPeriod = (start?: string, end?: string) => {
     return new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", timeZone: "UTC" })
       .format(new Date(Date.UTC(year, month - 1, day))).replace(" de ", " ");
   };
-  return `${format(start)} – ${format(end)} ${end.slice(0, 4)}`;
+  return `Entre ${format(start)} e ${format(end)} ${end.slice(0, 4)}`;
 };
 const formatBudgetRange = (min: unknown, max: unknown) => {
   if (typeof min !== "number" || typeof max !== "number") return "Não consolidado";
@@ -140,10 +146,10 @@ const transportModeLabel = (value?: string) => ({
             <p class="trip-hero__subtitle">Entre as pirâmides e o Vale do Nilo</p>
             <p class="trip-hero__summary">Uma rota pelo Cairo, Aswan e Luxor, com o Nilo como eixo e visitas organizadas a partir de bases definidas.</p>
             <div class="trip-summary-chips" aria-label="Resumo da viagem">
-              <span class="atlas-chip" data-summary-chip="period"><span class="atlas-chip__label">Período</span><strong class="atlas-chip__value">{formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}</strong></span>
-              <span class="atlas-chip" data-summary-chip="nights"><strong class="atlas-chip__value">{totalNights} noites</strong></span>
-              <span class="atlas-chip" data-summary-chip="stays"><strong class="atlas-chip__value">{plannedStayGroups.length} hospedagens</strong></span>
-              <span class="atlas-chip" data-summary-chip="budget"><span class="atlas-chip__label">Orçamento</span><strong class="atlas-chip__value">{budget ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · casal` : "Não consolidado"}</strong></span>
+              <span class="atlas-chip" data-summary-chip="period" role="group" aria-label={formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}><img class="atlas-chip__icon" src="/trip-planner/assets/icons/calendar-check.svg" alt="" aria-hidden="true" /><strong class="atlas-chip__value">{formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}</strong></span>
+              <span class="atlas-chip" data-summary-chip="nights" role="group" aria-label={`${totalNights} noites`}><img class="atlas-chip__icon" src="/trip-planner/assets/icons/moon.svg" alt="" aria-hidden="true" /><strong class="atlas-chip__value">{totalNights} noites</strong></span>
+              <span class="atlas-chip" data-summary-chip="stays" role="group" aria-label={`${plannedStayGroups.length} hospedagens`}><img class="atlas-chip__icon" src="/trip-planner/assets/icons/bed.svg" alt="" aria-hidden="true" /><strong class="atlas-chip__value">{plannedStayGroups.length} hospedagens</strong></span>
+              <span class="atlas-chip" data-summary-chip="budget" role="group" aria-label={budget ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · ${budgetPartySize ?? "grupo"}` : "Orçamento não consolidado"}><img class="atlas-chip__icon" src="/trip-planner/assets/icons/price-tag.svg" alt="" aria-hidden="true" /><strong class="atlas-chip__value">{budget ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · ${budgetPartySize ?? "grupo"}` : "Não consolidado"}</strong></span>
             </div>
           </div>
           {hero && (
