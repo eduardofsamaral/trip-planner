@@ -169,6 +169,9 @@
           "items": {
             "type": "string"
           }
+        },
+        "category_label": {
+          "type": "string"
         }
       }
     }

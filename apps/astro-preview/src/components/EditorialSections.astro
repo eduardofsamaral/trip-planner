@@ -210,7 +210,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
                     <header class="food-card__header">
                       <div>
                         <h4 class="food-card__title">{item.title}</h4>
-                        <p class="food-card__eyebrow">Gastronomia egípcia</p>
+                        <p class="food-card__eyebrow">{sections.category_label ?? "Gastronomia local"}</p>
                       </div>
                       {priority && <span class:list={["atlas-classification-badge", `atlas-classification-badge--${priority.tone}`, "food-card__badge"]}>{priority.label}</span>}
                     </header>
@@ -257,7 +257,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
                       <div class="restaurant-card__identity">
                         <div class="restaurant-card__identity-copy">
                           <h4 class="restaurant-card__title">{item.title}</h4>
-                          <p class="restaurant-card__area">Cairo · Egito</p>
+                          <p class="restaurant-card__area">{sections.area_label ?? "Localização não informada"}</p>
                         </div>
                       </div>
                       {priority && <span class:list={["atlas-classification-badge", `atlas-classification-badge--${priority.tone}`]}>{priority.label}</span>}
@@ -303,7 +303,7 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
                     <header class="stay-card__header">
                       <div class="stay-card__identity">
                         <h4 class="stay-card__title">{item.title}</h4>
-                        <p class="stay-card__area">Aswan · Egito</p>
+                        <p class="stay-card__area">{sections.area_label ?? "Localização não informada"}</p>
                       </div>
                       <div class="stay-card__labels">
                         {stayPriority && <span class:list={["atlas-classification-badge", `atlas-classification-badge--${stayPriority.tone}`]}>{stayPriority.label}</span>}

@@ -160,6 +160,9 @@
         },
         "suitability": {
           "type": "string"
+        },
+        "area_label": {
+          "type": "string"
         }
       }
     },

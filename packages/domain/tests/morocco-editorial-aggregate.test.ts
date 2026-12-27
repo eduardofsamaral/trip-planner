@@ -37,6 +37,10 @@ describe("Morocco structured publication aggregate", () => {
     expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(16);
     expect(records.filter((record) => record.type === "FoodEditorial")).toHaveLength(2);
     expect(records.filter((record) => record.type === "RestaurantEditorial")).toHaveLength(1);
+    const foodRecords = records.filter((record) => record.type === "FoodEditorial");
+    expect(foodRecords.every((record) => (record.sections as Record<string, unknown>).category_label === "Gastronomia marroquina")).toBe(true);
+    const restaurantEditorial = records.find((record) => record.type === "RestaurantEditorial");
+    expect((restaurantEditorial?.sections as Record<string, unknown>)?.area_label).toBe("Jemaa el-Fna · Marrakech, Marrocos");
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(20);
 
     const groups = records.filter((record) => record.type === "VisitGroup");

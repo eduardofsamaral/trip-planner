@@ -891,7 +891,8 @@
         "consumption": "É consumido no almoço ou jantar ao longo do ano; ingredientes acompanham a estação. Perguntar sobre a composição específica e os acompanhamentos, pois as receitas variam por casa e região.",
         "caveats": [
           "Possíveis frutos secos, gergelim, laticínios ou glúten em acompanhamentos; confirmar composição e risco de contaminação cruzada diretamente com o estabelecimento."
-        ]
+        ],
+        "category_label": "Gastronomia marroquina"
       }
     },
     {
@@ -925,7 +926,8 @@
         "consumption": "Consumido ao longo do dia e oferecido a visitantes; não depende de estação específica. Perguntar se é preparado com açúcar e se há misturas ou ervas adicionais.",
         "caveats": [
           "A receita simples não costuma incluir alergênicos prioritários, mas confirmar misturas, ervas adicionais e utensílios em caso de sensibilidade."
-        ]
+        ],
+        "category_label": "Gastronomia marroquina"
       }
     },
     {
@@ -967,7 +969,8 @@
           "Meios de pagamento não identificados nas informações consultadas; confirmar diretamente com o estabelecimento."
         ],
         "location_access": "Place Jamaa El Fna, Marrakech. Consultar os canais oficiais para contato e informações atualizadas.",
-        "suitability": "A oferta de tajines e tanjia está identificada no menu online; reconfirmar disponibilidade, preço e condições diretamente."
+        "suitability": "A oferta de tajines e tanjia está identificada no menu online; reconfirmar disponibilidade, preço e condições diretamente.",
+        "area_label": "Jemaa el-Fna · Marrakech, Marrocos"
       }
     }
   ]
