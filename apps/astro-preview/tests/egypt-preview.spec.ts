@@ -145,7 +145,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(executionSubtitle).toHaveCSS("text-wrap", "pretty");
   const firstDay = page.getByTestId("day-card").first();
   await expect(firstDay.locator(".daily-timeline__summary")).toContainText("Saída de Recife (REC)");
-  await expect(firstDay.locator(".daily-timeline__entry p")).not.toContainText("Saída de Recife (REC)");
+  await expect(firstDay.locator(".daily-timeline__entry p").filter({ hasText: "Saída de Recife (REC)" })).toHaveCount(0);
   await expect(firstDay.locator(".daily-timeline__mobility-legend")).toContainText("voo internacional");
   await expect(firstDay.locator(".daily-timeline__entry-label")).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Orçamento", exact: true })).toBeVisible();
