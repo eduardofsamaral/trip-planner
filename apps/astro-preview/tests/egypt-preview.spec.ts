@@ -48,7 +48,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(summaryChips.nth(1).locator(".atlas-chip__icon")).toHaveAttribute("src", /moon\.svg$/);
   await expect(summaryChips.nth(2)).toHaveText("4 hospedagens");
   await expect(summaryChips.nth(2).locator(".atlas-chip__icon")).toHaveAttribute("src", /bed\.svg$/);
-  await expect(summaryChips.nth(3)).toContainText("R$ 37.200–54.000 · 2 pessoas");
+  await expect(summaryChips.nth(3)).toContainText("Não consolidado · 2 pessoas");
   await expect(summaryChips.nth(3).locator(".atlas-chip__icon")).toHaveAttribute("src", /price-tag\.svg$/);
   await expect(page.locator(".trip-summary-chips .atlas-chip__label")).toHaveCount(0);
   await expect(page.locator(".trip-hero .trip-fact, .trip-hero .financial-indicator, .trip-hero .trip-facts")).toHaveCount(0);
