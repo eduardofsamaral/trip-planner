@@ -42,7 +42,7 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
 
 test("has no WCAG 2.1 A/AA accessibility violations", async ({ page }) => {
   await page.goto("/egito/");
-  const results = await new AxeBuilder({ page })
+  const results = await new AxeBuilder({ page: page as never })
     .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
     .analyze();
 
