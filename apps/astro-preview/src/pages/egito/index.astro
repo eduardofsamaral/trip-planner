@@ -338,7 +338,7 @@ const transportModeLabel = (value?: string) => ({
                 {publishedBudgetItems.map((item) => {
                   const isTotal = item.category === "trip_total";
                   return (
-                    <article class="financial-indicator" data-testid="budget-item" data-budget-id={item.id} data-budget-category={String(item.category ?? "")}>
+                    <article class:list={["financial-indicator", isTotal ? "financial-indicator--total" : "financial-indicator--ticket"]} data-testid="budget-item" data-budget-id={item.id} data-budget-category={String(item.category ?? "")}>
                       <div class="financial-indicator__content">
                         <span class="financial-indicator__label">{String(item.label ?? budgetCategoryLabel(item.category))}</span>
                         <strong class="financial-indicator__value">{isTotal
@@ -371,3 +371,71 @@ const transportModeLabel = (value?: string) => ({
     )}
   </div>
 </BaseLayout>
+
+
+<style>
+  .trip-page--egypt [data-template-section="budget"] .trip-facts__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+  .trip-page--egypt [data-template-section="budget"] .financial-indicator {
+    min-width: 0;
+    min-height: 0;
+    padding: clamp(1.1rem, 2.2vw, 1.6rem);
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  .trip-page--egypt [data-template-section="budget"] .financial-indicator--total {
+    grid-column: 1 / -1;
+    background: #edf3ef;
+    border-color: #b9cbc0;
+  }
+  .trip-page--egypt [data-template-section="budget"] .financial-indicator__content {
+    min-width: 0;
+    width: 100%;
+    gap: .55rem;
+  }
+  .trip-page--egypt [data-template-section="budget"] .financial-indicator__label {
+    display: block;
+    max-width: 42rem;
+    color: #34443d;
+    font-size: clamp(.95rem, 1.2vw, 1.08rem);
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0;
+    text-transform: none;
+    overflow-wrap: anywhere;
+  }
+  .trip-page--egypt [data-template-section="budget"] .financial-indicator__value {
+    display: block;
+    color: #174d3d;
+    font-size: clamp(1.15rem, 1.7vw, 1.45rem);
+    line-height: 1.35;
+    font-weight: 800;
+    overflow-wrap: anywhere;
+    font-variant-numeric: tabular-nums;
+  }
+  .trip-page--egypt [data-template-section="budget"] .financial-indicator--total .financial-indicator__value {
+    font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  }
+  .trip-page--egypt [data-template-section="budget"] .financial-indicator__note {
+    display: block;
+    color: #53625b;
+    font-size: .9rem;
+    line-height: 1.45;
+  }
+  .trip-page--egypt [data-template-section="budget"] .financial-indicator__icon {
+    flex: 0 0 1.35rem;
+    width: 1.35rem;
+    margin-top: .15rem;
+  }
+  @media (max-width: 700px) {
+    .trip-page--egypt [data-template-section="budget"] .trip-facts__grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .trip-page--egypt [data-template-section="budget"] .financial-indicator--total {
+      grid-column: auto;
+    }
+  }
+</style>
