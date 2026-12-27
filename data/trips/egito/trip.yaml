@@ -386,8 +386,8 @@ records:
     overnight_place: *a4
     kind: transit
     title: Luxor → Cairo
-    summary: Voo doméstico, transfer e noite de proteção antes do voo
-      internacional. Preservar esta margem.
+    summary: Voo doméstico, transfer e noite de proteção antes do voo internacional.
+      Preservar esta margem.
     entries:
       - sequence: 1
         item_ref:
