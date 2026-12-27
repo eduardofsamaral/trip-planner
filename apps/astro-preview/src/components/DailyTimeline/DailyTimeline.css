@@ -1,6 +1,6 @@
 .daily-timeline {
   position: relative; display: grid; gap: var(--ds-semantic-space-md);
-  width: 100%; max-width: 900px; margin: var(--ds-semantic-space-lg) auto var(--ds-semantic-space-xl);
+  width: 100%; max-width: none; margin: var(--ds-semantic-space-lg) auto var(--ds-semantic-space-xl);
   padding: 0; list-style: none;
 }
 .daily-timeline::before {

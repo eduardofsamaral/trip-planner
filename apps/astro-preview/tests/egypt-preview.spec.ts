@@ -110,7 +110,8 @@ test("renders canonical Egypt data using the existing site design system", async
     width: element.getBoundingClientRect().width,
     maxWidth: getComputedStyle(element).maxWidth,
   }));
-  expect(timelineWidth.maxWidth).toBe("900px");
+  expect(timelineWidth.maxWidth).toBe("none");
+  expect(timelineWidth.width).toBeGreaterThan(900);
   await expect(page.locator(".daily-timeline__card")).toHaveCount(16);
   await expect(page.locator(".daily-timeline__logistics").first()).toContainText("Base:");
   await expect(page.locator(".daily-timeline__entry").first()).not.toHaveCSS("background-color", "rgb(245, 243, 237)");
