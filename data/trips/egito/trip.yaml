@@ -307,7 +307,7 @@ records:
     title: Aswan → Luxor
     activity_type: transfer
     certainty: suggestion
-    notes: "Alternativas de transporte ainda em avaliação. Modalidade indicada: trem ou transfer."
+    notes: "Modalidade indicada: trem ou transfer."
   - id: egypt-2027:day:11
     type: DayPlan
     day_number: 11
