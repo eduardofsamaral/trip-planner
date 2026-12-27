@@ -1,6 +1,6 @@
 # Proposta de contratos — domínio e conteúdo editorial da PoC do Egito
 
-**Versão:** 1.3 — TripBudgetSummary e validação de escopo agregado  
+**Versão:** 1.4 — estimativas por categoria e conversão cambial documentada  
 **Data:** 26/12/2026  
 **Base documental:** matriz v0.2 integrada à `main` pela PR #396; SHA da `main` após o merge: `0ae7c0cb27dadf0cfed241b5c0c1782e3eee42e8dcae18a74a1432e450e66c4e`  
 **Matriz de origem:** `docs/PoC_Egito_Matriz_Rastreabilidade.md` v0.2  
@@ -228,7 +228,7 @@ Regras semânticas:
 6. A contingência não transforma estimativas em cotações nem itens opcionais em custos do cenário-base.
 7. O renderer consome o resumo e os itens por referência; não seleciona IDs fixos nem interpreta conteúdo legado.
 
-A composição de publicação expõe `budgetSummary`, `includedBudgetItems`, `optionalBudgetItems` e `budgetSubtotals` separados. A composição resolve referências e calcula subtotais por moeda; o preview apenas apresenta os dados compostos, discrimina incluídos/opcionais, preserva moeda e escopo e sinaliza categorias pendentes. O chip do orçamento usa o mesmo resumo; enquanto incompleto, apresenta “Não consolidado”, sem copiar um total editorial legado.
+A composição de publicação expõe `budgetSummary`, `includedBudgetItems`, `optionalBudgetItems`, `budgetSubtotals` nativos e `budgetCategoryTotals` convertidos para a moeda-base por taxas datadas sustentadas por Evidence. O preview apenas apresenta os dados compostos, discrimina incluídos/opcionais, preserva moeda e escopo e sinaliza categorias pendentes. Estimativas modeladas por categoria podem compor um resumo completo de planejamento, desde que todas as categorias estejam cobertas e as conversões tenham evidência; isso não significa cotação ou reserva. O total global inclui a contingência declarada.
 
 ## 6. Contatos de emergência — `EmergencyContact`
 

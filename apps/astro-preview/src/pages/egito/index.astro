@@ -4,7 +4,7 @@ import { loadEgyptPreview } from "../../lib/egypt.js";
 import EditorialSections from "../../components/EditorialSections.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
-import Budget from "../../components/Budget/Budget.astro";
+import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSummary.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 
 const { document, publicationPlan } = loadEgyptPreview();
@@ -112,18 +112,16 @@ const routeMapPoints = routeSequenceGroups.flatMap((group) => {
 });
 const optionalMapPlace = places.find((place) => place.id === "place:attraction:abu-simbel");
 const routeMap = {
-  description: "Rota principal: Cairo/Gizé → Aswan → Luxor → Cairo. Abu Simbel é uma excursão opcional a partir de Aswan.",
+  description: "Rota principal: Cairo/Gizé → Aswan → Luxor → Cairo. Abu Simbel é uma excursão incluída no roteiro, com retorno à base de Aswan.",
   sequence: routeSequenceGroups.map((group) => group.title),
   route: routeMapPoints.map((point) => [point.lat, point.lon]),
   points: [
     ...routeMapPoints,
-    ...(optionalMapPlace?.coordinates ? [{ name: optionalMapPlace.name, lat: optionalMapPlace.coordinates.latitude, lon: optionalMapPlace.coordinates.longitude, note: "Extensão opcional desde Aswan; não integra a rota principal.", optional: true }] : [])
+    ...(optionalMapPlace?.coordinates ? [{ name: optionalMapPlace.name, lat: optionalMapPlace.coordinates.latitude, lon: optionalMapPlace.coordinates.longitude, note: "Excursão incluída no roteiro desde Aswan; transporte contratado em separado." }] : [])
   ]
 };
 const budgetSummary = document.budgetSummary as Record<string, any> | undefined;
-const includedBudgetItems = document.includedBudgetItems;
-const optionalBudgetItems = document.optionalBudgetItems;
-const budgetCurrencyTotals = document.budgetSubtotals;
+const budgetCategoryTotals = document.budgetCategoryTotals;
 const budget = budgetSummary;
 const budgetPartySize = typeof budgetSummary?.party_size === "number" ? `${budgetSummary.party_size} pessoas` : undefined;
 const plannedStayGroups = visitGroups.filter((group) => ["base", "transit_connection", "independent_overnight"].includes(group.groupType) && (group.overnightCount ?? 0) > 0);
@@ -286,8 +284,8 @@ const transportModeLabel = (value?: string) => ({
 
         </Fragment>
         <Fragment slot="budget">
-        {budgetSummary && (includedBudgetItems.length > 0 || optionalBudgetItems.length > 0) && (
-          <Budget summary={budgetSummary} includedItems={includedBudgetItems} optionalItems={optionalBudgetItems} subtotals={budgetCurrencyTotals} />
+        {budgetSummary && (
+          <TripBudgetSummary summary={budgetSummary as any} categoryTotals={budgetCategoryTotals} />
         )}
         </Fragment>
         <Fragment slot="diagnostics">

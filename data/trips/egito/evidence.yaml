@@ -280,3 +280,69 @@ records:
       - https://helloaxel.com/en/hotels/luxor/aracan-eatabe-luxor-hotel-1218706
       - https://helloaxel.com/en/hotels/luxor/iberotel-luxor-hotel-1044239
     notes: Snapshot legado consultado em 15/12/2026. A fonte direta recuperável das tarifas do Cairo não está identificada no inventário. Não somar canais como uma proposta única nem tratar valores como disponibilidade atual. Reabrir preços, categoria, banheiro privativo, impostos, cancelamento e condições para as datas finais antes de recomendar elegibilidade.
+  - id: egypt-2027:evidence:fx-rates-2026-12-27
+    type: Evidence
+    claim: "Taxas médias de referência consultadas em 27/12/2026: 1 EGP = R$ 0,104848 e 1 USD = R$ 5,6492. As taxas são usadas para converter os custos locais e o e-Visa do orçamento estimado; não incluem spread, IOF ou tarifas de cartão."
+    status: current
+    certainty: fact
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://wise.com/br/currency-converter/egp-to-brl-rate/history
+      - https://wise.com/us/currency-converter/usd-to-brl-rate/history
+    notes: Taxas médias de mercado, não taxa garantida de compra. Margens e custos financeiros são considerados separadamente em Outras despesas.
+  - id: egypt-2027:evidence:egypt-meal-costs-2026
+    type: Evidence
+    claim: Referências de custo alimentar no Egito em 2026 indicam refeições simples por cerca de EGP 200–250 por pessoa e refeições intermediárias para duas pessoas entre EGP 1.000 e 1.500; a estimativa cobre 16 dias com combinação de refeições locais e restaurantes regulares.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://travel.com.br/cairo/dinheiro/
+      - https://news.travel.orange.com/en/egypt-travel-budget
+      - https://travelercenter.com/blog/how-much-does-a-trip-to-egypt-cost/
+    notes: Faixa de planejamento para duas pessoas; inclui água, cafés e refeições regulares, sem restaurantes de luxo nem bebidas alcoólicas.
+  - id: egypt-2027:evidence:egypt-domestic-transport-costs-2026-2027
+    type: Evidence
+    claim: Referências atuais para voos domésticos Cairo–Aswan mostram tarifas a partir de US$ 68 e datas de fevereiro/março de 2027 em faixa aproximada de US$ 69–152 por trecho; voo Luxor–Cairo em 08/03/2027 aparece a partir de US$ 48. O trem diurno e transfers completam a estimativa de transporte interno.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://flightmapworld.com/routes/cai-cairo/asw-aswan/air-cairo-sm
+      - https://www.kayak.com/flight-routes/Luxor-LXR/Cairo-CAI
+      - https://enr.gov.eg/o-city/obs/enr/railway/en/booktickets
+    notes: Preços indicativos e sujeitos a disponibilidade, bagagem, horário e canal de compra. A tarifa de trem e os transfers ainda não são cotações para os horários escolhidos.
+  - id: egypt-2027:evidence:egypt-excursion-costs-2026
+    type: Evidence
+    claim: Referências de operadores indicam excursão compartilhada a Abu Simbel por US$ 80 por pessoa, transporte privativo em Luxor entre US$ 60 e US$ 160 por veículo/dia, e transporte guiado para os circuitos de Luxor e Aswan em faixas semelhantes. A estimativa também reserva margem para Saqqara/Mênfis, barco de Philae e serviços locais.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://jourtels.com/trip/abu-simbel-group-trip-from-aswan/
+      - https://rideeg.com/transfer/luxor-day-east-west-bank/
+      - https://luxoridepro.com/prices
+      - https://www.emotoursegypt.com/en/activity/311101/private-full-day-to-discover-the-west-bank-in-luxor
+    notes: Abu Simbel é excursão incluída no roteiro; o ingresso do sítio está separado em Ingressos e atrações. Não contar novamente o ingresso no valor do transporte compartilhado.
+  - id: egypt-2027:evidence:egypt-travel-insurance-costs-2026
+    type: Evidence
+    claim: Referências brasileiras de novembro/dezembro de 2026 indicam planos básicos para 15 dias a partir de cerca de R$ 130 por pessoa e planos com cobertura médica maior em torno de R$ 170 por pessoa; a faixa do roteiro foi ampliada para 16 dias, duas pessoas e coberturas mais robustas.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://passagens.dev/seguro-viagem/egito
+      - https://wise.com/br/blog/seguro-viagem-egito
+      - https://televendas.allianztravel.com.br/seguro-viagem/aereo/lazer-e-turismo/internacional
+    notes: Não é cotação personalizada; preço final depende de idade, cobertura, franquia, esportes e condições de contratação.
+  - id: egypt-2027:evidence:egypt-connectivity-tips-costs-2026
+    type: Evidence
+    claim: Um eSIM de 10 GB por 15 dias custa cerca de US$ 32 por linha na Airalo; a estimativa inclui duas linhas ou partilha de dados, gorjetas, pequenas despesas locais e margem para spread/IOF de pagamentos internacionais.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-27T00:00:00Z
+    sources:
+      - https://www.airalo.com/egypt-esim/giza-mobile-15days-5gb
+      - https://roamscore.com/en/prices/egypt/
+      - https://travelercenter.com/egypt/
+    notes: A linha de outras despesas não inclui compras pessoais, souvenirs ou despesas extraordinárias.

@@ -7,7 +7,9 @@ records:
     duration_days: 16
     duration_nights: 13
     base_currency: BRL
-    status: incomplete
+    status: complete
+    amount_min: 37222
+    amount_max: 53832
     contingency_percent: 10
     included_item_refs:
       - scope: trip
@@ -43,24 +45,52 @@ records:
       - scope: trip
         type: BudgetItem
         id: egypt-2027:budget:egypt-evisa-single-entry
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:international-airfare-estimate
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:accommodation-estimate
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:meals-estimate
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:internal-transport-estimate
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:excursions-estimate
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:travel-insurance-estimate
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:other-expenses-estimate
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:abu-simbel-admission
     optional_item_refs:
       - scope: trip
         type: BudgetItem
         id: egypt-2027:budget:khufu-pyramid-admission
-      - scope: trip
-        type: BudgetItem
-        id: egypt-2027:budget:abu-simbel-admission
-    missing_categories:
-      - international_airfare
-      - domestic_transport
-      - intercity_transport
-      - accommodation
-      - meals
-      - local_transport
-      - excursions
-      - travel_insurance
-      - connectivity
-      - currency_conversion
+    missing_categories: []
+    exchange_rates:
+      - from_currency: EGP
+        to_currency: BRL
+        rate: 0.104848
+        observed_at: 2026-12-27T00:00:00Z
+        evidence_ref:
+          scope: trip
+          type: Evidence
+          id: egypt-2027:evidence:fx-rates-2026-12-27
+      - from_currency: USD
+        to_currency: BRL
+        rate: 5.6492
+        observed_at: 2026-12-27T00:00:00Z
+        evidence_ref:
+          scope: trip
+          type: Evidence
+          id: egypt-2027:evidence:fx-rates-2026-12-27
   - id: egypt-2027:budget:giza-general-admission
     type: BudgetItem
     label: Entrada geral no Planalto de Gizé · adulto estrangeiro
@@ -346,6 +376,105 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:official-monuments-ticket-tariffs-2026
+
+  - id: egypt-2027:budget:international-airfare-estimate
+    type: BudgetItem
+    label: Voos internacionais Recife–Cairo–Recife · duas passagens econômicas
+    amount_min: 14000
+    amount_max: 18000
+    currency: BRL
+    cost_scope: per_group
+    quantity: 1
+    certainty: estimate
+    category: international_airfare
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:rec-cai-flight-network-dec-2026
+  - id: egypt-2027:budget:accommodation-estimate
+    type: BudgetItem
+    label: Hospedagem · 13 noites · quarto duplo confortável nas três bases
+    amount_min: 5900
+    amount_max: 8900
+    currency: BRL
+    cost_scope: per_group
+    quantity: 1
+    certainty: estimate
+    category: accommodation
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:hotel-price-snapshot-dec-15-2026
+  - id: egypt-2027:budget:meals-estimate
+    type: BudgetItem
+    label: Alimentação · duas pessoas · 16 dias · refeições regulares e bebidas não alcoólicas
+    amount_min: 4100
+    amount_max: 5900
+    currency: BRL
+    cost_scope: per_group
+    quantity: 1
+    certainty: estimate
+    category: meals
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:egypt-meal-costs-2026
+  - id: egypt-2027:budget:internal-transport-estimate
+    type: BudgetItem
+    label: Transporte interno · voos domésticos, trem Aswan–Luxor, transfers e mobilidade local
+    amount_min: 4500
+    amount_max: 7500
+    currency: BRL
+    cost_scope: per_group
+    quantity: 1
+    certainty: estimate
+    category: domestic_transport
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:egypt-domestic-transport-costs-2026-2027
+  - id: egypt-2027:budget:excursions-estimate
+    type: BudgetItem
+    label: Excursões e serviços guiados · Abu Simbel compartilhado, Saqqara/Mênfis, Philae e visitas em Luxor
+    amount_min: 2050
+    amount_max: 4450
+    currency: BRL
+    cost_scope: per_group
+    quantity: 1
+    certainty: estimate
+    category: excursions
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:egypt-excursion-costs-2026
+  - id: egypt-2027:budget:travel-insurance-estimate
+    type: BudgetItem
+    label: Seguro viagem · duas pessoas · 16 dias · cobertura médica internacional
+    amount_min: 600
+    amount_max: 1100
+    currency: BRL
+    cost_scope: per_group
+    quantity: 1
+    certainty: estimate
+    category: travel_insurance
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:egypt-travel-insurance-costs-2026
+  - id: egypt-2027:budget:other-expenses-estimate
+    type: BudgetItem
+    label: Outras despesas · eSIM, gorjetas, pequenas despesas e margem de câmbio
+    amount_min: 600
+    amount_max: 1000
+    currency: BRL
+    cost_scope: per_group
+    quantity: 1
+    certainty: estimate
+    category: other_expenses
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:egypt-connectivity-tips-costs-2026
   - id: egypt-2027:budget:egypt-evisa-single-entry
     type: BudgetItem
     label: e-Visa turístico de entrada única · visitante brasileiro
