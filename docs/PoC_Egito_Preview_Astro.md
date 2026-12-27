@@ -25,7 +25,7 @@ A tipografia, cores, superfícies, bordas, raios e hierarquia usam os tokens exi
 
 - Identidade, janela e mídia de capa explicitamente pública.
 - Etapas de rota, bases turísticas, conexão final de trânsito e bate-voltas como grupos distintos.
-- Calendário de 16 dias ordenado pelo modelo canônico.
+- Calendário de 16 dias ordenado pelo modelo canônico, com as referências de Activity resolvidas para modalidade, certeza e observações.
 - Orçamento como estimativa para o grupo, sem sugerir cotação/reserva.
 - Cobertura editorial: cinco blocos públicos ainda sem representação tipada; nenhuma ficha editorial tipada presente no dataset atual.
 - Blocos internos e trechos não classificados não são expostos.
