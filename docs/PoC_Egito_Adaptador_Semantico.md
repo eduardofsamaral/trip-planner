@@ -1,6 +1,6 @@
 # Adaptador semântico — PoC de migração
 
-**Versão:** 0.4 — cobertura sintética de hospedagem, gastronomia, transporte e contatos de emergência; sem conversão de fonte real  
+**Versão:** 0.5 — cobertura sintética das 22 famílias de registros do domínio; sem conversão de fonte real  
 **Data:** 26/12/2026  
 **Parser de entrada:** `packages/domain/src/hybrid-source-parser.ts`  
 **Implementação:** `packages/domain/src/semantic-adapter.ts`
@@ -136,7 +136,7 @@ Uma segunda fixture complexa amplia a cobertura para:
 - histórico de decisões com supersessão;
 - proveniência por campo, inclusive escrita em índice de array já existente e bloqueio de índices inexistentes.
 
-A fixture complexa agora inclui Stay/StayEditorial, Restaurant/RestaurantEditorial, FoodExperience/FoodEditorial, dois TransportLeg ligados por TransitConnection e EmergencyContact oficial sustentado por Evidence. Os testes verificam proveniência dos campos mapeados, preservação de certeza e prioridades, canais/horários e integridade das referências. Casos negativos bloqueiam contato oficial sem Evidence/data de verificação e conexão com trecho incompatível. Os testes continuam exclusivamente sintéticos; não comprovam ainda cobertura de todas as famílias do domínio.
+A auditoria comparou os 22 tipos declarados em `schemaByType` com os registros da fixture. A cobertura sintética agora contém todos os 22: Place, VisitGroup, Activity, Excursion, DayPlan, Decision, AttractionEditorial, FoodEditorial, RestaurantEditorial, StayEditorial, CityEditorial, FoodExperience, BudgetItem, EmergencyContact, Evidence, MediaAsset, MediaUsage, Restaurant, Stay, RouteStage, TransitConnection e TransportLeg. A última lacuna — RouteStage e CityEditorial — foi preenchida nesta versão. Os testes verificam mapeamento, referências tipadas e proveniência dos campos de percurso e conteúdo editorial de cidade. Casos negativos já cobrem contato oficial sem Evidence/data de verificação e conexão com trecho incompatível. A cobertura é de famílias e cenários sintéticos; não demonstra ainda paridade com ocorrências reais, exaustividade de todos os campos dos schemas ou equivalência visual.
 
 **Validação automatizada da versão 0.3 (PR #412, integrada em `8f95d3271cbe67f761197ca9d9ef5e8726f28e6e5ef7543450420add5c8761e5`):** `npm ci --no-audit --no-fund` e `npm run typecheck` aprovados; Vitest aprovado com 10 arquivos e 144 testes; suíte Python geral aprovada com 169 testes, dos quais 17 integrações com roteiros reais foram ignoradas pelo gate de `trips/**`; fiscalização de Design Tokens e Required Skills evidence aprovadas. A detecção confirmou que `trips/**` não mudou. Esta validação não equivale à autorização para processar fontes reais.
 
@@ -154,6 +154,6 @@ A fixture complexa agora inclui Stay/StayEditorial, Restaurant/RestaurantEditori
 
 ## 9. Próximo gate
 
-Revisar a matriz de rastreabilidade por ocorrência à luz da cobertura sintética ampliada, identificar campos sem mapeamento e regras que exigem decisão humana. Depois, completar cobertura de famílias restantes e testes de round-trip/dry-run antes de solicitar autorização para leitura da fonte real.
+Auditar a cobertura campo a campo contra os schemas e contratos, identificar campos opcionais ainda sem cenário, ambiguidades que exigem decisão humana e regras de transformação ainda não exercitadas. Em seguida, completar round-trip/dry-run e emitir relatório de prontidão com limites explícitos antes de solicitar autorização para leitura da fonte real.
 
 A leitura de `trips/egito.md` continua sendo um gate separado e não está autorizada por esta implementação. Nenhum dado real será processado antes de autorização explícita.

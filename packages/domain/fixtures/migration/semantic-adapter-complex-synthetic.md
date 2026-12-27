@@ -70,6 +70,30 @@ operations:
       timezone: Europe/Paris
     languages: [pt, en]
     verification_date: '2026-12-20'
+  route_stage:
+    sequence: 1
+    from:
+      scope: shared
+      type: Place
+      id: place:city:sample-alpha
+    to:
+      scope: shared
+      type: Place
+      id: place:city:sample-delta
+    notes: Trecho sintético contínuo entre duas cidades-base.
+  city_editorial:
+    title: Cidade Alfa
+    summary: Cidade fictícia usada para validar conteúdo editorial de cidade.
+    sections:
+      cultural_identity: Identidade cultural inteiramente sintética.
+      heritage:
+        - Centro histórico fictício
+      atmosphere: Atmosfera urbana inventada para teste.
+      gastronomy:
+        - Prato Sintético Gama
+      experiences:
+        - Caminhada pelo centro fictício
+      route_role: Cidade-base inicial da rota sintética.
 ---
 
 <!-- PUBLIC:START -->
