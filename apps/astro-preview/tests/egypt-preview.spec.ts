@@ -549,7 +549,7 @@ test("day-trip overview links activate the origin tab and scroll to the matching
 });
 
 
-test("uses one typography and divider contract for editorial section headings", async ({ page }) => {
+test("uses the page heading hierarchy and a single divider for editorial sections", async ({ page }) => {
   await page.goto("egito/");
 
   const headings = [
@@ -557,25 +557,32 @@ test("uses one typography and divider contract for editorial section headings", 
     page.locator("[data-testid='trip-budget-summary'] .atlas-section-heading"),
     page.locator("[data-testid='emergency-contacts'] .atlas-section-heading"),
   ];
+  const readHeadingStyle = (element: Element) => {
+    const title = element.querySelector("h2")!;
+    const style = getComputedStyle(title);
+    const divider = getComputedStyle(title);
+    const wrapper = getComputedStyle(element);
+    return {
+      fontFamily: style.fontFamily,
+      fontSize: style.fontSize,
+      fontWeight: style.fontWeight,
+      lineHeight: style.lineHeight,
+      dividerWidth: divider.borderBottomWidth,
+      dividerStyle: divider.borderBottomStyle,
+      wrapperDividerWidth: wrapper.borderBottomWidth,
+    };
+  };
   const styles = await Promise.all(headings.map((heading) =>
-    heading.evaluate((element) => {
-      const title = element.querySelector("h2");
-      const style = getComputedStyle(title!);
-      const divider = getComputedStyle(element);
-      return {
-        fontFamily: style.fontFamily,
-        fontSize: style.fontSize,
-        fontWeight: style.fontWeight,
-        lineHeight: style.lineHeight,
-        borderBottomWidth: divider.borderBottomWidth,
-        borderBottomStyle: divider.borderBottomStyle,
-        borderBottomColor: divider.borderBottomColor,
-      };
-    }),
+    heading.evaluate(readHeadingStyle),
   ));
+  const pageHeadingStyle = await page.locator("h2:not(.atlas-section-heading h2)").first()
+    .evaluate(readHeadingStyle);
 
   expect(styles[0]).toEqual(styles[1]);
   expect(styles[0]).toEqual(styles[2]);
-  expect(styles[0].borderBottomWidth).toBe("1px");
-  expect(styles[0].borderBottomStyle).toBe("solid");
+  expect(styles[0].fontSize).toBe(pageHeadingStyle.fontSize);
+  expect(styles[0].fontWeight).toBe(pageHeadingStyle.fontWeight);
+  expect(styles[0].dividerWidth).toBe("1px");
+  expect(styles[0].dividerStyle).toBe("solid");
+  expect(styles[0].wrapperDividerWidth).toBe("0px");
 });
