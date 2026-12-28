@@ -151,7 +151,6 @@ O teste `tests/test_design_token_typography.py` verifica a presença e o consumo
 | `--ds-semantic-color-surface-soft` | Superfície suave neutra |
 | `--ds-semantic-color-text-on-soft` | Texto legível sobre superfície suave |
 | `--ds-semantic-color-text-on-image` | Texto branco sobre fotografias com overlay escuro |
-
 | `--ds-semantic-color-border-strong` | Borda de estado informativo/destaque |
 | `--ds-semantic-color-border-neutral` | Borda de estado neutro |
 | `--ds-semantic-color-surface-neutral` / `--ds-semantic-color-text-neutral` | Estado neutro |
@@ -181,7 +180,8 @@ A escala de raios semânticos existente (`sm`, `md`, `lg` e `pill`) deve ser con
 
 | Token | Intenção |
 |---|---|
-| `--ds-semantic-radius-sm/md/lg/card/pill` | Raios semânticos; `card` representa o raio recorrente de 16px em superfícies de card. |
+| `--ds-semantic-radius-sm/md/lg/pill` | Raios semânticos da escala geral. |
+| `--ds-semantic-radius-card` | `16px` para superfícies de card em que o raio histórico se repete. |
 | `--ds-semantic-border-width` | Espessura padrão de borda |
 | `--ds-semantic-shadow-card` | Elevação discreta de card |
 | `--ds-semantic-focus-width` | Espessura do contorno de foco |
