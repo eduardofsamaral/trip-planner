@@ -1313,7 +1313,9 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   .circuit-stages,
   .flight-comparison,
   .trip-summary-grid,
-  .trip-price-grid,
+  .trip-price-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 /* Correções responsivas identificadas na revisão visual do roteiro do Egito */
