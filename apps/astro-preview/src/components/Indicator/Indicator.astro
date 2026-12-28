@@ -1,0 +1,39 @@
+---
+import "./Indicator.css";
+
+interface Props {
+  label: string;
+  value: string | number;
+  icon?: string;
+  note?: string;
+  compact?: boolean;
+  indicator?: string;
+  testId?: string;
+}
+
+const {
+  label,
+  value,
+  icon,
+  note,
+  compact = false,
+  indicator,
+  testId,
+} = Astro.props;
+const accessibleLabel = `${label}: ${value}`;
+---
+
+<div
+  class:list={["atlas-indicator", compact && "atlas-indicator--compact"]}
+  role="group"
+  aria-label={accessibleLabel}
+  data-indicator={indicator}
+  data-testid={testId}
+>
+  <div class="atlas-indicator__content">
+    <span class="atlas-indicator__label">{label}</span>
+    <strong class="atlas-indicator__value">{value}</strong>
+    {note && <small class="atlas-indicator__note">{note}</small>}
+  </div>
+  {icon && <span class="atlas-indicator__icon" aria-hidden="true">{icon}</span>}
+</div>
