@@ -3,6 +3,10 @@
   margin-block: var(--ds-semantic-space-xl);
 }
 
+.astro-region-section > .atlas-section-heading {
+  margin-bottom: var(--ds-semantic-space-md);
+}
+
 .astro-region-section__grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));

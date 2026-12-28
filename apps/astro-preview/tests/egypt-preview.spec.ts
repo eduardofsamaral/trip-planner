@@ -549,7 +549,7 @@ test("day-trip overview links activate the origin tab and scroll to the matching
 });
 
 
-test("uses one typography and divider contract for editorial section headings", async ({ page }) => {
+test("uses semantic h2 headings without decorative dividers for editorial sections", async ({ page }) => {
   await page.goto("egito/");
 
   const headings = [
@@ -557,25 +557,36 @@ test("uses one typography and divider contract for editorial section headings", 
     page.locator("[data-testid='trip-budget-summary'] .atlas-section-heading"),
     page.locator("[data-testid='emergency-contacts'] .atlas-section-heading"),
   ];
+  const readHeadingStyle = (element: Element) => {
+    const title = element.querySelector("h2")!;
+    const style = getComputedStyle(title);
+    const wrapper = getComputedStyle(element);
+    return {
+      tagName: title.tagName,
+      fontFamily: style.fontFamily,
+      fontSize: style.fontSize,
+      fontWeight: style.fontWeight,
+      lineHeight: style.lineHeight,
+      titleBorder: style.borderBottomWidth,
+      wrapperBorder: wrapper.borderBottomWidth,
+    };
+  };
   const styles = await Promise.all(headings.map((heading) =>
-    heading.evaluate((element) => {
-      const title = element.querySelector("h2");
-      const style = getComputedStyle(title!);
-      const divider = getComputedStyle(element);
-      return {
-        fontFamily: style.fontFamily,
-        fontSize: style.fontSize,
-        fontWeight: style.fontWeight,
-        lineHeight: style.lineHeight,
-        borderBottomWidth: divider.borderBottomWidth,
-        borderBottomStyle: divider.borderBottomStyle,
-        borderBottomColor: divider.borderBottomColor,
-      };
-    }),
+    heading.evaluate(readHeadingStyle),
   ));
+  const pageHeadingStyle = await page.locator("h2:not(.atlas-section-heading h2)").first()
+    .evaluate((element) => {
+      const style = getComputedStyle(element);
+      return { fontFamily: style.fontFamily, fontSize: style.fontSize, fontWeight: style.fontWeight, lineHeight: style.lineHeight };
+    });
 
-  expect(styles[0]).toEqual(styles[1]);
-  expect(styles[0]).toEqual(styles[2]);
-  expect(styles[0].borderBottomWidth).toBe("1px");
-  expect(styles[0].borderBottomStyle).toBe("solid");
+  for (const style of styles) {
+    expect(style.tagName).toBe("H2");
+    expect(style.fontFamily).toBe(pageHeadingStyle.fontFamily);
+    expect(style.fontSize).toBe(pageHeadingStyle.fontSize);
+    expect(style.fontWeight).toBe(pageHeadingStyle.fontWeight);
+    expect(style.lineHeight).toBe(pageHeadingStyle.lineHeight);
+    expect(style.titleBorder).toBe("0px");
+    expect(style.wrapperBorder).toBe("0px");
+  }
 });
