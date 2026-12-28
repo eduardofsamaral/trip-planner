@@ -1,4 +1,3 @@
-
 ---
 schema_version: 0.1.0
 trip_id: egypt-2027
