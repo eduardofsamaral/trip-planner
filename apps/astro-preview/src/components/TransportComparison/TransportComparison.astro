@@ -1,0 +1,94 @@
+---
+import "./TransportComparison.css";
+
+type TransportStatus =
+  | "preferred"
+  | "reference"
+  | "alternative"
+  | "conditional"
+  | "unconfirmed"
+  | "not_recommended"
+  | "not_approved";
+
+interface TransportOption {
+  id: string;
+  mode: string;
+  status: TransportStatus;
+  label: string;
+  duration?: string;
+  cost?: string;
+  currency?: string;
+  costScope?: string;
+  comfort?: string;
+  frequency?: string;
+  connectionRisk?: string;
+  description?: string;
+}
+
+interface Props {
+  title?: string;
+  context?: string;
+  options: TransportOption[];
+  operationStatus?: string;
+  ariaLabel?: string;
+}
+
+const {
+  title = "Comparativo de transporte",
+  context,
+  options,
+  operationStatus,
+  ariaLabel = "Opções de transporte",
+} = Astro.props;
+
+const criteriaText = (option: TransportOption) =>
+  [
+    option.duration ? `Duração: ${option.duration}` : undefined,
+    option.cost
+      ? `Custo: ${option.cost}${option.currency ? ` ${option.currency}` : ""}${option.costScope ? ` · ${option.costScope}` : ""}`
+      : undefined,
+    option.comfort ? `Conforto: ${option.comfort}` : undefined,
+    option.frequency ? `Frequência: ${option.frequency}` : undefined,
+    option.connectionRisk ? `Conexões e risco: ${option.connectionRisk}` : undefined,
+  ].filter((value): value is string => Boolean(value));
+---
+
+{options.length > 0 && (
+  <section
+    class="astro-transport-comparison"
+    aria-label={ariaLabel}
+    data-testid="transport-comparison"
+  >
+    <header class="astro-transport-comparison__header">
+      <div>
+        <h3>{title}</h3>
+        {context && <p>{context}</p>}
+      </div>
+      {operationStatus && (
+        <p class="astro-transport-comparison__operation">{operationStatus}</p>
+      )}
+    </header>
+
+    <div class="astro-transport-comparison__options">
+      {options.map((option) => (
+        <article
+          class:list={[
+            "astro-transport-option",
+            option.status === "preferred" && "astro-transport-option--preferred",
+          ]}
+          data-transport-option={option.id}
+          data-transport-status={option.status}
+        >
+          <header class="astro-transport-option__header">
+            <h4>{option.mode}</h4>
+            <span class="astro-transport-option__status">{option.label}</span>
+          </header>
+          {option.description && <p class="astro-transport-option__description">{option.description}</p>}
+          {criteriaText(option).length > 0 && (
+            <p class="astro-transport-option__criteria">{criteriaText(option).join(" · ")}</p>
+          )}
+        </article>
+      ))}
+    </div>
+  </section>
+)}
