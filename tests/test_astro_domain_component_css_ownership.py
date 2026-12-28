@@ -203,7 +203,7 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         for component in ("Restaurant", "Stay"):
             source = (ASTRO / f"components/{component}/{component}.astro").read_text(encoding="utf-8")
             self.assertIn('import EntityCard from "../EntityCard/EntityCard.astro";', source)
-            self.assertRegex(source, r"<EntityCard(?:\\s|>)")
+            self.assertIn("<EntityCard\n", source)
 
         self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.info-section(?:[-_\\s:.#>]|$)")
         self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.entity-card(?:[-_\\s:.#>]|$)")
