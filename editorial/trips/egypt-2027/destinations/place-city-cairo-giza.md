@@ -226,9 +226,6 @@ US$ 676 por cinco noites, dois adultos e um quarto, snapshot de 15/12/2026; tari
 
 Candidato de comparação, não seleção final. Só considerar elegível após validar unidade, banheiro privativo, climatização, total final e percurso real.
 
-### Area Label
-
-Tahrir / Downtown
 
 ## Steigenberger El Tahrir — Cairo final
 
@@ -260,6 +257,3 @@ US$ 162 por uma noite (08–09/03/2027), dois adultos e um quarto, snapshot de 1
 
 Referência comparativa; escolher somente após comparar acesso ao aeroporto e total final.
 
-### Area Label
-
-Tahrir / Downtown
