@@ -9,6 +9,7 @@ import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
 import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
+import TripGallery from "../../components/TripGallery/TripGallery.astro";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places, budgetItems } =
@@ -423,32 +424,7 @@ const transportModeLabel = (value?: string) =>
           </div>
         </Fragment>
         <Fragment slot="opening-gallery">
-          {hero && (
-            <div class="trip-gallery" aria-label="Galeria do roteiro">
-              <figure class="trip-gallery__item trip-gallery__item--lead">
-                <img src={hero.uri} alt={hero.alt} loading="eager" fetchpriority="high" />
-                <figcaption>
-                  <strong>{hero.caption}</strong>
-                  <small>
-                    {hero.credit}
-                    {hero.license ? " · " + hero.license : ""}
-                  </small>
-                </figcaption>
-              </figure>
-              {gallery.map((image) => (
-                <figure class="trip-gallery__item">
-                  <img src={image.uri} alt={image.alt} loading="lazy" />
-                  <figcaption>
-                    <strong>{image.caption}</strong>
-                    <small>
-                      {image.credit}
-                      {image.license ? " · " + image.license : ""}
-                    </small>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
-          )}
+          <TripGallery images={hero ? [hero, ...gallery] : gallery} variant="opening" label="Galeria do roteiro do Egito" testId="trip-gallery" />
         </Fragment>
         <Fragment slot="route">
           <section class="trip-route" aria-labelledby="map-title">
