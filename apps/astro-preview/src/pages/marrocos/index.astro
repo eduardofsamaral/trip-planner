@@ -47,11 +47,7 @@ const cityBasePanels = bases.map((base) => {
         ),
     ) ?? editorialItems.find((item) => item.type === "CityEditorial" && item.title === base.title);
   const localItems = editorialItems.filter((item) => {
-    if (
-      item === city ||
-      item.type === "CityEditorial" ||
-      item.type === "FoodEditorial"
-    )
+    if (item === city || item.type === "CityEditorial" || item.type === "FoodEditorial")
       return false;
     const refs = refsOf(item);
     const placeRefs = refs.filter((ref) => ref.type === "Place");
@@ -442,9 +438,7 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
           domainRecords={domainRecords}
           media={media as Array<Record<string, any>>}
           budgetItems={budgetItems as Array<Record<string, any>>}
-          sections={publicationPlan.sections.filter(
-            (section) => section.id === "gastronomy",
-          )}
+          sections={publicationPlan.sections.filter((section) => section.id === "gastronomy")}
         />
       </section>
     )}
