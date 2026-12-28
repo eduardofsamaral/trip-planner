@@ -3,12 +3,6 @@
   margin-block: var(--ds-semantic-space-xl);
 }
 
-.astro-region-section > h2 {
-  margin: 0 0 var(--ds-semantic-space-md);
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-}
-
 .astro-region-section__grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
