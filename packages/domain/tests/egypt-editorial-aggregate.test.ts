@@ -154,8 +154,9 @@ describe("Egypt typed editorial aggregate", () => {
 
     expect(food).toMatchObject({
       type: "FoodExperience",
+      category: "dish",
       ingredients: ["Arroz", "Lentilhas", "Massa", "Grão-de-bico", "Molho de tomate", "Cebola frita", "Alho", "Vinagre"],
-      allergens: ["Trigo/glúten (massa)"],
+      allergens: ["Contém trigo/glúten na massa. A composição dos molhos e o risco de contaminação cruzada devem ser confirmados diretamente com o estabelecimento."],
       meal_period: "any",
     });
     expect(food?.where_to_find).toContainEqual({
@@ -165,16 +166,31 @@ describe("Egypt typed editorial aggregate", () => {
       type: "FoodEditorial",
       subject_refs: [{ scope: "trip", type: "FoodExperience", id: "egypt-2027:food-experience:koshari" }],
     });
+    expect(foodEditorial?.sections).not.toHaveProperty("category_label");
+    expect(foodEditorial?.sections).not.toHaveProperty("where_to_find");
     expect(restaurant).toMatchObject({
       type: "Restaurant",
       name: "Koshary Abou Tarek",
       price_level: "unknown",
       certainty: "fact",
-      place: { scope: "shared", type: "Place", id: "place:city:cairo-giza" },
+      place: { scope: "shared", type: "Place", id: "place:locality:koshary-abou-tarek" },
+      area: { scope: "shared", type: "Place", id: "place:district:downtown-cairo" },
+      specialties: ["Koshari"],
+      opening_hours_note: expect.stringContaining("Diretórios divergem"),
+      phone: "16011 / +20 2 2577 5935",
     });
     expect(restaurantEditorial).toMatchObject({
       type: "RestaurantEditorial",
       classification: "recommended",
+      price_refs: [{ scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:koshary-abou-tarek" }],
+    });
+    expect(restaurantEditorial?.sections).not.toHaveProperty("area_label");
+    expect(restaurantEditorial?.sections).not.toHaveProperty("specialties");
+    expect(restaurantEditorial?.sections).not.toHaveProperty("price_range");
+    expect(restaurantEditorial?.sections).not.toHaveProperty("opening_hours");
+    expect(restaurantEditorial?.sections).not.toHaveProperty("payment_methods");
+    expect(find("egypt-2027:budget:koshary-abou-tarek")).toMatchObject({
+      type: "BudgetItem", amount_min: 55, amount_max: 110, currency: "EGP", cost_scope: "per_item", certainty: "estimate",
     });
     expect(stay).toMatchObject({
       type: "Stay",
@@ -220,10 +236,8 @@ describe("Egypt typed editorial aggregate", () => {
         { scope: "shared", type: "Place", id: "place:attraction:great-sphinx" },
         { scope: "trip", type: "Activity", id: "egypt-2027:activity:day-03" },
       ],
-      sections: {
-        estimated_duration: "3–5 h, sem contar trânsito e transfer.",
-        when_to_visit: expect.stringContaining("Na abertura"),
-      },
+      typical_visit_duration: { minimum: 3, maximum: 5, unit: "hours", scope: "on_site" },
+      best_visit_window: expect.stringContaining("Na abertura"),
     });
     expect(find("egypt-2027:evidence:giza-plateau-admission")).toMatchObject({
       type: "Evidence",
@@ -273,8 +287,8 @@ describe("Egypt typed editorial aggregate", () => {
         { scope: "shared", type: "Place", id: "place:attraction:grand-egyptian-museum" },
         { scope: "trip", type: "Activity", id: "egypt-2027:activity:day-04" },
       ],
+      typical_visit_duration: { minimum: 3, maximum: 4, unit: "hours", scope: "on_site" },
       sections: {
-        estimated_duration: expect.stringContaining("3–4 h"),
         opening_hours: expect.stringContaining("08h30–19h"),
         itinerary_integration: expect.stringContaining("visitas separadas"),
       },

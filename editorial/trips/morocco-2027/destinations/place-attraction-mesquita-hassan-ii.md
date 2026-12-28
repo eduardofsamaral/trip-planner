@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-mesquita-hassan-ii
+    typical_visit_duration:
+      minimum: 1
+      maximum: 1.5
+      unit: hours
+      scope: on_site
     sections:
       observation: |-
         Principal visita monumental de Casablanca; verificar antecipadamente horários e condições para visitas guiadas ao interior.
@@ -36,7 +41,6 @@ records:
       precautions:
         - Usar roupa que cubra ombros, peito e joelhos; seguir as instruções da equipe e retirar os sapatos quando solicitado. Acessibilidade do percurso completo não foi confirmada.
       itinerary_integration: Visita no Dia 17, durante a segunda noite em Casablanca, sem conflito com a transferência desde Rabat ou com o voo do dia seguinte.
-      estimated_duration: 1–1h30
     classification: must_see
 ---
 

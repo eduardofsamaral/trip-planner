@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-medina-de-fez-el-bali
+    typical_visit_duration:
+      minimum: 2
+      maximum: 4
+      unit: hours
+      scope: on_site
     sections:
       observation: |-
         Centro histórico de grande densidade cultural e artesanal; explorar com orientação e atenção à navegação pelas ruas estreitas.
@@ -36,7 +41,6 @@ records:
       precautions:
         - A medina tem acesso limitado em trechos estreitos, escadarias e piso irregular; não presumir percurso acessível para cadeira de rodas.
       itinerary_integration: Visita nos dias reservados à estadia de quatro noites em Fez; o bate-volta principal a Meknes ocupa um dia separado. Volubilis só entra como extensão opcional se a logística permitir.
-      estimated_duration: 2–4h
     classification: must_see
 ---
 

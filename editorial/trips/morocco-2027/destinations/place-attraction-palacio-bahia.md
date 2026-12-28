@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-palacio-bahia
+    typical_visit_duration:
+      minimum: 1
+      maximum: 1.5
+      unit: hours
+      scope: on_site
     sections:
       observation: |-
         Conjunto palaciano de pátios e arquitetura marroquina, uma das visitas centrais da cidade; conferir horários e eventuais restrições.
@@ -36,7 +41,6 @@ records:
       precautions:
         - O portal informa gratuidade para pessoas com mobilidade reduzida, mas não descreve o percurso; confirmar as condições diretamente.
       itinerary_integration: Visita durante a estadia de três noites em Marrakech, no dia reservado aos palácios e monumentos da medina.
-      estimated_duration: 1–1h30
     classification: must_see
 ---
 

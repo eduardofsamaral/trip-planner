@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-madraca-al-attarine
+    typical_visit_duration:
+      minimum: 45
+      maximum: 75
+      unit: minutes
+      scope: on_site
     sections:
       observation: |-
         Construída entre 1323 e 1325 durante o período merínida, a madraça fica junto ao souk Attarine e ao complexo de Al Quaraouiyine. É uma visita de arquitetura e história da educação, marcada pela composição compacta do pátio e pela riqueza dos trabalhos artesanais.
@@ -36,7 +41,6 @@ records:
       precautions:
         - A visita envolve circulação em espaço histórico compacto, com degraus e escadas para os níveis superiores. Não presumir acessibilidade integral. Usar vestimenta respeitosa, manter voz baixa e não tocar nos elementos decorativos frágeis.
       itinerary_integration: Pode ser integrada ao percurso a pé por Fez el-Bali, próxima ao souk Attarine e a Al Quaraouiyine. Reservar cerca de 30–45 minutos, ajustando o tempo conforme a abertura dos pavimentos superiores. Não tratar como bate-volta nem repetir aqui a logística geral da medina.
-      estimated_duration: 45–75 min
     classification: complementary
 ---
 

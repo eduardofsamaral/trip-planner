@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-madraca-bou-inania
+    typical_visit_duration:
+      minimum: 30
+      maximum: 45
+      unit: minutes
+      scope: on_site
     sections:
       observation: |-
         Madraça merínida do século XIV, com pátio e decoração em zellige, madeira e estuque.
@@ -36,7 +41,6 @@ records:
       precautions:
         - Usar roupa discreta que cubra ombros e joelhos, manter silêncio e respeitar as áreas de oração. Abertura e acesso às salas podem mudar conforme a atividade religiosa.
       itinerary_integration: Agrupar com a medina, os souks e o Museu Al Batha. Visitar cedo pode reduzir a concentração de grupos no pátio.
-      estimated_duration: 30–45 min
     classification: recommended
 ---
 

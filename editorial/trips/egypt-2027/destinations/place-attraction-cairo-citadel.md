@@ -28,6 +28,15 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:cairo-citadel-admission-hours
+    typical_visit_duration:
+      minimum: 2
+      maximum: 3
+      unit: hours
+      scope: on_site
+    cost_refs:
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:cairo-citadel-admission
     sections:
       observation: Pátio, cúpulas, minaretes, vistas panorâmicas e a relação da Cidadela com a cidade antiga. Na mesquita, seguir as regras locais de vestimenta, calçados e comportamento.
       experience:
@@ -35,16 +44,11 @@ records:
       access_and_cost:
         access: A entrada de área para adulto estrangeiro custa EGP 550. A tarifa não comprova que todos os museus, mesquitas e edifícios internos estejam incluídos; verificar cada espaço aberto no dia.
         notes: Última entrada não é publicada separadamente. A plataforma EgyMonuments informa aceitação de Visa e Mastercard na plataforma, app, bilheterias e quiosques; isso não confirma meios de pagamento de serviços externos.
-        cost_refs:
-          - scope: trip
-            type: BudgetItem
-            id: egypt-2027:budget:cairo-citadel-admission
       opening_hours: "Cidadela: diariamente, 08h–17h, conforme o Ministério. A última entrada não é informada separadamente. Mesquitas, museus e edifícios internos podem ter horários ou acessos próprios."
       precautions:
         - Prever caminhada em pátios e edifícios, possíveis desníveis e exposição ao sol.
         - Na mesquita, respeitar regras locais de vestimenta, calçados e comportamento; confirmar quais espaços estarão abertos no dia.
       itinerary_integration: Combinar a Cidadela com um trecho delimitado do Cairo histórico, sem tentar atravessar toda a cidade na mesma tarde. O trânsito pode tornar mais eficiente separar bairros ou usar transporte por aplicativo entre áreas.
-      estimated_duration: 2–3 h na Cidadela; deslocamentos e passeio pelo Cairo histórico à parte.
     classification: recommended
 ---
 

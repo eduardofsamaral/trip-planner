@@ -356,7 +356,7 @@ describe("validateDomain — approved Egypt cross-record contracts", () => {
   });
 
   it("leaves canonical-field duplication to the editorial JSON Schema contract", () => {
-    const food = { scope: "trip" as const, type: "FoodExperience", id: "egypt:food:koshari", name: "Koshari", ingredients: ["arroz", "lentilha"], allergens: ["glúten"], meal_period: "lunch" };
+    const food = { scope: "trip" as const, type: "FoodExperience", id: "egypt:food:koshari", name: "Koshari", category: "dish", ingredients: ["arroz", "lentilha"], allergens: ["glúten"], meal_period: "lunch" };
     const editorial = { scope: "trip" as const, type: "FoodEditorial", id: "egypt:editorial:koshari", subject_refs: [typed("FoodExperience", food.id)], sections: { context: "Contexto cultural do prato." } };
     expect(validateDomain(valid([food, editorial])).map(x => x.code)).not.toContain("editorial-duplicate-facts");
   });

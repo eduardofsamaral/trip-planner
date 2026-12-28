@@ -10,6 +10,7 @@ interface Props {
   titleFor: (key: string) => string;
   plainLines: (value: unknown) => string[];
   classification: (value: unknown) => any;
+  areaName?: string;
 }
 
 const {
@@ -21,9 +22,11 @@ const {
   titleFor,
   plainLines,
   classification,
+  areaName,
 } = Astro.props;
 
 const sections = item.sections ?? {};
+
 const stayPriority = priority ?? classification("recommended");
 ---
 
@@ -63,7 +66,7 @@ const stayPriority = priority ?? classification("recommended");
         <div class="stay-card__identity">
           <h4 class="stay-card__title">{item.title}</h4>
           <p class="stay-card__area">
-            {sections.area_label ?? "Localização não informada"}
+            {areaName ?? sections.area_label ?? "Localização não informada"}
           </p>
         </div>
 

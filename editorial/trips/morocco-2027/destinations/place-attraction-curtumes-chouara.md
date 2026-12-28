@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-curtumes-chouara
+    typical_visit_duration:
+      minimum: 30
+      maximum: 45
+      unit: minutes
+      scope: on_site
     sections:
       observation: |-
         Conjunto tradicional de curtumes da medina, com tanques de tingimento e secagem de peles.
@@ -36,7 +41,6 @@ records:
       precautions:
         - O odor pode ser intenso; pessoas sensíveis devem avaliar a permanência. Há escadas e terraços elevados; atenção ao piso e às bordas. Pedir autorização antes de fotografar trabalhadores de perto.
       itinerary_integration: Agrupar com a caminhada pela medina e com as madraças. A parada deve ser breve e flexível, conforme as condições do dia e a qualidade do acesso oferecido.
-      estimated_duration: 30–45 min
     classification: recommended
 ---
 

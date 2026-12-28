@@ -137,12 +137,6 @@
         "context": {
           "type": "string"
         },
-        "specialties": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
         "location_access": {
           "type": "string"
         },

@@ -18,6 +18,11 @@ records:
       - scope: trip
         type: MediaUsage
         id: morocco-2027:media-usage:attraction-dunas-de-erg-chebbi
+    typical_visit_duration:
+      minimum: 5
+      maximum: 5
+      unit: days
+      scope: full_experience
     sections:
       observation: |-
         Paisagem desértica da etapa compartilhada do Saara; a experiência depende do operador, do clima e do itinerário final do circuito.
@@ -31,7 +36,6 @@ records:
       precautions:
         - Evitar calor extremo do verão; primavera e outono são janelas geralmente mais confortáveis. Vento, tempestades de areia e temperaturas noturnas podem alterar a experiência. Confirmar banheiro, água, roupa de cama, refeições e transfer.
       itinerary_integration: Visita no circuito itinerante de cinco dias/4 noites Marrakech–Fez; não é bate-volta desde Marrakech ou Fez.
-      estimated_duration: Circuito de 5 dias
     classification: must_see
 ---
 

@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-jardim-majorelle
+    typical_visit_duration:
+      minimum: 60
+      maximum: 90
+      unit: minutes
+      scope: on_site
     sections:
       observation: |-
         Jardim botânico de Jacques Majorelle, com vegetação exuberante, arquitetura colorida e caminhos de visita.
@@ -36,7 +41,6 @@ records:
       precautions:
         - A visita é ao ar livre, com caminhos e áreas de água. Respeitar as regras do jardim e a capacidade de visita. Verificar acessibilidade e condições de entrada para o dia escolhido.
       itinerary_integration: Visita complementar fora da medina, preferencialmente em um período separado do circuito dos palácios. Combinar com o Museu Yves Saint Laurent apenas se houver interesse específico e tempo suficiente.
-      estimated_duration: 60–90 min
     classification: recommended
 ---
 

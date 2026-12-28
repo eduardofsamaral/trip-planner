@@ -399,6 +399,9 @@
         "cash",
         "card"
       ],
+      "specialties": [
+        "Prato Gama"
+      ],
       "certainty": "fact"
     },
     {
@@ -416,10 +419,7 @@
       "summary": "Restaurante fictício.",
       "classification": "recommended",
       "sections": {
-        "context": "Experiência culinária de teste.",
-        "specialties": [
-          "Prato Gama"
-        ]
+        "context": "Experiência culinária de teste."
       }
     },
     {
@@ -427,6 +427,7 @@
       "id": "synthetic-rich:food:gamma",
       "type": "FoodExperience",
       "name": "Prato Sintético Gama",
+      "category": "dish",
       "description": "Preparação tradicional fictícia para teste.",
       "ingredients": [
         "grão sintético",

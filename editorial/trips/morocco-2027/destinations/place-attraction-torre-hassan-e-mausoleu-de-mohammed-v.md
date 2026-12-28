@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-torre-hassan-e-mausoleu-de-mohammed-v
+    typical_visit_duration:
+      minimum: 45
+      maximum: 90
+      unit: minutes
+      scope: on_site
     sections:
       observation: |-
         Conjunto monumental da esplanada Hassan, com a torre almóada e o mausoléu real.
@@ -36,7 +41,6 @@ records:
       precautions:
         - Usar vestimenta respeitosa e seguir instruções dos guardas. O local pode ter controles de acesso ou fechamento temporário por cerimônias oficiais; verificar antes de se deslocar.
       itinerary_integration: Agrupar com a Kasbah dos Oudaias no mesmo dia; Chellah deve receber um bloco separado para não reduzir o tempo de visita ao sítio arqueológico.
-      estimated_duration: 45–90 min
     classification: must_see
 ---
 

@@ -7,7 +7,15 @@ records:
     place:
       scope: shared
       type: Place
-      id: place:city:cairo-giza
+      id: place:locality:koshary-abou-tarek
+    area:
+      scope: shared
+      type: Place
+      id: place:district:downtown-cairo
+    phone: "16011 / +20 2 2577 5935"
+    specialties:
+      - Koshari
+    opening_hours_note: "Diretórios divergem entre 07h–01h e 09h–00h; o site oficial consultado não confirma horário. Confirmar antes da visita."
     price_level: unknown
     certainty: fact
   - id: egypt-2027:stay:obelisk-nile-hotel

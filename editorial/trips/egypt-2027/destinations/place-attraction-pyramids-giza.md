@@ -34,6 +34,19 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:giza-plateau-hours
+    typical_visit_duration:
+      minimum: 3
+      maximum: 5
+      unit: hours
+      scope: on_site
+    best_visit_window: Na abertura, preferencialmente pela manhã cedo. Fevereiro–março tende a ser mais ameno que o verão.
+    cost_refs:
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:giza-general-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:great-pyramid-khufu-interior
     sections:
       observation: "Quéops: a maior das três pirâmides e o principal marco da necrópole. Quéfren: frequentemente parece mais alta por ocupar terreno elevado e conserva parte do revestimento no topo. Miquerinos: menor, mas essencial para compreender a composição do conjunto. Na Esfinge, observe a escala da escultura e sua relação com o templo do vale e a pirâmide de Quéfren. Reserve atenção também aos templos funerários, mastabas e perspectivas entre os monumentos. O mirante panorâmico permite compreender melhor a implantação das três pirâmides; confirme com o motorista/guia o ponto de parada e o tempo de permanência."
       experience:
@@ -43,13 +56,6 @@ records:
       access_and_cost:
         access: Para visitantes estrangeiros, a tabela oficial consultada indica EGP 700 para a entrada geral na necrópole. O bilhete geral não cobre a entrada no interior das pirâmides. A entrada na Pirâmide de Quéops é opcional e tem adicional de EGP 1.000. A visita à Esfinge deve ser planejada dentro do acesso regular ao sítio e das regras vigentes; referências a visitas privadas fora do horário não significam autorização de acesso independente.
         notes: Não presumir que transporte, guia, passeio de camelo/cavalo ou serviços de terceiros estejam incluídos. Valores são referências oficiais registradas na fonte e precisam ser reconfirmados antes da viagem; não constituem cotação para a data planejada.
-        cost_refs:
-          - scope: trip
-            type: BudgetItem
-            id: egypt-2027:budget:giza-general-admission
-          - scope: trip
-            type: BudgetItem
-            id: egypt-2027:budget:great-pyramid-khufu-interior
       opening_hours: O Ministério do Turismo e Antiguidades informa 07h–17h, diariamente, horário também indicado na tabela oficial de ingressos. A última entrada não é informada separadamente de forma inequívoca; não planejar a chegada perto do fechamento. Reconfirmar o horário e eventuais regras de acesso antes da visita.
       precautions:
         - Chegar na abertura, levar água, proteção solar, chapéu e calçado fechado ou firme para areia e piso irregular.
@@ -57,8 +63,6 @@ records:
         - Evitar aceitar ajuda, transporte ou passeio não solicitado; confirmar preço total, duração, rota e ponto de retorno antes de contratar qualquer serviço.
         - O percurso envolve areia, desníveis, exposição ao sol e caminhadas; esforço físico exigente.
       itinerary_integration: Tratar Gizé como um bloco próprio de meio dia prolongado. O Grande Museu Egípcio fica próximo e pode ser combinado no mesmo dia apenas se a visita ao planalto terminar sem atrasos e houver energia para mais algumas horas de museu; para uma experiência menos corrida, reservar o GEM em outro período. O trânsito entre hospedagem, sítio e museu deve entrar no cálculo.
-      estimated_duration: 3–5 h, sem contar trânsito e transfer.
-      when_to_visit: Na abertura, preferencialmente pela manhã cedo. Fevereiro–março tende a ser mais ameno que o verão.
     classification: must_see
 ---
 

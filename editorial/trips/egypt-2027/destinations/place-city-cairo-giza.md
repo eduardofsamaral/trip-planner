@@ -30,16 +30,8 @@ records:
         type: MediaUsage
         id: egypt-2027:media-usage:koshari
     sections:
-      category_label: Gastronomia egípcia
       context: Culinária nacional · comida urbana.
       consumption: Pergunte o tamanho da porção e se o molho picante é servido separadamente. É uma refeição substancial.
-      where_to_find:
-        - scope: trip
-          type: Restaurant
-          id: egypt-2027:restaurant:koshary-abou-tarek
-      caveats:
-        - As receitas variam; o molho picante pode vir à parte.
-        - Contém trigo/glúten na massa. Confirmar composição, molhos e risco de contaminação cruzada diretamente com o estabelecimento.
   - id: egypt-2027:editorial:koshary-abou-tarek
     type: RestaurantEditorial
     title: Koshary Abou Tarek
@@ -62,17 +54,14 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:koshary-aboutarek-prices
+    price_refs:
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:koshary-abou-tarek
     sections:
-      area_label: Downtown Cairo · Cairo, Egito
       context: Restaurante especializado em koshari; o site oficial identifica a filial Shamblion/West El Balad.
-      specialties:
-        - Koshari · especialidade da casa
-      price_range: Como referência secundária, quatro tamanhos de koshari aparecem listados por EGP 55–110. Não é faixa geral oficial do estabelecimento.
-      opening_hours: Diretórios divergem entre 07h–01h e 09h–00h; o site oficial consultado não confirma horário. Confirmar antes da visita.
-      payment_methods:
-        - Cartão aparece em uma listagem, mas não foi confirmado pelo restaurante.
-      location_access: "16 Maarouf St., esquina com Champollion St., filial Shamblion/West El Balad, Downtown Cairo. Telefones oficiais: 16011 e +20 2 2577 5935. Site: https://www.koshary-aboutarek.com/en/branches"
-      suitability: Casa conhecida pelo prato associado à ficha gastronômica. Confirmar horário, preço vigente e meios de pagamento diretamente antes da visita.
+      location_access: "Site oficial: https://www.koshary-aboutarek.com/en/branches. Uma listagem secundária menciona cartão, mas o meio de pagamento não foi confirmado diretamente; verificar antes da visita."
+      suitability: Casa conhecida pelo koshari. Como referência secundária, quatro tamanhos aparecem listados por EGP 55–110; não é uma faixa geral oficial do estabelecimento. Confirmar horário, preço vigente e meios de pagamento diretamente antes da visita.
     classification: recommended
   - id: egypt-2027:editorial:steigenberger-el-tahrir-initial
     type: StayEditorial
@@ -128,6 +117,7 @@ records:
         - Não há confirmação de disponibilidade para a data do bloco.
       price_and_conditions: US$ 162 por uma noite (08–09/03/2027), dois adultos e um quarto, snapshot de 15/12/2026; não há fonte direta da cotação recuperada no inventário.
       suitability: Referência comparativa; escolher somente após comparar acesso ao aeroporto e total final.
+
       area_label: Tahrir / Downtown
     classification: reference
 ---
@@ -142,10 +132,6 @@ Cairo é a capital política e cultural do Egito e uma das grandes metrópoles h
 
 Uma refeição urbana substancial que combina grãos, massa, molho de tomate e cebola crocante — um dos pratos mais reconhecíveis do Egito moderno.
 
-### Category Label
-
-Gastronomia egípcia
-
 ### Context
 
 Culinária nacional · comida urbana.
@@ -153,15 +139,6 @@ Culinária nacional · comida urbana.
 ### Consumption
 
 Pergunte o tamanho da porção e se o molho picante é servido separadamente. É uma refeição substancial.
-
-### Where To Find
-
-- [object Object]
-
-### Caveats
-
-- As receitas variam; o molho picante pode vir à parte.
-- Contém trigo/glúten na massa. Confirmar composição, molhos e risco de contaminação cruzada diretamente com o estabelecimento.
 
 ## Koshary Abou Tarek
 

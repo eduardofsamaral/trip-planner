@@ -9,7 +9,7 @@ import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.astro";
 import DayTripCards from "../../components/DayTripCards/DayTripCards.astro";
 
-const { document, publicationPlan } = loadEgyptPreview();
+const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, editorialPreviewItems, media, coverage, places, budgetItems } = document;
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
@@ -37,18 +37,22 @@ const cityBasePanels = bases.map((base) => {
     return dayBaseMatch || parentMatch || excursionMatch;
   });
   const refsOf = (candidate: Record<string, any>): Array<{ type: string; id: string }> =>
-    Array.isArray(candidate.subject_refs) ? candidate.subject_refs : [];
+    Array.isArray(candidate.subject_refs) ? candidate.subject_refs :
+    Array.isArray(candidate.subjectRefs) ? candidate.subjectRefs : [];
   const localDomainItems = transversalItems.filter((item) => {
     const refs = refsOf(item);
     if (refs.some((ref) => ref.type === "Place" && ref.id === basePlaceId)) return true;
     if (item.type === "FoodEditorial") {
-      const itemSections = item.sections as Record<string, unknown> | undefined;
-      const whereToFind = itemSections?.where_to_find;
-      const restaurantIds = Array.isArray(whereToFind)
-        ? (whereToFind as Array<Record<string, unknown>>)
-            .filter((ref) => ref.type === "Restaurant")
-            .map((ref) => String(ref.id))
-        : [];
+      const foodRef = refs.find((ref) => ref.type === "FoodExperience");
+      const byReference = foodRef
+        ? domainRecords.find((record) => record.type === "FoodExperience" && record.id === foodRef.id)
+        : undefined;
+      const foodByName = domainRecords.filter((record) => record.type === "FoodExperience" && record.name === item.title);
+      const food = byReference ?? (foodByName.length === 1 ? foodByName[0] : undefined);
+      const whereToFind = Array.isArray(food?.where_to_find) ? food.where_to_find : [];
+      const restaurantIds = whereToFind
+        .filter((ref: Record<string, unknown>) => ref.type === "Restaurant")
+        .map((ref: Record<string, unknown>) => String(ref.id));
       return editorialItems.some((candidate) => {
         const candidateRefs = refsOf(candidate);
         return candidate.type === "RestaurantEditorial" &&
@@ -248,9 +252,9 @@ const transportModeLabel = (value?: string) => ({
                     <div class="trip-city-chapter__topline"><p class="trip-city-chapter__eyebrow">Cidade-base · {String(index + 1).padStart(2, "0")}</p><span class="trip-city-chapter__nights">{base.overnightCount ?? 0} noites</span></div>
                     <div class="trip-city-chapter__identity"><div class="trip-city-chapter__copy"><h3>{base.title}</h3><p>{base.notes}</p></div></div>
                   </header>
-                  {base.editorialItems.length > 0 && <div data-testid="editorial-content"><EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["city-context", "attractions"].includes(section.id))} compactCityHeader={true} /></div>}
+                  {base.editorialItems.length > 0 && <div data-testid="editorial-content"><EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["city-context", "attractions"].includes(section.id))} domainRecords={domainRecords} compactCityHeader={true} /></div>}
                   {base.dayTrips.length > 0 && <DayTripCards items={base.dayTrips.map((tripGroup) => ({ id: tripGroup.id, title: tripGroup.title, notes: tripGroup.notes, destinationNames: tripGroup.places.map((place) => place.name), durationLabel: tripGroup.durationLabel, statusState: tripGroup.statusState }))} />}
-                  {base.editorialItems.length > 0 && <EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["gastronomy", "restaurants", "accommodation"].includes(section.id))} compactCityHeader={true} />}
+                  {base.editorialItems.length > 0 && <EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["gastronomy", "restaurants", "accommodation"].includes(section.id))} domainRecords={domainRecords} compactCityHeader={true} />}
                 </section>
               );
             })}
@@ -281,7 +285,7 @@ const transportModeLabel = (value?: string) => ({
         {editorialPreviewItems.length > 0 && (
           <section class="trip-route editorial-coverage" aria-labelledby="editorial-preview-title" data-testid="editorial-validation-preview">
             <div class="catalog-heading"><div><h2 id="editorial-preview-title">Fichas em validação — não publicáveis</h2><p>As fichas abaixo são exibidas somente neste ambiente técnico para inspeção. Continuam pendentes no Publication Plan e não integram o conteúdo público.</p></div></div>
-            <EditorialSections items={editorialPreviewItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections} />
+            <EditorialSections items={editorialPreviewItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections} domainRecords={domainRecords} />
           </section>
         )}
 

@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-chellah-sitio-arqueologico-de-rabat
+    typical_visit_duration:
+      minimum: 2
+      maximum: 3
+      unit: hours
+      scope: on_site
     sections:
       observation: |-
         Sítio arqueológico com ruínas antigas, necrópole merínida, muralhas e jardins.
@@ -36,7 +41,6 @@ records:
       precautions:
         - Área ampla, com trechos irregulares e exposição ao sol. Levar água e calçado confortável. Acessibilidade é parcial e algumas áreas podem permanecer inacessíveis devido à preservação.
       itinerary_integration: Dedicar um dia próprio durante as três noites em Rabat. Combinar com outros monumentos apenas se houver tempo suficiente e transporte porta a porta.
-      estimated_duration: 2–3 h
     classification: must_see
 ---
 

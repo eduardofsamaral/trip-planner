@@ -145,8 +145,9 @@ describe("semantic adapter — complex synthetic coverage and field provenance",
 
     expect(stay).toMatchObject({ name: "Hospedaria Sintética Alfa", stay_type: "hotel", certainty: "estimate", priority: "recommended" });
     expect(stayEditorial).toMatchObject({ title: "Hospedaria Sintética Alfa", subject_refs: [ref("trip", "Stay", "synthetic-rich:stay:inn-alpha")] });
-    expect(restaurant).toMatchObject({ name: "Restaurante Sintético Beta", price_level: "moderate", payment_methods: ["cash", "card"] });
-    expect(restaurantEditorial).toMatchObject({ title: "Restaurante Sintético Beta", sections: { context: "Experiência culinária de teste.", specialties: ["Prato Gama"] } });
+    expect(restaurant).toMatchObject({ name: "Restaurante Sintético Beta", price_level: "moderate", payment_methods: ["cash", "card"], specialties: ["Prato Gama"] });
+    expect(restaurantEditorial).toMatchObject({ title: "Restaurante Sintético Beta", sections: { context: "Experiência culinária de teste." } });
+    expect(restaurantEditorial?.sections).not.toHaveProperty("specialties");
     expect(restaurant).toMatchObject({ opening_hours_note: "Todos os dias, 12h–22h (fixture)", payment_methods: ["cash", "card"] });
     expect(food).toMatchObject({ name: "Prato Sintético Gama", ingredients: ["grão sintético", "ervas"], allergens: ["gluten"], meal_period: "dinner" });
     expect(foodEditorial).toMatchObject({ title: "Prato Sintético Gama", sections: { context: "Especialidade inventada para fixture." } });

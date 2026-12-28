@@ -33,6 +33,10 @@
         "unknown"
       ]
     },
+    "specialties": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
     "opening_hours_note": {
       "type": "string"
     },

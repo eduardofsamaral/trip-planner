@@ -489,3 +489,21 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:egypt-evisa-brazilian-tourism
+  - id: egypt-2027:budget:koshary-abou-tarek
+    type: BudgetItem
+    label: Koshari · Koshary Abou Tarek
+    amount_min: 55
+    amount_max: 110
+    currency: EGP
+    cost_scope: per_item
+    certainty: estimate
+    category: dining
+    related_entity:
+      scope: trip
+      type: Restaurant
+      id: egypt-2027:restaurant:koshary-abou-tarek
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:koshary-aboutarek-prices
+    booking_status: not_booked
