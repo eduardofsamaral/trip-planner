@@ -349,3 +349,14 @@ A situação atual descrita neste inventário — em que `design-tokens.generate
 - A remoção de arquivos Jekyll continua condicionada à ausência comprovada de consumidores Liquid; independência do Astro não autoriza quebrar o site legado.
 
 **Critério de conclusão:** o build, preview, testes e runtime Astro devem gerar e consumir seus próprios estilos/tokens sem executar, importar ou ler qualquer saída do build Jekyll. Essa independência deve ser demonstrada por testes automatizados antes da remoção do Jekyll.
+
+## 9.13 Remoção do componente obsoleto DayTripCards e próximo lote
+
+A busca de referências no repositório confirmou que `DayTripCards` não possui import ou consumidor em páginas Astro, testes ou outros componentes. As páginas atuais de Egito e Marrocos utilizam `ExcursionOverview` para o resumo e `ExcursionCards` para as fichas completas dos bate-voltas/excursões.
+
+- Removido `apps/astro-preview/src/components/DayTripCards/DayTripCards.astro` por estar obsoleto e sem consumidores.
+- Não foi removido `DayTripOverview`: a busca indica referência em teste de compatibilidade do fluxo Liquid legado, portanto sua exclusão exige auditoria distinta.
+- Adicionada verificação estrutural em `tests/test_astro_domain_component_css_ownership.py` para impedir a reintrodução do componente obsoleto e exigir que os componentes atuais importem suas folhas CSS próprias.
+- Próximo lote de propriedade CSS: `Food`, `Restaurant` e `Stay`. Os três já importam folhas locais, mas ainda coexistem com blocos de mesmo domínio em `editorial-contracts.css`. A migração deve consolidar a cascata efetiva nas folhas locais, preservando contratos realmente compartilhados (como `.atlas-chip*` e `.info-section*`) e removendo somente seletores cuja propriedade local esteja comprovada.
+
+A migração CSS de Food/Restaurant/Stay ainda não foi aplicada nesta revisão; este inventário não a declara concluída.
