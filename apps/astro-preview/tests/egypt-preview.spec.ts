@@ -159,10 +159,12 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByTestId("day-trip-summary-card").nth(0)).toContainText("Roteiro principal");
   await expect(page.getByTestId("day-trip-summary-card").nth(1)).toContainText("Extensão opcional");
   await expect(page.getByTestId("day-trip-summary-card").nth(2)).toContainText("Sugestão");
-  await expect(page.getByTestId("day-trip-card")).toHaveCount(3);
-  await expect(page.locator("#city-base-panel-cairo-gize").getByTestId("day-trip-card")).toHaveCount(1);
-  await expect(page.locator("#city-base-panel-aswan").getByTestId("day-trip-card")).toHaveCount(1);
-  await expect(page.locator("#city-base-panel-luxor").getByTestId("day-trip-card")).toHaveCount(1);
+  await expect(page.getByTestId("excursion-card")).toHaveCount(3);
+  await expect(page.getByTestId("excursion-card").first().getByTestId("excursion-place")).toHaveCount(2);
+  await expect(page.getByTestId("excursion-card").nth(1).getByTestId("editorial-card-AttractionEditorial")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-cairo-gize").getByTestId("excursion-card")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-aswan").getByTestId("excursion-card")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-luxor").getByTestId("excursion-card")).toHaveCount(1);
   const overview = page.getByTestId("day-trip-overview");
   const map = page.locator(".trip-map");
   expect(await map.evaluate((node) => node.compareDocumentPosition(document.querySelector('[data-testid="day-trip-overview"]')!) & Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();
@@ -310,5 +312,5 @@ test("day-trip overview links activate the origin tab and scroll to the matching
   await expect.poll(() => new URL(page.url()).hash).toBe(`#${targetId}`);
   await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
   await expect(page.locator(`[id="${targetId}"]`)).toBeVisible();
-  await expect(page.locator(`[id="${targetId}"]`)).toHaveAttribute("data-testid", "day-trip-card");
+  await expect(page.locator(`[id="${targetId}"]`)).toHaveAttribute("data-testid", "excursion-card");
 });

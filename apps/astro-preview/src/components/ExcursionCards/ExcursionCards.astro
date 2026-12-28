@@ -2,7 +2,7 @@
 import EditorialSections from "../EditorialSections.astro";
 type PlaceGroup = { id: string; name: string; attractions: Record<string, any>[] };
 type Item = { id: string; title: string; origin: string; originId: string; destinations: PlaceGroup[]; durationLabel?: string; transportLabel?: string; summary?: string; statusState?: "primary" | "optional" | "suggestion" };
-interface Props { items: Item[]; media: Array<Record<string, any>>; budgetItems: Array<Record<string, any>>; sections: Array<Record<string, any>>; domainRecords: Array<Record<string, any>>; title?: string; label?: string }
+interface Props { items: Item[]; media: Array<Record<string, any>>; budgetItems: Array<Record<string, any>>; sections: Array<{ id: string; title: string; sequence: number; content_type: string; units: Array<{ reference?: { scope: string; type: string; id: string } }> }>; domainRecords: Array<Record<string, any>>; title?: string; label?: string }
 const { items, media, budgetItems, sections, domainRecords, title = "Excursões e bate-voltas", label = "Excursões organizadas por localidade visitada" } = Astro.props;
 const statusLabels = { primary: "Roteiro principal", optional: "Extensão opcional", suggestion: "Sugestão" };
 ---
