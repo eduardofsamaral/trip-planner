@@ -3,7 +3,6 @@
 **Versão:** 0.5 — migração completa dos cinco blocos PUBLIC, com 31 fichas tipadas e quatro documentos narrativos  
 **Data:** 27/12/2026  
 **Base:** `main` consultada em 27/12/2026, commit `2c3a3555192df24057722cb2da319923901f66c03170eedfd06ef6af749df93d`  
-**Fonte protegida:** `trips/egito.md`, SHA-256 `be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750`  
 **Fonte primária:** `trips/egito.md`, SHA-256 `be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750`. `data/trips/egito/editorial-source.md` é snapshot histórico de uma versão anterior e foi mantido apenas para auditoria; não foi usado como fonte principal.  
 **Escopo:** somente Egito; fonte legada protegida e sem deploy.
 
@@ -31,13 +30,13 @@ O sexto par de marcadores é `INTERNAL` e permanece fora da seleção pública. 
 
 ## 3. Mapa bloco → grupos de rastreabilidade → destino
 
-| Bloco PUBLIC | Grupos da matriz | Unidades e destino proposto | Conteúdo que permanece editorial |
+| Bloco PUBLIC | Grupos da matriz | Unidades e destino realizado | Conteúdo que permanece editorial |
 |---|---|---|---|
 | PUBLIC-01 — cidades-base e circuitos | EG-006–EG-024; EG-035 | `Place`, `VisitGroup`, `RouteStage`, `Activity`, `Excursion`, `Stay`, `Restaurant`, `FoodExperience`, `Evidence`, `MediaAsset/MediaUsage`; fichas `CityEditorial`, `AttractionEditorial`, `FoodEditorial`, `RestaurantEditorial`, `StayEditorial` com referências tipadas | Contexto histórico/cultural, sínteses territoriais, explicações de percurso e recomendações que não sejam fatos canônicos. Alternativas de transporte e hospedagem não selecionadas não viram trechos, escolhas ou reservas. |
-| PUBLIC-02 — ingressos | EG-025 | Um `BudgetItem` por tarifa/escopo que possa ser individualizado sem ambiguidade; `Evidence` por afirmação/tarifa e suas fontes/datas; referências a Place/Activity quando existentes | Explicação da cesta, ressalvas de categoria de visitante, inclusões, divergências e reconfirmação. A tabela é uma composição de apresentação, não uma entidade de domínio. |
-| PUBLIC-03 — planejamento e transportes | EG-005, EG-026, EG-027 | `DayPlan.entries` com referências a `Activity`, `TransportLeg` ou `Excursion`; `RouteStage` e trechos domésticos selecionados já canônicos; `Evidence` para alternativas e horários observados | Links de mapas e instruções de contratação/reconfirmação permanecem conteúdo editorial/linkado até haver contrato tipado específico. Não criar entidade Map fictícia. Voos internacionais alternativos e opções não selecionadas continuam comparativos. |
-| PUBLIC-04 — orçamento e sazonalidade | EG-028–EG-030 | `BudgetItem` para categorias e valores em faixa, com moeda, escopo, certeza e evidências; referências às entidades relacionadas quando inequívocas | Metodologia sazonal, trade-offs de clima/lotação/risco, justificativa e decisão narrativa. Não calcular total agregado nem comparar cenários por inferência; a apresentação deve preservar premissas e ressalvas. |
-| PUBLIC-05 — preparação e informações práticas | EG-004, EG-031–EG-033 | `Evidence` para requisitos, tarifas, regras, afirmações de segurança/saúde e fontes; `EmergencyContact` para contatos oficiais/informativos com canais, jurisdição e verificação | Checklist de documentos, cultura/etiqueta, orientações e contingências permanecem narrativa estruturada/Markdown enquanto não existir contrato específico. Não criar entidade Visa nem transformar toda URL bibliográfica em Evidence sem afirmação sustentada. |
+| PUBLIC-02 — ingressos | EG-025 | `BudgetItem` por tarifa/escopo e `Evidence` por afirmação/fonte; `TripBudgetSummary` agrega os itens incluídos e a contingência | Explicação da cesta, ressalvas por categoria de visitante, inclusões, divergências e reconfirmação em `budget.md`. |
+| PUBLIC-03 — planejamento e transportes | EG-005, EG-026, EG-027 | `DayPlan.entries` com referências a `Activity`, `TransportLeg` ou `Excursion`; `RouteStage` e trechos domésticos selecionados canônicos; `Evidence` para alternativas e horários observados | Comparação de voos internacionais, opções não selecionadas, critérios porta a porta e instruções de contratação/reconfirmação em `transport.md`. Não criar entidade Map fictícia nem converter alternativa em escolha. |
+| PUBLIC-04 — orçamento e sazonalidade | EG-028–EG-030 | `BudgetItem` para categorias e valores em faixa; `TripBudgetSummary` como agregador canônico com escopo, moeda-base e contingência | Metodologia sazonal, trade-offs de clima/lotação/risco e comparação derivada com data e premissas em `overview.md`/`budget.md`. |
+| PUBLIC-05 — preparação e informações práticas | EG-004, EG-031–EG-033 | `Evidence` para requisitos, tarifas, regras, afirmações de segurança/saúde e fontes; sete `EmergencyContact` com canais, jurisdição e verificação | Checklist de documentos, e-Visa, cultura/etiqueta, segurança, saúde e contingências em `preparation.md`. Não criar entidade Visa nem transformar URL bibliográfica em Evidence sem afirmação sustentada. |
 
 Os grupos EG-001–EG-005 também incluem dados do front matter fora dos cinco blocos: identidade, rota, opções internacionais, regras de visto e calendário. A presença de conteúdo relacionado dentro de PUBLIC-03 ou PUBLIC-05 não muda a origem canônica dos dados do front matter.
 
@@ -63,8 +62,8 @@ Os grupos EG-001–EG-005 também incluem dados do front matter fora dos cinco b
 - `BudgetItem` deve conservar limites mínimo/máximo, moeda, escopo por pessoa/grupo, quantidade explícita, certeza e evidência.
 - Valores por adulto e total equivalente para duas pessoas só podem ser separados em registros distintos quando o escopo e a relação forem explícitos na origem.
 - Não substituir faixa por média, não converter moedas sem taxa/data explícitas e não inferir quantidade.
-- A soma de categorias e o total global não são recalculados nesta etapa. O schema de item não constitui, por si só, contrato de agregação.
-- Comparativo sazonal permanece narrativa analítica com evidências; não transformar recomendação ou cenário em fato climático ou reserva.
+- `TripBudgetSummary` é a fonte canônica do total agregado, calculado a partir dos itens incluídos e da contingência explícita; a narrativa não cria um segundo total canônico.
+- O comparativo sazonal é um snapshot derivado, com data, base de cálculo e ressalva de estimativa; não transforma recomendação em reserva ou fato climático.
 
 ### 4.4 Preparação, segurança e fontes
 
@@ -87,14 +86,14 @@ Não se deve executar Liquid, renderizar HTML legado, inferir dados por heading/
 
 ## 6. Sequência de migração executada
 
-| Etapa | Entrega | Gate de aceite |
-|---|---|---|
-| A | Matriz por ocorrência e classificação de cada subunidade dos cinco blocos | Cada unidade tem locator, classe, destino(s), estado e pendência explícitos |
-| B | Conversão em memória/dry-run de registros tipados, inicialmente PUBLIC-01 | IDs/referências resolvidos, schemas e validação semântica aprovados; sem escrita |
-| C | Revisão de conteúdo e proveniência por família | Nenhuma perda de texto, fonte, mídia, crédito, licença, valor, ressalva ou decisão |
-| D | Persistência dos registros aprovados em PR separada | Paridade e rastreabilidade automatizadas; fonte legada inalterada |
-| E | Composição dos registros editoriais no preview | Cinco blocos cobertos, estado deixa de ser partial somente quando cobertura estiver completa e validada |
-| F | Comparação editorial/funcional e inspeção visual | DOM, acessibilidade, responsividade e conteúdo equivalentes; sem deploy nesta PoC |
+| Etapa | Entrega | Gate de aceite | Estado em 27/12/2026 |
+|---|---|---|---|
+| A | Matriz por ocorrência e classificação das subunidades dos cinco blocos | Locator, classe, destino, estado e pendência explícitos | Concluída |
+| B | Conversão dos registros tipados e relações | IDs resolvidos, schemas e validação semântica aprovados | Concluída |
+| C | Revisão de conteúdo e proveniência por família | Texto, fontes, mídia, créditos, licenças, valores, ressalvas e decisões preservados | Concluída |
+| D | Persistência dos registros e documentos em PR | Paridade e rastreabilidade automatizadas; fonte legada inalterada | Concluída; PR aberta e Draft |
+| E | Composição no preview | Cinco blocos cobertos e inventário completo | Concluída |
+| F | Validação visual, funcional e de acessibilidade | Build, DOM, mobile, acessibilidade e testes sem regressões | Em validação CI; sem deploy |
 
 A migração final reúne 31 fichas tipadas de PUBLIC-01 (3 `CityEditorial`, 9 `AttractionEditorial`, 6 `FoodEditorial`, 3 `RestaurantEditorial` e 10 `StayEditorial`), quatro documentos narrativos (`overview.md`, `transport.md`, `budget.md` e `preparation.md`) e sete `EmergencyContact` com fontes e data de verificação. PUBLIC-01–05 passam a constar como completos na rastreabilidade. Os campos pendentes de voos internacionais e visto foram mapeados para `transport.md` e `preparation.md`; `traceability.json` não mantém pendências.
 
@@ -104,11 +103,12 @@ A migração final reúne 31 fichas tipadas de PUBLIC-01 (3 `CityEditorial`, 9 `
 - Os grupos EG-001–EG-037 estão associados aos blocos quando aplicável.
 - Cada família foi classificada como dado canônico, ficha editorial tipada, narrativa, evidência ou metadado de publicação.
 - Ausências contratuais e limites de agregação foram explicitados; não se introduziu um tipo genérico de conteúdo.
-- Fonte legada, dataset canônico, schemas, componentes, site e deploy permanecem inalterados nesta etapa.
-- As 31 fichas tipadas de PUBLIC-01 foram conciliadas com entidades, relações, evidências, mídia e proveniência; sete contatos oficiais foram estruturados em `preparation.yaml`. A rastreabilidade distingue os registros de domínio já existentes das narrativas que ainda precisam ser convertidas. O inventário público está completo; a fonte legada continua inalterada. O status da viagem permanece `research` e nenhuma reserva foi criada.
+- `trips/egito.md` permanece inalterado; dataset, schemas, testes e preview Astro foram atualizados. Não houve alteração do site publicado nem deploy.
+- As 31 fichas tipadas, quatro documentos narrativos e sete contatos oficiais foram conciliados com entidades, relações, evidências, mídia e proveniência. Os 62 ponteiros de front matter antes pendentes foram mapeados; pendências = 0.
+- O inventário editorial público está completo e a composição está `ready`. O status da viagem permanece `research`; nenhuma passagem, hospedagem ou excursão foi reservada.
 
 
-## 7. Conciliação final — 27/12/2026
+## 8. Conciliação final — 27/12/2026
 
 - **PUBLIC-01:** 31 fichas tipadas e três documentos de cidade, com gastronomia, restaurantes e hospedagens de Cairo/Gizé, Aswan e Luxor conciliados.
 - **PUBLIC-02:** orçamento e ingressos preservados em `BudgetItem`/`Evidence`, com metodologia e ressalvas em `budget.md`.
