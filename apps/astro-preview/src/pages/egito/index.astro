@@ -10,7 +10,6 @@ import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.as
 import DayTripCards from "../../components/DayTripCards/DayTripCards.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
 import TransportContent from "../../../../../editorial/trips/egypt-2027/transport.md";
-import BudgetContent from "../../../../../editorial/trips/egypt-2027/budget.md";
 import PreparationContent from "../../../../../editorial/trips/egypt-2027/preparation.md";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
@@ -552,7 +551,6 @@ const transportModeLabel = (value?: string) =>
               categoryTotals={budgetCategoryTotals}
             />
           )}
-          <BudgetContent />
         </Fragment>
         <Fragment slot="preparation">
           <PreparationContent />
