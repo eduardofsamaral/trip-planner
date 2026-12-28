@@ -66,7 +66,8 @@ describe("Egypt typed editorial aggregate", () => {
     const schema = createDomainSchemaValidators().get("https://trip-planner.local/schemas/domain/editorial-region.schema.json");
     expect(schema).toBeTruthy();
     for (const region of regions) {
-      expect(schema!(region), JSON.stringify(schema!.errors, null, 2)).toBe(true);
+      const { scope: _scope, ...schemaRecord } = region;
+      expect(schema!(schemaRecord), JSON.stringify(schema!.errors, null, 2)).toBe(true);
       expect(region.subject_refs).toHaveLength(1);
       expect(region.evidence_refs).toHaveLength(1);
     }

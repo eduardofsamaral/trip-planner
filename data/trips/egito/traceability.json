@@ -10,22 +10,21 @@
     "publication_markers": 12,
     "links_and_media_references": 197,
     "shared_records": 16,
-    "trip_records": 70,
+    "trip_records": 55,
     "records_by_type": {
       "Activity": 13,
       "BudgetItem": 1,
       "DayPlan": 16,
       "Excursion": 1,
-      "MediaAsset": 7,
-      "MediaUsage": 7,
+      "MediaAsset": 6,
+      "MediaUsage": 6,
       "RouteStage": 3,
       "TransportLeg": 2,
-      "VisitGroup": 7,
-      "RegionEditorial": 13
+      "VisitGroup": 7
     },
     "pending_frontmatter_fields": 0,
     "migrated_editorial_documents": 4,
-    "migrated_editorial_records": 44
+    "migrated_editorial_records": 31
   },
   "frontmatter_units": [
     {

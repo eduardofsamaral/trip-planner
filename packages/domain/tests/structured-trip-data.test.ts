@@ -68,7 +68,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     const keys = [...sharedRecords, ...records].map((record) => String(record.scope) + ":" + record.type + ":" + record.id);
     expect(new Set(keys).size).toBe(keys.length);
   });
-  it("composes Egypt with its unchanged publication plan", () => {
+  it("composes Egypt with its expanded publication plan", () => {
     const result = load("egito", "egypt-2027");
     expect(result.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -76,7 +76,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(parsed.issues).toEqual([]);
     const publication = composePublicationDocument(result.dataset!, parsed.plan!);
     expect(publication.status).toBe("ready");
-    expect(publication.editorialItems).toHaveLength(31);
+    expect(publication.editorialItems).toHaveLength(44);
   });
   it("composes Morocco with its unchanged publication plan", () => {
     const result = load("marrocos", "morocco-2027");
