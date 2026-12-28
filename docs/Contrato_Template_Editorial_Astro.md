@@ -6,7 +6,7 @@ permalink: /metodo/template-editorial-astro/
 
 # Contrato do Template Editorial Compartilhado — Astro
 
-**Versão:** 1.4  
+**Versão:** 1.5  
 **Status:** normativo para a implementação Astro  
 **Escopo:** todos os roteiros atuais e futuros do Planejador de Viagens.
 
@@ -224,6 +224,7 @@ Não compartilhar implementação Liquid. Não duplicar regras de domínio no co
 - `TripBudgetSummary/TripBudgetSummary.astro` e `TripBudgetSummary.css` formam o componente do resumo financeiro. Recebe `TripBudgetSummary` e somatórias por categoria já compostas na moeda-base; não consulta dados, resolve referências, converte moedas nem recalcula agregados.
 - `Budget/Budget.astro` e `Budget.css` formam outro componente, destinado ao detalhamento dos itens individuais em seções específicas. Não repete o resumo nem recalcula somatórias. Nenhuma página de destino mantém markup ou formatação financeira desses componentes.
 - Componentes de domínio apresentam fichas específicas sem apagar seus campos próprios.
+- `Indicator/Indicator.astro` e `Indicator.css` implementam o indicador visual reutilizável. Recebem label e valor obrigatórios, ícone e nota opcionais, variante compacta opcional e metadados de teste; controlam a estrutura semântica acessível e a apresentação. Componentes de domínio preparam os dados e organizam a coleção, sem repetir o markup interno do indicador.
 - Componentes primitivos implementam padrões visuais compartilhados quando houver contrato e reutilização real.
 - Componentes não inventam dados, não alteram estados de evidência e não inferem semântica pelo texto.
 - Os estilos consomem tokens do Design System; não reproduzem valores arbitrários do CSS legado.
@@ -283,6 +284,8 @@ Cada incremento deve ter escopo fechado, critérios observáveis e testes execut
 ---
 
 ## Histórico
+
+- **1.5 — 28/12/2026:** define `Indicator` como componente Astro reutilizável, com API tipada, estilos próprios e responsabilidade semântica independente dos componentes de domínio.
 
 - **1.4 — 27/12/2026:** posiciona “Deslocamentos entre etapas” imediatamente após “Percurso e mapa”, antes das etapas detalhadas; renomeia a seção de agrupamentos para “Etapas da viagem” e restringe Informações transversais ao conteúdo que não pertence à nova seção.
 - **1.1 — 27/12/2026:** alinha a ordem global à decisão registrada na [issue #441](https://github.com/eduardofsamaral/trip-planner/issues/441) e preserva a ordem interna de cidade-base definida no Contrato Editorial.
