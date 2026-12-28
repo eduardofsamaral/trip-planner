@@ -1,5 +1,4 @@
 from pathlib import Path
-import re
 import unittest
 
 
@@ -16,8 +15,8 @@ CITY_CSS = (ASTRO / "components/City/City.css").read_text(encoding="utf-8")
 class DomainComponentCssOwnershipTests(unittest.TestCase):
     def test_attraction_owns_its_editorial_card_styles(self):
         self.assertIn('import "./Attraction.css";', ATTRACTION)
-        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.experience-card")
-        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\\s*\\.experience-card")
+        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\s*\.experience-card")
+        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\s*\.experience-card")
 
         for selector in (
             ".experience-card {",
@@ -36,8 +35,8 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         self.assertIn('import "./City.css";', CITY)
         self.assertIn(".trip-city-chapter {", CITY_CSS)
         self.assertIn(".trip-city-chapter--circuit", CITY_CSS)
-        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.trip-city-chapter")
-        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\\s*\\.trip-city-chapter")
+        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\s*\.trip-city-chapter")
+        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\s*\.trip-city-chapter")
 
         # These wrappers are emitted by the page templates, not by City.astro.
         self.assertIn(".trip-city-section {", PREVIEW_CSS)
