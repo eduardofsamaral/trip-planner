@@ -20,6 +20,16 @@ const valid = (records: DomainRecord[] = []): DomainDataset => ({
 });
 
 describe("validateDomain — universal invariants", () => {
+  it("requires Restaurant and Stay area references to resolve to a geographic Place", () => {
+    const restaurant = { scope:"trip" as const, type:"Restaurant", id:"egypt:restaurant:area", name:"Restaurante", place:cairo,
+      area:{scope:"shared" as const,type:"Place",id:"place:city:cairo"} };
+    const editorial = { scope:"trip" as const, type:"RestaurantEditorial", id:"egypt:editorial:area", title:"Restaurante",
+      subject_refs:[{scope:"trip" as const,type:"Restaurant",id:restaurant.id}] };
+    const data=valid([restaurant,editorial]);
+    data.sharedRecords=[...(data.sharedRecords??[]),{scope:"shared",type:"Place",id:"place:city:cairo",place_type:"city"}];
+    expect(validateDomain(data).map(issue=>issue.code)).toContain("entity-area-place-type");
+  });
+
   it("accepts a valid baseline with Recife origin/return and 16 days", () => {
     expect(validateDomain(valid())).toEqual([]);
   });
