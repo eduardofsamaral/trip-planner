@@ -553,7 +553,7 @@ test("uses one typography and divider contract for editorial section headings", 
   await page.goto("egito/");
 
   const headings = [
-    page.locator("[data-testid='region-section'] .atlas-section-heading"),
+    page.locator("[data-testid='region-section'] .atlas-section-heading").first(),
     page.locator("[data-testid='trip-budget-summary'] .atlas-section-heading"),
     page.locator("[data-testid='emergency-contacts'] .atlas-section-heading"),
   ];
