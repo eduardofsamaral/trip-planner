@@ -459,43 +459,79 @@ const transportModeLabel = (value?: string) =>
                         </div>
                       </div>
                     </header>
-                    {base.editorialItems.length > 0 && (
-                      <div data-testid="editorial-content">
+                    {base.editorialItems.some((item) => item.type === "CityEditorial") && (
+                      <div data-testid="city-context">
                         <EditorialSections
-                          items={base.editorialItems}
+                          items={base.editorialItems.filter((item) => item.type === "CityEditorial")}
                           media={media as Array<Record<string, any>>}
                           budgetItems={budgetItems as Array<Record<string, any>>}
-                          sections={publicationPlan.sections.filter((section) =>
-                            ["city-context", "attractions"].includes(section.id),
-                          )}
+                          sections={publicationPlan.sections.filter((section) => section.id === "city-context")}
+                          domainRecords={domainRecords}
+                          compactCityHeader={true}
+                        />
+                      </div>
+                    )}
+                    {base.editorialItems.some((item) => item.type === "AttractionEditorial") && (
+                      <div data-testid="city-attractions">
+                        <EditorialSections
+                          items={base.editorialItems.filter((item) => item.type === "AttractionEditorial")}
+                          media={media as Array<Record<string, any>>}
+                          budgetItems={budgetItems as Array<Record<string, any>>}
+                          sections={publicationPlan.sections.filter((section) => section.id === "attractions")}
                           domainRecords={domainRecords}
                           compactCityHeader={true}
                         />
                       </div>
                     )}
                     {base.dayTrips.length > 0 && (
-                      <DayTripCards
-                        items={base.dayTrips.map((tripGroup) => ({
-                          id: tripGroup.id,
-                          title: tripGroup.title,
-                          notes: tripGroup.notes,
-                          destinationNames: tripGroup.places.map((place) => place.name),
-                          durationLabel: tripGroup.durationLabel,
-                          statusState: tripGroup.statusState,
-                        }))}
-                      />
+                      <div data-testid="city-day-trips">
+                        <DayTripCards
+                          items={base.dayTrips.map((tripGroup) => ({
+                            id: tripGroup.id,
+                            title: tripGroup.title,
+                            notes: tripGroup.notes,
+                            destinationNames: tripGroup.places.map((place) => place.name),
+                            durationLabel: tripGroup.durationLabel,
+                            statusState: tripGroup.statusState,
+                          }))}
+                        />
+                      </div>
                     )}
-                    {base.editorialItems.length > 0 && (
-                      <EditorialSections
-                        items={base.editorialItems}
-                        media={media as Array<Record<string, any>>}
-                        budgetItems={budgetItems as Array<Record<string, any>>}
-                        sections={publicationPlan.sections.filter((section) =>
-                          ["gastronomy", "restaurants", "accommodation"].includes(section.id),
-                        )}
-                        domainRecords={domainRecords}
-                        compactCityHeader={true}
-                      />
+                    {base.editorialItems.some((item) => item.type === "FoodEditorial") && (
+                      <div data-testid="city-gastronomy">
+                        <EditorialSections
+                          items={base.editorialItems.filter((item) => item.type === "FoodEditorial")}
+                          media={media as Array<Record<string, any>>}
+                          budgetItems={budgetItems as Array<Record<string, any>>}
+                          sections={publicationPlan.sections.filter((section) => section.id === "gastronomy")}
+                          domainRecords={domainRecords}
+                          compactCityHeader={true}
+                        />
+                      </div>
+                    )}
+                    {base.editorialItems.some((item) => item.type === "RestaurantEditorial") && (
+                      <div data-testid="city-restaurants">
+                        <EditorialSections
+                          items={base.editorialItems.filter((item) => item.type === "RestaurantEditorial")}
+                          media={media as Array<Record<string, any>>}
+                          budgetItems={budgetItems as Array<Record<string, any>>}
+                          sections={publicationPlan.sections.filter((section) => section.id === "restaurants")}
+                          domainRecords={domainRecords}
+                          compactCityHeader={true}
+                        />
+                      </div>
+                    )}
+                    {base.editorialItems.some((item) => item.type === "StayEditorial") && (
+                      <div data-testid="city-accommodation">
+                        <EditorialSections
+                          items={base.editorialItems.filter((item) => item.type === "StayEditorial")}
+                          media={media as Array<Record<string, any>>}
+                          budgetItems={budgetItems as Array<Record<string, any>>}
+                          sections={publicationPlan.sections.filter((section) => section.id === "accommodation")}
+                          domainRecords={domainRecords}
+                          compactCityHeader={true}
+                        />
+                      </div>
                     )}
                   </section>
                 );
