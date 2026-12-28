@@ -61,3 +61,19 @@ test("legacy stay evidence selectors stay out of Astro global CSS", async () => 
   expect(legacyCss).toContain(".stay-evidence");
   expect(legacyCss).toContain(".stay-territory-sources");
 });
+
+test("legacy practical guidance selectors stay out of Astro global CSS", async () => {
+  const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const practicalInclude = await readFile("../../_includes/trip/practical-info-card.html", "utf8");
+  const egyptPage = await readFile("src/pages/egito/index.astro", "utf8");
+  const moroccoPage = await readFile("src/pages/marrocos/index.astro", "utf8");
+
+  expect(practicalInclude).toContain('class="practical-card"');
+  expect(globalCss).not.toMatch(/\.practical-(?:grid|card|safety)\b/);
+  expect(legacyCss).toContain(".practical-grid");
+  expect(legacyCss).toContain(".practical-card");
+  expect(legacyCss).toContain(".practical-safety");
+  expect(egyptPage).not.toMatch(/practical-grid|practical-card|practical-safety/);
+  expect(moroccoPage).not.toMatch(/practical-grid|practical-card|practical-safety/);
+});
