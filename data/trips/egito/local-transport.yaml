@@ -1,6 +1,216 @@
 schema_version: 0.1.0
 trip_id: egypt-2027
 records:
-  - {"id":"egypt-2027:editorial:local-transport-cairo-gize","type":"LocalTransportEditorial","title":"Transporte local · Cairo e Gizé","subject_refs":[{"scope":"trip","type":"VisitGroup","id":"egypt-2027:visit-group:cairo-gize"}],"options":[{"id":"cairo-app-taxi-transfer","mode":"Aplicativo, táxi identificado ou transfer","status":"preferred","label":"Opção principal","when_to_use":"Use para o Planalto de Gizé, o Grande Museu Egípcio e ligações entre áreas distantes ou fora do alcance prático do metrô.","description":"Aplicativos permitem conferir motorista e preço antes da corrida; táxi identificado ou transfer pré-combinado são alternativas quando a oferta no app for insuficiente. Não há tarifa fixa universal para esses trajetos.","duration":"Variável; o trânsito pode ampliar bastante os tempos de percurso.","comfort":"Razoável a bom em carro identificado e com categoria adequada.","frequency":"Oferta variável; consultar o aplicativo no momento da viagem.","connection_risk":"Trânsito intenso e ponto de embarque; combinar local de retorno em atrações.","limitations":"Conferir placa e motorista no aplicativo, confirmar preço e forma de pagamento. Evitar carros ou guias oferecidos espontaneamente. Não alugar carro para dirigir no Cairo.","evidence_refs":[{"scope":"trip","type":"Evidence","id":"egypt-2027:evidence:local-transport-cairo"}]},{"id":"cairo-driver-saqqara-memphis","mode":"Motorista/guia por período ou excursão","status":"preferred","label":"Melhor para o circuito arqueológico","when_to_use":"Prefira para combinar Saqqara e Mênfis no mesmo dia, com sequência e retorno à hospedagem definidos.","description":"A contratação coordenada reduz o risco de perder tempo em conexões e de não encontrar transporte de retorno em Mit Rahina.","duration":"Meio período ou dia, conforme o número de sítios e o tempo de visita.","comfort":"Confortável quando veículo, ar-condicionado e espera estão incluídos no acordo.","frequency":"Sob contratação; reservar com antecedência e confirmar ponto de encontro.","connection_risk":"Baixo quando veículo e espera estão contratados; confirmar o retorno antes da saída.","limitations":"Solicitar preço total por veículo, duração, paradas, espera, inclusões, estacionamento e política de cancelamento. Não presumir que guia, ingressos ou refeições estejam incluídos.","evidence_refs":[{"scope":"trip","type":"Evidence","id":"egypt-2027:evidence:local-transport-cairo"}]},{"id":"cairo-metro-walk","mode":"Metrô e caminhada em trechos adequados","status":"reference","label":"Informativo · menor custo","when_to_use":"Use em deslocamentos urbanos compatíveis com a rede, sobretudo no centro e quando origem/destino estiverem próximos das estações.","description":"Boa alternativa econômica para evitar parte do trânsito; não substitui o carro para Gizé, GEM ou áreas sem acesso direto à estação.","duration":"Depende da linha, estação e caminhada de acesso/saída.","cost":"EGP 10–20","currency":"EGP","cost_scope":"por pessoa e viagem · EGP 10 até 9 estações; EGP 12 até 16; EGP 15 até 23; EGP 20 até 39 estações","comfort":"Razoável fora dos horários de maior lotação; caminhar pode ser desconfortável no calor.","frequency":"Serviço urbano; confirmar operação e horários no dia.","connection_risk":"Baixo dentro da rede; o último trecho pode exigir caminhada ou carro.","limitations":"Conferir estação mais próxima e acessibilidade do percurso. Não planejar longas caminhadas entre atrações distantes nem depender do metrô para o Planalto de Gizé.","evidence_refs":[{"scope":"trip","type":"Evidence","id":"egypt-2027:evidence:local-transport-cairo"}]}],"evidence_refs":[{"scope":"trip","type":"Evidence","id":"egypt-2027:evidence:local-transport-cairo"}]}
-  - {"id":"egypt-2027:editorial:local-transport-aswan","type":"LocalTransportEditorial","title":"Transporte local · Aswan","subject_refs":[{"scope":"trip","type":"VisitGroup","id":"egypt-2027:visit-group:aswan"}],"options":[{"id":"aswan-philae-car-boat","mode":"Carro até o embarcadouro + barco para Philae","status":"preferred","label":"Opção principal para Philae","when_to_use":"Use para visitar o Templo de Philae: o acesso ao complexo na ilha exige travessia de barco.","description":"O táxi segue a tarifa local por taxímetro; o acesso à ilha exige barco a partir de Marina Philae/Shellal. Combine a espera e o retorno antes de embarcar.","duration":"Cerca de 20 min por estrada até o embarcadouro e 10–15 min de barco por trecho, sem contar espera e visita.","cost":"EGP 17 de bandeirada + EGP 9/km até o cais + EGP 200–300 pelo barco","currency":"EGP","cost_scope":"táxi: por veículo, bandeirada e quilometragem; barco: por embarcação/ida e volta","comfort":"Razoável; conforto e espera dependem do veículo e da embarcação contratados.","frequency":"Sob demanda; confirmar disponibilidade de barco e retorno no embarcadouro.","connection_risk":"Moderado se o barco de retorno e a espera do carro não forem combinados.","limitations":"Ingresso de Philae é separado. Confirmar cais, preço total, tempo de espera, ponto de retorno e forma de pagamento; levar dinheiro em espécie para o barco.","evidence_refs":[{"scope":"trip","type":"Evidence","id":"egypt-2027:evidence:local-transport-aswan"}]},{"id":"aswan-taxi-indrive-transfer","mode":"Micro-ônibus compartilhado, táxi ou inDrive","status":"reference","label":"Deslocamentos urbanos","when_to_use":"Use para estação, hospedagem, Corniche, souk e ligações urbanas; combine preço e ponto de retorno antes de sair.","description":"O centro de Aswan é caminhável; para distâncias maiores, micro-ônibus locais são a opção econômica e táxis/inDrive cobrem trechos mais longos. A disponibilidade do aplicativo é confirmada na cidade.","duration":"Curta em deslocamentos centrais; varia com trânsito e localização da hospedagem.","cost":"EGP 17 de bandeirada + EGP 9/km no táxi; EGP 7–8 no micro-ônibus","currency":"EGP","cost_scope":"táxi: por veículo, bandeirada e quilometragem; micro-ônibus: por pessoa e trecho · tarifa local em vigor desde 10/12/2026","comfort":"Variável; carro de hotel tende a oferecer maior previsibilidade.","frequency":"Micro-ônibus em rotas fixas; táxis e aplicativo conforme oferta local.","connection_risk":"Baixo em trajetos centrais; moderado em cais e áreas afastadas.","limitations":"Motoristas podem não ligar o taxímetro: combinar preço antes e usar a tarifa oficial como referência. Entre 00h e 06h há adicional de 25%. Levar notas pequenas para micro-ônibus e balsa.","evidence_refs":[{"scope":"trip","type":"Evidence","id":"egypt-2027:evidence:local-transport-aswan"}]},{"id":"aswan-nile-boat","mode":"Barco particular ou felucca no Nilo","status":"alternative","label":"Alternativa de experiência","when_to_use":"Use para passeio cênico ou travessia pontual, não como transporte com horário rígido.","description":"A navegação integra a experiência do Nilo; o percurso e o tempo de espera precisam ser acordados com o operador.","duration":"A combinar conforme percurso e duração contratada.","comfort":"Variável conforme embarcação, lotação e condições do rio.","frequency":"Depende dos operadores, do cais e das condições locais.","connection_risk":"Não usar para compromissos com horário fixo; retorno e ponto de desembarque precisam ser combinados.","limitations":"Ler a tabela de preços do embarcadouro e confirmar se o valor é por pessoa ou por barco, duração, espera e retorno. Não presumir que passeio inclua transporte terrestre.","evidence_refs":[{"scope":"trip","type":"Evidence","id":"egypt-2027:evidence:local-transport-aswan"}]}],"evidence_refs":[{"scope":"trip","type":"Evidence","id":"egypt-2027:evidence:local-transport-aswan"}]}
-  - {"id":"egypt-2027:editorial:local-transport-luxor","type":"LocalTransportEditorial","title":"Transporte local · Luxor","subject_refs":[{"scope":"trip","type":"VisitGroup","id":"egypt-2027:visit-group:luxor"}],"options":[{"id":"luxor-west-bank-driver","mode":"Motorista/guia contratado para a margem oeste","status":"preferred","label":"Opção principal para os sítios","when_to_use":"Prefira para combinar Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon no mesmo período, com paradas e retorno definidos.","description":"Os sítios ficam separados e a travessia por ponte aumenta o percurso; um veículo à disposição simplifica a sequência e a espera.","duration":"Meio período ou dia, conforme número de sítios e duração das visitas.","comfort":"Confortável quando veículo climatizado e espera estão incluídos.","frequency":"Sob contratação; confirmar disponibilidade e horário de saída.","connection_risk":"Baixo quando motorista, sequência e espera são acordados; trânsito e controles podem alterar o tempo.","limitations":"Confirmar preço por veículo, rota, paradas, tempo de espera, estacionamento, inclusões e retorno ao hotel. Ingressos e guia podem ser cobrados à parte.","evidence_refs":[{"scope":"trip","type":"Evidence","id":"egypt-2027:evidence:local-transport-luxor"}]},{"id":"luxor-east-bank-taxi-indrive","mode":"Táxi ou inDrive na margem leste","status":"reference","label":"Deslocamentos urbanos","when_to_use":"Use para Karnak, estação, hospedagem e trechos que não queira percorrer a pé; o centro entre Templo de Luxor, souk e Corniche é caminhável em distâncias curtas.","description":"Combine o preço antes de entrar no táxi; no inDrive, confira a oferta aceita e os dados do motorista.","duration":"Curta no centro; cerca de 20–30 min por estrada até sítios da margem oeste, antes do trânsito.","cost":"EGP 50–200","currency":"EGP","cost_scope":"por veículo e trecho em corridas curtas na margem leste · referência consultada em dezembro de 2026","comfort":"Variável; aplicativo facilita conhecer o preço antes da partida.","frequency":"Táxis disponíveis no centro; oferta de aplicativo pode demorar fora das áreas centrais.","connection_risk":"Moderado quando a corrida termina em área remota ou exige retorno em horário específico.","limitations":"Acordar tarifa, destino e espera; para vários sítios na margem oeste, contratar veículo por período em vez de depender de corridas avulsas.","evidence_refs":[{"scope":"trip","type":"Evidence","id":"egypt-2027:evidence:local-transport-luxor"}]},{"id":"luxor-public-ferry","mode":"Balsa pública entre as margens do Nilo","status":"alternative","label":"Alternativa econômica para pedestres","when_to_use":"Use para travessia a pé entre o cais central da margem leste e Gezira, especialmente se a hospedagem ou passeio estiver perto dos desembarques.","description":"A balsa pública atravessa o Nilo; para chegar aos sítios da margem oeste ainda será necessário caminhar, usar micro-ônibus, tuk-tuk ou táxi.","duration":"Travessia curta; acrescentar espera e o deslocamento terrestre após o desembarque.","cost":"EGP 10–25","currency":"EGP","cost_scope":"por pessoa e sentido · fontes recentes divergem; confirmar a tarifa no cais","comfort":"Básico; depende de lotação e condições de embarque.","frequency":"Operação ao longo do dia e noite, com menos travessias tarde da noite.","connection_risk":"Moderado no fim da noite ou se houver conexão com visita marcada.","limitations":"Confirmar cais, tarifa e operação no dia. A balsa não leva diretamente ao Vale dos Reis ou aos templos; bagagem e retorno noturno favorecem táxi por estrada.","evidence_refs":[{"scope":"trip","type":"Evidence","id":"egypt-2027:evidence:local-transport-luxor"}]}],"evidence_refs":[{"scope":"trip","type":"Evidence","id":"egypt-2027:evidence:local-transport-luxor"}]}
+  -
+    id: "egypt-2027:editorial:local-transport-cairo-gize"
+    type: "LocalTransportEditorial"
+    title: "Transporte local · Cairo e Gizé"
+    subject_refs:
+      -
+        scope: "trip"
+        type: "VisitGroup"
+        id: "egypt-2027:visit-group:cairo-gize"
+    options:
+      -
+        id: "cairo-app-taxi-transfer"
+        mode: "Aplicativo, táxi identificado ou transfer"
+        status: "preferred"
+        label: "Opção principal"
+        when_to_use: "Use para o Planalto de Gizé, o Grande Museu Egípcio e ligações entre áreas distantes ou fora do alcance prático do metrô."
+        description: "Aplicativos permitem conferir motorista e preço antes da corrida; táxi identificado ou transfer pré-combinado são alternativas quando a oferta no app for insuficiente. Não há tarifa fixa universal para esses trajetos."
+        duration: "Variável; o trânsito pode ampliar bastante os tempos de percurso."
+        comfort: "Razoável a bom em carro identificado e com categoria adequada."
+        frequency: "Oferta variável; consultar o aplicativo no momento da viagem."
+        connection_risk: "Trânsito intenso e ponto de embarque; combinar local de retorno em atrações."
+        limitations: "Conferir placa e motorista no aplicativo, confirmar preço e forma de pagamento. Evitar carros ou guias oferecidos espontaneamente. Não alugar carro para dirigir no Cairo."
+        evidence_refs:
+          -
+            scope: "trip"
+            type: "Evidence"
+            id: "egypt-2027:evidence:local-transport-cairo"
+      -
+        id: "cairo-driver-saqqara-memphis"
+        mode: "Motorista/guia por período ou excursão"
+        status: "preferred"
+        label: "Melhor para o circuito arqueológico"
+        when_to_use: "Prefira para combinar Saqqara e Mênfis no mesmo dia, com sequência e retorno à hospedagem definidos."
+        description: "A contratação coordenada reduz o risco de perder tempo em conexões e de não encontrar transporte de retorno em Mit Rahina."
+        duration: "Meio período ou dia, conforme o número de sítios e o tempo de visita."
+        comfort: "Confortável quando veículo, ar-condicionado e espera estão incluídos no acordo."
+        frequency: "Sob contratação; reservar com antecedência e confirmar ponto de encontro."
+        connection_risk: "Baixo quando veículo e espera estão contratados; confirmar o retorno antes da saída."
+        limitations: "Solicitar preço total por veículo, duração, paradas, espera, inclusões, estacionamento e política de cancelamento. Não presumir que guia, ingressos ou refeições estejam incluídos."
+        evidence_refs:
+          -
+            scope: "trip"
+            type: "Evidence"
+            id: "egypt-2027:evidence:local-transport-cairo"
+      -
+        id: "cairo-metro-walk"
+        mode: "Metrô e caminhada em trechos adequados"
+        status: "reference"
+        label: "Informativo · menor custo"
+        when_to_use: "Use em deslocamentos urbanos compatíveis com a rede, sobretudo no centro e quando origem/destino estiverem próximos das estações."
+        description: "Boa alternativa econômica para evitar parte do trânsito; não substitui o carro para Gizé, GEM ou áreas sem acesso direto à estação."
+        duration: "Depende da linha, estação e caminhada de acesso/saída."
+        cost: "EGP 10–20"
+        currency: "EGP"
+        cost_scope: "por pessoa e viagem · EGP 10 até 9 estações; EGP 12 até 16; EGP 15 até 23; EGP 20 até 39 estações"
+        comfort: "Razoável fora dos horários de maior lotação; caminhar pode ser desconfortável no calor."
+        frequency: "Serviço urbano; confirmar operação e horários no dia."
+        connection_risk: "Baixo dentro da rede; o último trecho pode exigir caminhada ou carro."
+        limitations: "Conferir estação mais próxima e acessibilidade do percurso. Não planejar longas caminhadas entre atrações distantes nem depender do metrô para o Planalto de Gizé."
+        evidence_refs:
+          -
+            scope: "trip"
+            type: "Evidence"
+            id: "egypt-2027:evidence:local-transport-cairo"
+    evidence_refs:
+      -
+        scope: "trip"
+        type: "Evidence"
+        id: "egypt-2027:evidence:local-transport-cairo"
+  -
+    id: "egypt-2027:editorial:local-transport-aswan"
+    type: "LocalTransportEditorial"
+    title: "Transporte local · Aswan"
+    subject_refs:
+      -
+        scope: "trip"
+        type: "VisitGroup"
+        id: "egypt-2027:visit-group:aswan"
+    options:
+      -
+        id: "aswan-philae-car-boat"
+        mode: "Carro até o embarcadouro + barco para Philae"
+        status: "preferred"
+        label: "Opção principal para Philae"
+        when_to_use: "Use para visitar o Templo de Philae: o acesso ao complexo na ilha exige travessia de barco."
+        description: "O táxi segue a tarifa local por taxímetro; o acesso à ilha exige barco a partir de Marina Philae/Shellal. Combine a espera e o retorno antes de embarcar."
+        duration: "Cerca de 20 min por estrada até o embarcadouro e 10–15 min de barco por trecho, sem contar espera e visita."
+        cost: "EGP 17 de bandeirada + EGP 9/km até o cais + EGP 200–300 pelo barco"
+        currency: "EGP"
+        cost_scope: "táxi: por veículo, bandeirada e quilometragem; barco: por embarcação/ida e volta"
+        comfort: "Razoável; conforto e espera dependem do veículo e da embarcação contratados."
+        frequency: "Sob demanda; confirmar disponibilidade de barco e retorno no embarcadouro."
+        connection_risk: "Moderado se o barco de retorno e a espera do carro não forem combinados."
+        limitations: "Ingresso de Philae é separado. Confirmar cais, preço total, tempo de espera, ponto de retorno e forma de pagamento; levar dinheiro em espécie para o barco."
+        evidence_refs:
+          -
+            scope: "trip"
+            type: "Evidence"
+            id: "egypt-2027:evidence:local-transport-aswan"
+      -
+        id: "aswan-taxi-indrive-transfer"
+        mode: "Micro-ônibus compartilhado, táxi ou inDrive"
+        status: "reference"
+        label: "Deslocamentos urbanos"
+        when_to_use: "Use para estação, hospedagem, Corniche, souk e ligações urbanas; combine preço e ponto de retorno antes de sair."
+        description: "O centro de Aswan é caminhável; para distâncias maiores, micro-ônibus locais são a opção econômica e táxis/inDrive cobrem trechos mais longos. A disponibilidade do aplicativo é confirmada na cidade."
+        duration: "Curta em deslocamentos centrais; varia com trânsito e localização da hospedagem."
+        cost: "EGP 17 de bandeirada + EGP 9/km no táxi; EGP 7–8 no micro-ônibus"
+        currency: "EGP"
+        cost_scope: "táxi: por veículo, bandeirada e quilometragem; micro-ônibus: por pessoa e trecho · tarifa local em vigor desde 10/12/2026"
+        comfort: "Variável; carro de hotel tende a oferecer maior previsibilidade."
+        frequency: "Micro-ônibus em rotas fixas; táxis e aplicativo conforme oferta local."
+        connection_risk: "Baixo em trajetos centrais; moderado em cais e áreas afastadas."
+        limitations: "Motoristas podem não ligar o taxímetro: combinar preço antes e usar a tarifa oficial como referência. Entre 00h e 06h há adicional de 25%. Levar notas pequenas para micro-ônibus e balsa."
+        evidence_refs:
+          -
+            scope: "trip"
+            type: "Evidence"
+            id: "egypt-2027:evidence:local-transport-aswan"
+      -
+        id: "aswan-nile-boat"
+        mode: "Barco particular ou felucca no Nilo"
+        status: "alternative"
+        label: "Alternativa de experiência"
+        when_to_use: "Use para passeio cênico ou travessia pontual, não como transporte com horário rígido."
+        description: "A navegação integra a experiência do Nilo; o percurso e o tempo de espera precisam ser acordados com o operador."
+        duration: "A combinar conforme percurso e duração contratada."
+        comfort: "Variável conforme embarcação, lotação e condições do rio."
+        frequency: "Depende dos operadores, do cais e das condições locais."
+        connection_risk: "Não usar para compromissos com horário fixo; retorno e ponto de desembarque precisam ser combinados."
+        limitations: "Ler a tabela de preços do embarcadouro e confirmar se o valor é por pessoa ou por barco, duração, espera e retorno. Não presumir que passeio inclua transporte terrestre."
+        evidence_refs:
+          -
+            scope: "trip"
+            type: "Evidence"
+            id: "egypt-2027:evidence:local-transport-aswan"
+    evidence_refs:
+      -
+        scope: "trip"
+        type: "Evidence"
+        id: "egypt-2027:evidence:local-transport-aswan"
+  -
+    id: "egypt-2027:editorial:local-transport-luxor"
+    type: "LocalTransportEditorial"
+    title: "Transporte local · Luxor"
+    subject_refs:
+      -
+        scope: "trip"
+        type: "VisitGroup"
+        id: "egypt-2027:visit-group:luxor"
+    options:
+      -
+        id: "luxor-west-bank-driver"
+        mode: "Motorista/guia contratado para a margem oeste"
+        status: "preferred"
+        label: "Opção principal para os sítios"
+        when_to_use: "Prefira para combinar Vale dos Reis, Templo de Hatshepsut e Colossos de Memnon no mesmo período, com paradas e retorno definidos."
+        description: "Os sítios ficam separados e a travessia por ponte aumenta o percurso; um veículo à disposição simplifica a sequência e a espera."
+        duration: "Meio período ou dia, conforme número de sítios e duração das visitas."
+        comfort: "Confortável quando veículo climatizado e espera estão incluídos."
+        frequency: "Sob contratação; confirmar disponibilidade e horário de saída."
+        connection_risk: "Baixo quando motorista, sequência e espera são acordados; trânsito e controles podem alterar o tempo."
+        limitations: "Confirmar preço por veículo, rota, paradas, tempo de espera, estacionamento, inclusões e retorno ao hotel. Ingressos e guia podem ser cobrados à parte."
+        evidence_refs:
+          -
+            scope: "trip"
+            type: "Evidence"
+            id: "egypt-2027:evidence:local-transport-luxor"
+      -
+        id: "luxor-east-bank-taxi-indrive"
+        mode: "Táxi ou inDrive na margem leste"
+        status: "reference"
+        label: "Deslocamentos urbanos"
+        when_to_use: "Use para Karnak, estação, hospedagem e trechos que não queira percorrer a pé; o centro entre Templo de Luxor, souk e Corniche é caminhável em distâncias curtas."
+        description: "Combine o preço antes de entrar no táxi; no inDrive, confira a oferta aceita e os dados do motorista."
+        duration: "Curta no centro; cerca de 20–30 min por estrada até sítios da margem oeste, antes do trânsito."
+        cost: "EGP 50–200"
+        currency: "EGP"
+        cost_scope: "por veículo e trecho em corridas curtas na margem leste · referência consultada em dezembro de 2026"
+        comfort: "Variável; aplicativo facilita conhecer o preço antes da partida."
+        frequency: "Táxis disponíveis no centro; oferta de aplicativo pode demorar fora das áreas centrais."
+        connection_risk: "Moderado quando a corrida termina em área remota ou exige retorno em horário específico."
+        limitations: "Acordar tarifa, destino e espera; para vários sítios na margem oeste, contratar veículo por período em vez de depender de corridas avulsas."
+        evidence_refs:
+          -
+            scope: "trip"
+            type: "Evidence"
+            id: "egypt-2027:evidence:local-transport-luxor"
+      -
+        id: "luxor-public-ferry"
+        mode: "Balsa pública entre as margens do Nilo"
+        status: "alternative"
+        label: "Alternativa econômica para pedestres"
+        when_to_use: "Use para travessia a pé entre o cais central da margem leste e Gezira, especialmente se a hospedagem ou passeio estiver perto dos desembarques."
+        description: "A balsa pública atravessa o Nilo; para chegar aos sítios da margem oeste ainda será necessário caminhar, usar micro-ônibus, tuk-tuk ou táxi."
+        duration: "Travessia curta; acrescentar espera e o deslocamento terrestre após o desembarque."
+        cost: "EGP 10–25"
+        currency: "EGP"
+        cost_scope: "por pessoa e sentido · fontes recentes divergem; confirmar a tarifa no cais"
+        comfort: "Básico; depende de lotação e condições de embarque."
+        frequency: "Operação ao longo do dia e noite, com menos travessias tarde da noite."
+        connection_risk: "Moderado no fim da noite ou se houver conexão com visita marcada."
+        limitations: "Confirmar cais, tarifa e operação no dia. A balsa não leva diretamente ao Vale dos Reis ou aos templos; bagagem e retorno noturno favorecem táxi por estrada."
+        evidence_refs:
+          -
+            scope: "trip"
+            type: "Evidence"
+            id: "egypt-2027:evidence:local-transport-luxor"
+    evidence_refs:
+      -
+        scope: "trip"
+        type: "Evidence"
+        id: "egypt-2027:evidence:local-transport-luxor"
