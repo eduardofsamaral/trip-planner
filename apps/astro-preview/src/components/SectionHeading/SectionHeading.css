@@ -3,10 +3,6 @@
   width: 100%;
 }
 
-.atlas-section-heading h2 {
-  /* The page-wide h2 contract owns typography and the single divider. */
-}
-
 .atlas-section-heading p {
   max-width: 48rem;
   margin: 0;
