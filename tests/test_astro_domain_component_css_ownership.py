@@ -177,11 +177,26 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
                 self.assertRegex(stylesheet, rf"(?m)^\s*\.{family}(?:[-_:#. >~+\[]|\s|\{{)")
                 self.assertNotRegex(EDITORIAL_CSS, rf"(?m)^\s*\.{family}(?:[-_:#. >~+\[]|\s|\{{)")
 
-        # RegionCard legacy styles remain until its Liquid consumers migrate.
-        for selector in (".region-card__details",):
-            with self.subTest(shared_selector=selector):
-                self.assertIn(selector, EDITORIAL_CSS)
+        # RegionCard's Liquid contract remains in the Jekyll stylesheet, not Astro.
+        self.assertNotIn(".region-card__details", EDITORIAL_CSS)
+        self.assertIn(".region-card__details", LEGACY_SCSS)
 
+
+    def test_region_card_astro_owns_region_presentation_without_legacy_global_rules(self):
+        region_card = (ASTRO / "components/RegionCard/RegionCard.astro").read_text(encoding="utf-8")
+        region_card_css = (ASTRO / "components/RegionCard/RegionCard.css").read_text(encoding="utf-8")
+        region_section = (ASTRO / "components/RegionSection/RegionSection.astro").read_text(encoding="utf-8")
+        region_section_css = (ASTRO / "components/RegionSection/RegionSection.css").read_text(encoding="utf-8")
+
+        self.assertIn('import "./RegionCard.css";', region_card)
+        self.assertIn('import "./RegionSection.css";', region_section)
+        self.assertIn(".astro-region-card {", region_card_css)
+        self.assertIn(".astro-region-card__details {", region_card_css)
+        self.assertIn(".astro-region-section__grid {", region_section_css)
+        self.assertIn("<RegionCard {...region} />", region_section)
+        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.region-card(?:[-_:#. >~+\\[]|\\s|\\{)")
+        self.assertIn(".region-card {", LEGACY_SCSS)
+        self.assertIn(".region-card__details", LEGACY_SCSS)
 
     def test_chip_is_an_astro_component_and_owns_its_visual_contract(self):
         chip = (ASTRO / "components/Chip/Chip.astro").read_text(encoding="utf-8")

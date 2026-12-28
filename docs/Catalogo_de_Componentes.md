@@ -168,7 +168,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Relações:** usado por `CardListItem`, `RestaurantCard` e `StayCard`; nunca substituir `Indicator`. Explicações, ressalvas e dados complementares permanecem nos campos próprios dos componentes de domínio.
 
 #### RegionCard — comparação de regiões
-- **Estado e referência:** legado preservado em `_includes/trip/region-card.html`; componente Astro implementado em `apps/astro-preview/src/components/RegionCard/RegionCard.astro` com CSS próprio.
+- **Estado e referência:** legado preservado em `_includes/trip/region-card.html` e `assets/main.scss`; componente Astro implementado em `apps/astro-preview/src/components/RegionCard/RegionCard.astro` com CSS próprio em `RegionCard.css`. O contrato Astro usa a família `.astro-region-card*`; não compartilha os seletores Liquid `.region-card*`.
 - **Finalidade/contexto:** comparar regiões ou bairros como possíveis bases ou locais de visita.
 - **Estrutura e hierarquia:** identidade e papel da região; imagem opcional; fatos de acesso/posição, conveniência e limitações; detalhes complementares.
 - **Dados e variações:** `RegionEditorial` fornece título/nome, área, perfil, resumo, papel, acesso, conveniência, limitações, detalhes e referências tipadas de mídia/evidência. A imagem é opcional e nunca é inventada para preencher o card.
