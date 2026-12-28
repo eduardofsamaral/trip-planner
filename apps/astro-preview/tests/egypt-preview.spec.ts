@@ -272,3 +272,19 @@ test("has no WCAG 2.1 A/AA accessibility violations", async ({ page }) => {
 
   expect(results.violations).toEqual([]);
 });
+
+test("day-trip overview links activate the origin tab and scroll to the matching detail card", async ({ page }) => {
+  await page.goto("egito/");
+  const summary = page.getByTestId("day-trip-summary-card").nth(1);
+  const link = summary.getByRole("link", { name: "Ver detalhes da excursão" });
+  const href = await link.getAttribute("href");
+  expect(href).toMatch(/^#day-trip-/);
+  const targetId = href!.slice(1);
+
+  await link.click();
+
+  await expect(page).toHaveURL(new RegExp(`\\${targetId.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\$&")}$`));
+  await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
+  await expect(page.locator(`[id="${targetId}"]`)).toBeVisible();
+  await expect(page.locator(`[id="${targetId}"]`)).toHaveAttribute("data-testid", "day-trip-card");
+});
