@@ -2911,6 +2911,12 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   background: var(--ds-semantic-color-surface-soft, rgba(120, 120, 100, 0.07));
   font-size: var(--ds-semantic-font-size-lg);
 }
+
+.restaurant-card__official-links a {
+  color: var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent));
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
 .restaurant-card__official-links a{
   color: var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent));
   text-decoration: underline;
