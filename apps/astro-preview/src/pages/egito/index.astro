@@ -30,7 +30,7 @@ const excursionCardItems = dayTrips.map((group) => {
     return place ? { id, name: place.name, attractions } : undefined;
   }).filter((place): place is NonNullable<typeof place> => Boolean(place));
   const relatedEntries = relatedDays.flatMap((day) => day.entries);
-  const transportLabel = relatedEntries.map((entry) => entry.kind === "excursion" ? transportModeLabel(entry.transportMode) : entry.kind === "activity" && entry.activityType === "excursion" ? entry.notes : undefined).filter(Boolean).join(" · ");
+  const transportLabel = relatedEntries.map((entry) => entry.kind === "excursion" ? (({ flight: "Aéreo", bus: "Ônibus", train: "Trem", car: "Carro", ferry: "Balsa", boat: "Barco", walk: "A pé", transfer: "Transfer" } as Record<string, string>)[entry.transportMode] ?? entry.transportMode) : entry.kind === "activity" && entry.activityType === "excursion" ? entry.notes : undefined).filter(Boolean).join(" · ");
   return { id: group.id, title: group.title, origin: base?.title ?? group.parentGroupTitle ?? "Base de origem", originId: basePlaceId,
     destinations: destinations.length ? destinations : group.places.map((place) => ({ id: place.id, name: place.name, attractions: [] })),
     durationLabel: group.durationLabel, transportLabel: transportLabel || undefined, summary: group.notes, statusState: group.statusState ?? "suggestion" };
