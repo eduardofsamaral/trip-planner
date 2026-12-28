@@ -386,6 +386,7 @@ Os chips de metadados de FoodCard, RestaurantCard e StayCard usam a mesma aprese
 - **3.3 — 26/12/2026:** reconcilia o estado da migração com os Lotes A–E concluídos e esclarece que a Issue #228 não permanece aberta para uma migração geral de referências históricas.
 - **3.4 — 26/12/2026:** documenta a verificação automatizada de contraste calculada a partir dos tokens CSS efetivos, cobrindo texto normal/grande, estados semânticos, componentes informativos e foco.
 - **3.5 — 26/12/2026:** consolida a governança de valores locais, diferencia a arquitetura de temas do estado efetivamente implementado e registra os limites da fiscalização automatizada.
+- **3.6 — 28/12/2026:** adiciona tokens de tipografia exclusivos para o título e o resumo do Hero de roteiro, preservando a escala fluida anterior sem alterar a escala compartilhada de títulos.
 
 
 ## 9. Governança de valores locais e evolução
