@@ -1149,8 +1149,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 /* Painéis visuais de síntese: bases, voos, circuito, custos e contatos. */
 .trip-summary-grid,
 .trip-price-grid,
-.trip-budget-grid,
-.emergency-grid {
+.trip-budget-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 0.7rem;
@@ -1158,8 +1157,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 }
 .trip-summary-card,
 .trip-price-card,
-.trip-budget-grid article,
-.emergency-grid article {
+.trip-budget-grid article {
   min-width: 0;
   padding: 0.9rem 1rem;
   border: 1px solid var(--ds-semantic-color-border-subtle);
@@ -1287,8 +1285,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 .circuit-stage__day,
 .flight-leg__heading > span,
 .trip-price-card__city,
-.trip-budget-total > span,
-.emergency-grid article > span {
+.trip-budget-total > span {
   color: var(--ds-semantic-color-accent-strong);
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-extrabold);
@@ -1520,30 +1517,12 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   line-height: var(--ds-semantic-line-height-compact);
 }
 
-.emergency-grid {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr));
-}
-.emergency-grid article strong {
-  display: block;
-  margin: 0.35rem 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: 1.25rem;
-  font-variant-numeric: tabular-nums;
-  overflow-wrap: anywhere;
-}
-.emergency-grid article small {
-  display: block;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.7rem;
-  line-height: 1.4;
-}
 @media (max-width: 680px) {
   .circuit-stages,
   .flight-comparison,
   .trip-summary-grid,
   .trip-price-grid,
-  .trip-budget-grid,
-  .emergency-grid {
+  .trip-budget-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }
@@ -1867,69 +1846,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 .practical-safety p + p {
   margin-top: 0.7rem;
 }
-.emergency-contacts {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.65rem;
-  margin: 1rem 0;
-}
-.emergency-contact {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--ds-semantic-space-md);
-  min-width: 0;
-  padding: 0.85rem 0.95rem;
-  border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-md);
-  background: var(--ds-semantic-color-surface-card);
-}
-.emergency-contacts__group {
-  grid-column: 1 / -1;
-  margin: var(--ds-semantic-space-sm) 0 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-extrabold);
-}
-.emergency-contact__icon {
-  display: grid;
-  flex: 0 0 2.2rem;
-  width: 2.2rem;
-  height: 2.2rem;
-  place-items: center;
-  border-radius: 10px;
-  background: var(--ds-semantic-color-surface-soft, rgba(120, 120, 100, 0.07));
-  font-size: 1.1rem;
-}
-.emergency-contact > div {
-  min-width: 0;
-}
-.emergency-contact h6 {
-  margin: 0 0 0.18rem;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-family: inherit;
-  font-weight: var(--ds-semantic-font-weight-extrabold);
-  line-height: 1.35;
-}
-.emergency-contact strong {
-  display: block;
-  color: var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent));
-  font-size: var(--ds-semantic-font-size-lg);
-  line-height: 1.35;
-  overflow-wrap: anywhere;
-}
-.emergency-contact p {
-  margin: 0.2rem 0 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.76rem;
-  line-height: 1.45;
-}
-.emergency-contact__note {
-  color: var(--ds-semantic-color-text-secondary);
-}
-.emergency-contact--embassy {
-  grid-column: 1 / -1;
-}
+
 .visa-card__procedure {
   margin: var(--ds-semantic-space-sm) 0 0;
   font-size: var(--ds-semantic-font-size-sm);
@@ -1940,17 +1857,11 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 }
 @media (max-width: 640px) {
   .practical-grid,
-  .emergency-contacts {
-    grid-template-columns: 1fr;
-  }
   .practical-card {
     padding: 0.85rem;
   }
   .practical-safety {
     padding: 0.85rem;
-  }
-  .emergency-contact--embassy {
-    grid-column: auto;
   }
 }
 

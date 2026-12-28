@@ -482,3 +482,15 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Atualizado teste estrutural para exigir CSS local, uso compartilhado pelas páginas Astro de Egito e Marrocos e ausência das famílias antigas/novas de timeline na folha global.
 - Não foram alterados tokens, `assets/main.scss`, includes Liquid, dados de viagem, modelo DayPlan ou conteúdo editorial.
 - Build, typecheck, suíte Python, Playwright, acessibilidade e inspeção visual comparativa dependem da CI desta PR. A equivalência visual ainda precisa ser confirmada pelos screenshots de Egito e Marrocos em desktop e mobile.
+
+
+## 9.21 Isolamento de estilos de EmergencyContacts
+
+**Branch:** `refactor/issue-496-emergency-contacts-css`.
+
+- Auditoria confirmou que a página Astro do Egito consome `EmergencyContacts.astro`, que importa `EmergencyContacts.css` e usa as famílias `.emergency-contacts*` e `.emergency-contact-card*`.
+- `editorial-contracts.css` ainda continha estilos antigos `.emergency-grid` e `.emergency-contact*`, originados do contrato editorial legado. Havia também colisão direta em `.emergency-contacts`: o seletor global definia o contêiner como grid de duas colunas enquanto o componente define o contêiner como bloco com grid interno próprio.
+- Removidas somente as regras de apresentação de contatos de emergência da folha global Astro, inclusive referências em grupos responsivos compartilhados. Nenhum estilo de outros domínios foi removido.
+- Preservados integralmente os seletores legados em `assets/main.scss`, que continuam atendendo os documentos Jekyll/Liquid. Não houve alteração no markup, dados, conteúdo editorial ou CSS local do componente.
+- Teste estrutural verifica import local, famílias CSS do componente, ausência dos seletores antigos em `editorial-contracts.css` e preservação em `assets/main.scss`.
+- Build, typecheck, testes Python, Playwright, acessibilidade e inspeção visual dependem da CI desta PR.
