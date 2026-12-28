@@ -47,7 +47,12 @@ const cityBasePanels = bases.map((base) => {
         ),
     ) ?? editorialItems.find((item) => item.type === "CityEditorial" && item.title === base.title);
   const localItems = editorialItems.filter((item) => {
-    if (item === city || item.type === "CityEditorial" || item.type === "FoodEditorial") return false;
+    if (
+      item === city ||
+      item.type === "CityEditorial" ||
+      item.type === "FoodEditorial"
+    )
+      return false;
     const refs = refsOf(item);
     const placeRefs = refs.filter((ref) => ref.type === "Place");
     if (!placeRefs.some((ref) => placeBelongsToBase(ref.id, basePlaceId))) return false;
