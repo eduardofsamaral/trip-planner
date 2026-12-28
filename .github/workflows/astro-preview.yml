@@ -11,9 +11,16 @@ on:
       - "apps/astro-preview/astro.config.mjs"
       - ".github/workflows/astro-preview.yml"
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
     branches: [main]
     paths:
       - "apps/astro-preview/**"
+      - "apps/astro-preview/tests/**"
+      - "docs/Catalogo_de_Componentes.md"
+      - "docs/Inventario_Propriedade_Estilos_Astro.md"
+      - "docs/Skill_Sistema_de_Design.md"
+      - "docs/Design_Tokens.md"
+      - "docs/Protocolo_Obrigatorio_de_Execucao_das_Skills.md"
       - "packages/domain/src/**"
       - "packages/domain/schemas/**"
       - "packages/domain/package-lock.json"
