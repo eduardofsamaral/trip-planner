@@ -7,6 +7,7 @@ test("renders canonical Egypt data using the existing site design system", async
 
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page.locator(".trip-hero__summary")).toHaveText("Das pirâmides de Gizé aos templos do Alto Egito, esta viagem combina arqueologia, história, paisagens do Nilo e cultura núbia");
+  await expect(page.locator(".trip-hero__subtitle")).toHaveText("Entre as pirâmides e o Vale do Nilo");
   await expect(page).toHaveTitle("Egito | Atlas Pessoal de Viagens");
   await expect(page.getByTestId("preview-status")).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Visão geral" })).toHaveCount(0);
