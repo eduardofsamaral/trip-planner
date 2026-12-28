@@ -47,3 +47,17 @@ test("legacy budget selectors stay out of Astro global CSS", async () => {
   expect(legacyCss).toContain(".trip-budget-total");
   expect(legacyCss).toContain(".trip-budget-category");
 });
+
+test("legacy stay evidence selectors stay out of Astro global CSS", async () => {
+  const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const stayAstro = await readFile("src/components/Stay/Stay.astro", "utf8");
+  const stayCss = await readFile("src/components/Stay/Stay.css", "utf8");
+
+  expect(stayAstro).toContain('import "./Stay.css";');
+  expect(stayAstro).not.toMatch(/stay-evidence|stay-territory-sources/);
+  expect(stayCss).not.toMatch(/stay-evidence|stay-territory-sources/);
+  expect(globalCss).not.toMatch(/\.stay-evidence(?:__[\w-]+)?\b|\.stay-territory-sources\b/);
+  expect(legacyCss).toContain(".stay-evidence");
+  expect(legacyCss).toContain(".stay-territory-sources");
+});

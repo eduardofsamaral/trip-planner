@@ -532,3 +532,15 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - O CSS de Budget Astro continua local e escopado por `.budget`; a implementação ainda não foi integrada a uma página Astro. Não se declara migração de consumidor.
 - Adicionado teste Playwright estrutural que distingue os dois componentes, verifica os imports CSS locais, a ausência das famílias antigas na folha global Astro e sua preservação no SCSS legado.
 - Build, testes e screenshots de regressão dependem da CI da PR.
+
+
+## 9.25 Isolamento do inventário de evidências de hospedagem
+
+**Branch:** `refactor/issue-496-stay-evidence-css`.
+
+- Auditoria identificou `.stay-evidence*` e `.stay-territory-sources` na folha global Astro, mas os seletores são usados pelo inventário de evidências do conteúdo legado `trips/egito.md`; não aparecem no markup `Stay.astro` nem em `Stay.css`.
+- Removidas essas regras exclusivamente de `editorial-contracts.css`.
+- Preservadas as regras em `assets/main.scss`, que atende o conteúdo Jekyll/Liquid legado. Nenhum conteúdo do inventário, dado, markup, componente, token ou CSS local foi alterado.
+- Adicionado teste estrutural que verifica a ausência dessas famílias no componente/folha global Astro e a preservação em `main.scss`.
+- `Stay.astro` mantém sua apresentação local independente; esta mudança não migra o include `StayCard` nem altera a apresentação de hospedagens.
+- Validação visual e suítes completas aguardam CI.
