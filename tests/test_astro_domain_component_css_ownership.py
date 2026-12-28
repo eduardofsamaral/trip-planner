@@ -177,8 +177,8 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
                 self.assertRegex(stylesheet, rf"(?m)^\s*\.{family}(?:[-_:#. >~+\[]|\s|\{{)")
                 self.assertNotRegex(EDITORIAL_CSS, rf"(?m)^\s*\.{family}(?:[-_:#. >~+\[]|\s|\{{)")
 
-        # Chip and RegionCard remain separate contracts for the next migration batch.
-        for selector in (".atlas-chip {", ".region-card__details"):
+        # RegionCard legacy styles remain until its Liquid consumers migrate.
+        for selector in (".region-card__details",):
             with self.subTest(shared_selector=selector):
                 self.assertIn(selector, EDITORIAL_CSS)
 
