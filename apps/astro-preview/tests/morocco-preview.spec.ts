@@ -53,8 +53,8 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   await expect(page.locator("[data-tab-panel]")).toHaveCount(4);
   await expect(page.locator("[data-tab-trigger]")).toHaveCount(4);
   await expect(page.getByTestId("excursion-card")).toHaveCount(2);
-  await expect(page.locator("#city-base-panel-fez").getByTestId("excursion-card")).toHaveCount(1);
-  await expect(page.locator("#city-base-panel-rabat").getByTestId("excursion-card")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-fez").getByTestId("excursion-card")).toHaveCount(2);
+  await expect(page.locator("#city-base-panel-rabat").getByTestId("excursion-card")).toHaveCount(0);
   await expect(page.getByTestId("excursion-card").first().getByTestId("excursion-place")).toHaveCount(1);
   await expect(page.getByTestId("excursion-card").first()).toContainText("Nenhuma ficha de atração migrada está vinculada a esta localidade.");
   const meknesLink = page.getByTestId("excursion-overview-card").first().getByRole("link", { name: "Ver detalhes da excursão" });
