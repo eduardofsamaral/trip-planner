@@ -33,6 +33,7 @@ const placesById = new Map<string, { parent?: { id?: string } }>(
 const placeBelongsToBase = (placeId: string, basePlaceId: string) =>
   placeId === basePlaceId || placesById.get(placeId)?.parent?.id === basePlaceId;
 
+const foodEditorialItems = editorialItems.filter((item) => item.type === "FoodEditorial");
 const cityBasePanels = bases.map((base) => {
   const basePlaceId = base.places[0]?.id;
   const city =
@@ -46,7 +47,7 @@ const cityBasePanels = bases.map((base) => {
         ),
     ) ?? editorialItems.find((item) => item.type === "CityEditorial" && item.title === base.title);
   const localItems = editorialItems.filter((item) => {
-    if (item === city || item.type === "CityEditorial") return false;
+    if (item === city || item.type === "CityEditorial" || item.type === "FoodEditorial") return false;
     const refs = refsOf(item);
     const placeRefs = refs.filter((ref) => ref.type === "Place");
     if (!placeRefs.some((ref) => placeBelongsToBase(ref.id, basePlaceId))) return false;
@@ -417,6 +418,24 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
             </figure>
           ))}
         </div>
+      </section>
+    )}
+
+    {foodEditorialItems.length > 0 && (
+      <section class="trip-route" aria-labelledby="gastronomy-title">
+        <div class="catalog-heading">
+          <div>
+            <h2 id="gastronomy-title">Gastronomia local</h2>
+            <p>Pratos e bebidas que fazem parte da experiência culinária marroquina; a oferta varia por cidade e estabelecimento.</p>
+          </div>
+        </div>
+        <EditorialSections
+          items={foodEditorialItems}
+          domainRecords={domainRecords}
+          media={media as Array<Record<string, any>>}
+          budgetItems={budgetItems as Array<Record<string, any>>}
+          sections={publicationPlan.sections.filter((section) => section.id === "gastronomy")}
+        />
       </section>
     )}
 
