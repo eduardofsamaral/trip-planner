@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.15
+**Versão:** 6.16
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -72,8 +72,8 @@ Usar a progressão editorial comum como referência, adaptando-a apenas quando a
 3. Deslocamentos entre etapas: ligações entre cidades-base, circuitos e regiões, apresentadas imediatamente após o mapa e antes do detalhamento das etapas.
 4. Etapas da viagem: cidades-base, circuitos itinerantes e regiões, na ordem real do percurso.
 5. Comparativo sazonal: comparação e justificativa quando houver análise relevante, imediatamente após as etapas e antes da execução.
-6. Informações transversais: voos internacionais, conexões e requisitos comuns que não estejam contemplados nas etapas.
-7. Execução detalhada: roteiro diário seguido da seção operacional de Transportes.
+6. Informações transversais: requisitos e decisões comuns que não pertençam a uma seção operacional específica.
+7. Execução detalhada: roteiro diário seguido da seção operacional de Transportes, com voos internacionais, deslocamentos entre cidades-base, excursões/deslocamentos especiais e contratação/reconfirmação.
 8. Orçamento detalhado.
 9. Preparação e informações práticas: Visto → Cultura, etiqueta e segurança → Contatos úteis e emergência.
 10. Fontes e pendências.
