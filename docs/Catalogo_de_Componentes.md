@@ -123,7 +123,14 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Responsividade/acessibilidade:** valor com quebra segura e tipografia idêntica à de TripFact; rótulo e nota permanecem disponíveis; ícone decorativo.
 - **Relações:** usado apenas para o orçamento global no TripFacts; não substitui BudgetCategory nem Indicator.
 
-#### BudgetCategory — categoria da decomposição financeira
+#### Budget — painel de orçamento
+
+- **Implementação Astro:** `apps/astro-preview/src/components/Budget/Budget.astro` com folha local `Budget.css`.
+- **Contrato visual:** as classes `.trip-budget-*` são escopadas pelo wrapper `.budget` e pertencem à implementação Budget; o componente ainda não foi identificado como consumidor de uma página Astro.
+- **Separação do legado:** as regras antigas não escopadas `.trip-budget-*` são mantidas em `assets/main.scss` para Jekyll/Liquid, não em `editorial-contracts.css`.
+- **Distinção de domínio:** `TripBudgetSummary` é o resumo agregado usado pela página Astro do Egito e possui classes e CSS próprios (`.trip-budget-summary*`). Não substituir um pelo outro nem confundir seus contratos.
+
+### BudgetCategory — categoria da decomposição financeira
 - **Natureza:** componente visual.
 - **Estado e referência:** implementado em _includes/trip/budget-category.html.
 - **Finalidade/contexto:** detalhar uma categoria de custo com identificação semântica.

@@ -29,3 +29,21 @@ test("TransportComparison legacy selectors stay out of Astro global CSS", async 
   expect(legacyCss).toContain(".transport-options {");
   expect(legacyCss).toContain(".transport-option {");
 });
+
+test("legacy budget selectors stay out of Astro global CSS", async () => {
+  const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const budgetAstro = await readFile("src/components/Budget/Budget.astro", "utf8");
+  const budgetCss = await readFile("src/components/Budget/Budget.css", "utf8");
+  const summaryAstro = await readFile("src/components/TripBudgetSummary/TripBudgetSummary.astro", "utf8");
+  const summaryCss = await readFile("src/components/TripBudgetSummary/TripBudgetSummary.css", "utf8");
+
+  expect(budgetAstro).toContain('import "./Budget.css";');
+  expect(budgetCss).toContain(".budget .trip-budget-panel");
+  expect(summaryAstro).toContain('import "./TripBudgetSummary.css";');
+  expect(summaryCss).toContain(".trip-budget-summary");
+  expect(globalCss).not.toMatch(/\.trip-budget-(?:panel|total|grid|category)\b/);
+  expect(legacyCss).toContain(".trip-budget-panel");
+  expect(legacyCss).toContain(".trip-budget-total");
+  expect(legacyCss).toContain(".trip-budget-category");
+});

@@ -1020,16 +1020,14 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 
 /* Painéis visuais de síntese: bases, voos, circuito, custos e contatos. */
 .trip-summary-grid,
-.trip-price-grid,
-.trip-budget-grid {
+.trip-price-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 0.7rem;
   margin: 0.85rem 0 1rem;
 }
 .trip-summary-card,
-.trip-price-card,
-.trip-budget-grid article {
+.trip-price-card {
   min-width: 0;
   padding: 0.9rem 1rem;
   border: 1px solid var(--ds-semantic-color-border-subtle);
@@ -1156,8 +1154,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 }
 .circuit-stage__day,
 .flight-leg__heading > span,
-.trip-price-card__city,
-.trip-budget-total > span {
+.trip-price-card__city {
   color: var(--ds-semantic-color-accent-strong);
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-extrabold);
@@ -1312,89 +1309,11 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   color: var(--ds-semantic-color-text-secondary);
   font-size: 0.7rem;
 }
-.trip-budget-panel {
-  margin: 1rem 0;
-  padding: 0.9rem;
-  border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-lg);
-  background: var(--ds-semantic-color-surface-soft);
-}
-.trip-budget-total {
-  display: grid;
-  gap: 0.2rem;
-  padding: 0.6rem 0.7rem 0.9rem;
-  border-bottom: 1px solid var(--ds-semantic-color-border-subtle);
-}
-.trip-budget-total strong {
-  color: var(--ds-semantic-color-text-primary);
-  font-size: clamp(1.5rem, 4vw, 2.1rem);
-  font-variant-numeric: tabular-nums;
-}
-.trip-budget-total small {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.75rem;
-}
-.trip-budget-grid {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
-  margin-bottom: 0;
-}
-.trip-budget-grid article span {
-  display: block;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.72rem;
-}
-.trip-budget-grid article strong {
-  display: block;
-  margin: 0.3rem 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: 0.95rem;
-  font-variant-numeric: tabular-nums;
-}
-.trip-budget-grid article small {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.68rem;
-}
-.trip-budget-category__heading {
-  display: flex;
-  align-items: center;
-  gap: var(--ds-semantic-space-sm);
-  min-width: 0;
-}
-.trip-budget-category__heading img {
-  display: block;
-  flex: 0 0 var(--ds-semantic-space-lg);
-  width: var(--ds-semantic-space-lg);
-  height: var(--ds-semantic-space-lg);
-  max-width: var(--ds-semantic-space-lg);
-  max-height: var(--ds-semantic-space-lg);
-  object-fit: contain;
-}
-.trip-budget-category__heading span {
-  min-width: 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-semibold);
-  line-height: var(--ds-semantic-line-height-compact);
-}
-.trip-budget-category > strong {
-  display: block;
-  margin: var(--ds-semantic-space-xs) 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-sm);
-  font-variant-numeric: tabular-nums;
-}
-.trip-budget-category > small {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-  line-height: var(--ds-semantic-line-height-compact);
-}
-
 @media (max-width: 680px) {
   .circuit-stages,
   .flight-comparison,
   .trip-summary-grid,
-  .trip-price-grid,
-  .trip-budget-grid {
+  .trip-price-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }
