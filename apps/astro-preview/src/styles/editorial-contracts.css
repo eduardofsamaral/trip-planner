@@ -1388,7 +1388,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   color: var(--ds-semantic-color-text-danger);
 }
 
-
 /* Preparação prática — cards de orientação e contatos de emergência */
 .practical-grid {
   display: grid;
