@@ -17,17 +17,22 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   await expect(routeTrack).toHaveAttribute("role", "region");
   await expect(routeTrack).toHaveAttribute("aria-roledescription", "carrossel");
   await expect(routeTrack.locator(".trip-base")).toHaveCount(5);
-  await expect(routeTrack.locator(".trip-transfer")).toHaveCount(2);
+  await expect(routeTrack.locator(".trip-transfer")).toHaveCount(0);
+  await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(2);
   const routeLayout = await routeTrack.evaluate((element) => {
     const style = getComputedStyle(element);
     const items = Array.from(element.children) as HTMLElement[];
-    return { direction: style.flexDirection, alignment: style.alignItems, overflow: element.scrollWidth > element.clientWidth, widths: items.map((item) => Math.round(item.getBoundingClientRect().width)), order: items.map((item) => item.getAttribute("data-route-item")) };
+    const viewport = element.getBoundingClientRect();
+    const next = items[1]?.getBoundingClientRect();
+    return { direction: style.flexDirection, alignment: style.alignItems, overflow: element.scrollWidth > element.clientWidth, widths: items.map((item) => Math.round(item.getBoundingClientRect().width)), order: items.map((item) => item.getAttribute("data-route-item")), nextItemPeeks: Boolean(next && next.left < viewport.right && next.right > viewport.right), scrollbar: style.scrollbarWidth };
   });
   expect(routeLayout.direction).toBe("row");
   expect(routeLayout.alignment).toBe("stretch");
   expect(routeLayout.overflow).toBe(true);
   expect(routeLayout.widths.filter((_, index) => routeLayout.order[index] !== "transfer").every((width) => width >= 360)).toBe(true);
-  expect(routeLayout.order).toEqual(["base", "circuit", "base", "transfer", "base", "transfer", "base"]);
+  expect(routeLayout.order).toEqual(["base", "circuit", "base", "base", "base"]);
+  expect(routeLayout.nextItemPeeks).toBe(true);
+  expect(routeLayout.scrollbar).toBe("none");
   await expect(page.locator(".trip-timeline__item")).toHaveCount(20);
   await expect(page.getByTestId("day-trip-card")).toHaveCount(2);
   await expect(page.locator(".experience-card")).toHaveCount(16);
