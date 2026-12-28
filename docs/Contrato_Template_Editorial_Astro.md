@@ -220,6 +220,7 @@ Não compartilhar implementação Liquid. Não duplicar regras de domínio no co
 ### 5.4 Organização e responsabilidade dos componentes
 
 - O layout Astro controla a sequência global da página.
+- `TripPageTemplate.astro` controla também a estrutura interna da abertura: recebe os slots `opening-copy` e `opening-gallery` e os renderiza nessa ordem. A cópia contém título, descrição/síntese e os quatro chips; a galeria vem depois. Páginas consumidoras não devem recriar a seção `trip-hero` nem inverter esses slots.
 - Componentes de seção organizam conteúdo e navegação de uma função editorial.
 - `TripBudgetSummary/TripBudgetSummary.astro` e `TripBudgetSummary.css` formam o componente do resumo financeiro. Recebe `TripBudgetSummary` e somatórias por categoria já compostas na moeda-base; não consulta dados, resolve referências, converte moedas nem recalcula agregados.
 - `Budget/Budget.astro` e `Budget.css` formam outro componente, destinado ao detalhamento dos itens individuais em seções específicas. Não repete o resumo nem recalcula somatórias. Nenhuma página de destino mantém markup ou formatação financeira desses componentes.
