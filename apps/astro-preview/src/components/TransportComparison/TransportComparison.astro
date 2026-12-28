@@ -10,20 +10,20 @@ type TransportStatus =
   | "not_recommended"
   | "not_approved";
 
-interface TransportOption {
+type TransportOption = {
   id: string;
   mode: string;
   status: TransportStatus;
   label: string;
   duration?: string;
-  cost?: string;
-  currency?: string;
-  costScope?: string;
   comfort?: string;
   frequency?: string;
   connectionRisk?: string;
   description?: string;
-}
+} & (
+  | { cost?: undefined; currency?: undefined; costScope?: undefined }
+  | { cost: string; currency: string; costScope?: string }
+);
 
 interface Props {
   title?: string;
