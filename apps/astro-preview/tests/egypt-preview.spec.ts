@@ -20,7 +20,17 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByRole("link", { name: "122" })).toHaveAttribute("href", "tel:122");
   await expect(page.getByRole("link", { name: "+55 61 98260-0610" })).toHaveAttribute("href", "tel:+5561982600610");
   await expect(page.getByRole("link", { name: "Abrir e-Consular" })).toHaveAttribute("href", "https://ec-cairo.itamaraty.gov.br/");
-  await expect(page.getByRole("tabpanel", { name: "Cairo/Gizé" }).getByTestId("editorial-content")).toBeVisible();
+  const cairoBase = page.getByRole("tabpanel", { name: "Cairo/Gizé" });
+  await expect(cairoBase.getByTestId("city-context")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-attractions")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-day-trips")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-gastronomy")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-restaurants")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-accommodation")).toBeVisible();
+  const citySectionOrder = await cairoBase.locator(":scope > [data-testid^='city-']").evaluateAll((nodes) =>
+    nodes.map((node) => node.getAttribute("data-testid"))
+  );
+  expect(citySectionOrder).toEqual(["city-context", "city-attractions", "city-day-trips", "city-gastronomy", "city-restaurants", "city-accommodation"]);
   await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first()).toBeVisible();
   await expect(page.locator(".food-card__eyebrow").filter({ hasText: /Prato/ }).first()).toBeVisible();
   await expect(page.getByText("Tahrir / Downtown").first()).toBeVisible();
