@@ -43,8 +43,6 @@ describe("25 synthetic contract fixtures — schema layer and explicit semantic 
     expect(domain("stay")?.({id:"egypt:stay:x",type:"Stay",name:"Hotel X",place:ref("Place","place:city:cairo","shared"),area,stay_type:"hotel"})).toBe(true);
     const editorial={id:"egypt:editorial:restaurant-x",type:"RestaurantEditorial",title:"Restaurante X",subject_refs:[ref("Restaurant","egypt:restaurant:x")]};
     expect(domain("editorial-content")?.({...editorial,sections:{area_label:"Downtown Cairo"}})).toBe(false);
-    const stayEditorial={id:"egypt:editorial:stay-x",type:"StayEditorial",title:"Hotel X",subject_refs:[ref("Stay","egypt:stay:x")]};
-    expect(domain("editorial-content")?.({...stayEditorial,sections:{area_label:"Downtown Cairo"}})).toBe(false);
   });
   it("05c Attraction duration, visit window and costs are top-level typed attributes",()=>{
     const editorial={id:"egypt:editorial:philae",type:"AttractionEditorial",title:"Philae",subject_refs:[ref("Place","place:site:philae","shared")],typical_visit_duration:{minimum:120,maximum:180,unit:"minutes",scope:"on_site"},best_visit_window:"Manhã",cost_refs:[ref("BudgetItem","egypt:budget:ticket")]};

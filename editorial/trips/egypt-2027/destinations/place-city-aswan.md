@@ -33,6 +33,7 @@ records:
         type: Evidence
         id: egypt-2027:evidence:obelisk-official-category-prices
     sections:
+      area_label: Corniche El Nile · Aswan, Egito
       profile: Hotel indicado como candidato para a base de Aswan; recomendação editorial não significa seleção, disponibilidade ou reserva.
       location_and_surroundings: Corniche El Nile, margem leste central. Comparar a caminhada real até souk, estação e ponto de pickup.
       rooms_and_services:
@@ -75,6 +76,7 @@ records:
         - Relatos de ruído devem ser verificados em avaliações recentes.
       price_and_conditions: US$ 223 por quatro noites (01–05/03/2027), dois adultos e um quarto; snapshot de 15/12/2026. Revalidar taxas, cancelamento e disponibilidade.
       suitability: Alternativa econômica; manter apenas se a unidade tarifada cumprir os requisitos eliminatórios.
+      area_label: Centro de Aswan
     classification: alternative
   - id: egypt-2027:editorial:basma-hotel-aswan
     type: StayEditorial
@@ -103,6 +105,7 @@ records:
         - Taxas finais e cancelamento precisam ser verificados.
       price_and_conditions: US$ 680 por quatro noites (01–05/03/2027), dois adultos e um quarto; snapshot Axel de 15/12/2026, sem confirmação de encargos finais.
       suitability: Alternativa de menor adequação territorial; não substituir a prioridade por localização central sem comparar o custo e tempo dos táxis.
+      area_label: Sul do centro / Museu Núbio
     classification: less_suitable
 ---
 
@@ -116,6 +119,9 @@ Situada no sul do Egito, às margens do Nilo e próxima à antiga fronteira da N
 
 Candidato territorial prioritário para o centro/Corniche de Aswan; a unidade e as condições do quarto ainda precisam ser confirmadas.
 
+### Area Label
+
+Corniche El Nile · Aswan, Egito
 
 ### Profile
 
@@ -180,6 +186,9 @@ US$ 223 por quatro noites (01–05/03/2027), dois adultos e um quarto; snapshot 
 
 Alternativa econômica; manter apenas se a unidade tarifada cumprir os requisitos eliminatórios.
 
+### Area Label
+
+Centro de Aswan
 
 ## Basma Hotel Aswan
 
@@ -212,3 +221,6 @@ US$ 680 por quatro noites (01–05/03/2027), dois adultos e um quarto; snapshot 
 
 Alternativa de menor adequação territorial; não substituir a prioridade por localização central sem comparar o custo e tempo dos táxis.
 
+### Area Label
+
+Sul do centro / Museu Núbio

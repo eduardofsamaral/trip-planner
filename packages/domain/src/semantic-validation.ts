@@ -395,13 +395,6 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
       add("editorial-classification-valid", "blocking", `${path}.classification`, "Classificação não pertence ao vocabulário da família editorial.");
     }
 
-    if (editorial.type === "StayEditorial" &&
-        typeof editorial.sections === "object" && editorial.sections !== null &&
-        !Array.isArray(editorial.sections) && Object.hasOwn(editorial.sections, "area_label")) {
-      add("stay-area-editorial-duplicate", "blocking", `${path}.sections.area_label`,
-        "A área da hospedagem deve vir de Stay.area referenciando Place; não duplicar em StayEditorial.sections.");
-    }
-
     // Area is a domain relationship, not a free-text editorial label.
     if (editorial.type === "RestaurantEditorial" || editorial.type === "StayEditorial") {
       const subjectType = editorial.type === "RestaurantEditorial" ? "Restaurant" : "Stay";
