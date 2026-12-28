@@ -98,8 +98,9 @@ A matriz é deliberadamente conservadora: “proprietário proposto” não sign
 - [x] Testes Playwright independentes adicionados para o shell em desktop e mobile.
 - [ ] Migração dos demais lotes (Attraction/City, fichas de domínio, composição e demais componentes).
 - [ ] Verificação automatizada contra dependências globais indevidas.
-- [ ] Executar testes, build Astro e validação visual desktop/mobile.
-- [ ] Atualização final da documentação e conclusão da issue.
+- [x] Executar testes, build Astro e validação visual desktop/mobile para o lote BaseLayout.
+- [x] Atualizar a documentação do lote e registrar evidências da CI.
+- [ ] Concluir os demais lotes e a issue.
 
 
 ## 9. Cruzamento com consumidores Jekyll/Liquid
@@ -230,4 +231,4 @@ A primeira extração foi delimitada ao shell efetivamente emitido por `src/layo
 
 **Critérios de aceitação:** o shell não deve depender das folhas globais de apresentação; os estilos computados de layout e navegação devem permanecer funcionais em desktop e mobile; o rodapé deve continuar visível; nenhum CSS Liquid/Jekyll ou conteúdo de roteiro deve ser alterado.
 
-**Validação pendente:** esta sessão não dispõe de execução local de Node/Playwright nem de disparo manual de workflow. Os testes foram adicionados, mas ainda não foram executados. Não declarar paridade visual até a execução do workflow Astro e inspeção dos screenshots. A branch não foi aberta em PR; a validação por evento `pull_request` depende dessa autorização.
+**Validação concluída na PR #504 (commit validado `37be62519ac8cf39538541e6fb2b28ce8862e8b74eabf929ae589a99215d93cc`):** a workflow Astro passou em formatação, typecheck, build, verificação de stylesheet autossuficiente e Playwright de acessibilidade/responsividade. A suíte Python executou 160 testes (`OK`, 17 skipped), incluindo os três testes estruturais `BaseLayoutCssOwnershipTests`; a governança de Skills passou; a construção Jekyll/Pages concluiu com sucesso e a etapa de publicação foi ignorada por ser evento de PR. Os screenshots do artefato foram inspecionados em desktop e mobile para Egito e Marrocos: cabeçalho, navegação e quebra responsiva permaneceram legíveis, sem overflow horizontal observado. Artefato `egypt-astro-preview` do run Astro 52343574319. Nenhum deploy ou merge foi realizado.
