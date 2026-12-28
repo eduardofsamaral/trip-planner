@@ -3,6 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import EditorialSections from "../../components/EditorialSections.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
 import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.astro";
+import DayTripCards from "../../components/DayTripCards/DayTripCards.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 
 const { document, publicationPlan } = loadMoroccoPreview();
@@ -11,7 +12,7 @@ const hero = media.find((item) => item.role === "hero");
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const circuit = visitGroups.find((item) => item.groupType === "itinerary_circuit");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
-const dayTripOverviewItems = dayTrips.map((item) => ({ id: item.id, origin: item.parentGroupTitle ?? "Base de origem", destination: item.title, returnTo: item.parentGroupTitle ?? "Base de origem", durationLabel: item.durationLabel, summary: item.notes, statusState: item.statusState ?? "suggestion" }));
+const dayTripOverviewItems = dayTrips.map((item) => ({ id: item.id, origin: item.parentGroupTitle ?? "Base de origem", destination: item.title, returnTo: item.parentGroupTitle ?? "Base de origem", durationLabel: item.durationLabel, summary: item.notes, statusState: item.statusState ?? "suggestion", href: `#day-trip-${item.id}` }));
 const intercityStages = routeStages.filter((stage) => stage.sequence > 4);
 const routeOrder = ["marrakech", "atlas-sahara", "fez", "rabat", "casablanca"];
 const routeGroups = routeOrder.flatMap((id) => { const group = visitGroups.find((item) => item.id.endsWith(":" + id)); return group ? [group] : []; });
@@ -98,7 +99,8 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
       <IntercityRoute items={intercityRouteItems} label="Sequência geográfica de cidades-base e deslocamentos em Marrocos" />
     </section>
 
-    <DayTripOverview items={dayTripOverviewItems} title="Bate-voltas e extensões" description="Resumo das visitas fora das cidades-base. As fichas completas e a logística ficam no painel da cidade de origem." />
+    <DayTripOverview items={dayTripOverviewItems} title="Bate-voltas e extensões" description="Resumo das visitas fora das cidades-base. Acesse o card correspondente para consultar os detalhes." />
+    <DayTripCards items={dayTrips.map((item) => ({ id: item.id, title: item.title, notes: item.notes, destinationNames: item.places.map((place) => place.name), durationLabel: item.durationLabel, statusState: item.statusState }))} title="Detalhes dos bate-voltas" label="Detalhes dos bate-voltas e extensões" />
 
     <section class="trip-route" aria-labelledby="calendar-title">
       <div class="catalog-heading"><div><h2 id="calendar-title">Calendário da viagem</h2><p>18 dias-base e até dois dias opcionais de contingência; nenhum deles acrescenta noites automaticamente.</p></div></div>
