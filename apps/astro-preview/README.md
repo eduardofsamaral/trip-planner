@@ -32,12 +32,6 @@ O script executa Astro Check, build estático, testes de browser e axe-core. A a
 
 O projeto usa Prettier 3 com `prettier-plugin-astro` para manter consistentes os arquivos Astro, CSS, TypeScript, JavaScript e JSON.
 
-Após instalar as dependências normais com `npm ci`, instale as ferramentas de formatação e execute:
+Prettier e `prettier-plugin-astro` são dependências de desenvolvimento e ficam registrados no `package-lock.json`. Execute `npm run format` para formatar os arquivos e `npm run format:check` para verificar a consistência.
 
-```bash
-npm run format:install
-npm run format
-npm run format:check
-```
-
-O workflow de preview executa `format:check` antes do build e dos testes. Arquivos gerados e diretórios de dependências ficam excluídos pelo `.prettierignore`.
+Para regenerar o lockfile após alterar dependências, execute manualmente o workflow **Astro isolated preview — independent of Jekyll** pela opção **Run workflow** na branch desta PR. A execução atualiza e envia o `package-lock.json` para a própria branch. O workflow de PR executa `format:check` antes do build e dos testes. Arquivos gerados e diretórios de dependências ficam excluídos pelo `.prettierignore`.
