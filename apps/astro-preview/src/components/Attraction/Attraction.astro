@@ -85,13 +85,23 @@ const indicators = [
   {indicators.length > 0 && (
     <div class="experience-card__stats" aria-label="Indicadores da atração">
       {indicators.map((indicator) => (
-        <div class="experience-card__stat" data-testid="attraction-indicator" data-indicator={indicator.key}>
-          <div class="experience-card__stat-heading">
-            <span aria-hidden="true">{indicator.icon}</span>
-            <span>{indicator.label}</span>
+        <div
+          class="atlas-indicator"
+          role="group"
+          aria-label={`${indicator.label}: ${indicator.value}`}
+          data-testid="attraction-indicator"
+          data-indicator={indicator.key}
+        >
+          <div class="atlas-indicator__content">
+            <span class="atlas-indicator__label">{indicator.label}</span>
+            <strong class="atlas-indicator__value">{indicator.value}</strong>
+            {indicator.note && (
+              <small class="atlas-indicator__note">{indicator.note}</small>
+            )}
           </div>
-          <strong>{indicator.value}</strong>
-          {indicator.note && <small>{indicator.note}</small>}
+          <span class="atlas-indicator__icon" aria-hidden="true">
+            {indicator.icon}
+          </span>
         </div>
       ))}
     </div>
