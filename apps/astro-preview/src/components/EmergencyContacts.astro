@@ -41,8 +41,7 @@ const verificationDates = contacts
   .filter(Boolean)
   .sort();
 const latestVerificationDate = verificationDates.at(-1);
-const formatDate = (date?: string) =>
-  date ? date.split("-").reverse().join("/") : undefined;
+const formatDate = (date?: string) => (date ? date.split("-").reverse().join("/") : undefined);
 ---
 
 {contacts.length > 0 && (
