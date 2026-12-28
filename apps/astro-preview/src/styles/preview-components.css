@@ -396,3 +396,96 @@ h1 {
   max-width: none;
   text-wrap: pretty;
 }
+
+/* ExcursionCards */
+.excursion-list {
+  margin-block: 1.5rem;
+}
+.excursion-list > h3 {
+  margin: 0 0 1rem;
+  font-size: 1.15rem;
+}
+.excursion-list__items {
+  display: grid;
+  gap: 1rem;
+}
+.excursion-card {
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--border-subtle, #dedede);
+  border-radius: var(--radius-lg, 1rem);
+  background: var(--surface-card, #fff);
+}
+.excursion-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.excursion-card__eyebrow {
+  margin: 0 0 0.25rem;
+  color: var(--text-muted, #666);
+  font-size: 0.8rem;
+}
+.excursion-card__header h4 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+.excursion-card__duration {
+  flex: 0 0 auto;
+  padding: 0.3rem 0.55rem;
+  border-radius: 999px;
+  background: var(--surface-muted, #f2f2f2);
+  font-size: 0.8rem;
+}
+.excursion-card__route {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.85rem;
+  color: var(--text-muted, #666);
+  font-size: 0.85rem;
+}
+.excursion-card__summary {
+  margin: 0.8rem 0 0;
+}
+.excursion-card__transport {
+  margin: 0.65rem 0 0;
+  font-size: 0.9rem;
+}
+.excursion-card__status {
+  display: inline-flex;
+  margin-top: 0.8rem;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  background: var(--surface-muted, #f2f2f2);
+  font-size: 0.75rem;
+}
+.excursion-card__destinations {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+.excursion-place {
+  min-width: 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-subtle, #dedede);
+}
+.excursion-place h5 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+}
+.excursion-place__pending {
+  margin: 0;
+  color: var(--text-muted, #666);
+  font-size: 0.875rem;
+}
+@media (max-width: 640px) {
+  .excursion-card {
+    padding: 1rem;
+  }
+  .excursion-card__header {
+    flex-wrap: wrap;
+  }
+}

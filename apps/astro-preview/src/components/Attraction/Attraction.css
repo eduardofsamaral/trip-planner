@@ -187,22 +187,28 @@
   max-height: 430px;
 }
 
-.experience-card--image-first > .experience-card__photo--wide img {
-  width: 100%;
-  height: clamp(220px, 30vw, 560px);
-  max-height: none;
-  object-fit: cover;
-  border-radius: inherit;
-}
+/* Imagem principal em largura total; regras do figure, imagem e legenda ficam agrupadas. */
+.experience-card--image-first > .experience-card__photo--wide {
+  margin: calc(-1 * clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl)))
+    calc(-1 * clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl))) 0;
 
-.experience-card--image-first > .experience-card__photo--wide figcaption {
-  margin: 0;
-  padding: var(--ds-semantic-space-sm)
-    clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl));
-  color: var(--ds-semantic-color-text-secondary);
-  background: var(--ds-semantic-color-surface-neutral);
-  font-size: var(--ds-semantic-font-size-sm);
-  line-height: var(--ds-semantic-line-height-compact);
+  img {
+    width: 100%;
+    height: clamp(220px, 30vw, 560px);
+    max-height: none;
+    object-fit: cover;
+    border-radius: inherit;
+  }
+
+  figcaption {
+    margin: 0;
+    padding: var(--ds-semantic-space-sm)
+      clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl));
+    color: var(--ds-semantic-color-text-secondary);
+    background: var(--ds-semantic-color-surface-neutral);
+    font-size: var(--ds-semantic-font-size-sm);
+    line-height: var(--ds-semantic-line-height-compact);
+  }
 }
 
 .experience-card--image-first > .experience-card__header {
