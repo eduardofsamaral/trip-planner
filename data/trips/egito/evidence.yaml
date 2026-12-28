@@ -496,9 +496,7 @@ records:
     sources:
       - https://www.cairo.gov.eg/en/news/news-eng/2026/374fc0a6e09f4eecb850e5aa7b859abe
       - https://english.ahram.org.eg/NewsContentP/1/564753/Egypt/BREAKING-Egypt-raises-train-and-metro-tickets-star.aspx
-      - https://www.cairo.gov.eg/en/news/news-eng/2026/374fc0a6e09f4eecb850e5aa7b859abe
-      - https://english.ahram.org.eg/NewsContentP/1/564753/Egypt/BREAKING-Egypt-raises-train-and-metro-tickets-star.aspx
-    notes: Tarifas do metrô por número de estações anunciadas em março de 2026. O valor de táxi/aplicativo não é fixo e deve ser consultado no app ou acordado antes da partida. Contratar motorista para Saqqara/Mênfis mediante cotação escrita.
+    notes: A tarifa do metrô varia conforme o número de estações (EGP 10, 12, 15 ou 20). Corridas por aplicativo, táxi e transfer não têm tarifa pública única nesta evidência: consultar o app ou solicitar cotação para o percurso. Motorista para Saqqara/Mênfis deve ser contratado por período, com preço total e espera confirmados por escrito.
   - id: egypt-2027:evidence:local-transport-aswan
     type: Evidence
     claim: Mobilidade local em Aswan, acesso terrestre e travessia de barco para Philae e passeios no Nilo.
