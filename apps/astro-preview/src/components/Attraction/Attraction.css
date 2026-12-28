@@ -194,9 +194,7 @@
     2.5vw,
     var(--ds-semantic-space-xl)
   );
-  width: calc(
-    100% + var(--experience-card-inline-inset) + var(--experience-card-inline-inset)
-  );
+  width: calc(100% + var(--experience-card-inline-inset) + var(--experience-card-inline-inset));
   max-width: none;
   margin: 0 0 0 calc(-1 * var(--experience-card-inline-inset));
 
