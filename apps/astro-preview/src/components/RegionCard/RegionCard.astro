@@ -21,7 +21,10 @@ interface Props {
 
 const { id, name, role, access, convenience, tradeoff, details, image } = Astro.props;
 
-const rolePresentation: Record<RegionRole, { label: string; tone: "positive" | "neutral" | "warning" | "info" }> = {
+const rolePresentation: Record<
+  RegionRole,
+  { label: string; tone: "positive" | "neutral" | "warning" | "info" }
+> = {
   primary: { label: "Região recomendada", tone: "positive" },
   alternative: { label: "Alternativa", tone: "neutral" },
   conditional: { label: "Alternativa condicional", tone: "warning" },
@@ -32,7 +35,12 @@ const rolePresentation: Record<RegionRole, { label: string; tone: "positive" | "
 const presentation = rolePresentation[role];
 ---
 
-<article class:list={["astro-region-card", role === "primary" && "astro-region-card--primary"]} data-testid="region-card" data-region-id={id} data-region-role={role}>
+<article
+  class:list={["astro-region-card", role === "primary" && "astro-region-card--primary"]}
+  data-testid="region-card"
+  data-region-id={id}
+  data-region-role={role}
+>
   {image && (
     <figure class="astro-region-card__figure">
       <img src={image.src} alt={image.alt} loading="lazy" />

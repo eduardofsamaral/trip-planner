@@ -15,7 +15,8 @@
 
 .astro-region-card__figure {
   overflow: hidden;
-  margin: calc(-1 * var(--ds-semantic-space-md)) calc(-1 * var(--ds-semantic-space-md)) var(--ds-semantic-space-md);
+  margin: calc(-1 * var(--ds-semantic-space-md)) calc(-1 * var(--ds-semantic-space-md))
+    var(--ds-semantic-space-md);
   border-radius: var(--ds-semantic-radius-lg) var(--ds-semantic-radius-lg) 0 0;
   background: var(--ds-semantic-color-surface-soft);
 }
