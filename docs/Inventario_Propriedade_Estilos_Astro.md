@@ -494,3 +494,15 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Preservados integralmente os seletores legados em `assets/main.scss`, que continuam atendendo os documentos Jekyll/Liquid. Não houve alteração no markup, dados, conteúdo editorial ou CSS local do componente.
 - Teste estrutural verifica import local, famílias CSS do componente, ausência dos seletores antigos em `editorial-contracts.css` e preservação em `assets/main.scss`.
 - Build, typecheck, testes Python, Playwright, acessibilidade e inspeção visual dependem da CI desta PR.
+
+
+## 9.22 Isolamento do contrato legado de VisaCard
+
+**Branch:** `refactor/issue-496-visa-card-css`.
+
+- A auditoria encontrou a implementação Astro `VisaCard/VisaCard.astro` com folha local `VisaCard.css`, usando classes próprias `.astro-visa-card*`. A busca de consumidores não encontrou página Astro importando ou renderizando esse componente; portanto, esta alteração não afirma que VisaCard já esteja integrado ao roteiro.
+- `editorial-contracts.css` continha a antiga família `.visa-card*`, correspondente ao include Liquid `_includes/trip/visa-card.html`, não ao markup `.astro-visa-card*`.
+- Removidas da folha global Astro somente as regras antigas `.visa-card*`, incluindo o bloco responsivo e o estilo do link de procedimento.
+- Preservados os estilos antigos em `assets/main.scss`, pois o include Liquid continua sendo consumidor.
+- Adicionado teste estrutural que confirma a folha local Astro, a ausência da família legada na folha global Astro e sua preservação em `main.scss`.
+- Nenhum conteúdo, markup, dado, token ou componente de domínio foi alterado. A integração da implementação Astro VisaCard permanece pendente de migração de consumidor.

@@ -1709,77 +1709,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   text-underline-offset: 2px;
 }
 
-/* Painel de visto — resumo operacional após os indicadores da viagem */
-.visa-card {
-  margin: 1.1rem 0 2rem;
-  padding: clamp(1rem, 2.5vw, 1.35rem);
-  border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-left: 4px solid var(--ds-semantic-color-accent);
-  border-radius: 14px;
-  background: var(--ds-semantic-color-surface-card);
-}
-.visa-card__header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 0.6rem 1rem;
-}
-.visa-card__eyebrow {
-  margin: 0 0 0.2rem;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.67rem;
-  font-weight: var(--ds-semantic-font-weight-extrabold);
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-}
-.visa-card h2 {
-  margin: 0;
-  padding: 0;
-  border: 0;
-  font-size: 1.35rem;
-}
-/* VisaCard usa exclusivamente os tons semânticos do ClassificationBadge. */
-.visa-card__requirement {
-  margin: 0.8rem 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-weight: var(--ds-semantic-font-weight-bold);
-}
-.visa-card__facts {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.7rem;
-  margin: 0.8rem 0;
-}
-.visa-card__fact {
-  min-width: 0;
-}
-.visa-card__fact .visa-card__source {
-  margin: 0.8rem 0 0.35rem;
-  font-size: 0.78rem;
-}
-.visa-card__source span {
-  color: var(--ds-semantic-color-text-secondary);
-}
-.visa-card__recheck {
-  margin: 0.65rem 0 0;
-  padding: 0.65rem 0.8rem;
-  border-radius: 9px;
-  color: var(--ds-semantic-color-text-secondary);
-  background: var(--ds-semantic-color-surface-page);
-  font-size: 0.78rem;
-  line-height: 1.5;
-}
-@media (max-width: 600px) {
-  .visa-card__facts {
-    grid-template-columns: 1fr;
-    gap: 0.5rem;
-  }
-  .visa-card__fact {
-    min-width: 0;
-  }
-}
-
 /* Preparação prática — cards de orientação e contatos de emergência */
 .practical-grid {
   display: grid;
@@ -1847,14 +1776,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   margin-top: 0.7rem;
 }
 
-.visa-card__procedure {
-  margin: var(--ds-semantic-space-sm) 0 0;
-  font-size: var(--ds-semantic-font-size-sm);
-  font-weight: var(--ds-semantic-font-weight-semibold);
-}
-.visa-card__procedure a {
-  font-weight: var(--ds-semantic-font-weight-semibold);
-}
 @media (max-width: 640px) {
   .practical-grid,
   .practical-card {

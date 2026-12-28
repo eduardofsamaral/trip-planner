@@ -227,6 +227,16 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
             self.assertNotIn(selector, EDITORIAL_CSS)
             self.assertIn(selector, LEGACY_SCSS)
 
+    def test_visa_card_legacy_styles_are_not_owned_by_global_astro_css(self):
+        component = (ASTRO / "components/VisaCard/VisaCard.astro").read_text(encoding="utf-8")
+        component_css = (ASTRO / "components/VisaCard/VisaCard.css").read_text(encoding="utf-8")
+
+        self.assertIn('import "./VisaCard.css";', component)
+        self.assertIn('class="astro-visa-card"', component)
+        self.assertIn(".astro-visa-card {", component_css)
+        self.assertNotIn(".visa-card", EDITORIAL_CSS)
+        self.assertIn(".visa-card", LEGACY_SCSS)
+
     def test_chip_is_an_astro_component_and_owns_its_visual_contract(self):
         chip = (ASTRO / "components/Chip/Chip.astro").read_text(encoding="utf-8")
         chip_css = (ASTRO / "components/Chip/Chip.css").read_text(encoding="utf-8")
