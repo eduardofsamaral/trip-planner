@@ -44,7 +44,7 @@ const baseLabel = (day: Props["days"][number]) => day.base?.name;
         </header>
         {day.summary && <p class="daily-timeline__summary">{day.summary}</p>}
         {day.entries.some((entry) => entry.kind !== "transport" && entry.kind !== "excursion" && (entry.title !== day.title || (entry.notes && !entry.notes.startsWith("Modalidade indicada:")))) && <div class="daily-timeline__entries">
-          {day.entries.filter((entry) => entry.title !== day.title || (entry.notes && !entry.notes.startsWith("Modalidade indicada:")) || entry.kind === "excursion").map((entry: Record<string, any>) => (
+          {day.entries.filter((entry) => entry.kind !== "transport" && entry.kind !== "excursion" && (entry.title !== day.title || (entry.notes && !entry.notes.startsWith("Modalidade indicada:")))).map((entry: Record<string, any>) => (
             <div class="daily-timeline__entry">
               {entry.kind !== "activity" && <span class="daily-timeline__entry-label">Atividade</span>}
               {entry.title !== day.title && <p class="daily-timeline__entry-title">{entry.title}</p>}
