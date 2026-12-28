@@ -17,7 +17,7 @@ const mobilityLegend = (day: Props["days"][number]) => day.entries.flatMap((entr
     return [`Excursão de ${transportModeLabel(entry.transportMode).toLowerCase()}${destinations ? ` · ${destinations}` : ""}`];
   }
   if (typeof entry.notes === "string" && entry.notes.startsWith("Modalidade indicada:")) {
-    const label = entry.notes.replace(/^Modalidade indicada:\\s*/, "");
+    const label = entry.notes.replace(/^Modalidade indicada:\s*/, "");
     return [label.charAt(0).toLocaleUpperCase("pt-BR") + label.slice(1)];
   }
   return [];
