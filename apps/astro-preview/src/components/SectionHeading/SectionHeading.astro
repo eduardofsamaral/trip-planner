@@ -1,0 +1,16 @@
+---
+import "./SectionHeading.css";
+
+interface Props {
+  title: string;
+  subtitle?: string;
+  id?: string;
+}
+
+const { title, subtitle, id } = Astro.props;
+---
+
+<header class="atlas-section-heading">
+  <h2 id={id}>{title}</h2>
+  {subtitle && <p>{subtitle}</p>}
+</header>
