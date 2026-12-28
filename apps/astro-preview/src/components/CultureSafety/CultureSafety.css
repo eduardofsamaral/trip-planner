@@ -34,7 +34,7 @@
 }
 
 .astro-culture-topic[data-culture-topic="safety"] {
-  border-left: 3px solid var(--ds-semantic-color-border-warning);
+  border-left: 3px solid var(--ds-semantic-color-border-strong);
 }
 
 .astro-culture-topic__header {
