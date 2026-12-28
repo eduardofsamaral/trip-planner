@@ -12,6 +12,8 @@ test.describe("Morocco Astro preview", () => {
       await expect(page).toHaveTitle(/Marrocos — Preview Astro/);
       await expect(page.getByRole("heading", { name: "Marrocos", level: 1 })).toBeVisible();
       await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
+      await expect(page.getByTestId("morocco-hero-gallery")).toHaveAttribute("data-component", "trip-gallery");
+      await expect(page.getByTestId("morocco-gallery")).toHaveAttribute("data-component", "trip-gallery");
       await expect(page.getByTestId("preview-status")).toContainText("23 fichas editoriais migradas");
       await expect(page.getByTestId("preview-status")).toContainText("5 unidades permanecem pendentes");
       await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("editorial-content")).toBeVisible();

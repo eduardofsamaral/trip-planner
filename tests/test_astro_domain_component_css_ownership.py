@@ -17,6 +17,8 @@ EXCURSION_CARDS = (ASTRO / "components/ExcursionCards/ExcursionCards.astro").rea
 EXCURSION_CARDS_CSS = (ASTRO / "components/ExcursionCards/ExcursionCards.css").read_text(encoding="utf-8")
 TRIP_TEMPLATE = (ASTRO / "components/TripPageTemplate.astro").read_text(encoding="utf-8")
 TRIP_TEMPLATE_CSS = (ASTRO / "components/TripPageTemplate.css").read_text(encoding="utf-8")
+TRIP_GALLERY = (ASTRO / "components/TripGallery/TripGallery.astro").read_text(encoding="utf-8")
+TRIP_GALLERY_CSS = (ASTRO / "components/TripGallery/TripGallery.css").read_text(encoding="utf-8")
 
 
 class DomainComponentCssOwnershipTests(unittest.TestCase):
@@ -93,9 +95,6 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
 
         selectors = (
             ".trip-page {",
-            ".trip-gallery {",
-            ".trip-gallery__item {",
-            ".trip-gallery--single {",
             ".trip-facts__grid {",
             ".trip-facts__note {",
             ".trip-fact,",
@@ -133,6 +132,18 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
                 self.assertNotRegex(EDITORIAL_CSS, pattern)
             with self.subTest(pattern=pattern, stylesheet="preview-components.css"):
                 self.assertNotRegex(PREVIEW_CSS, pattern)
+
+    def test_trip_gallery_owns_its_markup_and_responsive_styles(self):
+        self.assertIn('import "./TripGallery.css";', TRIP_GALLERY)
+        self.assertIn('data-component="trip-gallery"', TRIP_GALLERY)
+        self.assertIn(".trip-gallery {", TRIP_GALLERY_CSS)
+        self.assertIn(".trip-gallery--single {", TRIP_GALLERY_CSS)
+        self.assertIn("@media (max-width: 900px)", TRIP_GALLERY_CSS)
+        self.assertIn("@media (max-width: 640px)", TRIP_GALLERY_CSS)
+        self.assertNotRegex(TRIP_TEMPLATE_CSS, r"(?m)^\\s*\\.trip-gallery")
+        for page in ("egito/index.astro", "marrocos/index.astro"):
+            source = (ASTRO / "pages" / page).read_text(encoding="utf-8")
+            self.assertIn("TripGallery", source)
 
     def test_obsolete_day_trip_cards_component_is_removed(self):
         obsolete_component = ASTRO / "components/DayTripCards/DayTripCards.astro"

@@ -37,7 +37,7 @@ Os números de seletores são uma contagem sintática inicial de blocos de regra
 | Restaurant | `components/Restaurant/Restaurant.css` | `.restaurant-card*`, detalhes e variantes compactas | Extrair apenas padrões realmente compartilhados com Stay para módulo comum |
 | Stay | `components/Stay/Stay.css` | `.stay-card*`, adequação, indicadores, fontes e detalhes | Extrair apenas padrões realmente compartilhados com Restaurant para módulo comum |
 | TripBudgetSummary | `components/TripBudgetSummary/TripBudgetSummary.css` | Resumo financeiro e categorias agregadas | Manter distinto do componente Budget |
-| TripPageTemplate | `components/TripPageTemplate.css` | Abertura, galeria, fatos, percurso, mapa, hierarquia editorial, navegação entre bases e slots | [x] Composição de página migrada das folhas globais; CI e validação visual pendentes |
+| TripGallery | `components/TripGallery/TripGallery.css` | Figuras editoriais, legendas, créditos, licenças e variantes opening/single/collection | [x] Extraído do template; consumido por Egito e Marrocos |\n| TripPageTemplate | `components/TripPageTemplate.css` | Abertura, fatos, percurso, mapa, hierarquia editorial, navegação entre bases e slots | [x] Composição migrada; não é proprietário da galeria |
 | EmergencyContacts | `components/EmergencyContacts.css` | Contatos de emergência e canais | Manter como propriedade do componente |
 
 Componentes Astro sem folha própria identificada nesta amostra: `EditorialSections` e `DayTripCards`. Isso não prova ausência de estilo: parte da apresentação pode estar em folhas globais ou herdada de contratos compartilhados. O inventário de consumidores precisa fechar essa lacuna antes de qualquer remoção.
@@ -393,3 +393,25 @@ A migração CSS de Food/Restaurant/Stay ainda não foi aplicada nesta revisão;
 ### Estado
 
 Alterações propostas na PR deste lote, sem merge ou deploy. A migração de `.atlas-chip*`, `.info-section*` e `.entity-card*` permanece fora do escopo: são contratos compartilhados ainda utilizados por outros domínios.
+
+## 9.15 Correção da responsividade da galeria editorial (28/12/2026)
+
+A inspeção visual do preview do Egito mostrou a galeria de abertura empilhada em uma única coluna em viewport desktop. A causa foi a presença de dois overrides finais de `.trip-gallery` sem `@media`: o override de duas colunas e, por último, o de uma coluna. A última declaração prevalecia em todas as larguras, anulando a composição desktop de três colunas definida anteriormente.
+
+**Correção proposta:** manter a composição de três colunas no desktop; aplicar duas colunas e destaque da primeira imagem até 900px; aplicar uma coluna e remover o destaque de largura total até 640px. Não altera markup, imagens, legendas ou conteúdo.
+
+**Regressão coberta:** o Playwright verifica três colunas no viewport desktop de 1440px e uma coluna no viewport mobile de 390px. A faixa intermediária recebe duas colunas por regra explícita.
+
+Esta correção é separada da migração de propriedade CSS Food/Restaurant/Stay da PR #521, já integrada. A falha estava no CSS compartilhado do template e não foi introduzida pelo lote Food/Restaurant/Stay; é uma correção de responsividade da migração anterior do template.
+
+
+## 9.16 Extração do componente TripGallery (28/12/2026)
+
+A galeria editorial passou de markup inline das páginas para componente Astro próprio, com CSS externo e contrato registrado no Catálogo de Componentes.
+
+- `TripGallery.astro` recebe uma coleção ordenada de mídias com URI, texto alternativo, legenda, crédito e licença; não contém dados específicos de destino.
+- As variantes `opening`, `single` e `collection` cobrem a galeria protagonista da abertura, a imagem única de abertura e galerias secundárias de paisagens.
+- A primeira imagem recebe carregamento prioritário apenas na variante `opening`; imagens complementares e coleções usam carregamento lazy.
+- Egito e Marrocos consomem o mesmo componente na abertura e na seção secundária de paisagens.
+- A propriedade dos seletores `.trip-gallery*` e respectivos breakpoints passou de `TripPageTemplate.css` para `TripGallery.css`. O template mantém apenas a composição dos slots da página.
+- Nenhum registro de mídia, arquivo de imagem, legenda, crédito, licença ou ordem editorial foi alterado.

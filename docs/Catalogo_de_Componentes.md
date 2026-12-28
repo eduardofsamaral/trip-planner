@@ -217,13 +217,15 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Relações:** contém ou antecede `TripGallery`; introduz conteúdo e não substitui fatos essenciais.
 
 #### TripGallery
-- **Estado e referência:** padrão inline em `_layouts/trip.html`; não é include independente.
-- **Finalidade/contexto:** apresentar seleção editorial de imagens da viagem.
-- **Estrutura e hierarquia:** imagem principal e imagens complementares, cada uma com legenda, crédito e origem/licença.
-- **Dados/variações:** lista de imagens com src, alt, legenda, crédito e fonte.
-- **Tokens:** espaçamento, borda/raio quando aplicável e foco para links de origem; proporções e geometria podem permanecer estruturais.
-- **Responsividade/acessibilidade:** preservar ordem e recorte; texto alternativo contextual; crédito e origem acessíveis; carregamento prioritário apenas para imagem principal quando justificado.
-- **Relações:** parte do `TripHero`; não confundir com galerias internas de `HighlightCard`.
+- **Natureza:** componente visual.
+- **Estado e referência:** implementado em `apps/astro-preview/src/components/TripGallery/TripGallery.astro`, com estilos externos em `TripGallery.css`.
+- **Finalidade/contexto:** apresentar seleção editorial de imagens da viagem na abertura e em seções de paisagens.
+- **Estrutura e hierarquia:** coleção ordenada de figuras com imagem, texto alternativo, legenda, crédito e licença; na abertura, a primeira imagem é protagonista.
+- **API:** `images` contém objetos com `uri`, `alt`, `caption?`, `credit?` e `license?`; `variant` aceita `opening`, `single` ou `collection`; `label` nomeia o grupo para tecnologias assistivas; `testId` é opcional.
+- **Responsabilidades:** preservar ordem e conteúdo recebidos; omitir itens sem URI; não inventar mídia ou metadados; priorizar apenas a primeira imagem da variante `opening`; não interpretar regras de domínio.
+- **Tokens e estilo:** espaçamento, superfície, tipografia e cores usam tokens quando há equivalência; proporções e geometria pertencem ao CSS local. Exceções históricas são comentadas.
+- **Responsividade/acessibilidade:** três colunas no desktop, duas no tablet e uma no mobile para opening/collection; variante single panorâmica; ordem do DOM preservada e texto alternativo obrigatório.
+- **Relações:** compõe o `TripHero`; não confundir com a galeria interna de imagens de `HighlightCard`.
 
 #### TripFacts — contrato legado, não usado na abertura atual
 - **Estado:** implementação anterior mantida apenas por compatibilidade com páginas e chamadas legadas; não usar no hero dos roteiros migrados.

@@ -1,0 +1,117 @@
+/* TripGallery — apresentação editorial de mídia da viagem. */
+.trip-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(145px, 1fr));
+  gap: var(--ds-semantic-space-sm);
+  min-width: 0;
+  min-height: 430px;
+  margin: 1.4rem 0 2.2rem;
+}
+.trip-gallery__item {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 16px; /* design-token-exception: raio histórico da galeria preservado. */
+  background: #e8e5dc; /* design-token-exception: superfície histórica do placeholder preservada. */
+}
+.trip-gallery__item--lead {
+  grid-row: 1 / 3;
+}
+.trip-gallery__item img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 12rem;
+  object-fit: cover;
+  border-radius: 0;
+  transition: transform 0.25s ease; /* design-token-exception: duração e easing do hover legado preservados. */
+}
+.trip-gallery__item:hover img {
+  transform: scale(1.025);
+}
+.trip-gallery__caption {
+  padding: var(--ds-semantic-space-sm);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-compact);
+}
+.trip-gallery__caption--overlay {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: grid;
+  gap: 0.15rem;
+  padding: 2.2rem 0.9rem 0.75rem;
+  color: #fff; /* design-token-exception: contraste branco sobre fotografia preservado. */
+  background: linear-gradient(transparent, #121b1ed1); /* design-token-exception: overlay legado. */
+}
+.trip-gallery__caption--overlay strong {
+  font-family: var(--ds-semantic-font-family-display);
+  font-size: 1.02rem; /* design-token-exception: escala histórica da legenda preservada. */
+  line-height: var(--ds-semantic-line-height-compact);
+}
+.trip-gallery__caption--overlay small {
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-compact);
+  opacity: 0.95;
+}
+.trip-gallery__caption--overlay a {
+  color: #fff; /* design-token-exception: contraste branco sobre fotografia preservado. */
+  text-decoration: underline;
+}
+.trip-gallery--single {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(220px, clamp(220px, 42vw, 460px));
+  min-height: 0;
+  max-width: 980px;
+  margin-bottom: var(--ds-semantic-space-xl);
+}
+.trip-gallery--single .trip-gallery__item--lead {
+  grid-row: auto;
+}
+.trip-gallery--single .trip-gallery__item img {
+  min-height: 0;
+}
+.trip-gallery--collection {
+  grid-template-rows: repeat(2, minmax(145px, 1fr));
+}
+@media (max-width: 900px) {
+  .trip-gallery:not(.trip-gallery--single) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(130px, 1fr));
+    min-height: 0;
+    gap: 0.45rem;
+  }
+  .trip-gallery--opening .trip-gallery__item--lead {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+  .trip-gallery:not(.trip-gallery--single) .trip-gallery__item {
+    min-height: 125px;
+  }
+  .trip-gallery:not(.trip-gallery--single) .trip-gallery__caption--overlay {
+    padding: 1.6rem 0.55rem 0.5rem;
+  }
+  .trip-gallery:not(.trip-gallery--single) .trip-gallery__caption--overlay strong {
+    font-size: var(--ds-semantic-font-size-sm);
+  }
+  .trip-gallery:not(.trip-gallery--single) .trip-gallery__caption--overlay small {
+    font-size: 0.58rem; /* design-token-exception: metadado compacto histórico preservado. */
+  }
+}
+@media (max-width: 640px) {
+  .trip-gallery:not(.trip-gallery--single) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .trip-gallery--opening .trip-gallery__item--lead {
+    grid-column: auto;
+  }
+  .trip-gallery--single {
+    grid-template-rows: minmax(220px, clamp(220px, 62vw, 300px));
+  }
+}

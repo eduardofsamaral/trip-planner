@@ -163,7 +163,13 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(firstAttraction.locator(".experience-card__photo figcaption")).toBeVisible();
   await expect(page.locator("[data-tab-panel]")).toHaveCount(3);
   await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
+  await expect(page.locator('[data-component="trip-gallery"]')).toHaveCount(1);
   await expect(page.locator(".trip-gallery__item")).toHaveCount(5);
+  await expect(page.locator(".trip-gallery__item").first().locator("img")).toHaveAttribute("fetchpriority", "high");
+  const desktopGalleryColumns = await page.locator(".trip-gallery").evaluate((gallery) =>
+    getComputedStyle(gallery).gridTemplateColumns.split(" ").length,
+  );
+  expect(desktopGalleryColumns).toBe(3);
   await expect(page.locator(".trip-hero > .trip-hero__copy + .trip-gallery")).toHaveCount(1);
   const templateSectionOrder = await page.locator("main[data-testid='egypt-preview'] > [data-template-section]").evaluateAll((nodes) =>
     nodes.map((node) => node.getAttribute("data-template-section"))
@@ -407,6 +413,10 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page.getByTestId("day-card")).toHaveCount(16);
   await expect(page.locator(".trip-summary-chips .atlas-chip")).toHaveCount(4);
+  const mobileGalleryColumns = await page.locator(".trip-gallery").evaluate((gallery) =>
+    getComputedStyle(gallery).gridTemplateColumns.split(" ").length,
+  );
+  expect(mobileGalleryColumns).toBe(1);
   const dimensions = await page.evaluate(() => ({
     viewport: document.documentElement.clientWidth,
     content: document.documentElement.scrollWidth,
@@ -433,6 +443,18 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
   });
   await page.screenshot({ path: "test-results/egypt-mobile.png", fullPage: true });
   expect(dimensions.content, JSON.stringify({ dimensions, overflowElements })).toBeLessThanOrEqual(dimensions.viewport);
+});
+
+test("uses two gallery columns at tablet width", async ({ page }) => {
+  await page.setViewportSize({ width: 768, height: 1024 });
+  await page.goto("egito/");
+
+  const gallery = page.locator(".trip-gallery");
+  await expect(gallery).toBeVisible();
+  const columns = await gallery.evaluate((element) =>
+    getComputedStyle(element).gridTemplateColumns.split(" ").length,
+  );
+  expect(columns).toBe(2);
 });
 
 test("has no WCAG 2.1 A/AA accessibility violations", async ({ page }) => {
