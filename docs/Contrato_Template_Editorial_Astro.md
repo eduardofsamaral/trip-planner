@@ -6,7 +6,7 @@ permalink: /metodo/template-editorial-astro/
 
 # Contrato do Template Editorial Compartilhado — Astro
 
-**Versão:** 1.6  
+**Versão:** 2.1  
 **Status:** normativo para a implementação Astro  
 **Escopo:** todos os roteiros atuais e futuros do Planejador de Viagens.
 
@@ -41,10 +41,10 @@ A ordem prioriza a compreensão da viagem como experiência antes do aprofundame
 ### 3.1 Abertura
 
 Apresentar, nesta ordem:
-1. Galeria principal, preferencialmente com cinco imagens relevantes quando houver mídia pública suficiente; não repetir imagens para completar quantidade.
-2. Título da viagem.
-3. Descrição/síntese editorial.
-4. Exatamente quatro chips simples, sem card ou painel envolvendo o conjunto, nesta ordem: **Período**, **Noites**, **Hospedagens** e **Orçamento**.
+1. Título da viagem.
+2. Subtítulo editorial, lido de `TripManifest.subtitle`, quando definido; descrição/síntese editorial, lida de `TripManifest.summary`. Ambos são dados canônicos, nunca redação específica hardcoded na página Astro.
+3. Exatamente quatro chips simples, sem card ou painel envolvendo o conjunto, nesta ordem: **Período**, **Noites**, **Hospedagens** e **Orçamento**.
+4. Galeria principal, preferencialmente com cinco imagens relevantes quando houver mídia pública suficiente; não repetir imagens para completar quantidade.
 
 A situação de visto para brasileiros deve aparecer próxima aos chips como aviso compacto ou indicador secundário, sem criar um quinto chip nem substituir um dos quatro. A mensagem deve distinguir visto obrigatório, dispensa, autorização eletrônica ou outra modalidade conforme dados estruturados e fontes atuais. Procedimentos, documentos, custos, validade e ressalvas ficam em Preparação e informações práticas. Não inferir nem hardcodear a situação documental no componente; sem registro estruturado confiável, não exibir uma conclusão e manter a lacuna no inventário de migração.
 
@@ -92,8 +92,9 @@ O cabeçalho apresenta perfil, função no roteiro, permanência e logística de
 2. **Bate-voltas e excursões**, vinculados à base de origem.
 3. **Gastronomia.**
 4. **Restaurantes**, como subseção própria e condicional.
-5. **Bairros e hospedagem.**
-6. **Transporte local**, quando houver informação operacional relevante.
+5. **Bairros e regiões**, com comparação territorial por RegionCard quando houver pesquisa suficiente.
+6. **Hospedagem**, com StayCard e relação explícita com a região correspondente.
+7. **Transporte local**, sempre como último bloco da cidade-base, quando houver informação operacional relevante.
 
 Pratos e experiências culinárias pertencem a Gastronomia; estabelecimentos pesquisados pertencem a Restaurantes. Blocos sem conteúdo útil são omitidos sem alterar a ordem relativa dos demais.
 
@@ -116,26 +117,32 @@ A estrutura reflete a geografia e a lógica de visita reais, identifica localida
 
 ### 3.5 Decisão sazonal
 
-Quando houver análise relevante e suficientemente pesquisada, apresentar período recomendado, justificativa, alternativa principal, vantagens, desvantagens, riscos e dependências. Esta seção vem depois dos agrupamentos: a abertura, o percurso e o conteúdo turístico já terão apresentado o que a viagem oferece.
+Quando houver análise relevante e suficientemente pesquisada, apresentar período recomendado, justificativa, alternativa principal, vantagens, desvantagens, riscos e dependências. Esta seção vem imediatamente depois dos agrupamentos e antes das informações transversais e da execução detalhada. A abertura, o percurso e o conteúdo turístico já terão apresentado o que a viagem oferece.
 
 Se não houver comparação útil ou evidência suficiente, omitir a seção sem placeholder. Não transformar a decisão sazonal em inventário metodológico nem repetir a mesma justificativa em vários pontos.
 
 ### 3.6 Informações transversais
 
-Reunir informações que atravessam mais de uma etapa ou afetam a viagem como um todo, conforme aplicável:
-- voos internacionais de ida e retorno;
-- requisitos e decisões comuns a mais de uma etapa;
-- comparações consolidadas que realmente envolvam várias etapas.
+Reunir informações que atravessam mais de uma etapa ou afetam a viagem como um todo, desde que não pertençam a uma seção operacional específica. Podem entrar aqui requisitos comuns, decisões transversais e comparações consolidadas não relacionadas ao transporte.
 
-Os deslocamentos interurbanos entre etapas pertencem à seção própria imediatamente após o mapa. Não incluir transporte urbano de uma cidade nem detalhes operacionais internos de um circuito; esses conteúdos pertencem à etapa correspondente. Omitir blocos sem conteúdo relevante.
+Voos internacionais, deslocamentos entre cidades-base, transporte local e excursões não pertencem a esta seção: suas comparações e condições operacionais ficam reunidas em **Execução detalhada → Transportes**, evitando dispersão e duplicação. Omitir blocos sem conteúdo relevante.
 
 ### 3.7 Execução detalhada
 
-Apresentar como realizar a viagem:
-- calendário ou roteiro dia a dia, quando disponível e útil;
-- sequência cronológica e referências às atividades e trechos;
-- logística operacional integrada;
-- mapas complementares necessários à execução.
+Apresentar como realizar a viagem, nesta ordem:
+1. **Roteiro diário de referência** — calendário, sequência cronológica e referências às atividades e trechos.
+2. **Transportes** — seção operacional própria, semelhante à composição já aprovada no site publicado, com voos internacionais, deslocamentos entre cidades-base, excursões e deslocamentos especiais, conforme a alocação do roteiro. Apresentar alternativas comparadas, duração porta a porta, custo, conforto, frequência, risco de conexão, condições, recomendação e reconfirmação. Não duplicar fichas completas que tenham outro local primário.
+3. **Mapas complementares** necessários à execução, quando agregarem orientação prática.
+
+#### Transportes — estrutura interna obrigatória quando houver conteúdo
+
+A seção operacional de transportes integra Execução detalhada e segue esta ordem:
+1. **Voos internacionais** — ida e retorno, aeroportos, escalas, duração porta a porta, bilhete único, proteção de conexão, bagagem, custo e documentação de trânsito.
+2. **Deslocamentos entre cidades-base** — trechos na ordem real, comparando modalidades, duração, custo, conforto, frequência, conexões, condições de compra e margem operacional.
+3. **Excursões e deslocamentos especiais** — somente quando houver transporte transversal à programação diária que mereça comparação própria.
+4. **Contratação e reconfirmação** — condições de emissão/compra, cancelamento, confirmação de operadores, horários e pontos de encontro.
+
+O resumo geográfico após o mapa pode identificar as ligações do percurso, mas não substitui nem duplica as comparações completas desta seção. Transporte local permanece no fim da respectiva cidade-base.
 
 Distinguir esta seção do Percurso e mapa: aqui o foco é calendário e operação, não a visão geográfica panorâmica. O calendário referencia atividades, excursões e trechos; não duplica suas fichas editoriais. Quando um detalhe já estiver em um agrupamento, apresentar síntese e referência.
 
@@ -158,9 +165,16 @@ O chip da abertura é apenas síntese. A seção detalhada não deve repetir um 
 
 ### 3.9 Preparação e informações práticas
 
-Reunir documentos, vistos e procedimentos de entrada, seguro, saúde, segurança, cultura, acessibilidade, contatos de emergência, conectividade, pagamentos e contingências, conforme aplicável.
+A seção de preparação reúne documentos, vistos e procedimentos de entrada, cultura, etiqueta, segurança, saúde, acessibilidade, contatos de emergência, conectividade, pagamentos e contingências, conforme aplicável.
 
-A sinalização compacta de visto na abertura não substitui os detalhes aqui. Alertas críticos que alterem uma decisão ou a execução também podem ser contextualizados junto ao trecho afetado, com referência à informação completa. Não presumir ausência de risco ou exigência documental.
+A ordem interna é fixa:
+1. **Visto** — modalidade e exigência aplicável aos viajantes, custo, validade do passaporte, documentos, fonte, data de consulta, procedimento oficial e reconfirmação.
+2. **Cultura, etiqueta e segurança** — alertas de viagem com severidade, escopo, data e fontes; orientações práticas agrupadas por tema, incluindo cultura/etiqueta, segurança pessoal, saúde e prevenção, acessibilidade e mobilidade, quando houver conteúdo útil.
+3. **Contatos úteis e emergência** — sempre por último, distinguindo emergência nacional, apoio turístico/polícia turística, contatos locais e assistência consular. Preservar números, canais, jurisdição, disponibilidade, fontes e data de verificação.
+
+O VisaCard comunica a exigência de entrada por estado explícito (`requirement_state`) e não representa o andamento de solicitação ou emissão individual. O link oficial de procedimento é opcional e não substitui fonte, data ou reconfirmação.
+
+Alertas críticos que alterem uma decisão ou a execução também podem ser contextualizados junto ao trecho afetado, com referência à informação completa. Não presumir ausência de risco ou exigência documental. Não criar headings vazios nem preencher lacunas com conteúdo genérico.
 
 ### 3.10 Fontes e pendências
 
@@ -171,7 +185,7 @@ Permanece ao final. As fontes, proveniência e datas de consulta acompanham as i
 - Informação específica de uma cidade-base pertence à sua tab.
 - Informação própria de um circuito pertence à tab do circuito.
 - Bate-volta pertence à cidade-base de origem.
-- Deslocamentos interurbanos entre etapas pertencem à seção própria após o mapa; voos internacionais permanecem em Informações transversais.
+- O mapa pode resumir as ligações entre etapas; as comparações completas de voos internacionais, deslocamentos entre bases e excursões ficam em Execução detalhada → Transportes. Transporte local permanece na cidade-base.
 - Mapa e rota apresentam a visão global; não substituem fichas locais.
 - Calendário ordena a execução; não recria as fichas das atividades.
 - Orçamento detalha custos; a abertura apenas resume o total.
@@ -220,6 +234,7 @@ Não compartilhar implementação Liquid. Não duplicar regras de domínio no co
 ### 5.4 Organização e responsabilidade dos componentes
 
 - O layout Astro controla a sequência global da página.
+- `TripPageTemplate.astro` controla também a estrutura interna da abertura: recebe os slots `opening-copy` e `opening-gallery` e os renderiza nessa ordem. A cópia contém título, descrição/síntese e os quatro chips; a galeria vem depois. Páginas consumidoras não devem recriar a seção `trip-hero` nem inverter esses slots.
 - Componentes de seção organizam conteúdo e navegação de uma função editorial.
 - `TripBudgetSummary/TripBudgetSummary.astro` e `TripBudgetSummary.css` formam o componente do resumo financeiro. Recebe `TripBudgetSummary` e somatórias por categoria já compostas na moeda-base; não consulta dados, resolve referências, converte moedas nem recalcula agregados.
 - `Budget/Budget.astro` e `Budget.css` formam outro componente, destinado ao detalhamento dos itens individuais em seções específicas. Não repete o resumo nem recalcula somatórias. Nenhuma página de destino mantém markup ou formatação financeira desses componentes.
@@ -251,7 +266,7 @@ A implementação só atende a este contrato quando:
 
 - [ ] existe um único layout compartilhado para todos os roteiros;
 - [ ] a sequência global de seções corresponde à seção 3, respeitando omissões condicionais;
-- [ ] a abertura apresenta galeria, identidade e os quatro chips na ordem e sem painel externo;
+- [ ] a abertura apresenta título, descrição/síntese, os quatro chips e galeria nessa ordem, sem painel externo;
 - [ ] mapa e rota representam os agrupamentos e a sequência geográfica corretos;
 - [ ] informações transversais estão fora das tabs locais;
 - [ ] tabs seguem a ordem real do percurso e têm fallback acessível sem JavaScript;
@@ -285,6 +300,7 @@ Cada incremento deve ter escopo fechado, critérios observáveis e testes execut
 
 ## Histórico
 
+- **1.7 — 28/12/2026:** fixa a abertura como título, descrição/síntese, quatro chips e galeria; `TripPageTemplate` controla essa ordem por slots separados, impedindo inversão acidental.
 - **1.5 — 28/12/2026:** define `Indicator` como componente Astro reutilizável, com API tipada, estilos próprios e responsabilidade semântica independente dos componentes de domínio.
 
 - **1.4 — 27/12/2026:** posiciona “Deslocamentos entre etapas” imediatamente após “Percurso e mapa”, antes das etapas detalhadas; renomeia a seção de agrupamentos para “Etapas da viagem” e restringe Informações transversais ao conteúdo que não pertence à nova seção.
