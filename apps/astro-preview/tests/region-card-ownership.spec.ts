@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import { expect, test } from "@playwright/test";
 
-test("RegionCard and ClassificationBadge own their Astro structure and CSS", async () => {
+test("New editorial components own their Astro structure and CSS", async () => {
   for (const component of ["RegionCard", "RegionSection", "ClassificationBadge", "VisaCard", "CultureSafety", "SeasonalComparison"]) {
     const root = `src/components/${component}`;
     const astro = await readFile(`${root}/${component}.astro`, "utf8");
