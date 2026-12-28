@@ -558,10 +558,10 @@ test("uses the page heading hierarchy and a single divider for editorial section
     page.locator("[data-testid='emergency-contacts'] .atlas-section-heading"),
   ];
   const readHeadingStyle = (element: Element) => {
-    const title = element.querySelector("h2")!;
+    const title = element.matches("h2") ? element : element.querySelector("h2")!;
     const style = getComputedStyle(title);
     const divider = getComputedStyle(title);
-    const wrapper = getComputedStyle(element);
+    const wrapper = getComputedStyle(element.matches("h2") ? element.parentElement! : element);
     return {
       fontFamily: style.fontFamily,
       fontSize: style.fontSize,
