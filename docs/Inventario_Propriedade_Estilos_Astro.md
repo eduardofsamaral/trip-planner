@@ -1,11 +1,11 @@
 # Inventário de propriedade dos estilos Astro
 
 > Issue de referência: [#496 — Migrar e consolidar estilos globais nos componentes Astro](https://github.com/eduardofsamaral/trip-planner/issues/496)  
-> Estado deste inventário: diagnóstico inicial da `main` em 28/12/2026. Nenhuma regra foi removida ou movida nesta etapa.
+> Estado deste inventário: diagnóstico e migração incremental. O primeiro lote de propriedade CSS (BaseLayout) está implementado na branch `refactor/issue-496-shell-css-ownership`; validação automatizada e visual ainda pendentes.
 
 ## 1. Escopo e fronteira
 
-A aplicação Astro está isolada em `apps/astro-preview`. O layout `src/layouts/BaseLayout.astro` importa somente `src/styles/global.css`; essa folha, por sua vez, importa os tokens gerados, `editorial-contracts.css` e `preview-components.css`. Portanto, todas as páginas Astro recebem hoje as três folhas globais, mesmo quando não usam os componentes correspondentes.
+A aplicação Astro está isolada em `apps/astro-preview`. O layout `src/layouts/BaseLayout.astro` importa `src/styles/global.css` e sua folha própria `src/layouts/BaseLayout.css`. A folha global importa os tokens gerados, `editorial-contracts.css` e `preview-components.css`; por isso, todas as páginas Astro ainda recebem as duas folhas globais de apresentação, mesmo quando não usam os componentes correspondentes.
 
 A coexistência com Jekyll/Liquid é intencional durante a migração. Arquivos em `assets/main.scss`, `_sass/` e `_includes/` continuam atendendo o site publicado e não podem ser alterados/removidos por esta issue apenas porque existe um componente Astro equivalente. A extração de tokens também continua tendo `assets/main.scss` como fonte oficial até decisão arquitetural separada.
 
@@ -15,8 +15,8 @@ A coexistência com Jekyll/Liquid é intencional durante a migração. Arquivos 
 |---|---:|---|---|
 | `styles/global.css` | 1.668 caracteres; 11 grupos de seletores | Imports, fonte Manrope, reset/box-sizing, base de html/body, links, foco, controles, imagens, headings e seleção | Permanecer como entrada global mínima; remover imports de estilos de componentes após migração |
 | `styles/design-tokens.generated.css` | Gerada por `scripts/extract-design-tokens.mjs` antes de check/build/dev | Tokens derivados do bloco `:root` de `assets/main.scss`; não é artefato versionado na árvore consultada | Continuar global, com geração determinística; não duplicar tokens em folhas locais |
-| `styles/editorial-contracts.css` | 158.907 caracteres; 658 grupos de seletores | Mistura estilos de componentes Astro, contratos compartilhados, composição de página e regras do site Jekyll | Decompor por propriedade: componentes Astro, compartilhados Astro explícitos e legado ainda necessário |
-| `styles/preview-components.css` | 12.931 caracteres; 73 grupos de seletores | Shell, landing, composição da página/rota, mapa, cartões editoriais e excursões; há sobreposição com outras folhas | Separar shell/layout Astro, composição de página e estilos de componentes; não manter como folha agregadora genérica |
+| `styles/editorial-contracts.css` | 156.985 caracteres após a extração do shell (158.907 na linha de base) | Contratos visuais de componentes, composição de página e regras editoriais ainda não classificadas | Decompor por propriedade; o shell do BaseLayout foi transferido para folha local |
+| `styles/preview-components.css` | 11.126 caracteres após a extração do shell (12.931 na linha de base) | Landing, composição da página/rota, mapa, cartões editoriais e excursões | Shell removido para `layouts/BaseLayout.css`; decompor os demais grupos por proprietário |
 
 Os números de seletores são uma contagem sintática inicial de blocos de regra, não uma contagem de seletores CSS atômicos: grupos separados por vírgula contam como um bloco. Regras aninhadas, `@media`, pseudo-estados e seletores compostos precisam ser preservados na análise de migração.
 
@@ -24,6 +24,7 @@ Os números de seletores são uma contagem sintática inicial de blocos de regra
 
 | Componente / domínio | Folha própria | Contrato de apresentação observado | Próxima ação |
 |---|---|---|---|
+| BaseLayout | `layouts/BaseLayout.css` | Cabeçalho, navegação, rodapé e container do shell | [x] Propriedade local; cobrir desktop/mobile com Playwright |
 | Attraction | `components/Attraction/Attraction.css` | `.experience-card*`, galeria, prioridade, detalhes e indicadores | Comparar e retirar duplicatas globais somente após verificar todos os consumidores Astro e Jekyll |
 | Budget | `components/Budget/Budget.css` | Detalhamento de itens e categorias | Separar do resumo financeiro; verificar regras compartilhadas com composição da página |
 | City | `components/City/City.css` | `.trip-city-chapter*` e variantes de circuito | Resolver sobreposição com `preview-components.css` e `editorial-contracts.css` |
@@ -44,7 +45,7 @@ Componentes Astro sem folha própria identificada nesta amostra: `EditorialSecti
 
 | Grupo de seletores / classes | Consumidor ou contexto Astro identificado | Proprietário proposto | Observação / risco |
 |---|---|---|---|
-| `.site-header`, `.site-title`, `.site-nav__links`, `.site-footer`, `.footer-*` | `BaseLayout.astro` | Shell Astro compartilhado (folha do layout) | Não é estilo de componente de domínio; não deve ficar misturado com cards |
+| `.site-header`, `.site-title`, `.site-nav__links`, `.site-footer`, `.footer-*`, `.wrapper` | `BaseLayout.astro` | `layouts/BaseLayout.css` | [x] Extraído das duas folhas globais Astro; `.site-nav .page-link` permanece fora porque não é emitido pelo layout Astro |
 | `.landing`, `.link-card`, `.eyebrow` | `pages/index.astro` | Landing Astro | Não é contrato global; pode ser folha da página |
 | `.trip-page`, `.trip-content`, `.trip-gallery*`, `.trip-facts*`, `.trip-route*`, `.trip-bases*`, `.trip-map*` | Páginas de roteiro e template | Composição de página ou componente correspondente | Exige leitura de todos os consumidores e estados antes de dividir |
 | `.experience-card*` | `Attraction.astro` | Attraction | Regras equivalentes já existem em `Attraction.css`; há duplicação/precedência a resolver |
@@ -59,7 +60,7 @@ A matriz é deliberadamente conservadora: “proprietário proposto” não sign
 
 ## 5. Sobreposições e riscos confirmados
 
-1. `global.css` importa as duas folhas extensas de estilos de apresentação, fazendo com que todos os roteiros Astro recebam regras de landing, catálogos e componentes não utilizados naquela página.
+1. `global.css` ainda importa duas folhas extensas de estilos de apresentação, fazendo com que todos os roteiros Astro recebam regras de landing, catálogos e componentes não utilizados naquela página. O shell do BaseLayout foi removido dessas folhas e passou a ter CSS local.
 2. `Attraction.css` contém regras de `.experience-card*` que também aparecem nas folhas globais. Remover uma das versões sem comparar especificidade, ordem de importação, media queries e estados pode alterar a aparência.
 3. `City.css` e `IntercityRoute.css` já implementam contratos locais para classes que também aparecem nas folhas globais.
 4. `preview-components.css` e `editorial-contracts.css` compartilham responsabilidades de composição de roteiro, galeria, fatos, rota e cartões editoriais.
@@ -70,7 +71,7 @@ A matriz é deliberadamente conservadora: “proprietário proposto” não sign
 ## 6. Plano de migração e validação
 
 1. Fechar a matriz seletor → folha atual → consumidor Astro → consumidor legado → proprietário → destino. Incluir regras dentro de media queries, estados, pseudo-elementos e breakpoints.
-2. Separar a composição de shell/página das fichas de domínio. O shell fica no layout; cada componente mantém seu CSS local; padrões usados por mais de um componente ficam em módulos compartilhados explícitos.
+2. [x] Separar o shell do BaseLayout em folha local; a composição de página e as fichas de domínio continuam pendentes. Cada componente mantém seu CSS local; padrões usados por mais de um componente ficam em módulos compartilhados explícitos.
 3. Migrar em lotes funcionais: (a) shell/landing/template; (b) Attraction/City/IntercityRoute; (c) Food/Restaurant/Stay e primitivos compartilhados; (d) orçamento, linha do tempo, excursões, contatos e mapa.
 4. Para cada lote, comparar DOM e aparência antes/depois em Egito e Marrocos, desktop e mobile, estados abertos/fechados, foco por teclado e ausência de conteúdo opcional.
 5. Remover regras antigas somente após confirmar que os consumidores Jekyll continuam cobertos pelo CSS legado apropriado e que nenhum componente Astro depende da regra removida.
@@ -93,9 +94,11 @@ A matriz é deliberadamente conservadora: “proprietário proposto” não sign
 - [x] Identificados componentes Astro com folhas próprias.
 - [x] Registradas sobreposições conhecidas e riscos de precedência.
 - [x] Inventário inicial de consumidores Liquid para os contratos de componentes principais; falta concluir a busca exaustiva de todos os seletores, templates e consumidores indiretos.
-- [ ] Migração dos lotes.
+- [x] Primeiro lote de propriedade CSS: shell do `BaseLayout` extraído para `layouts/BaseLayout.css` na branch de trabalho.
+- [x] Testes Playwright independentes adicionados para o shell em desktop e mobile.
+- [ ] Migração dos demais lotes (Attraction/City, fichas de domínio, composição e demais componentes).
 - [ ] Verificação automatizada contra dependências globais indevidas.
-- [ ] Testes e validação visual desktop/mobile.
+- [ ] Executar testes, build Astro e validação visual desktop/mobile.
 - [ ] Atualização final da documentação e conclusão da issue.
 
 
@@ -212,3 +215,19 @@ A integração GitHub disponível nesta execução permite consultar e versionar
 A workflow `.github/workflows/astro-preview.yml` está ativa e contempla formatação, `npm run check`, build Astro, Playwright e verificações responsivas/acessibilidade. Entretanto, sua execução para esta branch depende de `workflow_dispatch` ou de um evento `pull_request` para `main`. A consulta das execuções associadas à branch não encontrou runs. A integração disponível nesta sessão permite consultar workflows e execuções, mas não expõe a ação de disparo manual; criar PR apenas para disparar CI contrariaria a decisão de não abrir PR sem autorização.
 
 **Resultado verificável:** não há evidência de build/testes passando nesta branch. A migração de CSS continua bloqueada pela necessidade de validar o resultado renderizado. Próximo passo operacional: executar manualmente a workflow no GitHub para esta branch, ou autorizar a abertura de PR (preferencialmente draft) para habilitar a validação por evento, antes de remover blocos globais.
+
+
+## 9.10 Primeiro lote de propriedade CSS — BaseLayout (28/12/2026)
+
+A primeira extração foi delimitada ao shell efetivamente emitido por `src/layouts/BaseLayout.astro`. A busca de código no escopo `apps/astro-preview/src` confirmou que `.wrapper`, `.site-header`, `.site-title`, `.site-nav__links`, `.site-footer`, `.footer-heading`, `.footer-col-wrapper` e `.site-version` são usados pelo próprio layout e estavam declarados nas duas folhas globais Astro.
+
+**Alteração na branch `refactor/issue-496-shell-css-ownership`:**
+- Criada `src/layouts/BaseLayout.css`, importada pelo layout depois de `global.css`.
+- Transferidos para a folha local os estilos do container do shell, cabeçalho, navegação, rodapé e metadados de versão, consolidando a cascata efetiva das duas folhas globais. Os breakpoints foram mantidos; declarações de tipografia, espaçamento e borda passaram a consumir tokens semânticos existentes quando havia correspondência.
+- Removidos esses seletores das folhas globais Astro. A regra de cor de `blockquote` foi preservada separadamente; `.site-nav .page-link` permaneceu porque não é emitido pelo BaseLayout Astro. O título do site passou a usar `--ds-semantic-font-size-heading-subsection` (1,125rem), em vez do valor local de 1,15rem; os pequenos espaçamentos de navegação foram alinhados aos tokens `space-sm` e `space-2xs`.
+- Criado `apps/astro-preview/tests/shell-layout.spec.ts` com testes Playwright independentes para presença do shell em desktop e adaptação/overflow de navegação em viewport estreita.
+- Criado `tests/test_astro_base_layout_css_ownership.py` para impedir que os seletores do shell retornem às folhas globais e exigir a importação da folha externa pelo layout.
+
+**Critérios de aceitação:** o shell não deve depender das folhas globais de apresentação; os estilos computados de layout e navegação devem permanecer funcionais em desktop e mobile; o rodapé deve continuar visível; nenhum CSS Liquid/Jekyll ou conteúdo de roteiro deve ser alterado.
+
+**Validação pendente:** esta sessão não dispõe de execução local de Node/Playwright nem de disparo manual de workflow. Os testes foram adicionados, mas ainda não foram executados. Não declarar paridade visual até a execução do workflow Astro e inspeção dos screenshots. A branch não foi aberta em PR; a validação por evento `pull_request` depende dessa autorização.

@@ -151,20 +151,9 @@ body {
   font-family: var(--ds-semantic-font-family-body);
   line-height: var(--ds-semantic-line-height-body);
 }
-.wrapper {
-  max-width: 1320px;
-}
-.site-header {
-  border-top: 0;
-  border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  background: rgba(255, 254, 250, 0.94);
-}
-.site-title,
-.site-title:visited {
-  color: var(--ds-semantic-color-text-primary);
-  font-weight: 700;
-  letter-spacing: -0.035em;
-}
+
+
+
 .site-nav .page-link {
   color: var(--ds-semantic-color-text-secondary);
 }
@@ -1200,10 +1189,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   }
 }
 @media (max-width: 640px) {
-  .wrapper {
-    padding-right: 16px;
-    padding-left: 16px;
-  }
+  
   .page-content {
     padding-top: 1.2rem;
   }
@@ -1275,49 +1261,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
-  }
-}
-
-/* Navegação principal compacta e responsiva */
-.site-header .wrapper {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
-}
-.site-nav__links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 1.35rem;
-}
-.site-nav__links a {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.92rem;
-  font-weight: 650;
-  text-decoration: none;
-}
-.site-nav__links a:hover,
-.site-nav__links a[aria-current="page"] {
-  color: var(--ds-semantic-color-accent-strong);
-  text-decoration: underline;
-  text-underline-offset: 0.25em;
-}
-@media (max-width: 640px) {
-  .site-header .wrapper {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 0.5rem;
-    padding-top: 0.65rem;
-    padding-bottom: 0.65rem;
-  }
-  .site-nav__links {
-    gap: 0.25rem 1rem;
-  }
-  .site-nav__links a {
-    display: inline-block;
-    padding: 0.25rem 0;
-    font-size: 0.88rem;
   }
 }
 
@@ -5097,33 +5040,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 }
 
 /* Acessibilidade: sobrescreve cinzas de baixo contraste herdados do tema Minima. */
-blockquote,
-.site-footer,
-.site-footer p,
-.site-footer li,
-.site-footer .p-name {
+blockquote {
   color: var(--ds-semantic-color-text-secondary);
-}
-
-/* Metadados da versão efetivamente empacotada no artefato do Pages. */
-.site-version {
-  display: flex;
-  flex-direction: column;
-  gap: var(--ds-semantic-space-2xs);
-  margin: 0;
-  font-size: var(--ds-semantic-font-size-xs);
-  line-height: var(--ds-semantic-line-height-compact);
-}
-.site-version strong {
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-sm);
-}
-.site-version span {
-  display: block;
-}
-.site-version a {
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
 }
 
 /* Home — segunda etapa: visão geral, descoberta e leitura dos cards do catálogo. */

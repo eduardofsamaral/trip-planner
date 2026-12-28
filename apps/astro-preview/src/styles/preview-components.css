@@ -1,57 +1,3 @@
-/* Astro preview shell and editorial components. No Jekyll/Minima stylesheet dependency. */
-.wrapper {
-  width: min(100% - 2rem, 1440px);
-  margin-inline: auto;
-}
-.site-header {
-  border-bottom: 1px solid var(--ds-semantic-color-border-subtle);
-  background: var(--ds-semantic-color-surface-card);
-}
-.site-header .wrapper {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--ds-semantic-space-lg);
-  min-height: 4.5rem;
-}
-.site-title {
-  color: var(--ds-semantic-color-text-primary);
-  font-family: var(--ds-semantic-font-family-display);
-  font-size: 1.15rem;
-  font-weight: var(--ds-semantic-font-weight-extrabold);
-  text-decoration: none;
-}
-.site-nav__links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--ds-semantic-space-lg);
-}
-.site-nav__links a {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-sm);
-  font-weight: var(--ds-semantic-font-weight-semibold);
-  text-decoration: none;
-}
-.site-footer {
-  margin-top: var(--ds-semantic-space-2xl);
-  padding: var(--ds-semantic-space-2xl) 0;
-  border-top: 1px solid var(--ds-semantic-color-border-subtle);
-  background: var(--ds-semantic-color-surface-soft);
-}
-.footer-heading {
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-}
-.footer-col-wrapper {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: var(--ds-semantic-space-lg);
-}
-.site-version {
-  display: grid;
-  gap: var(--ds-semantic-space-2xs);
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-}
 .trip-page {
   width: min(100% - 2rem, 1440px);
   margin: var(--ds-semantic-space-2xl) auto;
@@ -160,14 +106,8 @@
   font-variant-numeric: tabular-nums;
 }
 @media (max-width: 760px) {
-  .site-header .wrapper {
-    align-items: flex-start;
-    flex-direction: column;
-    padding-block: var(--ds-semantic-space-md);
-  }
-  .site-nav__links {
-    gap: var(--ds-semantic-space-sm) var(--ds-semantic-space-md);
-  }
+  
+  
   .trip-gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
