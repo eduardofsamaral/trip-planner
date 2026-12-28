@@ -90,8 +90,8 @@
   min-height: 0;
   overflow: hidden;
   margin: 0;
-  border-radius: var(--ds-semantic-radius-card);
-  background: var(--ds-component-trip-gallery-placeholder-surface);
+  border-radius: 16px /* design-token-exception: raio histórico de 16px preservado; sem token equivalente na base vigente. */;
+  background: #e8e5dc /* design-token-exception: superfície histórica do placeholder preservada. */;
 }
 
 .trip-gallery__item--lead {
@@ -120,8 +120,8 @@
   display: grid;
   gap: 0.15rem;
   padding: 2.1rem 0.9rem 0.75rem;
-  color: var(--ds-semantic-color-text-on-image);
-  background: var(--ds-component-trip-gallery-caption-overlay);
+  color: #fff /* design-token-exception: contraste branco sobre fotografia preservado. */;
+  background: linear-gradient(transparent, rgba(18, 27, 24, 0.82)) /* design-token-exception: overlay fotográfico histórico preservado. */;
   line-height: var(--ds-semantic-line-height-compact);
 }
 
@@ -136,7 +136,7 @@
 }
 
 .trip-gallery__item figcaption a {
-  color: var(--ds-semantic-color-text-on-image);
+  color: #fff /* design-token-exception: contraste branco sobre fotografia preservado. */;
   text-decoration: underline;
 }
 
@@ -187,8 +187,8 @@
   min-height: 0;
   overflow: hidden;
   margin: 0;
-  border-radius: var(--ds-semantic-radius-card);
-  background: var(--ds-component-trip-gallery-placeholder-surface);
+  border-radius: 16px /* design-token-exception: raio histórico de 16px preservado; sem token equivalente na base vigente. */;
+  background: #e8e5dc /* design-token-exception: superfície histórica do placeholder preservada. */;
 }
 
 .trip-gallery__item--lead {
@@ -223,8 +223,8 @@
   display: grid;
   gap: 0.15rem;
   padding: 2.2rem 0.9rem 0.75rem;
-  color: var(--ds-semantic-color-text-on-image);
-  background: var(--ds-component-trip-gallery-caption-overlay);
+  color: #fff /* design-token-exception: contraste branco sobre fotografia preservado. */;
+  background: linear-gradient(transparent, rgba(18, 27, 24, 0.82)) /* design-token-exception: overlay fotográfico histórico preservado. */;
 }
 
 .trip-gallery__item figcaption strong {
@@ -239,7 +239,7 @@
 }
 
 .trip-gallery__item figcaption a {
-  color: var(--ds-semantic-color-text-on-image);
+  color: #fff /* design-token-exception: contraste branco sobre fotografia preservado. */;
   text-decoration: underline;
 }
 
@@ -381,7 +381,7 @@
   color: var(--ds-semantic-color-accent);
   font-family: inherit;
   font-size: 0.76rem; /* design-token-exception: escala histórica de heading de seção preservada; não reduzir hierarquia sem validação visual. */
-  font-weight: var(--ds-semantic-font-weight-heavy);
+  font-weight: 750 /* design-token-exception: peso histórico preservado; sem equivalência exata. */;
   line-height: 1.45; /* design-token-exception: entrelinha histórica de heading preservada. */
   letter-spacing: 0.13em; /* design-token-exception: tracking editorial histórico preservado; não equivale ao papel de label. */
   text-transform: uppercase;

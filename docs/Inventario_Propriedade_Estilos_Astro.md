@@ -7,7 +7,7 @@
 
 A aplicação Astro está isolada em `apps/astro-preview`. O layout `src/layouts/BaseLayout.astro` importa `src/styles/global.css` e sua folha própria `src/layouts/BaseLayout.css`. A folha global importa os tokens gerados, `editorial-contracts.css` e `preview-components.css`; por isso, todas as páginas Astro ainda recebem as duas folhas globais de apresentação, mesmo quando não usam os componentes correspondentes.
 
-A coexistência com Jekyll/Liquid é intencional durante a migração. Arquivos em `assets/main.scss`, `_sass/` e `_includes/` continuam atendendo o site publicado e não podem ser alterados/removidos por esta issue apenas porque existe um componente Astro equivalente. A extração de tokens também continua tendo `assets/main.scss` como fonte oficial até decisão arquitetural separada.
+A coexistência com Jekyll/Liquid é intencional durante a migração: arquivos em `assets/main.scss`, `_sass/` e `_includes/` continuam atendendo o site publicado e não podem ser removidos enquanto houver consumidores legados. **Isso não autoriza dependência do Astro sobre o build Jekyll.** A decisão arquitetural registrada na seção 10 determina que o Astro não consuma nenhum artefato produzido pelo build Jekyll. A extração atual de tokens a partir de `assets/main.scss` é uma dependência transitória a eliminar; a migração para fonte e pipeline próprios do Astro ocorrerá após concluir a migração dos componentes.
 
 ## 2. Inventário das folhas carregadas globalmente
 
@@ -323,3 +323,26 @@ A leitura do template confirmou que `TripPageTemplate.astro` é importado pelos 
 ### Exceções temporárias de preservação — TripPageTemplate (PR #506)
 
 A transferência de composição para `TripPageTemplate.css` é uma migração de propriedade, não uma revisão visual. As declarações marcadas com `design-token-exception:` preservam valores efetivos da cascata anterior: placeholder e fundo do mapa, raio e transição da galeria, overlay fotográfico, contraste das legendas e escalas tipográficas contextuais. Os tokens atuais não oferecem equivalência comprovada para todos esses papéis; substituir por aproximação nesta etapa mudaria a apresentação sem baseline visual validado. As exceções são locais, explícitas e fiscalizadas pelo validador; não autorizam novos usos desses valores em componentes. Revisar cada exceção em lote visual próprio, com screenshots de Egito e Marrocos em desktop/mobile, antes de removê-la ou propor token compartilhado.
+
+## 10. Decisão arquitetural: independência do Jekyll e migração futura dos tokens
+
+**Decisão registrada em 28/12/2026:** a aplicação Astro deve ser totalmente independente do build Jekyll. O Astro não deve consumir nenhum artefato produzido por esse build, direta ou indiretamente: CSS, tokens gerados, arquivos intermediários, templates, scripts de geração ou dependências de execução/build.
+
+A situação atual descrita neste inventário — em que `design-tokens.generated.css` é gerado a partir de `assets/main.scss` — representa uma dependência transitória que precisa ser eliminada. A documentação anterior que tratava `assets/main.scss` como fonte oficial também para o Astro fica superada por esta decisão. Essa fonte permanece válida para o legado Jekyll enquanto houver consumidores Liquid, mas não é a arquitetura-alvo do Astro.
+
+### Sequência aprovada
+
+1. **Etapa atual — migração dos componentes:** concluir a migração de componentes e estilos Astro sem ampliar dependências do build Jekyll. Preservar os arquivos e o pipeline Jekyll necessários aos consumidores ainda não migrados.
+2. **Etapa futura — tokens próprios do Astro:** somente depois de concluir a migração dos componentes, estabelecer uma fonte normativa de tokens e um pipeline de geração/validação próprios do Astro. Planejar a transição sem quebrar o legado Jekyll, que continuará usando sua própria fonte durante a coexistência.
+3. **Etapa de descontinuação — remoção do Jekyll:** remover build, scripts e artefatos Jekyll apenas quando não houver consumidores legados e os testes demonstrarem que Astro funciona integralmente sem eles.
+
+### Regras de implementação durante a transição
+
+- Não adicionar imports Astro de arquivos gerados pelo build Jekyll nem comandos Astro que executem scripts pertencentes ao pipeline Jekyll.
+- Não tratar `assets/main.scss` como fonte de tokens do Astro na arquitetura-alvo.
+- Não duplicar ou migrar prematuramente todo o catálogo de tokens nesta etapa; a migração tem sequência própria após os componentes.
+- Ao tocar na configuração de build, imports globais ou tokens, verificar e testar a origem de cada artefato consumido pelo Astro.
+- Manter explícita a dependência transitória existente até sua substituição, sem confundi-la com uma dependência arquitetural aceitável.
+- A remoção de arquivos Jekyll continua condicionada à ausência comprovada de consumidores Liquid; independência do Astro não autoriza quebrar o site legado.
+
+**Critério de conclusão:** o build, preview, testes e runtime Astro devem gerar e consumir seus próprios estilos/tokens sem executar, importar ou ler qualquer saída do build Jekyll. Essa independência deve ser demonstrada por testes automatizados antes da remoção do Jekyll.

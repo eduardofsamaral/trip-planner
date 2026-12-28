@@ -132,6 +132,8 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(attractionOrder).toEqual(["image", "heading"]);
   const leadImage = firstAttraction.locator(".experience-card__photo img");
   await expect(leadImage).toBeVisible();
+  // A imagem usa loading="lazy"; aproximá-la da viewport antes de exigir o carregamento real.
+  await leadImage.scrollIntoViewIfNeeded();
   await expect
     .poll(() =>
       leadImage.evaluate((image) => {
