@@ -11,6 +11,7 @@ import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverv
 import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
 import TripGallery from "../../components/TripGallery/TripGallery.astro";
+import Chip from "../../components/Chip/Chip.astro";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places, budgetItems } =
@@ -401,64 +402,10 @@ const transportModeLabel = (value?: string) =>
           {tripHeader.subtitle && <p class="trip-hero__subtitle">{tripHeader.subtitle}</p>}
           {tripHeader.summary && <p class="trip-hero__summary">{tripHeader.summary}</p>}
           <div class="trip-summary-chips" aria-label="Resumo da viagem">
-            <span
-              class="atlas-chip"
-              data-summary-chip="period"
-              role="group"
-              aria-label={formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}
-            >
-              <img
-                class="atlas-chip__icon"
-                src="/trip-planner/assets/icons/calendar-check.svg"
-                alt=""
-                aria-hidden="true"
-              />
-              <strong class="atlas-chip__value">
-                {formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}
-              </strong>
-            </span>
-            <span
-              class="atlas-chip"
-              data-summary-chip="nights"
-              role="group"
-              aria-label={`${totalNights} noites`}
-            >
-              <img
-                class="atlas-chip__icon"
-                src="/trip-planner/assets/icons/moon.svg"
-                alt=""
-                aria-hidden="true"
-              />
-              <strong class="atlas-chip__value">{totalNights} noites</strong>
-            </span>
-            <span
-              class="atlas-chip"
-              data-summary-chip="stays"
-              role="group"
-              aria-label={`${plannedStayGroups.length} hospedagens`}
-            >
-              <img
-                class="atlas-chip__icon"
-                src="/trip-planner/assets/icons/bed.svg"
-                alt=""
-                aria-hidden="true"
-              />
-              <strong class="atlas-chip__value">{plannedStayGroups.length} hospedagens</strong>
-            </span>
-            <span
-              class="atlas-chip"
-              data-summary-chip="budget"
-              role="group"
-              aria-label={budgetLabel}
-            >
-              <img
-                class="atlas-chip__icon"
-                src="/trip-planner/assets/icons/price-tag.svg"
-                alt=""
-                aria-hidden="true"
-              />
-              <strong class="atlas-chip__value">{budgetLabel}</strong>
-            </span>
+            <Chip summaryKind="period" icon="/trip-planner/assets/icons/calendar-check.svg" value={formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)} />
+            <Chip summaryKind="nights" icon="/trip-planner/assets/icons/moon.svg" value={`${totalNights} noites`} />
+            <Chip summaryKind="stays" icon="/trip-planner/assets/icons/bed.svg" value={`${plannedStayGroups.length} hospedagens`} />
+            <Chip summaryKind="budget" icon="/trip-planner/assets/icons/price-tag.svg" value={budgetLabel} />
           </div>
         </Fragment>
         <Fragment slot="opening-gallery">
