@@ -506,3 +506,16 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Preservados os estilos antigos em `assets/main.scss`, pois o include Liquid continua sendo consumidor.
 - Adicionado teste estrutural que confirma a folha local Astro, a ausência da família legada na folha global Astro e sua preservação em `main.scss`.
 - Nenhum conteúdo, markup, dado, token ou componente de domínio foi alterado. A integração da implementação Astro VisaCard permanece pendente de migração de consumidor.
+
+
+## 9.23 Isolamento de TransportComparison
+
+**Branch:** `refactor/issue-496-transport-comparison-css`.
+
+- Auditoria confirmou consumidor real: `apps/astro-preview/src/pages/egito/index.astro` importa e renderiza `TransportComparison.astro` na seção de transporte local.
+- O componente importa `TransportComparison.css` e usa exclusivamente classes `.astro-transport-comparison*` e `.astro-transport-option*`.
+- `editorial-contracts.css` ainda continha as famílias antigas `.transport-card*`, `.transport-options` e `.transport-option*`, que não correspondem ao markup Astro; eram contratos legados ainda mantidos em `assets/main.scss`.
+- Removidas somente as regras antigas dessas famílias da folha global Astro, incluindo breakpoints e o seletor combinado `.transport-summary__status, .transport-card__status` ajustado para preservar `.transport-summary__status`.
+- Preservadas as regras equivalentes em `assets/main.scss`. Nenhum dado, markup, conteúdo, token, componente ou CSS local foi alterado.
+- Adicionado teste Playwright estrutural que confirma o consumidor Egito, a ausência dos seletores legados na folha global Astro e sua preservação em `main.scss`.
+- A comparação visual e a suíte completa dependem da CI desta PR.
