@@ -28,16 +28,16 @@ def test_attraction_delegates_indicator_markup_to_the_shared_component():
 
 
 def test_indicator_owns_its_structure_accessibility_and_visual_styles():
-    for selector in (
-        ".atlas-indicator {",
-        ".atlas-indicator__content {",
-        ".atlas-indicator__label {",
-        ".atlas-indicator__value {",
-        ".atlas-indicator__note {",
-        ".atlas-indicator__icon {",
+    for class_name in (
+        "atlas-indicator",
+        "atlas-indicator__content",
+        "atlas-indicator__label",
+        "atlas-indicator__value",
+        "atlas-indicator__note",
+        "atlas-indicator__icon",
     ):
-        assert selector in INDICATOR
-        assert selector in INDICATOR_CSS
+        assert class_name in INDICATOR
+        assert f".{class_name} {{" in INDICATOR_CSS
     assert 'role="group"' in INDICATOR
     assert "aria-label={accessibleLabel}" in INDICATOR
 
