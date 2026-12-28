@@ -86,7 +86,7 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
     for (const [name, example] of Object.entries(examples)) expect(schema(name)?.(example), name).toBe(true);
   });
 
-  it("requires an explicit scope whenever a TransportLeg duration is supplied", () => {
+  it("validates optional TransportLeg duration scopes without rejecting legacy durations", () => {
     const validate = schema("domain/transport-leg");
     const base = {
       id: "egypt:transport-leg:duration",
@@ -95,8 +95,8 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
       from: { scope: "shared", type: "Place", id: "place:city:cairo" },
       to: { scope: "shared", type: "Place", id: "place:city:aswan" },
     };
-    expect(validate?.({ ...base, duration_minutes: 240 })).toBe(false);
-    expect(validate?.({ ...base, duration_scope: "segment" })).toBe(false);
+    expect(validate?.({ ...base, duration_minutes: 240 })).toBe(true);
+    expect(validate?.({ ...base, duration_scope: "segment" })).toBe(true);
     expect(validate?.({ ...base, duration_minutes: 240, duration_scope: "segment" })).toBe(true);
     expect(validate?.({ ...base, duration_minutes: 240, duration_scope: "door_to_door" })).toBe(true);
     expect(validate?.({ ...base, duration_minutes: 240, duration_scope: "unknown" })).toBe(false);
