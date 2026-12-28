@@ -3,30 +3,55 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ATTRACTION = (ROOT / "apps/astro-preview/src/components/Attraction/Attraction.astro").read_text(encoding="utf-8")
+INDICATOR = (ROOT / "apps/astro-preview/src/components/Indicator/Indicator.astro").read_text(encoding="utf-8")
+INDICATOR_CSS = (ROOT / "apps/astro-preview/src/components/Indicator/Indicator.css").read_text(encoding="utf-8")
 ATTRACTION_CSS = (ROOT / "apps/astro-preview/src/components/Attraction/Attraction.css").read_text(encoding="utf-8")
 SHARED_CSS = (ROOT / "apps/astro-preview/src/styles/editorial-contracts.css").read_text(encoding="utf-8")
 
 
-def test_attraction_indicators_use_the_shared_atlas_indicator_contract():
-    assert 'class="atlas-indicator"' in ATTRACTION
-    assert 'class="atlas-indicator__content"' in ATTRACTION
-    assert 'class="atlas-indicator__label"' in ATTRACTION
-    assert 'class="atlas-indicator__value"' in ATTRACTION
-    assert 'class="atlas-indicator__note"' in ATTRACTION
-    assert 'class="atlas-indicator__icon"' in ATTRACTION
-    assert 'role="group"' in ATTRACTION
-    assert 'data-testid="attraction-indicator"' in ATTRACTION
+def test_indicator_is_a_reusable_astro_component_with_a_typed_presentation_api():
+    assert 'import Indicator from "../Indicator/Indicator.astro";' in ATTRACTION
+    assert "interface Props" in INDICATOR
+    assert "label: string;" in INDICATOR
+    assert "value: string | number;" in INDICATOR
+    assert "icon?: string;" in INDICATOR
+    assert "note?: string;" in INDICATOR
+    assert 'import "./Indicator.css";' in INDICATOR
 
 
-def test_attraction_no_longer_uses_the_incompatible_legacy_stat_markup():
-    assert 'class="experience-card__stat"' not in ATTRACTION
-    assert 'class="experience-card__stat-heading"' not in ATTRACTION
-    assert ".atlas-indicator {" in SHARED_CSS
-    assert ".atlas-indicator__content {" in SHARED_CSS
-    assert ".atlas-indicator__icon {" in SHARED_CSS
+def test_attraction_delegates_indicator_markup_to_the_shared_component():
+    assert "<Indicator" in ATTRACTION
+    assert 'testId="attraction-indicator"' in ATTRACTION
+    assert 'class="atlas-indicator"' not in ATTRACTION
+    assert 'class="atlas-indicator__content"' not in ATTRACTION
+    assert 'class="atlas-indicator__label"' not in ATTRACTION
 
 
-def test_attraction_text_glyph_icons_keep_the_shared_icon_column_alignment():
-    rule = ATTRACTION_CSS.split(".experience-card .atlas-indicator__icon {", 1)[1].split("}", 1)[0]
-    assert "display: grid" in rule
-    assert "place-items: center" in rule
+def test_indicator_owns_its_structure_accessibility_and_visual_styles():
+    for selector in (
+        ".atlas-indicator {",
+        ".atlas-indicator__content {",
+        ".atlas-indicator__label {",
+        ".atlas-indicator__value {",
+        ".atlas-indicator__note {",
+        ".atlas-indicator__icon {",
+    ):
+        assert selector in INDICATOR
+        assert selector in INDICATOR_CSS
+    assert 'role="group"' in INDICATOR
+    assert "aria-label={accessibleLabel}" in INDICATOR
+
+
+def test_indicator_styles_are_not_duplicated_in_global_editorial_contracts():
+    assert ".atlas-indicator {" not in SHARED_CSS
+    assert ".atlas-indicator__content {" not in SHARED_CSS
+    assert ".atlas-indicator__label {" not in SHARED_CSS
+    assert ".atlas-indicator__value {" not in SHARED_CSS
+    assert ".atlas-indicator__note {" not in SHARED_CSS
+    assert ".atlas-indicator__icon {" not in SHARED_CSS
+
+
+def test_attraction_collection_layout_remains_owned_by_attraction():
+    assert ".experience-card__stats {" in ATTRACTION_CSS
+    assert ".experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child)" in ATTRACTION_CSS
+    assert ".experience-card__stats {" not in SHARED_CSS
