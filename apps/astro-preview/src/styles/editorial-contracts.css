@@ -883,33 +883,33 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   border-top: 1px solid var(--ds-semantic-color-border-subtle);
   color: var(--ds-semantic-color-circuit); font-size: .72rem; font-weight: 700; line-height: 1.45;
 }
-.day-trip-overview { margin: 1.25rem 0 .5rem; }
-.day-trip-overview__heading {
+.excursion-overview { margin: 1.25rem 0 .5rem; }
+.excursion-overview__heading {
   display: flex; flex-direction: column; align-items: flex-start; gap: var(--ds-semantic-space-xs); margin-bottom: var(--ds-semantic-space-md);
 }
-.day-trip-overview__heading h3 { margin: .15rem 0 0; color: var(--ds-semantic-color-text-primary); font-family: var(--ds-semantic-font-family-display); font-size: 1.25rem; }
-.day-trip-overview__heading > p { margin: 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-compact); }
-.day-trip-overview__grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: .65rem; }
-.day-trip-overview__card {
+.excursion-overview__heading h3 { margin: .15rem 0 0; color: var(--ds-semantic-color-text-primary); font-family: var(--ds-semantic-font-family-display); font-size: 1.25rem; }
+.excursion-overview__heading > p { margin: 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-compact); }
+.excursion-overview__grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); gap: .65rem; }
+.excursion-overview__card {
   min-width: 0; padding: .85rem .95rem; border: 1px solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-lg); background: var(--ds-semantic-color-surface-card);
 }
-.day-trip-overview__card--optional { border-style: dashed; border-color: var(--ds-semantic-color-circuit); }
-.day-trip-overview__card--suggestion { border-style: dashed; }
-.day-trip-overview__topline { display: flex; align-items: flex-start; justify-content: space-between; gap: .65rem; }
-.day-trip-overview__route { min-width: 0; color: var(--ds-semantic-color-text-secondary); font-size: .68rem; font-weight: 750; letter-spacing: .035em; }
-.day-trip-overview__period {
+.excursion-overview__card--optional { border-style: dashed; border-color: var(--ds-semantic-color-circuit); }
+.excursion-overview__card--suggestion { border-style: dashed; }
+.excursion-overview__topline { display: flex; align-items: flex-start; justify-content: space-between; gap: .65rem; }
+.excursion-overview__route { min-width: 0; color: var(--ds-semantic-color-text-secondary); font-size: .68rem; font-weight: 750; letter-spacing: .035em; }
+.excursion-overview__period {
   flex: 0 0 auto; padding: .2rem .5rem; border: 1px solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-pill); color: var(--ds-semantic-color-text-primary);
   background: var(--ds-semantic-color-surface-soft); font-size: .65rem; font-weight: 750; white-space: nowrap;
 }
-.day-trip-overview__card h4 { margin: .55rem 0 .25rem; color: var(--ds-semantic-color-text-primary); font-size: 1rem; }
-.day-trip-overview__card > p { margin: 0; color: var(--ds-semantic-color-text-secondary); font-size: .8rem; line-height: 1.5; }
-.day-trip-overview__footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .45rem; margin-top: .7rem; }
-.day-trip-overview__status { color: var(--ds-semantic-color-accent-strong); font-size: .67rem; font-weight: 750; }
-.day-trip-overview__card--optional .day-trip-overview__status { color: var(--ds-semantic-color-circuit); }
-.day-trip-overview__card--suggestion .day-trip-overview__status { color: var(--ds-semantic-color-text-secondary); }
-.day-trip-overview__footer a { font-size: .72rem; font-weight: 700; }
+.excursion-overview__card h4 { margin: .55rem 0 .25rem; color: var(--ds-semantic-color-text-primary); font-size: 1rem; }
+.excursion-overview__card > p { margin: 0; color: var(--ds-semantic-color-text-secondary); font-size: .8rem; line-height: 1.5; }
+.excursion-overview__footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .45rem; margin-top: .7rem; }
+.excursion-overview__status { color: var(--ds-semantic-color-accent-strong); font-size: .67rem; font-weight: 750; }
+.excursion-overview__card--optional .excursion-overview__status { color: var(--ds-semantic-color-circuit); }
+.excursion-overview__card--suggestion .excursion-overview__status { color: var(--ds-semantic-color-text-secondary); }
+.excursion-overview__footer a { font-size: .72rem; font-weight: 700; }
 
 
 .trip-transfer__icon { font-size: 1.35rem; line-height: 1; }

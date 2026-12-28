@@ -2,7 +2,7 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import EditorialSections from "../../components/EditorialSections.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
-import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.astro";
+import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
 import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 
@@ -12,7 +12,7 @@ const hero = media.find((item) => item.role === "hero");
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const circuit = visitGroups.find((item) => item.groupType === "itinerary_circuit");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
-const dayTripOverviewItems = dayTrips.map((item) => ({ id: item.id, origin: item.parentGroupTitle ?? "Base de origem", destination: item.title, returnTo: item.parentGroupTitle ?? "Base de origem", durationLabel: item.durationLabel, summary: item.notes, statusState: item.statusState ?? "suggestion", href: `#day-trip-${item.id}` }));
+const excursionOverviewItems = dayTrips.map((item) => ({ id: item.id, origin: item.parentGroupTitle ?? "Base de origem", destination: item.title, returnTo: item.parentGroupTitle ?? "Base de origem", durationLabel: item.durationLabel, summary: item.notes, statusState: item.statusState ?? "suggestion", href: `#day-trip-${item.id}` }));
 const cityBasePanels = bases.map((base) => {
   const basePlaceId = base.places[0]?.id;
   const refsOf = (item: Record<string, any>) => Array.isArray(item.subject_refs) ? item.subject_refs : [];
@@ -128,7 +128,7 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
       <IntercityRoute items={intercityRouteItems} label="Sequência geográfica de cidades-base e deslocamentos em Marrocos" />
     </section>
 
-    <DayTripOverview items={dayTripOverviewItems} title="Bate-voltas e extensões" description="Resumo das visitas fora das cidades-base. As fichas completas ficam na aba da cidade de origem." />
+    <ExcursionOverview items={excursionOverviewItems} title="Bate-voltas e extensões" description="Resumo das visitas fora das cidades-base. As fichas completas ficam na aba da cidade de origem." />
 
     <section class="trip-route" aria-labelledby="calendar-title">
       <div class="catalog-heading"><div><h2 id="calendar-title">Calendário da viagem</h2><p>18 dias-base e até dois dias opcionais de contingência; nenhum deles acrescenta noites automaticamente.</p></div></div>

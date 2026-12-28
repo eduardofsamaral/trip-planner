@@ -29,22 +29,22 @@ const statusLabels = {
 };
 ---
 {items.length > 0 && (
-  <section class="day-trip-overview" aria-labelledby="day-trip-overview-title" data-testid="day-trip-overview">
-    <div class="day-trip-overview__heading">
-      <h3 id="day-trip-overview-title">{title}</h3>
+  <section class="excursion-overview" aria-labelledby="excursion-overview-title" data-testid="excursion-overview">
+    <div class="excursion-overview__heading">
+      <h3 id="excursion-overview-title">{title}</h3>
       <p>{description}</p>
     </div>
-    <div class="day-trip-overview__grid">
+    <div class="excursion-overview__grid">
       {items.map((item) => (
-        <article class:list={["day-trip-overview__card", `day-trip-overview__card--${item.statusState}`]} data-testid="day-trip-summary-card">
-          <div class="day-trip-overview__topline">
-            <strong class="day-trip-overview__route">{item.origin} → {item.destination} → {item.returnTo ?? item.origin}</strong>
-            {item.durationLabel && <span class="day-trip-overview__period">{item.durationLabel}</span>}
+        <article class:list={["excursion-overview__card", `excursion-overview__card--${item.statusState}`]} data-testid="excursion-overview-card">
+          <div class="excursion-overview__topline">
+            <strong class="excursion-overview__route">{item.origin} → {item.destination} → {item.returnTo ?? item.origin}</strong>
+            {item.durationLabel && <span class="excursion-overview__period">{item.durationLabel}</span>}
           </div>
           <h4>{item.destination}</h4>
           {item.summary && <p>{item.summary}</p>}
-          <div class="day-trip-overview__footer">
-            <span class="day-trip-overview__status">{statusLabels[item.statusState]}</span>
+          <div class="excursion-overview__footer">
+            <span class="excursion-overview__status">{statusLabels[item.statusState]}</span>
             {item.href && <a href={item.href}>Ver detalhes da excursão</a>}
           </div>
         </article>

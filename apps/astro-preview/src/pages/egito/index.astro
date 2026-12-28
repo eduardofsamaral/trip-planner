@@ -6,14 +6,15 @@ import TripPageTemplate from "../../components/TripPageTemplate.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
 import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSummary.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
-import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.astro";
+import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
 import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, editorialPreviewItems, media, coverage, places, budgetItems } = document;
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
-const dayTripOverviewItems = dayTrips.map((item) => ({ id: item.id, origin: item.parentGroupTitle ?? "Base de origem", destination: item.title, returnTo: item.parentGroupTitle ?? "Base de origem", durationLabel: item.durationLabel, summary: item.notes, statusState: item.statusState ?? "suggestion", href: `#day-trip-${item.id}` }));
+const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
+const excursionOverviewItems = dayTrips.map((item) => ({ id: item.id, origin: item.parentGroupTitle ?? "Base de origem", destination: item.title, returnTo: item.parentGroupTitle ?? "Base de origem", durationLabel: item.durationLabel, summary: item.notes, statusState: item.statusState ?? "suggestion", href: `#day-trip-${item.id}` }));
 const excursionCardItems = dayTrips.map((group) => {
   const base = bases.find((candidate) => candidate.id === group.parentGroupId);
   const basePlaceId = base?.places[0]?.id ?? "";
@@ -39,7 +40,6 @@ const transitConnections = visitGroups.filter((item) => item.groupType === "tran
 const hero = media.find((item) => item.id === "egypt-2027:media-usage:cover");
 const gallery = media.filter((item) => item.role === "gallery" && (item.position ?? 0) > 1).sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
 const cityEditorialItems = editorialItems.filter((item) => item.type === "CityEditorial");
-const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
 const transversalItems = editorialItems.filter((item) => ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)));
 const cityBasePanels = bases.map((base) => {
   const basePlaceId = base.places[0]?.id;
@@ -243,7 +243,7 @@ const transportModeLabel = (value?: string) => ({
             </div>
           </section>
 
-          <DayTripOverview items={dayTripOverviewItems} />
+          <ExcursionOverview items={excursionOverviewItems} />
 
           <section class="trip-route" aria-labelledby="intercity-title">
             <div class="trip-route__heading">
