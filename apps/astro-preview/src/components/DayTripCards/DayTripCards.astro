@@ -1,0 +1,41 @@
+---
+type DayTripCardItem = {
+  id: string;
+  title: string;
+  notes?: string;
+  destinationNames: string[];
+  durationLabel?: string;
+  statusState?: "primary" | "optional" | "suggestion";
+};
+
+interface Props {
+  items: DayTripCardItem[];
+  title?: string;
+  label?: string;
+}
+
+const { items, title = "Bate-voltas e excursões", label = "Visitas a partir da cidade-base" } = Astro.props;
+const statusLabels = {
+  primary: "Roteiro principal",
+  optional: "Extensão opcional",
+  suggestion: "Sugestão",
+};
+---
+{items.length > 0 && (
+  <section class="day-trip-overview day-trip-cards" aria-label={label} data-testid="day-trip-cards">
+    <h4>{title}</h4>
+    <div class="day-trip-overview__grid">
+      {items.map((item) => (
+        <article class:list={["day-trip-overview__card", item.statusState && `day-trip-overview__card--${item.statusState}`]} data-testid="day-trip-card" data-day-trip-id={item.id}>
+          <div class="day-trip-overview__topline">
+            <h4>{item.title}</h4>
+            {item.durationLabel && <span class="day-trip-overview__period">{item.durationLabel}</span>}
+          </div>
+          {item.notes && <p>{item.notes}</p>}
+          {item.destinationNames.length > 0 && <span class="day-trip-overview__route">{item.destinationNames.join(" · ")}</span>}
+          {item.statusState && <span class="day-trip-overview__status">{statusLabels[item.statusState]}</span>}
+        </article>
+      ))}
+    </div>
+  </section>
+)}

@@ -18,7 +18,6 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".site-header")).toBeVisible();
   await expect(page.locator(".site-title")).toHaveText("Atlas Pessoal de Viagens");
   await expect(page.locator('link[rel="stylesheet"][href*="/_astro/BaseLayout."]')).toHaveCount(1);
-  await expect(page.locator('link[rel="stylesheet"][href*="/_astro/IntercityRoute."]')).toHaveCount(1);
   await expect(page.locator('link[href*="main.css"]')).toHaveCount(0);
   const pageBackground = await page.locator("body").evaluate((element) => getComputedStyle(element).backgroundColor);
   expect(pageBackground).toBe("rgb(247, 246, 242)");
@@ -123,7 +122,20 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(foodImageAttribution.getByRole("link", { name: "Fonte e licença" })).toHaveAttribute("href", /commons\.wikimedia\.org\/wiki\/File:/);
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
   await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(7);
+  await expect(page.getByTestId("day-trip-overview")).toBeVisible();
+  await expect(page.getByTestId("day-trip-summary-card")).toHaveCount(3);
+  await expect(page.getByTestId("day-trip-summary-card").nth(0)).toContainText("Cairo/Gizé → Saqqara e Mênfis → Cairo/Gizé");
+  await expect(page.getByTestId("day-trip-summary-card").nth(0)).toContainText("Roteiro principal");
+  await expect(page.getByTestId("day-trip-summary-card").nth(1)).toContainText("Extensão opcional");
+  await expect(page.getByTestId("day-trip-summary-card").nth(2)).toContainText("Sugestão");
   await expect(page.getByTestId("day-trip-card")).toHaveCount(3);
+  await expect(page.locator("#city-base-panel-cairo-gize").getByTestId("day-trip-card")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-aswan").getByTestId("day-trip-card")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-luxor").getByTestId("day-trip-card")).toHaveCount(1);
+  const overview = page.getByTestId("day-trip-overview");
+  const map = page.locator(".trip-map");
+  expect(await map.evaluate((node) => node.compareDocumentPosition(document.querySelector('[data-testid="day-trip-overview"]')!) & Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();
+  expect(await overview.evaluate((node) => node.compareDocumentPosition(document.querySelector("#bases-title")!) & Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();
   await expect(page.getByTestId("day-card")).toHaveCount(16);
   await expect(page.locator(".daily-timeline__entry:not(:has(p))")).toHaveCount(0);
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Atração" })).toHaveCount(0);

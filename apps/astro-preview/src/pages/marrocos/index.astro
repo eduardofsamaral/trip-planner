@@ -2,6 +2,7 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import EditorialSections from "../../components/EditorialSections.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
+import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 
 const { document, publicationPlan } = loadMoroccoPreview();
@@ -10,6 +11,7 @@ const hero = media.find((item) => item.role === "hero");
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const circuit = visitGroups.find((item) => item.groupType === "itinerary_circuit");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
+const dayTripOverviewItems = dayTrips.map((item) => ({ id: item.id, origin: item.parentGroupTitle ?? "Base de origem", destination: item.title, returnTo: item.parentGroupTitle ?? "Base de origem", durationLabel: item.durationLabel, summary: item.notes, statusState: item.statusState ?? "suggestion" }));
 const intercityStages = routeStages.filter((stage) => stage.sequence > 4);
 const routeOrder = ["marrakech", "atlas-sahara", "fez", "rabat", "casablanca"];
 const routeGroups = routeOrder.flatMap((id) => { const group = visitGroups.find((item) => item.id.endsWith(":" + id)); return group ? [group] : []; });
@@ -96,16 +98,7 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
       <IntercityRoute items={intercityRouteItems} label="Sequência geográfica de cidades-base e deslocamentos em Marrocos" />
     </section>
 
-    <section class="day-trip-overview" aria-labelledby="day-trips-title">
-      <div class="day-trip-overview__heading"><p class="section-eyebrow">Visitas a partir das bases</p><h2 id="day-trips-title">Bate-voltas</h2></div>
-      <div class="day-trip-overview__grid" data-testid="day-trip-list">
-        {dayTrips.map((group) => (
-          <article class="day-trip-overview__card" data-testid="day-trip-card">
-            <h3>{group.title}</h3><p>{group.notes}</p><span class="day-trip-overview__route">{group.places.map((place) => place.name).join(" · ")}</span>
-          </article>
-        ))}
-      </div>
-    </section>
+    <DayTripOverview items={dayTripOverviewItems} title="Bate-voltas e extensões" description="Resumo das visitas fora das cidades-base. As fichas completas e a logística ficam no painel da cidade de origem." />
 
     <section class="trip-route" aria-labelledby="calendar-title">
       <div class="catalog-heading"><div><h2 id="calendar-title">Calendário da viagem</h2><p>18 dias-base e até dois dias opcionais de contingência; nenhum deles acrescenta noites automaticamente.</p></div></div>
