@@ -424,7 +424,12 @@ const transportModeLabel = (value?: string) =>
           </div>
         </Fragment>
         <Fragment slot="opening-gallery">
-          <TripGallery images={hero ? [hero, ...gallery] : gallery} variant="opening" label="Galeria do roteiro do Egito" testId="trip-gallery" />
+          <TripGallery
+            images={hero ? [hero, ...gallery] : gallery}
+            variant="opening"
+            label="Galeria do roteiro do Egito"
+            testId="trip-gallery"
+          />
         </Fragment>
         <Fragment slot="route">
           <section class="trip-route" aria-labelledby="map-title">

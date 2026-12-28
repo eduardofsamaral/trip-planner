@@ -269,7 +269,14 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
           </div>
         </div>
       </div>
-      {hero && <TripGallery images={[hero]} variant="single" label="Imagem de abertura de Marrocos" testId="morocco-hero-gallery" />}
+      {hero && (
+        <TripGallery
+          images={[hero]}
+          variant="single"
+          label="Imagem de abertura de Marrocos"
+          testId="morocco-hero-gallery"
+        />
+      )}
     </section>
 
     <aside
@@ -395,7 +402,12 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
             <p>Imagens preservadas com créditos e licenças de origem.</p>
           </div>
         </div>
-        <TripGallery images={gallery} variant="collection" label="Paisagens do percurso" testId="morocco-gallery" />
+        <TripGallery
+          images={gallery}
+          variant="collection"
+          label="Paisagens do percurso"
+          testId="morocco-gallery"
+        />
       </section>
     )}
 

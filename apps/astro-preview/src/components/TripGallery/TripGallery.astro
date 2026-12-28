@@ -18,6 +18,7 @@ const { images, variant = "opening", label = "Galeria de imagens", testId } = As
 const visibleImages = images.filter((image) => Boolean(image?.uri));
 const isEditorialOpening = variant === "opening";
 ---
+
 {visibleImages.length > 0 && (
   <div
     class:list={["trip-gallery", `trip-gallery--${variant}`]}
@@ -27,7 +28,12 @@ const isEditorialOpening = variant === "opening";
     data-component="trip-gallery"
   >
     {visibleImages.map((image, index) => (
-      <figure class:list={["trip-gallery__item", index === 0 && isEditorialOpening && "trip-gallery__item--lead"]}>
+      <figure
+        class:list={[
+          "trip-gallery__item",
+          index === 0 && isEditorialOpening && "trip-gallery__item--lead",
+        ]}
+      >
         <img
           src={image.uri}
           alt={image.alt}
@@ -35,16 +41,29 @@ const isEditorialOpening = variant === "opening";
           fetchpriority={index === 0 && isEditorialOpening ? "high" : undefined}
         />
         {(image.caption || image.credit || image.license) && (
-          <figcaption class:list={["trip-gallery__caption", (isEditorialOpening || variant === "single") && "trip-gallery__caption--overlay"]}>
+          <figcaption
+            class:list={[
+              "trip-gallery__caption",
+              (isEditorialOpening || variant === "single") && "trip-gallery__caption--overlay",
+            ]}
+          >
             {isEditorialOpening ? (
               <>
                 {image.caption && <strong>{image.caption}</strong>}
                 {(image.credit || image.license) && (
-                  <small>{image.credit}{image.credit && image.license ? " · " : ""}{image.license}</small>
+                  <small>
+                    {image.credit}
+                    {image.credit && image.license ? " · " : ""}
+                    {image.license}
+                  </small>
                 )}
               </>
             ) : (
-              <>{image.caption}{image.credit ? " · " + image.credit : ""}{image.license ? " · " + image.license : ""}</>
+              <>
+                {image.caption}
+                {image.credit ? " · " + image.credit : ""}
+                {image.license ? " · " + image.license : ""}
+              </>
             )}
           </figcaption>
         )}
