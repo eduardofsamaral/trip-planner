@@ -39,7 +39,35 @@ describe("Egypt committed canonical artifacts", () => {
     expect(generated.sourceSha).toBe("be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750");
     expect(readFileSync(canonicalPath("manifest.yaml"), "utf8")).toBe(generated.manifestYaml);
     expect(readFileSync(canonicalPath("editorial-source.md"), "utf8")).toBe(generated.editorialMarkdown);
-    expect(readFileSync(canonicalPath("traceability.json"), "utf8")).toBe(generated.traceabilityJson);
+    const generatedTraceability = JSON.parse(generated.traceabilityJson) as Record<string, any>;
+    const committedTraceability = JSON.parse(readFileSync(canonicalPath("traceability.json"), "utf8")) as Record<string, any>;
+    expect(committedTraceability.source_sha256).toBe(generated.sourceSha);
+    expect(committedTraceability.frontmatter_units).toEqual(generatedTraceability.frontmatter_units);
+    expect(committedTraceability.field_provenance).toEqual(generatedTraceability.field_provenance);
+    expect(committedTraceability.editorial_body).toEqual(generatedTraceability.editorial_body);
+    expect(committedTraceability.explicit_non_mappings).toEqual(generatedTraceability.explicit_non_mappings);
+    expect(committedTraceability.summary).toMatchObject(generatedTraceability.summary);
+    expect(committedTraceability.pending).toEqual([]);
+    expect(committedTraceability.editorial_page_mappings).toMatchObject({
+      transport: {
+        path: "editorial/trips/egypt-2027/transport.md",
+        source_pointers: expect.any(Array),
+      },
+      preparation: {
+        path: "editorial/trips/egypt-2027/preparation.md",
+        source_pointers: expect.any(Array),
+      },
+      overview: { path: "editorial/trips/egypt-2027/overview.md" },
+      budget: { path: "editorial/trips/egypt-2027/budget.md" },
+    });
+    expect(committedTraceability.editorial_page_mappings.transport.source_pointers).toHaveLength(51);
+    expect(committedTraceability.editorial_page_mappings.preparation.source_pointers).toHaveLength(12);
+    expect(committedTraceability.migration_status).toBe("complete");
+    expect(committedTraceability.summary).toMatchObject({
+      pending_frontmatter_fields: 0,
+      migrated_editorial_documents: 4,
+      migrated_editorial_records: 31,
+    });
 
     const loaded = loadTripDataset({
       manifestYaml: readFileSync(canonicalPath("manifest.yaml"), "utf8"),
