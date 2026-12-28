@@ -47,6 +47,14 @@ jobs:
         run: npm ci --no-audit --no-fund
         working-directory: apps/astro-preview
 
+      - name: Install formatting tools
+        run: npm run format:install
+        working-directory: apps/astro-preview
+
+      - name: Verify source formatting
+        run: npm run format:check
+        working-directory: apps/astro-preview
+
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
         working-directory: apps/astro-preview
