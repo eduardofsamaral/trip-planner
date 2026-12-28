@@ -81,3 +81,20 @@ permalink: /metodo/matriz-migracao-roteiros/
 - **18/12/2026:** inventário inicial dos 16 documentos e definição do Marrocos como piloto. O Egito permanece como referência e não será reescrito nesta etapa.
 - **18/12/2026:** primeira migração do Marrocos integrada; auditoria posterior identificou lacunas de galeria, mapa integrado, redundâncias e exposição de matrizes internas. A conclusão do piloto foi reaberta para revisão editorial em PR independente.
 - **18/12/2026:** revisão do método após constatação de que a migração preservava conteúdo, mas não exigia classificação semântica nem decisão de apresentação por unidade. Marrocos permanece piloto não aprovado até concluir inventário semântico, mapa conteúdo → apresentação e auditoria de densidade visual.\n- **27/12/2026:** o Publication Plan do Egito passa a declarar as 15 fichas editoriais tipadas existentes como `migrated`; o preview exibe as fichas e mantém o estado `partial` porque o inventário dos cinco blocos ainda não está completo.
+
+
+## Regra universal aplicada durante cada migração
+
+As regras de domínio, modelagem, apresentação, conteúdo e validação são universais para os 16 roteiros e não dependem do estado de migração. A migração de cada roteiro deve adequá-lo integralmente às regras vigentes. Não haverá um padrão legado permanente, nem alterações transversais antecipadas nos roteiros ainda não migrados. A adequação ocorre no lote da migração individual, preservando conteúdo, fontes, decisões e estados válidos.
+
+### Auditoria obrigatória na migração
+
+- [ ] Domínio: cada fato possui entidade canônica e fonte única de verdade.
+- [ ] Modelagem: atributos e relações estruturadas não foram mantidos como texto ou sections por conveniência.
+- [ ] Excursões: Excursion representa o bate-volta; Place, cada localidade; AttractionEditorial, cada ponto específico visitado.
+- [ ] Apresentação: atrações da excursão aparecem agrupadas por localidade dentro do card da excursão, não na cidade-base.
+- [ ] Integridade: cada atração aparece uma única vez; conteúdo, mídias, licenças, custos e fontes foram preservados.
+- [ ] Estados: sugestões, alternativas, pendências e confirmações mantêm seu estado original.
+- [ ] Validação: schemas, composição, testes de domínio e preview cobrem as regras aplicáveis em desktop e mobile.
+
+A regra não autoriza migrar antecipadamente roteiros fora da onda ou do escopo aprovado. Ela define o critério obrigatório a ser aplicado quando cada roteiro entrar em migração.
