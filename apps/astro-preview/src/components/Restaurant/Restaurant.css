@@ -26,7 +26,7 @@
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-extrabold);
-  letter-spacing: 0.09em;
+  letter-spacing: 0.09em; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
   text-transform: uppercase;
 }
 .restaurant-card--compact .restaurant-card__restaurant-overview {
@@ -53,20 +53,20 @@
   border-radius: 0;
 }
 .restaurant-card--compact .restaurant-card__photo--fallback {
-  background: #e9dfc8;
+  background: #e9dfc8; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
 }
 .restaurant-card--compact .restaurant-card__lead {
   align-self: start;
   margin: 0.15rem 0 0;
   color: var(--ds-semantic-color-text-primary);
-  font-size: 0.92rem;
-  line-height: 1.55;
+  font-size: 0.92rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
+  line-height: 1.55; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
 }
 .restaurant-card--compact .restaurant-card__restaurant-credit {
   margin: 0.35rem 0 0.75rem;
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs);
-  line-height: 1.4;
+  line-height: 1.4; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
   text-align: left;
 }
 .restaurant-card--compact .restaurant-card__restaurant-credit a {
@@ -103,7 +103,7 @@
   list-style: none;
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-bold);
-  line-height: 1.4;
+  line-height: 1.4; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
 }
 .restaurant-card--compact .restaurant-card__more > summary::-webkit-details-marker {
   display: none;
@@ -133,14 +133,14 @@
   margin: 0.25rem 0 0.5rem;
 }
 .restaurant-card--compact .restaurant-card__detail {
-  font-size: 0.83rem;
-  line-height: 1.55;
+  font-size: 0.83rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
+  line-height: 1.55; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
 }
 .restaurant-card--compact .restaurant-card__detail .info-section__title {
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-extrabold);
-  letter-spacing: 0.06em;
+  letter-spacing: 0.06em; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
   text-transform: uppercase;
 }
 .restaurant-card--compact .restaurant-card__detail .info-section__content p {
@@ -172,10 +172,10 @@
   margin-top: 0.65rem;
   padding: 0.8rem 0.9rem;
   border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: 11px;
+  border-radius: 11px; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
   background: var(--ds-semantic-color-surface-soft);
-  font-size: 0.82rem;
-  line-height: 1.55;
+  font-size: 0.82rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
+  line-height: 1.55; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
 }
 .restaurant-card--compact .restaurant-card__contact .info-section__title,
 .restaurant-card--compact .restaurant-card__sources .info-section__title {
@@ -185,7 +185,7 @@
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-extrabold);
-  letter-spacing: 0.065em;
+  letter-spacing: 0.065em; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
   line-height: var(--ds-semantic-line-height-compact);
   text-transform: uppercase;
 }
@@ -366,7 +366,7 @@
 .restaurant-card--compact .restaurant-card__official-links {
   margin: 0.25rem 0 0;
   gap: 0.35rem 0.8rem;
-  font-size: 0.78rem;
+  font-size: 0.78rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
 }
 .restaurant-card--compact .restaurant-card__eyebrow {
   display: none;

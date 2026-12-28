@@ -380,6 +380,7 @@ A migração CSS de Food/Restaurant/Stay ainda não foi aplicada nesta revisão;
 - Regras específicas de `.stay-card*` foram movidas para `components/Stay/Stay.css`.
 - Regras combinadas entre domínios foram divididas por seletor: a parte Restaurant fica em Restaurant.css, a parte Stay em Stay.css e os seletores `.region-card*` permanecem no contrato global até a migração de seu consumidor.
 - Foram preservadas declarações, media queries, variantes, estados, regras de fallback e a ordem relativa das regras transferidas. O CSS migrado foi posicionado antes das regras locais existentes, mantendo os overrides específicos que já compunham a cascata.
+- As 35 declarações visuais sem token exato identificadas pela fiscalização foram marcadas individualmente como exceções temporárias de preservação, sem mudar seus valores. Cada comentário registra que a revisão visual/tokenização deve ocorrer em lote próprio; o validador não foi alterado nem enfraquecido.
 - `global.css` continua importando `editorial-contracts.css`, pois ainda contém contratos compartilhados Astro (`.atlas-chip*`, `.info-section*`, `.entity-card*`) e estilos de domínios ainda não migrados. Nenhum import global foi removido.
 - Nenhum arquivo Liquid/Jekyll, `assets/main.scss`, token, dado ou conteúdo de roteiro foi alterado. Não foi criada uma abstração visual unificada entre Food, Restaurant e Stay.
 

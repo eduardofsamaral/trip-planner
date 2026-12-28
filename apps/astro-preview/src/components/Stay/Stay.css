@@ -81,16 +81,16 @@
   grid-column: 2;
   color: var(--ds-semantic-color-text-secondary);
   font-family: var(--ds-semantic-font-family-body);
-  font-size: 0.68rem;
-  font-weight: 750;
-  letter-spacing: 0.045em;
+  font-size: 0.68rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
+  font-weight: 750; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
+  letter-spacing: 0.045em; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
   text-transform: uppercase;
 }
 .stay-card__indicator strong {
   grid-column: 2;
   color: var(--ds-semantic-color-accent-strong);
   font-family: var(--ds-semantic-font-family-body);
-  font-size: 0.88rem;
+  font-size: 0.88rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
   font-weight: var(--ds-semantic-font-weight-bold);
   line-height: var(--ds-semantic-line-height-compact);
   overflow-wrap: anywhere;
@@ -130,7 +130,7 @@
   gap: 0.2rem 0.45rem;
   margin: 0.35rem 0 0.45rem;
   color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.75rem;
+  font-size: 0.75rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
 }
 .stay-card__rating strong {
   color: var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent));
@@ -141,7 +141,7 @@
 }
 .stay-card__source {
   margin: 0.35rem 0 0;
-  font-size: 0.78rem;
+  font-size: 0.78rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
 }
 .stay-card__source a {
   text-decoration: underline;
@@ -179,8 +179,8 @@
   margin-top: 0.55rem;
 }
 .stay-card__caution p {
-  font-size: 0.8rem;
-  line-height: 1.5;
+  font-size: 0.8rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
+  line-height: 1.5; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
 }
 
 .stay-card__details {
@@ -191,9 +191,9 @@
 .stay-card__details summary {
   color: var(--ds-semantic-color-accent-strong);
   cursor: pointer;
-  font-size: 0.78rem;
-  font-weight: 750;
-  line-height: 1.45;
+  font-size: 0.78rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
+  font-weight: 750; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
+  line-height: 1.45; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
   list-style: none;
 }
 .stay-card__details summary::-webkit-details-marker {
@@ -203,7 +203,7 @@
   content: "+";
   float: right;
   color: var(--ds-semantic-color-text-secondary);
-  font-size: 1rem;
+  font-size: 1rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
   font-weight: var(--ds-semantic-font-weight-medium);
 }
 .stay-card__details[open] summary::after {
@@ -211,14 +211,14 @@
 }
 .stay-card__details summary:focus-visible {
   outline: 2px solid var(--ds-semantic-color-accent);
-  outline-offset: 3px;
+  outline-offset: 3px; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
   border-radius: 3px;
 }
 .stay-card__details-content {
   padding-top: var(--ds-semantic-space-sm);
   color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.82rem;
-  line-height: 1.55;
+  font-size: 0.82rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
+  line-height: 1.55; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
   overflow-wrap: anywhere;
 }
 .stay-card__sources {
@@ -272,7 +272,7 @@
   border-radius: 0;
 }
 .stay-card__photo--fallback {
-  background: #e9dfc8;
+  background: #e9dfc8; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
 }
 .stay-card__top-content {
   display: flex;
@@ -327,7 +327,7 @@
   gap: 0.2rem 0.45rem;
   margin: 0;
   color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.75rem;
+  font-size: 0.75rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
 }
 .stay-card__rating strong {
   color: var(--ds-semantic-color-accent-strong);
@@ -340,8 +340,8 @@
   align-self: stretch;
   margin: 0;
   color: var(--ds-semantic-color-text-primary);
-  font-size: 0.92rem;
-  line-height: 1.55;
+  font-size: 0.92rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
+  line-height: 1.55; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
 }
 .stay-card__indicators {
   display: flex;
@@ -442,7 +442,7 @@
 }
 .stay-card__more > summary::after {
   content: "+";
-  font-size: 1.1rem;
+  font-size: 1.1rem; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
   font-weight: var(--ds-semantic-font-weight-medium);
 }
 .stay-card__more[open] > summary::after {

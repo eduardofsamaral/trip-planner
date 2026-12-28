@@ -292,7 +292,7 @@
   list-style: none;
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-bold);
-  line-height: 1.4;
+  line-height: 1.4; /* design-token-exception: valor legado transferido sem alteração; não há token de equivalência exata; revisão visual própria pendente. */
 }
 .food-card--dish .food-card__more summary::-webkit-details-marker {
   display: none;
