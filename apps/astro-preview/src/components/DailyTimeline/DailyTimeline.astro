@@ -1,60 +1,135 @@
 ---
 import "./DailyTimeline.css";
 interface Props {
-  days: Array<{ dayNumber: number; kind: string; title: string; localDate?: string; summary?: string; entries: Array<Record<string, any>>; base?: { name: string }; }>;
+  days: Array<{
+    dayNumber: number;
+    kind: string;
+    title: string;
+    localDate?: string;
+    summary?: string;
+    entries: Array<Record<string, any>>;
+    base?: { name: string };
+  }>;
   formatDate: (value?: string) => string;
   transportModeLabel: (value?: string) => string;
 }
 const { days, formatDate, transportModeLabel } = Astro.props;
-const mobilityLegend = (day: Props["days"][number]) => day.entries.flatMap((entry) => {
-  if (entry.kind === "transport") {
-    const mode = transportModeLabel(entry.mode);
-    const route = typeof entry.title === "string" && entry.title !== day.title ? ` · ${entry.title}` : "";
-    return [`${mode === "Aéreo" ? "Voo" : "Transporte"} ${mode.toLowerCase()}${route}`];
-  }
-  if (entry.kind === "excursion") {
-    const destinations = Array.isArray(entry.destinations) ? entry.destinations.map((place: Record<string, any>) => place.name).filter(Boolean).join(", ") : "";
-    return [`Excursão de ${transportModeLabel(entry.transportMode).toLowerCase()}${destinations ? ` · ${destinations}` : ""}`];
-  }
-  if (typeof entry.notes === "string" && entry.notes.startsWith("Modalidade indicada:")) {
-    const label = entry.notes.replace(/^Modalidade indicada:\s*/, "");
-    return [label.charAt(0).toLocaleUpperCase("pt-BR") + label.slice(1)];
-  }
-  return [];
-});
-const mobilityIcon = (label: string) => /voo|aéreo/i.test(label) ? "✈️" : /barco|barca|philae/i.test(label) ? "⛵" : /ônibus|excursão/i.test(label) ? "🚌" : /aeroporto|hospedagem|transfer|motorista|carro/i.test(label) ? "🚐" : "🚶";
+const mobilityLegend = (day: Props["days"][number]) =>
+  day.entries.flatMap((entry) => {
+    if (entry.kind === "transport") {
+      const mode = transportModeLabel(entry.mode);
+      const route =
+        typeof entry.title === "string" && entry.title !== day.title ? ` · ${entry.title}` : "";
+      return [`${mode === "Aéreo" ? "Voo" : "Transporte"} ${mode.toLowerCase()}${route}`];
+    }
+    if (entry.kind === "excursion") {
+      const destinations = Array.isArray(entry.destinations)
+        ? entry.destinations
+            .map((place: Record<string, any>) => place.name)
+            .filter(Boolean)
+            .join(", ")
+        : "";
+      return [
+        `Excursão de ${transportModeLabel(entry.transportMode).toLowerCase()}${destinations ? ` · ${destinations}` : ""}`,
+      ];
+    }
+    if (typeof entry.notes === "string" && entry.notes.startsWith("Modalidade indicada:")) {
+      const label = entry.notes.replace(/^Modalidade indicada:\s*/, "");
+      return [label.charAt(0).toLocaleUpperCase("pt-BR") + label.slice(1)];
+    }
+    return [];
+  });
+const mobilityIcon = (label: string) =>
+  /voo|aéreo/i.test(label)
+    ? "✈️"
+    : /barco|barca|philae/i.test(label)
+      ? "⛵"
+      : /ônibus|excursão/i.test(label)
+        ? "🚌"
+        : /aeroporto|hospedagem|transfer|motorista|carro/i.test(label)
+          ? "🚐"
+          : "🚶";
 const baseLabel = (day: Props["days"][number]) => day.base?.name;
 ---
+
 <ol class="daily-timeline" data-testid="day-list" aria-label="Calendário diário da viagem">
   {days.map((day) => (
-    <li class:list={["daily-timeline__item", day.kind === "circuit" && "daily-timeline__item--circuit"]} data-testid="day-card">
-      <span class="daily-timeline__marker" aria-label={`Dia ${day.dayNumber}`}>{String(day.dayNumber).padStart(2, "0")}</span>
+    <li
+      class:list={[
+        "daily-timeline__item",
+        day.kind === "circuit" && "daily-timeline__item--circuit",
+      ]}
+      data-testid="day-card"
+    >
+      <span class="daily-timeline__marker" aria-label={`Dia ${day.dayNumber}`}>
+        {String(day.dayNumber).padStart(2, "0")}
+      </span>
       <article class="daily-timeline__card">
         <header class="daily-timeline__header">
           <div class="daily-timeline__heading">
-            <p class="daily-timeline__eyebrow">{day.kind === "transit" ? "Deslocamento" : day.kind === "excursion" ? "Excursão" : "Dia de visita"}</p>
+            <p class="daily-timeline__eyebrow">
+              {day.kind === "transit"
+                ? "Deslocamento"
+                : day.kind === "excursion"
+                  ? "Excursão"
+                  : "Dia de visita"}
+            </p>
             <h3>{day.title}</h3>
           </div>
           <div class="daily-timeline__meta">
-            {baseLabel(day) && <span class="daily-timeline__overnight" aria-label={`Cidade-base: ${baseLabel(day)}`}>
-              <span aria-hidden="true">☾</span> {baseLabel(day)}
-            </span>}
-            {day.localDate && <time class="daily-timeline__date" datetime={day.localDate}>{formatDate(day.localDate)}</time>}
+            {baseLabel(day) && (
+              <span class="daily-timeline__overnight" aria-label={`Cidade-base: ${baseLabel(day)}`}>
+                <span aria-hidden="true">☾</span> {baseLabel(day)}
+              </span>
+            )}
+            {day.localDate && (
+              <time class="daily-timeline__date" datetime={day.localDate}>
+                {formatDate(day.localDate)}
+              </time>
+            )}
           </div>
         </header>
         {day.summary && <p class="daily-timeline__summary">{day.summary}</p>}
-        {day.entries.some((entry) => entry.kind !== "transport" && entry.kind !== "excursion" && (entry.title !== day.title || (entry.notes && !entry.notes.startsWith("Modalidade indicada:")))) && <div class="daily-timeline__entries">
-          {day.entries.filter((entry) => entry.kind !== "transport" && entry.kind !== "excursion" && (entry.title !== day.title || (entry.notes && !entry.notes.startsWith("Modalidade indicada:")))).map((entry: Record<string, any>) => (
-            <div class="daily-timeline__entry">
-              {entry.kind !== "activity" && <span class="daily-timeline__entry-label">Atividade</span>}
-              {entry.title !== day.title && <p class="daily-timeline__entry-title">{entry.title}</p>}
-              {entry.notes && !entry.notes.startsWith("Modalidade indicada:") && <p>{entry.notes}</p>}
-            </div>
-          ))}
-        </div>}
-        {mobilityLegend(day).length > 0 && <footer class="daily-timeline__logistics">
-          {mobilityLegend(day).map((label) => <span class="daily-timeline__mobility-legend"><span aria-hidden="true">{mobilityIcon(label)}</span> {label}</span>)}
-        </footer>}
+        {day.entries.some(
+          (entry) =>
+            entry.kind !== "transport" &&
+            entry.kind !== "excursion" &&
+            (entry.title !== day.title ||
+              (entry.notes && !entry.notes.startsWith("Modalidade indicada:"))),
+        ) && (
+          <div class="daily-timeline__entries">
+            {day.entries
+              .filter(
+                (entry) =>
+                  entry.kind !== "transport" &&
+                  entry.kind !== "excursion" &&
+                  (entry.title !== day.title ||
+                    (entry.notes && !entry.notes.startsWith("Modalidade indicada:"))),
+              )
+              .map((entry: Record<string, any>) => (
+                <div class="daily-timeline__entry">
+                  {entry.kind !== "activity" && (
+                    <span class="daily-timeline__entry-label">Atividade</span>
+                  )}
+                  {entry.title !== day.title && (
+                    <p class="daily-timeline__entry-title">{entry.title}</p>
+                  )}
+                  {entry.notes && !entry.notes.startsWith("Modalidade indicada:") && (
+                    <p>{entry.notes}</p>
+                  )}
+                </div>
+              ))}
+          </div>
+        )}
+        {mobilityLegend(day).length > 0 && (
+          <footer class="daily-timeline__logistics">
+            {mobilityLegend(day).map((label) => (
+              <span class="daily-timeline__mobility-legend">
+                <span aria-hidden="true">{mobilityIcon(label)}</span> {label}
+              </span>
+            ))}
+          </footer>
+        )}
       </article>
     </li>
   ))}

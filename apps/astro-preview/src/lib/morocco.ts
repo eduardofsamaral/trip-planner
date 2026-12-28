@@ -18,42 +18,57 @@ function readEditorialTree(directory: string): string[] {
 
 /** Loads Morocco from global catalogs, responsibility-split trip data and editorial Markdown. */
 export function loadMoroccoPreview() {
-  const validators = createDomainSchemaValidators(resolve(repositoryRoot, "packages/domain/schemas"));
-  const loaded = loadTripDataset({
-    manifestYaml: readRepositoryFile("data/trips/marrocos/manifest.yaml"),
-    sharedAggregateYamls: [
-      readRepositoryFile("data/shared/countries.yaml"),
-      readRepositoryFile("data/shared/places.yaml"),
-      readRepositoryFile("data/shared/experiences.yaml"),
-    ],
-    aggregateYamls: [
-      readRepositoryFile("data/trips/marrocos/trip.yaml"),
-      readRepositoryFile("data/trips/marrocos/itinerary.yaml"),
-      readRepositoryFile("data/trips/marrocos/experiences.yaml"),
-      readRepositoryFile("data/trips/marrocos/transport.yaml"),
-      readRepositoryFile("data/trips/marrocos/stays-and-food.yaml"),
-      readRepositoryFile("data/trips/marrocos/budget.yaml"),
-      readRepositoryFile("data/trips/marrocos/preparation.yaml"),
-      readRepositoryFile("data/trips/marrocos/evidence.yaml"),
-      readRepositoryFile("data/trips/marrocos/decisions.yaml"),
-      readRepositoryFile("data/trips/marrocos/media.yaml"),
-    ],
-    editorialMarkdowns: readEditorialTree(resolve(repositoryRoot, "editorial/trips/morocco-2027")),
-  }, validators);
+  const validators = createDomainSchemaValidators(
+    resolve(repositoryRoot, "packages/domain/schemas"),
+  );
+  const loaded = loadTripDataset(
+    {
+      manifestYaml: readRepositoryFile("data/trips/marrocos/manifest.yaml"),
+      sharedAggregateYamls: [
+        readRepositoryFile("data/shared/countries.yaml"),
+        readRepositoryFile("data/shared/places.yaml"),
+        readRepositoryFile("data/shared/experiences.yaml"),
+      ],
+      aggregateYamls: [
+        readRepositoryFile("data/trips/marrocos/trip.yaml"),
+        readRepositoryFile("data/trips/marrocos/itinerary.yaml"),
+        readRepositoryFile("data/trips/marrocos/experiences.yaml"),
+        readRepositoryFile("data/trips/marrocos/transport.yaml"),
+        readRepositoryFile("data/trips/marrocos/stays-and-food.yaml"),
+        readRepositoryFile("data/trips/marrocos/budget.yaml"),
+        readRepositoryFile("data/trips/marrocos/preparation.yaml"),
+        readRepositoryFile("data/trips/marrocos/evidence.yaml"),
+        readRepositoryFile("data/trips/marrocos/decisions.yaml"),
+        readRepositoryFile("data/trips/marrocos/media.yaml"),
+      ],
+      editorialMarkdowns: readEditorialTree(
+        resolve(repositoryRoot, "editorial/trips/morocco-2027"),
+      ),
+    },
+    validators,
+  );
   const blockingIssues = loaded.issues.filter((item) => item.severity === "blocking");
   if (!loaded.dataset || blockingIssues.length > 0) {
-    throw new Error("Dataset canônico de Morocco inválido: " + blockingIssues.map((item) => item.message).join("; "));
+    throw new Error(
+      "Dataset canônico de Morocco inválido: " +
+        blockingIssues.map((item) => item.message).join("; "),
+    );
   }
   const planResult = parsePublicationPlan(
     readRepositoryFile("data/trips/marrocos/publication.yaml"),
     validators.get("https://trip-planner.local/schemas/publication-plan.schema.json"),
   );
   if (!planResult.plan || planResult.issues.length > 0) {
-    throw new Error("Publication Plan de Morocco inválido: " + planResult.issues.map((item) => item.message).join("; "));
+    throw new Error(
+      "Publication Plan de Morocco inválido: " +
+        planResult.issues.map((item) => item.message).join("; "),
+    );
   }
   const document = composePublicationDocument(loaded.dataset, planResult.plan);
   if (document.status === "blocked") {
-    throw new Error("Composição de Morocco bloqueada: " + document.issues.map((item) => item.message).join("; "));
+    throw new Error(
+      "Composição de Morocco bloqueada: " + document.issues.map((item) => item.message).join("; "),
+    );
   }
   const domainRecords = [...(loaded.dataset.sharedRecords ?? []), ...loaded.dataset.records];
   return {

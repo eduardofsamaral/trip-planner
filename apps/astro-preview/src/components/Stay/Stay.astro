@@ -13,17 +13,8 @@ interface Props {
   areaName?: string;
 }
 
-const {
-  item,
-  images,
-  priority,
-  summary,
-  details,
-  titleFor,
-  plainLines,
-  classification,
-  areaName,
-} = Astro.props;
+const { item, images, priority, summary, details, titleFor, plainLines, classification, areaName } =
+  Astro.props;
 
 const sections = item.sections ?? {};
 
@@ -37,28 +28,17 @@ const stayPriority = priority ?? classification("recommended");
   data-testid="editorial-card-StayEditorial"
 >
   <div class="stay-card__top">
-    <figure
-      class:list={[
-        "stay-card__photo",
-        !images[0] && "stay-card__photo--fallback",
-      ]}
-    >
-      {
-        images[0] ? (
-          <img
-            src={images[0].uri}
-            alt={images[0].alt ?? item.title}
-            loading="lazy"
-          />
-        ) : (
-          <img
-            src="/trip-planner/assets/images/hotel-placeholder.webp"
-            alt=""
-            aria-hidden="true"
-            loading="lazy"
-          />
-        )
-      }
+    <figure class:list={["stay-card__photo", !images[0] && "stay-card__photo--fallback"]}>
+      {images[0] ? (
+        <img src={images[0].uri} alt={images[0].alt ?? item.title} loading="lazy" />
+      ) : (
+        <img
+          src="/trip-planner/assets/images/hotel-placeholder.webp"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+        />
+      )}
     </figure>
 
     <div class="stay-card__top-content">
@@ -71,18 +51,16 @@ const stayPriority = priority ?? classification("recommended");
         </div>
 
         <div class="stay-card__labels">
-          {
-            stayPriority && (
-              <span
-                class:list={[
-                  "atlas-classification-badge",
-                  `atlas-classification-badge--${stayPriority.tone}`,
-                ]}
-              >
-                {stayPriority.label}
-              </span>
-            )
-          }
+          {stayPriority && (
+            <span
+              class:list={[
+                "atlas-classification-badge",
+                `atlas-classification-badge--${stayPriority.tone}`,
+              ]}
+            >
+              {stayPriority.label}
+            </span>
+          )}
         </div>
       </header>
 
@@ -90,31 +68,29 @@ const stayPriority = priority ?? classification("recommended");
     </div>
   </div>
 
-  {
-    details.length > 0 && (
-      <details class="stay-card__more">
-        <summary>Preço, condições e detalhes da propriedade</summary>
-        <div class="stay-card__more-content">
-          <div class="stay-card__facts">
-            {details.map(([key, value]) => (
-              <section class="info-section stay-card__fact">
-                <h6 class="info-section__title">{titleFor(key)}</h6>
-                <div class="info-section__content">
-                  {Array.isArray(value) ? (
-                    <ul>
-                      {plainLines(value).map((line) => (
-                        <li>{line}</li>
-                      ))}
-                    </ul>
-                  ) : (
-                    plainLines(value).map((line) => <p>{line}</p>)
-                  )}
-                </div>
-              </section>
-            ))}
-          </div>
+  {details.length > 0 && (
+    <details class="stay-card__more">
+      <summary>Preço, condições e detalhes da propriedade</summary>
+      <div class="stay-card__more-content">
+        <div class="stay-card__facts">
+          {details.map(([key, value]) => (
+            <section class="info-section stay-card__fact">
+              <h6 class="info-section__title">{titleFor(key)}</h6>
+              <div class="info-section__content">
+                {Array.isArray(value) ? (
+                  <ul>
+                    {plainLines(value).map((line) => (
+                      <li>{line}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  plainLines(value).map((line) => <p>{line}</p>)
+                )}
+              </div>
+            </section>
+          ))}
         </div>
-      </details>
-    )
-  }
+      </div>
+    </details>
+  )}
 </article>

@@ -1,6 +1,15 @@
 name: Astro isolated preview — independent of Jekyll
 
 on:
+  workflow_dispatch:
+  push:
+    branches: [chore/prettier-formatting]
+    paths:
+      - "apps/astro-preview/package.json"
+      - "apps/astro-preview/package-lock.json"
+      - "apps/astro-preview/src/**"
+      - "apps/astro-preview/astro.config.mjs"
+      - ".github/workflows/astro-preview.yml"
   pull_request:
     branches: [main]
     paths:
@@ -17,7 +26,7 @@ on:
       - ".github/workflows/astro-preview.yml"
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-and-verify-preview:
@@ -39,12 +48,42 @@ jobs:
             packages/domain/package-lock.json
             apps/astro-preview/package-lock.json
 
+      - name: Regenerate and commit Astro lockfile on branch updates
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        run: |
+          npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+          if ! git diff --quiet -- package-lock.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add package-lock.json
+            git commit -m "chore(astro): update formatting dependencies lockfile"
+            git push
+          fi
+        working-directory: apps/astro-preview
+
       - name: Install domain dependencies
         run: npm ci --no-audit --no-fund
         working-directory: packages/domain
 
       - name: Install isolated Astro preview dependencies
         run: npm ci --no-audit --no-fund
+        working-directory: apps/astro-preview
+
+      - name: Format Astro sources and commit normalized files
+        if: github.event_name == 'push'
+        run: |
+          npm run format
+          if ! git diff --quiet -- src astro.config.mjs; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add src astro.config.mjs
+            git commit -m "style(astro): format preview sources with Prettier"
+            git push
+          fi
+        working-directory: apps/astro-preview
+
+      - name: Verify source formatting
+        run: npm run format:check
         working-directory: apps/astro-preview
 
       - name: Install Chromium

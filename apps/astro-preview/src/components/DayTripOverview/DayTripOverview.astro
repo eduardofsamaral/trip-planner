@@ -28,18 +28,30 @@ const statusLabels = {
   suggestion: "Sugestão",
 };
 ---
+
 {items.length > 0 && (
-  <section class="day-trip-overview" aria-labelledby="day-trip-overview-title" data-testid="day-trip-overview">
+  <section
+    class="day-trip-overview"
+    aria-labelledby="day-trip-overview-title"
+    data-testid="day-trip-overview"
+  >
     <div class="day-trip-overview__heading">
       <h3 id="day-trip-overview-title">{title}</h3>
       <p>{description}</p>
     </div>
     <div class="day-trip-overview__grid">
       {items.map((item) => (
-        <article class:list={["day-trip-overview__card", `day-trip-overview__card--${item.statusState}`]} data-testid="day-trip-summary-card">
+        <article
+          class:list={["day-trip-overview__card", `day-trip-overview__card--${item.statusState}`]}
+          data-testid="day-trip-summary-card"
+        >
           <div class="day-trip-overview__topline">
-            <strong class="day-trip-overview__route">{item.origin} → {item.destination} → {item.returnTo ?? item.origin}</strong>
-            {item.durationLabel && <span class="day-trip-overview__period">{item.durationLabel}</span>}
+            <strong class="day-trip-overview__route">
+              {item.origin} → {item.destination} → {item.returnTo ?? item.origin}
+            </strong>
+            {item.durationLabel && (
+              <span class="day-trip-overview__period">{item.durationLabel}</span>
+            )}
           </div>
           <h4>{item.destination}</h4>
           {item.summary && <p>{item.summary}</p>}

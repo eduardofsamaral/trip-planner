@@ -24,8 +24,6 @@ const {
   areaName,
   specialties = [],
 } = Astro.props;
-
-
 ---
 
 <article
@@ -35,27 +33,18 @@ const {
 >
   <div class="restaurant-card__restaurant-overview">
     <figure
-      class:list={[
-        "restaurant-card__photo",
-        !images[0] && "restaurant-card__photo--fallback",
-      ]}
+      class:list={["restaurant-card__photo", !images[0] && "restaurant-card__photo--fallback"]}
     >
-      {
-        images[0] ? (
-          <img
-            src={images[0].uri}
-            alt={images[0].alt ?? item.title}
-            loading="lazy"
-          />
-        ) : (
-          <img
-            src="/trip-planner/assets/images/restaurant-placeholder.webp"
-            alt=""
-            aria-hidden="true"
-            loading="lazy"
-          />
-        )
-      }
+      {images[0] ? (
+        <img src={images[0].uri} alt={images[0].alt ?? item.title} loading="lazy" />
+      ) : (
+        <img
+          src="/trip-planner/assets/images/restaurant-placeholder.webp"
+          alt=""
+          aria-hidden="true"
+          loading="lazy"
+        />
+      )}
     </figure>
 
     <div class="restaurant-card__top-content">
@@ -63,67 +52,57 @@ const {
         <div class="restaurant-card__identity">
           <div class="restaurant-card__identity-copy">
             <h4 class="restaurant-card__title">{item.title}</h4>
-            <p class="restaurant-card__area">
-              {areaName ?? "Localização não informada"}
-            </p>
+            <p class="restaurant-card__area">{areaName ?? "Localização não informada"}</p>
           </div>
         </div>
-        {
-          priority && (
-            <span
-              class:list={[
-                "atlas-classification-badge",
-                `atlas-classification-badge--${priority.tone}`,
-              ]}
-            >
-              {priority.label}
-            </span>
-          )
-        }
+        {priority && (
+          <span
+            class:list={[
+              "atlas-classification-badge",
+              `atlas-classification-badge--${priority.tone}`,
+            ]}
+          >
+            {priority.label}
+          </span>
+        )}
       </header>
 
       {summary && <p class="restaurant-card__lead">{summary}</p>}
 
-      {
-        specialties.length > 0 && (
-          <div class="restaurant-card__facts">
-            <span class="atlas-chip">
-              <span class="atlas-chip__label">Especialidade</span>
-              <strong class="atlas-chip__value">
-                {plainLines(specialties).join(" · ")}
-              </strong>
-            </span>
-          </div>
-        )
-      }
+      {specialties.length > 0 && (
+        <div class="restaurant-card__facts">
+          <span class="atlas-chip">
+            <span class="atlas-chip__label">Especialidade</span>
+            <strong class="atlas-chip__value">{plainLines(specialties).join(" · ")}</strong>
+          </span>
+        </div>
+      )}
     </div>
   </div>
 
-  {
-    details.length > 0 && (
-      <details class="restaurant-card__more">
-        <summary>Menu e informações práticas</summary>
-        <div class="restaurant-card__more-content">
-          <div class="restaurant-card__details">
-            {details.map(([key, value]) => (
-              <section class="info-section restaurant-card__detail">
-                <h6 class="info-section__title">{titleFor(key)}</h6>
-                <div class="info-section__content">
-                  {Array.isArray(value) ? (
-                    <ul>
-                      {plainLines(value).map((line) => (
-                        <li>{line}</li>
-                      ))}
-                    </ul>
-                  ) : (
-                    plainLines(value).map((line) => <p>{line}</p>)
-                  )}
-                </div>
-              </section>
-            ))}
-          </div>
+  {details.length > 0 && (
+    <details class="restaurant-card__more">
+      <summary>Menu e informações práticas</summary>
+      <div class="restaurant-card__more-content">
+        <div class="restaurant-card__details">
+          {details.map(([key, value]) => (
+            <section class="info-section restaurant-card__detail">
+              <h6 class="info-section__title">{titleFor(key)}</h6>
+              <div class="info-section__content">
+                {Array.isArray(value) ? (
+                  <ul>
+                    {plainLines(value).map((line) => (
+                      <li>{line}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  plainLines(value).map((line) => <p>{line}</p>)
+                )}
+              </div>
+            </section>
+          ))}
         </div>
-      </details>
-    )
-  }
+      </div>
+    </details>
+  )}
 </article>
