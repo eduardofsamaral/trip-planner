@@ -34,8 +34,9 @@ VISUAL_PROPERTIES = {
     "transition", "transition-duration", "transition-timing-function",
     "animation", "animation-duration", "transform-origin",
 }
-# Propriedades funcionais/ornamentais: não representam por si só um papel
-# visual compartilhado e podem permanecer locais.
+# O estilo da borda (solid/dashed/dotted) comunica estrutura e estado do componente;
+# não é um valor de identidade visual compartilhada e pode permanecer local.
+# Propriedades funcionais/ornamentais também podem permanecer locais.
 LOCAL_FUNCTIONAL_PROPERTIES = {"text-decoration", "text-decoration-color",
                                "text-decoration-thickness", "opacity"}
 SOURCE_SUFFIXES = {".scss", ".css"}
