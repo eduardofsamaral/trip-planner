@@ -25,13 +25,7 @@ interface Props {
   sources?: Array<{ label: string; url?: string; checkedAt?: string }>;
 }
 
-const {
-  periods,
-  differences,
-  title = "Comparativo sazonal",
-  decision,
-  sources = [],
-} = Astro.props;
+const { periods, differences, title = "Comparativo sazonal", decision, sources = [] } = Astro.props;
 
 const [firstPeriod, secondPeriod] = periods;
 ---
@@ -71,7 +65,9 @@ const [firstPeriod, secondPeriod] = periods;
               )}
             </div>
           </div>
-          {difference.impact && <p class="astro-seasonal-difference__impact">{difference.impact}</p>}
+          {difference.impact && (
+            <p class="astro-seasonal-difference__impact">{difference.impact}</p>
+          )}
         </article>
       ))}
     </div>
@@ -87,7 +83,13 @@ const [firstPeriod, secondPeriod] = periods;
       <footer class="astro-seasonal-comparison__sources">
         {sources.map((source) => (
           <p>
-            {source.url ? <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a> : source.label}
+            {source.url ? (
+              <a href={source.url} target="_blank" rel="noopener noreferrer">
+                {source.label}
+              </a>
+            ) : (
+              source.label
+            )}
             {source.checkedAt && <span> · Consulta: {source.checkedAt}</span>}
           </p>
         ))}

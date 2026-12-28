@@ -23,11 +23,7 @@ interface Props {
   description?: string;
 }
 
-const {
-  topics,
-  title = "Cultura, etiqueta e segurança",
-  description,
-} = Astro.props;
+const { topics, title = "Cultura, etiqueta e segurança", description } = Astro.props;
 
 const kindLabels: Record<TopicKind, string> = {
   culture: "Contexto cultural",
@@ -42,14 +38,22 @@ const safetyLabels: Record<SafetyLevel, { label: string; tone: "warning" }> = {
 ---
 
 {topics.length > 0 && (
-  <section class="astro-culture-safety" aria-labelledby="culture-safety-title" data-testid="culture-safety">
+  <section
+    class="astro-culture-safety"
+    aria-labelledby="culture-safety-title"
+    data-testid="culture-safety"
+  >
     <header class="astro-culture-safety__header">
       <h2 id="culture-safety-title">{title}</h2>
       {description && <p>{description}</p>}
     </header>
     <div class="astro-culture-safety__topics">
       {topics.map((topic) => (
-        <article class="astro-culture-topic" data-culture-topic={topic.kind} data-topic-id={topic.id}>
+        <article
+          class="astro-culture-topic"
+          data-culture-topic={topic.kind}
+          data-topic-id={topic.id}
+        >
           <header class="astro-culture-topic__header">
             <div>
               <p class="astro-culture-topic__kind">{kindLabels[topic.kind]}</p>
@@ -64,12 +68,18 @@ const safetyLabels: Record<SafetyLevel, { label: string; tone: "warning" }> = {
           </header>
           {topic.summary && <p class="astro-culture-topic__summary">{topic.summary}</p>}
           <div class="astro-culture-topic__guidance">
-            {topic.guidance.map((item) => <p>{item}</p>)}
+            {topic.guidance.map((item) => (
+              <p>{item}</p>
+            ))}
           </div>
           {(topic.sourceLabel || topic.sourceUrl || topic.checkedAt) && (
             <footer class="astro-culture-topic__source">
               {topic.sourceLabel && <span>{topic.sourceLabel}</span>}
-              {topic.sourceUrl && <a href={topic.sourceUrl} target="_blank" rel="noopener noreferrer">Fonte</a>}
+              {topic.sourceUrl && (
+                <a href={topic.sourceUrl} target="_blank" rel="noopener noreferrer">
+                  Fonte
+                </a>
+              )}
               {topic.checkedAt && <span>Verificado em {topic.checkedAt}</span>}
             </footer>
           )}
