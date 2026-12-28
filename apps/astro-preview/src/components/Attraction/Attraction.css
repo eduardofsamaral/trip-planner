@@ -187,6 +187,11 @@
   max-height: 430px;
 }
 
+.experience-card--image-first > .experience-card__photo--wide {
+  margin: calc(-1 * clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl)))
+    calc(-1 * clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl))) 0;
+}
+
 .experience-card--image-first > .experience-card__photo--wide img {
   width: 100%;
   height: clamp(220px, 30vw, 560px);
