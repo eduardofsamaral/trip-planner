@@ -11,7 +11,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByTestId("preview-status")).toContainText("21 fichas editoriais migradas são exibidas");
   await expect(page.getByRole("tabpanel", { name: "Cairo/Gizé" }).getByTestId("editorial-content")).toBeVisible();
   await expect(page.getByText("Gastronomia egípcia").first()).toBeVisible();
-  await expect(page.getByText("Downtown Cairo · Cairo, Egito").first()).toBeVisible();
+  await expect(page.getByText("Tahrir / Downtown").first()).toBeVisible();
   await expect(page.getByText("Corniche El Nile · Aswan, Egito").first()).toHaveCount(1);
   await expect(page.getByTestId("editorial-validation-preview")).toHaveCount(0);
 
