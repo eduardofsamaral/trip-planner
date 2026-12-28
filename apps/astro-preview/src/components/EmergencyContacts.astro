@@ -1,4 +1,6 @@
 ---
+import "./EmergencyContacts.css";
+
 interface Props {
   contacts: Array<Record<string, any>>;
 }
@@ -54,69 +56,4 @@ const channelHref = (type: string, value: string) => {
   </section>
 )}
 
-<style>
-  .emergency-contacts__grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1rem;
-  }
-
-  .emergency-contact-card {
-    min-width: 0;
-    padding: 1rem;
-    border: 1px solid color-mix(in srgb, var(--ds-semantic-color-text-primary) 16%, transparent);
-    border-radius: 0.75rem;
-    background: var(--ds-semantic-color-surface-page);
-  }
-
-  .emergency-contact-card__heading h3 {
-    margin: 0 0 0.35rem;
-    font-size: 1rem;
-  }
-
-  .emergency-contact-card__heading span,
-  .emergency-contact-card__channels span,
-  .emergency-contact-card__note,
-  .emergency-contact-card__status {
-    color: color-mix(in srgb, var(--ds-semantic-color-text-primary) 72%, transparent);
-    font-size: 0.875rem;
-  }
-
-  .emergency-contact-card__channels {
-    display: grid;
-    gap: 0.5rem;
-    margin-top: 0.9rem;
-  }
-
-  .emergency-contact-card__channels p {
-    display: grid;
-    gap: 0.15rem;
-    margin: 0;
-    overflow-wrap: anywhere;
-  }
-
-  .emergency-contact-card__channels a {
-    font-weight: 650;
-  }
-
-  .emergency-contact-card__note {
-    margin: 0.9rem 0 0;
-  }
-
-  .emergency-contact-card__status {
-    margin: 0.9rem 0 0;
-    font-weight: 600;
-  }
-
-  @media (max-width: 900px) {
-    .emergency-contacts__grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-  }
-
-  @media (max-width: 600px) {
-    .emergency-contacts__grid {
-      grid-template-columns: minmax(0, 1fr);
-    }
-  }
-</style>
+>
