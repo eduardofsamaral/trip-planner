@@ -51,7 +51,7 @@ test("renders canonical Egypt data using the existing site design system", async
   const pageBackground = await page.locator("body").evaluate((element) => getComputedStyle(element).backgroundColor);
   expect(pageBackground).toBe("rgb(247, 246, 242)");
 
-  await expect(page.locator(".experience-card")).toHaveCount(10);
+  await expect(page.locator(".experience-card")).toHaveCount(9);
   const gemAttraction = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Grande Museu Egípcio" }).first();
   await expect(gemAttraction.locator('[data-indicator="duration"]')).toContainText("Duração estimada");
   await expect(gemAttraction.locator('[data-indicator="hours"]')).toContainText("Horários");
@@ -70,7 +70,9 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(abuSimbel.locator('[data-indicator="duration"] .atlas-indicator__value')).toHaveText("1h30–2h");
   await expect(abuSimbel.locator('[data-indicator="admission"] .atlas-indicator__label')).toHaveText("Ingresso");
   await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
-  const saqqara = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Saqqara e Mênfis" }).first();
+  const saqqaraCards = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Saqqara e Mênfis" });
+  await expect(saqqaraCards).toHaveCount(1);
+  const saqqara = saqqaraCards.first();
   await expect(saqqara.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Saqqara · 08h–16h");
   await expect(saqqara.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Ramadan: horário reduzido");
   await expect(saqqara.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 600 · geral");
