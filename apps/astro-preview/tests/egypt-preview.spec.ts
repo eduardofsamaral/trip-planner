@@ -489,6 +489,7 @@ test.describe("Egypt Astro preview", () => {
       await expect.poll(() => new URL(page.url()).hash).toBe(`#${targetId}`);
       await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
       await expect(page.locator(`[id="${targetId}"]`)).toBeVisible();
+    await expect(page.locator(`[id="${targetId}"]`)).toHaveAttribute("data-testid", "excursion-card");
   });
 
 });
