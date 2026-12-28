@@ -407,6 +407,7 @@ const transportModeLabel = (value?: string) =>
               pendentes · {coverage.excludedEditorialUnitCount} excluídas com justificativa.
             </p>
           </aside>
+          <OverviewContent />
         </Fragment>
         <Fragment slot="route">
           <section class="trip-route" aria-labelledby="map-title">
@@ -450,6 +451,7 @@ const transportModeLabel = (value?: string) =>
           </section>
 
           <DayTripOverview items={dayTripOverviewItems} />
+          <TransportContent />
         </Fragment>
         <Fragment slot="groups">
           <section class="trip-route" aria-labelledby="bases-title">
@@ -551,7 +553,6 @@ const transportModeLabel = (value?: string) =>
             </div>
           </section>
         </Fragment>
-        <Fragment slot="transversal" />
         <Fragment slot="execution">
           <section class="trip-route" aria-labelledby="calendar-title">
             <div class="catalog-heading">
@@ -577,16 +578,13 @@ const transportModeLabel = (value?: string) =>
               categoryTotals={budgetCategoryTotals}
             />
           )}
+          <BudgetContent />
         </Fragment>
         <Fragment slot="preparation">
           <PreparationContent />
           <EmergencyContacts contacts={emergencyContacts as Array<Record<string, any>>} />
         </Fragment>
         <Fragment slot="diagnostics">
-          <p class="trip-facts__note" data-testid="visa-migration-gap">
-            A sinalização de visto na abertura aguarda a migração dos requisitos documentais para
-            dados estruturados; a informação legada não é lida pelo renderer Astro.
-          </p>
           {editorialPreviewItems.length > 0 && (
             <section
               class="trip-route editorial-coverage"
