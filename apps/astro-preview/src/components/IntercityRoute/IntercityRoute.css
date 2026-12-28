@@ -1,6 +1,6 @@
 /* The track follows its parent container; card sizing leaves a responsive peek. */
 .intercity-route-carousel {
-  width: 100%;
+  width: min(100%, 600px);
   min-width: 0;
 }
 .trip-bases--route {
