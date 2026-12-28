@@ -52,6 +52,7 @@ permalink: /metodo/design-tokens/
 | Token | Valor efetivo | Intenção e consumidores |
 |---|---|---|
 | `--ds-component-trip-gallery-caption-overlay` | `linear-gradient(transparent, rgba(18, 27, 24, 0.82))` | Overlay de contraste das legendas sobre fotografias na galeria dos roteiros. Centraliza o mesmo tratamento usado nas variações de composição da galeria. |
+| `--ds-component-trip-gallery-placeholder-surface` | `#e8e5dc` | Superfície provisória exibida enquanto uma imagem da galeria não está disponível. |
 
 Tokens de componente são apropriados quando um valor tem intenção específica, mas é reutilizado por mais de um estado ou regra do mesmo componente. Não devem ser criados para ajustes isolados.
 
@@ -100,6 +101,7 @@ Os tamanhos são valores CSS em `rem`; a conversão em pixels depende do tamanho
 | Semibold | `--ds-semantic-font-weight-semibold` | `600` | Ênfase intermediária, títulos e controles. |
 | Bold | `--ds-semantic-font-weight-bold` | `700` | Valores, ações e títulos funcionais. |
 | Extrabold | `--ds-semantic-font-weight-extrabold` | `800` | Rótulos e metadados de alta ênfase. |
+| Heavy | `--ds-semantic-font-weight-heavy` | `750` | Ênfase intermediária já recorrente em eyebrows, estados e rótulos; preserva o peso carregado pela fonte Manrope. |
 | Rótulo | `--ds-semantic-letter-spacing-label` | `.055em` | Rótulos compactos, frequentemente em caixa alta. |
 | Ênfase | `--ds-semantic-letter-spacing-emphasis` | `.06em` | Títulos de subseção e cabeçalhos com intenção de ênfase. |
 
@@ -148,6 +150,8 @@ O teste `tests/test_design_token_typography.py` verifica a presença e o consumo
 |---|---|
 | `--ds-semantic-color-surface-soft` | Superfície suave neutra |
 | `--ds-semantic-color-text-on-soft` | Texto legível sobre superfície suave |
+| `--ds-semantic-color-text-on-image` | Texto branco sobre fotografias com overlay escuro |
+
 | `--ds-semantic-color-border-strong` | Borda de estado informativo/destaque |
 | `--ds-semantic-color-border-neutral` | Borda de estado neutro |
 | `--ds-semantic-color-surface-neutral` / `--ds-semantic-color-text-neutral` | Estado neutro |
@@ -177,7 +181,7 @@ A escala de raios semânticos existente (`sm`, `md`, `lg` e `pill`) deve ser con
 
 | Token | Intenção |
 |---|---|
-| `--ds-semantic-radius-sm/md/lg/pill` | Raios semânticos |
+| `--ds-semantic-radius-sm/md/lg/card/pill` | Raios semânticos; `card` representa o raio recorrente de 16px em superfícies de card. |
 | `--ds-semantic-border-width` | Espessura padrão de borda |
 | `--ds-semantic-shadow-card` | Elevação discreta de card |
 | `--ds-semantic-focus-width` | Espessura do contorno de foco |
