@@ -13,6 +13,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".emergency-contact-card")).toHaveCount(7);
   await expect(page.getByRole("link", { name: "122" })).toHaveAttribute("href", "tel:122");
   await expect(page.getByRole("link", { name: "+55 61 98260-0610" })).toHaveAttribute("href", "tel:+5561982600610");
+  await expect(page.getByRole("link", { name: "Abrir e-Consular" })).toHaveAttribute("href", "https://ec-cairo.itamaraty.gov.br/");
   await expect(page.getByRole("tabpanel", { name: "Cairo/Gizé" }).getByTestId("editorial-content")).toBeVisible();
   await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first()).toBeVisible();
   await expect(page.locator(".food-card__eyebrow").filter({ hasText: /Prato/ }).first()).toBeVisible();

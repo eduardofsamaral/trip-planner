@@ -8,9 +8,11 @@ const { contacts = [] } = Astro.props;
 const channelLabel = (type: string) => ({
   phone: "Telefone",
   email: "E-mail",
-  form: "Canal oficial",
+  form: "Portal e-Consular",
   website: "Site",
 }[type] ?? "Contato");
+
+const channelText = (type: string, value: string) => type === "form" ? "Abrir e-Consular" : type === "website" ? "Abrir site" : value;
 
 const channelHref = (type: string, value: string) => {
   if (type === "phone") return `tel:${value.replace(/[^+\d]/g, "")}`;
@@ -39,7 +41,7 @@ const channelHref = (type: string, value: string) => {
               <p>
                 <span>{channelLabel(channel.type)}</span>
                 <a href={channelHref(channel.type, channel.value)} target={channel.type === "form" || channel.type === "website" ? "_blank" : undefined} rel={channel.type === "form" || channel.type === "website" ? "noopener noreferrer" : undefined}>
-                  {channel.value}
+                  {channelText(channel.type, channel.value)}
                 </a>
               </p>
             ))}
@@ -76,7 +78,7 @@ const channelHref = (type: string, value: string) => {
   .emergency-contact-card__channels span,
   .emergency-contact-card__note,
   .emergency-contact-card__status {
-    color: var(--ds-semantic-color-text-secondary);
+    color: color-mix(in srgb, var(--ds-semantic-color-text-primary) 72%, transparent);
     font-size: 0.875rem;
   }
 
