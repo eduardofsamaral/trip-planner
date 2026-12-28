@@ -18,6 +18,9 @@ export interface PublicationVisitGroup {
   places: PublicationPlace[];
   overnightCount?: number;
   parentGroupId?: string;
+  parentGroupTitle?: string;
+  statusState?: "primary" | "optional" | "suggestion";
+  durationLabel?: string;
   notes?: string;
 }
 
@@ -334,6 +337,9 @@ export function composePublicationDocument(
       places: resolved,
       ...(asNumber(record.overnight_count) !== undefined ? { overnightCount: asNumber(record.overnight_count) } : {}),
       ...(parent ? { parentGroupId: parent.id } : {}),
+      ...(parent && asString(index.get(referenceKey(parent))?.title) ? { parentGroupTitle: asString(index.get(referenceKey(parent))?.title) } : {}),
+      ...(asString(record.status_state) && ["primary", "optional", "suggestion"].includes(String(record.status_state)) ? { statusState: record.status_state as "primary" | "optional" | "suggestion" } : {}),
+      ...(asString(record.duration_label) ? { durationLabel: asString(record.duration_label) } : {}),
       ...(asString(record.notes) ? { notes: asString(record.notes) } : {}),
     };
   });
