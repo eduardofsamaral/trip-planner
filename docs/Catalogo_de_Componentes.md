@@ -541,3 +541,24 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 
 - Define largura máxima de 25% em desktop, 50% em tablet e 100% em mobile quando ExperienceCard contém um ou dois indicadores.
 - Coleções com três ou mais itens preservam a distribuição responsiva atual.
+
+
+## Implementações Astro — contratos compartilhados
+
+### InfoSection
+
+- **Implementação Astro:** `apps/astro-preview/src/components/InfoSection/InfoSection.astro`.
+- **Estilos:** `InfoSection.css`, importado pelo próprio componente.
+- **API:** `title` obrigatório; `titleTag` (`p`, `h2`–`h6`, padrão `h6`); `layout` (`stack` ou `inline`); `variant` (`default` ou `highlight`); `className` para composição contextual.
+- **Slot:** conteúdo da subseção preparado pelo componente de domínio chamador.
+- **Consumidores migrados:** Attraction, Food, Restaurant e Stay.
+- **Limites:** não define ordem editorial, conteúdo ou semântica de domínio; não substitui Indicator, Chip ou Alert. Estilos contextuais específicos permanecem no componente consumidor.
+
+### EntityCard
+
+- **Implementação Astro:** `apps/astro-preview/src/components/EntityCard/EntityCard.astro`.
+- **Estilos:** `EntityCard.css`, importado pelo próprio componente.
+- **API:** `className`, `ariaLabel`, `testId` e `classification`; o conteúdo é fornecido por slot.
+- **Responsabilidade:** moldura externa compartilhada para fichas de entidades, sem assumir layout interno, conteúdo ou regras de domínio.
+- **Consumidores migrados:** Restaurant e Stay.
+- **Limites:** não substitui os componentes de domínio nem unifica seus contratos internos. Não deve ser aplicado a cards de outras famílias apenas por semelhança visual.
