@@ -389,12 +389,13 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Acessibilidade/responsividade:** título textual, ordem do DOM preservada, conteúdo visível e grade de uma coluna em telas estreitas.
 
 #### EmergencyContact — contato útil ou de emergência
-- **Natureza:** componente de domínio reutilizável.
-- **Estado e referência:** implementado em _includes/trip/emergency-contact.html; compõe a grade .emergency-contacts.
-- **API:** name, number, coverage, icon, note, url e kind; kind=consular identifica assistência consular.
-- **Responsabilidade:** apresentar nome, canal/número, cobertura e observação de discagem/restrição quando confirmada. Não interpreta nem inventa regras de discagem.
-- **Composição:** separar emergência nacional, contatos locais por cidade e assistência consular; o conteúdo pode variar por destino, mas a hierarquia visual é compartilhada.
-- **Acessibilidade/responsividade:** ícone decorativo, texto legível, links descritivos, ordem de leitura preservada e grade em uma coluna em telas estreitas.
+- **Natureza:** contrato de domínio com duas apresentações independentes durante a migração.
+- **Legado Jekyll/Liquid:** `_includes/trip/emergency-contact.html`, API `name`, `number`, `coverage`, `icon`, `note`, `url` e `kind`; estilos legados em `assets/main.scss`.
+- **Astro:** `EmergencyContacts.astro` com `EmergencyContacts.css`, consumido pela página do Egito. Recebe registros `EmergencyContact` com canais tipados, jurisdição, tipo de serviço e data de verificação; não reutiliza o include Liquid.
+- **Responsabilidade:** apresentar serviços locais e assistência consular, com links de telefone, e-mail, portal ou site; exibir data de verificação e orientar reconfirmação antes do embarque.
+- **Composição:** agrupar emergência nacional, apoio local e assistência consular; não inventar regras de discagem nem disponibilidade.
+- **Acessibilidade/responsividade:** ícones decorativos, títulos associados, links semânticos e grade responsiva até uma coluna em telas estreitas.
+- **Propriedade CSS:** a apresentação Astro pertence a `EmergencyContacts.css`; os estilos do include legado permanecem em `assets/main.scss`. Não consolidar as duas folhas nem importar o build Jekyll no Astro.
 
 #### Disclosure
 - **Estado:** padrão documentado baseado em `details/summary` nativos; não requer include genérico por padrão.
