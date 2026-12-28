@@ -7,13 +7,34 @@ import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro
 import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSummary.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.astro";
-import DayTripCards from "../../components/DayTripCards/DayTripCards.astro";
+import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, editorialPreviewItems, media, coverage, places, budgetItems } = document;
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const dayTripOverviewItems = dayTrips.map((item) => ({ id: item.id, origin: item.parentGroupTitle ?? "Base de origem", destination: item.title, returnTo: item.parentGroupTitle ?? "Base de origem", durationLabel: item.durationLabel, summary: item.notes, statusState: item.statusState ?? "suggestion", href: `#day-trip-${item.id}` }));
+const excursionCardItems = dayTrips.map((group) => {
+  const base = bases.find((candidate) => candidate.id === group.parentGroupId);
+  const basePlaceId = base?.places[0]?.id ?? "";
+  const relatedDays = dayPlans.filter((day) => day.base?.id === basePlaceId && day.kind === "excursion");
+  const activityIds = relatedDays.flatMap((day) => day.entries.filter((entry) => entry.kind === "activity" && entry.activityType === "excursion").map((entry) => entry.id));
+  const excursionPlaceIds = relatedDays.flatMap((day) => day.entries.filter((entry) => entry.kind === "excursion").flatMap((entry) => entry.destinations.map((place) => place.id)));
+  const relatedAttractions = attractionItems.filter((item) => (Array.isArray(item.subject_refs) ? item.subject_refs : []).some((ref) =>
+    (ref.type === "Activity" && activityIds.includes(ref.id)) || (ref.type === "Place" && excursionPlaceIds.includes(ref.id))));
+  const placeIds = [...new Set(relatedAttractions.flatMap((item) => (Array.isArray(item.subject_refs) ? item.subject_refs : []).filter((ref) => ref.type === "Place").map((ref) => ref.id)))];
+  const destinationIds = placeIds.length ? placeIds : group.places.map((place) => place.id);
+  const destinations = destinationIds.map((id) => {
+    const place = places.find((candidate) => candidate.id === id);
+    const attractions = relatedAttractions.filter((item) => (Array.isArray(item.subject_refs) ? item.subject_refs : []).some((ref) => ref.type === "Place" && ref.id === id));
+    return place ? { id, name: place.name, attractions } : undefined;
+  }).filter((place): place is NonNullable<typeof place> => Boolean(place));
+  const relatedEntries = relatedDays.flatMap((day) => day.entries);
+  const transportLabel = relatedEntries.map((entry) => entry.kind === "excursion" ? transportModeLabel(entry.transportMode) : entry.kind === "activity" && entry.activityType === "excursion" ? entry.notes : undefined).filter(Boolean).join(" · ");
+  return { id: group.id, title: group.title, origin: base?.title ?? group.parentGroupTitle ?? "Base de origem", originId: basePlaceId,
+    destinations: destinations.length ? destinations : group.places.map((place) => ({ id: place.id, name: place.name, attractions: [] })),
+    durationLabel: group.durationLabel, transportLabel: transportLabel || undefined, summary: group.notes, statusState: group.statusState ?? "suggestion" };
+});
 const transitConnections = visitGroups.filter((item) => item.groupType === "transit_connection");
 const hero = media.find((item) => item.id === "egypt-2027:media-usage:cover");
 const gallery = media.filter((item) => item.role === "gallery" && (item.position ?? 0) > 1).sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
@@ -34,7 +55,8 @@ const cityBasePanels = bases.map((base) => {
     const placeIds = refs.filter((ref) => ref.type === "Place").map((ref) => ref.id);
     const parentMatch = places.some((place) => placeIds.includes(place.id) && place.parentId === basePlaceId);
     const excursionMatch = dayTrips.some((group) => group.parentGroupId === base.id && group.places.some((place) => placeIds.includes(place.id)));
-    return dayBaseMatch || parentMatch || excursionMatch;
+    const excursionActivity = activityIds.some((id) => domainRecords.some((record) => record.type === "Activity" && record.id === id && record.activity_type === "excursion"));
+    return (dayBaseMatch || parentMatch || excursionMatch) && !excursionActivity;
   });
   const refsOf = (candidate: Record<string, any>): Array<{ type: string; id: string }> =>
     Array.isArray(candidate.subject_refs) ? candidate.subject_refs :
@@ -253,7 +275,7 @@ const transportModeLabel = (value?: string) => ({
                     <div class="trip-city-chapter__identity"><div class="trip-city-chapter__copy"><h3>{base.title}</h3><p>{base.notes}</p></div></div>
                   </header>
                   {base.editorialItems.length > 0 && <div data-testid="editorial-content"><EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["city-context", "attractions"].includes(section.id))} domainRecords={domainRecords} compactCityHeader={true} /></div>}
-                  {base.dayTrips.length > 0 && <DayTripCards items={base.dayTrips.map((tripGroup) => ({ id: tripGroup.id, title: tripGroup.title, notes: tripGroup.notes, destinationNames: tripGroup.places.map((place) => place.name), durationLabel: tripGroup.durationLabel, statusState: tripGroup.statusState }))} />}
+                  {excursionCardItems.some((item) => item.originId === basePlaceId) && <ExcursionCards items={excursionCardItems.filter((item) => item.originId === basePlaceId)} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => section.id === "attractions")} domainRecords={domainRecords} />}
                   {base.editorialItems.length > 0 && <EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["gastronomy", "restaurants", "accommodation"].includes(section.id))} domainRecords={domainRecords} compactCityHeader={true} />}
                 </section>
               );

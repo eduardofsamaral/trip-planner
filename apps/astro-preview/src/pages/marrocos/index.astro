@@ -3,16 +3,27 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import EditorialSections from "../../components/EditorialSections.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
 import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.astro";
-import DayTripCards from "../../components/DayTripCards/DayTripCards.astro";
+import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
-const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } = document;
+const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage, places } = document;
 const hero = media.find((item) => item.role === "hero");
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const circuit = visitGroups.find((item) => item.groupType === "itinerary_circuit");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const dayTripOverviewItems = dayTrips.map((item) => ({ id: item.id, origin: item.parentGroupTitle ?? "Base de origem", destination: item.title, returnTo: item.parentGroupTitle ?? "Base de origem", durationLabel: item.durationLabel, summary: item.notes, statusState: item.statusState ?? "suggestion", href: `#day-trip-${item.id}` }));
+const excursionCardItems = dayTrips.map((group) => {
+  const base = bases.find((candidate) => candidate.id === group.parentGroupId);
+  const basePlaceId = base?.places[0]?.id ?? "";
+  const activityIds = dayPlans.filter((day) => day.base?.id === basePlaceId && day.kind === "excursion").flatMap((day) => day.entries.filter((entry) => entry.kind === "activity" && entry.activityType === "excursion").map((entry) => entry.id));
+  const placeIds = group.places.map((place) => place.id);
+  const relatedAttractions = editorialItems.filter((item) => item.type === "AttractionEditorial" && (Array.isArray(item.subject_refs) ? item.subject_refs : []).some((ref) => (ref.type === "Activity" && activityIds.includes(ref.id)) || (ref.type === "Place" && placeIds.includes(ref.id))));
+  const destinations = group.places.map((place) => ({ id: place.id, name: place.name, attractions: relatedAttractions.filter((item) => (Array.isArray(item.subject_refs) ? item.subject_refs : []).some((ref) => ref.type === "Place" && ref.id === place.id)) }));
+  const relatedEntries = dayPlans.filter((day) => day.base?.id === basePlaceId && day.kind === "excursion").flatMap((day) => day.entries);
+  const transportLabel = relatedEntries.map((entry) => entry.kind === "excursion" ? entry.transportMode : entry.kind === "activity" && entry.activityType === "excursion" ? entry.notes : undefined).filter(Boolean).join(" · ");
+  return { id: group.id, title: group.title, origin: base?.title ?? group.parentGroupTitle ?? "Base de origem", originId: basePlaceId, destinations, durationLabel: group.durationLabel, transportLabel: transportLabel || undefined, summary: group.notes, statusState: group.statusState ?? "suggestion" };
+});
 const intercityStages = routeStages.filter((stage) => stage.sequence > 4);
 const routeOrder = ["marrakech", "atlas-sahara", "fez", "rabat", "casablanca"];
 const routeGroups = routeOrder.flatMap((id) => { const group = visitGroups.find((item) => item.id.endsWith(":" + id)); return group ? [group] : []; });
@@ -100,7 +111,7 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
     </section>
 
     <DayTripOverview items={dayTripOverviewItems} title="Bate-voltas e extensões" description="Resumo das visitas fora das cidades-base. Acesse o card correspondente para consultar os detalhes." />
-    <DayTripCards items={dayTrips.map((item) => ({ id: item.id, title: item.title, notes: item.notes, destinationNames: item.places.map((place) => place.name), durationLabel: item.durationLabel, statusState: item.statusState }))} title="Detalhes dos bate-voltas" label="Detalhes dos bate-voltas e extensões" />
+    <ExcursionCards items={excursionCardItems} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => section.id === "attractions")} domainRecords={domainRecords} title="Detalhes das excursões" label="Detalhes dos bate-voltas e extensões" />
 
     <section class="trip-route" aria-labelledby="calendar-title">
       <div class="catalog-heading"><div><h2 id="calendar-title">Calendário da viagem</h2><p>18 dias-base e até dois dias opcionais de contingência; nenhum deles acrescenta noites automaticamente.</p></div></div>

@@ -1,0 +1,29 @@
+---
+import EditorialSections from "../EditorialSections.astro";
+type PlaceGroup = { id: string; name: string; attractions: Record<string, any>[] };
+type Item = { id: string; title: string; origin: string; originId: string; destinations: PlaceGroup[]; durationLabel?: string; transportLabel?: string; summary?: string; statusState?: "primary" | "optional" | "suggestion" };
+interface Props { items: Item[]; media: Array<Record<string, any>>; budgetItems: Array<Record<string, any>>; sections: Array<Record<string, any>>; domainRecords: Array<Record<string, any>>; title?: string; label?: string }
+const { items, media, budgetItems, sections, domainRecords, title = "Excursões e bate-voltas", label = "Excursões organizadas por localidade visitada" } = Astro.props;
+const statusLabels = { primary: "Roteiro principal", optional: "Extensão opcional", suggestion: "Sugestão" };
+---
+{items.length > 0 && <section class="excursion-list" aria-label={label} data-testid="excursion-cards">
+  <h3>{title}</h3>
+  <div class="excursion-list__items">
+    {items.map((item) => <article class="excursion-card" id={`day-trip-${item.id}`} data-testid="excursion-card" data-excursion-id={item.id}>
+      <header class="excursion-card__header"><div><p class="excursion-card__eyebrow">Saída de {item.origin}</p><h4>{item.title}</h4></div>{item.durationLabel && <span class="excursion-card__duration">{item.durationLabel}</span>}</header>
+      <div class="excursion-card__route"><span>{item.origin}</span><span aria-hidden="true">→</span><span>{item.destinations.map((place) => place.name).join(" → ")}</span><span aria-hidden="true">→</span><span>{item.origin}</span></div>
+      {item.summary && <p class="excursion-card__summary">{item.summary}</p>}
+      {item.transportLabel && <p class="excursion-card__transport"><strong>Transporte:</strong> {item.transportLabel}</p>}
+      {item.statusState && <span class:list={["excursion-card__status", `excursion-card__status--${item.statusState}`]}>{statusLabels[item.statusState]}</span>}
+      <div class="excursion-card__destinations">
+        {item.destinations.map((place) => <section class="excursion-place" data-testid="excursion-place" data-place-id={place.id}>
+          <h5>{place.name}</h5>
+          {place.attractions.length > 0 ? <EditorialSections items={place.attractions} media={media} budgetItems={budgetItems} sections={sections} domainRecords={domainRecords} /> : <p class="excursion-place__pending">Nenhuma ficha de atração migrada está vinculada a esta localidade.</p>}
+        </section>)}
+      </div>
+    </article>)}
+  </div>
+</section>}
+<style>
+.excursion-list{margin-block:1.5rem}.excursion-list>h3{margin:0 0 1rem;font-size:1.15rem}.excursion-list__items{display:grid;gap:1rem}.excursion-card{min-width:0;padding:1.25rem;border:1px solid var(--border-subtle,#dedede);border-radius:var(--radius-lg,1rem);background:var(--surface-card,#fff)}.excursion-card__header{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem}.excursion-card__eyebrow{margin:0 0 .25rem;color:var(--text-muted,#666);font-size:.8rem}.excursion-card__header h4{margin:0;font-size:1.15rem}.excursion-card__duration{flex:0 0 auto;padding:.3rem .55rem;border-radius:999px;background:var(--surface-muted,#f2f2f2);font-size:.8rem}.excursion-card__route{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem;margin-top:.85rem;color:var(--text-muted,#666);font-size:.85rem}.excursion-card__summary{margin:.8rem 0 0}.excursion-card__transport{margin:.65rem 0 0;font-size:.9rem}.excursion-card__status{display:inline-flex;margin-top:.8rem;padding:.25rem .55rem;border-radius:999px;background:var(--surface-muted,#f2f2f2);font-size:.75rem}.excursion-card__destinations{display:grid;gap:1rem;margin-top:1.25rem}.excursion-place{min-width:0;padding-top:1rem;border-top:1px solid var(--border-subtle,#dedede)}.excursion-place h5{margin:0 0 .75rem;font-size:1rem}.excursion-place__pending{margin:0;color:var(--text-muted,#666);font-size:.875rem}@media(max-width:640px){.excursion-card{padding:1rem}.excursion-card__header{flex-wrap:wrap}}
+</style>
