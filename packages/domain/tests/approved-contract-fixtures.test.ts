@@ -29,6 +29,26 @@ describe("25 synthetic contract fixtures — schema layer and explicit semantic 
   it("02 editorial without canonical subject",()=>expect(domain("editorial-content")?.({...attraction,subject_refs:[]})).toBe(false));
   it("03 editorial with incompatible subject type",()=>expect(domain("editorial-content")?.({...attraction,subject_refs:[ref("Restaurant","egypt:restaurant:x")]})).toBe(false));
   it("04 canonical fact conflicts are left to semantic validation",()=>expect(domain("editorial-content")?.({...attraction,summary:"A second statement requiring cross-record comparison."})).toBe(true));
+  it("05a FoodExperience owns category and FoodEditorial cannot duplicate domain fields",()=>{
+    const food={id:"egypt:food:koshari",type:"FoodExperience",name:"Koshari",category:"dish",ingredients:["arroz","lentilha"]};
+    expect(domain("food-experience")?.(food)).toBe(true);
+    const editorial={id:"egypt:editorial:koshari",type:"FoodEditorial",title:"Koshari",subject_refs:[ref("FoodExperience",food.id)],sections:{context:"Comida urbana egípcia."}};
+    expect(domain("editorial-content")?.(editorial)).toBe(true);
+    expect(domain("editorial-content")?.({...editorial,sections:{ingredients:["arroz"]}})).toBe(false);
+    expect(domain("editorial-content")?.({...editorial,sections:{category_label:"Gastronomia egípcia"}})).toBe(false);
+  });
+  it("05b Restaurant and Stay use Place references for area",()=>{
+    const area=ref("Place","place:district:downtown-cairo","shared");
+    expect(domain("restaurant")?.({id:"egypt:restaurant:x",type:"Restaurant",name:"Restaurante X",place:ref("Place","place:city:cairo","shared"),area})).toBe(true);
+    expect(domain("stay")?.({id:"egypt:stay:x",type:"Stay",name:"Hotel X",place:ref("Place","place:city:cairo","shared"),area,stay_type:"hotel"})).toBe(true);
+    const editorial={id:"egypt:editorial:restaurant-x",type:"RestaurantEditorial",title:"Restaurante X",subject_refs:[ref("Restaurant","egypt:restaurant:x")]};
+    expect(domain("editorial-content")?.({...editorial,sections:{area_label:"Downtown Cairo"}})).toBe(false);
+  });
+  it("05c Attraction duration, visit window and costs are top-level typed attributes",()=>{
+    const editorial={id:"egypt:editorial:philae",type:"AttractionEditorial",title:"Philae",subject_refs:[ref("Place","place:site:philae","shared")],typical_visit_duration:{minimum:120,maximum:180,unit:"minutes",scope:"on_site"},best_visit_window:"Manhã",cost_refs:[ref("BudgetItem","egypt:budget:ticket")]};
+    expect(domain("editorial-content")?.(editorial)).toBe(true);
+    expect(domain("editorial-content")?.({...editorial,sections:{estimated_duration:"2–3 h"}})).toBe(false);
+  });
   it("05 exact budget uses min equal to max",()=>expect(domain("budget-item")?.(budget(20,20))).toBe(true));
   it("06 valid budget range",()=>expect(domain("budget-item")?.(budget(18,24))).toBe(true));
   it("07 inverted range is structurally accepted and awaits semantic validation",()=>expect(domain("budget-item")?.(budget(24,18))).toBe(true));

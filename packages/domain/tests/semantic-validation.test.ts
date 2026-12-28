@@ -20,6 +20,16 @@ const valid = (records: DomainRecord[] = []): DomainDataset => ({
 });
 
 describe("validateDomain — universal invariants", () => {
+  it("requires Restaurant and Stay area references to resolve to a geographic Place", () => {
+    const restaurant = { scope:"trip" as const, type:"Restaurant", id:"egypt:restaurant:area", name:"Restaurante", place:cairo,
+      area:{scope:"shared" as const,type:"Place",id:"place:city:cairo"} };
+    const editorial = { scope:"trip" as const, type:"RestaurantEditorial", id:"egypt:editorial:area", title:"Restaurante",
+      subject_refs:[{scope:"trip" as const,type:"Restaurant",id:restaurant.id}] };
+    const data=valid([restaurant,editorial]);
+    data.sharedRecords=[...(data.sharedRecords??[]),{scope:"shared",type:"Place",id:"place:city:cairo",place_type:"city"}];
+    expect(validateDomain(data).map(issue=>issue.code)).toContain("entity-area-place-type");
+  });
+
   it("accepts a valid baseline with Recife origin/return and 16 days", () => {
     expect(validateDomain(valid())).toEqual([]);
   });
@@ -345,10 +355,10 @@ describe("validateDomain — approved Egypt cross-record contracts", () => {
     expect(validateDomain(valid([editorial])).map(x => x.code)).toContain("editorial-subject-type");
   });
 
-  it("blocks editorial facts that diverge from the canonical food record", () => {
+  it("leaves canonical-field duplication to the editorial JSON Schema contract", () => {
     const food = { scope: "trip" as const, type: "FoodExperience", id: "egypt:food:koshari", name: "Koshari", ingredients: ["arroz", "lentilha"], allergens: ["glúten"], meal_period: "lunch" };
-    const editorial = { scope: "trip" as const, type: "FoodEditorial", id: "egypt:editorial:koshari", subject_refs: [typed("FoodExperience", food.id)], sections: { ingredients: ["arroz", "macarrão"], allergens: ["glúten"], meal_period: "lunch" } };
-    expect(validateDomain(valid([food, editorial])).map(x => x.code)).toContain("editorial-duplicate-facts");
+    const editorial = { scope: "trip" as const, type: "FoodEditorial", id: "egypt:editorial:koshari", subject_refs: [typed("FoodExperience", food.id)], sections: { context: "Contexto cultural do prato." } };
+    expect(validateDomain(valid([food, editorial])).map(x => x.code)).not.toContain("editorial-duplicate-facts");
   });
 
   it("blocks editorial classifications outside the family vocabulary", () => {

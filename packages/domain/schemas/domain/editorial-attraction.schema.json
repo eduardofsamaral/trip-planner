@@ -152,32 +152,6 @@
             },
             "notes": {
               "type": "string"
-            },
-            "cost_refs": {
-              "type": "array",
-              "items": {
-                "type": "object",
-                "additionalProperties": false,
-                "required": [
-                  "scope",
-                  "type",
-                  "id"
-                ],
-                "properties": {
-                  "scope": {
-                    "enum": [
-                      "shared",
-                      "trip"
-                    ]
-                  },
-                  "type": {
-                    "const": "BudgetItem"
-                  },
-                  "id": {
-                    "$ref": "../common/id.schema.json"
-                  }
-                }
-              }
             }
           }
         },
@@ -192,12 +166,6 @@
         },
         "itinerary_integration": {
           "type": "string"
-        },
-        "estimated_duration": {
-          "type": "string"
-        },
-        "when_to_visit": {
-          "type": "string"
         }
       }
     },
@@ -207,6 +175,51 @@
         "recommended",
         "complementary"
       ]
+    },
+    "typical_visit_duration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "minimum",
+        "maximum",
+        "unit",
+        "scope"
+      ],
+      "properties": {
+        "minimum": {
+          "type": "number",
+          "minimum": 0
+        },
+        "maximum": {
+          "type": "number",
+          "minimum": 0
+        },
+        "unit": {
+          "enum": [
+            "minutes",
+            "hours",
+            "days"
+          ]
+        },
+        "scope": {
+          "enum": [
+            "on_site",
+            "door_to_door",
+            "full_experience"
+          ]
+        }
+      }
+    },
+    "best_visit_window": {
+      "type": "string",
+      "minLength": 1
+    },
+    "cost_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "../common/reference.schema.json"
+      },
+      "description": "Referências a BudgetItem; valores monetários não são armazenados como texto editorial."
     }
   }
 }

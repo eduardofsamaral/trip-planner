@@ -137,7 +137,12 @@ jobs:
               return;
             }
 
-            const errors = validate(context.payload.pull_request.body || "");
+            const { data: pullRequest } = await github.rest.pulls.get({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: context.issue.number,
+            });
+            const errors = validate(pullRequest.body || "");
             if (errors.length) {
               core.setFailed("Falha no gate de governança das Skills:\n- " + errors.join("\n- "));
             } else {
