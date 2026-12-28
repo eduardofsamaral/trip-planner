@@ -360,3 +360,35 @@ A busca de referências no repositório confirmou que `DayTripCards` não possui
 - Próximo lote de propriedade CSS: `Food`, `Restaurant` e `Stay`. Os três já importam folhas locais, mas ainda coexistem com blocos de mesmo domínio em `editorial-contracts.css`. A migração deve consolidar a cascata efetiva nas folhas locais, preservando contratos realmente compartilhados (como `.atlas-chip*` e `.info-section*`) e removendo somente seletores cuja propriedade local esteja comprovada.
 
 A migração CSS de Food/Restaurant/Stay ainda não foi aplicada nesta revisão; este inventário não a declara concluída.
+
+## 9.14 Quarto lote de propriedade CSS — Food, Restaurant e Stay (28/12/2026)
+
+**Base:** `main` no commit `267006edd619a50f480710db2ed8c709a2eb05774379fb60a96ffa64c636d622`, após integração da PR #520.
+
+**Fontes normativas consultadas:**
+- `docs/Skill_Sistema_de_Design.md` — versão 3.4, SHA `155b1d76ddda779f5e1839ebd88cfe10564776954190cc7a8fe6edf7ecc24681`.
+- `docs/Design_Tokens.md` — versão 3.6, SHA `786a1573ef2ece17507d2cbf5386237c0c4bc0193b2369321fc68612b1c7b76d`.
+- `docs/Catalogo_de_Componentes.md` — versão 4.0, SHA `0780ce2cd8933d6bea8430ac1b87afb45170ecff2727e363da1c764c48c8ce3f`.
+- `docs/Skill_Apresentacao_Editorial_de_Roteiros.md` — versão 6.18, SHA `1648ef74f8bd65ccd62fe78ee62110dddf117bbbbb584ae4f5cbda7755f66cdd`.
+- `docs/Contrato_Template_Editorial_Astro.md` — versão 2.1, SHA `da957470c080ae4a86e33245db75dc4e275cc0718def8794dbb5c59f1d012e74`.
+- `docs/Protocolo_Obrigatorio_de_Execucao_das_Skills.md` — versão 1.0, SHA `303046f26ef97c2d0193e373ea35bc9678dd7fcc989b6f5ce8d5390a7b7d6094`.
+
+### Propriedade consolidada
+
+- Regras específicas de `.food-card*` foram movidas de `styles/editorial-contracts.css` para `components/Food/Food.css`.
+- Regras específicas de `.restaurant-card*` foram movidas para `components/Restaurant/Restaurant.css`.
+- Regras específicas de `.stay-card*` foram movidas para `components/Stay/Stay.css`.
+- Regras combinadas entre domínios foram divididas por seletor: a parte Restaurant fica em Restaurant.css, a parte Stay em Stay.css e os seletores `.region-card*` permanecem no contrato global até a migração de seu consumidor.
+- Foram preservadas declarações, media queries, variantes, estados, regras de fallback e a ordem relativa das regras transferidas. O CSS migrado foi posicionado antes das regras locais existentes, mantendo os overrides específicos que já compunham a cascata.
+- `global.css` continua importando `editorial-contracts.css`, pois ainda contém contratos compartilhados Astro (`.atlas-chip*`, `.info-section*`, `.entity-card*`) e estilos de domínios ainda não migrados. Nenhum import global foi removido.
+- Nenhum arquivo Liquid/Jekyll, `assets/main.scss`, token, dado ou conteúdo de roteiro foi alterado. Não foi criada uma abstração visual unificada entre Food, Restaurant e Stay.
+
+### Testes e validação
+
+- Adicionado teste estrutural que verifica os imports locais, a existência de estilos em cada folha, a ausência dos três grupos de seletores no CSS global e a preservação dos contratos compartilhados e de RegionCard.
+- A tabela de colisões da auditoria inicial permanece como registro histórico; este lote substitui sua conclusão de que a migração ainda precisava ser feita em lote cego.
+- Build Astro, testes Python, fiscalização de tokens, Playwright desktop/mobile e validação de acessibilidade devem passar no CI desta PR. Screenshots ainda precisam de revisão visual comparativa antes de declarar equivalência visual.
+
+### Estado
+
+Alterações propostas na PR deste lote, sem merge ou deploy. A migração de `.atlas-chip*`, `.info-section*` e `.entity-card*` permanece fora do escopo: são contratos compartilhados ainda utilizados por outros domínios.

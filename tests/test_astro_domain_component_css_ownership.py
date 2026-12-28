@@ -140,6 +140,38 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         self.assertIn('import "./ExcursionOverview.css";', (ASTRO / "components/ExcursionOverview/ExcursionOverview.astro").read_text(encoding="utf-8"))
         self.assertIn('import "./ExcursionCards.css";', EXCURSION_CARDS)
 
+    def test_food_restaurant_and_stay_own_domain_styles_without_global_duplicates(self):
+        food = (ASTRO / "components/Food/Food.astro").read_text(encoding="utf-8")
+        food_css = (ASTRO / "components/Food/Food.css").read_text(encoding="utf-8")
+        restaurant = (ASTRO / "components/Restaurant/Restaurant.astro").read_text(encoding="utf-8")
+        restaurant_css = (ASTRO / "components/Restaurant/Restaurant.css").read_text(encoding="utf-8")
+        stay = (ASTRO / "components/Stay/Stay.astro").read_text(encoding="utf-8")
+        stay_css = (ASTRO / "components/Stay/Stay.css").read_text(encoding="utf-8")
+
+        for markup, stylesheet in (
+            (food, food_css),
+            (restaurant, restaurant_css),
+            (stay, stay_css),
+        ):
+            with self.subTest(component=markup.splitlines()[1]):
+                self.assertRegex(markup, r'import "./(?:Food|Restaurant|Stay)\.css";')
+                self.assertTrue(stylesheet.strip())
+
+        for family, stylesheet in (
+            ("food-card", food_css),
+            ("restaurant-card", restaurant_css),
+            ("stay-card", stay_css),
+        ):
+            with self.subTest(family=family):
+                self.assertRegex(stylesheet, rf"(?m)^\s*\.{family}(?:[-_:#. >~+\[]|\s|\{{)")
+                self.assertNotRegex(EDITORIAL_CSS, rf"(?m)^\s*\.{family}(?:[-_:#. >~+\[]|\s|\{{)")
+
+        # These are shared Astro contracts and remain global; RegionCard rules
+        # also remain because this batch does not migrate that component.
+        for selector in (".atlas-chip {", ".info-section {", ".entity-card {", ".region-card__details"):
+            with self.subTest(shared_selector=selector):
+                self.assertIn(selector, EDITORIAL_CSS)
+
     def test_shared_restaurant_link_contract_is_preserved(self):
         self.assertIn(".restaurant-card__official-links a", EDITORIAL_CSS)
 
