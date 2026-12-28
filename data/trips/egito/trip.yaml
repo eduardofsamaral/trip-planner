@@ -58,7 +58,7 @@ records:
     from: *a2
     to: *a3
     overnights: 3
-    notes: Alternativas entre Aswan e Luxor: trem diurno direto ou transfer rodoviário organizado; a opção com paradas pode seguir via Kom Ombo e Edfu. Modalidade ainda não selecionada; comparar duração porta a porta, custo e conforto antes de decidir.
+    notes: "Alternativas entre Aswan e Luxor: trem diurno direto ou transfer rodoviário organizado; a opção com paradas pode seguir via Kom Ombo e Edfu. Modalidade ainda não selecionada; comparar duração porta a porta, custo e conforto antes de decidir."
   - id: egypt-2027:route-stage:03
     type: RouteStage
     sequence: 3
