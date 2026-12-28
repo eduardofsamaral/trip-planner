@@ -75,6 +75,10 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("[data-tab-panel]")).toHaveCount(3);
   await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
   await expect(page.locator(".trip-gallery__item")).toHaveCount(5);
+  await expect(page.locator(".trip-hero > .trip-gallery + .trip-hero__copy")).toHaveCount(1);
+  await expect(page.getByRole("heading", { name: "Transportes e conexões", exact: true })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Preparação e informações práticas", exact: true })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Contatos de emergência", exact: true })).toBeVisible();
   const summaryChips = page.locator(".trip-summary-chips [data-summary-chip]");
   await expect(summaryChips).toHaveCount(4);
   await expect(summaryChips.nth(0)).toContainText("Entre 23 fev. e 10 mar. 2027");
@@ -278,6 +282,7 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(new Set(cityNames.map((name) => name.trim())).size).toBe(3);
   expect(cityNames.every((name) => name.trim().length > 0)).toBe(true);
   await expect(page.locator(".city-editorial-context p")).toHaveCount(3);
+  await expect(page.locator('[data-template-section="budget"] [data-testid="trip-budget-summary"]')).toHaveCount(1);
   const budgetSummary = page.getByTestId("trip-budget-summary");
   await expect(budgetSummary).toHaveAttribute("data-budget-status", "complete");
   await expect(page.getByTestId("trip-budget-summary-total")).toContainText("37.222");
