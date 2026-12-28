@@ -55,3 +55,26 @@ def test_attraction_collection_layout_remains_owned_by_attraction():
     assert ".experience-card__stats {" in ATTRACTION_CSS
     assert ".experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child)" in ATTRACTION_CSS
     assert ".experience-card__stats {" not in SHARED_CSS
+
+
+
+def test_attraction_indicators_use_short_editorial_summaries_and_existing_site_icons():
+    assert 'label: "Funcionamento"' in ATTRACTION
+    assert 'label: "Ingresso"' in ATTRACTION
+    assert 'label: "Duração estimada"' in ATTRACTION
+    assert '"/trip-planner/assets/icons/timer.svg"' in ATTRACTION
+    assert '"/trip-planner/assets/icons/clock.svg"' in ATTRACTION
+    assert '"/trip-planner/assets/icons/ticket.svg"' in ATTRACTION
+    assert "sections.opening_hours" in ATTRACTION
+    assert "summarizeOpeningHours" in ATTRACTION
+    assert 'label: budget.label' not in ATTRACTION
+    assert 'icon: "◷"' not in ATTRACTION
+    assert 'icon: "¤"' not in ATTRACTION
+
+
+def test_indicator_renders_site_icon_assets_as_decorative_images():
+    assert '<img class="atlas-indicator__icon" src={icon} alt="" aria-hidden="true"' in INDICATOR
+    assert 'const accessibleLabel = `${label}: ${value}${note ? `. ${note}` : ""}`;' in INDICATOR
+    assert "width: 1.75rem;" in INDICATOR_CSS
+    assert "height: 1.75rem;" in INDICATOR_CSS
+    assert "overflow-wrap: break-word;" in INDICATOR_CSS

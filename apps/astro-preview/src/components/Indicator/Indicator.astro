@@ -12,7 +12,7 @@ interface Props {
 }
 
 const { label, value, icon, note, compact = false, indicator, testId } = Astro.props;
-const accessibleLabel = `${label}: ${value}`;
+const accessibleLabel = `${label}: ${value}${note ? `. ${note}` : ""}`;
 ---
 
 <div
@@ -28,8 +28,6 @@ const accessibleLabel = `${label}: ${value}`;
     {note && <small class="atlas-indicator__note">{note}</small>}
   </div>
   {icon && (
-    <span class="atlas-indicator__icon" aria-hidden="true">
-      {icon}
-    </span>
+    <img class="atlas-indicator__icon" src={icon} alt="" aria-hidden="true" loading="lazy" />
   )}
 </div>
