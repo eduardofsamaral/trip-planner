@@ -1,0 +1,95 @@
+.astro-culture-safety {
+  min-width: 0;
+  margin-block: var(--ds-semantic-space-xl);
+}
+
+.astro-culture-safety__header {
+  margin-bottom: var(--ds-semantic-space-md);
+}
+
+.astro-culture-safety__header h2 {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-heading-subsection);
+}
+
+.astro-culture-safety__header > p {
+  margin: var(--ds-semantic-space-xs) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+}
+
+.astro-culture-safety__topics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ds-semantic-space-md);
+}
+
+.astro-culture-topic {
+  min-width: 0;
+  padding: var(--ds-semantic-space-md);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-lg);
+  background: var(--ds-semantic-color-surface-card);
+}
+
+.astro-culture-topic[data-culture-topic="safety"] {
+  border-left: 3px solid var(--ds-semantic-color-border-warning);
+}
+
+.astro-culture-topic__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--ds-semantic-space-sm);
+}
+
+.astro-culture-topic__kind {
+  margin: 0 0 var(--ds-semantic-space-2xs);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-bold);
+}
+
+.astro-culture-topic__header h3 {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-heading-card);
+}
+
+.astro-culture-topic__summary,
+.astro-culture-topic__guidance p {
+  margin: var(--ds-semantic-space-sm) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+  overflow-wrap: anywhere;
+}
+
+.astro-culture-topic__guidance p + p {
+  margin-top: var(--ds-semantic-space-xs);
+}
+
+.astro-culture-topic__source {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-semantic-space-xs) var(--ds-semantic-space-md);
+  margin-top: var(--ds-semantic-space-md);
+  padding-top: var(--ds-semantic-space-sm);
+  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+
+.astro-culture-topic__source a {
+  color: var(--ds-semantic-color-accent-strong);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+@media (max-width: 720px) {
+  .astro-culture-safety__topics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
