@@ -132,6 +132,25 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(attractionOrder).toEqual(["image", "heading"]);
   const leadImage = firstAttraction.locator(".experience-card__photo img");
   await expect(leadImage).toBeVisible();
+  await expect
+    .poll(() =>
+      leadImage.evaluate((image) => {
+        const element = image as HTMLImageElement;
+        return element.complete && element.naturalWidth > 0;
+      }),
+    )
+    .toBe(true);
+  const leadImageDimensions = await leadImage.evaluate((image) => {
+    const element = image as HTMLImageElement;
+    const bounds = element.getBoundingClientRect();
+    return {
+      naturalRatio: element.naturalWidth / element.naturalHeight,
+      renderedRatio: bounds.width / bounds.height,
+      objectFit: getComputedStyle(element).objectFit,
+    };
+  });
+  expect(leadImageDimensions.objectFit).toBe("contain");
+  expect(Math.abs(leadImageDimensions.renderedRatio - leadImageDimensions.naturalRatio)).toBeLessThan(0.02);
   await expect(firstAttraction.locator(".experience-card__photo figcaption")).toBeVisible();
   await expect(page.locator("[data-tab-panel]")).toHaveCount(3);
   await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
