@@ -15,6 +15,8 @@ INTERCITY_ROUTE = (ASTRO / "components/IntercityRoute/IntercityRoute.astro").rea
 INTERCITY_ROUTE_CSS = (ASTRO / "components/IntercityRoute/IntercityRoute.css").read_text(encoding="utf-8")
 EXCURSION_CARDS = (ASTRO / "components/ExcursionCards/ExcursionCards.astro").read_text(encoding="utf-8")
 EXCURSION_CARDS_CSS = (ASTRO / "components/ExcursionCards/ExcursionCards.css").read_text(encoding="utf-8")
+TRIP_TEMPLATE = (ASTRO / "components/TripPageTemplate.astro").read_text(encoding="utf-8")
+TRIP_TEMPLATE_CSS = (ASTRO / "components/TripPageTemplate.css").read_text(encoding="utf-8")
 
 
 class DomainComponentCssOwnershipTests(unittest.TestCase):
@@ -48,8 +50,8 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         self.assertNotRegex(PREVIEW_CSS, r"(?m)^\s*\.trip-city-chapter")
 
         # These wrappers are emitted by the page templates, not by City.astro.
-        self.assertIn(".trip-city-section {", PREVIEW_CSS)
-        self.assertIn(".trip-city-navigation {", PREVIEW_CSS)
+        self.assertIn(".trip-city-section {", TRIP_TEMPLATE_CSS)
+        self.assertIn(".trip-city-navigation {", TRIP_TEMPLATE_CSS)
 
     def test_legacy_official_action_style_stays_with_the_liquid_renderer(self):
         self.assertNotIn("experience-card__official-action", ATTRACTION)
@@ -84,6 +86,53 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         ):
             with self.subTest(selector=selector):
                 self.assertIn(selector, EXCURSION_CARDS_CSS)
+
+
+    def test_trip_page_template_owns_page_composition_styles(self):
+        self.assertIn('import "./TripPageTemplate.css";', TRIP_TEMPLATE)
+
+        selectors = (
+            ".trip-page {",
+            ".trip-gallery {",
+            ".trip-gallery__item {",
+            ".trip-gallery--single {",
+            ".trip-facts__grid {",
+            ".trip-facts__note {",
+            ".trip-fact,",
+            ".trip-fact__content,",
+            ".trip-route {",
+            ".trip-route__heading {",
+            ".trip-map {",
+            ".trip-map__fallback {",
+            ".trip-content {",
+            ".trip-content > h3 {",
+            ".trip-content > h4,",
+            ".trip-city-section {",
+            ".trip-city-navigation {",
+            ".catalog-heading {",
+        )
+        for selector in selectors:
+            with self.subTest(selector=selector):
+                self.assertIn(selector, TRIP_TEMPLATE_CSS)
+
+        global_prefixes = (
+            r"(?m)^\s*\.trip-page(?!--)",
+            r"(?m)^\s*\.trip-gallery(?:[-_\s:.#>]|$)",
+            r"(?m)^\s*\.trip-facts(?:[-_\s:.#>]|$)",
+            r"(?m)^\s*\.trip-route(?:[-_\s:.#>]|$)",
+            r"(?m)^\s*\.catalog-heading(?:[-_\s:.#>]|$)",
+            r"(?m)^\s*\.trip-content(?:[-_\s:.#>]|$)",
+            r"(?m)^\s*\.trip-city-section(?:[-_\s:.#>]|$)",
+            r"(?m)^\s*\.trip-city-navigation(?:[-_\s:.#>]|$)",
+            r"(?m)^\s*\.trip-map(?:[-_\s:.#>]|$)",
+            r"(?m)^\s*\.financial-indicator(?:[-_\s:.#>]|$)",
+            r"(?m)^\s*\.trip-fact(?:[-_\s:.#>]|$)",
+        )
+        for pattern in global_prefixes:
+            with self.subTest(pattern=pattern, stylesheet="editorial-contracts.css"):
+                self.assertNotRegex(EDITORIAL_CSS, pattern)
+            with self.subTest(pattern=pattern, stylesheet="preview-components.css"):
+                self.assertNotRegex(PREVIEW_CSS, pattern)
 
     def test_shared_restaurant_link_contract_is_preserved(self):
         self.assertIn(".restaurant-card__official-links a", EDITORIAL_CSS)

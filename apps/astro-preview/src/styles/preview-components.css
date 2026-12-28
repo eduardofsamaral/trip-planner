@@ -1,7 +1,4 @@
-.trip-page {
-  width: min(100% - 2rem, 1440px);
-  margin: var(--ds-semantic-space-2xl) auto;
-}
+
 .eyebrow {
   color: var(--ds-semantic-color-accent-strong);
   font-size: var(--ds-semantic-font-size-xs);
@@ -9,95 +6,8 @@
   letter-spacing: var(--ds-semantic-letter-spacing-label);
   text-transform: uppercase;
 }
-.trip-gallery {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr;
-  gap: var(--ds-semantic-space-sm);
-}
-.trip-gallery__item {
-  min-width: 0;
-  margin: 0;
-  overflow: hidden;
-  border-radius: var(--ds-semantic-radius-lg);
-  background: var(--ds-semantic-color-surface-soft);
-}
-.trip-gallery__item img {
-  width: 100%;
-  height: 100%;
-  min-height: 12rem;
-  object-fit: cover;
-}
-.trip-gallery__item figcaption {
-  padding: var(--ds-semantic-space-sm);
-  font-size: var(--ds-semantic-font-size-xs);
-}
-.trip-facts__grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: var(--ds-semantic-space-md);
-}
-.trip-route {
-  margin-block: var(--ds-semantic-space-2xl);
-}
-.trip-route__heading,
-.catalog-heading {
-  margin-bottom: var(--ds-semantic-space-lg);
-}
-.trip-route__heading h2,
-.catalog-heading h2 {
-  margin-bottom: var(--ds-semantic-space-xs);
-  font-size: var(--ds-semantic-font-size-heading-section);
-}
-.trip-route__heading p,
-.catalog-heading p {
-  color: var(--ds-semantic-color-text-secondary);
-}
-.trip-content {
-  display: grid;
-  gap: var(--ds-semantic-space-2xl);
-}
-.trip-page [data-template-section] {
-  min-width: 0;
-}
-.financial-indicator,
-.trip-fact {
-  min-width: 0;
-  padding: var(--ds-semantic-space-lg);
-  border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-lg);
-  background: var(--ds-semantic-color-surface-card);
-}
-.financial-indicator__label,
-.trip-fact__label {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-sm);
-  font-weight: var(--ds-semantic-font-weight-semibold);
-}
-.financial-indicator__value,
-.trip-fact__value {
-  display: block;
-  margin-top: var(--ds-semantic-space-xs);
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-  font-weight: var(--ds-semantic-font-weight-bold);
-  font-variant-numeric: tabular-nums;
-}
-@media (max-width: 760px) {
-  .trip-gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .trip-gallery__item:first-child {
-    grid-column: 1 / -1;
-  }
-}
-@media (max-width: 480px) {
-  .trip-gallery {
-    grid-template-columns: 1fr;
-  }
-  .trip-gallery__item:first-child {
-    grid-column: auto;
-  }
-}
+
+
 
 /* Astro preview landing page. */
 .landing {
@@ -138,31 +48,4 @@ h1 {
 .link-card small {
   color: var(--ds-semantic-color-text-secondary);
 }
-.trip-city-section {
-  margin-block: var(--ds-semantic-space-2xl);
-}
-.trip-city-navigation {
-  margin-block: var(--ds-semantic-space-lg);
-}
 
-/* Interactive map dimensions belong to the Astro map component. */
-.trip-map {
-  display: block;
-  width: 100%;
-  min-height: 390px;
-  overflow: hidden;
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-lg);
-  background: var(--ds-semantic-color-surface-soft);
-  z-index: 0;
-}
-@media (max-width: 640px) {
-  .trip-map {
-    min-height: 330px;
-  }
-}
-
-.catalog-heading p {
-  max-width: none;
-  text-wrap: pretty;
-}

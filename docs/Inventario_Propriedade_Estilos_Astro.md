@@ -1,7 +1,7 @@
 # Inventário de propriedade dos estilos Astro
 
 > Issue de referência: [#496 — Migrar e consolidar estilos globais nos componentes Astro](https://github.com/eduardofsamaral/trip-planner/issues/496)  
-> Estado deste inventário: diagnóstico e migração incremental. O primeiro lote de propriedade CSS (BaseLayout) foi integrado à `main` pela PR #504, com validação automatizada e visual concluídas.
+> Estado deste inventário: migração incremental. BaseLayout foi integrado pela PR #504 e Attraction, City, IntercityRoute e ExcursionCards pela PR #505. O lote de composição de página descrito na seção 9.12 está implementado em branch e aguarda CI e validação visual.
 
 ## 1. Escopo e fronteira
 
@@ -15,8 +15,8 @@ A coexistência com Jekyll/Liquid é intencional durante a migração. Arquivos 
 |---|---:|---|---|
 | `styles/global.css` | 1.668 caracteres; 11 grupos de seletores | Imports, fonte Manrope, reset/box-sizing, base de html/body, links, foco, controles, imagens, headings e seleção | Permanecer como entrada global mínima; remover imports de estilos de componentes após migração |
 | `styles/design-tokens.generated.css` | Gerada por `scripts/extract-design-tokens.mjs` antes de check/build/dev | Tokens derivados do bloco `:root` de `assets/main.scss`; não é artefato versionado na árvore consultada | Continuar global, com geração determinística; não duplicar tokens em folhas locais |
-| `styles/editorial-contracts.css` | 156.985 caracteres após a extração do shell (158.907 na linha de base) | Contratos visuais de componentes, composição de página e regras editoriais ainda não classificadas | Decompor por propriedade; o shell do BaseLayout foi transferido para folha local |
-| `styles/preview-components.css` | 11.126 caracteres após a extração do shell (12.931 na linha de base) | Landing, composição da página/rota, mapa, cartões editoriais e excursões | Shell removido para `layouts/BaseLayout.css`; decompor os demais grupos por proprietário |
+| `styles/editorial-contracts.css` | 125.077 caracteres após os lotes BaseLayout, Attraction/City, IntercityRoute/ExcursionCards e composição de página | Contratos visuais compartilhados, regras editoriais e estilos legados ainda não classificados | Decompor por propriedade; shell e composição de página migrados para folhas locais |
+| `styles/preview-components.css` | 1.241 caracteres após a extração dos contratos de página | Landing e estilos ainda sem proprietário Astro local confirmado | Shell e composição dos roteiros removidos; manter apenas estilos globais realmente compartilhados ou da landing enquanto ela não tiver folha própria |
 
 Os números de seletores são uma contagem sintática inicial de blocos de regra, não uma contagem de seletores CSS atômicos: grupos separados por vírgula contam como um bloco. Regras aninhadas, `@media`, pseudo-estados e seletores compostos precisam ser preservados na análise de migração.
 
@@ -27,19 +27,20 @@ Os números de seletores são uma contagem sintática inicial de blocos de regra
 | BaseLayout | `layouts/BaseLayout.css` | Cabeçalho, navegação, rodapé e container do shell | [x] Propriedade local; desktop/mobile validados na PR #504 |
 | Attraction | `components/Attraction/Attraction.css` | `.experience-card*`, galeria, prioridade, detalhes e indicadores | [x] Propriedade local; estilos duplicados removidos das folhas globais Astro; Liquid preservado |
 | Budget | `components/Budget/Budget.css` | Detalhamento de itens e categorias | Separar do resumo financeiro; verificar regras compartilhadas com composição da página |
-| City | `components/City/City.css` | `.trip-city-chapter*` e variantes de circuito | [x] Propriedade local; wrappers de composição permanecem globais |
+| City | `components/City/City.css` | `.trip-city-chapter*` e variantes de circuito | [x] Propriedade local; wrappers de composição migrados para `TripPageTemplate.css` |
 | DailyTimeline | `components/DailyTimeline/DailyTimeline.css` | Linha do tempo diária, entradas, logística e variante circuito | Manter como propriedade do componente |
 | ExcursionOverview | `components/ExcursionOverview/ExcursionOverview.css` | Resumo/grade de bate-voltas, rota, período e estado | Manter como propriedade do componente |
+| ExcursionCards | `components/ExcursionCards/ExcursionCards.css` | Cards e destinos de excursões | [x] Folha externa criada; contratos globais removidos; tokens semânticos aplicados |
 | Food | `components/Food/Food.css` | Fichas gastronômicas, detalhes e carrossel | Identificar estilos compartilhados de chip/info-section sem duplicá-los |
 | Indicator | `components/Indicator/Indicator.css` | `.atlas-indicator*` | Manter como propriedade do primitivo; conferir estilos residuais e contratos de atração |
-| IntercityRoute | `components/IntercityRoute/IntercityRoute.css` | Rota horizontal, bases, transferências e controles | Resolver sobreposição com estilos globais de percurso |
+| IntercityRoute | `components/IntercityRoute/IntercityRoute.css` | Rota horizontal, bases e controles de percurso | [x] Contrato local; estilos sem consumidor Astro removidos apenas das folhas Astro; Liquid preservado |
 | Restaurant | `components/Restaurant/Restaurant.css` | `.restaurant-card*`, detalhes e variantes compactas | Extrair apenas padrões realmente compartilhados com Stay para módulo comum |
 | Stay | `components/Stay/Stay.css` | `.stay-card*`, adequação, indicadores, fontes e detalhes | Extrair apenas padrões realmente compartilhados com Restaurant para módulo comum |
 | TripBudgetSummary | `components/TripBudgetSummary/TripBudgetSummary.css` | Resumo financeiro e categorias agregadas | Manter distinto do componente Budget |
-| TripPageTemplate | `components/TripPageTemplate.css` | Conteúdo da abertura do roteiro | Definir propriedade da composição da abertura sem movê-la para reset/global |
+| TripPageTemplate | `components/TripPageTemplate.css` | Abertura, galeria, fatos, percurso, mapa, hierarquia editorial, navegação entre bases e slots | [x] Composição de página migrada das folhas globais; CI e validação visual pendentes |
 | EmergencyContacts | `components/EmergencyContacts.css` | Contatos de emergência e canais | Manter como propriedade do componente |
 
-Componentes Astro sem folha própria identificada nesta amostra: `EditorialSections`, `DayTripCards` e `ExcursionCards`. Isso não prova ausência de estilo: parte da apresentação pode estar em folhas globais ou herdada de contratos compartilhados. O inventário de consumidores precisa fechar essa lacuna antes de qualquer remoção.
+Componentes Astro sem folha própria identificada nesta amostra: `EditorialSections` e `DayTripCards`. Isso não prova ausência de estilo: parte da apresentação pode estar em folhas globais ou herdada de contratos compartilhados. O inventário de consumidores precisa fechar essa lacuna antes de qualquer remoção.
 
 ## 4. Mapa inicial de responsabilidade das regras globais
 
@@ -47,25 +48,25 @@ Componentes Astro sem folha própria identificada nesta amostra: `EditorialSecti
 |---|---|---|---|
 | `.site-header`, `.site-title`, `.site-nav__links`, `.site-footer`, `.footer-*`, `.wrapper` | `BaseLayout.astro` | `layouts/BaseLayout.css` | [x] Extraído das duas folhas globais Astro; `.site-nav .page-link` permanece fora porque não é emitido pelo layout Astro |
 | `.landing`, `.link-card`, `.eyebrow` | `pages/index.astro` | Landing Astro | Não é contrato global; pode ser folha da página |
-| `.trip-page`, `.trip-content`, `.trip-gallery*`, `.trip-facts*`, `.trip-route*`, `.trip-bases*`, `.trip-map*` | Páginas de roteiro e template | Composição de página ou componente correspondente | Exige leitura de todos os consumidores e estados antes de dividir |
+| `.trip-page`, `.trip-content`, `.trip-gallery*`, `.trip-facts*`, `.trip-route*`, `.trip-map*`, `.trip-city-section`, `.trip-city-navigation`, `.catalog-heading` | `TripPageTemplate.astro` e slots de Egito/Marrocos | `components/TripPageTemplate.css` | [x] Composição migrada; `.trip-page--egypt` permanece como exceção de página e será tratada com o CSS específico do destino |
 | `.experience-card*` | `Attraction.astro` | Attraction | Regras equivalentes já existem em `Attraction.css`; há duplicação/precedência a resolver |
 | `.trip-city-chapter*` | `City.astro` | City | Regras também aparecem em `City.css` e nas folhas globais |
-| `.trip-bases--route`, `.trip-base__transfer*` | `IntercityRoute.astro` | IntercityRoute | Há regras específicas em `IntercityRoute.css`; separar regras genéricas de rota |
-| `.financial-indicator`, `.trip-fact` | Template e componentes de síntese | Primitivo compartilhado de indicador/fato, se confirmado por múltiplos consumidores | Não confundir com `.atlas-indicator`, API própria de Indicator |
+| `.trip-bases--route`, `.trip-base__transfer*` | `IntercityRoute.astro` | IntercityRoute | [x] Contratos de etapa migrados; wrappers e regras sem consumidor Astro tratados separadamente |
+| `.financial-indicator*`, `.trip-fact*` | Abertura e síntese da página de roteiro | `components/TripPageTemplate.css` | [x] Apresentação uniforme movida; sem unificar contratos semânticos nem absorver `.atlas-indicator` |
 | `.atlas-chip*`, `.info-section*`, `.entity-card*` | Food, Restaurant, Stay e demais fichas | Módulos compartilhados Astro explícitos | Candidatos a `styles/shared/`; confirmar markup e variações reais antes de extrair |
 | `.excursion-list*`, `.excursion-card*`, `.excursion-place*` | ExcursionCards e composição de roteiro | ExcursionCards | A folha global não deve continuar como proprietária se o componente tem API própria |
 | `.home-hero*`, `.trip-card*`, `.catalog-controls*`, `.status-pill`, estilos de catálogos e outras páginas publicadas | Site Jekyll e/ou páginas não presentes no preview Astro | CSS legado/Jekyll | Não migrar nem apagar nesta issue sem identificar a dependência legada e o momento de corte |
 
-A matriz é deliberadamente conservadora: “proprietário proposto” não significa que a regra já foi movida nem autoriza remover o seletor da folha atual.
+A matriz distingue contratos já migrados de candidatos ainda em diagnóstico. Os itens marcados [x] têm proprietário local confirmado; os demais não autorizam remoção até concluir o inventário de consumidores.
 
 ## 5. Sobreposições e riscos confirmados
 
-1. `global.css` ainda importa duas folhas extensas de estilos de apresentação, fazendo com que todos os roteiros Astro recebam regras de landing, catálogos e componentes não utilizados naquela página. O shell do BaseLayout foi removido dessas folhas e passou a ter CSS local.
-2. `Attraction.css` contém regras de `.experience-card*` que também aparecem nas folhas globais. Remover uma das versões sem comparar especificidade, ordem de importação, media queries e estados pode alterar a aparência.
-3. `City.css` e `IntercityRoute.css` já implementam contratos locais para classes que também aparecem nas folhas globais.
-4. `preview-components.css` e `editorial-contracts.css` compartilham responsabilidades de composição de roteiro, galeria, fatos, rota e cartões editoriais.
-5. `editorial-contracts.css` não é uma folha puramente “compartilhada Astro”: contém grupos de classes de páginas e componentes que não são importados por componentes Astro identificados nesta primeira passagem.
-6. `global.css` carrega o CSS de todos os domínios por importação transitiva. A migração deve remover a dependência global, não apenas adicionar imports locais que coexistam com as regras antigas.
+1. `global.css` ainda importa duas folhas de apresentação; `editorial-contracts.css` mantém contratos compartilhados ainda não migrados e `preview-components.css` mantém estilos da landing. O shell e a composição dos roteiros já foram retirados dessas folhas.
+2. Os contratos `.experience-card*`, `.trip-city-chapter*`, `.trip-bases--route*` e `.excursion-card*` já têm proprietários locais; a fiscalização estrutural impede retorno dos seletores removidos às folhas globais.
+3. A composição de página (`.trip-page`, galeria, fatos, percurso, mapa, headings e tabs) agora pertence a `TripPageTemplate.css`; `.trip-page--egypt` permanece como exceção explícita.
+4. `editorial-contracts.css` ainda reúne contratos compartilhados candidatos a extração (`.atlas-chip*`, `.info-section*`, `.entity-card*`) e regras de páginas não migradas.
+5. `preview-components.css` foi reduzida a 1.241 caracteres; ainda contém estilos da landing e eyebrow genérico, que devem ser transferidos quando a página de entrada receber folha própria.
+6. `editorial-contracts.css` ainda é carregada globalmente; os próximos lotes devem extrair contratos compartilhados reais para módulos Astro explícitos e manter a compatibilidade com Liquid.
 7. `design-tokens.generated.css` é gerada em `predev`, `precheck` e `prebuild`; não editar manualmente nem confundir sua ausência no Git com ausência de tokens em runtime.
 
 ## 6. Plano de migração e validação
@@ -97,10 +98,12 @@ A matriz é deliberadamente conservadora: “proprietário proposto” não sign
 - [x] Primeiro lote de propriedade CSS: shell do `BaseLayout` extraído para `layouts/BaseLayout.css` e integrado à `main` pela PR #504.
 - [x] Testes Playwright independentes adicionados para o shell em desktop e mobile.
 - [x] Segundo lote: estilos de Attraction e City consolidados nas folhas locais; CSS de composição de página preservado.
-- [ ] Migração dos demais lotes (IntercityRoute, fichas de domínio, orçamento, timeline, excursões, contatos e mapa).
+- [x] Migração de IntercityRoute e ExcursionCards; composição compartilhada de página transferida para TripPageTemplate.
+- [ ] Migração dos contratos compartilhados de Food/Restaurant/Stay (chips, InfoSection e EntityCard), orçamento, timeline, contatos, mapa e landing.
 - [x] Verificação automatizada de propriedade para BaseLayout, Attraction e City; ampliar a fiscalização para os demais componentes conforme migração.
 - [x] Executar testes, build Astro e validação visual desktop/mobile para o lote BaseLayout (PR #504).
-- [ ] Executar CI e validação visual para o lote Attraction/City (PR em preparação).
+- [x] Executar CI e validação visual para Attraction, City, IntercityRoute e ExcursionCards (PR #505).
+- [ ] Executar CI e validação visual para o lote TripPageTemplate (branch `refactor/issue-496-shared-page-css`).
 - [x] Atualizar a documentação do lote e registrar evidências da CI.
 - [ ] Concluir os demais lotes e a issue.
 
@@ -288,3 +291,31 @@ Foi criado `tests/test_astro_domain_component_css_ownership.py` com testes `unit
 - Build Astro, verificação de stylesheet autossuficiente e Playwright: passaram na execução #52346852050; **15 testes E2E aprovados**, incluindo desktop/mobile de Egito e Marrocos e auditorias WCAG 2.1 A/AA.
 - Build Jekyll/Pages: passou na execução #52346852081; etapa de publicação foi ignorada por ser evento de PR, sem deploy.
 - Os screenshots de baseline da PR #504 e da PR #505 foram comparados. A diferença dos placeholders de Attraction foi corrigida no commit seguinte com as propriedades globais efetivas que faltavam na folha local. Esse ajuste final aguarda nova CI e nova inspeção visual; não declarar equivalência até a nova evidência.
+
+
+## 9.12 Terceiro lote de propriedade CSS — composição compartilhada da página (28/12/2026)
+
+**Base consultada:** `main` no commit `14bc13624a8e97256ff4d6b692562c0bcf6f44bcd5515b4a7d29d1997671734b`, após merge da PR #505.
+
+**Fontes normativas consultadas:**
+- `docs/Skill_Sistema_de_Design.md` — versão 3.4, SHA `155b1d76ddda779f5e1839ebd88cfe10564776954190cc7a8fe6edf7ecc24681`.
+- `docs/Design_Tokens.md` — versão 3.6, SHA `786a1573ef2ece17507d2cbf5386237c0c4bc0193b2369321fc68612b1c7b76d`.
+- `docs/Contrato_Template_Editorial_Astro.md` — versão 2.1, SHA `da957470c080ae4a86e33245db75dc4e275cc0718def8794dbb5c59f1d012e74`.
+- `docs/Skill_Estrategia_de_Testes_E2E_de_Roteiros.md` — versão 1.0, SHA `feb3dd6d648bd07c7b757096fc4c170a5fe23c53792ff97b9cdfeff380effce1`.
+- `docs/Protocolo_Obrigatorio_de_Execucao_das_Skills.md` — versão 1.0, SHA `303046f26ef97c2d0193e373ea35bc9678dd7fcc989b6f5ce8d5390a7b7d6094`.
+
+### Propriedade consolidada
+
+A leitura do template confirmou que `TripPageTemplate.astro` é importado pelos dois roteiros e envolve os slots de abertura, percurso, agrupamentos e seções transversais. Sua folha local já existia, portanto foi ampliada para assumir os contratos de composição que eram carregados globalmente.
+
+- Transferidos de `editorial-contracts.css` e `preview-components.css` para `TripPageTemplate.css` os estilos de `.trip-page`, `.trip-gallery*`, `.trip-facts*`, `.trip-route*`, `.trip-content*`, `.trip-city-section`, `.trip-city-navigation`, `.trip-map*`, `.catalog-heading`, `.trip-fact*` e `.financial-indicator*`.
+- Foram preservadas as regras, declarações, media queries e a ordem relativa de precedência dos dois arquivos de origem; a migração não redesenhou os componentes nem alterou conteúdo.
+- A folha local é carregada pelo próprio `TripPageTemplate.astro`, sem adicionar import redundante às páginas consumidoras.
+- Permanecem em `preview-components.css` os estilos de landing (`.landing`, `.link-card`) e o eyebrow genérico. Permanecem em `editorial-contracts.css` os contratos compartilhados ainda não migrados, incluindo `.atlas-chip*`, `.info-section*` e `.entity-card*`.
+- O seletor específico `.trip-page--egypt .trip-content` não foi absorvido pelo template compartilhado: continua identificado como exceção de página para uma etapa própria. Nenhum arquivo Jekyll/Liquid, `assets/main.scss`, dado ou conteúdo de roteiro foi alterado.
+
+### Testes e validação
+
+- Atualizado `tests/test_astro_domain_component_css_ownership.py`: o teste de City agora exige os wrappers de página na folha do template; novo teste exige os seletores de composição na folha local e impede que voltem às duas folhas globais.
+- A validação estrutural automatizada, formatação, build Astro, Playwright desktop/mobile, acessibilidade e screenshots ainda não foram executados para este lote. Não declarar paridade visual nem considerar a migração concluída antes dessas evidências.
+- A branch `refactor/issue-496-shared-page-css` contém as alterações; não há PR aberta, merge ou deploy para este lote.
