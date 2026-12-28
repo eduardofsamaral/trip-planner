@@ -442,3 +442,16 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - `.atlas-chip*` e `.region-card*` permanecem fora deste lote. Chip ainda tem consumidores globais Astro e será migrado em lote próprio; os seletores legados de RegionCard exigem auditoria de consumidores antes de serem removidos.
 - A migração não altera dados, textos editoriais, hierarquia de conteúdo, tokens, `assets/main.scss` ou pipeline Jekyll.
 - Build, formatação, typecheck, suíte Python, Playwright e inspeção visual ainda dependem da CI e da revisão dos artefatos desta PR.
+
+
+## 9.18 Extração do componente Chip Astro
+
+**Branch:** `refactor/issue-496-chip-component`.
+
+- Criado `components/Chip/Chip.astro` com CSS externo `Chip.css`; a API recebe valor, rótulo opcional, ícone decorativo, nome acessível e metadados de composição.
+- Food e Restaurant passaram a consumir Chip em seus fatos compactos; a abertura do Egito passou a compor os quatro chips de resumo pelo mesmo componente.
+- Os estilos-base `.atlas-chip*` foram removidos de `styles/editorial-contracts.css` e passaram para `Chip.css`. Regras de composição da página e ajustes específicos de domínio não foram absorvidos pelo componente.
+- O include Liquid `_includes/components/chip.html` e `assets/main.scss` não foram alterados; continuam servindo consumidores Jekyll até a migração dos roteiros legados.
+- Não foram alterados tokens, pipeline Jekyll, dados ou conteúdo editorial.
+- Teste estrutural atualizado para exigir a importação/uso real do componente e ausência do seletor-base na folha global Astro.
+- Build, formatação, typecheck, suíte Python, fiscalização de tokens, Playwright desktop/mobile, acessibilidade e inspeção visual dependem da CI desta PR; não declarar equivalência visual antes da revisão dos artefatos.
