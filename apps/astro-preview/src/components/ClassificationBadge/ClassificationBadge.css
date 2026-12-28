@@ -1,0 +1,33 @@
+.astro-classification-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-pill);
+  color: var(--ds-semantic-color-text-secondary);
+  background: var(--ds-semantic-color-surface-soft);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  line-height: var(--ds-semantic-line-height-compact);
+  overflow-wrap: anywhere;
+}
+
+.astro-classification-badge--positive {
+  border-color: var(--ds-semantic-color-border-strong);
+  color: var(--ds-semantic-color-text-success);
+  background: var(--ds-semantic-color-surface-success);
+}
+
+.astro-classification-badge--warning {
+  border-color: var(--ds-semantic-color-border-warning);
+  color: var(--ds-semantic-color-text-warning-strong);
+  background: var(--ds-semantic-color-surface-warning);
+}
+
+.astro-classification-badge--info {
+  border-color: var(--ds-semantic-color-border-strong);
+  color: var(--ds-semantic-color-accent-strong);
+  background: var(--ds-semantic-color-surface-soft);
+}
