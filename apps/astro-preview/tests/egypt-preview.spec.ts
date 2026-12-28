@@ -429,10 +429,24 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(executionSubtitle).toHaveCSS("max-width", "none");
   await expect(executionSubtitle).toHaveCSS("text-wrap", "pretty");
   const firstDay = page.getByTestId("day-card").first();
-  await expect(firstDay.locator(".daily-timeline__summary")).toContainText("Saída de Recife (REC)");
+  await expect(firstDay.locator(".daily-timeline__summary")).toContainText("Data operacional de referência");
+  await expect(firstDay.locator(".daily-timeline__summary")).not.toContainText(/voo internacional/i);
   await expect(firstDay.locator(".daily-timeline__entry p").filter({ hasText: "Saída de Recife (REC)" })).toHaveCount(0);
   await expect(firstDay.locator(".daily-timeline__mobility-legend")).toContainText(/voo internacional/i);
   await expect(firstDay.locator(".daily-timeline__entry-label")).toHaveCount(0);
+
+  const cairoAswanDay = page.getByTestId("day-card").nth(6);
+  await expect(cairoAswanDay.locator(".daily-timeline__summary")).toContainText("Chegada à hospedagem e check-in");
+  await expect(cairoAswanDay.locator(".daily-timeline__summary")).not.toContainText(/voo doméstico|transfer/i);
+  const aswanLuxorDay = page.getByTestId("day-card").nth(10);
+  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("Chegada à hospedagem em Luxor");
+  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).not.toContainText(/trem|transfer rodoviário|Kom Ombo|Edfu/i);
+  const luxorCairoDay = page.getByTestId("day-card").nth(13);
+  await expect(luxorCairoDay.locator(".daily-timeline__summary")).toContainText("Chegada, transfer e check-in");
+  await expect(luxorCairoDay.locator(".daily-timeline__summary")).not.toContainText(/voo doméstico/i);
+  const returnDay = page.getByTestId("day-card").nth(14);
+  await expect(returnDay.locator(".daily-timeline__summary")).not.toContainText(/voo internacional de retorno/i);
+  await expect(returnDay.locator(".daily-timeline__mobility-legend")).toContainText(/voo internacional/i);
   await expect(page.getByRole("heading", { name: "Orçamento", exact: true })).toBeVisible();
   const cityNames = await page.locator(".trip-city-chapter h3").allTextContents();
   expect(cityNames).toHaveLength(3);
