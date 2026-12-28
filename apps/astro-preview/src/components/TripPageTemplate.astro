@@ -8,7 +8,12 @@ const { pageClass = "", testId = "shared-trip-template" } = Astro.props;
 
 <main class:list={["trip-page", pageClass]} data-testid={testId}>
   <div data-template-section="opening">
-    <slot name="opening" />
+    <section class="trip-hero" aria-labelledby="trip-title">
+      <div class="trip-hero__copy">
+        <slot name="opening-copy" />
+      </div>
+      <slot name="opening-gallery" />
+    </section>
   </div>
   <div data-template-section="route">
     <slot name="route" />
@@ -29,7 +34,9 @@ const { pageClass = "", testId = "shared-trip-template" } = Astro.props;
     <slot name="budget" />
   </div>
   <div data-template-section="preparation">
-    <slot name="preparation" />
+    <slot name="preparation-visa" />
+    <slot name="preparation-culture-safety" />
+    <slot name="preparation-contacts" />
   </div>
   <div data-template-section="sources">
     <slot name="sources" />

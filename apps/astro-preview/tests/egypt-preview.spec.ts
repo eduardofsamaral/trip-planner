@@ -5,27 +5,37 @@ test("renders canonical Egypt data using the existing site design system", async
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto("egito/");
 
-  await expect(page).toHaveTitle(/Egito — Preview Astro/);
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
-  await expect(page.getByTestId("preview-status")).toContainText("Conteúdo editorial completo");
-  await expect(page.getByTestId("preview-status")).toContainText("31 fichas editoriais migradas são exibidas");
-  await expect(page.getByRole("heading", { name: "Visão geral" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Transportes e conexões" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Orçamento e premissas" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Preparação e informações práticas" })).toBeVisible();
+  await expect(page.locator(".trip-hero__summary")).toHaveText("Das pirâmides de Gizé aos templos do Alto Egito, esta viagem combina arqueologia, história, paisagens do Nilo e cultura núbia");
+  await expect(page.locator(".trip-hero__subtitle")).toHaveText("Entre as pirâmides e o Vale do Nilo");
+  await expect(page).toHaveTitle("Egito | Atlas Pessoal de Viagens");
+  await expect(page.getByTestId("preview-status")).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Visão geral" })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Orçamento e premissas" })).toHaveCount(0);
   await expect(page.getByTestId("emergency-contacts").getByRole("heading", { name: "Contatos de emergência" })).toBeVisible();
   await expect(page.getByTestId("visa-migration-gap")).toHaveCount(0);
   await expect(page.locator(".emergency-contact-card")).toHaveCount(7);
   await expect(page.getByRole("link", { name: "122" })).toHaveAttribute("href", "tel:122");
   await expect(page.getByRole("link", { name: "+55 61 98260-0610" })).toHaveAttribute("href", "tel:+5561982600610");
   await expect(page.getByRole("link", { name: "Abrir e-Consular" })).toHaveAttribute("href", "https://ec-cairo.itamaraty.gov.br/");
-  await expect(page.getByRole("tabpanel", { name: "Cairo/Gizé" }).getByTestId("editorial-content")).toBeVisible();
+  const cairoBase = page.getByRole("tabpanel", { name: "Cairo/Gizé" });
+  await expect(cairoBase.getByTestId("city-context")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-attractions")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-day-trips")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-gastronomy")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-restaurants")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-accommodation")).toBeVisible();
+  const citySectionOrder = await cairoBase.locator(":scope > [data-testid^='city-']").evaluateAll((nodes) =>
+    nodes.map((node) => node.getAttribute("data-testid"))
+  );
+  expect(citySectionOrder).toEqual(["city-context", "city-attractions", "city-day-trips", "city-gastronomy", "city-restaurants", "city-accommodation"]);
   await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first()).toBeVisible();
   await expect(page.locator(".food-card__eyebrow").filter({ hasText: /Prato/ }).first()).toBeVisible();
   await expect(page.getByText("Tahrir / Downtown").first()).toBeVisible();
   await expect(page.getByText("Downtown Cairo").first()).toBeVisible();
   await expect(page.getByText("Corniche El Nile · Aswan, Egito").first()).toHaveCount(1);
   await expect(page.getByTestId("editorial-validation-preview")).toHaveCount(0);
+  await expect(page.getByText("Fichas em validação — não publicáveis", { exact: true })).toHaveCount(0);
 
   await expect(page.locator(".site-header")).toBeVisible();
   await expect(page.locator(".site-title")).toHaveText("Atlas Pessoal de Viagens");
@@ -76,6 +86,16 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("[data-tab-panel]")).toHaveCount(3);
   await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
   await expect(page.locator(".trip-gallery__item")).toHaveCount(5);
+  await expect(page.locator(".trip-hero > .trip-hero__copy + .trip-gallery")).toHaveCount(1);
+  const templateSectionOrder = await page.locator("main[data-testid='egypt-preview'] > [data-template-section]").evaluateAll((nodes) =>
+    nodes.map((node) => node.getAttribute("data-template-section"))
+  );
+  expect(templateSectionOrder).toEqual(["opening", "route", "groups", "seasonality", "transversal", "execution", "budget", "preparation", "sources", "diagnostics"]);
+  await expect(page.locator(".trip-hero__copy .trip-summary-chips [data-summary-chip]")).toHaveCount(4);
+  await expect(page.locator(".trip-hero > .trip-hero__copy + .trip-gallery")).toHaveCount(1);
+  await expect(page.getByRole("heading", { name: "Transportes e conexões", exact: true })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Preparação e informações práticas", exact: true })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Contatos de emergência", exact: true })).toBeVisible();
   const summaryChips = page.locator(".trip-summary-chips [data-summary-chip]");
   await expect(summaryChips).toHaveCount(4);
   await expect(summaryChips.nth(0)).toContainText("Entre 23 fev. e 10 mar. 2027");
@@ -255,6 +275,12 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByRole("heading", { name: "Cidades-base", exact: true })).toBeVisible();
   const templateOrder = await page.locator("[data-template-section]").evaluateAll((nodes) => nodes.map((node) => node.getAttribute("data-template-section")));
   expect(templateOrder).toEqual(["opening", "route", "groups", "seasonality", "transversal", "execution", "budget", "preparation", "sources", "diagnostics"]);
+  await expect(page.locator('[data-template-section="route"] .trip-map')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="groups"] [data-tabs="city-navigation"]')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="execution"] .daily-timeline')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="budget"] [data-testid="trip-budget-summary"]')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="preparation"] [data-testid="emergency-contacts"]')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="diagnostics"] > *')).toHaveCount(0);
   const renderedSectionOrder = await page.locator("main[data-testid='egypt-preview'] > [data-template-section]").evaluateAll((nodes) =>
     nodes.filter((node) => node.children.length > 0).map((node) => node.getAttribute("data-template-section"))
   );
@@ -279,6 +305,7 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(new Set(cityNames.map((name) => name.trim())).size).toBe(3);
   expect(cityNames.every((name) => name.trim().length > 0)).toBe(true);
   await expect(page.locator(".city-editorial-context p")).toHaveCount(3);
+  await expect(page.locator('[data-template-section="budget"] [data-testid="trip-budget-summary"]')).toHaveCount(1);
   const budgetSummary = page.getByTestId("trip-budget-summary");
   await expect(budgetSummary).toHaveAttribute("data-budget-status", "complete");
   await expect(page.getByTestId("trip-budget-summary-total")).toContainText("37.222");

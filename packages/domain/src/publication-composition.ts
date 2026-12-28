@@ -112,6 +112,8 @@ export interface PublicationDocument {
   trip: {
     id: string;
     title: string;
+    summary?: string;
+    subtitle?: string;
     planningStatus?: string;
     siteVisibility: "public" | "withheld";
     travelWindow?: { start?: string; end?: string; flexible?: boolean };
@@ -289,6 +291,8 @@ export function composePublicationDocument(
     trip: {
       id: manifest.trip_id,
       title: asString(manifest.title) ?? manifest.trip_id,
+      ...(asString(manifest.summary) ? { summary: asString(manifest.summary) } : {}),
+      ...(asString(manifest.subtitle) ? { subtitle: asString(manifest.subtitle) } : {}),
       ...(asString(manifest.planning_status) ? { planningStatus: asString(manifest.planning_status) } : {}),
       siteVisibility,
       ...(isObject(manifest.travel_window) ? { travelWindow: manifest.travel_window as { start?: string; end?: string; flexible?: boolean } } : {}),

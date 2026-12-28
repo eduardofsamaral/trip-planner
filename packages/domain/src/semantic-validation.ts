@@ -14,6 +14,8 @@ export interface TripManifest {
   schema_version?: string;
   trip_id: string;
   title?: string;
+  summary?: string;
+  subtitle?: string;
   planning_status?: "wishlist" | "research" | "planned" | "confirmed" | "completed" | "cancelled";
   destination?: TypedReference;
   origin?: TypedReference;
