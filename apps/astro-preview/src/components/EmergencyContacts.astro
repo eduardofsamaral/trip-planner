@@ -6,6 +6,9 @@ interface Props {
 }
 
 const { contacts = [] } = Astro.props;
+const assetBaseUrl = import.meta.env.BASE_URL.endsWith("/")
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
 
 const channelLabel = (type: string) =>
   ({
@@ -79,7 +82,7 @@ const formatDate = (date?: string) => (date ? date.split("-").reverse().join("/"
           <div class="emergency-contact-card__heading">
             <img
               class="emergency-contact-card__icon"
-              src={`${import.meta.env.BASE_URL}assets/icons/${serviceIcon(contact.service_type)}.svg`}
+              src={`${assetBaseUrl}assets/icons/${serviceIcon(contact.service_type)}.svg`}
               alt=""
               aria-hidden="true"
               loading="lazy"
