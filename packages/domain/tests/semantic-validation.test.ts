@@ -361,6 +361,11 @@ describe("validateDomain — approved Egypt cross-record contracts", () => {
     expect(validateDomain(valid([food, editorial])).map(x => x.code)).not.toContain("editorial-duplicate-facts");
   });
 
+  it("blocks area_label duplicated inside StayEditorial.sections", () => {
+    const editorial = { scope: "trip" as const, type: "StayEditorial", id: "egypt:editorial:stay", subject_refs: [typed("Stay", "egypt:stay:cairo")], sections: { profile: "Hotel central.", area_label: "Tahrir / Downtown" } };
+    expect(validateDomain(valid([editorial])).map(x => x.code)).toContain("stay-area-editorial-duplicate");
+  });
+
   it("blocks editorial classifications outside the family vocabulary", () => {
     const editorial = { scope: "trip" as const, type: "StayEditorial", id: "egypt:editorial:stay", subject_refs: [typed("Stay", "egypt:stay:cairo")], classification: "must_see" };
     const stay = { scope: "trip" as const, type: "Stay", id: "egypt:stay:cairo", name: "Hotel", place: cairo, stay_type: "hotel" };
