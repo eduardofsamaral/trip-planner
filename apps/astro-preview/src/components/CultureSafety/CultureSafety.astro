@@ -35,9 +35,10 @@ const safetyLabels: Record<SafetyLevel, { label: string; tone: "warning" | "dang
   warning: { label: "Atenção", tone: "warning" },
   critical: { label: "Atenção crítica", tone: "danger" },
 };
+const visibleTopics = topics.filter((topic) => topic.summary || topic.guidance.length > 0);
 ---
 
-{topics.length > 0 && (
+{visibleTopics.length > 0 && (
   <section
     class="astro-culture-safety"
     aria-labelledby="culture-safety-title"
@@ -48,7 +49,7 @@ const safetyLabels: Record<SafetyLevel, { label: string; tone: "warning" | "dang
       {description && <p>{description}</p>}
     </header>
     <div class="astro-culture-safety__topics">
-      {topics.map((topic) => (
+      {visibleTopics.map((topic) => (
         <article
           class="astro-culture-topic"
           data-culture-topic={topic.kind}
