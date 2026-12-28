@@ -549,7 +549,7 @@ test("day-trip overview links activate the origin tab and scroll to the matching
 });
 
 
-test("uses the page heading hierarchy and a single divider for editorial sections", async ({ page }) => {
+test("uses semantic h2 headings without decorative dividers for editorial sections", async ({ page }) => {
   await page.goto("egito/");
 
   const headings = [
@@ -558,31 +558,35 @@ test("uses the page heading hierarchy and a single divider for editorial section
     page.locator("[data-testid='emergency-contacts'] .atlas-section-heading"),
   ];
   const readHeadingStyle = (element: Element) => {
-    const title = element.matches("h2") ? element : element.querySelector("h2")!;
+    const title = element.querySelector("h2")!;
     const style = getComputedStyle(title);
-    const divider = getComputedStyle(title);
-    const wrapper = getComputedStyle(element.matches("h2") ? element.parentElement! : element);
+    const wrapper = getComputedStyle(element);
     return {
+      tagName: title.tagName,
       fontFamily: style.fontFamily,
       fontSize: style.fontSize,
       fontWeight: style.fontWeight,
       lineHeight: style.lineHeight,
-      dividerWidth: divider.borderBottomWidth,
-      dividerStyle: divider.borderBottomStyle,
-      wrapperDividerWidth: wrapper.borderBottomWidth,
+      titleBorder: style.borderBottomWidth,
+      wrapperBorder: wrapper.borderBottomWidth,
     };
   };
   const styles = await Promise.all(headings.map((heading) =>
     heading.evaluate(readHeadingStyle),
   ));
   const pageHeadingStyle = await page.locator("h2:not(.atlas-section-heading h2)").first()
-    .evaluate(readHeadingStyle);
+    .evaluate((element) => {
+      const style = getComputedStyle(element);
+      return { fontFamily: style.fontFamily, fontSize: style.fontSize, fontWeight: style.fontWeight, lineHeight: style.lineHeight };
+    });
 
-  expect(styles[0]).toEqual(styles[1]);
-  expect(styles[0]).toEqual(styles[2]);
-  expect(styles[0].fontSize).toBe(pageHeadingStyle.fontSize);
-  expect(styles[0].fontWeight).toBe(pageHeadingStyle.fontWeight);
-  expect(styles[0].dividerWidth).toBe("1px");
-  expect(styles[0].dividerStyle).toBe("solid");
-  expect(styles[0].wrapperDividerWidth).toBe("0px");
+  for (const style of styles) {
+    expect(style.tagName).toBe("H2");
+    expect(style.fontFamily).toBe(pageHeadingStyle.fontFamily);
+    expect(style.fontSize).toBe(pageHeadingStyle.fontSize);
+    expect(style.fontWeight).toBe(pageHeadingStyle.fontWeight);
+    expect(style.lineHeight).toBe(pageHeadingStyle.lineHeight);
+    expect(style.titleBorder).toBe("0px");
+    expect(style.wrapperBorder).toBe("0px");
+  }
 });
