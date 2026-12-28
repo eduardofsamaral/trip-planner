@@ -21,6 +21,11 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
 
         for selector in (
             ".experience-card {",
+            "min-width: 0;",
+            "line-height: var(--ds-semantic-line-height-tight);",
+            "display: block;",
+            "background: var(--ds-semantic-color-surface-neutral);",
+            "overflow: hidden;",
             ".experience-card__header {",
             ".experience-card__priority {",
             ".experience-card__photo--wide img {",
