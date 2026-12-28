@@ -21,14 +21,14 @@ test("renders canonical Egypt data using the existing site design system", async
   const cairoBase = page.getByRole("tabpanel", { name: "Cairo/Gizé" });
   await expect(cairoBase.getByTestId("city-context")).toBeVisible();
   await expect(cairoBase.getByTestId("city-attractions")).toBeVisible();
-  await expect(cairoBase.getByTestId("city-day-trips")).toBeVisible();
+  await expect(cairoBase.getByTestId("excursion-cards")).toBeVisible();
   await expect(cairoBase.getByTestId("city-gastronomy")).toBeVisible();
   await expect(cairoBase.getByTestId("city-restaurants")).toBeVisible();
   await expect(cairoBase.getByTestId("city-accommodation")).toBeVisible();
-  const citySectionOrder = await cairoBase.locator(":scope > [data-testid^='city-']").evaluateAll((nodes) =>
+  const citySectionOrder = await cairoBase.locator(":scope > [data-testid]").evaluateAll((nodes) =>
     nodes.map((node) => node.getAttribute("data-testid"))
   );
-  expect(citySectionOrder).toEqual(["city-context", "city-attractions", "city-day-trips", "city-gastronomy", "city-restaurants", "city-accommodation"]);
+  expect(citySectionOrder).toEqual(["city-context", "city-attractions", "excursion-cards", "city-gastronomy", "city-restaurants", "city-accommodation"]);
   await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first()).toBeVisible();
   await expect(page.locator(".food-card__eyebrow").filter({ hasText: /Prato/ }).first()).toBeVisible();
   await expect(page.getByText("Tahrir / Downtown").first()).toBeVisible();
