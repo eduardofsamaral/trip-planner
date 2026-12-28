@@ -17,6 +17,10 @@ records:
       scope: shared
       type: Place
       id: place:city:aswan
+    area:
+      scope: shared
+      type: Place
+      id: place:neighborhood:corniche-el-nile-aswan
     stay_type: hotel
     certainty: suggestion
     priority: recommended
@@ -27,6 +31,10 @@ records:
       scope: shared
       type: Place
       id: place:city:cairo-giza
+    area:
+      scope: shared
+      type: Place
+      id: place:neighborhood:tahrir-downtown-cairo
     stay_type: hotel
     price: 676
     currency: USD
@@ -39,6 +47,10 @@ records:
       scope: shared
       type: Place
       id: place:city:aswan
+    area:
+      scope: shared
+      type: Place
+      id: place:neighborhood:central-aswan
     stay_type: hotel
     price: 223
     currency: USD
@@ -51,6 +63,10 @@ records:
       scope: shared
       type: Place
       id: place:city:aswan
+    area:
+      scope: shared
+      type: Place
+      id: place:neighborhood:south-aswan-nubian-museum
     stay_type: hotel
     price: 680
     currency: USD
@@ -63,6 +79,10 @@ records:
       scope: shared
       type: Place
       id: place:city:luxor
+    area:
+      scope: shared
+      type: Place
+      id: place:neighborhood:east-bank-central-luxor
     stay_type: hotel
     price: 262
     currency: USD
@@ -75,6 +95,10 @@ records:
       scope: shared
       type: Place
       id: place:city:luxor
+    area:
+      scope: shared
+      type: Place
+      id: place:neighborhood:nile-corniche-east-bank-luxor
     stay_type: hotel
     price: 393
     currency: USD
@@ -87,6 +111,10 @@ records:
       scope: shared
       type: Place
       id: place:city:cairo-giza
+    area:
+      scope: shared
+      type: Place
+      id: place:neighborhood:tahrir-downtown-cairo
     stay_type: hotel
     price: 162
     currency: USD
