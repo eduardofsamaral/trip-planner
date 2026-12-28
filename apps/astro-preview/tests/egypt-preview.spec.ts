@@ -41,6 +41,12 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(abuSimbel.locator('[data-indicator="duration"] .atlas-indicator__value')).toHaveText("1h30–2h");
   await expect(abuSimbel.locator('[data-indicator="admission"] .atlas-indicator__label')).toHaveText("Ingresso");
   await expect(abuSimbel.locator('[data-indicator="duration"] .atlas-indicator__icon')).toHaveAttribute("src", /timer\\.svg$/);
+  const saqqara = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Saqqara e Mênfis" }).first();
+  await expect(saqqara.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Saqqara · 08h–16h");
+  await expect(saqqara.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Ramadan: horário reduzido");
+  await expect(saqqara.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 600 · geral");
+  await expect(saqqara.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("inclusivo: EGP 1400 · Mênfis: EGP 200");
+  await expect(saqqara.getByTestId("attraction-indicator")).toHaveCount(3);
   await expect(gemAttraction).not.toContainText("Estimated Duration");
   await expect(gemAttraction).not.toContainText("access:");
   await expect(gemAttraction).not.toContainText("notes:");
