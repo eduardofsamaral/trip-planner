@@ -122,10 +122,7 @@
   padding: 2.1rem 0.9rem 0.75rem;
   color: white; /* design-token-exception: texto branco sobre overlay fotográfico; token text-on-soft não garante contraste equivalente. */
   /* design-token-exception: gradiente localizado de legibilidade da legenda sobre fotografia, sem papel semântico equivalente. */
-  background: linear-gradient(
-    transparent,
-    rgba(18, 27, 24, 0.82)
-  );
+  background: linear-gradient(transparent, rgba(18, 27, 24, 0.82));
   line-height: 1.35; /* design-token-exception: entrelinha histórica da legenda preservada para evitar alteração visual nesta migração. */
 }
 
@@ -536,11 +533,7 @@
 .catalog-heading h2 {
   font-family: var(--ds-semantic-font-family-display);
   /* design-token-exception: escala fluida contextual do título de catálogo preservada; token de seção é fixo e não equivalente. */
-  font-size: clamp(
-    1.8rem,
-    3vw,
-    2.35rem
-  );
+  font-size: clamp(1.8rem, 3vw, 2.35rem);
   font-weight: var(--ds-semantic-font-weight-bold);
   letter-spacing: normal;
   line-height: var(--ds-semantic-line-height-tight);
