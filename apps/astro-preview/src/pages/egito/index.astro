@@ -63,11 +63,12 @@ const excursionCardItems = dayTrips.map((group) => {
   const destinations = destinationIds
     .map((id) => {
       const place = places.find((candidate) => candidate.id === id);
-      const attractions = relatedAttractions.filter((item) =>
-        (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
-          (ref) => ref.type === "Place" && ref.id === id,
-        ),
-      );
+      const attractions = relatedAttractions.filter((item) => {
+        const itemPlaceIds = (Array.isArray(item.subject_refs) ? item.subject_refs : [])
+          .filter((ref) => ref.type === "Place")
+          .map((ref) => ref.id);
+        return itemPlaceIds[0] === id;
+      });
       return place ? { id, name: place.name, attractions } : undefined;
     })
     .filter((place): place is NonNullable<typeof place> => Boolean(place));
