@@ -148,7 +148,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Aswan" }).first()).toBeVisible();
   await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Luxor" }).first()).toBeVisible();
   await expect(page.locator(".daily-timeline__overnight").first()).toContainText("Cairo/Gizé");
-  await expect(page.locator(".daily-timeline__entry").first()).not.toHaveCSS("background-color", "rgb(245, 243, 237)");
+  await expect(page.locator(".daily-timeline__card").first()).not.toHaveCSS("background-color", "rgb(245, 243, 237)");
 
   await expect(page.getByRole("heading", { name: "Deslocamentos entre agrupamentos", exact: true })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Cidades-base", exact: true })).toBeVisible();
