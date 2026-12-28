@@ -58,6 +58,8 @@ Apresentar a visão geográfica panorâmica antes dos detalhes locais:
 
 Esta seção responde por onde a viagem passa e como seus destinos se relacionam. Não é o calendário nem a logística operacional detalhada. O mapa e a sequência devem refletir dados estruturados; não inferir coordenadas, ordem ou duração a partir de texto.
 
+Bate-voltas e extensões podem aparecer em síntese panorâmica quando isso ajudar a entender a rota. A ficha completa, logística, duração porta a porta, custos e alternativas permanecem no agrupamento da cidade-base de origem.
+
 ### 3.3 Deslocamentos entre etapas
 
 Apresentar, imediatamente após “Percurso e mapa” e antes das etapas detalhadas, os deslocamentos interurbanos que conectam cidades-base, circuitos itinerantes e regiões. A seção integra a leitura geográfica à progressão do percurso e permite compreender como o viajante passa de uma etapa à seguinte antes de abrir seus detalhes.
@@ -72,12 +74,6 @@ Apresentar, imediatamente após “Percurso e mapa” e antes das etapas detalha
 ### 3.4 Etapas da viagem
 
 Apresentar cidades-base, circuitos itinerantes e regiões em um único conjunto de abas de primeiro nível, na ordem real do percurso, quando houver duas ou mais etapas principais. Com apenas uma etapa, apresentar o conteúdo diretamente, sem tabs artificiais.
-
-Bate-voltas e extensões podem aparecer em síntese panorâmica quando isso ajudar a entender a rota. A ficha completa, logística, duração porta a porta, custos e alternativas permanecem no agrupamento da cidade-base de origem.
-
-### 3.3 Agrupamentos
-
-Apresentar cidades-base, circuitos itinerantes e regiões em um único conjunto de abas de primeiro nível, na ordem real do percurso, quando houver dois ou mais agrupamentos principais. Com apenas um agrupamento, apresentar o conteúdo diretamente, sem tabs artificiais.
 
 Tipos possíveis:
 - cidade-base;
