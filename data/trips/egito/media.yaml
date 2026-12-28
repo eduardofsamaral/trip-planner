@@ -403,7 +403,7 @@ records:
     subject: { scope: trip, type: FoodExperience, id: egypt-2027:food-experience:ful-medames-taameya }
     role: hero
     position: 0
-    caption: Ful medames e ta’ameya · foto: Hosary, Wikimedia Commons, CC BY-SA 4.0
+    caption: "Ful medames e ta’ameya · foto: Hosary, Wikimedia Commons, CC BY-SA 4.0"
     alt: Café da manhã egípcio com ful e falafel
     visibility: public
   - id: egypt-2027:media-asset:nubian-culinary-experience
@@ -420,7 +420,7 @@ records:
     subject: { scope: trip, type: FoodExperience, id: egypt-2027:food-experience:nubian-culinary-experience }
     role: hero
     position: 0
-    caption: Foto: Same7.sabry, Wikimedia Commons, CC BY-SA 4.0. Registro feito no Arti ka Hotel & Restaurant em 2021; não é fotografia do Nubian Dreams nem prova de seu menu.
+    caption: "Foto: Same7.sabry, Wikimedia Commons, CC BY-SA 4.0. Registro feito no Arti ka Hotel & Restaurant em 2021; não é fotografia do Nubian Dreams nem prova de seu menu."
     alt: Café da manhã servido em restaurante da vila núbia de Gharb Soheil
     visibility: public
   - id: egypt-2027:media-asset:karkadeh
@@ -437,7 +437,7 @@ records:
     subject: { scope: trip, type: FoodExperience, id: egypt-2027:food-experience:karkadeh }
     role: hero
     position: 0
-    caption: Chá de karkadeh · foto: Steven Sun, Wikimedia Commons, CC BY-SA 4.0
+    caption: "Chá de karkadeh · foto: Steven Sun, Wikimedia Commons, CC BY-SA 4.0"
     alt: Chá de karkadeh (hibisco)
     visibility: public
   - id: egypt-2027:media-asset:molokhia-fatta
@@ -454,7 +454,7 @@ records:
     subject: { scope: trip, type: FoodExperience, id: egypt-2027:food-experience:molokhia-fatta }
     role: hero
     position: 0
-    caption: Molokhia egípcia · foto: Rakkalrast, Wikimedia Commons, CC0. A imagem representa a molokhia, não a fatta.
+    caption: "Molokhia egípcia · foto: Rakkalrast, Wikimedia Commons, CC0. A imagem representa a molokhia, não a fatta."
     alt: Molokhia egípcia
     visibility: public
   - id: egypt-2027:media-asset:hamam-mahshi
@@ -471,6 +471,6 @@ records:
     subject: { scope: trip, type: FoodExperience, id: egypt-2027:food-experience:hamam-mahshi }
     role: hero
     position: 0
-    caption: Hamam mahshi · foto: medea_material, Wikimedia Commons, CC BY 2.0
+    caption: "Hamam mahshi · foto: medea_material, Wikimedia Commons, CC BY 2.0"
     alt: Hamam mahshi, pombo recheado
     visibility: public

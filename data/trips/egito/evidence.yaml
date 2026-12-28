@@ -441,7 +441,7 @@ records:
       - https://ec-cairo.itamaraty.gov.br/
   - id: egypt-2027:evidence:brazil-itamaraty-consular-duty
     type: Evidence
-    claim: O plantão consular do Itamaraty é indicado para emergências graves e imediatas fora do horário comercial pelo telefone +55 61 98260-0610; contato DAC: dac@itamaraty.gov.br.
+    claim: "O plantão consular do Itamaraty é indicado para emergências graves e imediatas fora do horário comercial pelo telefone +55 61 98260-0610; contato DAC: dac@itamaraty.gov.br."
     status: needs_reconfirmation
     certainty: fact
     observed_at: 2026-12-16T00:00:00Z
