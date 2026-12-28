@@ -150,32 +150,50 @@
           {
             "required": [
               "operator"
-            ]
+            ],
+            "properties": {
+              "operator": {}
+            }
           },
           {
             "required": [
               "segment_duration_minutes"
-            ]
+            ],
+            "properties": {
+              "segment_duration_minutes": {}
+            }
           },
           {
             "required": [
               "door_to_door_duration_minutes"
-            ]
+            ],
+            "properties": {
+              "door_to_door_duration_minutes": {}
+            }
           },
           {
             "required": [
               "distance_km"
-            ]
+            ],
+            "properties": {
+              "distance_km": {}
+            }
           },
           {
             "required": [
               "operational_alert"
-            ]
+            ],
+            "properties": {
+              "operational_alert": {}
+            }
           },
           {
             "required": [
               "duration_scope"
-            ]
+            ],
+            "properties": {
+              "duration_scope": {}
+            }
           }
         ]
       },
@@ -183,43 +201,65 @@
         "required": [
           "certainty",
           "evidence_refs"
-        ]
+        ],
+        "properties": {
+          "certainty": {},
+          "evidence_refs": {}
+        }
       }
     },
     {
       "if": {
         "required": [
           "duration_scope"
-        ]
+        ],
+        "properties": {
+          "duration_scope": {}
+        }
       },
       "then": {
         "required": [
           "duration_minutes"
-        ]
+        ],
+        "properties": {
+          "duration_minutes": {}
+        }
       }
     },
     {
       "if": {
         "required": [
           "distance_km"
-        ]
+        ],
+        "properties": {
+          "distance_km": {}
+        }
       },
       "then": {
         "required": [
           "distance_basis"
-        ]
+        ],
+        "properties": {
+          "distance_basis": {}
+        }
       }
     },
     {
       "if": {
         "required": [
           "distance_basis"
-        ]
+        ],
+        "properties": {
+          "distance_basis": {}
+        }
       },
       "then": {
         "required": [
           "distance_km"
-        ]
+        ],
+        "properties": {
+          "distance_km": {}
+        }
       }
     }
   ]
