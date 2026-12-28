@@ -1013,12 +1013,9 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
     grid-column: 2;
     justify-self: start;
   }
-
 }
 
-
 @media (max-width: 680px) {
-
 }
 
 /* Painéis visuais de síntese: bases, voos, circuito, custos e contatos. */
