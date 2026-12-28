@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 3.5  
+**Versão:** 3.6  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -72,6 +72,8 @@ A distinção de família é intencional. Fichas editoriais de atrações e gast
 | Texto funcional padrão | `--ds-semantic-font-size-lg` | `1rem` | Valores de destaque funcional, títulos operacionais compactos e texto padrão de componentes. |
 | Corpo de leitura | `--ds-semantic-font-size-body` | `1rem` | Corpo de leitura em introduções, conteúdo gastronômico e conteúdo prático. |
 | Título de capítulo | `--ds-semantic-font-size-heading-chapter` | `clamp(2rem, 3.2vw, 2.35rem)` | Hero da home e capítulo de cidade. |
+| Título do Hero de roteiro | `--ds-component-trip-hero-title-size` | `clamp(2.2rem, 5vw, 4rem)` | Título principal da abertura dos roteiros, com escala fluida própria. |
+| Resumo do Hero de roteiro | `--ds-component-trip-hero-summary-size` | `clamp(1.05rem, 1.6vw, 1.25rem)` | Texto de apresentação da abertura dos roteiros, preservando a leitura em telas amplas e compactas. |
 | Título de seção | `--ds-semantic-font-size-heading-section` | `1.5rem` | Cabeçalho de ExperienceCard, região e perfil de capítulo. |
 | Título de subseção | `--ds-semantic-font-size-heading-subsection` | `1.125rem` | Métrica de etapa e headings locais de quinto nível. |
 | Título de card | `--ds-semantic-font-size-heading-card` | `1.35rem` | Títulos de ExperienceCard, FoodCard, RestaurantCard, RegionCard e capítulo de visita. |
