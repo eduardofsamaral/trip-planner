@@ -34,7 +34,6 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
     const style = getComputedStyle(element);
     const items = Array.from(element.children) as HTMLElement[];
     const viewport = element.getBoundingClientRect();
-    const next = items[1]?.getBoundingClientRect();
     return { direction: style.flexDirection, alignment: style.alignItems, overflow: element.scrollWidth > element.clientWidth, widths: items.map((item) => Math.round(item.getBoundingClientRect().width)), order: items.map((item) => item.getAttribute("data-route-item")), nextItemPeeks: items.some((item) => { const rect = item.getBoundingClientRect(); return rect.left < viewport.right && rect.right > viewport.right; }), scrollbar: style.scrollbarWidth };
   });
   expect(routeLayout.direction).toBe("row");

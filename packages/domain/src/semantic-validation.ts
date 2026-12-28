@@ -367,7 +367,7 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
   // Editorial subjects and duplicated canonical facts.
   const editorialSubjects: Record<string, readonly string[]> = {
     AttractionEditorial: ["Place", "Activity"],
-    FoodEditorial: ["FoodExperience"],
+    FoodEditorial: ["FoodExperience", "Place"],
     RestaurantEditorial: ["Restaurant", "Place"],
     StayEditorial: ["Stay", "Place"],
     CityEditorial: ["Place", "VisitGroup"],
@@ -382,6 +382,9 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     const subjects = asArray(editorial.subject_refs);
     if (subjects.length === 0) {
       add("editorial-subject-required", "blocking", `${path}.subject_refs`, "Ficha editorial deve apontar para ao menos um sujeito canônico.");
+    }
+    if (editorial.type === "FoodEditorial" && !subjects.some((rawReference) => asReference(rawReference)?.type === "FoodExperience")) {
+      add("editorial-food-experience-required", "blocking", `${path}.subject_refs`, "FoodEditorial deve referenciar ao menos um FoodExperience canônico.");
     }
     for (const [index, rawReference] of subjects.entries()) {
       const reference = asReference(rawReference);

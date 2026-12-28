@@ -346,3 +346,104 @@ records:
       - https://roamscore.com/en/prices/egypt/
       - https://travelercenter.com/egypt/
     notes: A linha de outras despesas não inclui compras pessoais, souvenirs ou despesas extraordinárias.
+
+  - id: egypt-2027:evidence:ful-medames-traditional-breakfast
+    type: Evidence
+    claim: Ful medames e ta’ameya são itens comuns do café da manhã egípcio; a ta’ameya egípcia usa fava, não grão-de-bico. Oferta por estabelecimento específico em Cairo não confirmada.
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Culture%20Shock_Egypt.pdf
+      - https://prod.lsa.umich.edu/content/dam/kelsey-assets/kelsey-images/education/educational-resources/recipes/recipe_egypt_ful-medames.pdf
+  - id: egypt-2027:evidence:karkadeh-upper-egypt-terroir
+    type: Evidence
+    claim: A UNIDO descreve o karkade como infusão de hibisco consumida quente ou fria e identifica Aswan e Qena entre as áreas produtoras de hibisco no Alto Egito.
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.unido.org/sites/default/files/files/2020-08/Inventorying_of_Egypian_Terroir_Food_Products.pdf
+    notes: A fonte não confirma a presença da bebida no menu de estabelecimento específico em Aswan.
+  - id: egypt-2027:evidence:nubian-dreams-menu
+    type: Evidence
+    claim: Fontes secundárias associam Nubian Dreams à culinária núbia/egípcia e citam tagine núbio, tagine de frango, café da manhã núbio e sobremesa com chá; parte da informação vem de menu enviado por usuários e não confirma oferta atual.
+    status: needs_reconfirmation
+    certainty: estimate
+    sources:
+      - https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/
+      - https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan/menu
+  - id: egypt-2027:evidence:nubian-dreams-operations
+    type: Evidence
+    claim: Listagens divergem sobre horários do Nubian Dreams; fontes secundárias indicam EGP 180–320 ou EGP 200–400 por pessoa, sem base para faixa consolidada. Aceitação de cartões não confirmada.
+    status: needs_reconfirmation
+    certainty: estimate
+    sources:
+      - https://restaurantguru.com/Nubian-Dreams-Restaurant-Cafe-Aswan
+      - https://opentravelguide.com/egypt/aswan/aswan/restaurants/nubian-dreams-restaurant-cafe/
+      - https://www.tripadvisor.com/Restaurant_Review-g294204-d15684817-Reviews-Nubian_dreams_restaurant_cafe-Aswan_Aswan_Governorate_Nile_River_Valley.html
+  - id: egypt-2027:evidence:luxor-food-guide
+    type: Evidence
+    claim: Guia local de Luxor cita molokhia, fatta, hamam mahshi e outras preparações como parte da cozinha local; menções a restaurantes são evidência secundária, não menu atual.
+    status: needs_reconfirmation
+    certainty: estimate
+    sources:
+      - https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens
+  - id: egypt-2027:evidence:sofra-listings
+    type: Evidence
+    claim: Fontes secundárias associam Sofra à cozinha egípcia e listam horários entre 11h e 23h–00h e faixa EGP 200–600 por pessoa; menu, preços, pagamento e acessibilidade não confirmados diretamente.
+    status: needs_reconfirmation
+    certainty: estimate
+    sources:
+      - https://www.theluxorguide.com/city/luxor/articles/the-sugar-and-spice-trail-through-luxor-s-home-kitchens
+      - https://restaurantguru.com/Sofra-Luxor
+      - https://www.tripadvisor.com/Restaurant_Review-g294205-d1223558-Reviews-Sofra_Restaurant_Cafe-Luxor_Nile_River_Valley.html
+      - https://www.waze.com/live-map/directions/eg/luxor-governorate/sofra-restaurant-and-cafe?to=place.ChIJWWnJ58wVSRQRCeDEsneqVas
+      - https://www.bookingmentor.com/sofra-restaurant-cafe
+  - id: egypt-2027:evidence:tahrir-plaza-room-category
+    type: Evidence
+    claim: Canal de reservas descreve categorias Hathor Deluxe Double, Queen e King com banheiro privativo e ar-condicionado; sem cotação para 24/02–01/03/2027.
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://app.inn-connect.com/book/properties/Tahrir%20Plaza%20Suites
+      - https://tahrirplazasuitescairo.com/
+  - id: egypt-2027:evidence:grand-city-palace-room-category
+    type: Evidence
+    claim: Booking.com descreve quartos Deluxe Double ou Twin para dois hóspedes, com banheiro privativo e ar-condicionado; snapshot registra 8,3/10 em 160 avaliações em 15/12/2026. Sem cotação para as datas.
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.booking.com/hotel/eg/grand-city-palace-abdeen.html
+  - id: egypt-2027:evidence:aswan-plaza-partial-rate
+    type: Evidence
+    claim: Axel apresentou US$ 399 para Aswan Plaza entre 01 e 04/03/2027, três noites; o bloco planejado tem quatro noites e não há total completo nem categoria dupla confirmada.
+    status: needs_reconfirmation
+    certainty: estimate
+    sources:
+      - https://helloaxel.com/en/hotels/aswan/aswan-plaza-corniche-hotel-1363689
+    notes: Não extrapolar para a quarta noite; fonte relata reformas, piscina rooftop fechada, ruído e interiores datados.
+  - id: egypt-2027:evidence:egypt-emergency-local-numbers
+    type: Evidence
+    claim: Fontes oficiais listam no Egito polícia 122, ambulância 123, bombeiros 180, polícia turística 126 e atendimento turístico 19654.
+    status: current
+    certainty: fact
+    observed_at: 2026-12-16T00:00:00Z
+    sources:
+      - https://www.gov.uk/foreign-travel-advice/egypt/getting-help
+      - https://www.experienceegypt.eg/en/UsefulInfo
+      - https://travel.state.gov/en/international-travel/travel-advisories/egypt.html
+  - id: egypt-2027:evidence:brazil-embassy-cairo-econsular
+    type: Evidence
+    claim: O portal e-Consular da Embaixada do Brasil no Cairo é o canal oficial para agendamento e orientações consulares; contato de plantão deve ser confirmado antes da viagem.
+    status: current
+    certainty: fact
+    observed_at: 2026-12-16T00:00:00Z
+    sources:
+      - https://ec-cairo.itamaraty.gov.br/
+  - id: egypt-2027:evidence:brazil-itamaraty-consular-duty
+    type: Evidence
+    claim: "O plantão consular do Itamaraty é indicado para emergências graves e imediatas fora do horário comercial pelo telefone +55 61 98260-0610; contato DAC: dac@itamaraty.gov.br."
+    status: current
+    certainty: fact
+    observed_at: 2026-12-16T00:00:00Z
+    sources:
+      - https://www.gov.br/mj/pt-br/assuntos/sua-protecao/trafico-de-pessoas/publicacoes-1/OrientacaoTrabalhoExterior_preview_062.pdf#page=19

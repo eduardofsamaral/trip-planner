@@ -536,3 +536,29 @@ records:
       scope: shared
       type: Place
       id: place:city:marrakech
+  - id: place:district:elephantine-island
+    type: Place
+    name: Ilha Elefantina
+    place_type: district
+    country_code: EG
+    parent: { scope: shared, type: Place, id: place:city:aswan }
+  - id: place:locality:nubian-dreams-restaurant-cafe
+    type: Place
+    name: Nubian Dreams Restaurant & Café
+    place_type: locality
+    country_code: EG
+    parent: { scope: shared, type: Place, id: place:city:aswan }
+  - id: place:district:el-manshiya-luxor
+    type: Place
+    name: El Manshiya
+    place_type: district
+    country_code: EG
+    parent: { scope: shared, type: Place, id: place:city:luxor }
+  - id: place:locality:sofra-restaurant-cafe
+    type: Place
+    name: Sofra Restaurant & Café
+    place_type: locality
+    country_code: EG
+    address: 90 Mohamed Farid Street, El Manshiya, Luxor
+    parent: { scope: shared, type: Place, id: place:city:luxor }
+

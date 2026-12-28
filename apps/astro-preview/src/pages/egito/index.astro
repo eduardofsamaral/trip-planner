@@ -8,6 +8,11 @@ import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSumm
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.astro";
 import DayTripCards from "../../components/DayTripCards/DayTripCards.astro";
+import EmergencyContacts from "../../components/EmergencyContacts.astro";
+import OverviewContent from "../../../../../editorial/trips/egypt-2027/overview.md";
+import TransportContent from "../../../../../editorial/trips/egypt-2027/transport.md";
+import BudgetContent from "../../../../../editorial/trips/egypt-2027/budget.md";
+import PreparationContent from "../../../../../editorial/trips/egypt-2027/preparation.md";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const {
@@ -41,6 +46,7 @@ const gallery = media
   .sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
 const cityEditorialItems = editorialItems.filter((item) => item.type === "CityEditorial");
 const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
+const emergencyContacts = domainRecords.filter((record) => record.type === "EmergencyContact");
 const transversalItems = editorialItems.filter((item) =>
   ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)),
 );
@@ -246,7 +252,12 @@ const formatBudgetRange = (min: unknown, max: unknown) => {
   const amount = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 });
   return `${currencySymbol} ${amount.format(min)}–${amount.format(max)}`;
 };
-const statusLabel = document.status === "partial" ? "Preview parcial" : document.status;
+const statusLabel =
+  document.status === "partial"
+    ? "Preview parcial"
+    : document.status === "ready"
+      ? "Conteúdo editorial completo"
+      : document.status;
 const transportModeLabel = (value?: string) =>
   ({
     flight: "Aéreo",
@@ -401,6 +412,7 @@ const transportModeLabel = (value?: string) =>
               pendentes · {coverage.excludedEditorialUnitCount} excluídas com justificativa.
             </p>
           </aside>
+          <OverviewContent />
         </Fragment>
         <Fragment slot="route">
           <section class="trip-route" aria-labelledby="map-title">
@@ -444,6 +456,7 @@ const transportModeLabel = (value?: string) =>
           </section>
 
           <DayTripOverview items={dayTripOverviewItems} />
+          <TransportContent />
         </Fragment>
         <Fragment slot="groups">
           <section class="trip-route" aria-labelledby="bases-title">
@@ -545,7 +558,6 @@ const transportModeLabel = (value?: string) =>
             </div>
           </section>
         </Fragment>
-        <Fragment slot="transversal" />
         <Fragment slot="execution">
           <section class="trip-route" aria-labelledby="calendar-title">
             <div class="catalog-heading">
@@ -571,12 +583,13 @@ const transportModeLabel = (value?: string) =>
               categoryTotals={budgetCategoryTotals}
             />
           )}
+          <BudgetContent />
+        </Fragment>
+        <Fragment slot="preparation">
+          <PreparationContent />
+          <EmergencyContacts contacts={emergencyContacts as Array<Record<string, any>>} />
         </Fragment>
         <Fragment slot="diagnostics">
-          <p class="trip-facts__note" data-testid="visa-migration-gap">
-            A sinalização de visto na abertura aguarda a migração dos requisitos documentais para
-            dados estruturados; a informação legada não é lida pelo renderer Astro.
-          </p>
           {editorialPreviewItems.length > 0 && (
             <section
               class="trip-route editorial-coverage"

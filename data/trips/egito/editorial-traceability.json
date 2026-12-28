@@ -6,7 +6,7 @@
     "git_blob_sha": "f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d",
     "sha256": "be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750"
   },
-  "aggregate": "data/trips/egito/editorial.yaml",
+  "aggregate": "editorial/trips/egypt-2027/destinations/*.md",
   "records": [
     {
       "id": "egypt-2027:editorial:cairo-gize",
@@ -54,8 +54,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -104,8 +104,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -154,8 +154,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -257,8 +257,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -370,8 +370,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -465,8 +465,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -638,8 +638,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -772,8 +772,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -906,8 +906,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1060,8 +1060,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1197,8 +1197,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1326,8 +1326,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1463,8 +1463,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1592,8 +1592,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1744,32 +1744,1258 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:ful-medames-taameya",
+      "type": "FoodEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Cairo/Gizé > Gastronomia > Ful medames e ta’ameya",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 901,
+            "end_line": 901
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 906,
+            "end_line": 906
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.context": {
+          "source_range": {
+            "start_line": 875,
+            "end_line": 879
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.consumption": {
+          "source_range": {
+            "start_line": 886,
+            "end_line": 887
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.caveats": {
+          "source_range": {
+            "start_line": 890,
+            "end_line": 892
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "FoodExperience.ingredients": {
+          "source_range": {
+            "start_line": 882,
+            "end_line": 883
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 903,
+            "end_line": 905
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "FoodExperience",
+          "id": "egypt-2027:food-experience:ful-medames-taameya"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:cairo-giza"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:ful-medames-taameya"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:ful-medames-traditional-breakfast"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:nubian-culinary-experience",
+      "type": "FoodEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Aswan > Gastronomia > Culinária núbia, guisados e pão gourrasa",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1281,
+            "end_line": 1281
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1286,
+            "end_line": 1286
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.context": {
+          "source_range": {
+            "start_line": 1261,
+            "end_line": 1266
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.consumption": {
+          "source_range": {
+            "start_line": 1273,
+            "end_line": 1275
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.caveats": {
+          "source_range": {
+            "start_line": 1277,
+            "end_line": 1279
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "FoodExperience.ingredients": {
+          "source_range": {
+            "start_line": 1269,
+            "end_line": 1271
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 1283,
+            "end_line": 1285
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "FoodExperience",
+          "id": "egypt-2027:food-experience:nubian-culinary-experience"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:aswan"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:nubian-culinary-experience"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:nubian-dreams-menu"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:karkadeh",
+      "type": "FoodEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Aswan > Gastronomia > Karkadeh",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1319,
+            "end_line": 1319
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1324,
+            "end_line": 1324
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.context": {
+          "source_range": {
+            "start_line": 1293,
+            "end_line": 1298
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.consumption": {
+          "source_range": {
+            "start_line": 1305,
+            "end_line": 1307
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.caveats": {
+          "source_range": {
+            "start_line": 1309,
+            "end_line": 1311
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "FoodExperience.ingredients": {
+          "source_range": {
+            "start_line": 1301,
+            "end_line": 1303
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 1321,
+            "end_line": 1323
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "FoodExperience",
+          "id": "egypt-2027:food-experience:karkadeh"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:aswan"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:karkadeh"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:karkadeh-upper-egypt-terroir"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:molokhia-fatta",
+      "type": "FoodEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Luxor > Gastronomia > Molokhia e fatta",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1712,
+            "end_line": 1712
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1717,
+            "end_line": 1717
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.context": {
+          "source_range": {
+            "start_line": 1686,
+            "end_line": 1692
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.consumption": {
+          "source_range": {
+            "start_line": 1698,
+            "end_line": 1700
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.caveats": {
+          "source_range": {
+            "start_line": 1702,
+            "end_line": 1704
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "FoodExperience.ingredients": {
+          "source_range": {
+            "start_line": 1694,
+            "end_line": 1696
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 1714,
+            "end_line": 1716
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "FoodExperience",
+          "id": "egypt-2027:food-experience:molokhia-fatta"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:luxor"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:molokhia-fatta"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:luxor-food-guide"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:hamam-mahshi",
+      "type": "FoodEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Luxor > Gastronomia > Hamam mahshi",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1751,
+            "end_line": 1751
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1756,
+            "end_line": 1756
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.context": {
+          "source_range": {
+            "start_line": 1725,
+            "end_line": 1730
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.consumption": {
+          "source_range": {
+            "start_line": 1737,
+            "end_line": 1739
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.caveats": {
+          "source_range": {
+            "start_line": 1741,
+            "end_line": 1743
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "FoodExperience.ingredients": {
+          "source_range": {
+            "start_line": 1733,
+            "end_line": 1735
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "media": {
+          "source_range": {
+            "start_line": 1753,
+            "end_line": 1755
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "FoodExperience",
+          "id": "egypt-2027:food-experience:hamam-mahshi"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:luxor"
+        },
+        {
+          "scope": "trip",
+          "type": "MediaUsage",
+          "id": "egypt-2027:media-usage:hamam-mahshi"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:luxor-food-guide"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:nubian-dreams",
+      "type": "RestaurantEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Aswan > Restaurantes > Nubian Dreams Restaurant & Café",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1351,
+            "end_line": 1351
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1353,
+            "end_line": 1353
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.context": {
+          "source_range": {
+            "start_line": 1355,
+            "end_line": 1356
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.location_access": {
+          "source_range": {
+            "start_line": 1358,
+            "end_line": 1359
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "Evidence": {
+          "source_range": {
+            "start_line": 1346,
+            "end_line": 1348
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "Restaurant",
+          "id": "egypt-2027:restaurant:nubian-dreams"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:aswan"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:locality:nubian-dreams-restaurant-cafe"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:district:elephantine-island"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:nubian-dreams-menu"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:nubian-dreams-operations"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:sofra-luxor",
+      "type": "RestaurantEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Luxor > Restaurantes > Sofra Restaurant & Café",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1796,
+            "end_line": 1796
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1798,
+            "end_line": 1798
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections.context": {
+          "source_range": {
+            "start_line": 1766,
+            "end_line": 1770
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "sections.location_access": {
+          "source_range": {
+            "start_line": 1784,
+            "end_line": 1787
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        },
+        "Evidence": {
+          "source_range": {
+            "start_line": 1789,
+            "end_line": 1793
+          },
+          "method": "capture-include",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "Restaurant",
+          "id": "egypt-2027:restaurant:sofra-luxor"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:luxor"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:locality:sofra-restaurant-cafe"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:district:el-manshiya-luxor"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:sofra-listings"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:steigenberger-el-tahrir-initial",
+      "type": "StayEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Cairo/Gizé > Bairros e hospedagem > Steigenberger Hotel El Tahrir Cairo",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 969,
+            "end_line": 969
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 969,
+            "end_line": 969
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections": {
+          "source_range": {
+            "start_line": 969,
+            "end_line": 969
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "egypt-2027:stay:steigenberger-el-tahrir-initial"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:cairo-giza"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:hotel-price-snapshot-dec-15-2026"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:hapi-hotel",
+      "type": "StayEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Aswan > Bairros e hospedagem > Hapi Hotel",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1391,
+            "end_line": 1391
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1391,
+            "end_line": 1391
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections": {
+          "source_range": {
+            "start_line": 1391,
+            "end_line": 1391
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "egypt-2027:stay:hapi-hotel"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:aswan"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:hotel-price-snapshot-dec-15-2026"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:basma-hotel-aswan",
+      "type": "StayEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Aswan > Bairros e hospedagem > Basma Hotel Aswan",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1392,
+            "end_line": 1392
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1392,
+            "end_line": 1392
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections": {
+          "source_range": {
+            "start_line": 1392,
+            "end_line": 1392
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "egypt-2027:stay:basma-hotel-aswan"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:aswan"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:hotel-price-snapshot-dec-15-2026"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:aracan-eatabe-luxor",
+      "type": "StayEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Luxor > Bairros e hospedagem > Aracan Eatabe Luxor Hotel",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1830,
+            "end_line": 1830
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1830,
+            "end_line": 1830
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections": {
+          "source_range": {
+            "start_line": 1830,
+            "end_line": 1830
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "egypt-2027:stay:aracan-eatabe-luxor"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:luxor"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:hotel-price-snapshot-dec-15-2026"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:iberotel-luxor",
+      "type": "StayEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Luxor > Bairros e hospedagem > Iberotel Luxor Hotel",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1831,
+            "end_line": 1831
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1831,
+            "end_line": 1831
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections": {
+          "source_range": {
+            "start_line": 1831,
+            "end_line": 1831
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "egypt-2027:stay:iberotel-luxor"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:luxor"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:hotel-price-snapshot-dec-15-2026"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:steigenberger-el-tahrir-final",
+      "type": "StayEditorial",
+      "source_block": 1,
+      "source_heading": "Planejamento transversal > Hospedagem > Cairo final",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1896,
+            "end_line": 1896
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1896,
+            "end_line": 1896
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections": {
+          "source_range": {
+            "start_line": 1896,
+            "end_line": 1896
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "egypt-2027:stay:steigenberger-el-tahrir-final"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:cairo-giza"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:hotel-price-snapshot-dec-15-2026"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:tahrir-plaza-suites",
+      "type": "StayEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Cairo/Gizé > Bairros e hospedagem > Tahrir Plaza Suites",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 971,
+            "end_line": 971
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 971,
+            "end_line": 971
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections": {
+          "source_range": {
+            "start_line": 971,
+            "end_line": 971
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "egypt-2027:stay:tahrir-plaza-suites"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:cairo-giza"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:tahrir-plaza-room-category"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:grand-city-palace",
+      "type": "StayEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Cairo/Gizé > Bairros e hospedagem > Grand City Palace Hotel",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 972,
+            "end_line": 972
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 972,
+            "end_line": 972
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections": {
+          "source_range": {
+            "start_line": 972,
+            "end_line": 972
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "egypt-2027:stay:grand-city-palace"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:cairo-giza"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:grand-city-palace-room-category"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
+      }
+    },
+    {
+      "id": "egypt-2027:editorial:aswan-plaza-corniche",
+      "type": "StayEditorial",
+      "source_block": 1,
+      "source_heading": "Cidades-base > Aswan > Bairros e hospedagem > Aswan Plaza Corniche Hotel",
+      "field_provenance": {
+        "title": {
+          "source_range": {
+            "start_line": 1389,
+            "end_line": 1389
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "summary": {
+          "source_range": {
+            "start_line": 1389,
+            "end_line": 1389
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        },
+        "sections": {
+          "source_range": {
+            "start_line": 1389,
+            "end_line": 1389
+          },
+          "method": "include-argument",
+          "review_state": "mapped"
+        }
+      },
+      "relations": [
+        {
+          "scope": "trip",
+          "type": "Stay",
+          "id": "egypt-2027:stay:aswan-plaza-corniche"
+        },
+        {
+          "scope": "shared",
+          "type": "Place",
+          "id": "place:city:aswan"
+        },
+        {
+          "scope": "trip",
+          "type": "Evidence",
+          "id": "egypt-2027:evidence:aswan-plaza-partial-rate"
+        }
+      ],
+      "publication": {
+        "source_visibility": "PUBLIC",
+        "record_status": "structured",
+        "block_composition": "complete",
+        "eligible": true
       }
     }
   ],
   "coverage": {
     "selected_public_blocks": 5,
-    "fully_structured_public_blocks": [],
-    "partially_structured_public_blocks": [
-      1
-    ],
-    "unstructured_public_blocks": [
+    "fully_structured_public_blocks": [
+      1,
       2,
       3,
       4,
       5
     ],
-    "structured_editorial_record_count": 15,
+    "partially_structured_public_blocks": [],
+    "unstructured_public_blocks": [],
+    "structured_editorial_record_count": 31,
     "internal_content_included": false,
-    "publication_status": "partial",
-    "publication_eligible": false
+    "publication_status": "complete",
+    "publication_eligible": true,
+    "editorial_document_count": 4
   },
   "limitations": [
-    "Esta etapa estrutura todas as nove fichas AttractionEditorial correspondentes aos cards de atrações do PUBLIC-01. As fichas de cidade, gastronomia, restaurante e hospedagem já existentes foram preservadas; outros blocos públicos e a composição integral do documento continuam pendentes.",
-    "A recomendação territorial Centro/Corniche permanece distinta da propriedade Obelisk Nile Hotel; a StayEditorial registra a adequação territorial sem promover a propriedade a seleção, disponibilidade ou reserva.",
-    "Os registros não possuem visibilidade genérica individual: a elegibilidade continua subordinada à seleção PUBLIC, à composição integral dos blocos e à validação da publicação.",
-    "Atributos canônicos de Place e VisitGroup não foram copiados para as fichas editoriais."
+    "Voos internacionais, tarifas, horários, regras de visto, alertas de segurança e contatos são informações temporais e exigem reconfirmação antes da viagem.",
+    "Hospedagens e restaurantes permanecem candidatos/referências; não representam seleção, disponibilidade ou reserva.",
+    "A conclusão da migração editorial não altera planning_status research nem confirma a viagem.",
+    "Atributos canônicos de Place, FoodExperience, Restaurant, Stay e VisitGroup não são duplicados em campos editoriais."
+  ],
+  "domain_block_coverage": {
+    "PUBLIC-01": {
+      "status": "complete",
+      "records": [
+        "CityEditorial:3",
+        "AttractionEditorial:9",
+        "FoodEditorial:6",
+        "RestaurantEditorial:3",
+        "StayEditorial:10"
+      ],
+      "documents": [
+        "destinations/place-city-cairo-giza.md",
+        "destinations/place-city-aswan.md",
+        "destinations/place-city-luxor.md"
+      ],
+      "pending": null
+    },
+    "PUBLIC-02": {
+      "status": "complete",
+      "records": [
+        "BudgetItem",
+        "Evidence"
+      ],
+      "documents": [
+        "budget.md"
+      ],
+      "pending": null
+    },
+    "PUBLIC-03": {
+      "status": "complete",
+      "records": [
+        "DayPlan:16",
+        "Activity:13",
+        "Excursion:1",
+        "RouteStage:3",
+        "TransportLeg:2",
+        "VisitGroup:7"
+      ],
+      "documents": [
+        "transport.md"
+      ],
+      "pending": null
+    },
+    "PUBLIC-04": {
+      "status": "complete",
+      "records": [
+        "TripBudgetSummary",
+        "BudgetItem",
+        "Evidence"
+      ],
+      "documents": [
+        "overview.md",
+        "budget.md"
+      ],
+      "pending": null
+    },
+    "PUBLIC-05": {
+      "status": "complete",
+      "records": [
+        "EmergencyContact:7",
+        "Evidence"
+      ],
+      "documents": [
+        "preparation.md"
+      ],
+      "pending": null
+    }
+  },
+  "documents": [
+    {
+      "id": "overview",
+      "path": "editorial/trips/egypt-2027/overview.md",
+      "source_blocks": [
+        1,
+        4
+      ],
+      "status": "migrated"
+    },
+    {
+      "id": "transport",
+      "path": "editorial/trips/egypt-2027/transport.md",
+      "source_blocks": [
+        3
+      ],
+      "status": "migrated"
+    },
+    {
+      "id": "budget",
+      "path": "editorial/trips/egypt-2027/budget.md",
+      "source_blocks": [
+        2,
+        4
+      ],
+      "status": "migrated"
+    },
+    {
+      "id": "preparation",
+      "path": "editorial/trips/egypt-2027/preparation.md",
+      "source_blocks": [
+        5
+      ],
+      "status": "migrated"
+    }
   ]
 }

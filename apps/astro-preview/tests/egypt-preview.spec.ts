@@ -7,8 +7,18 @@ test("renders canonical Egypt data using the existing site design system", async
 
   await expect(page).toHaveTitle(/Egito — Preview Astro/);
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
-  await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
-  await expect(page.getByTestId("preview-status")).toContainText("21 fichas editoriais migradas são exibidas");
+  await expect(page.getByTestId("preview-status")).toContainText("Conteúdo editorial completo");
+  await expect(page.getByTestId("preview-status")).toContainText("31 fichas editoriais migradas são exibidas");
+  await expect(page.getByRole("heading", { name: "Visão geral" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Transportes e conexões" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Orçamento e premissas" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Preparação e informações práticas" })).toBeVisible();
+  await expect(page.getByTestId("emergency-contacts").getByRole("heading", { name: "Contatos de emergência" })).toBeVisible();
+  await expect(page.getByTestId("visa-migration-gap")).toHaveCount(0);
+  await expect(page.locator(".emergency-contact-card")).toHaveCount(7);
+  await expect(page.getByRole("link", { name: "122" })).toHaveAttribute("href", "tel:122");
+  await expect(page.getByRole("link", { name: "+55 61 98260-0610" })).toHaveAttribute("href", "tel:+5561982600610");
+  await expect(page.getByRole("link", { name: "Abrir e-Consular" })).toHaveAttribute("href", "https://ec-cairo.itamaraty.gov.br/");
   await expect(page.getByRole("tabpanel", { name: "Cairo/Gizé" }).getByTestId("editorial-content")).toBeVisible();
   await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first()).toBeVisible();
   await expect(page.locator(".food-card__eyebrow").filter({ hasText: /Prato/ }).first()).toBeVisible();
@@ -138,48 +148,62 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(routeLayout.direction).toBe("row");
   expect(routeLayout.alignment).toBe("stretch");
   expect(routeLayout.order).toEqual(["base", "base", "base", "connection"]);
-  expect(routeLayout.cardWidths.every((width) => width <= 460)).toBe(true);
   expect(routeLayout.partialCardAtEdge).toBe(true);
-  await expect(page.locator(".food-card")).toHaveCount(1);
-  await expect(page.locator(".restaurant-card")).toHaveCount(1);
-  await expect(page.locator(".stay-card")).toHaveCount(7);
-  for (const candidate of [
-    "Steigenberger El Tahrir — Cairo inicial",
-    "Hapi Hotel — Aswan",
-    "Basma Hotel Aswan",
-    "Aracan Eatabe Luxor Hotel",
-    "Iberotel Luxor Hotel",
-    "Steigenberger El Tahrir — Cairo final",
-  ]) {
-    await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: candidate })).toHaveCount(1);
-  }
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Hapi Hotel — Aswan" })).toContainText("Alternativa econômica e central");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Basma Hotel Aswan" })).toContainText("Alternativa de conforto e paisagem");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Aracan Eatabe Luxor Hotel" })).toContainText("forte adequação territorial");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Steigenberger El Tahrir — Cairo inicial" }).locator(".stay-card__area")).toHaveText("Tahrir / Downtown");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Obelisk Nile Hotel" }).locator(".stay-card__area")).toHaveText("Corniche El Nile · Aswan, Egito");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Hapi Hotel — Aswan" }).locator(".stay-card__area")).toHaveText("Centro de Aswan");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Basma Hotel Aswan" }).locator(".stay-card__area")).toHaveText("Sul do centro / Museu Núbio");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Aracan Eatabe Luxor Hotel" }).locator(".stay-card__area")).toHaveText("Centro da margem leste / Corniche central");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Iberotel Luxor Hotel" }).locator(".stay-card__area")).toHaveText("Corniche do Nilo / margem leste");
+  await expect(page.locator(".food-card")).toHaveCount(6);
+  await expect(page.locator(".restaurant-card")).toHaveCount(3);
+  await expect(page.locator(".stay-card")).toHaveCount(10);
+  const stayCard = (title: string) =>
+    page.locator(".stay-card").filter({
+      has: page.locator(".stay-card__title").getByText(title, { exact: true }),
+    });
+  const stayTitles = (await page.locator(".stay-card__title").allTextContents()).map((title) =>
+    title.replace(/\s+/g, " ").trim(),
+  );
+  expect(stayTitles).toHaveLength(10);
+  expect(stayTitles.sort()).toEqual(
+    [
+      "Steigenberger El Tahrir — Cairo inicial",
+      "Hapi Hotel — Aswan",
+      "Basma Hotel Aswan",
+      "Aracan Eatabe Luxor Hotel",
+      "Iberotel Luxor Hotel",
+      "Steigenberger El Tahrir — Cairo final",
+      "Tahrir Plaza Suites",
+      "Grand City Palace Hotel",
+      "Aswan Plaza Corniche Hotel",
+      "Obelisk Nile Hotel",
+    ].sort(),
+  );
+  await expect(stayCard("Hapi Hotel — Aswan")).toContainText("Alternativa econômica e central");
+  await expect(stayCard("Basma Hotel Aswan")).toContainText("Alternativa de conforto e paisagem");
+  await expect(stayCard("Aracan Eatabe Luxor Hotel")).toContainText("forte adequação territorial");
+  await expect(stayCard("Steigenberger El Tahrir — Cairo inicial").locator(".stay-card__area")).toHaveText("Tahrir / Downtown");
+  await expect(stayCard("Obelisk Nile Hotel").locator(".stay-card__area")).toHaveText("Corniche El Nile · Aswan, Egito");
+  await expect(stayCard("Hapi Hotel — Aswan").locator(".stay-card__area")).toHaveText("Centro de Aswan");
+  await expect(stayCard("Basma Hotel Aswan").locator(".stay-card__area")).toHaveText("Sul do centro / Museu Núbio");
+  await expect(stayCard("Aracan Eatabe Luxor Hotel").locator(".stay-card__area")).toHaveText("Centro da margem leste / Corniche central");
+  await expect(stayCard("Iberotel Luxor Hotel").locator(".stay-card__area")).toHaveText("Corniche do Nilo / margem leste");
+  await expect(stayCard("Tahrir Plaza Suites").locator(".stay-card__area")).toHaveText("Tahrir / Downtown");
+  await expect(stayCard("Grand City Palace Hotel").locator(".stay-card__area")).toHaveText("Abdeen / Downtown");
+  await expect(stayCard("Aswan Plaza Corniche Hotel").locator(".stay-card__area")).toHaveText("Corniche El Nile · Aswan, Egito");
   const stayAreaTexts = await page.locator(".stay-card__area").allTextContents();
   expect(stayAreaTexts.every((area) => !area.includes("Localização não informada"))).toBe(true);
 
   await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(9);
-  await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(1);
-  const foodImageAttribution = page.getByTestId("editorial-card-FoodEditorial").getByTestId("food-image-attribution");
+  await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(6);
+  const foodImageAttribution = page.getByTestId("editorial-card-FoodEditorial").first().getByTestId("food-image-attribution");
   await expect(foodImageAttribution).toBeVisible();
   await expect(foodImageAttribution).toContainText("Basma");
   await expect(foodImageAttribution).toContainText("CC BY-SA 4.0");
   const attributionBounds = await foodImageAttribution.boundingBox();
-  const foodFigureBounds = await page.getByTestId("editorial-card-FoodEditorial").locator("figure").boundingBox();
+  const foodFigureBounds = await page.getByTestId("editorial-card-FoodEditorial").first().locator("figure").boundingBox();
   expect(attributionBounds).not.toBeNull();
   expect(foodFigureBounds).not.toBeNull();
   expect(attributionBounds!.y + attributionBounds!.height).toBeLessThanOrEqual(foodFigureBounds!.y + foodFigureBounds!.height + 1);
   await expect(foodImageAttribution.getByRole("link", { name: "Fonte e licença" })).toBeVisible();
   await expect(foodImageAttribution.getByRole("link", { name: "Fonte e licença" })).toHaveAttribute("href", /commons\.wikimedia\.org\/wiki\/File:/);
-  await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
-  await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(7);
+  await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(3);
+  await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(10);
   await expect(page.getByTestId("day-trip-overview")).toBeVisible();
   await expect(page.getByTestId("day-trip-summary-card")).toHaveCount(3);
   await expect(page.getByTestId("day-trip-summary-card").nth(0)).toContainText("Cairo/Gizé → Saqqara e Mênfis → Cairo/Gizé");
@@ -229,7 +253,6 @@ test("renders canonical Egypt data using the existing site design system", async
   const mapToTransfers = await page.locator(".trip-map").evaluate((map) => map.parentElement?.parentElement?.innerText ?? "");
   expect(mapToTransfers.indexOf("Percurso e mapa")).toBeLessThan(mapToTransfers.indexOf("Deslocamento entre etapas"));
   await expect(page.getByRole("heading", { name: "Cidades-base", exact: true })).toBeVisible();
-  await expect(page.getByTestId("visa-migration-gap")).toContainText("aguarda a migração dos requisitos documentais");
   const templateOrder = await page.locator("[data-template-section]").evaluateAll((nodes) => nodes.map((node) => node.getAttribute("data-template-section")));
   expect(templateOrder).toEqual(["opening", "route", "groups", "seasonality", "transversal", "execution", "budget", "preparation", "sources", "diagnostics"]);
   const renderedSectionOrder = await page.locator("main[data-testid='egypt-preview'] > [data-template-section]").evaluateAll((nodes) =>

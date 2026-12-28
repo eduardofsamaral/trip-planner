@@ -73,6 +73,76 @@ records:
       suitability: Alternativa comparável ao Aracan; não supera automaticamente a vantagem territorial do candidato central.
       area_label: Corniche do Nilo / margem leste
     classification: alternative
+
+  - id: egypt-2027:editorial:molokhia-fatta
+    type: FoodEditorial
+    title: Molokhia e fatta
+    summary: Preparações de cozinha doméstica presentes em ocasiões familiares e menus tradicionais, com variações regionais.
+    subject_refs:
+      - scope: trip
+        type: FoodExperience
+        id: egypt-2027:food-experience:molokhia-fatta
+      - scope: shared
+        type: Place
+        id: place:city:luxor
+    media_refs:
+      - scope: trip
+        type: MediaUsage
+        id: egypt-2027:media-usage:molokhia-fatta
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:luxor-food-guide
+    sections:
+      context: Culinária egípcia · pratos tradicionais.
+      consumption: Perguntar se a molokhia é servida com coelho, frango ou carne bovina e se a fatta é porção individual ou para compartilhar.
+      caveats:
+        - Sofra Restaurant & Café é associado a pratos caseiros egípcios por guia local de 2026; El-Kababgy também é citado para fatta. São pistas secundárias, não confirmação de menu oficial atual.
+        - Confirmar o prato do dia diretamente.
+  - id: egypt-2027:editorial:hamam-mahshi
+    type: FoodEditorial
+    title: Hamam mahshi (pombo recheado)
+    summary: Prato tradicional de ocasiões especiais, também encontrado em restaurantes de culinária egípcia.
+    subject_refs:
+      - scope: trip
+        type: FoodExperience
+        id: egypt-2027:food-experience:hamam-mahshi
+      - scope: shared
+        type: Place
+        id: place:city:luxor
+    media_refs:
+      - scope: trip
+        type: MediaUsage
+        id: egypt-2027:media-usage:hamam-mahshi
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:luxor-food-guide
+    sections:
+      context: Culinária egípcia · ocasiões especiais.
+      consumption: Confirmar preço por unidade, tamanho e acompanhamentos antes de pedir.
+      caveats:
+        - Al-Sahaby Lane e El-Kababgy Luxor são citados por guia local de 2026 como locais que servem hamam mahshi; trata-se de evidência secundária, não de menu oficial consultado.
+        - Confirmar disponibilidade, preço por unidade e acompanhamentos antes de pedir.
+  - id: egypt-2027:editorial:sofra-luxor
+    type: RestaurantEditorial
+    title: Sofra Restaurant & Café
+    summary: Casa tradicional no centro de Luxor, indicada como opção de culinária egípcia; pratos específicos ainda precisam de confirmação.
+    subject_refs:
+      - scope: trip
+        type: Restaurant
+        id: egypt-2027:restaurant:sofra-luxor
+      - scope: shared
+        type: Place
+        id: place:city:luxor
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:sofra-listings
+    sections:
+      context: Fontes secundárias associam a casa à cozinha egípcia e citam mezze, molokhia, hamam mahshi e tagine de cordeiro; não foi localizado menu oficial atual.
+      location_access: Centro de Luxor · El Manshiya.
+      suitability: Confirmar prato do dia, preço, horário, pagamento e acessibilidade diretamente antes da visita.
 ---
 
 # Luxor
