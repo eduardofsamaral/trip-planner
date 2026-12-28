@@ -35,5 +35,15 @@ const accessibleLabel = `${label}: ${value}${note ? `. ${note}` : ""}`;
     <strong class="atlas-indicator__value">{value}</strong>
     {note && <small class="atlas-indicator__note">{note}</small>}
   </div>
-  {icon && <img class="atlas-indicator__icon" src={icon} alt="" aria-hidden="true" loading="lazy" />}
+  {
+    icon && (
+      <img
+        class="atlas-indicator__icon"
+        src={icon}
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+      />
+    )
+  }
 </div>
