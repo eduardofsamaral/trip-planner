@@ -7,18 +7,10 @@
 .emergency-contacts__heading {
   display: block;
   width: 100%;
-  margin-bottom: var(--ds-semantic-space-lg);
 }
 
-.emergency-contacts__heading h2 {
-  margin: 0 0 var(--ds-semantic-space-xs);
-  font-size: var(--ds-semantic-font-size-heading-section);
-}
-
-.emergency-contacts__heading p {
-  max-width: 48rem;
-  margin: 0;
-  color: var(--ds-semantic-color-text-secondary);
+.emergency-contacts__heading > .atlas-section-heading {
+  margin-bottom: 0;
 }
 
 .emergency-contacts__verification {

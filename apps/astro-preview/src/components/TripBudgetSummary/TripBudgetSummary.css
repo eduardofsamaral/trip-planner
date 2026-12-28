@@ -2,15 +2,6 @@
   margin: var(--ds-semantic-space-lg) 0;
 }
 
-.trip-budget-summary > h2 {
-  margin: 0 0 var(--ds-semantic-space-md);
-  padding-bottom: var(--ds-semantic-space-sm);
-  border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-heading-chapter);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-
 .trip-budget-summary__panel {
   display: grid;
   gap: var(--ds-semantic-space-md);

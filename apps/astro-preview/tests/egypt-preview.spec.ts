@@ -547,3 +547,35 @@ test("day-trip overview links activate the origin tab and scroll to the matching
   await expect(page.locator(`[id="${targetId}"]`)).toBeVisible();
   await expect(page.locator(`[id="${targetId}"]`)).toHaveAttribute("data-testid", "excursion-card");
 });
+
+
+test("uses one typography and divider contract for editorial section headings", async ({ page }) => {
+  await page.goto("egito/");
+
+  const headings = [
+    page.locator("[data-testid='region-section'] .atlas-section-heading").first(),
+    page.locator("[data-testid='trip-budget-summary'] .atlas-section-heading"),
+    page.locator("[data-testid='emergency-contacts'] .atlas-section-heading"),
+  ];
+  const styles = await Promise.all(headings.map((heading) =>
+    heading.evaluate((element) => {
+      const title = element.querySelector("h2");
+      const style = getComputedStyle(title!);
+      const divider = getComputedStyle(element);
+      return {
+        fontFamily: style.fontFamily,
+        fontSize: style.fontSize,
+        fontWeight: style.fontWeight,
+        lineHeight: style.lineHeight,
+        borderBottomWidth: divider.borderBottomWidth,
+        borderBottomStyle: divider.borderBottomStyle,
+        borderBottomColor: divider.borderBottomColor,
+      };
+    }),
+  ));
+
+  expect(styles[0]).toEqual(styles[1]);
+  expect(styles[0]).toEqual(styles[2]);
+  expect(styles[0].borderBottomWidth).toBe("1px");
+  expect(styles[0].borderBottomStyle).toBe("solid");
+});

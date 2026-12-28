@@ -1,5 +1,6 @@
 ---
 import "./TripBudgetSummary.css";
+import SectionHeading from "../SectionHeading/SectionHeading.astro";
 
 interface BudgetSummary {
   status: "incomplete" | "complete";
@@ -67,7 +68,7 @@ const totalLabel = isComplete
   data-testid="trip-budget-summary"
   data-budget-status={summary.status}
 >
-  <h2 id="trip-budget-summary-title">Orçamento</h2>
+  <SectionHeading title="Orçamento" id="trip-budget-summary-title" />
 
   <div class="trip-budget-summary__panel">
     <header class="trip-budget-summary__header">
