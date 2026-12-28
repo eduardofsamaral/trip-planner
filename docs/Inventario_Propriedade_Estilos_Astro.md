@@ -261,6 +261,8 @@ A auditoria confirmou que `Attraction.astro` importa `Attraction.css` e emite os
 - O contrato de link oficial de restaurante foi mantido em `editorial-contracts.css`; não foi absorvido por Attraction.
 - Os contratos Jekyll/Liquid em `assets/main.scss` e includes legados permanecem inalterados.
 
+A comparação dos screenshots de Egito/Marrocos da PR #504 (antes) com a primeira execução da PR #505 (depois) revelou diferenças de apresentação em placeholders de imagens de Attraction. A auditoria da cascata identificou declarações efetivas que existiam apenas no CSS global e não na folha local: `min-width: 0` do card, `line-height` do título, `display/width` da figura e `overflow`, `border-radius` e fundo neutro da imagem protagonista. Essas propriedades foram incorporadas a `Attraction.css` para preservar o resultado visual anterior, sem restaurar os seletores globais. Os valores locais que já prevaleciam pela cascata foram mantidos.
+
 ### City e composição de página
 
 A auditoria confirmou que `City.astro` importa `City.css` e emite `.trip-city-chapter*`. A folha local possui o capítulo completo, incluindo topline, identidade, perfil, chegada, variante `--circuit` e regras responsivas.
@@ -280,9 +282,9 @@ Foi criado `tests/test_astro_domain_component_css_ownership.py` com testes `unit
 
 **Atualização da validação — 28/12/2026:**
 
-- Suíte Python: `python -m unittest discover -s tests -v` — **164 testes OK, 17 skipped**, incluindo os quatro testes `DomainComponentCssOwnershipTests`; execução #52346649621.
-- Fiscalização de Design Tokens: passou na execução #52346649621.
-- Governança de Skills: **Required Skills evidence passou** na execução #52346700072 após correção do formato da descrição da PR.
-- A primeira execução Astro (#52346649527) não chegou a typecheck/build: falhou no passo de formatação ao tentar enviar um commit automático enquanto a branch recebia outra atualização concorrente. O log registra rejeição non-fast-forward; não é falha de compilação ou de teste.
-- Build Jekyll/Pages: execução #52346649708 em andamento nesta atualização.
-- Validação Astro, Playwright e inspeção visual desktop/mobile ainda pendentes. A execução precisa ser repetida no head estabilizado; não declarar equivalência visual antes de inspecionar os artefatos.
+- No head anterior ao ajuste de preservação visual: suíte Python — **164 testes OK, 17 skipped**, incluindo os quatro testes `DomainComponentCssOwnershipTests`; execução #52346852132.
+- Fiscalização de Design Tokens: passou na execução #52346852132.
+- Governança de Skills: **Required Skills evidence passou** na execução #52346900593.
+- Build Astro, verificação de stylesheet autossuficiente e Playwright: passaram na execução #52346852050; **15 testes E2E aprovados**, incluindo desktop/mobile de Egito e Marrocos e auditorias WCAG 2.1 A/AA.
+- Build Jekyll/Pages: passou na execução #52346852081; etapa de publicação foi ignorada por ser evento de PR, sem deploy.
+- Os screenshots de baseline da PR #504 e da PR #505 foram comparados. A diferença dos placeholders de Attraction foi corrigida no commit seguinte com as propriedades globais efetivas que faltavam na folha local. Esse ajuste final aguarda nova CI e nova inspeção visual; não declarar equivalência até a nova evidência.
