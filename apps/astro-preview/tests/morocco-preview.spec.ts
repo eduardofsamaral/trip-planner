@@ -29,7 +29,11 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   expect(routeLayout.widths.filter((_, index) => routeLayout.order[index] !== "transfer").every((width) => width >= 360)).toBe(true);
   expect(routeLayout.order).toEqual(["base", "circuit", "base", "transfer", "base", "transfer", "base"]);
   await expect(page.locator(".trip-timeline__item")).toHaveCount(20);
-  await expect(page.getByTestId("day-trip-card")).toHaveCount(2);
+  await expect(page.getByTestId("day-trip-overview")).toBeVisible();
+  await expect(page.getByTestId("day-trip-summary-card")).toHaveCount(1);
+  await expect(page.getByTestId("day-trip-summary-card").first()).toContainText("Fez → Meknes → Fez");
+  await expect(page.getByTestId("day-trip-summary-card").first()).toContainText("Dia inteiro");
+  await expect(page.getByTestId("day-trip-summary-card").first()).toContainText("Roteiro principal");
   await expect(page.locator(".experience-card")).toHaveCount(16);
   await expect(page.locator(".food-card")).toHaveCount(2);
   await expect(page.locator(".restaurant-card")).toHaveCount(1);
