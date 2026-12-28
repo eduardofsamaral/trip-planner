@@ -588,3 +588,15 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Consumidores Astro migrados:** Food, Restaurant e resumo de abertura do Egito.
 - **Limites:** não substitui Indicator, ClassificationBadge ou Alert; não contém lógica de orçamento, período, hospedagem ou domínio. A composição e a ordem dos chips permanecem com o consumidor.
 - **Legado:** o include Liquid `_includes/components/chip.html` e os estilos Jekyll em `assets/main.scss` permanecem inalterados enquanto houver consumidores Liquid. O componente Astro não importa nem consome arquivos gerados pelo build Jekyll.
+
+
+### DailyTimeline — calendário diário do roteiro
+
+- **Implementação Astro:** `apps/astro-preview/src/components/DailyTimeline/DailyTimeline.astro`.
+- **Estilos:** `DailyTimeline.css`, importado pelo componente.
+- **Responsabilidade:** apresentar dias em sequência, com marcador numerado, tipo de dia, título, data, resumo, pernoite, entradas editoriais e legenda logística.
+- **API:** `days` recebe planos diários; `formatDate` e `transportModeLabel` são funções fornecidas pelo consumidor para manter formatação e vocabulário sob controle da página.
+- **Consumidores:** páginas Astro do Egito e de Marrocos. O consumidor fornece os dados e adaptações de domínio; o componente não importa dados nem regras de viagem.
+- **Semântica:** lista ordenada com rótulo acessível; datas usam `time` e `datetime`; o marcador numérico identifica o dia.
+- **Responsividade:** trilha e cartões possuem regras locais com breakpoints em 720px e 520px.
+- **Limites:** não substitui CircuitStages, que apresenta sequência geográfica de cidades-base e deslocamentos; não altera o modelo de DayPlan nem o conteúdo do calendário.
