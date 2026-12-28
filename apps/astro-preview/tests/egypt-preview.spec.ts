@@ -5,7 +5,6 @@ test("renders canonical Egypt data using the existing site design system", async
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto("egito/");
 
-  await expect(page).toHaveTitle(/Egito — Preview Astro/);
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page).toHaveTitle("Egito | Atlas Pessoal de Viagens");
   await expect(page.getByTestId("preview-status")).toHaveCount(0);
