@@ -70,11 +70,40 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(cairoBase.getByTestId("excursion-cards")).toBeVisible();
   await expect(cairoBase.getByTestId("city-gastronomy")).toBeVisible();
   await expect(cairoBase.getByTestId("city-restaurants")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-regions")).toBeVisible();
   await expect(cairoBase.getByTestId("city-accommodation")).toBeVisible();
   const citySectionOrder = await cairoBase.locator(":scope > [data-testid]").evaluateAll((nodes) =>
     nodes.map((node) => node.getAttribute("data-testid"))
   );
-  expect(citySectionOrder).toEqual(["city-context", "city-attractions", "excursion-cards", "city-gastronomy", "city-restaurants", "city-accommodation"]);
+  expect(citySectionOrder).toEqual(["city-context", "city-attractions", "excursion-cards", "city-gastronomy", "city-restaurants", "city-regions", "city-accommodation"]);
+  await expect(cairoBase.getByTestId("city-regions").getByTestId("region-card")).toHaveCount(5);
+  await expect(page.locator("#city-base-panel-aswan").getByTestId("region-card")).toHaveCount(4);
+  await expect(page.locator("#city-base-panel-luxor").getByTestId("region-card")).toHaveCount(4);
+  await expect(cairoBase.getByTestId("region-card").first()).toHaveAttribute("data-region-role", "primary");
+  await expect(cairoBase.getByTestId("region-card").nth(1)).toHaveAttribute("data-region-role", "alternative");
+  await expect(cairoBase.getByTestId("region-card").nth(2)).toHaveAttribute("data-region-role", "conditional");
+  await expect(cairoBase.getByTestId("region-card").nth(3)).toHaveAttribute("data-region-role", "not_recommended");
+  await expect(cairoBase.getByTestId("region-card").nth(4)).toHaveAttribute("data-region-role", "not_recommended");
+  const aswanRegions = page.locator("#city-base-panel-aswan").getByTestId("region-card");
+  await expect(aswanRegions.nth(0)).toHaveAttribute("data-region-role", "primary");
+  await expect(aswanRegions.nth(1)).toHaveAttribute("data-region-role", "alternative");
+  await expect(aswanRegions.nth(2)).toHaveAttribute("data-region-role", "experience");
+  await expect(aswanRegions.nth(3)).toHaveAttribute("data-region-role", "experience");
+  const luxorRegions = page.locator("#city-base-panel-luxor").getByTestId("region-card");
+  await expect(luxorRegions.nth(0)).toHaveAttribute("data-region-role", "primary");
+  await expect(luxorRegions.nth(1)).toHaveAttribute("data-region-role", "alternative");
+  await expect(luxorRegions.nth(2)).toHaveAttribute("data-region-role", "alternative");
+  await expect(luxorRegions.nth(3)).toHaveAttribute("data-region-role", "experience");
+  const downtownRegion = cairoBase.getByTestId("region-card").first();
+  await expect(downtownRegion.locator(":scope > figure")).toHaveCount(1);
+  const downtownOrder = await downtownRegion.evaluate((card) =>
+    Array.from(card.children).slice(0, 3).map((child) =>
+      child.tagName.toLowerCase() === "figure" ? "image" :
+      child.classList.contains("astro-region-card__area") ? "area" :
+      child.classList.contains("astro-region-card__header") ? "heading" : "other"
+    )
+  );
+  expect(downtownOrder).toEqual(["image", "area", "heading"]);
   await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first()).toBeVisible();
   await expect(page.locator(".food-card__eyebrow").filter({ hasText: /Prato/ }).first()).toBeVisible();
   await expect(page.getByText("Tahrir / Downtown").first()).toBeVisible();

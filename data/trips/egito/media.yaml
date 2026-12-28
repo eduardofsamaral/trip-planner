@@ -474,3 +474,19 @@ records:
     caption: "Hamam mahshi · foto: medea_material, Wikimedia Commons, CC BY 2.0"
     alt: Hamam mahshi, pombo recheado
     visibility: public
+
+  - id: egypt-2027:media-asset:region-cairo-downtown
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Downtown_Cairo.jpg?width=1200
+    media_type: image
+    credit: Mohamed abdelzaher
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Downtown_Cairo.jpg
+    alt_default: Vista urbana do centro do Cairo, com edifícios e ruas de Downtown
+  - id: egypt-2027:media-usage:region-cairo-downtown
+    type: MediaUsage
+    asset: { scope: trip, type: MediaAsset, id: egypt-2027:media-asset:region-cairo-downtown }
+    role: illustration
+    alt: Vista urbana do centro do Cairo, com edifícios e ruas de Downtown
+    visibility: public
+    subject: { scope: trip, type: VisitGroup, id: egypt-2027:visit-group:cairo-gize }

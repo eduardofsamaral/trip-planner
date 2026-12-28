@@ -3,7 +3,7 @@ trip_id: egypt-2027
 scope: editorial
 inventory_status: complete
 inventory_note: >-
-  Inventário editorial completo: 31 fichas tipadas reconciliadas (3 cidades, 9 atrações, 6 experiências gastronômicas, 3 restaurantes e 10 hospedagens) e quatro documentos narrativos que concluem os blocos PUBLIC-02–05. Os campos remanescentes do front matter de voos internacionais e visto foram preservados em transport.md e preparation.md, com mapeamento de proveniência. A conclusão da migração não significa reserva, escolha de hospedagem, disponibilidade ou confirmação da viagem; dados temporais devem ser reconfirmados.
+  Inventário editorial completo: 44 fichas tipadas reconciliadas (3 cidades, 9 atrações, 6 experiências gastronômicas, 3 restaurantes, 13 regiões e 10 hospedagens) e quatro documentos narrativos que concluem os blocos PUBLIC-02–05. Os campos remanescentes do front matter de voos internacionais e visto foram preservados em transport.md e preparation.md, com mapeamento de proveniência. A conclusão da migração não significa reserva, escolha de hospedagem, disponibilidade ou confirmação da viagem; dados temporais devem ser reconfirmados.
 sections:
   - id: city-context
     title: Sobre a cidade
@@ -153,9 +153,92 @@ sections:
         reference: { scope: trip, type: RestaurantEditorial, id: egypt-2027:editorial:sofra-luxor }
         source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Restaurantes > Sofra Restaurant & Café", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
 
+  - id: regions
+    title: Bairros e regiões
+    sequence: 5
+    content_type: RegionEditorial
+    units:
+      - id: cairo-downtown-tahrir
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RegionEditorial, id: egypt-2027:editorial:region-cairo-downtown-tahrir }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Bairros e hospedagem > Bairros e regiões", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: cairo-zamalek
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RegionEditorial, id: egypt-2027:editorial:region-cairo-zamalek }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Bairros e hospedagem > Bairros e regiões", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: cairo-garden-city
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RegionEditorial, id: egypt-2027:editorial:region-cairo-garden-city }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Bairros e hospedagem > Bairros e regiões", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: cairo-giza-gem
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RegionEditorial, id: egypt-2027:editorial:region-cairo-giza-gem }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Bairros e hospedagem > Bairros e regiões", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: cairo-heliopolis
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RegionEditorial, id: egypt-2027:editorial:region-cairo-heliopolis }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Bairros e hospedagem > Bairros e regiões", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: aswan-center-corniche
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RegionEditorial, id: egypt-2027:editorial:region-aswan-center-corniche }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Bairros e hospedagem > Bairros e regiões", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: aswan-elephantine
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RegionEditorial, id: egypt-2027:editorial:region-aswan-elephantine }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Bairros e hospedagem > Bairros e regiões", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: aswan-west-bank
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RegionEditorial, id: egypt-2027:editorial:region-aswan-west-bank }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Bairros e hospedagem > Bairros e regiões", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: aswan-south-center
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RegionEditorial, id: egypt-2027:editorial:region-aswan-south-center }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Bairros e hospedagem > Bairros e regiões", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: luxor-east-bank-center
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RegionEditorial, id: egypt-2027:editorial:region-luxor-east-bank-center }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Bairros e hospedagem > Bairros e regiões", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: luxor-south-corniche
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RegionEditorial, id: egypt-2027:editorial:region-luxor-south-corniche }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Bairros e hospedagem > Bairros e regiões", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: luxor-karnak
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RegionEditorial, id: egypt-2027:editorial:region-luxor-karnak }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Bairros e hospedagem > Bairros e regiões", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: luxor-west-bank
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RegionEditorial, id: egypt-2027:editorial:region-luxor-west-bank }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Bairros e hospedagem > Bairros e regiões", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
   - id: accommodation
     title: Hospedagem
-    sequence: 5
+    sequence: 6
     content_type: StayEditorial
     units:
       - id: steigenberger-cairo-initial

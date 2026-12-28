@@ -447,3 +447,41 @@ records:
     observed_at: 2026-12-16T00:00:00Z
     sources:
       - https://www.gov.br/mj/pt-br/assuntos/sua-protecao/trafico-de-pessoas/publicacoes-1/OrientacaoTrabalhoExterior_preview_062.pdf#page=19
+
+  - id: egypt-2027:evidence:region-comparison-cairo
+    type: Evidence
+    claim: Comparação territorial de Downtown, Zamalek, Garden City, Gizé e Heliópolis para a base Cairo/Gizé.
+    subject: { scope: trip, type: VisitGroup, id: egypt-2027:visit-group:cairo-gize }
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-15T00:00:00Z
+    sources:
+      - https://egypttravel.com/cairo/where-to-stay/
+      - https://holidayinegypt.net/en/where-to-stay/where-to-stay-in-cairo
+      - https://www.kempinski.com/en/nile-hotel/overview/hotel-information/location
+    notes: Síntese editorial territorial; trajetos finais dependem do endereço exato e do trânsito. Não aprova propriedade nem reserva.
+  - id: egypt-2027:evidence:region-comparison-aswan
+    type: Evidence
+    claim: Comparação territorial do centro/Corniche, Ilha Elefantina, margem oeste e sul do centro de Aswan.
+    subject: { scope: trip, type: VisitGroup, id: egypt-2027:visit-group:aswan }
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-15T00:00:00Z
+    sources:
+      - https://obeliskhotels.com/
+      - https://obeliskhotels.com/contact/
+      - https://www.booking.com/hotel/eg/citymax-aswan-plaza.pt-br.html
+    notes: Síntese editorial territorial; embarques, travessias e deslocamentos dependem do endereço exato e dos horários. Não aprova propriedade nem reserva.
+  - id: egypt-2027:evidence:region-comparison-luxor
+    type: Evidence
+    claim: Comparação territorial do centro da margem leste, Corniche sul, Karnak e margem oeste de Luxor.
+    subject: { scope: trip, type: VisitGroup, id: egypt-2027:visit-group:luxor }
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-15T00:00:00Z
+    sources:
+      - https://egypttravel.com/luxor/where-to-stay/
+      - https://www.nobletravel.com.au/egypt-travel-guide/where-to-stay-in-luxor/
+      - https://hrewards.com/en/steigenberger-nile-palace-luxor/location-direction
+      - https://www.karnak-group.com/en/destinations/luxor/hotels/aracan-eatabe-luxor-hotel
+    notes: Síntese editorial territorial; tempos de travessia e acesso dependem do endereço e do transporte escolhido. Não aprova propriedade nem reserva.

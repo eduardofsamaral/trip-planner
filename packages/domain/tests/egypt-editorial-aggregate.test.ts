@@ -27,7 +27,7 @@ const loadEgypt = () => loadTripDataset({
   ],
   aggregateYamls: [
     "trip.yaml", "itinerary.yaml", "experiences.yaml", "transport.yaml",
-    "stays-and-food.yaml", "budget.yaml", "preparation.yaml",
+    "stays-and-food.yaml", "regions.yaml", "budget.yaml", "preparation.yaml",
     "evidence.yaml", "decisions.yaml", "media.yaml",
   ].map((name) => read("data/trips/egito/" + name)),
   editorialMarkdowns: readEditorialTree("editorial/trips/egypt-2027"),
@@ -57,7 +57,30 @@ describe("Egypt typed editorial aggregate", () => {
     }
   });
 
-  it("publishes all 31 migrated Egypt fiches with complete public-block coverage", () => {
+  it("loads the 13 region records with city-base references, roles, media and evidence", () => {
+    const loaded = loadEgypt();
+    const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
+    expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
+    const regions = loaded.dataset!.records.filter((record) => record.type === "RegionEditorial");
+    expect(regions).toHaveLength(13);
+    const schema = createDomainSchemaValidators().get("https://trip-planner.local/schemas/domain/editorial-region.schema.json");
+    expect(schema).toBeTruthy();
+    for (const region of regions) {
+      expect(schema!(region), JSON.stringify(schema!.errors, null, 2)).toBe(true);
+      expect(region.subject_refs).toHaveLength(1);
+      expect(region.evidence_refs).toHaveLength(1);
+    }
+    expect(Object.fromEntries(["cairo-gize", "aswan", "luxor"].map((base) => [
+      base,
+      regions.filter((region) => (region.subject_refs as Array<{ id: string }>)[0]?.id === `egypt-2027:visit-group:${base}`).length,
+    ]))).toEqual({ "cairo-gize": 5, aswan: 4, luxor: 4 });
+    const downtown = regions.find((region) => region.id.endsWith("region-cairo-downtown-tahrir"));
+    expect(downtown).toMatchObject({ role: "primary", area: expect.any(String), profile: expect.any(String), summary: expect.any(String) });
+    expect(downtown?.media_refs).toHaveLength(1);
+    expect(downtown?.evidence_refs).toHaveLength(1);
+  });
+
+  it("publishes all 44 migrated Egypt fiches with complete public-block coverage", () => {
     const loaded = loadEgypt();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -72,21 +95,22 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "complete",
-      publicEditorialUnitCount: 31,
-      migratedEditorialUnitCount: 31,
+      publicEditorialUnitCount: 44,
+      migratedEditorialUnitCount: 44,
       pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 31,
+      editorialRecordCount: 44,
     });
-    expect(publication.editorialItems).toHaveLength(31);
+    expect(publication.editorialItems).toHaveLength(44);
     expect(publication.editorialItems.every((record) => record.type.endsWith("Editorial"))).toBe(true);
-    expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
+    expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial", "RegionEditorial"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
       CityEditorial: 3,
       AttractionEditorial: 9,
       FoodEditorial: 6,
       RestaurantEditorial: 3,
       StayEditorial: 10,
+      RegionEditorial: 13,
     });
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.trip.id).toBe("egypt-2027");
@@ -139,6 +163,7 @@ describe("Egypt typed editorial aggregate", () => {
     expect(traceability.records.every((record) => record.source_block === 1 && record.publication.eligible === true)).toBe(true);
     const sourceTraceability = JSON.parse(read("data/trips/egito/traceability.json")) as { pending: string[]; summary: { pending_frontmatter_fields: number } };
     expect(sourceTraceability.pending).toEqual([]);
+    expect(sourceTraceability.summary.migrated_editorial_records).toBe(44);
     expect(sourceTraceability.summary.pending_frontmatter_fields).toBe(0);
   });
 

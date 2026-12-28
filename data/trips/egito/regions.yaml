@@ -1,0 +1,241 @@
+schema_version: 0.1.0
+trip_id: egypt-2027
+records:
+  - id: egypt-2027:editorial:region-cairo-downtown-tahrir
+    type: RegionEditorial
+    title: "Downtown / Qasr el-Nil / entorno de Tahrir"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:cairo-gize
+    area: "Downtown, Qasr el-Nil e entorno caminhável de Tahrir/Sadat"
+    profile: "Centro urbano e caminhável"
+    summary: "Melhor equilíbrio territorial para o bloco inicial de visitas e serviços cotidianos."
+    role: primary
+    access: "Base equilibrada para Museu Egípcio, centro e metrô Sadat; demais polos exigem deslocamento rodoviário."
+    convenience: "Maior concentração de restaurantes, mercados, farmácias e serviços caminháveis."
+    tradeoff: "Ruído e trânsito; priorizar ruas internas próximas a Tahrir/Sadat."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:region-comparison-cairo
+    media_refs:
+      - scope: trip
+        type: MediaUsage
+        id: egypt-2027:media-usage:region-cairo-downtown
+  - id: egypt-2027:editorial:region-cairo-zamalek
+    type: RegionEditorial
+    title: "Zamalek"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:cairo-gize
+    area: "Ilha de Gezira, entre as pontes de acesso ao centro"
+    profile: "Ilha residencial e gastronômica"
+    summary: "Alternativa de conforto cotidiano, refeições e noites mais tranquilas."
+    role: alternative
+    access: "Posição central, ligada ao restante da cidade por pontes; favorece refeições e noites tranquilas."
+    convenience: "Boa oferta de cafés, restaurantes, mercados e comércio em eixos caminháveis."
+    tradeoff: "Pontes e congestionamento aumentam o tempo até Cairo histórico, Gizé e Saqqara."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:region-comparison-cairo
+  - id: egypt-2027:editorial:region-cairo-garden-city
+    type: RegionEditorial
+    title: "Garden City / Corniche norte"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:cairo-gize
+    area: "Garden City e trecho norte da Corniche"
+    profile: "Área central hoteleira"
+    summary: "Alternativa condicional pela proximidade ao centro, dependente da micro-localização."
+    role: conditional
+    access: "Próxima a Tahrir e ao centro; concentra hotéis de padrão superior."
+    convenience: "Serviços e restaurantes variam bastante conforme a rua e o hotel."
+    tradeoff: "Considerar apenas endereço caminhável a restaurantes/mercados e tarifa competitiva."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:region-comparison-cairo
+  - id: egypt-2027:editorial:region-cairo-giza-gem
+    type: RegionEditorial
+    title: "Gizé / entorno do GEM e das pirâmides"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:cairo-gize
+    area: "Oeste do Cairo, entorno do Grande Museu Egípcio e Planalto de Gizé"
+    profile: "Área próxima aos sítios arqueológicos"
+    summary: "Boa proximidade dos sítios de Gizé, mas desequilibrada para o conjunto das visitas urbanas."
+    role: not_recommended
+    access: "Próxima ao Planalto de Gizé e ao GEM."
+    convenience: "Oferta de serviços depende da rua e da propriedade."
+    tradeoff: "Aumenta os deslocamentos para Tahrir, Cairo histórico e Saqqara; pouco equilibrada para cinco noites."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:region-comparison-cairo
+  - id: egypt-2027:editorial:region-cairo-heliopolis
+    type: RegionEditorial
+    title: "Heliópolis / aeroporto"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:cairo-gize
+    area: "Nordeste do Cairo, eixo do aeroporto"
+    profile: "Área aeroportuária"
+    summary: "Útil para conexão ou voo muito cedo, não para o bloco turístico principal."
+    role: not_recommended
+    access: "Adequada para voo muito cedo ou conexão curta."
+    convenience: "Comércio e serviços próprios, fora do eixo turístico."
+    tradeoff: "Não é prática para o bloco principal de cinco noites."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:region-comparison-cairo
+  - id: egypt-2027:editorial:region-aswan-center-corniche
+    type: RegionEditorial
+    title: "Centro / Corniche junto ao souk e à estação"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:aswan
+    area: "Centro da margem leste, entre souk, estação e Corniche"
+    profile: "Centro comercial e logístico"
+    summary: "Região mais prática para a estadia, serviços cotidianos e saídas de excursão."
+    role: primary
+    access: "Base mais prática para quatro noites: centro, estação e embarques; facilita Philae e a saída cedo para Abu Simbel."
+    convenience: "Maior concentração de restaurantes, mercado, farmácias e serviços no trecho entre souk, estação e Corniche."
+    tradeoff: "A Corniche é extensa; endereços afastados exigem táxi. Verificar ruído de tráfego e atividade fluvial."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:region-comparison-aswan
+  - id: egypt-2027:editorial:region-aswan-elephantine
+    type: RegionEditorial
+    title: "Ilha Elefantina"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:aswan
+    area: "Ilha no Nilo, em frente ao centro de Aswan"
+    profile: "Ilha núbia e experiência cultural"
+    summary: "Mais interessante como experiência de paisagem e cultura do que como base logística."
+    role: experience
+    access: "Boa para experiência núbia e paisagem; acesso à margem principal por barco."
+    convenience: "Guesthouses e restaurantes, com serviços dispersos e travessia diária."
+    tradeoff: "Barcos, bagagem, retorno noturno e saída muito cedo para Abu Simbel tornam a base menos prática por quatro noites."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:region-comparison-aswan
+  - id: egypt-2027:editorial:region-aswan-west-bank
+    type: RegionEditorial
+    title: "Margem oeste / Gharb Soheil"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:aswan
+    area: "Margem oeste de Aswan, incluindo Gharb Soheil"
+    profile: "Aldeias núbias e paisagem fluvial"
+    summary: "Boa para passeio e imersão local; menos conveniente para a logística principal da viagem."
+    role: experience
+    access: "Boa para visitar aldeias núbias e paisagem, mas distante da estação e do centro na margem leste."
+    convenience: "Restaurantes e comércio local, com menor variedade de serviços."
+    tradeoff: "Pouco prática para a saída de madrugada a Abu Simbel e para o trem; preferir como passeio."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:region-comparison-aswan
+  - id: egypt-2027:editorial:region-aswan-south-center
+    type: RegionEditorial
+    title: "Sul do centro / Museu Núbio e Old Cataract"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:aswan
+    area: "Sul do centro, entorno do Museu Núbio e Old Cataract"
+    profile: "Área cênica e hoteleira"
+    summary: "Alternativa para uma estadia contemplativa quando conforto e paisagem justificarem os deslocamentos."
+    role: alternative
+    access: "Área cênica com hotéis de padrão superior, adequada a uma estadia contemplativa."
+    convenience: "Serviços menos concentrados; pode exigir táxi até souk e estação."
+    tradeoff: "Compensa apenas se conforto e experiência justificarem custo e deslocamentos."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:region-comparison-aswan
+  - id: egypt-2027:editorial:region-luxor-east-bank-center
+    type: RegionEditorial
+    title: "Centro da margem leste / entre Templo de Luxor, souk e estação"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:luxor
+    area: "Margem leste central, entre o Templo de Luxor, souk e estação"
+    profile: "Centro histórico e caminhável"
+    summary: "Melhor equilíbrio para três noites, com atrações e serviços centrais acessíveis a pé."
+    role: primary
+    access: "Base mais prática para três noites: Templo e Museu de Luxor em trechos caminháveis; Karnak por táxi; estação acessível. Margem oeste como excursão."
+    convenience: "Maior concentração de restaurantes, mercado, farmácias e serviços; facilita voltar a pé após os passeios."
+    tradeoff: "Pode haver ruído e abordagens comerciais; avaliar rua, entrada e avaliações recentes."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:region-comparison-luxor
+  - id: egypt-2027:editorial:region-luxor-south-corniche
+    type: RegionEditorial
+    title: "Corniche sul / Khaled Ben El-Waleed"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:luxor
+    area: "Eixo sul da Corniche e rua Khaled Ben El-Waleed"
+    profile: "Corredor hoteleiro à beira do Nilo"
+    summary: "Alternativa de hotelaria e vista do rio, com conveniência variável conforme o endereço."
+    role: alternative
+    access: "Hotéis maiores e vista do Nilo; alguns endereços ficam longe do centro e da estação."
+    convenience: "Restaurantes e serviços no hotel; oferta externa varia por trecho."
+    tradeoff: "Vista para o rio não significa localização central; comparar caminhada real e custo de táxi."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:region-comparison-luxor
+  - id: egypt-2027:editorial:region-luxor-karnak
+    type: RegionEditorial
+    title: "Karnak / norte da margem leste"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:luxor
+    area: "Norte da margem leste, entorno do complexo de Karnak"
+    profile: "Área próxima ao complexo de Karnak"
+    summary: "Alternativa para priorizar Karnak, com maior dependência de táxi para os demais pontos."
+    role: alternative
+    access: "Facilita a visita ao complexo de Karnak."
+    convenience: "Hotéis e serviços pontuais; menos comércio cotidiano que no centro."
+    tradeoff: "Exige mais táxi para Templo de Luxor, estação, souk e refeições; compromisso inferior para três noites."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:region-comparison-luxor
+  - id: egypt-2027:editorial:region-luxor-west-bank
+    type: RegionEditorial
+    title: "Margem oeste / vilas de Gezira e Al-Bairat"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: egypt-2027:visit-group:luxor
+    area: "Margem oeste, vilas de Gezira e Al-Bairat"
+    profile: "Vilas próximas à necrópole tebana"
+    summary: "Boa para saídas cedo às atrações da margem oeste; menos prática como base única."
+    role: experience
+    access: "Próxima ao Vale dos Reis, Hatshepsut e necrópole, útil para saídas cedo."
+    convenience: "Guesthouses e restaurantes locais, com serviços mais dispersos."
+    tradeoff: "Travessia do Nilo ou desvio rodoviário para atrações, estação e restaurantes da margem leste; pouco prática como base única."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:region-comparison-luxor
