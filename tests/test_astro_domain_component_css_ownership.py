@@ -59,8 +59,8 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
 
     def test_intercity_route_owns_route_stage_styles_and_liquid_stays_legacy(self):
         self.assertIn('import "./IntercityRoute.css";', INTERCITY_ROUTE)
-        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.(?:trip-bases|trip-base|trip-transfer|trip-route__note)")
-        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\\s*\\.(?:trip-bases|trip-base)")
+        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\s*\.(?:trip-bases|trip-base|trip-transfer|trip-route__note)")
+        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\s*\.(?:trip-bases|trip-base)")
         for selector in (
             ".trip-bases--route {",
             ".trip-bases--route > .trip-base {",
