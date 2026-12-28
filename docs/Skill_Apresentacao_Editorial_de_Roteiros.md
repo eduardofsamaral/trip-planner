@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.13
+**Versão:** 6.14
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -67,7 +67,7 @@ Esta etapa é um gate de qualidade, não uma recomendação opcional. Deve ser c
 
 Usar a progressão editorial comum como referência, adaptando-a apenas quando a função do conteúdo justificar:
 
-1. Abertura: galeria, título, descrição, quatro chips e sinalização compacta de visto quando houver dado estruturado confiável.
+1. Abertura: título, descrição/síntese, quatro chips e galeria, nessa ordem; incluir sinalização compacta de visto quando houver dado estruturado confiável.
 2. Percurso e mapa: visão geográfica panorâmica e sequência dos destinos.
 3. Deslocamentos entre etapas: ligações entre cidades-base, circuitos e regiões, apresentadas imediatamente após o mapa e antes do detalhamento das etapas.
 4. Etapas da viagem: cidades-base, circuitos itinerantes e regiões, na ordem real do percurso.
