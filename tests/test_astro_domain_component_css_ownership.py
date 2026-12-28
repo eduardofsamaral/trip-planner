@@ -177,11 +177,36 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
                 self.assertRegex(stylesheet, rf"(?m)^\s*\.{family}(?:[-_:#. >~+\[]|\s|\{{)")
                 self.assertNotRegex(EDITORIAL_CSS, rf"(?m)^\s*\.{family}(?:[-_:#. >~+\[]|\s|\{{)")
 
-        # These are shared Astro contracts and remain global; RegionCard rules
-        # also remain because this batch does not migrate that component.
-        for selector in (".atlas-chip {", ".info-section {", ".entity-card {", ".region-card__details"):
+        # Chip and RegionCard remain separate contracts for the next migration batch.
+        for selector in (".atlas-chip {", ".region-card__details"):
             with self.subTest(shared_selector=selector):
                 self.assertIn(selector, EDITORIAL_CSS)
+
+
+    def test_info_section_and_entity_card_are_astro_components(self):
+        info_section = (ASTRO / "components/InfoSection/InfoSection.astro").read_text(encoding="utf-8")
+        info_section_css = (ASTRO / "components/InfoSection/InfoSection.css").read_text(encoding="utf-8")
+        entity_card = (ASTRO / "components/EntityCard/EntityCard.astro").read_text(encoding="utf-8")
+        entity_card_css = (ASTRO / "components/EntityCard/EntityCard.css").read_text(encoding="utf-8")
+
+        self.assertIn('import "./InfoSection.css";', info_section)
+        self.assertIn('import "./EntityCard.css";', entity_card)
+        for selector in (".info-section {", ".info-section__title {", ".info-section__content {", ".info-section--highlight {"):
+            self.assertIn(selector, info_section_css)
+        self.assertIn(".entity-card {", entity_card_css)
+
+        for component in ("Attraction", "Food", "Restaurant", "Stay"):
+            source = (ASTRO / f"components/{component}/{component}.astro").read_text(encoding="utf-8")
+            self.assertIn('import InfoSection from "../InfoSection/InfoSection.astro";', source)
+            self.assertIn("<InfoSection ", source)
+
+        for component in ("Restaurant", "Stay"):
+            source = (ASTRO / f"components/{component}/{component}.astro").read_text(encoding="utf-8")
+            self.assertIn('import EntityCard from "../EntityCard/EntityCard.astro";', source)
+            self.assertIn("<EntityCard ", source)
+
+        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.info-section(?:[-_\\s:.#>]|$)")
+        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.entity-card(?:[-_\\s:.#>]|$)")
 
     def test_shared_restaurant_link_contract_is_preserved(self):
         restaurant_css = (ASTRO / "components/Restaurant/Restaurant.css").read_text(encoding="utf-8")
