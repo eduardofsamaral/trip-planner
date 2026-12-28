@@ -98,6 +98,17 @@
     },
     "exception_review_required": {
       "type": "boolean"
+    },
+    "status_state": {
+      "enum": [
+        "primary",
+        "optional",
+        "suggestion"
+      ]
+    },
+    "duration_label": {
+      "type": "string",
+      "minLength": 1
     }
   }
 }

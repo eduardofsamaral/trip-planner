@@ -28,7 +28,8 @@ const stayPriority = priority ?? classification("recommended");
 ---
 
 <article
-  class="entity-card stay-card stay-card--recommended"
+  class="entity-card stay-card"
+  data-classification={item.classification ?? "unclassified"}
   aria-label={item.title}
   data-testid="editorial-card-StayEditorial"
 >

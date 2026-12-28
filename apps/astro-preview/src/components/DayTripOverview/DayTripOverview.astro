@@ -1,0 +1,54 @@
+---
+type DayTripItem = {
+  id: string;
+  origin: string;
+  destination: string;
+  returnTo?: string;
+  durationLabel?: string;
+  summary?: string;
+  statusState: "primary" | "optional" | "suggestion";
+  href?: string;
+};
+
+interface Props {
+  items: DayTripItem[];
+  title?: string;
+  description?: string;
+}
+
+const {
+  items,
+  title = "Bate-voltas e extensões",
+  description = "Resumo das visitas fora das cidades-base. As fichas completas e a logística ficam no painel da cidade de origem.",
+} = Astro.props;
+
+const statusLabels = {
+  primary: "Roteiro principal",
+  optional: "Extensão opcional",
+  suggestion: "Sugestão",
+};
+---
+{items.length > 0 && (
+  <section class="day-trip-overview" aria-labelledby="day-trip-overview-title" data-testid="day-trip-overview">
+    <div class="day-trip-overview__heading">
+      <h3 id="day-trip-overview-title">{title}</h3>
+      <p>{description}</p>
+    </div>
+    <div class="day-trip-overview__grid">
+      {items.map((item) => (
+        <article class:list={["day-trip-overview__card", `day-trip-overview__card--${item.statusState}`]} data-testid="day-trip-summary-card">
+          <div class="day-trip-overview__topline">
+            <strong class="day-trip-overview__route">{item.origin} → {item.destination} → {item.returnTo ?? item.origin}</strong>
+            {item.durationLabel && <span class="day-trip-overview__period">{item.durationLabel}</span>}
+          </div>
+          <h4>{item.destination}</h4>
+          {item.summary && <p>{item.summary}</p>}
+          <div class="day-trip-overview__footer">
+            <span class="day-trip-overview__status">{statusLabels[item.statusState]}</span>
+            {item.href && <a href={item.href}>Ver detalhes na base de origem</a>}
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+)}

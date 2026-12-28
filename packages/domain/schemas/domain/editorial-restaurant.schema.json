@@ -143,25 +143,10 @@
             "type": "string"
           }
         },
-        "price_range": {
-          "type": "string"
-        },
-        "opening_hours": {
-          "type": "string"
-        },
-        "payment_methods": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          }
-        },
         "location_access": {
           "type": "string"
         },
         "suitability": {
-          "type": "string"
-        },
-        "area_label": {
           "type": "string"
         }
       }
@@ -172,6 +157,13 @@
         "alternative",
         "less_suitable"
       ]
+    },
+    "price_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "../common/reference.schema.json"
+      },
+      "description": "Referências a BudgetItem para preços observados; price_level continua sendo classificação comparativa em Restaurant."
     }
   }
 }

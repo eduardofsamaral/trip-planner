@@ -14,23 +14,29 @@ interface RouteItem {
   status?: string;
 }
 
+interface DisplayRouteItem extends Omit<RouteItem, "kind"> {
+  kind: "base" | "circuit" | "connection";
+  onwardTransfer?: RouteItem;
+}
+
 interface Props {
   items: RouteItem[];
   label?: string;
 }
 
 const { items, label = "Sequência geográfica de cidades-base e deslocamentos" } = Astro.props;
+const cards: DisplayRouteItem[] = [];
+for (const item of items) {
+  if (item.kind === "transfer") {
+    const previous = cards[cards.length - 1];
+    if (previous) previous.onwardTransfer = item;
+    continue;
+  }
+  cards.push(item as DisplayRouteItem);
+}
 ---
 <div class="trip-bases trip-bases--route" role="region" aria-roledescription="carrossel" aria-label={label} tabindex="0" data-testid="intercity-route">
-  {items.map((item) => item.kind === "transfer" ? (
-    <div class="trip-transfer" data-route-item={item.kind} data-route-id={item.id} aria-label={`Deslocamento: ${item.route ?? item.title}`}>
-      {item.icon && <span class="trip-transfer__icon" aria-hidden="true">{item.icon}</span>}
-      <span class="trip-transfer__label">{item.label ?? "Deslocamento"}</span>
-      <strong class="trip-transfer__route">{item.route ?? item.title}</strong>
-      {item.detail && <span class="trip-transfer__detail">{item.detail}</span>}
-      {item.status && <span class="trip-transfer__status">{item.status}</span>}
-    </div>
-  ) : (
+  {cards.map((item) => (
     <article class:list={["trip-base", item.kind === "circuit" && "trip-base--circuit", item.kind === "connection" && "trip-base--connection"]} data-route-item={item.kind} data-route-id={item.id}>
       <div class="trip-base__topline">
         <span class="trip-base__nights">{item.meta}</span>
@@ -38,7 +44,14 @@ const { items, label = "Sequência geográfica de cidades-base e deslocamentos" 
       </div>
       <h3>{item.title}</h3>
       {item.description && <p>{item.description}</p>}
+      {item.onwardTransfer && (
+        <footer class="trip-base__transfer" data-testid="route-transfer-caption">
+          <span class="trip-base__transfer-label">{item.onwardTransfer.label ?? "Próximo deslocamento"}</span>
+          <strong>{item.onwardTransfer.route ?? item.onwardTransfer.title}</strong>
+          {item.onwardTransfer.detail && <span>{item.onwardTransfer.detail}</span>}
+          {item.onwardTransfer.status && <small>{item.onwardTransfer.status}</small>}
+        </footer>
+      )}
     </article>
   ))}
 </div>
-

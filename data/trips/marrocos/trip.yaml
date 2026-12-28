@@ -95,6 +95,8 @@ records:
     type: VisitGroup
     group_type: day_trip
     title: Meknes
+    status_state: primary
+    duration_label: Dia inteiro
     places:
       - scope: shared
         type: Place
@@ -510,6 +512,7 @@ records:
     type: VisitGroup
     group_type: day_trip
     title: Volubilis (extensão opcional)
+    status_state: optional
     places:
       - scope: shared
         type: Place

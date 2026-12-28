@@ -28,6 +28,22 @@ Jekyll/Liquid continuará sendo a implementação de publicação durante a prim
 - **Preservar rastreabilidade.** Valores, fontes, URLs, autoria, licença, data de consulta, premissas, grau de confiança e histórico necessário devem permanecer associados à informação relevante.
 - **Não apagar durante a migração.** Dados só podem ser removidos de documentos antigos depois de mapeamento, migração, validação de paridade e confirmação de que todos os consumidores usam a fonte nova.
 
+
+### 2.1 Propriedade dos campos: domínio canônico e conteúdo editorial
+
+Esta regra é normativa para todos os contratos, registros, validadores, Skills e componentes do projeto. Cada fato ou relação deve ter **uma única fonte canônica**. Antes de criar ou manter um campo em um registro editorial, identificar se ele já pertence a uma entidade de domínio ou se pode ser derivado de uma relação tipada.
+
+- **Domínio canônico:** guarda identidade, atributos verificáveis, classificações próprias da entidade, valores operacionais e relações reutilizáveis. Exemplos: categoria de `FoodExperience`, ingredientes e alergênicos; endereço e hierarquia territorial de `Place`; área de `Restaurant`/`Stay` como referência a `Place`; duração de uma atividade concreta em `Activity`.
+- **Registro editorial:** guarda contexto, interpretação, experiência, observações, recomendações justificadas, ressalvas e orientação ao viajante. Pode possuir atributos editoriais próprios e estruturados, desde que não sejam cópias de fatos canônicos. Exemplos: duração típica de visita de uma atração e melhor janela de visita.
+- **Relações:** referências entre entidades devem ser tipadas e resolvíveis. Não substituir relações por nomes, rótulos ou listas textuais duplicadas. O renderer pode compor rótulos a partir das entidades relacionadas.
+- **Sections:** são exclusivamente agrupadores de conteúdo narrativo/editorial com unidade semântica própria. Não são depósito genérico de atributos, classificações, métricas, datas, valores, relações ou campos compactos.
+- **Dados derivados:** não devem ser armazenados novamente quando puderem ser calculados de modo determinístico a partir da fonte canônica. Se houver necessidade de snapshot histórico, declarar explicitamente escopo, data e motivo.
+- **Evidência e incerteza:** valores factuais devem preservar fonte, escopo, data e estado de evidência. Divergência entre fontes não deve ser resolvida copiando versões concorrentes para domínio e editorial; registrar a evidência e a ressalva apropriadas.
+
+A distinção é semântica, não baseada apenas no nome ou no formato do campo. Por exemplo, `Activity.duration_minutes` descreve uma atividade planejada; duração típica de visita descreve uma expectativa editorial reutilizável e não é automaticamente duplicação. `Restaurant.price_level` é classificação comparativa; preços observados pertencem a `BudgetItem` com moeda, escopo e evidência. Horários em texto livre não substituem um contrato operacional estruturado.
+
+A matriz de propriedade por família e as regras de migração estão em [Modelo de Domínio e Conteúdo Editorial](./Modelo_Dominio_Editorial.md). Em caso de divergência com documentos de PoC anteriores, esta regra arquitetural e o contrato editorial vigente prevalecem; atualizar o documento de PoC correspondente antes de usá-lo como especificação executável.
+
 ## 3. Contratos que compõem a arquitetura
 
 A composição global da página Astro, a ordem das seções e a implementação de componentes próprios — sem reutilização de Liquid — são normatizadas pelo [Contrato do Template Editorial Compartilhado — Astro](./Contrato_Template_Editorial_Astro.md). A Fase C deve seguir esse contrato; a implementação legada serve apenas como referência visual e funcional transitória.
@@ -86,6 +102,7 @@ O Contrato Universal de Dados deverá definir e permitir validar:
 - regras de agrupamento e limite de até 3 horas por direção para bate-voltas, salvo exceção justificada;
 - integridade de fontes, datas de consulta, licenças e reconfirmação;
 - ausência de duplicação contraditória e tratamento explícito de dados ausentes;
+- propriedade única de cada atributo e relação, com separação verificável entre domínio, conteúdo editorial, dados derivados e apresentação;
 - validação de esquemas, vocabulários, referências, regras de domínio e consistência entre entidades;
 - fixtures sintéticas que cubram todos os tipos de agrupamento e casos condicionais, sem depender apenas de Egito e Marrocos.
 
@@ -127,7 +144,7 @@ Não fixar caminhos como `_data/trips/` ou `src/content/` antes dessa avaliaçã
 
 - [ ] Aprovar o Contrato Universal de Dados e seu dicionário de dados.
 - [ ] Definir IDs, relações, tipos, unidades, vocabulários e estados de evidência.
-- [ ] Definir a separação entre dados canônicos, narrativa Markdown e metadados editoriais.
+- [x] Definir a separação entre dados canônicos, narrativa Markdown e metadados editoriais, incluindo propriedade única de campos e relações;
 - [x] Aprovar os contratos Editorial, Componentes/Apresentação e Publicação como camadas independentes.
 - [x] Implementar o Publication Plan estruturado como autoridade de seleção, visibilidade, ordem e cobertura; ver ADR.
 - [ ] Definir schemas e testes de integridade, com fixtures sintéticas.

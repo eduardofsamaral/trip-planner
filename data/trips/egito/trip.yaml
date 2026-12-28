@@ -315,7 +315,9 @@ records:
       - scope: shared
         type: Place
         id: place:other:saqqara-e-menfis
-    notes: Circuito arqueológico ao sul da capital, com retorno à mesma hospedagem. · Dia inteiro
+    status_state: primary
+    duration_label: Dia inteiro
+    notes: Circuito arqueológico ao sul da capital, com retorno à mesma hospedagem.
     parent_group:
       scope: trip
       type: VisitGroup
@@ -328,7 +330,9 @@ records:
       - scope: shared
         type: Place
         id: place:attraction:abu-simbel
-    notes: Excursão rodoviária longa, considerada no planejamento com retorno a Aswan. · Dia inteiro
+    status_state: optional
+    duration_label: Dia inteiro
+    notes: Excursão rodoviária longa, considerada no planejamento com retorno a Aswan.
     parent_group:
       scope: trip
       type: VisitGroup
@@ -341,7 +345,9 @@ records:
       - scope: shared
         type: Place
         id: place:other:dendera
-    notes: Bate-volta opcional de 5–6 h porta a porta. Abydos + Dendera exigiria 10–11 h e não é recomendado para o calendário atual. · Meio dia longo
+    status_state: suggestion
+    duration_label: Meio dia longo
+    notes: Bate-volta opcional de 5–6 h porta a porta. Abydos + Dendera exigiria 10–11 h e não é recomendado para o calendário atual.
     parent_group:
       scope: trip
       type: VisitGroup

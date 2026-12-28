@@ -19,3 +19,35 @@ def test_restaurant_overview_has_stay_equivalent_spacing_before_details():
     )[1].split("}", 1)[0]
 
     assert "margin: .25rem 0 .8rem" in rule
+
+
+
+def test_astro_stay_does_not_inherit_legacy_recommended_surface_class():
+    stay = (ROOT / "apps/astro-preview/src/components/Stay/Stay.astro").read_text(encoding="utf-8")
+
+    assert 'class="entity-card stay-card"' in stay
+    assert 'stay-card--recommended' not in stay
+    assert 'data-classification={item.classification ?? "unclassified"}' in stay
+
+
+def test_stay_details_disclosure_does_not_add_redundant_outer_margin():
+    rule = STAY_CSS.split(".stay-card__more {", 1)[1].split("}", 1)[0]
+
+    assert "margin: 0" in rule
+
+
+def test_stays_are_sorted_by_editorial_classification():
+    editorial = (ROOT / "apps/astro-preview/src/components/EditorialSections.astro").read_text(encoding="utf-8")
+
+    assert 'group.type === "StayEditorial"' in editorial
+    assert '["recommended", "alternative", "less_suitable", "excluded"]' in editorial
+    assert "const orderedEntries" in editorial
+    assert "orderedEntries.map((item)" in editorial
+
+
+
+def test_stay_disclosure_finishes_at_card_bottom_without_residual_spacing():
+    stay_css = (ROOT / "apps/astro-preview/src/components/Stay/Stay.css").read_text(encoding="utf-8")
+
+    assert ".entity-card.stay-card { padding-bottom: 0; }" in stay_css
+    assert ".stay-card .stay-card__more { margin-bottom: 0; }" in stay_css

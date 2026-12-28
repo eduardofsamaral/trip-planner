@@ -158,13 +158,10 @@
             "type": "string"
           }
         },
-        "price_and_conditions": {
-          "type": "string"
-        },
         "suitability": {
           "type": "string"
         },
-        "area_label": {
+        "conditions": {
           "type": "string"
         }
       }

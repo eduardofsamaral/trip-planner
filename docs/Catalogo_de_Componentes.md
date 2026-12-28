@@ -298,13 +298,13 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Relações:** usado dentro de um painel `Tabs`; não decide quais agrupamentos entram na navegação nem altera dados da rota.
 
 #### RouteStage e DayTripOverview
-- **Estado e referência:** RouteStage é renderizado pelo layout compartilhado _layouts/trip.html a partir de page.route_stages; resumo global de excursões em _includes/trip/day-trip-overview.html.
-- **Finalidade/contexto:** RouteStage apresenta a sequência geográfica de cidades-base e circuitos itinerantes em “O percurso”. DayTripOverview oferece visão panorâmica dos bate-voltas, extensões e sugestões após essa sequência.
-- **Estrutura:** RouteStage de cidade mostra nome, noites, perfil e função; RouteStage de circuito mostra nome, duração, percurso e função, com identidade visual distinta. DayTripOverview mostra origem → destino → retorno, período em chip, síntese, estado e link opcional à ficha detalhada.
-- **Dados/variações:** page.route_stages é opcional e substitui a sequência derivada de page.bases; sem ela, o layout mantém o padrão legado. page.day_trip_summaries é uma lista opcional; cada item exige `status_state`: `primary`, `optional` ou `suggestion`, que determina rótulo e variante visual. Não inferir estado pelo texto.
+- **Estado e referência:** RouteStage é renderizado pelo layout compartilhado _layouts/trip.html a partir de page.route_stages; resumo global legado em _includes/trip/day-trip-overview.html. No Astro, o componente reutilizável `DayTripOverview/DayTripOverview.astro` apresenta a visão panorâmica após o mapa.
+- **Finalidade/contexto:** RouteStage apresenta a sequência geográfica de cidades-base e circuitos itinerantes em “O percurso”. DayTripOverview oferece visão panorâmica dos bate-voltas, extensões e sugestões fora da rota principal.
+- **Estrutura:** DayTripOverview mostra origem → destino → retorno, duração em chip, síntese, estado explícito e link opcional à ficha da base. `DayTripCards/DayTripCards.astro` apresenta os mesmos agrupamentos no painel da cidade-base de origem, com título, duração, destinos e estado.
+- **Dados/variações:** no Astro, ambos recebem dados derivados de `VisitGroup`; `parent_group` determina a cidade-base, `duration_label` informa a duração e `status_state` aceita `primary`, `optional` ou `suggestion`. O estado nunca é inferido do texto. O componente global recebe `origin`, `destination`, `returnTo`, `durationLabel`, `summary`, `statusState` e `href` opcional; o componente local recebe `id`, `title`, `notes`, `destinationNames`, `durationLabel` e `statusState`.
 - **Responsabilidades:** os componentes de visão global não contêm logística detalhada. Fichas, alternativas de transporte, custos, duração porta a porta e cuidados permanecem no painel da cidade-base de origem.
-- **Responsividade/acessibilidade:** cartões reorganizam em uma coluna em telas estreitas; o período e o estado são textuais, sem depender apenas da cor.
-- **Relações:** RouteStage complementa mapa e sequência da rota; DayTripOverview aponta para VisitCard ou seção detalhada dentro do painel de origem.
+- **Responsividade/acessibilidade:** cartões reorganizam em uma coluna em telas estreitas; duração e estado são textuais, sem depender apenas da cor. Componentes ocultam a seção quando a coleção está vazia.
+- **Relações:** DayTripOverview complementa mapa e sequência da rota; DayTripCards mantém a ficha resumida dentro do painel de origem. Ambos são componentes de apresentação independentes do Egito e reutilizáveis nos demais roteiros Astro.
 
 #### VisitCard — logística de visita
 - **Estado e referência:** migração da API semântica e dos pilotos Egito/Marrocos nesta PR; renderer em `_includes/trip/visit-card.html`.
