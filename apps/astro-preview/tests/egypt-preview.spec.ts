@@ -57,10 +57,13 @@ test("renders canonical Egypt data using the existing site design system", async
   const emergencyGrid = await emergencyCards.evaluate((element) => getComputedStyle(element).gridTemplateColumns);
   expect(emergencyGrid.split(" ").length).toBe(4);
   await expect(page.locator(".emergency-contact-card__icon")).toHaveCount(7);
-  const iconLoadStates = await page.locator(".emergency-contact-card__icon").evaluateAll((icons) =>
-    icons.map((icon) => ({ complete: (icon as HTMLImageElement).complete, width: (icon as HTMLImageElement).naturalWidth })),
-  );
-  expect(iconLoadStates.every((icon) => icon.complete && icon.width > 0)).toBe(true);
+  await emergencySection.scrollIntoViewIfNeeded();
+  await expect.poll(async () => {
+    const iconLoadStates = await page.locator(".emergency-contact-card__icon").evaluateAll((icons) =>
+      icons.map((icon) => ({ complete: (icon as HTMLImageElement).complete, width: (icon as HTMLImageElement).naturalWidth })),
+    );
+    return iconLoadStates.length === 7 && iconLoadStates.every((icon) => icon.complete && icon.width > 0);
+  }).toBe(true);
   const cairoBase = page.getByRole("tabpanel", { name: "Cairo/Gizé" });
   await expect(cairoBase.getByTestId("city-context")).toBeVisible();
   await expect(cairoBase.getByTestId("city-attractions")).toBeVisible();
