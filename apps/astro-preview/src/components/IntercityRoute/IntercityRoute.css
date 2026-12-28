@@ -1,3 +1,4 @@
+/* Keep the route viewport narrow enough to expose the next card as a visual affordance. */
 .trip-bases--route {
   width: 100%;
   max-width: 620px;
