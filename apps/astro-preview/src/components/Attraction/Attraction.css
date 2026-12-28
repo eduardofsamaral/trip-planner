@@ -1,4 +1,5 @@
 .experience-card {
+  min-width: 0;
   margin: var(--ds-semantic-space-lg) 0 var(--ds-semantic-space-xl);
   padding: clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl));
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
@@ -14,6 +15,7 @@
 
 .experience-card h4 {
   font-family: var(--ds-semantic-font-family-display);
+  line-height: var(--ds-semantic-line-height-tight);
   font-size: var(--ds-semantic-font-size-heading-card);
 }
 
@@ -179,6 +181,8 @@
 }
 
 .experience-card__photo {
+  display: block;
+  width: 100%;
   min-width: 0;
   margin: var(--ds-semantic-space-lg) 0 0;
 }
@@ -197,6 +201,9 @@
   width: calc(100% + var(--experience-card-inline-inset) + var(--experience-card-inline-inset));
   max-width: none;
   margin: 0 0 0 calc(-1 * var(--experience-card-inline-inset));
+  overflow: hidden;
+  border-radius: var(--ds-semantic-radius-lg) var(--ds-semantic-radius-lg) 0 0;
+  background: var(--ds-semantic-color-surface-neutral);
 
   img {
     display: block;
@@ -435,12 +442,6 @@
   .experience-card__stats {
     grid-template-columns: 1fr;
   }
-}
-
-.experience-card__official-action {
-  margin: var(--ds-semantic-space-sm) 0;
-  font-size: var(--ds-semantic-font-size-sm);
-  font-weight: var(--ds-semantic-font-weight-bold);
 }
 
 @media (max-width: 900px) {

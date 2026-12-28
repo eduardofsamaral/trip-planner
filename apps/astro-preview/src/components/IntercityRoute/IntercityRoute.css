@@ -70,6 +70,7 @@
   background: var(--ds-semantic-color-surface-soft);
   font-size: var(--ds-semantic-font-size-lg);
   line-height: var(--ds-semantic-line-height-tight);
+  color: var(--ds-semantic-color-accent);
 }
 .trip-bases--route .trip-base h3 {
   margin: var(--ds-semantic-space-2xs) 0 var(--ds-semantic-space-xs);
