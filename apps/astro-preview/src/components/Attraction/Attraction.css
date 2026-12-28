@@ -442,6 +442,12 @@
   font-size: var(--ds-semantic-font-size-sm);
   font-weight: var(--ds-semantic-font-weight-bold);
 }
+.experience-card__official-action a {
+  color: var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent));
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
 
 @media (max-width: 900px) {
   .experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator {
