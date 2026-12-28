@@ -155,7 +155,7 @@ const cityBasePanels = bases.map((base) => {
           record.type === "Activity" && record.id === id && record.activity_type === "excursion",
       ),
     );
-    return (dayBaseMatch || parentMatch || excursionMatch) && !excursionActivity;
+    return (dayBaseMatch || parentMatch || excursionMatch) && !excursionMatch && !excursionActivity;
   });
   const refsOf = (candidate: Record<string, any>): Array<{ type: string; id: string }> =>
     Array.isArray(candidate.subject_refs)
