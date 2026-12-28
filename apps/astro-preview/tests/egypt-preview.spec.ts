@@ -134,20 +134,24 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".food-card")).toHaveCount(6);
   await expect(page.locator(".restaurant-card")).toHaveCount(3);
   await expect(page.locator(".stay-card")).toHaveCount(10);
-  for (const candidate of [
-    "Steigenberger El Tahrir — Cairo inicial",
-    "Hapi Hotel — Aswan",
-    "Basma Hotel Aswan",
-    "Aracan Eatabe Luxor Hotel",
-    "Iberotel Luxor Hotel",
-    "Steigenberger El Tahrir — Cairo final",
-    "Tahrir Plaza Suites",
-    "Grand City Palace Hotel",
-    "Aswan Plaza Corniche Hotel",
-    "Obelisk Nile Hotel",
-  ]) {
-    await expect(page.getByRole("heading", { name: candidate, exact: true })).toHaveCount(1);
-  }
+  const stayTitles = (await page.locator(".stay-card__title").allTextContents()).map((title) =>
+    title.replace(/\\s+/g, " ").trim(),
+  );
+  expect(stayTitles).toHaveLength(10);
+  expect(stayTitles.sort()).toEqual(
+    [
+      "Steigenberger El Tahrir — Cairo inicial",
+      "Hapi Hotel — Aswan",
+      "Basma Hotel Aswan",
+      "Aracan Eatabe Luxor Hotel",
+      "Iberotel Luxor Hotel",
+      "Steigenberger El Tahrir — Cairo final",
+      "Tahrir Plaza Suites",
+      "Grand City Palace Hotel",
+      "Aswan Plaza Corniche Hotel",
+      "Obelisk Nile Hotel",
+    ].sort(),
+  );
   await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Hapi Hotel — Aswan" })).toContainText("Alternativa econômica e central");
   await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Basma Hotel Aswan" })).toContainText("Alternativa de conforto e paisagem");
   await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Aracan Eatabe Luxor Hotel" })).toContainText("forte adequação territorial");
