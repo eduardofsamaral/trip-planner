@@ -87,6 +87,18 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(routeTrack.locator(".trip-base")).toHaveCount(4);
   await expect(routeTrack.locator(".trip-transfer")).toHaveCount(0);
   await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(3);
+  await expect(routeTrack.locator(".trip-base").first().getByTestId("route-transfer-caption")).toHaveCount(0);
+  await expect(routeTrack.locator(".trip-base").nth(1).getByTestId("route-transfer-caption")).toContainText("Cairo/Gizé → Aswan");
+  await expect(routeTrack.locator(".trip-base").nth(1).locator(".trip-base__transfer-icon")).toContainText("✈️");
+  await expect(routeTrack.locator(".trip-base").nth(2).getByTestId("route-transfer-caption")).toContainText("Aswan → Luxor");
+  await expect(routeTrack.locator(".trip-base").nth(2).locator(".trip-base__transfer-icon")).toContainText("🚆");
+  await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
+  await expect(page.getByText("Deslocamento contínuo", { exact: true })).toHaveCount(0);
+  const routeNext = page.getByRole("button", { name: "Próxima etapa" });
+  await expect(routeNext).toBeVisible();
+  const routeStart = await routeTrack.evaluate((el) => el.scrollLeft);
+  await routeNext.click();
+  await expect.poll(() => routeTrack.evaluate((el) => el.scrollLeft)).toBeGreaterThan(routeStart);
   await expect(routeTrack).toHaveAttribute("aria-roledescription", "carrossel");
   const routeLayout = await routeTrack.evaluate((element) => ({
     direction: getComputedStyle(element).flexDirection,
@@ -174,7 +186,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".daily-timeline__overnight").first()).toContainText("Cairo/Gizé");
   await expect(page.locator(".daily-timeline__card").first()).not.toHaveCSS("background-color", "rgb(245, 243, 237)");
 
-  await expect(page.getByRole("heading", { name: "Deslocamentos entre agrupamentos", exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
   const mapToTransfers = await page.locator(".trip-map").evaluate((map) => map.parentElement?.parentElement?.innerText ?? "");
   expect(mapToTransfers.indexOf("Percurso e mapa")).toBeLessThan(mapToTransfers.indexOf("Deslocamentos entre agrupamentos"));
   await expect(page.getByRole("heading", { name: "Cidades-base", exact: true })).toBeVisible();
