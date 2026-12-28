@@ -1,5 +1,6 @@
 .trip-bases--route {
   width: 100%;
+  max-width: 620px;
   display: flex;
   flex-direction: row;
   flex-wrap: nowrap;
