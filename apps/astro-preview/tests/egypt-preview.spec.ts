@@ -135,7 +135,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".restaurant-card")).toHaveCount(3);
   await expect(page.locator(".stay-card")).toHaveCount(10);
   const stayTitles = (await page.locator(".stay-card__title").allTextContents()).map((title) =>
-    title.replace(/\\s+/g, " ").trim(),
+    title.replace(/\s+/g, " ").trim(),
   );
   expect(stayTitles).toHaveLength(10);
   expect(stayTitles.sort()).toEqual(
