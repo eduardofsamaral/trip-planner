@@ -78,6 +78,8 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
   await expect(page.locator(".trip-gallery__item")).toHaveCount(5);
   await expect(page.locator(".trip-hero > .trip-hero__copy + .trip-gallery")).toHaveCount(1);
+  await expect(page.locator(".trip-hero__copy .trip-summary-chips [data-summary-chip]")).toHaveCount(4);
+  await expect(page.locator(".trip-hero > .trip-hero__copy + .trip-gallery")).toHaveCount(1);
   await expect(page.getByRole("heading", { name: "Transportes e conexões", exact: true })).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Preparação e informações práticas", exact: true })).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Contatos de emergência", exact: true })).toBeVisible();
