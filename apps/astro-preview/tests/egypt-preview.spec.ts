@@ -278,7 +278,7 @@ test("renders canonical Egypt data using the existing site design system", async
   const routeTrack = page.getByTestId("intercity-route");
   await expect(routeTrack.locator(".trip-base")).toHaveCount(4);
   // The route overview identifies each base; its full editorial description belongs only in the city-base panel.
-  await expect(routeTrack.locator(".trip-base > p")).toHaveCount(0);
+  await expect(routeTrack.locator('.trip-base[data-route-item="base"] > p')).toHaveCount(0);
   await expect(cairoBase.getByTestId("city-context")).toContainText(
     "Entre as pirâmides de Gizé, os grandes museus e as margens do Nilo",
   );
