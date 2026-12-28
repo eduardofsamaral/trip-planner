@@ -1,0 +1,99 @@
+---
+import ClassificationBadge from "../ClassificationBadge/ClassificationBadge.astro";
+import "./SeasonalComparison.css";
+
+interface Period {
+  id: string;
+  label: string;
+  window?: string;
+}
+
+interface Difference {
+  id: string;
+  title: string;
+  firstValue: string;
+  secondValue: string;
+  impact?: string;
+  preferredPeriodId?: string;
+}
+
+interface Props {
+  periods: [Period, Period];
+  differences: Difference[];
+  title?: string;
+  decision?: string;
+  sources?: Array<{ label: string; url?: string; checkedAt?: string }>;
+}
+
+const { periods, differences, title = "Comparativo sazonal", decision, sources = [] } = Astro.props;
+
+const [firstPeriod, secondPeriod] = periods;
+---
+
+{differences.length > 0 && (
+  <section class="astro-seasonal-comparison" aria-label={title} data-testid="seasonal-comparison">
+    <header class="astro-seasonal-comparison__header">
+      <h2>{title}</h2>
+    </header>
+
+    <div class="astro-seasonal-comparison__periods">
+      {[firstPeriod, secondPeriod].map((period) => (
+        <div class="astro-seasonal-comparison__period">
+          <h3>{period.label}</h3>
+          {period.window && <p class="astro-seasonal-comparison__window">{period.window}</p>}
+        </div>
+      ))}
+    </div>
+
+    <div class="astro-seasonal-comparison__differences">
+      {differences.map((difference) => (
+        <article class="astro-seasonal-difference" data-difference-id={difference.id}>
+          <h3>{difference.title}</h3>
+          <div class="astro-seasonal-difference__values">
+            <div>
+              <span>{firstPeriod.label}</span>
+              <p>{difference.firstValue}</p>
+              {difference.preferredPeriodId === firstPeriod.id && (
+                <ClassificationBadge label="Mais favorável" tone="positive" />
+              )}
+            </div>
+            <div>
+              <span>{secondPeriod.label}</span>
+              <p>{difference.secondValue}</p>
+              {difference.preferredPeriodId === secondPeriod.id && (
+                <ClassificationBadge label="Mais favorável" tone="positive" />
+              )}
+            </div>
+          </div>
+          {difference.impact && (
+            <p class="astro-seasonal-difference__impact">{difference.impact}</p>
+          )}
+        </article>
+      ))}
+    </div>
+
+    {decision && (
+      <aside class="astro-seasonal-comparison__decision">
+        <h3>Impacto na escolha</h3>
+        <p>{decision}</p>
+      </aside>
+    )}
+
+    {sources.length > 0 && (
+      <footer class="astro-seasonal-comparison__sources">
+        {sources.map((source) => (
+          <p>
+            {source.url ? (
+              <a href={source.url} target="_blank" rel="noopener noreferrer">
+                {source.label}
+              </a>
+            ) : (
+              source.label
+            )}
+            {source.checkedAt && <span> · Consulta: {source.checkedAt}</span>}
+          </p>
+        ))}
+      </footer>
+    )}
+  </section>
+)}

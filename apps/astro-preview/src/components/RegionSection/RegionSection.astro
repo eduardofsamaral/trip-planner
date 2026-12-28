@@ -1,0 +1,57 @@
+---
+import RegionCard from "../RegionCard/RegionCard.astro";
+import "./RegionSection.css";
+
+type RegionRole = "primary" | "alternative" | "conditional" | "not_recommended" | "experience";
+
+interface Region {
+  id: string;
+  name: string;
+  role: RegionRole;
+  access?: string;
+  convenience?: string;
+  tradeoff?: string;
+  details?: string;
+  image?: {
+    src: string;
+    alt: string;
+    credit?: string;
+  };
+}
+
+interface Props {
+  title?: string;
+  regions: Region[];
+  ariaLabel?: string;
+}
+
+const {
+  title = "Bairros e regiões",
+  regions,
+  ariaLabel = "Comparação de bairros e regiões",
+} = Astro.props;
+
+const roleOrder: Record<RegionRole, number> = {
+  primary: 0,
+  alternative: 1,
+  conditional: 2,
+  experience: 3,
+  not_recommended: 4,
+};
+
+const orderedRegions = regions
+  .map((region, index) => ({ region, index }))
+  .sort((a, b) => roleOrder[a.region.role] - roleOrder[b.region.role] || a.index - b.index)
+  .map(({ region }) => region);
+---
+
+{orderedRegions.length > 0 && (
+  <section class="astro-region-section" aria-label={ariaLabel} data-testid="region-section">
+    <h2>{title}</h2>
+    <div class="astro-region-section__grid">
+      {orderedRegions.map((region) => (
+        <RegionCard {...region} />
+      ))}
+    </div>
+  </section>
+)}

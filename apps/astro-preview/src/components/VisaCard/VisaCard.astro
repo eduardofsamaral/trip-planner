@@ -1,0 +1,103 @@
+---
+import ClassificationBadge from "../ClassificationBadge/ClassificationBadge.astro";
+import "./VisaCard.css";
+
+type RequirementState = "required" | "exempt" | "conditional" | "unconfirmed";
+
+interface Props {
+  requirementState: RequirementState;
+  destination: string;
+  modality?: string;
+  cost?: string;
+  validity?: string;
+  documents?: string;
+  sourceLabel?: string;
+  sourceUrl?: string;
+  checkedAt?: string;
+  reconfirmation?: string;
+  procedureUrl?: string;
+  procedureLabel?: string;
+}
+
+const {
+  requirementState,
+  destination,
+  modality,
+  cost,
+  validity,
+  documents,
+  sourceLabel,
+  sourceUrl,
+  checkedAt,
+  reconfirmation,
+  procedureUrl,
+  procedureLabel,
+} = Astro.props;
+
+const requirementPresentation: Record<
+  RequirementState,
+  { label: string; tone: "positive" | "warning" | "neutral" }
+> = {
+  required: { label: "Visto obrigatório", tone: "warning" },
+  exempt: { label: "Dispensa de visto", tone: "positive" },
+  conditional: { label: "Verificar condições de visto", tone: "warning" },
+  unconfirmed: { label: "Exigência não confirmada", tone: "neutral" },
+};
+
+const presentation = requirementPresentation[requirementState];
+const facts = [
+  modality ? { label: "Modalidade", value: modality } : undefined,
+  cost ? { label: "Custo", value: cost } : undefined,
+  validity ? { label: "Validade e permanência", value: validity } : undefined,
+  documents ? { label: "Documentos", value: documents } : undefined,
+].filter((fact): fact is { label: string; value: string } => Boolean(fact));
+const hasProcedure = Boolean(procedureUrl && procedureLabel);
+---
+
+<section
+  class="astro-visa-card"
+  aria-label={`Requisitos de entrada para ${destination}`}
+  data-testid="visa-card"
+  data-visa-requirement={requirementState}
+>
+  <header class="astro-visa-card__header">
+    <div>
+      <p class="astro-visa-card__eyebrow">Preparação · Documentos</p>
+      <h2>Visto e entrada — {destination}</h2>
+    </div>
+    <ClassificationBadge label={presentation.label} tone={presentation.tone} />
+  </header>
+
+  {facts.length > 0 && (
+    <dl class="astro-visa-card__facts">
+      {facts.map((fact) => (
+        <div class="astro-visa-card__fact">
+          <dt>{fact.label}</dt>
+          <dd>{fact.value}</dd>
+        </div>
+      ))}
+    </dl>
+  )}
+
+  {(sourceLabel || sourceUrl || checkedAt) && (
+    <p class="astro-visa-card__source">
+      {sourceLabel && <span>{sourceLabel}</span>}
+      {sourceUrl && (
+        <a href={sourceUrl} target="_blank" rel="noopener noreferrer">
+          Fonte oficial
+        </a>
+      )}
+      {checkedAt && <span>Consulta: {checkedAt}</span>}
+    </p>
+  )}
+
+  {reconfirmation && <p class="astro-visa-card__reconfirmation">{reconfirmation}</p>}
+
+  {hasProcedure && (
+    <p class="astro-visa-card__procedure">
+      <a href={procedureUrl} target="_blank" rel="noopener noreferrer">
+        {procedureLabel}
+      </a>
+    </p>
+  )}
+</section>

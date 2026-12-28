@@ -1,0 +1,120 @@
+.astro-region-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: var(--ds-semantic-space-md);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-lg);
+  background: var(--ds-semantic-color-surface-card);
+}
+
+.astro-region-card--primary {
+  border-color: var(--ds-semantic-color-border-strong);
+  background: var(--ds-semantic-color-surface-soft);
+}
+
+.astro-region-card__figure {
+  overflow: hidden;
+  margin: calc(-1 * var(--ds-semantic-space-md)) calc(-1 * var(--ds-semantic-space-md))
+    var(--ds-semantic-space-md);
+  border-radius: var(--ds-semantic-radius-lg) var(--ds-semantic-radius-lg) 0 0;
+  background: var(--ds-semantic-color-surface-soft);
+}
+
+.astro-region-card__figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  max-height: 13rem;
+  object-fit: cover;
+}
+
+.astro-region-card__figure figcaption {
+  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-compact);
+}
+
+.astro-region-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--ds-semantic-space-sm);
+}
+
+.astro-region-card__header h3 {
+  min-width: 0;
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-heading-card);
+  line-height: var(--ds-semantic-line-height-tight);
+}
+
+.astro-region-card__facts {
+  display: grid;
+  gap: var(--ds-semantic-space-sm);
+  margin: var(--ds-semantic-space-md) 0 0;
+}
+
+.astro-region-card__fact {
+  display: grid;
+  grid-template-columns: minmax(6.5rem, 0.34fr) minmax(0, 1fr);
+  gap: var(--ds-semantic-space-sm);
+  min-width: 0;
+}
+
+.astro-region-card__fact dt {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-bold);
+}
+
+.astro-region-card__fact dd {
+  min-width: 0;
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+  overflow-wrap: anywhere;
+}
+
+.astro-region-card__fact--tradeoff dd {
+  color: var(--ds-semantic-color-text-secondary);
+}
+
+.astro-region-card__details {
+  margin-top: var(--ds-semantic-space-md);
+  padding-top: var(--ds-semantic-space-sm);
+  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+}
+
+.astro-region-card__details summary {
+  color: var(--ds-semantic-color-accent-strong);
+  cursor: pointer;
+  font-size: var(--ds-semantic-font-size-sm);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+}
+
+.astro-region-card__details summary:focus-visible {
+  outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
+  outline-offset: var(--ds-semantic-focus-offset);
+}
+
+.astro-region-card__details p {
+  margin: var(--ds-semantic-space-sm) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}
+
+@media (max-width: 520px) {
+  .astro-region-card__header {
+    flex-direction: column;
+  }
+
+  .astro-region-card__fact {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--ds-semantic-space-2xs);
+  }
+}

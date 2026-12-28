@@ -1,0 +1,106 @@
+.astro-visa-card {
+  min-width: 0;
+  margin-block: var(--ds-semantic-space-lg);
+  padding: var(--ds-semantic-space-lg);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-left: 4px solid var(--ds-semantic-color-accent);
+  border-radius: var(--ds-semantic-radius-lg);
+  background: var(--ds-semantic-color-surface-card);
+}
+
+.astro-visa-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--ds-semantic-space-md);
+}
+
+.astro-visa-card__eyebrow {
+  margin: 0 0 var(--ds-semantic-space-2xs);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-bold);
+  letter-spacing: var(--ds-semantic-letter-spacing-label);
+  text-transform: uppercase;
+}
+
+.astro-visa-card__header h2 {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-heading-subsection);
+}
+
+.astro-visa-card__facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ds-semantic-space-md);
+  margin: var(--ds-semantic-space-lg) 0 0;
+}
+
+.astro-visa-card__fact {
+  min-width: 0;
+  padding: var(--ds-semantic-space-sm);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-md);
+  background: var(--ds-semantic-color-surface-soft);
+}
+
+.astro-visa-card__fact dt {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-bold);
+}
+
+.astro-visa-card__fact dd {
+  margin: var(--ds-semantic-space-2xs) 0 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+  overflow-wrap: anywhere;
+}
+
+.astro-visa-card__source {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-semantic-space-xs) var(--ds-semantic-space-md);
+  margin: var(--ds-semantic-space-md) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+
+.astro-visa-card__source a,
+.astro-visa-card__procedure a {
+  color: var(--ds-semantic-color-accent-strong);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.astro-visa-card__reconfirmation {
+  margin: var(--ds-semantic-space-md) 0 0;
+  padding: var(--ds-semantic-space-sm) var(--ds-semantic-space-md);
+  border-radius: var(--ds-semantic-radius-md);
+  color: var(--ds-semantic-color-text-secondary);
+  background: var(--ds-semantic-color-surface-soft);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}
+
+.astro-visa-card__procedure {
+  margin: var(--ds-semantic-space-md) 0 0;
+  font-size: var(--ds-semantic-font-size-sm);
+}
+
+@media (max-width: 600px) {
+  .astro-visa-card {
+    padding: var(--ds-semantic-space-md);
+  }
+
+  .astro-visa-card__header {
+    flex-direction: column;
+  }
+
+  .astro-visa-card__facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

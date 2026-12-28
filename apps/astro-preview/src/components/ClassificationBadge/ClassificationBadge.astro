@@ -1,0 +1,16 @@
+---
+import "./ClassificationBadge.css";
+
+type Tone = "positive" | "neutral" | "warning" | "info" | "danger";
+
+interface Props {
+  label: string;
+  tone: Tone;
+}
+
+const { label, tone } = Astro.props;
+---
+
+<span class:list={["astro-classification-badge", `astro-classification-badge--${tone}`]}>
+  {label}
+</span>
