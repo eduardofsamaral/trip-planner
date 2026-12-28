@@ -173,7 +173,8 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
                 self.assertIn(selector, EDITORIAL_CSS)
 
     def test_shared_restaurant_link_contract_is_preserved(self):
-        self.assertIn(".restaurant-card__official-links a", EDITORIAL_CSS)
+        restaurant_css = (ASTRO / "components/Restaurant/Restaurant.css").read_text(encoding="utf-8")
+        self.assertIn(".restaurant-card__official-links a", restaurant_css)
 
 
 if __name__ == "__main__":
