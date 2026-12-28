@@ -17,6 +17,35 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
     expect(schema("common/reference")?.({ scope: "shared", id: "place:city:cairo" })).toBe(false);
   });
 
+  it("validates optional intercity transport facts with explicit duration scopes and evidence", () => {
+    const base = {
+      id: "egypt:transport-leg:route",
+      type: "TransportLeg",
+      mode: "flight",
+      from: { scope: "shared", type: "Place", id: "place:city:cairo" },
+      to: { scope: "shared", type: "Place", id: "place:city:aswan" }
+    };
+    const validate = schema("domain/transport-leg");
+    expect(validate?.(base)).toBe(true); // Existing records remain valid.
+    expect(validate?.({ ...base, duration_minutes: 85 })).toBe(true); // Legacy duration remains readable but its scope is unknown.
+    const evidenced = {
+      ...base,
+      operator: "Operadora ilustrativa",
+      segment_duration_minutes: 85,
+      door_to_door_duration_minutes: 190,
+      distance_km: 680,
+      operational_alert: "Confirmar antecedência de check-in.",
+      certainty: "estimate",
+      evidence_refs: [{ scope: "trip", type: "Evidence", id: "egypt:evidence:transport" }]
+    };
+    expect(validate?.(evidenced)).toBe(true);
+    expect(validate?.({ ...evidenced, evidence_refs: undefined })).toBe(false);
+    expect(validate?.({ ...evidenced, certainty: undefined })).toBe(false);
+    expect(validate?.({ ...evidenced, distance_km: 0 })).toBe(false);
+    expect(validate?.({ ...evidenced, operational_alert: "x".repeat(181) })).toBe(false);
+    expect(validate?.({ ...evidenced, duration_scope: "unknown" })).toBe(false);
+  });
+
   it("validates distinct global shared and trip-scoped envelopes", () => {
     const sharedEnvelope = { schema_version: "0.1.0", records: [{ id: "place:city:cairo", type: "Place" }] };
     const tripEnvelope = { schema_version: "0.1.0", trip_id: "egypt", records: [{ id: "egypt:visit-group:cairo-base", type: "VisitGroup" }] };
