@@ -19,7 +19,7 @@ test("TransportComparison owns its Astro structure and CSS", async () => {
 
 test("TransportComparison legacy selectors stay out of Astro global CSS", async () => {
   const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
-  const legacyCss = await readFile("../../../assets/main.scss", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
   const egyptPage = await readFile("src/pages/egito/index.astro", "utf8");
 
   expect(egyptPage).toContain('import TransportComparison from "../../components/TransportComparison/TransportComparison.astro";');
