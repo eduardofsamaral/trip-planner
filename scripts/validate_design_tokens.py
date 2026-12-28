@@ -98,6 +98,11 @@ def scan_stylesheet(path: Path) -> list[Finding]:
     findings: list[Finding] = []
     stack: list[tuple[str, bool]] = []
     source = path.read_text(encoding="utf-8")
+    token_exception_lines = {
+        number
+        for number, line in enumerate(source.splitlines(), 1)
+        if "design-token-exception:" in line
+    }
     # Remove comentários preservando quebras para manter números de linha.
     source = re.sub(r"/\*.*?\*/", lambda m: "\n" * m.group(0).count("\n"), source, flags=re.S)
     source = re.sub(r"//[^\n]*", "", source)
@@ -128,7 +133,7 @@ def scan_stylesheet(path: Path) -> list[Finding]:
                 if declaration:
                     prop, value = declaration.groups()
                     prop = prop.lower()
-                    if should_report_declaration(prop, value):
+                    if number not in token_exception_lines and should_report_declaration(prop, value):
                         selector = next(
                             (name for name, _ in reversed(stack)
                              if name and not name.startswith("@")),
@@ -150,7 +155,7 @@ def scan_stylesheet(path: Path) -> list[Finding]:
         if declaration:
             prop, value = declaration.groups()
             prop = prop.lower()
-            if should_report_declaration(prop, value):
+            if number not in token_exception_lines and should_report_declaration(prop, value):
                 selector = next((name for name, _ in reversed(stack)
                                  if name and not name.startswith("@")), "<seletor>")
                 findings.append(Finding(
