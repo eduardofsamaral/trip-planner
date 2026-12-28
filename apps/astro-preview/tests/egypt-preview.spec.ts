@@ -23,7 +23,7 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(summaryBounds).not.toBeNull();
   expect(heroCopyBounds).not.toBeNull();
   expect(subtitleBounds!.y - (titleBounds!.y + titleBounds!.height)).toBeGreaterThanOrEqual(10);
-  expect(summaryBounds!.width).toBeGreaterThan(heroCopyBounds!.width * 0.9);
+  expect(summaryBounds!.width).toBeCloseTo(heroCopyBounds!.width, 0);
   await expect(page).toHaveTitle("Egito | Atlas Pessoal de Viagens");
   await expect(page.getByTestId("preview-status")).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Visão geral" })).toHaveCount(0);
