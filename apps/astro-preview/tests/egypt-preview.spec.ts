@@ -283,7 +283,7 @@ test("day-trip overview links activate the origin tab and scroll to the matching
 
   await link.click();
 
-  await expect(page).toHaveURL(new RegExp(`\\${targetId.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\$&")}$`));
+  await expect.poll(() => new URL(page.url()).hash).toBe(`#${targetId}`);
   await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
   await expect(page.locator(`[id="${targetId}"]`)).toBeVisible();
   await expect(page.locator(`[id="${targetId}"]`)).toHaveAttribute("data-testid", "day-trip-card");
