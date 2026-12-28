@@ -34,12 +34,7 @@ const referencedCosts = Array.isArray(item.cost_refs)
   : [];
 const duration = item.typical_visit_duration;
 const formatDuration = (value: Record<string, any> | undefined) => {
-  if (
-    !value ||
-    typeof value.minimum !== "number" ||
-    typeof value.maximum !== "number"
-  )
-    return "";
+  if (!value || typeof value.minimum !== "number" || typeof value.maximum !== "number") return "";
   if (value.unit === "days") {
     return value.minimum === 1 && value.maximum === 1
       ? "Dia inteiro"
@@ -52,8 +47,7 @@ const formatDuration = (value: Record<string, any> | undefined) => {
       ? `${minutes} min`
       : `${hours}h${minutes ? String(minutes).padStart(2, "0") : ""}`;
   };
-  if (value.unit === "minutes")
-    return `${value.minimum}–${value.maximum} min`;
+  if (value.unit === "minutes") return `${value.minimum}–${value.maximum} min`;
   const minimum = formatHours(value.minimum);
   const maximum = formatHours(value.maximum);
   return minimum === maximum ? minimum : `${minimum}–${maximum}`;
@@ -73,9 +67,7 @@ const summarizeOpeningHours = (value: unknown) => {
   if (saqqara) {
     return {
       value: `Saqqara · ${saqqara[1]}`,
-      note: /Ramadan/i.test(text)
-        ? "Ramadan: horário reduzido"
-        : "Horário sujeito à temporada",
+      note: /Ramadan/i.test(text) ? "Ramadan: horário reduzido" : "Horário sujeito à temporada",
     };
   }
   const daily = text.match(/Diariamente a partir das (\d{2}h)/i);
@@ -84,9 +76,7 @@ const summarizeOpeningHours = (value: unknown) => {
   if (daily && closing) {
     return {
       value: `Diariamente · ${daily[1]}–${closing[1]}`,
-      note: lastEntry
-        ? `Última entrada: ${lastEntry[1]}`
-        : "Confirmar horário de entrada",
+      note: lastEntry ? `Última entrada: ${lastEntry[1]}` : "Confirmar horário de entrada",
     };
   }
   const range = text.match(/(\d{2}h[–-]\d{2}h)/);
@@ -170,11 +160,7 @@ const indicators = [
 >
   {images[0] && (
     <figure class="experience-card__photo experience-card__photo--wide">
-      <img
-        src={images[0].uri}
-        alt={images[0].alt ?? item.title}
-        loading="lazy"
-      />
+      <img src={images[0].uri} alt={images[0].alt ?? item.title} loading="lazy" />
       {(images[0].caption || images[0].credit) && (
         <figcaption>
           {images[0].caption}
@@ -221,9 +207,7 @@ const indicators = [
 
   {details.length > 0 && (
     <details class="experience-card__disclosure">
-      <summary class="experience-card__disclosure-summary">
-        Detalhes da visita e contexto
-      </summary>
+      <summary class="experience-card__disclosure-summary">Detalhes da visita e contexto</summary>
       <div class="experience-card__details">
         {details.map(([key, value]) => (
           <section class="info-section experience-card__detail">
@@ -249,11 +233,7 @@ const indicators = [
     <div class="experience-card__gallery">
       {images.slice(1).map((asset) => (
         <figure class="experience-card__photo">
-          <img
-            src={asset.uri}
-            alt={asset.alt ?? item.title}
-            loading="lazy"
-          />
+          <img src={asset.uri} alt={asset.alt ?? item.title} loading="lazy" />
           {asset.caption && (
             <figcaption>
               {asset.caption}
