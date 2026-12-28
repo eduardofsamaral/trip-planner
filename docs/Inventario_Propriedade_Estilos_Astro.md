@@ -103,7 +103,7 @@ A matriz distingue contratos já migrados de candidatos ainda em diagnóstico. O
 - [x] Verificação automatizada de propriedade para BaseLayout, Attraction e City; ampliar a fiscalização para os demais componentes conforme migração.
 - [x] Executar testes, build Astro e validação visual desktop/mobile para o lote BaseLayout (PR #504).
 - [x] Executar CI e validação visual para Attraction, City, IntercityRoute e ExcursionCards (PR #505).
-- [ ] Executar CI e validação visual para o lote TripPageTemplate (branch `refactor/issue-496-shared-page-css`).
+- [x] CI do lote TripPageTemplate aprovada (build, 15 testes Playwright, WCAG, fiscalização de tokens, testes estruturais e governança); revisão manual comparativa dos screenshots ainda pendente.
 - [x] Atualizar a documentação do lote e registrar evidências da CI.
 - [ ] Concluir os demais lotes e a issue.
 
@@ -295,7 +295,7 @@ Foi criado `tests/test_astro_domain_component_css_ownership.py` com testes `unit
 
 ## 9.12 Terceiro lote de propriedade CSS — composição compartilhada da página (28/12/2026)
 
-**Base consultada:** `main` no commit `14bc13624a8e97256ff4d6b692562c0bcf6f44bcd5515b4a7d29d1997671734b`, após merge da PR #505.
+**Base original do lote:** `main` no commit `14bc13624a8e97256ff4d6b692562c0bcf6f44bcd5515b4a7d29d1997671734b`, após merge da PR #505. A branch foi atualizada com o commit de documentação da decisão arquitetural em `main` (`408914d8bb7c065aa1ba67467506049b9c674c573381755585405e516753cd63`).
 
 **Fontes normativas consultadas:**
 - `docs/Skill_Sistema_de_Design.md` — versão 3.4, SHA `155b1d76ddda779f5e1839ebd88cfe10564776954190cc7a8fe6edf7ecc24681`.
@@ -317,9 +317,11 @@ A leitura do template confirmou que `TripPageTemplate.astro` é importado pelos 
 ### Testes e validação
 
 - Atualizado `tests/test_astro_domain_component_css_ownership.py`: o teste de City agora exige os wrappers de página na folha do template; novo teste exige os seletores de composição na folha local e impede que voltem às duas folhas globais.
-- A validação estrutural automatizada, formatação, build Astro, Playwright desktop/mobile, acessibilidade e screenshots ainda não foram executados para este lote. Não declarar paridade visual nem considerar a migração concluída antes dessas evidências.
+- CI no head `6098fd4f5af8bae5630e653dda2fc0baff2420f011cee6589b266369c6779a73`: formatação, typecheck, build Astro, stylesheet autossuficiente, preview no base path, 15 testes Playwright (Egito/Marrocos desktop/mobile), WCAG 2.1 A/AA, suíte Python (167 testes, 17 skipped), fiscalização de Design Tokens e governança de Skills passaram.
+- Workflows: Astro #52369268310; testes e tokens #52369268433; Skills #52369268280; GitHub Pages/Jekyll #52369268272. Publicação ignorada por ser evento de PR; nenhum deploy realizado.
+- Screenshots de Egito e Marrocos foram gerados nos artefatos da CI. A comparação visual manual contra a baseline ainda precisa ser feita; não declarar equivalência visual antes dessa revisão.
 - O teste de imagem principal do Egito foi ajustado para rolar a imagem `loading="lazy"` até a viewport antes de verificar `complete` e `naturalWidth`; isso preserva a exigência de carregamento real e evita depender do carregamento antecipado de mídia fora da viewport.
-- A branch `refactor/issue-496-shared-page-css` contém as alterações; não há PR aberta, merge ou deploy para este lote.
+- As alterações estão na PR #506, aberta e não mesclada. A branch está sincronizada com `main`; nenhum merge ou deploy foi realizado.
 
 ### Exceções temporárias de preservação — TripPageTemplate (PR #506)
 
