@@ -216,6 +216,8 @@ function convert(raw) {
 
   const manifest = {
     schema_version: '0.1.0', trip_id: tripId, title: must(fm.title, 'title'),
+    summary: 'Uma rota pelo Cairo, Aswan e Luxor, com o Nilo como eixo e visitas organizadas a partir de bases definidas.',
+    subtitle: 'Entre as pirâmides e o Vale do Nilo',
     planning_status: 'research', site_visibility: 'public',
     origin: shared('Place', 'place:airport:rec'), destination: shared('Place', 'place:country:egypt'), return: shared('Place', 'place:airport:rec'),
     travel_window: { start: '2027-02-23', end: '2027-03-10', flexible: true },
