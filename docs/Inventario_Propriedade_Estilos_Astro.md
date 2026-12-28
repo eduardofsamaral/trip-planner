@@ -92,8 +92,66 @@ A matriz é deliberadamente conservadora: “proprietário proposto” não sign
 - [x] Identificadas as folhas globais, seus imports e a ordem de carregamento.
 - [x] Identificados componentes Astro com folhas próprias.
 - [x] Registradas sobreposições conhecidas e riscos de precedência.
-- [ ] Inventário exaustivo de seletores/consumidores, incluindo CSS legado e todos os templates Astro.
+- [x] Inventário inicial de consumidores Liquid para os contratos de componentes principais; falta concluir a busca exaustiva de todos os seletores, templates e consumidores indiretos.
 - [ ] Migração dos lotes.
 - [ ] Verificação automatizada contra dependências globais indevidas.
 - [ ] Testes e validação visual desktop/mobile.
 - [ ] Atualização final da documentação e conclusão da issue.
+
+
+## 9. Cruzamento com consumidores Jekyll/Liquid
+
+### 9.1 Carregamento legado confirmado
+
+- `_includes/head.html` carrega `/assets/main.css` e `/assets/transport-comparison.css` para o site Jekyll.
+- `assets/main.scss` é a fonte de `assets/main.css` e contém, nesta revisão, 702 blocos de regras e 406 nomes de classes distintos (extração sintática por nomes de classe).
+- `assets/transport-comparison.scss` importa `_sass/components/_transport-comparison.scss`; essa folha permanece ligada à página Jekyll pelo segundo stylesheet de `_includes/head.html`.
+- `_layouts/trip.html` ainda emite `.trip-page`, `.trip-hero`, `.trip-gallery*`, `.trip-route`, `.trip-bases*` e demais estruturas de roteiro. `_includes/header.html` e `footer.html` emitem o shell compartilhado.
+- Logo, a folha legada não pode ser removida ou esvaziada nesta issue: ela continua sendo a implementação visual do site publicado.
+
+### 9.2 Classes legadas com consumidor Liquid confirmado
+
+| Classes / contrato | Consumidor Liquid verificado | Situação para a migração |
+|---|---|---|
+| `.experience-card*`, `.atlas-indicator*` | `_includes/trip/experience-card.html` inclui `components/indicator.html`; o componente emite os elementos `.atlas-indicator*` | Manter em `assets/main.scss` até a troca controlada do renderer Jekyll. A folha Astro local não substitui o CSS legado |
+| `.trip-city-chapter*` | `_includes/components/chapter-header.html`, chamado por `trip/city-chapter.html` e `trip/visit-group-chapter.html` | Manter no legado; há implementação Astro em `City.css` |
+| `.trip-timeline*` | `_includes/trip/daily-timeline.html` | Não confundir com `.daily-timeline*` de Astro; são contratos de markup diferentes |
+| `.emergency-contact*` | `_includes/trip/emergency-contact.html` | Não confundir com `.emergency-contact-card*` do componente Astro |
+| `.financial-indicator*`, `.trip-fact*`, `.trip-facts*` | `_includes/trip/trip-facts.html` inclui `financial-indicator.html` e `trip-fact.html` | Manter no legado; são componentes diferentes de `Indicator` e `TripBudgetSummary` |
+| `.info-section*` | `_includes/trip/info-section.html`, usado por ExperienceCard, RestaurantCard, StayCard e outros includes | Manter no legado até migrar todos os consumidores Jekyll; avaliar contrato compartilhado Astro separadamente |
+| `.atlas-chip*` | `_includes/components/chip.html`, composto por FoodCard, RestaurantCard e StayCard | Manter no legado; o Chip Astro ainda não tem primitivo compartilhado identificado nesta amostra |
+| `.food-card--dish*` | `_includes/trip/food-card.html` | Manter no legado; também há implementação Astro em `Food.css` |
+| `.restaurant-card*` | `_includes/trip/restaurant-card.html` | Manter no legado; também há implementação Astro em `Restaurant.css` |
+| `.stay-card*` | `_includes/trip/stay-card.html` | Manter no legado; também há implementação Astro em `Stay.css` |
+| `.trip-map*` | `_includes/trip/map.html`, chamado pelo layout de roteiro | O mapa Astro deve ter CSS próprio; não remover o estilo Jekyll |
+| `.visit-card*`, `.trip-visit-chapter*` | `_includes/trip/visit-card.html` e `components/chapter-header.html` | Não presumir equivalência com ExcursionOverview Astro; markup e API precisam ser comparados |
+
+A lista acima registra consumidores encontrados, não necessariamente todos os consumidores de cada seletor. Classes dinâmicas Liquid, includes indiretos e conteúdo Markdown podem ampliar a lista. A confirmação final de ausência de consumidores requer busca no repositório completo, não apenas nos templates mais evidentes.
+
+### 9.3 Sobreposição de nomes entre as implementações
+
+A comparação de nomes de classes encontrou sobreposição entre folhas locais Astro e `assets/main.scss`. Exemplos: Attraction (25 nomes), City (11), Food (24), Indicator (7), IntercityRoute (5), Restaurant (25) e Stay (30). Esses números representam nomes de classe coincidentes, não provam que todas as declarações sejam iguais ou que haja colisão de cascata entre os renderers: o Astro não importa `assets/main.scss`; Jekyll não importa as folhas locais Astro.
+
+A sobreposição relevante para a issue está dentro da aplicação Astro: `editorial-contracts.css` compartilha nomes de classes com Attraction (24), City (11), Food (25), Restaurant (27), Stay (30) e IntercityRoute (5). `preview-components.css` também compartilha nomes com Attraction (9), City (5) e IntercityRoute (2). Esses totais são nomes de classe distintos encontrados em ambos os arquivos; cada par ainda exige comparação de blocos, especificidade, media queries, ordem e estado antes da migração.
+
+Não converter automaticamente nomes coincidentes em um componente compartilhado. Um seletor pode ter semântica histórica igual e estrutura visual diferente nos dois renderers; o contrato compartilhado só deve existir quando a API e a apresentação Astro forem realmente comuns.
+
+### 9.4 Testes e contratos que condicionam a migração
+
+- `tests/test_astro_attraction_indicators.py` exige que Indicator tenha markup e CSS próprios e que os estilos de `.atlas-indicator*` não sejam duplicados em `editorial-contracts.css`. Também atribui o layout da coleção de indicadores ao CSS de Attraction.
+- `tests/test_astro_recommended_stay_and_restaurant_spacing.py` verifica regras diretamente em `Stay.css` e `Restaurant.css`, incluindo espaçamento, superfície neutra e classificação.
+- Testes legados, como `tests/test_design_token_typography.py`, `tests/test_design_token_contrast.py`, `tests/test_shared_chip_component.py`, `tests/test_experience_card_semantic_api.py` e `tests/test_stay_card_layout.py`, leem `assets/main.scss` e/ou includes Liquid. Eles são evidência de contratos do renderer publicado e não devem ser reescritos para aceitar regressões durante esta issue.
+- Os testes E2E Astro verificam o DOM renderizado e os estilos locais de componentes. Devem continuar independentes dos testes estruturais Jekyll.
+
+### 9.5 Critério para mover cada regra
+
+Antes de mover/remover uma regra de `editorial-contracts.css` ou `preview-components.css`:
+1. identificar o componente Astro que emite o seletor e todos os seus usos;
+2. localizar regras concorrentes em ambas as folhas globais e na folha local;
+3. comparar declarações completas e contexto de breakpoint/estado;
+4. mover somente a responsabilidade Astro para a folha local ou para um módulo compartilhado Astro com mais de um consumidor real;
+5. manter a regra correspondente em `assets/main.scss` enquanto o template Liquid que a consome permanecer ativo;
+6. atualizar testes que validam o proprietário da regra e executar os testes estruturais e E2E correspondentes;
+7. verificar visualmente Egito e Marrocos em desktop e mobile antes de remover o bloco global.
+
+A coexistência de seletores homônimos nos dois renderers é esperada durante a migração e não é motivo para criar dependência entre eles.
