@@ -133,7 +133,8 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Basma Hotel Aswan" }).locator(".stay-card__area")).toHaveText("Sul do centro / Museu Núbio");
   await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Aracan Eatabe Luxor Hotel" }).locator(".stay-card__area")).toHaveText("Centro da margem leste / Corniche central");
   await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Iberotel Luxor Hotel" }).locator(".stay-card__area")).toHaveText("Corniche do Nilo / margem leste");
-  await expect(page.locator(".stay-card__area")).not.toContainText("Localização não informada");
+  const stayAreaTexts = await page.locator(".stay-card__area").allTextContents();
+  expect(stayAreaTexts.every((area) => !area.includes("Localização não informada"))).toBe(true);
 
   await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(9);
   await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(1);
