@@ -10,7 +10,7 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
   await expect(page.getByTestId("preview-status")).toContainText("23 fichas editoriais migradas");
   await expect(page.getByTestId("preview-status")).toContainText("5 unidades permanecem pendentes");
-  await expect(page.getByTestId("editorial-content")).toBeVisible();
+  await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("editorial-content")).toBeVisible();
 
   await expect(page.locator(".trip-bases .trip-base")).toHaveCount(5);
   const routeTrack = page.getByTestId("intercity-route");
