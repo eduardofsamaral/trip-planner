@@ -1,24 +1,15 @@
 .atlas-section-heading {
   display: block;
   width: 100%;
-  margin: 0 0 var(--ds-semantic-space-lg);
-  padding: 0 0 var(--ds-semantic-space-sm);
-  border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
 }
 
 .atlas-section-heading h2 {
-  margin: 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-family: var(--ds-semantic-font-family-display);
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-  font-weight: var(--ds-semantic-font-weight-bold);
-  line-height: var(--ds-semantic-line-height-tight);
-  letter-spacing: normal;
+  /* The page-wide h2 contract owns typography and the single divider. */
 }
 
 .atlas-section-heading p {
   max-width: 48rem;
-  margin: var(--ds-semantic-space-xs) 0 0;
+  margin: 0;
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-body);
   line-height: var(--ds-semantic-line-height-body);
