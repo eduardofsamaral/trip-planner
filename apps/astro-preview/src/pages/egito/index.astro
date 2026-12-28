@@ -321,6 +321,7 @@ const intercityTransportLegs = domainRecords
       distanceKm: typeof record.distance_km === "number" ? record.distance_km : undefined,
       operator: typeof record.operator === "string" ? record.operator : undefined,
       certainty: record.certainty as "fact" | "estimate" | "suggestion" | "confirmed" | undefined,
+      notes: typeof record.notes === "string" ? record.notes : undefined,
       cost,
     };
   });
