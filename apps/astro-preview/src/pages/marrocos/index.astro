@@ -426,7 +426,10 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
         <div class="catalog-heading">
           <div>
             <h2 id="gastronomy-title">Gastronomia local</h2>
-            <p>Pratos e bebidas que fazem parte da experiência culinária marroquina; a oferta varia por cidade e estabelecimento.</p>
+            <p>
+              Pratos e bebidas que fazem parte da experiência culinária marroquina; a oferta varia
+              por cidade e estabelecimento.
+            </p>
           </div>
         </div>
         <EditorialSections
@@ -434,7 +437,9 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
           domainRecords={domainRecords}
           media={media as Array<Record<string, any>>}
           budgetItems={budgetItems as Array<Record<string, any>>}
-          sections={publicationPlan.sections.filter((section) => section.id === "gastronomy")}
+          sections={publicationPlan.sections.filter(
+            (section) => section.id === "gastronomy",
+          )}
         />
       </section>
     )}
