@@ -51,11 +51,14 @@ const formatDate = (date?: string) =>
     <header class="emergency-contacts__heading">
       <div>
         <h2 id="emergency-contacts-title">Contatos de emergência</h2>
-        <p>Serviços locais e assistência consular para situações que exigem apoio durante a viagem.</p>
+        <p>
+          Serviços locais e assistência consular para situações que exigem apoio durante a viagem.
+        </p>
       </div>
       {latestVerificationDate && (
         <p class="emergency-contacts__verification">
-          Última verificação registrada: <time datetime={latestVerificationDate}>{formatDate(latestVerificationDate)}</time>.
+          Última verificação registrada:{" "}
+          <time datetime={latestVerificationDate}>{formatDate(latestVerificationDate)}</time>.
           Reconfirme os contatos antes do embarque.
         </p>
       )}
@@ -74,7 +77,9 @@ const formatDate = (date?: string) =>
           <div class="emergency-contact-card__heading">
             <img
               class="emergency-contact-card__icon"
-              src={`${import.meta.env.BASE_URL}assets/icons/${serviceIcon(contact.service_type)}.svg`}
+              src={`${import.meta.env.BASE_URL}assets/icons/${serviceIcon(
+                contact.service_type,
+              )}.svg`}
               alt=""
               aria-hidden="true"
               loading="lazy"
