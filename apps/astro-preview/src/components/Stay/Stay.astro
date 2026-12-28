@@ -5,7 +5,6 @@ interface Props {
   item: Record<string, any>;
   images: Record<string, any>[];
   priority?: Record<string, any>;
-  areaLabel?: string;
   summary: string;
   details: [string, unknown][];
   titleFor: (key: string) => string;
@@ -17,7 +16,6 @@ const {
   item,
   images,
   priority,
-  areaLabel,
   summary,
   details,
   titleFor,
@@ -65,7 +63,7 @@ const stayPriority = priority ?? classification("recommended");
         <div class="stay-card__identity">
           <h4 class="stay-card__title">{item.title}</h4>
           <p class="stay-card__area">
-            {areaLabel ?? "Localização não informada"}
+            {sections.area_label ?? "Localização não informada"}
           </p>
         </div>
 

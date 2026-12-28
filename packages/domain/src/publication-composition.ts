@@ -24,12 +24,6 @@ export interface PublicationVisitGroup {
   notes?: string;
 }
 
-export interface PublicationStay {
-  id: string;
-  name: string;
-  area?: PublicationPlace;
-}
-
 export interface PublicationRouteStage {
   id: string;
   sequence: number;
@@ -123,7 +117,6 @@ export interface PublicationDocument {
     travelWindow?: { start?: string; end?: string; flexible?: boolean };
   };
   places: PublicationPlace[];
-  stays: PublicationStay[];
   visitGroups: PublicationVisitGroup[];
   routeStages: PublicationRouteStage[];
   dayPlans: PublicationDayPlan[];
@@ -301,7 +294,6 @@ export function composePublicationDocument(
       ...(isObject(manifest.travel_window) ? { travelWindow: manifest.travel_window as { start?: string; end?: string; flexible?: boolean } } : {}),
     },
     places: [] as PublicationPlace[],
-    stays: [] as PublicationStay[],
     visitGroups: [] as PublicationVisitGroup[],
     routeStages: [] as PublicationRouteStage[],
     dayPlans: [] as PublicationDayPlan[],
@@ -332,16 +324,6 @@ export function composePublicationDocument(
   const recordsOf = (type: string) => dataset.records.filter((record) => record.type === type);
 
   const places = allRecords.filter((record) => record.type === "Place").map(toPlace);
-  const stays: PublicationStay[] = recordsOf("Stay").map((record) => {
-    const area = record.area
-      ? resolvePlace(record.area, index, `Stay[${record.id}].area`, issues)
-      : undefined;
-    return {
-      id: record.id,
-      name: asString(record.name) ?? record.id,
-      ...(area ? { area } : {}),
-    };
-  });
   const visitGroups = recordsOf("VisitGroup").map((record): PublicationVisitGroup => {
     const references = Array.isArray(record.places) ? record.places : [];
     const resolved = references.map((reference, position) =>
@@ -518,7 +500,6 @@ export function composePublicationDocument(
     ...empty,
     status,
     places,
-    stays,
     visitGroups,
     routeStages,
     dayPlans,
