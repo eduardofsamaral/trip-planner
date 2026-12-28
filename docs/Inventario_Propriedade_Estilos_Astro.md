@@ -319,3 +319,7 @@ A leitura do template confirmou que `TripPageTemplate.astro` é importado pelos 
 - Atualizado `tests/test_astro_domain_component_css_ownership.py`: o teste de City agora exige os wrappers de página na folha do template; novo teste exige os seletores de composição na folha local e impede que voltem às duas folhas globais.
 - A validação estrutural automatizada, formatação, build Astro, Playwright desktop/mobile, acessibilidade e screenshots ainda não foram executados para este lote. Não declarar paridade visual nem considerar a migração concluída antes dessas evidências.
 - A branch `refactor/issue-496-shared-page-css` contém as alterações; não há PR aberta, merge ou deploy para este lote.
+
+### Exceções temporárias de preservação — TripPageTemplate (PR #506)
+
+A transferência de composição para `TripPageTemplate.css` é uma migração de propriedade, não uma revisão visual. As declarações marcadas com `design-token-exception:` preservam valores efetivos da cascata anterior: placeholder e fundo do mapa, raio e transição da galeria, overlay fotográfico, contraste das legendas e escalas tipográficas contextuais. Os tokens atuais não oferecem equivalência comprovada para todos esses papéis; substituir por aproximação nesta etapa mudaria a apresentação sem baseline visual validado. As exceções são locais, explícitas e fiscalizadas pelo validador; não autorizam novos usos desses valores em componentes. Revisar cada exceção em lote visual próprio, com screenshots de Egito e Marrocos em desktop/mobile, antes de removê-la ou propor token compartilhado.
