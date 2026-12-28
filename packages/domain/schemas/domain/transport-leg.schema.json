@@ -49,6 +49,20 @@
       "type": "integer",
       "minimum": 0
     },
+    "duration_scope": {
+      "enum": [
+        "segment",
+        "door_to_door"
+      ]
+    },
+    "distance_km": {
+      "type": "number",
+      "minimum": 0
+    },
+    "operator": {
+      "type": "string",
+      "minLength": 1
+    },
     "cost": {
       "type": "object",
       "additionalProperties": false,

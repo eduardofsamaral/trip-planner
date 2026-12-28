@@ -1,0 +1,118 @@
+.intercity-transport {
+  min-width: 0;
+  margin-block: var(--ds-semantic-space-xl);
+}
+
+.intercity-transport__heading {
+  margin-bottom: var(--ds-semantic-space-lg);
+}
+
+.intercity-transport__heading h3 {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-heading-section);
+}
+
+.intercity-transport__heading p {
+  max-width: 72ch;
+  margin: var(--ds-semantic-space-xs) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}
+
+.intercity-transport__group h4 {
+  margin: 0 0 var(--ds-semantic-space-md);
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-heading-card);
+}
+
+.intercity-transport__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: var(--ds-semantic-space-md);
+  align-items: stretch;
+}
+
+.intercity-transport-card {
+  min-width: 0;
+  padding: var(--ds-semantic-space-lg);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-md);
+  background: var(--ds-semantic-color-surface-card);
+}
+
+.intercity-transport-card h5 {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-md);
+  line-height: var(--ds-semantic-line-height-compact);
+}
+
+.intercity-transport-card__mode {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ds-semantic-space-xs);
+  margin-top: var(--ds-semantic-space-md);
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+}
+
+.intercity-transport-card__mode > span:first-child {
+  font-size: var(--ds-semantic-font-size-lg);
+}
+
+.intercity-transport-card__certainty {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+
+.intercity-transport-card__facts {
+  display: grid;
+  gap: var(--ds-semantic-space-xs);
+  margin: var(--ds-semantic-space-md) 0 0;
+}
+
+.intercity-transport-card__facts > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--ds-semantic-space-xs) var(--ds-semantic-space-md);
+  font-size: var(--ds-semantic-font-size-sm);
+}
+
+.intercity-transport-card__facts dt {
+  color: var(--ds-semantic-color-text-secondary);
+}
+
+.intercity-transport-card__facts dd {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  text-align: right;
+}
+
+.intercity-transport-card__notes {
+  margin: var(--ds-semantic-space-md) 0 0;
+  padding-top: var(--ds-semantic-space-md);
+  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .intercity-transport {
+    margin-block: var(--ds-semantic-space-lg);
+  }
+
+  .intercity-transport__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .intercity-transport-card {
+    padding: var(--ds-semantic-space-md);
+  }
+}
