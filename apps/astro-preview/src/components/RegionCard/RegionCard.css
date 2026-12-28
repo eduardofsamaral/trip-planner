@@ -118,3 +118,24 @@
     gap: var(--ds-semantic-space-2xs);
   }
 }
+
+.astro-region-card__area {
+  margin: 0 0 var(--ds-semantic-space-xs);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-compact);
+}
+
+.astro-region-card__profile {
+  margin: var(--ds-semantic-space-xs) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+}
+
+.astro-region-card__summary {
+  margin: var(--ds-semantic-space-sm) 0 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}

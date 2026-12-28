@@ -8,6 +8,9 @@ interface Props {
   id: string;
   name: string;
   role: RegionRole;
+  area?: string;
+  profile?: string;
+  summary?: string;
   access?: string;
   convenience?: string;
   tradeoff?: string;
@@ -19,7 +22,8 @@ interface Props {
   };
 }
 
-const { id, name, role, access, convenience, tradeoff, details, image } = Astro.props;
+const { id, name, role, area, profile, summary, access, convenience, tradeoff, details, image } =
+  Astro.props;
 
 const rolePresentation: Record<
   RegionRole,
@@ -48,10 +52,15 @@ const presentation = rolePresentation[role];
     </figure>
   )}
 
+  {area && <p class="astro-region-card__area">{area}</p>}
+
   <header class="astro-region-card__header">
     <h3>{name}</h3>
     {presentation && <ClassificationBadge label={presentation.label} tone={presentation.tone} />}
   </header>
+
+  {profile && <p class="astro-region-card__profile">{profile}</p>}
+  {summary && <p class="astro-region-card__summary">{summary}</p>}
 
   <dl class="astro-region-card__facts">
     {access && (

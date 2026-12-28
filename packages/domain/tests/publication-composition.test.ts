@@ -245,7 +245,7 @@ describe("composePublicationDocument", () => {
     const parsed = parsePublicationPlan(source, validators.get("https://trip-planner.local/schemas/publication-plan.schema.json"));
     expect(parsed.issues).toEqual([]);
     expect(parsed.plan?.sections.map((section) => section.content_type)).toEqual([
-      "CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial",
+      "CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "RegionEditorial", "StayEditorial",
     ]);
   });
 

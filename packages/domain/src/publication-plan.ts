@@ -9,7 +9,8 @@ export type EditorialRecordType =
   | "AttractionEditorial"
   | "FoodEditorial"
   | "RestaurantEditorial"
-  | "StayEditorial";
+  | "StayEditorial"
+  | "RegionEditorial";
 
 export interface PublicationReference {
   scope: "shared" | "trip";
@@ -182,7 +183,7 @@ export function validatePublicationPlan(
 
   if (coverage.inventoryStatus === "complete") {
     const editorialRecords = dataset.records.filter((record) =>
-      ["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(record.type)),
+      ["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial", "RegionEditorial"].includes(String(record.type)),
     );
     for (const record of editorialRecords) {
       const referenceKey = keyOfRecord(record as unknown as PublicationReference);

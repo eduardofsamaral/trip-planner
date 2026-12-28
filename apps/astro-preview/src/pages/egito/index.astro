@@ -4,6 +4,7 @@ import { loadEgyptPreview } from "../../lib/egypt.js";
 import EditorialSections from "../../components/EditorialSections.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
+import RegionSection from "../../components/RegionSection/RegionSection.astro";
 import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSummary.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
@@ -117,6 +118,7 @@ const gallery = media
   .filter((item) => item.role === "gallery" && (item.position ?? 0) > 1)
   .sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
 const cityEditorialItems = editorialItems.filter((item) => item.type === "CityEditorial");
+const regionEditorialItems = editorialItems.filter((item) => item.type === "RegionEditorial");
 const emergencyContacts = domainRecords.filter((record) => record.type === "EmergencyContact");
 const transversalItems = editorialItems.filter((item) =>
   ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)),
@@ -135,6 +137,41 @@ const cityBasePanels = bases.map((base) => {
         item.subject_refs.some((ref) => ref.type === "Place" && ref.id === basePlaceId),
     ) ??
     cityEditorialItems.find((item) => item.title === base.title);
+  const regions = regionEditorialItems
+    .filter(
+      (item) =>
+        Array.isArray(item.subject_refs) &&
+        item.subject_refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id),
+    )
+    .map((item) => {
+      const imageUsage = Array.isArray(item.media_refs)
+        ? item.media_refs
+            .map((ref) => media.find((candidate) => candidate.id === ref.id))
+            .find((candidate) => candidate !== undefined)
+        : undefined;
+      return {
+        id: String(item.id),
+        name: String(item.title),
+        role: item.role as
+          "primary" | "alternative" | "conditional" | "not_recommended" | "experience",
+        area: typeof item.area === "string" ? item.area : undefined,
+        profile: typeof item.profile === "string" ? item.profile : undefined,
+        summary: typeof item.summary === "string" ? item.summary : undefined,
+        access: typeof item.access === "string" ? item.access : undefined,
+        convenience: typeof item.convenience === "string" ? item.convenience : undefined,
+        tradeoff: typeof item.tradeoff === "string" ? item.tradeoff : undefined,
+        details: typeof item.details === "string" ? item.details : undefined,
+        ...(imageUsage
+          ? {
+              image: {
+                src: imageUsage.uri,
+                alt: imageUsage.alt,
+                credit: [imageUsage.credit, imageUsage.license].filter(Boolean).join(" · "),
+              },
+            }
+          : {}),
+      };
+    });
   const attractions = attractionItems.filter((item) => {
     const refs = Array.isArray(item.subject_refs) ? item.subject_refs : [];
     const activityIds = refs.filter((ref) => ref.type === "Activity").map((ref) => ref.id);
@@ -197,6 +234,7 @@ const cityBasePanels = bases.map((base) => {
   return {
     ...base,
     cityEditorial: city,
+    regions,
     editorialItems: [...(city ? [city] : []), ...attractions, ...localDomainItems],
     dayTrips: dayTrips.filter((group) => group.parentGroupId === base.id),
   };
@@ -605,6 +643,11 @@ const transportModeLabel = (value?: string) =>
                           domainRecords={domainRecords}
                           compactCityHeader={true}
                         />
+                      </div>
+                    )}
+                    {base.regions.length > 0 && (
+                      <div data-testid="city-regions">
+                        <RegionSection regions={base.regions} />
                       </div>
                     )}
                     {base.editorialItems.some((item) => item.type === "StayEditorial") && (

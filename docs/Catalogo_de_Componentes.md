@@ -168,14 +168,21 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Relações:** usado por `CardListItem`, `RestaurantCard` e `StayCard`; nunca substituir `Indicator`. Explicações, ressalvas e dados complementares permanecem nos campos próprios dos componentes de domínio.
 
 #### RegionCard — comparação de regiões
-- **Estado e referência:** implementado em `_includes/trip/region-card.html`.
+- **Estado e referência:** legado preservado em `_includes/trip/region-card.html`; componente Astro implementado em `apps/astro-preview/src/components/RegionCard/RegionCard.astro` com CSS próprio.
 - **Finalidade/contexto:** comparar regiões ou bairros como possíveis bases ou locais de visita.
 - **Estrutura e hierarquia:** identidade e papel da região; imagem opcional; fatos de acesso/posição, conveniência e limitações; detalhes complementares.
-- **Dados e variações:** nome, papel, ícone, imagem/crédito, acesso, conveniência, limitações e detalhes.
+- **Dados e variações:** `RegionEditorial` fornece título/nome, área, perfil, resumo, papel, acesso, conveniência, limitações, detalhes e referências tipadas de mídia/evidência. A imagem é opcional e nunca é inventada para preencher o card.
 - **Tokens:** tipografia, superfície, borda, raio, espaçamento, mídia e disclosure.
 - **Estados/interação:** papel (recomendado, condicional, alternativa, não recomendado ou experiência) descreve adequação; os três fatos comparativos são equivalentes e a limitação não vira automaticamente alerta.
 - **Responsividade/acessibilidade:** manter os três fatos legíveis e equivalentes; imagem com texto alternativo; disclosure nativo.
-- **Relações:** pode compor uma comparação/lista; não é um card de estabelecimento.
+- **Relações:** composto por `RegionSection`, integrado à cidade-base antes de Hospedagem; não é um card de estabelecimento.
+
+#### RegionSection — comparação territorial por cidade-base
+- **Estado e referência:** implementado em `apps/astro-preview/src/components/RegionSection/RegionSection.astro` com CSS próprio.
+- **Finalidade/contexto:** agrupar os RegionCard pertencentes a uma única cidade-base.
+- **Dados e variações:** recebe registros `RegionEditorial` já associados à `VisitGroup`; ordena por papel de recomendação (principal, alternativa, condicional, experiência e não recomendada), preservando a ordem de origem dentro de cada papel.
+- **Responsabilidades:** não seleciona hospedagem nem infere recomendação; não agrega regiões de outras cidades-base.
+- **Responsividade/acessibilidade:** grid responsivo; cada card mantém título, classificação textual e fatos legíveis.
 
 #### VisaCard — condições de entrada e visto
 - **Estado e referência:** implementado em `_includes/trip/visa-card.html`.

@@ -30,7 +30,7 @@ function load(folder: string, tripId: string) {
   return loadTripDataset({
     manifestYaml: read("data/trips/" + folder + "/manifest.yaml"),
     sharedAggregateYamls: shared,
-    aggregateYamls: files.map((name) => read("data/trips/" + folder + "/" + name)),
+    aggregateYamls: [...files, ...(existsSync(fileURLToPath(new URL("data/trips/" + folder + "/regions.yaml", root))) ? ["regions.yaml"] : [])].map((name) => read("data/trips/" + folder + "/" + name)),
     editorialMarkdowns: readMarkdownTree("editorial/trips/" + tripId),
   });
 }
@@ -42,7 +42,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(result.dataset?.manifest.trip_id).toBe("egypt-2027");
     const records = result.dataset?.records ?? [];
     const sharedRecords = result.dataset?.sharedRecords ?? [];
-    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(31);
+    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(44);
     expect(records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(13);
     expect(records.filter((record) => record.type === "TransportLeg")).toHaveLength(2);
@@ -68,7 +68,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     const keys = [...sharedRecords, ...records].map((record) => String(record.scope) + ":" + record.type + ":" + record.id);
     expect(new Set(keys).size).toBe(keys.length);
   });
-  it("composes Egypt with its unchanged publication plan", () => {
+  it("composes Egypt with its expanded publication plan", () => {
     const result = load("egito", "egypt-2027");
     expect(result.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -76,7 +76,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(parsed.issues).toEqual([]);
     const publication = composePublicationDocument(result.dataset!, parsed.plan!);
     expect(publication.status).toBe("ready");
-    expect(publication.editorialItems).toHaveLength(31);
+    expect(publication.editorialItems).toHaveLength(44);
   });
   it("composes Morocco with its unchanged publication plan", () => {
     const result = load("marrocos", "morocco-2027");

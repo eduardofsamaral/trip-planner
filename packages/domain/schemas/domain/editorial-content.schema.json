@@ -17,6 +17,9 @@
     },
     {
       "$ref": "editorial-city.schema.json"
+    },
+    {
+      "$ref": "editorial-region.schema.json"
     }
   ]
 }

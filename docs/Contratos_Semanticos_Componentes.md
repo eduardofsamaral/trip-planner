@@ -134,7 +134,7 @@ São campos opcionais, não seis requisitos de preenchimento para todo estabelec
 
 ## 7. RegionCard — região ou bairro
 
-Preservar a API existente: name, role, access, convenience, tradeoff e details. Valores válidos de role: primary, alternative, conditional, not_recommended e experience. Documentar se details aceita texto simples ou Markdown antes da migração. Acesso, conveniência e limitações são eixos distintos.
+Preservar a API semântica: title/name, role, area, profile, summary, access, convenience, tradeoff, details, subject_refs, media_refs e evidence_refs. Valores válidos de role: primary, alternative, conditional, not_recommended e experience. `area` identifica a micro-localização; `profile` resume o tipo de região; `summary` apresenta a leitura territorial; `access`, `convenience` e `tradeoff` são eixos distintos para avaliar deslocamento, serviços e limitações. `details` permanece texto simples. A região referencia exatamente uma cidade-base (`VisitGroup`); mídia e evidências usam referências tipadas. Não confundir recomendação territorial com escolha ou reserva de hospedagem.
 
 ## 8. VisaCard — condições de entrada
 
