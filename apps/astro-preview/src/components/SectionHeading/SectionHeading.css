@@ -3,6 +3,18 @@
   width: 100%;
 }
 
+.atlas-section-heading h2 {
+  margin: 0 0 var(--ds-semantic-space-sm);
+  padding: 0;
+  border: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-family: var(--ds-semantic-font-family-display);
+  font-size: var(--ds-semantic-font-size-heading-section);
+  font-weight: var(--ds-semantic-font-weight-bold);
+  line-height: var(--ds-semantic-line-height-tight);
+  letter-spacing: normal;
+}
+
 .atlas-section-heading p {
   max-width: 48rem;
   margin: 0;
