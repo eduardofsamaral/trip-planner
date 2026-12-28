@@ -109,9 +109,6 @@ US$ 262 por três noites (05–08/03/2027), dois adultos e um quarto, snapshot A
 
 Recomendação preliminar por localização, condicionada à validação dos requisitos eliminatórios e do total final.
 
-### Area Label
-
-Centro da margem leste / Corniche central
 
 ## Iberotel Luxor Hotel
 
@@ -143,6 +140,3 @@ US$ 393 por três noites (05–08/03/2027), dois adultos e um quarto, snapshot d
 
 Alternativa comparável ao Aracan; não supera automaticamente a vantagem territorial do candidato central.
 
-### Area Label
-
-Corniche do Nilo / margem leste
