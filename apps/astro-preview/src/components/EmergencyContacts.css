@@ -1,26 +1,73 @@
+.emergency-contacts {
+  display: grid;
+  gap: var(--ds-semantic-space-lg);
+  min-width: 0;
+}
+
+.emergency-contacts__heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--ds-semantic-space-xl);
+}
+
+.emergency-contacts__heading h2 {
+  margin: 0 0 var(--ds-semantic-space-xs);
+}
+
+.emergency-contacts__heading p {
+  max-width: 48rem;
+  margin: 0;
+  color: var(--ds-semantic-color-text-secondary);
+}
+
+.emergency-contacts__verification {
+  flex: 0 1 24rem;
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-compact);
+  text-align: right;
+}
+
 .emergency-contacts__grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--ds-semantic-space-lg);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--ds-semantic-space-md);
 }
 
 .emergency-contact-card {
+  display: grid;
+  align-content: start;
+  gap: var(--ds-semantic-space-md);
   min-width: 0;
-  padding: var(--ds-semantic-space-lg);
+  padding: var(--ds-semantic-space-md);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-lg);
   background: var(--ds-semantic-color-surface-card);
 }
 
+.emergency-contact-card__heading {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  align-items: start;
+  gap: var(--ds-semantic-space-sm);
+}
+
+.emergency-contact-card__icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  object-fit: contain;
+}
+
 .emergency-contact-card__heading h3 {
-  margin: 0 0 var(--ds-semantic-space-xs);
+  margin: 0 0 var(--ds-semantic-space-2xs);
   font-size: var(--ds-semantic-font-size-md);
+  line-height: var(--ds-semantic-line-height-tight);
 }
 
 .emergency-contact-card__heading span,
 .emergency-contact-card__channels span,
-.emergency-contact-card__note,
-.emergency-contact-card__status {
+.emergency-contact-card__note {
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-sm);
   line-height: var(--ds-semantic-line-height-compact);
@@ -29,7 +76,6 @@
 .emergency-contact-card__channels {
   display: grid;
   gap: var(--ds-semantic-space-sm);
-  margin-top: var(--ds-semantic-space-md);
 }
 
 .emergency-contact-card__channels p {
@@ -40,25 +86,36 @@
 }
 
 .emergency-contact-card__channels a {
+  width: fit-content;
   font-weight: var(--ds-semantic-font-weight-bold);
 }
 
 .emergency-contact-card__note {
-  margin: var(--ds-semantic-space-md) 0 0;
+  margin: 0;
 }
 
-.emergency-contact-card__status {
-  margin: var(--ds-semantic-space-md) 0 0;
-  font-weight: var(--ds-semantic-font-weight-bold);
+@media (max-width: 1100px) {
+  .emergency-contacts__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 800px) {
+  .emergency-contacts__heading {
+    display: grid;
+    gap: var(--ds-semantic-space-sm);
+  }
+
+  .emergency-contacts__verification {
+    text-align: left;
+  }
+
   .emergency-contacts__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 560px) {
   .emergency-contacts__grid {
     grid-template-columns: minmax(0, 1fr);
   }
