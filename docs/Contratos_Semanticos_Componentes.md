@@ -186,6 +186,20 @@ Não declarar conformidade além do escopo efetivamente integrado. Cada alteraç
 - Estado operacional de `transfers` e `route_stages.transfer_after` é dimensão independente, com texto e variante próprios. Não inferir que trecho recomendado esteja contratado ou confirmado.
 
 
+
+
+### 12.1 TransportLeg — deslocamento entre cidades-base
+
+- **Identidade e sequência:** `RouteStage` determina a ordem geográfica e as referências de origem/destino; `TransportLeg` descreve o deslocamento associado. A associação é feita pelas referências explícitas, nunca pela posição coincidente de arrays.
+- **Campos opcionais de apresentação:** `operator`, `segment_duration_minutes`, `door_to_door_duration_minutes`, `distance_km` e `operational_alert`. A ausência de qualquer campo é válida e não gera placeholder.
+- **Duração:** `segment_duration_minutes` representa somente o tempo embarcado/no veículo; `door_to_door_duration_minutes` representa o percurso completo entre hospedagens, incluindo acesso, espera, conexões e chegada. Se ambas existirem, apresentar porta a porta como principal e o trecho isolado como secundário, com rótulos distintos. Nunca derivar porta a porta de duração parcial.
+- **Compatibilidade:** `duration_minutes` e `duration_scope` são campos legados/transicionais. Quando `duration_scope` estiver ausente, não apresentar a duração no card; quando presente, mapear explicitamente para trecho ou porta a porta. Não remover nem invalidar registros legados nesta evolução.
+- **Distância:** `distance_km` é número positivo em quilômetros entre as bases, calculado segundo critério consistente e sustentado por Evidence.
+- **Operador e alerta:** `operator` identifica companhia/serviço; `operational_alert` é uma nota curta e acionável. Não usar `notes` como substituto para campo estruturado ou decompor texto livre automaticamente.
+- **Proveniência e certeza:** novos fatos operacionais exibidos exigem `certainty` e ao menos uma referência em `evidence_refs`. Evidence deve preservar `sources`, `observed_at`, `status` e, quando aplicável, `valid_until`/ `reconfirm_before`. O renderer não interpreta URLs nem decide validade: a composição resolve o estado publicável.
+- **Estados:** `fact`, `estimate`, `suggestion` e `confirmed` descrevem a certeza da informação. Nenhum desses estados, isoladamente, prova reserva ou contratação; reserva/compra permanece estado operacional separado quando modelado.
+- **Comparação:** TransportLeg representa o trecho planejado/selecionado. `TransportComparison` continua responsável por comparar alternativas equivalentes. Só compor o comparativo quando houver pelo menos duas opções sustentadas; não criar componente concorrente nem tratar uma sequência de trechos como comparação.
+- **Não redundância:** nome, noites e ícone identificam cada base; descrição narrativa permanece em CityEditorial/painel da base. Preço detalhado, horário específico, endereço de hospedagem e explicações de atrações ficam fora do card.
 ## 13. VisitCard e comparação de transporte integrada
 
 - `VisitCard` descreve a visita e mantém duração, modalidade de referência e resumo; origem e destino são comunicados pelo percurso do cabeçalho e não se repetem em indicadores.
