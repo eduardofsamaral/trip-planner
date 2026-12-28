@@ -130,7 +130,6 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("#city-base-panel-luxor").getByTestId("day-trip-card")).toHaveCount(1);
   const overview = page.getByTestId("day-trip-overview");
   const map = page.locator(".trip-map");
-  const basesHeading = page.getByRole("heading", { name: "Cidades-base", exact: true });
   expect(await map.evaluate((node) => node.compareDocumentPosition(document.querySelector('[data-testid="day-trip-overview"]')!) & Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();
   expect(await overview.evaluate((node) => node.compareDocumentPosition(document.querySelector("#bases-title")!) & Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();
   await expect(page.getByTestId("day-card")).toHaveCount(16);
