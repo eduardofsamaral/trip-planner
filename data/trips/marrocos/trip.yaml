@@ -512,6 +512,7 @@ records:
     type: VisitGroup
     group_type: day_trip
     title: Volubilis (extensão opcional)
+    status_state: optional
     places:
       - scope: shared
         type: Place
