@@ -415,3 +415,30 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Egito e Marrocos consomem o mesmo componente na abertura e na seção secundária de paisagens.
 - A propriedade dos seletores `.trip-gallery*` e respectivos breakpoints passou de `TripPageTemplate.css` para `TripGallery.css`. O template mantém apenas a composição dos slots da página.
 - Nenhum registro de mídia, arquivo de imagem, legenda, crédito, licença ou ordem editorial foi alterado.
+
+
+## 9.17 Componentização dos contratos InfoSection e EntityCard
+
+**Branch:** `refactor/issue-496-shared-astro-components`.
+
+### InfoSection
+
+- Criado `components/InfoSection/InfoSection.astro` com CSS externo `InfoSection.css`.
+- A API explicita título, nível semântico do título, layout, variante e classe contextual; o conteúdo é fornecido por slot.
+- Attraction, Food, Restaurant e Stay passaram a consumir o componente, removendo a repetição de markup da subseção.
+- Os estilos base, título, conteúdo, variante highlight e layout inline foram transferidos de `styles/editorial-contracts.css` para a folha do componente.
+- A regra contextual específica de cada domínio não foi generalizada para dentro do componente.
+
+### EntityCard
+
+- Criado `components/EntityCard/EntityCard.astro` com CSS externo `EntityCard.css`.
+- Restaurant e Stay passaram a compor suas fichas por slot, mantendo integralmente os respectivos componentes e estilos internos de domínio.
+- A moldura base e seus dois breakpoints históricos foram transferidos para a folha do componente, preservando os limites de 680px e 36rem.
+- Nenhum contrato Liquid ou arquivo Jekyll foi alterado.
+
+### Verificações
+
+- Atualizado `tests/test_astro_domain_component_css_ownership.py` para exigir os componentes, imports locais, consumidores e ausência das regras base no CSS global.
+- `.atlas-chip*` e `.region-card*` permanecem fora deste lote. Chip ainda tem consumidores globais Astro e será migrado em lote próprio; os seletores legados de RegionCard exigem auditoria de consumidores antes de serem removidos.
+- A migração não altera dados, textos editoriais, hierarquia de conteúdo, tokens, `assets/main.scss` ou pipeline Jekyll.
+- Build, formatação, typecheck, suíte Python, Playwright e inspeção visual ainda dependem da CI e da revisão dos artefatos desta PR.
