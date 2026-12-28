@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.19
+**Versão:** 6.20
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -129,6 +129,24 @@ Se o dado estiver desatualizado, histórico ou pendente, preservar o estado expl
 - Em “Transportes”, preservar a sequência canônica: introdução curta quando necessária; TransportSummary; H4 “Voos internacionais”; H4 “Deslocamentos entre cidades-base”; H4 “Excursões e deslocamentos especiais” apenas se necessário; H4 “Contratação e reconfirmação”. Não inserir heading entre o resumo do percurso e o grupo de voos.
 - A numeração sequencial não deve ser embutida nos headings desta seção, nem depender de uma transformação posterior para desaparecer. A numeração dos dias pertence ao componente Linha do tempo diária, não ao título do componente.
 - Validar em teste estrutural os textos e níveis exatos dos headings nos arquivos-fonte de Egito e Marrocos e no DOM publicado. A comparação deve falhar quando houver prefixo numérico, duração no título, mudança de nível, duplicação ou inversão da ordem canônica.
+
+## Contrato dos deslocamentos entre cidades-base
+
+Os cartões do percurso identificam a sequência e o ritmo das bases e comunicam, de forma compacta, o esforço logístico dos deslocamentos. Aplicar este contrato a todos os roteiros; a apresentação só é ativada em roteiros migrados, durante sua migração correspondente.
+
+- **Bases:** mostrar origem e destino em sequência real, noites de cada base e ícone da base conforme o sistema visual. A descrição narrativa da cidade pertence exclusivamente ao painel da cidade-base; nunca a repetir no cartão do percurso.
+- **Prioridade informativa:** modalidade e operador/serviço identificado; duração; distância; condição operacional relevante. Modalidade e duração são primárias. Distância e alerta são secundários e opcionais.
+- **Duração:** distinguir inequivocamente duração do trecho e duração porta a porta. Preferir porta a porta somente quando o cálculo incluir acesso ao ponto de partida, espera, conexões e deslocamento até a hospedagem. Não chamar de porta a porta um cálculo parcial. Quando ambas estiverem disponíveis, identificá-las separadamente e dar precedência visual à porta a porta; a duração isolada do trecho é secundária.
+- **Distância:** apresentar somente quando houver fonte e critério comparável; sempre com unidade. Nunca usar distância como substituto de duração.
+- **Operador e alertas:** exibir companhia/serviço somente quando identificado. Condições operacionais devem ser curtas, acionáveis e capazes de alterar planejamento ou execução (reserva antecipada, frequência limitada, conexão, transferência entre terminais/estações ou restrição relevante).
+- **Evidência:** cada métrica, operador ou alerta apresentado deve manter Evidence rastreável, com fonte, data de observação e estado de validade/reconfirmação. A certeza do TransportLeg distingue fato, estimativa, sugestão e confirmação; não confundir sugestão ou recomendação com contratação, reserva ou disponibilidade confirmada.
+- **Omissão:** campos opcionais sem evidência ou sem utilidade são omitidos. Não preencher lacunas para simetria visual, não inferir operadores, durações, distâncias ou alertas e não usar texto genérico como substituto.
+- **Limites editoriais:** não incluir preço detalhado, horário específico de partida, endereço de hospedagem, explicação de atração ou instrução extensa. Esses dados permanecem nos seus contextos operacionais próprios.
+- **Comparação:** uma sequência de deslocamentos planejados não é uma comparação de alternativas. O componente de percurso apresenta os trechos em ordem; quando houver duas ou mais alternativas comparáveis documentadas para um trecho, reutilizar `TransportComparison` para comparar essas opções. Não criar uma segunda API/componente de comparação.
+- **Responsabilidade:** RouteStage determina sequência e relação entre bases; TransportLeg fornece modalidade e fatos operacionais; Evidence sustenta fatos variáveis; composição resolve referências e dados derivados; componente apresenta sem inferir nem recalcular.
+
+A aplicação imediata fica limitada aos roteiros já migrados. Não antecipar a migração nem alterar apresentação de roteiros legados; incorporar a regra durante a migração de cada roteiro.
+
 
 ### 4. Ordem dos indicadores por domínio
 
