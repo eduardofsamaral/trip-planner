@@ -152,8 +152,6 @@ body {
   line-height: var(--ds-semantic-line-height-body);
 }
 
-
-
 .site-nav .page-link {
   color: var(--ds-semantic-color-text-secondary);
 }
@@ -1189,7 +1187,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   }
 }
 @media (max-width: 640px) {
-  
   .page-content {
     padding-top: 1.2rem;
   }
