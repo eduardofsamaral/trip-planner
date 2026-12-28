@@ -590,6 +590,15 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Legado:** o include Liquid `_includes/components/chip.html` e os estilos Jekyll em `assets/main.scss` permanecem inalterados enquanto houver consumidores Liquid. O componente Astro não importa nem consome arquivos gerados pelo build Jekyll.
 
 
+### EmergencyContacts — contatos de emergência
+
+- **Implementação Astro:** `apps/astro-preview/src/components/EmergencyContacts.astro`.
+- **Estilos:** `EmergencyContacts.css`, importado pelo componente.
+- **Responsabilidade:** apresentar contatos oficiais, canais de atendimento, notas e estado de verificação fornecidos pela composição de publicação.
+- **Consumidor:** página Astro do Egito.
+- **Contrato visual:** usa as famílias `.emergency-contacts*` e `.emergency-contact-card*`; não reutiliza os seletores legados `.emergency-grid` e `.emergency-contact*`.
+- **Isolamento:** regras Liquid/Jekyll permanecem em `assets/main.scss`; não podem competir com o componente na folha global Astro.
+
 ### DailyTimeline — calendário diário do roteiro
 
 - **Implementação Astro:** `apps/astro-preview/src/components/DailyTimeline/DailyTimeline.astro`.
