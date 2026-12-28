@@ -122,7 +122,7 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(routeLayout.direction).toBe("row");
   expect(routeLayout.alignment).toBe("stretch");
   expect(routeLayout.order).toEqual(["base", "base", "base", "connection"]);
-  expect(routeLayout.partialCardAtEdge).toBe(true);
+  expect(routeLayout.nextItemPeeks).toBe(true);
   await expect(page.locator(".food-card")).toHaveCount(6);
   await expect(page.locator(".restaurant-card")).toHaveCount(3);
   await expect(page.locator(".stay-card")).toHaveCount(10);
