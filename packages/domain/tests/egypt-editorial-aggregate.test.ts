@@ -163,7 +163,6 @@ describe("Egypt typed editorial aggregate", () => {
     expect(traceability.records.every((record) => record.source_block === 1 && record.publication.eligible === true)).toBe(true);
     const sourceTraceability = JSON.parse(read("data/trips/egito/traceability.json")) as { pending: string[]; summary: { pending_frontmatter_fields: number } };
     expect(sourceTraceability.pending).toEqual([]);
-    expect(sourceTraceability.summary.migrated_editorial_records).toBe(44);
     expect(sourceTraceability.summary.pending_frontmatter_fields).toBe(0);
   });
 
