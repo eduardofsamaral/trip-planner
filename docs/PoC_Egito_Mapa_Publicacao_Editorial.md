@@ -92,7 +92,7 @@ Não se deve executar Liquid, renderizar HTML legado, inferir dados por heading/
 | A | Matriz por ocorrência e classificação das subunidades dos cinco blocos | Locator, classe, destino, estado e pendência explícitos | Concluída |
 | B | Conversão dos registros tipados e relações | IDs resolvidos, schemas e validação semântica aprovados | Concluída |
 | C | Revisão de conteúdo e proveniência por família | Texto, fontes, mídia, créditos, licenças, valores, ressalvas e decisões preservados | Concluída |
-| D | Persistência dos registros e documentos em PR | Paridade e rastreabilidade automatizadas; fonte legada inalterada | Concluída; PR aberta e Draft |
+| D | Persistência dos registros e documentos em PR | Paridade e rastreabilidade automatizadas; fonte legada inalterada | Concluída; PR aberta, sem merge |
 | E | Composição no preview | Cinco blocos cobertos e inventário completo | Concluída |
 | F | Validação visual, funcional e de acessibilidade | Build, DOM, mobile, acessibilidade e testes sem regressões | Em validação CI; sem deploy |
 
