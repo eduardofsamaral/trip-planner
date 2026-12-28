@@ -197,6 +197,8 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 
 ### 1.4 Componentes estruturais, navegação e percurso
 
+- **Implementação Astro disponível:** `apps/astro-preview/src/components/VisaCard/VisaCard.astro` com `VisaCard.css`; a versão Astro mantém classes próprias `astro-visa-card*`. A adoção como consumidora ainda deve ser confirmada na migração editorial do roteiro; a existência do componente não significa que a página já o utiliza.
+
 #### SiteNavigation
 - **Estado e referência:** implementado em `_includes/header.html`.
 - **Finalidade/contexto:** navegação global entre início, roteiros, Atlas e método.
