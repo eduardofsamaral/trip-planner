@@ -2912,7 +2912,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   font-size: var(--ds-semantic-font-size-lg);
 }
 
-.restaurant-card__official-links a{
+.restaurant-card__official-links a {
   color: var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent));
   text-decoration: underline;
   text-underline-offset: 0.16em;
