@@ -443,6 +443,18 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
   expect(dimensions.content, JSON.stringify({ dimensions, overflowElements })).toBeLessThanOrEqual(dimensions.viewport);
 });
 
+test("uses two gallery columns at tablet width", async ({ page }) => {
+  await page.setViewportSize({ width: 768, height: 1024 });
+  await page.goto("egito/");
+
+  const gallery = page.locator(".trip-gallery");
+  await expect(gallery).toBeVisible();
+  const columns = await gallery.evaluate((element) =>
+    getComputedStyle(element).gridTemplateColumns.split(" ").length,
+  );
+  expect(columns).toBe(2);
+});
+
 test("has no WCAG 2.1 A/AA accessibility violations", async ({ page }) => {
   await page.goto("egito/");
   const results = await new AxeBuilder({ page: page as never })
