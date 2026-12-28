@@ -94,7 +94,7 @@ O cabeçalho apresenta perfil, função no roteiro, permanência e logística de
 4. **Restaurantes**, como subseção própria e condicional.
 5. **Bairros e regiões**, com comparação territorial por RegionCard quando houver pesquisa suficiente.
 6. **Hospedagem**, com StayCard e relação explícita com a região correspondente.
-7. **Transporte local**, sempre como último bloco da cidade-base, quando houver informação operacional relevante.
+7. **Transporte local**, sempre como último bloco da cidade-base, quando houver informação operacional relevante. Usar `LocalTransportEditorial` agrupado por `VisitGroup` e o componente compartilhado `TransportComparison`; não repetir esses cards em Execução → Transportes.
 
 Pratos e experiências culinárias pertencem a Gastronomia; estabelecimentos pesquisados pertencem a Restaurantes. Blocos sem conteúdo útil são omitidos sem alterar a ordem relativa dos demais.
 

@@ -30,7 +30,7 @@ function load(folder: string, tripId: string) {
   return loadTripDataset({
     manifestYaml: read("data/trips/" + folder + "/manifest.yaml"),
     sharedAggregateYamls: shared,
-    aggregateYamls: [...files, ...(existsSync(fileURLToPath(new URL("data/trips/" + folder + "/regions.yaml", root))) ? ["regions.yaml"] : [])].map((name) => read("data/trips/" + folder + "/" + name)),
+    aggregateYamls: [...files, ...(existsSync(fileURLToPath(new URL("data/trips/" + folder + "/regions.yaml", root))) ? ["regions.yaml"] : []), ...(existsSync(fileURLToPath(new URL("data/trips/" + folder + "/local-transport.yaml", root))) ? ["local-transport.yaml"] : [])].map((name) => read("data/trips/" + folder + "/" + name)),
     editorialMarkdowns: readMarkdownTree("editorial/trips/" + tripId),
   });
 }
@@ -42,7 +42,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(result.dataset?.manifest.trip_id).toBe("egypt-2027");
     const records = result.dataset?.records ?? [];
     const sharedRecords = result.dataset?.sharedRecords ?? [];
-    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(44);
+    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(47);
     expect(records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(13);
     expect(records.filter((record) => record.type === "TransportLeg")).toHaveLength(2);
@@ -76,7 +76,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(parsed.issues).toEqual([]);
     const publication = composePublicationDocument(result.dataset!, parsed.plan!);
     expect(publication.status).toBe("ready");
-    expect(publication.editorialItems).toHaveLength(44);
+    expect(publication.editorialItems).toHaveLength(47);
   });
   it("composes Morocco with its unchanged publication plan", () => {
     const result = load("marrocos", "morocco-2027");
@@ -95,6 +95,8 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
         expect(existsSync(fileURLToPath(new URL("data/trips/" + folder + "/" + legacy, root)))).toBe(false);
       }
     }
+    expect(existsSync(fileURLToPath(new URL("data/trips/egito/local-transport.yaml", root)))).toBe(true);
+    expect(existsSync(fileURLToPath(new URL("data/trips/marrocos/local-transport.yaml", root)))).toBe(false);
     for (const name of ["countries.yaml", "places.yaml", "experiences.yaml"]) {
       expect(() => read("data/shared/" + name)).not.toThrow();
     }

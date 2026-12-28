@@ -27,7 +27,7 @@ const loadEgypt = () => loadTripDataset({
   ],
   aggregateYamls: [
     "trip.yaml", "itinerary.yaml", "experiences.yaml", "transport.yaml",
-    "stays-and-food.yaml", "regions.yaml", "budget.yaml", "preparation.yaml",
+    "stays-and-food.yaml", "regions.yaml", "local-transport.yaml", "budget.yaml", "preparation.yaml",
     "evidence.yaml", "decisions.yaml", "media.yaml",
   ].map((name) => read("data/trips/egito/" + name)),
   editorialMarkdowns: readEditorialTree("editorial/trips/egypt-2027"),
@@ -81,7 +81,39 @@ describe("Egypt typed editorial aggregate", () => {
     expect(downtown?.evidence_refs).toHaveLength(1);
   });
 
-  it("publishes all 44 migrated Egypt fiches with complete public-block coverage", () => {
+  it("loads the three city-base local transport comparisons with evidenced, scoped options", () => {
+    const loaded = loadEgypt();
+    const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
+    expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
+    const records = loaded.dataset!.records.filter((record) => record.type === "LocalTransportEditorial");
+    expect(records).toHaveLength(3);
+    const validator = createDomainSchemaValidators().get("https://trip-planner.local/schemas/domain/editorial-local-transport.schema.json");
+    expect(validator).toBeTruthy();
+    for (const record of records) {
+      const { scope: _scope, ...schemaRecord } = record;
+      expect(validator!(schemaRecord), JSON.stringify(validator!.errors, null, 2)).toBe(true);
+      expect(record.subject_refs).toHaveLength(1);
+      const options = record.options as Array<Record<string, unknown>>;
+      expect(options.length).toBeGreaterThanOrEqual(4);
+      for (const option of options) {
+        expect(option.when_to_use).toBeTruthy();
+        expect(option.limitations).toBeTruthy();
+        expect(option.evidence_refs).toHaveLength(1);
+        if (option.cost) {
+          expect(option.currency).toBeTruthy();
+          expect(option.cost_scope).toBeTruthy();
+        }
+      }
+    }
+    expect(records.map((record) => (record.options as unknown[]).length)).toEqual([5, 5, 4]);
+    expect(records.map((record) => (record.subject_refs as Array<{ id: string }>)[0]?.id)).toEqual([
+      "egypt-2027:visit-group:cairo-gize",
+      "egypt-2027:visit-group:aswan",
+      "egypt-2027:visit-group:luxor",
+    ]);
+  });
+
+  it("publishes all 47 migrated Egypt fiches with complete public-block coverage", () => {
     const loaded = loadEgypt();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -96,22 +128,23 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "complete",
-      publicEditorialUnitCount: 44,
-      migratedEditorialUnitCount: 44,
+      publicEditorialUnitCount: 47,
+      migratedEditorialUnitCount: 47,
       pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 44,
+      editorialRecordCount: 47,
     });
-    expect(publication.editorialItems).toHaveLength(44);
+    expect(publication.editorialItems).toHaveLength(47);
     expect(publication.editorialItems.every((record) => record.type.endsWith("Editorial"))).toBe(true);
-    expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial", "RegionEditorial"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
+    expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial", "RegionEditorial", "LocalTransportEditorial"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
       CityEditorial: 3,
       AttractionEditorial: 9,
       FoodEditorial: 6,
       RestaurantEditorial: 3,
       StayEditorial: 10,
       RegionEditorial: 13,
+      LocalTransportEditorial: 3,
     });
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.trip.id).toBe("egypt-2027");

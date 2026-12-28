@@ -3,7 +3,7 @@ trip_id: egypt-2027
 scope: editorial
 inventory_status: complete
 inventory_note: >-
-  Inventário editorial completo: 44 fichas tipadas reconciliadas (3 cidades, 9 atrações, 6 experiências gastronômicas, 3 restaurantes, 13 regiões e 10 hospedagens) e quatro documentos narrativos que concluem os blocos PUBLIC-02–05. Os campos remanescentes do front matter de voos internacionais e visto foram preservados em transport.md e preparation.md, com mapeamento de proveniência. A conclusão da migração não significa reserva, escolha de hospedagem, disponibilidade ou confirmação da viagem; dados temporais devem ser reconfirmados.
+  Inventário editorial completo: 44 fichas tipadas reconciliadas (3 cidades, 9 atrações, 6 experiências gastronômicas, 3 restaurantes, 13 regiões e 10 hospedagens e 3 comparativos de transporte local) e quatro documentos narrativos que concluem os blocos PUBLIC-02–05. Os campos remanescentes do front matter de voos internacionais e visto foram preservados em transport.md e preparation.md, com mapeamento de proveniência. A conclusão da migração não significa reserva, escolha de hospedagem, disponibilidade ou confirmação da viagem; dados temporais devem ser reconfirmados.
 sections:
   - id: city-context
     title: Sobre a cidade
@@ -302,3 +302,27 @@ sections:
         status: migrated
         reference: { scope: trip, type: StayEditorial, id: egypt-2027:editorial:obelisk-nile-hotel }
         source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Bairros e hospedagem > Comparação de hospedagens", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+
+  - id: local-transport
+    title: Transporte local
+    sequence: 7
+    content_type: LocalTransportEditorial
+    units:
+      - id: cairo-gize-local-transport
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: LocalTransportEditorial, id: egypt-2027:editorial:local-transport-cairo-gize }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Transporte local", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: aswan-local-transport
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: LocalTransportEditorial, id: egypt-2027:editorial:local-transport-aswan }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Transporte local", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+      - id: luxor-local-transport
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: LocalTransportEditorial, id: egypt-2027:editorial:local-transport-luxor }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Transporte local", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }

@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.18
+**Versão:** 6.19
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -1085,7 +1085,7 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - No cabeçalho da ficha de deslocamento, manter ícone, rota e subtítulo funcional. Não repetir ali o status da modalidade quando a preferência já estiver marcada no bloco comparativo; em especial, não usar tags como “Preferencial: voo” no cabeçalho e “Preferencial” novamente na alternativa.
 - Manter alternativas em blocos visualmente neutros; reservar o tratamento suave de destaque para a opção recomendada. Não transformar os blocos em botões nem depender apenas da cor para indicar preferência.
 - Não inserir tabelas Markdown dentro de `<div class="transport-card" markdown="1">` quando o conversor não as processar corretamente. Se a tabela aparecer como texto literal (por exemplo, barras verticais), substituir por estrutura HTML semântica ou componente compartilhado; não contornar o problema com caracteres ou parágrafos corridos.
-- Transporte local deve ser organizado dentro da cidade-base correspondente e indicar modalidades úteis, acesso às atrações, quando transfer/motorista/guia é mais prático e quais condições precisam ser confirmadas. Só criar a subseção quando houver conteúdo relevante; não manter uma lista global de transporte urbano nem cabeçalho sem conteúdo.
+- Transporte local deve ser organizado dentro da cidade-base correspondente e indicar modalidades úteis, acesso às atrações, quando transfer/motorista/guia é mais prático e quais condições precisam ser confirmadas. A publicação estruturada usa `LocalTransportEditorial` com exatamente uma referência de cidade-base por registro; cada alternativa mantém modalidade, papel de recomendação, quando usar, custo/escopo, duração, frequência, conforto, limitações e Evidence. A seção é o último bloco local, usa `TransportComparison` e não se repete em Execução → Transportes. Só criar a subseção quando houver conteúdo relevante; não manter uma lista global de transporte urbano nem cabeçalho sem conteúdo.
 - Excursões longas e deslocamentos especiais devem ter ficha própria quando afetarem o calendário, o descanso, a contratação ou a segurança. Explicitar duração, ponto de partida/retorno, inclusões e dependências operacionais.
 - Alertas e recomendações devem ficar junto ao trecho a que se referem. Evitar repetir a mesma advertência em parágrafos consecutivos ou em blocos diferentes; preservar a informação mais completa uma única vez.
 - As tags das alternativas de transporte usam quatro categorias semânticas explícitas, definidas por classe no HTML e nunca inferidas pelo texto: `preferred` (preferencial/modal-base recomendada), `alternative` (alternativa viável), `conditional` (alternativa condicionada, não validada ou ainda em avaliação) e `informational` (característica operacional sem recomendação). Cada categoria tem tratamento visual próprio — verde, azul, âmbar e neutro, respectivamente — com contraste legível e rótulo textual sempre presente.

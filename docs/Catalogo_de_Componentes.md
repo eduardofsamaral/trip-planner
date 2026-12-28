@@ -536,6 +536,13 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Fontes e consulta:** preservar no Markdown e consolidar no local de fontes do roteiro; não repetir rodapés vazios ou a mesma data em cada alternativa.
 
 
+### TransportComparison — comparação local e transversal
+
+- **Estado e referência:** componente Astro implementado em `apps/astro-preview/src/components/TransportComparison/TransportComparison.astro` com CSS próprio; reutilizado em bate-voltas e transporte local.
+- **API:** `title`, `titleLevel` (`h3` por padrão; `h4` em subseções de cidade-base), `context`, `options`, `operationStatus` e `ariaLabel`. Cada opção inclui modalidade, estado/recomendação, rótulo, quando usar, descrição, critérios comparáveis opcionais e limitações em disclosure.
+- **Responsabilidades:** apresenta alternativas já ordenadas e não calcula tarifas, não infere disponibilidade nem escolhe serviços. `LocalTransportEditorial` é resolvido por cidade-base antes de chegar ao componente.
+- **Apresentação:** cards compactos em grade responsiva; descrição e indicação de uso visíveis, limitações recolhidas em disclosure. Custos mantêm moeda e escopo explícitos.
+
 ### VisitCard e comparação de transporte integrada
 
 - VisitCard recebe a coleção `transport_options` e os metadados de contexto, modalidade de referência e estado operacional; delega a renderização das alternativas ao include `transport-comparison.html`.
