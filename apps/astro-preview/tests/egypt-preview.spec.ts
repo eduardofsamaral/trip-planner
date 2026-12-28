@@ -134,6 +134,10 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".food-card")).toHaveCount(6);
   await expect(page.locator(".restaurant-card")).toHaveCount(3);
   await expect(page.locator(".stay-card")).toHaveCount(10);
+  const stayCard = (title: string) =>
+    page.locator(".stay-card").filter({
+      has: page.locator(".stay-card__title").getByText(title, { exact: true }),
+    });
   const stayTitles = (await page.locator(".stay-card__title").allTextContents()).map((title) =>
     title.replace(/\s+/g, " ").trim(),
   );
@@ -152,18 +156,18 @@ test("renders canonical Egypt data using the existing site design system", async
       "Obelisk Nile Hotel",
     ].sort(),
   );
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Hapi Hotel — Aswan" })).toContainText("Alternativa econômica e central");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Basma Hotel Aswan" })).toContainText("Alternativa de conforto e paisagem");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Aracan Eatabe Luxor Hotel" })).toContainText("forte adequação territorial");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Steigenberger El Tahrir — Cairo inicial" }).locator(".stay-card__area")).toHaveText("Tahrir / Downtown");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Obelisk Nile Hotel" }).locator(".stay-card__area")).toHaveText("Corniche El Nile · Aswan, Egito");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Hapi Hotel — Aswan" }).locator(".stay-card__area")).toHaveText("Centro de Aswan");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Basma Hotel Aswan" }).locator(".stay-card__area")).toHaveText("Sul do centro / Museu Núbio");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Aracan Eatabe Luxor Hotel" }).locator(".stay-card__area")).toHaveText("Centro da margem leste / Corniche central");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Iberotel Luxor Hotel" }).locator(".stay-card__area")).toHaveText("Corniche do Nilo / margem leste");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Tahrir Plaza Suites" }).locator(".stay-card__area")).toHaveText("Tahrir / Downtown");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Grand City Palace Hotel" }).locator(".stay-card__area")).toHaveText("Abdeen / Downtown");
-  await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Aswan Plaza Corniche Hotel" }).locator(".stay-card__area")).toHaveText("Corniche El Nile · Aswan, Egito");
+  await expect(stayCard("Hapi Hotel — Aswan")).toContainText("Alternativa econômica e central");
+  await expect(stayCard("Basma Hotel Aswan")).toContainText("Alternativa de conforto e paisagem");
+  await expect(stayCard("Aracan Eatabe Luxor Hotel")).toContainText("forte adequação territorial");
+  await expect(stayCard("Steigenberger El Tahrir — Cairo inicial").locator(".stay-card__area")).toHaveText("Tahrir / Downtown");
+  await expect(stayCard("Obelisk Nile Hotel").locator(".stay-card__area")).toHaveText("Corniche El Nile · Aswan, Egito");
+  await expect(stayCard("Hapi Hotel — Aswan").locator(".stay-card__area")).toHaveText("Centro de Aswan");
+  await expect(stayCard("Basma Hotel Aswan").locator(".stay-card__area")).toHaveText("Sul do centro / Museu Núbio");
+  await expect(stayCard("Aracan Eatabe Luxor Hotel").locator(".stay-card__area")).toHaveText("Centro da margem leste / Corniche central");
+  await expect(stayCard("Iberotel Luxor Hotel").locator(".stay-card__area")).toHaveText("Corniche do Nilo / margem leste");
+  await expect(stayCard("Tahrir Plaza Suites").locator(".stay-card__area")).toHaveText("Tahrir / Downtown");
+  await expect(stayCard("Grand City Palace Hotel").locator(".stay-card__area")).toHaveText("Abdeen / Downtown");
+  await expect(stayCard("Aswan Plaza Corniche Hotel").locator(".stay-card__area")).toHaveText("Corniche El Nile · Aswan, Egito");
   const stayAreaTexts = await page.locator(".stay-card__area").allTextContents();
   expect(stayAreaTexts.every((area) => !area.includes("Localização não informada"))).toBe(true);
 
