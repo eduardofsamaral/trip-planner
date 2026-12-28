@@ -49,6 +49,7 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
       segment_duration_minutes: 85,
       door_to_door_duration_minutes: 190,
       distance_km: 680,
+      distance_basis: "air",
       operational_alert: "Confirmar antecedência de check-in.",
       certainty: "estimate",
       evidence_refs: [{ scope: "trip", type: "Evidence", id: "egypt:evidence:transport" }]
@@ -57,6 +58,9 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
     expect(validate?.({ ...evidenced, evidence_refs: undefined })).toBe(false);
     expect(validate?.({ ...evidenced, certainty: undefined })).toBe(false);
     expect(validate?.({ ...evidenced, distance_km: 0 })).toBe(false);
+    expect(validate?.({ ...evidenced, distance_basis: undefined })).toBe(false);
+    expect(validate?.({ ...evidenced, distance_basis: "air", distance_km: undefined })).toBe(false);
+    expect(validate?.({ ...evidenced, duration_scope: "segment", duration_minutes: undefined })).toBe(false);
     expect(validate?.({ ...evidenced, operational_alert: "x".repeat(181) })).toBe(false);
     expect(validate?.({ ...evidenced, duration_scope: "unknown" })).toBe(false);
   });
