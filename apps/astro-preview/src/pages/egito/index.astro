@@ -13,7 +13,7 @@ const { document, publicationPlan } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, editorialPreviewItems, media, coverage, places, budgetItems } = document;
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
-const dayTripOverviewItems = dayTrips.map((item) => ({ id: item.id, origin: item.parentGroupTitle ?? "Base de origem", destination: item.title, returnTo: item.parentGroupTitle ?? "Base de origem", durationLabel: item.durationLabel, summary: item.notes, statusState: item.statusState ?? "suggestion" }));
+const dayTripOverviewItems = dayTrips.map((item) => ({ id: item.id, origin: item.parentGroupTitle ?? "Base de origem", destination: item.title, returnTo: item.parentGroupTitle ?? "Base de origem", durationLabel: item.durationLabel, summary: item.notes, statusState: item.statusState ?? "suggestion", href: item.parentGroupId ? `#city-base-panel-${item.parentGroupId.split(":").pop()}` : undefined }));
 const transitConnections = visitGroups.filter((item) => item.groupType === "transit_connection");
 const hero = media.find((item) => item.id === "egypt-2027:media-usage:cover");
 const gallery = media.filter((item) => item.role === "gallery" && (item.position ?? 0) > 1).sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
