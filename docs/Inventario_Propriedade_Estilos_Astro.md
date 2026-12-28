@@ -1,7 +1,7 @@
 # Inventário de propriedade dos estilos Astro
 
 > Issue de referência: [#496 — Migrar e consolidar estilos globais nos componentes Astro](https://github.com/eduardofsamaral/trip-planner/issues/496)  
-> Estado deste inventário: diagnóstico e migração incremental. O primeiro lote de propriedade CSS (BaseLayout) está implementado na branch `refactor/issue-496-shell-css-ownership`; validação automatizada e visual ainda pendentes.
+> Estado deste inventário: diagnóstico e migração incremental. O primeiro lote de propriedade CSS (BaseLayout) foi integrado à `main` pela PR #504, com validação automatizada e visual concluídas.
 
 ## 1. Escopo e fronteira
 
@@ -24,10 +24,10 @@ Os números de seletores são uma contagem sintática inicial de blocos de regra
 
 | Componente / domínio | Folha própria | Contrato de apresentação observado | Próxima ação |
 |---|---|---|---|
-| BaseLayout | `layouts/BaseLayout.css` | Cabeçalho, navegação, rodapé e container do shell | [x] Propriedade local; cobrir desktop/mobile com Playwright |
-| Attraction | `components/Attraction/Attraction.css` | `.experience-card*`, galeria, prioridade, detalhes e indicadores | Comparar e retirar duplicatas globais somente após verificar todos os consumidores Astro e Jekyll |
+| BaseLayout | `layouts/BaseLayout.css` | Cabeçalho, navegação, rodapé e container do shell | [x] Propriedade local; desktop/mobile validados na PR #504 |
+| Attraction | `components/Attraction/Attraction.css` | `.experience-card*`, galeria, prioridade, detalhes e indicadores | [x] Propriedade local; estilos duplicados removidos das folhas globais Astro; Liquid preservado |
 | Budget | `components/Budget/Budget.css` | Detalhamento de itens e categorias | Separar do resumo financeiro; verificar regras compartilhadas com composição da página |
-| City | `components/City/City.css` | `.trip-city-chapter*` e variantes de circuito | Resolver sobreposição com `preview-components.css` e `editorial-contracts.css` |
+| City | `components/City/City.css` | `.trip-city-chapter*` e variantes de circuito | [x] Propriedade local; wrappers de composição permanecem globais |
 | DailyTimeline | `components/DailyTimeline/DailyTimeline.css` | Linha do tempo diária, entradas, logística e variante circuito | Manter como propriedade do componente |
 | ExcursionOverview | `components/ExcursionOverview/ExcursionOverview.css` | Resumo/grade de bate-voltas, rota, período e estado | Manter como propriedade do componente |
 | Food | `components/Food/Food.css` | Fichas gastronômicas, detalhes e carrossel | Identificar estilos compartilhados de chip/info-section sem duplicá-los |
@@ -94,11 +94,13 @@ A matriz é deliberadamente conservadora: “proprietário proposto” não sign
 - [x] Identificados componentes Astro com folhas próprias.
 - [x] Registradas sobreposições conhecidas e riscos de precedência.
 - [x] Inventário inicial de consumidores Liquid para os contratos de componentes principais; falta concluir a busca exaustiva de todos os seletores, templates e consumidores indiretos.
-- [x] Primeiro lote de propriedade CSS: shell do `BaseLayout` extraído para `layouts/BaseLayout.css` na branch de trabalho.
+- [x] Primeiro lote de propriedade CSS: shell do `BaseLayout` extraído para `layouts/BaseLayout.css` e integrado à `main` pela PR #504.
 - [x] Testes Playwright independentes adicionados para o shell em desktop e mobile.
-- [ ] Migração dos demais lotes (Attraction/City, fichas de domínio, composição e demais componentes).
-- [ ] Verificação automatizada contra dependências globais indevidas.
-- [x] Executar testes, build Astro e validação visual desktop/mobile para o lote BaseLayout.
+- [x] Segundo lote: estilos de Attraction e City consolidados nas folhas locais; CSS de composição de página preservado.
+- [ ] Migração dos demais lotes (IntercityRoute, fichas de domínio, orçamento, timeline, excursões, contatos e mapa).
+- [x] Verificação automatizada de propriedade para BaseLayout, Attraction e City; ampliar a fiscalização para os demais componentes conforme migração.
+- [x] Executar testes, build Astro e validação visual desktop/mobile para o lote BaseLayout (PR #504).
+- [ ] Executar CI e validação visual para o lote Attraction/City (PR em preparação).
 - [x] Atualizar a documentação do lote e registrar evidências da CI.
 - [ ] Concluir os demais lotes e a issue.
 
@@ -231,4 +233,49 @@ A primeira extração foi delimitada ao shell efetivamente emitido por `src/layo
 
 **Critérios de aceitação:** o shell não deve depender das folhas globais de apresentação; os estilos computados de layout e navegação devem permanecer funcionais em desktop e mobile; o rodapé deve continuar visível; nenhum CSS Liquid/Jekyll ou conteúdo de roteiro deve ser alterado.
 
-**Validação concluída na PR #504 (commit validado `37be62519ac8cf39538541e6fb2b28ce8862e8b74eabf929ae589a99215d93cc`):** a workflow Astro passou em formatação, typecheck, build, verificação de stylesheet autossuficiente e Playwright de acessibilidade/responsividade. A suíte Python executou 160 testes (`OK`, 17 skipped), incluindo os três testes estruturais `BaseLayoutCssOwnershipTests`; a governança de Skills passou; a construção Jekyll/Pages concluiu com sucesso e a etapa de publicação foi ignorada por ser evento de PR. Os screenshots do artefato foram inspecionados em desktop e mobile para Egito e Marrocos: cabeçalho, navegação e quebra responsiva permaneceram legíveis, sem overflow horizontal observado. Artefato `egypt-astro-preview` do run Astro 52343574319. Nenhum deploy ou merge foi realizado.
+**Validação concluída na PR #504 (merge commit `a15866b9f1fd958d73ddddb963af90e35ab4a631c20c0f1b6106625659e672f0`; commit de código validado `37be62519ac8cf39538541e6fb2b28ce8862e8b74eabf929ae589a99215d93cc`):** a workflow Astro passou em formatação, typecheck, build, verificação de stylesheet autossuficiente e Playwright de acessibilidade/responsividade. A suíte Python executou 160 testes (`OK`, 17 skipped), incluindo os três testes estruturais `BaseLayoutCssOwnershipTests`; a governança de Skills passou; a construção Jekyll/Pages concluiu com sucesso e a etapa de publicação foi ignorada por ser evento de PR. Os screenshots do artefato foram inspecionados em desktop e mobile para Egito e Marrocos: cabeçalho, navegação e quebra responsiva permaneceram legíveis, sem overflow horizontal observado. Artefato `egypt-astro-preview` do run Astro 52343574319. A PR #504 foi mesclada em 28/12/2026; não houve deploy.
+
+## 9.11 Segundo lote de propriedade CSS — Attraction e City (28/12/2026)
+
+**Base consultada:** `main` no commit `a15866b9f1fd958d73ddddb963af90e35ab4a631c20c0f1b6106625659e672f0`, após a integração da PR #504.
+
+**Fontes normativas consultadas antes da implementação:**
+
+| Fonte | Versão | SHA do arquivo na main |
+|---|---:|---|
+| `docs/Skill_Sistema_de_Design.md` | 3.4 | `155b1d76ddda779f5e1839ebd88cfe10564776954190cc7a8fe6edf7ecc24681` |
+| `docs/Design_Tokens.md` | 3.6 | `786a1573ef2ece17507d2cbf5386237c0c4bc0193b2369321fc68612b1c7b76d` |
+| `docs/Catalogo_de_Componentes.md` | 4.0 | `0780ce2cd8933d6bea8430ac1b87afb45170ecff2727e363da1c764c48c8ce3f` |
+| `docs/Skill_Apresentacao_Editorial_de_Roteiros.md` | 6.18 | `1648ef74f8bd65ccd62fe78ee62110dddf117bbbbb584ae4f5cbda7755f66cdd` |
+| `docs/Contrato_Editorial_Roteiros.md` | 3.3 | `e0663d22044ad0ae6ffcefbbc5ca016db09551291a9cca707ad096f44e8e5d4e` |
+| `docs/Contrato_Template_Editorial_Astro.md` | 2.1 | `da957470c080ae4a86e33245db75dc4e275cc0718def8794dbb5c59f1d012e74` |
+| `docs/Skill_Estrategia_de_Testes_E2E_de_Roteiros.md` | 1.0 | `feb3dd6d648bd07c7b757096fc4c170a5fe23c53792ff97b9cdfeff380effce1` |
+| `docs/Protocolo_Obrigatorio_de_Execucao_das_Skills.md` | 1.0 | `303046f26ef97c2d0193e373ea35bc9678dd7fcc989b6f5ce8d5390a7b7d6094` |
+
+### Attraction
+
+A auditoria confirmou que `Attraction.astro` importa `Attraction.css` e emite os elementos `.experience-card*`. A folha local já contém os contratos de card, prioridade, imagem, galeria, indicadores, disclosure e detalhes. Os blocos equivalentes nas folhas globais Astro criavam uma segunda fonte de apresentação e dependência da ordem de importação.
+
+- Removidas as regras específicas `.experience-card*` de `editorial-contracts.css` e `preview-components.css`.
+- A regra de link oficial do card foi transferida para `Attraction.css`, junto de sua propriedade.
+- O contrato de link oficial de restaurante foi mantido em `editorial-contracts.css`; não foi absorvido por Attraction.
+- Os contratos Jekyll/Liquid em `assets/main.scss` e includes legados permanecem inalterados.
+
+### City e composição de página
+
+A auditoria confirmou que `City.astro` importa `City.css` e emite `.trip-city-chapter*`. A folha local possui o capítulo completo, incluindo topline, identidade, perfil, chegada, variante `--circuit` e regras responsivas.
+
+- Removidas as regras específicas `.trip-city-chapter*` das duas folhas globais Astro.
+- Preservados `.trip-city-section` e `.trip-city-navigation` em `preview-components.css`: são wrappers de composição/tabs emitidos pelas páginas, não pelo componente City.
+- Preservados os seletores de hierarquia Markdown sob `.trip-content`; eles não pertencem ao CSS do capítulo.
+- Nenhum template Jekyll/Liquid ou conteúdo de roteiro foi alterado.
+
+### Testes e critérios de aceitação
+
+Foi criado `tests/test_astro_domain_component_css_ownership.py` com testes `unittest` para:
+1. exigir que Attraction importe sua folha externa e seja o único proprietário dos seletores `.experience-card*`;
+2. exigir que City importe sua folha externa e seja o único proprietário dos seletores `.trip-city-chapter*`;
+3. garantir que os wrappers de composição permaneçam no CSS de página;
+4. garantir que o estilo compartilhado de links oficiais de restaurante permaneça disponível.
+
+**Estado da validação:** alterações implementadas na branch `refactor/issue-496-attraction-city-css`. CI, testes, build e inspeção visual desktop/mobile ainda pendentes nesta atualização; não declarar equivalência visual antes de inspecionar os artefatos da execução.
