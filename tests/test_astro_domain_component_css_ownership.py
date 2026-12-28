@@ -205,8 +205,8 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
             self.assertIn('import EntityCard from "../EntityCard/EntityCard.astro";', source)
             self.assertIn("<EntityCard\n", source)
 
-        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.info-section(?:[-_\\s:.#>]|$)")
-        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.entity-card(?:[-_\\s:.#>]|$)")
+        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\s*\.info-section(?:[-_\s:.#>]|$)")
+        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\s*\.entity-card(?:[-_\s:.#>]|$)")
 
     def test_shared_restaurant_link_contract_is_preserved(self):
         restaurant_css = (ASTRO / "components/Restaurant/Restaurant.css").read_text(encoding="utf-8")
