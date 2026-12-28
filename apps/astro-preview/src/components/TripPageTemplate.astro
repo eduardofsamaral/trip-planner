@@ -34,7 +34,9 @@ const { pageClass = "", testId = "shared-trip-template" } = Astro.props;
     <slot name="budget" />
   </div>
   <div data-template-section="preparation">
-    <slot name="preparation" />
+    <slot name="preparation-visa" />
+    <slot name="preparation-culture-safety" />
+    <slot name="preparation-contacts" />
   </div>
   <div data-template-section="sources">
     <slot name="sources" />
