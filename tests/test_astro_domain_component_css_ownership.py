@@ -11,6 +11,10 @@ ATTRACTION_CSS = (ASTRO / "components/Attraction/Attraction.css").read_text(enco
 LEGACY_SCSS = (ROOT / "assets/main.scss").read_text(encoding="utf-8")
 CITY = (ASTRO / "components/City/City.astro").read_text(encoding="utf-8")
 CITY_CSS = (ASTRO / "components/City/City.css").read_text(encoding="utf-8")
+INTERCITY_ROUTE = (ASTRO / "components/IntercityRoute/IntercityRoute.astro").read_text(encoding="utf-8")
+INTERCITY_ROUTE_CSS = (ASTRO / "components/IntercityRoute/IntercityRoute.css").read_text(encoding="utf-8")
+EXCURSION_CARDS = (ASTRO / "components/ExcursionCards/ExcursionCards.astro").read_text(encoding="utf-8")
+EXCURSION_CARDS_CSS = (ASTRO / "components/ExcursionCards/ExcursionCards.css").read_text(encoding="utf-8")
 
 
 class DomainComponentCssOwnershipTests(unittest.TestCase):
@@ -51,6 +55,35 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         self.assertNotIn("experience-card__official-action", ATTRACTION)
         self.assertNotIn(".experience-card__official-action", ATTRACTION_CSS)
         self.assertIn(".experience-card__official-action", LEGACY_SCSS)
+
+
+    def test_intercity_route_owns_route_stage_styles_and_liquid_stays_legacy(self):
+        self.assertIn('import "./IntercityRoute.css";', INTERCITY_ROUTE)
+        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.(?:trip-bases|trip-base|trip-transfer|trip-route__note)")
+        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\\s*\\.(?:trip-bases|trip-base)")
+        for selector in (
+            ".trip-bases--route {",
+            ".trip-bases--route > .trip-base {",
+            ".trip-bases--route .trip-base__icon {",
+            ".trip-bases--route .trip-base__transfer {",
+        ):
+            with self.subTest(selector=selector):
+                self.assertIn(selector, INTERCITY_ROUTE_CSS)
+        self.assertIn(".trip-base__route", LEGACY_SCSS)
+        self.assertIn(".trip-transfer", LEGACY_SCSS)
+
+    def test_excursion_cards_owns_its_styles_in_an_external_component_sheet(self):
+        self.assertIn('import "./ExcursionCards.css";', EXCURSION_CARDS)
+        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\\s*\\.excursion-(?:list|card|place)")
+        for selector in (
+            ".excursion-list {",
+            ".excursion-card {",
+            ".excursion-card__header {",
+            ".excursion-place {",
+            ".excursion-place__pending {",
+        ):
+            with self.subTest(selector=selector):
+                self.assertIn(selector, EXCURSION_CARDS_CSS)
 
     def test_shared_restaurant_link_contract_is_preserved(self):
         self.assertIn(".restaurant-card__official-links a", EDITORIAL_CSS)
