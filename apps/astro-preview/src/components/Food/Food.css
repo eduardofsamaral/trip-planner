@@ -179,8 +179,10 @@
 /* Food editorial carousel: compact image-first cards with a visible next item. */
 .food-carousel {
   box-sizing: border-box;
-  width: min(100%, 580px);
+  box-sizing: border-box;
+  width: 100%;
   max-width: 100%;
+  min-width: 0;
   overflow-x: auto;
   overflow-y: hidden;
   padding: 0 0 var(--ds-semantic-space-xs);
@@ -206,9 +208,9 @@
 
 .food-carousel__track > .food-card--dish {
   box-sizing: border-box;
-  flex: 0 0 360px;
-  width: 360px;
-  max-width: calc(100vw - 3rem);
+  flex: 0 0 clamp(240px, 78%, 720px);
+  width: auto;
+  max-width: none;
   min-width: 0;
   margin: 0;
   padding: 0;
@@ -308,4 +310,26 @@
     flex-basis: min(84vw, 360px);
     width: min(84vw, 360px);
   }
+}
+
+
+.food-carousel__controls { display: none; }
+.food-carousel__controls.is-scrollable { display: flex; }
+.food-carousel__controls button {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-pill);
+  background: var(--ds-semantic-color-surface-card);
+  color: var(--ds-semantic-color-text-primary);
+  font: inherit;
+  font-size: var(--ds-semantic-font-size-xl);
+  cursor: pointer;
+}
+.food-carousel__controls button:disabled { opacity: .35; cursor: default; }
+.food-carousel__controls button:focus-visible {
+  outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
+  outline-offset: var(--ds-semantic-focus-offset);
 }

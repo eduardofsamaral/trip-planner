@@ -1,7 +1,13 @@
-/* Keep the route viewport narrow enough to expose the next card as a visual affordance. */
-.trip-bases--route {
+/* The track follows its parent container; card sizing leaves a responsive peek. */
+.intercity-route-carousel {
   width: 100%;
-  max-width: 620px;
+  min-width: 0;
+}
+.trip-bases--route {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   display: flex;
   flex-direction: row;
   flex-wrap: nowrap;
@@ -27,9 +33,9 @@
 }
 .trip-bases--route > .trip-base {
   box-sizing: border-box;
-  flex: 0 0 360px;
-  width: 360px;
-  min-width: 360px;
+  flex: 0 0 clamp(280px, 72%, 720px);
+  width: auto;
+  min-width: 0;
   max-width: none;
   align-self: stretch;
   padding: var(--ds-semantic-space-lg);
@@ -102,8 +108,15 @@
   font-weight: var(--ds-semantic-font-weight-bold);
 }
 .trip-bases--route .trip-base__transfer strong {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-semantic-space-xs);
   color: var(--ds-semantic-color-text-primary);
   font-size: var(--ds-semantic-font-size-sm);
+}
+.trip-bases--route .trip-base__transfer-icon {
+  flex: 0 0 auto;
+  font-size: var(--ds-semantic-font-size-lg);
 }
 .trip-bases--route .trip-base__transfer small {
   padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
@@ -114,7 +127,28 @@
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-bold);
 }
-@media (max-width: 900px) {
-  .trip-bases--route { gap: var(--ds-semantic-space-sm); }
-  .trip-bases--route > .trip-base { flex-basis: 320px; width: 320px; min-width: 320px; }
+.horizontal-carousel-controls {
+  display: none;
+  justify-content: flex-end;
+  gap: var(--ds-semantic-space-xs);
+  margin-top: var(--ds-semantic-space-sm);
 }
+.horizontal-carousel-controls button {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-pill);
+  background: var(--ds-semantic-color-surface-card);
+  color: var(--ds-semantic-color-text-primary);
+  font: inherit;
+  font-size: var(--ds-semantic-font-size-xl);
+  cursor: pointer;
+}
+.horizontal-carousel-controls button:disabled { opacity: .35; cursor: default; }
+.horizontal-carousel-controls button:focus-visible {
+  outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
+  outline-offset: var(--ds-semantic-focus-offset);
+}
+.intercity-route-carousel.is-scrollable .horizontal-carousel-controls { display: flex; }
