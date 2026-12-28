@@ -12,16 +12,7 @@ interface Props {
   summaryKind?: string;
 }
 
-const {
-  value,
-  label,
-  icon,
-  ariaLabel,
-  title,
-  className = "",
-  testId,
-  summaryKind,
-} = Astro.props;
+const { value, label, icon, ariaLabel, title, className = "", testId, summaryKind } = Astro.props;
 const accessibleName = ariaLabel ?? [label, value].filter(Boolean).join(": ");
 ---
 

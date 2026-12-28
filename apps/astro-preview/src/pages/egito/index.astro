@@ -402,10 +402,26 @@ const transportModeLabel = (value?: string) =>
           {tripHeader.subtitle && <p class="trip-hero__subtitle">{tripHeader.subtitle}</p>}
           {tripHeader.summary && <p class="trip-hero__summary">{tripHeader.summary}</p>}
           <div class="trip-summary-chips" aria-label="Resumo da viagem">
-            <Chip summaryKind="period" icon="/trip-planner/assets/icons/calendar-check.svg" value={formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)} />
-            <Chip summaryKind="nights" icon="/trip-planner/assets/icons/moon.svg" value={`${totalNights} noites`} />
-            <Chip summaryKind="stays" icon="/trip-planner/assets/icons/bed.svg" value={`${plannedStayGroups.length} hospedagens`} />
-            <Chip summaryKind="budget" icon="/trip-planner/assets/icons/price-tag.svg" value={budgetLabel} />
+            <Chip
+              summaryKind="period"
+              icon="/trip-planner/assets/icons/calendar-check.svg"
+              value={formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}
+            />
+            <Chip
+              summaryKind="nights"
+              icon="/trip-planner/assets/icons/moon.svg"
+              value={`${totalNights} noites`}
+            />
+            <Chip
+              summaryKind="stays"
+              icon="/trip-planner/assets/icons/bed.svg"
+              value={`${plannedStayGroups.length} hospedagens`}
+            />
+            <Chip
+              summaryKind="budget"
+              icon="/trip-planner/assets/icons/price-tag.svg"
+              value={budgetLabel}
+            />
           </div>
         </Fragment>
         <Fragment slot="opening-gallery">
