@@ -1,5 +1,6 @@
 ---
 import "./Attraction.css";
+import Indicator from "../Indicator/Indicator.astro";
 
 interface Props {
   item: Record<string, any>;
@@ -85,14 +86,14 @@ const indicators = [
   {indicators.length > 0 && (
     <div class="experience-card__stats" aria-label="Indicadores da atração">
       {indicators.map((indicator) => (
-        <div class="experience-card__stat" data-testid="attraction-indicator" data-indicator={indicator.key}>
-          <div class="experience-card__stat-heading">
-            <span aria-hidden="true">{indicator.icon}</span>
-            <span>{indicator.label}</span>
-          </div>
-          <strong>{indicator.value}</strong>
-          {indicator.note && <small>{indicator.note}</small>}
-        </div>
+        <Indicator
+          label={indicator.label}
+          value={indicator.value}
+          icon={indicator.icon}
+          note={indicator.note}
+          indicator={indicator.key}
+          testId="attraction-indicator"
+        />
       ))}
     </div>
   )}
