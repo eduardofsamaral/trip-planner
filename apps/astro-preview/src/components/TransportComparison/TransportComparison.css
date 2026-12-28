@@ -1,0 +1,103 @@
+.astro-transport-comparison {
+  min-width: 0;
+  margin-block: var(--ds-semantic-space-md);
+}
+
+.astro-transport-comparison__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--ds-semantic-space-md);
+  margin-bottom: var(--ds-semantic-space-sm);
+}
+
+.astro-transport-comparison__header h3 {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-heading-card);
+}
+
+.astro-transport-comparison__header p {
+  margin: var(--ds-semantic-space-2xs) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}
+
+.astro-transport-comparison__operation {
+  flex: 0 1 auto;
+  max-width: 32rem;
+  text-align: right;
+}
+
+.astro-transport-comparison__options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  align-items: stretch;
+  gap: var(--ds-semantic-space-sm);
+}
+
+.astro-transport-option {
+  min-width: 0;
+  padding: var(--ds-semantic-space-md);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-md);
+  background: var(--ds-semantic-color-surface-card);
+}
+
+.astro-transport-option--preferred {
+  border-color: var(--ds-semantic-color-border-strong);
+  background: var(--ds-semantic-color-surface-success);
+}
+
+.astro-transport-option__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--ds-semantic-space-sm);
+}
+
+.astro-transport-option__header h4 {
+  min-width: 0;
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-md);
+  line-height: var(--ds-semantic-line-height-compact);
+}
+
+.astro-transport-option__status {
+  flex: 0 0 auto;
+  max-width: 48%;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  text-align: right;
+}
+
+.astro-transport-option__description,
+.astro-transport-option__criteria {
+  margin: var(--ds-semantic-space-sm) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+  overflow-wrap: anywhere;
+}
+
+.astro-transport-option__criteria {
+  color: var(--ds-semantic-color-text-primary);
+}
+
+@media (max-width: 640px) {
+  .astro-transport-comparison__header {
+    flex-direction: column;
+  }
+
+  .astro-transport-comparison__operation {
+    max-width: none;
+    text-align: left;
+  }
+
+  .astro-transport-comparison__options {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
