@@ -163,6 +163,10 @@
         },
         "conditions": {
           "type": "string"
+        },
+        "area_label": {
+          "type": "string",
+          "minLength": 1
         }
       }
     },

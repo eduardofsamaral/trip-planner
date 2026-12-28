@@ -57,7 +57,7 @@ describe("Egypt typed editorial aggregate", () => {
     }
   });
 
-  it("publishes the 21 migrated Egypt fiches while keeping the wider inventory partial", () => {
+  it("publishes all 31 migrated Egypt fiches with complete public-block coverage", () => {
     const loaded = loadEgypt();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -69,24 +69,24 @@ describe("Egypt typed editorial aggregate", () => {
     expect(parsedPlan.plan).toBeTruthy();
     const publication = composePublicationDocument(loaded.dataset!, parsedPlan.plan!);
 
-    expect(publication.status).toBe("partial");
+    expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
-      inventoryStatus: "incomplete",
-      publicEditorialUnitCount: 21,
-      migratedEditorialUnitCount: 21,
+      inventoryStatus: "complete",
+      publicEditorialUnitCount: 31,
+      migratedEditorialUnitCount: 31,
       pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 21,
+      editorialRecordCount: 31,
     });
-    expect(publication.editorialItems).toHaveLength(21);
+    expect(publication.editorialItems).toHaveLength(31);
     expect(publication.editorialItems.every((record) => record.type.endsWith("Editorial"))).toBe(true);
     expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
       CityEditorial: 3,
       AttractionEditorial: 9,
-      FoodEditorial: 1,
-      RestaurantEditorial: 1,
-      StayEditorial: 7,
+      FoodEditorial: 6,
+      RestaurantEditorial: 3,
+      StayEditorial: 10,
     });
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.trip.id).toBe("egypt-2027");
@@ -106,7 +106,7 @@ describe("Egypt typed editorial aggregate", () => {
     expect(loader).toContain("data/trips/egito/publication.yaml");
   });
 
-  it("reports PUBLIC-01 as partially structured, not fully structured", () => {
+  it("reports all five PUBLIC blocks as fully structured", () => {
     const traceability = JSON.parse(read("data/trips/egito/editorial-traceability.json")) as {
       source: { sha256: string };
       records: Array<{ source_block: number; publication: { eligible: boolean } }>;
@@ -120,21 +120,26 @@ describe("Egypt typed editorial aggregate", () => {
         publication_status: string;
         publication_eligible: boolean;
       };
+      documents: Array<{ id: string; path: string; status: string }>;
     };
     const source = read("trips/egito.md");
     expect(traceability.source.sha256).toBe(createHash("sha256").update(source, "utf8").digest("hex"));
     expect(traceability.coverage).toMatchObject({
       selected_public_blocks: 5,
-      fully_structured_public_blocks: [],
-      partially_structured_public_blocks: [1],
-      unstructured_public_blocks: [2, 3, 4, 5],
-      structured_editorial_record_count: 15,
+      fully_structured_public_blocks: [1, 2, 3, 4, 5],
+      partially_structured_public_blocks: [],
+      unstructured_public_blocks: [],
+      structured_editorial_record_count: 31,
       internal_content_included: false,
-      publication_status: "partial",
-      publication_eligible: false,
+      publication_status: "complete",
+      publication_eligible: true,
     });
-    expect(traceability.records).toHaveLength(15);
-    expect(traceability.records.every((record) => record.source_block === 1 && record.publication.eligible === false)).toBe(true);
+    expect(traceability.records).toHaveLength(31);
+    expect(traceability.documents).toHaveLength(4);
+    expect(traceability.records.every((record) => record.source_block === 1 && record.publication.eligible === true)).toBe(true);
+    const sourceTraceability = JSON.parse(read("data/trips/egito/traceability.json")) as { pending: string[]; summary: { pending_frontmatter_fields: number } };
+    expect(sourceTraceability.pending).toEqual([]);
+    expect(sourceTraceability.summary.pending_frontmatter_fields).toBe(0);
   });
 
   
@@ -216,6 +221,60 @@ describe("Egypt typed editorial aggregate", () => {
     ]) {
       expect(find(id), id).toBeTruthy();
     }
+  });
+
+  it("migrates every remaining PUBLIC-01 food, restaurant and stay card", () => {
+    const loaded = loadEgypt();
+    const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
+    expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
+    const records = loaded.dataset!.records;
+    const find = (id: string) => records.find((record) => record.id === id);
+    const foodSlugs = ["koshari", "ful-medames-taameya", "nubian-culinary-experience", "karkadeh", "molokhia-fatta", "hamam-mahshi"];
+    expect(records.filter((record) => record.type === "FoodExperience")).toHaveLength(6);
+    expect(records.filter((record) => record.type === "FoodEditorial")).toHaveLength(6);
+    for (const slug of foodSlugs) {
+      expect(find("egypt-2027:food-experience:" + slug), slug).toBeTruthy();
+      expect(find("egypt-2027:editorial:" + slug), slug).toBeTruthy();
+      expect(find("egypt-2027:editorial:" + slug)?.media_refs).toHaveLength(1);
+    }
+    for (const slug of foodSlugs.slice(1)) {
+      expect(find("egypt-2027:food-experience:" + slug)?.where_to_find ?? []).toEqual([]);
+    }
+    expect(records.filter((record) => record.type === "Restaurant")).toHaveLength(3);
+    expect(records.filter((record) => record.type === "RestaurantEditorial")).toHaveLength(3);
+    expect(find("egypt-2027:restaurant:nubian-dreams")).toMatchObject({
+      phone: "+20 11 1554 3346", price_level: "unknown",
+      place: { scope: "shared", type: "Place", id: "place:locality:nubian-dreams-restaurant-cafe" },
+      area: { scope: "shared", type: "Place", id: "place:district:elephantine-island" },
+    });
+    expect(find("egypt-2027:restaurant:sofra-luxor")).toMatchObject({
+      phone: "+20 95 235 9752", price_level: "unknown",
+      place: { scope: "shared", type: "Place", id: "place:locality:sofra-restaurant-cafe" },
+      area: { scope: "shared", type: "Place", id: "place:district:el-manshiya-luxor" },
+    });
+    expect(records.filter((record) => record.type === "Stay")).toHaveLength(10);
+    expect(records.filter((record) => record.type === "StayEditorial")).toHaveLength(10);
+    for (const slug of ["tahrir-plaza-suites", "grand-city-palace", "aswan-plaza-corniche"]) {
+      expect(find("egypt-2027:stay:" + slug)).toBeTruthy();
+      expect(find("egypt-2027:editorial:" + slug)).toBeTruthy();
+    }
+    expect(find("egypt-2027:stay:aswan-plaza-corniche")).not.toHaveProperty("price");
+    expect(find("egypt-2027:evidence:aswan-plaza-partial-rate")?.claim).toContain("três noites");
+  });
+
+  it("loads seven official emergency contacts with sources and explicit reconfirmation requirements", () => {
+    const loaded = loadEgypt();
+    const contacts = loaded.dataset!.records.filter((record) => record.type === "EmergencyContact");
+    expect(contacts).toHaveLength(7);
+    const find = (id: string) => contacts.find((record) => record.id === id);
+    expect(find("egypt-2027:emergency-contact:police")).toMatchObject({ phone: "122", contact_kind: "official", verification_date: "2026-12-16" });
+    expect(find("egypt-2027:emergency-contact:ambulance")).toMatchObject({ phone: "123", contact_kind: "official" });
+    expect(find("egypt-2027:emergency-contact:fire")).toMatchObject({ phone: "180", contact_kind: "official" });
+    expect(find("egypt-2027:emergency-contact:tourist-police")).toMatchObject({ phone: "126", contact_kind: "official" });
+    expect(find("egypt-2027:emergency-contact:tourism-hotline")).toMatchObject({ phone: "19654", contact_kind: "official" });
+    expect(find("egypt-2027:emergency-contact:brazil-embassy-cairo")?.channels).toContainEqual(expect.objectContaining({ type: "form", value: "https://ec-cairo.itamaraty.gov.br/" }));
+    expect(find("egypt-2027:emergency-contact:itamaraty-consular-duty")?.channels).toContainEqual(expect.objectContaining({ type: "phone", value: "+55 61 98260-0610" }));
+    expect(contacts.every((record) => (record.availability as Record<string, unknown> | undefined)?.status === "requires_verification")).toBe(true);
   });
 
   it("loads the Giza and Sphinx attraction as one editorial fiche over distinct Places and the planned Activity", () => {

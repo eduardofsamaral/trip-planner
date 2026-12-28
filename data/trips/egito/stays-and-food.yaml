@@ -18,6 +18,47 @@ records:
     opening_hours_note: "Diretórios divergem entre 07h–01h e 09h–00h; o site oficial consultado não confirma horário. Confirmar antes da visita."
     price_level: unknown
     certainty: fact
+
+  - id: egypt-2027:restaurant:nubian-dreams
+    type: Restaurant
+    name: Nubian Dreams Restaurant & Café
+    place: { scope: shared, type: Place, id: place:locality:nubian-dreams-restaurant-cafe }
+    area: { scope: shared, type: Place, id: place:district:elephantine-island }
+    phone: "+20 11 1554 3346"
+    opening_hours_note: "Fontes divergem: Restaurant Guru lista 24 horas, Open Travel Guide não publica horário e Tripadvisor apresenta informação inconsistente. Confirmar diretamente; não tratar 24 horas como garantido."
+    price_level: unknown
+    certainty: fact
+  - id: egypt-2027:restaurant:sofra-luxor
+    type: Restaurant
+    name: Sofra Restaurant & Café
+    place: { scope: shared, type: Place, id: place:locality:sofra-restaurant-cafe }
+    area: { scope: shared, type: Place, id: place:district:el-manshiya-luxor }
+    phone: "+20 95 235 9752"
+    specialties: [Culinária egípcia indicada por fontes secundárias; menu atual não confirmado]
+    opening_hours_note: "Abertura indicada diariamente às 11h; fontes divergem entre fechamento às 23h e 00h. Confirmar diretamente."
+    price_level: unknown
+    certainty: fact
+  - id: egypt-2027:stay:tahrir-plaza-suites
+    type: Stay
+    name: Tahrir Plaza Suites
+    place: { scope: shared, type: Place, id: place:city:cairo-giza }
+    stay_type: hotel
+    certainty: suggestion
+    priority: recommended
+  - id: egypt-2027:stay:grand-city-palace
+    type: Stay
+    name: Grand City Palace Hotel
+    place: { scope: shared, type: Place, id: place:city:cairo-giza }
+    stay_type: hotel
+    certainty: suggestion
+    priority: alternative
+  - id: egypt-2027:stay:aswan-plaza-corniche
+    type: Stay
+    name: Aswan Plaza Corniche Hotel
+    place: { scope: shared, type: Place, id: place:city:aswan }
+    stay_type: hotel
+    certainty: estimate
+    priority: alternative
   - id: egypt-2027:stay:obelisk-nile-hotel
     type: Stay
     name: Obelisk Nile Hotel

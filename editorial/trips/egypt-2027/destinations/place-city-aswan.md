@@ -107,6 +107,107 @@ records:
       suitability: Alternativa de menor adequação territorial; não substituir a prioridade por localização central sem comparar o custo e tempo dos táxis.
       area_label: Sul do centro / Museu Núbio
     classification: less_suitable
+
+  - id: egypt-2027:editorial:nubian-culinary-experience
+    type: FoodEditorial
+    title: Culinária núbia, guisados e pão gourrasa
+    summary: A culinária núbia reflete tradições comunitárias do sul do Egito e do vale do Nilo; não há um prato único que represente toda a região.
+    subject_refs:
+      - scope: trip
+        type: FoodExperience
+        id: egypt-2027:food-experience:nubian-culinary-experience
+      - scope: shared
+        type: Place
+        id: place:city:aswan
+    media_refs:
+      - scope: trip
+        type: MediaUsage
+        id: egypt-2027:media-usage:nubian-culinary-experience
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:nubian-dreams-menu
+    sections:
+      context: Culinária regional · Aswan.
+      consumption: Combinar a refeição com visita contratada com anfitriões locais; não fotografar moradores sem consentimento.
+      caveats:
+        - Nubian Dreams Restaurant & Café ou Kush Nubian Restaurant, na Ilha Elefantina, são pistas de busca; pratos individuais e menu atual não estão confirmados.
+        - A fotografia é de um café da manhã no Arti ka Hotel & Restaurant em 2021; não representa o Nubian Dreams nem comprova seu menu.
+  - id: egypt-2027:editorial:karkadeh
+    type: FoodEditorial
+    title: Karkadeh (كركديه)
+    summary: Infusão muito difundida no Egito, frequentemente associada à hospitalidade e servida quente ou fria.
+    subject_refs:
+      - scope: trip
+        type: FoodExperience
+        id: egypt-2027:food-experience:karkadeh
+      - scope: shared
+        type: Place
+        id: place:city:aswan
+    media_refs:
+      - scope: trip
+        type: MediaUsage
+        id: egypt-2027:media-usage:karkadeh
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:karkadeh-upper-egypt-terroir
+    sections:
+      context: Bebida tradicional egípcia · Aswan e Alto Egito.
+      consumption: Perguntar se é preparado na hora e se contém açúcar.
+      caveats:
+        - Cafés e restaurantes em Aswan são pistas gerais; não foi localizada confirmação de karkadeh no menu de um estabelecimento específico.
+  - id: egypt-2027:editorial:nubian-dreams
+    type: RestaurantEditorial
+    title: Nubian Dreams Restaurant & Café
+    summary: Restaurante/café de perfil egípcio-núbio na Ilha Elefantina, próximo à balsa pública.
+    subject_refs:
+      - scope: trip
+        type: Restaurant
+        id: egypt-2027:restaurant:nubian-dreams
+      - scope: shared
+        type: Place
+        id: place:city:aswan
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:nubian-dreams-menu
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:nubian-dreams-operations
+    sections:
+      context: A culinária núbia/egípcia é indicada por listagens secundárias; pratos individuais e menu atual não estão confirmados.
+      location_access: Ilha Elefantina, próximo à balsa pública. A travessia depende do serviço de barco público.
+      suitability: Confirmar funcionamento diretamente e verificar a última travessia antes de jantar; não tratar o horário de 24 horas como garantido.
+  - id: egypt-2027:editorial:aswan-plaza-corniche
+    type: StayEditorial
+    title: Aswan Plaza Corniche Hotel
+    summary: Alternativa de localização central, mas o snapshot de preço cobre apenas três das quatro noites planejadas.
+    subject_refs:
+      - scope: trip
+        type: Stay
+        id: egypt-2027:stay:aswan-plaza-corniche
+      - scope: shared
+        type: Place
+        id: place:city:aswan
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:aswan-plaza-partial-rate
+    sections:
+      profile: Candidato na Corniche central de Aswan, próximo a mercado e estação.
+      area_label: Corniche El Nile · Aswan, Egito
+      location_and_surroundings: Corniche central, Kornish Al Nile; validar percurso real até estação, souk e pickup.
+      advantages:
+        - Localização central e próxima a serviços cotidianos.
+      limitations:
+        - O snapshot Axel registra US$ 399 para 01–04/03/2027, três noites; não cobre o bloco completo de quatro noites.
+        - Categoria dupla, banheiro privativo e climatização não foram confirmados para a tarifa parcial.
+        - A fonte relata reformas, piscina rooftop fechada, ruído de tráfego e interiores datados.
+        - A listagem menciona exigência de certidão para casais; confirmar por escrito se aplicável a hóspedes estrangeiros, sem inferir regra legal.
+      conditions: Não extrapolar o valor de três noites para a quarta. Reabrir disponibilidade, total, categoria, taxas, cancelamento e condição da propriedade.
+      suitability: Alternativa de comparação; não é cotação elegível para o bloco completo até que a quarta noite e os requisitos eliminatórios sejam confirmados.
+    classification: alternative
 ---
 
 # Aswan

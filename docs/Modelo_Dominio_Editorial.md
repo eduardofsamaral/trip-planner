@@ -26,7 +26,7 @@ Cada fato tem uma única fonte de verdade. Entidades de domínio guardam identid
 ## Contrato por família
 
 - **AttractionEditorial:** observação, experiência, acesso, precauções e integração no roteiro são editoriais. Duração típica (`typical_visit_duration`), melhor janela (`best_visit_window`) e referências de custo (`cost_refs`) são atributos próprios fora de `sections`. `Activity.duration_minutes` continua representando uma atividade concreta planejada.
-- **FoodEditorial:** contexto cultural, experiência de consumo e ressalvas são editoriais. Categoria, ingredientes, alergênicos, período e locais onde encontrar pertencem a `FoodExperience`.
+- **FoodEditorial:** contexto cultural, experiência de consumo e ressalvas são editoriais. Categoria, ingredientes, alergênicos, período e locais onde encontrar pertencem a `FoodExperience`. A ficha pode também referenciar o `Place` da cidade-base como contexto geográfico, sem copiar atributos da localidade.
 - **RestaurantEditorial:** contexto, adequação e orientação de acesso podem ser editoriais. Especialidades, área, endereço, horários, pagamentos e classificação de preço pertencem ao domínio; preços observados são `BudgetItem` referenciados por `price_refs`.
 - **StayEditorial:** perfil, área pesquisada, vantagens, limitações, serviços e adequação permanecem editoriais no contrato vigente. Não inferir nem projetar `Stay.area` sem uma migração aprovada de ponta a ponta.
 - **CityEditorial:** identidade, atmosfera, patrimônio, experiências e papel no percurso permanecem editoriais.

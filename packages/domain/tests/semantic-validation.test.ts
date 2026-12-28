@@ -355,6 +355,14 @@ describe("validateDomain — approved Egypt cross-record contracts", () => {
     expect(validateDomain(valid([editorial])).map(x => x.code)).toContain("editorial-subject-type");
   });
 
+  it("allows FoodEditorial to reference a city Place but still requires FoodExperience", () => {
+    const food = typed("FoodExperience", "egypt:food:koshari");
+    const city = { scope: "shared" as const, type: "Place", id: "place:city:cairo" };
+    const editorial = { scope: "trip" as const, type: "FoodEditorial", id: "egypt:editorial:koshari", subject_refs: [food, city] };
+    expect(validateDomain(valid([editorial])).map(x => x.code)).not.toContain("editorial-subject-type");
+    expect(validateDomain(valid([{ ...editorial, subject_refs: [city] }])).map(x => x.code)).toContain("editorial-food-experience-required");
+  });
+
   it("leaves canonical-field duplication to the editorial JSON Schema contract", () => {
     const food = { scope: "trip" as const, type: "FoodExperience", id: "egypt:food:koshari", name: "Koshari", category: "dish", ingredients: ["arroz", "lentilha"], allergens: ["glúten"], meal_period: "lunch" };
     const editorial = { scope: "trip" as const, type: "FoodEditorial", id: "egypt:editorial:koshari", subject_refs: [typed("FoodExperience", food.id)], sections: { context: "Contexto cultural do prato." } };
