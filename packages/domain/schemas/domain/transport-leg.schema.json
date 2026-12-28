@@ -94,6 +94,79 @@
       "items": {
         "$ref": "../common/reference.schema.json"
       }
+    },
+    "operator": {
+      "type": "string",
+      "minLength": 1
+    },
+    "segment_duration_minutes": {
+      "type": "integer",
+      "exclusiveMinimum": 0
+    },
+    "door_to_door_duration_minutes": {
+      "type": "integer",
+      "exclusiveMinimum": 0
+    },
+    "distance_km": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "operational_alert": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 180
+    },
+    "evidence_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "../common/reference.schema.json"
+      }
+    },
+    "duration_scope": {
+      "enum": [
+        "segment",
+        "door_to_door"
+      ]
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "anyOf": [
+          {
+            "required": [
+              "operator"
+            ]
+          },
+          {
+            "required": [
+              "segment_duration_minutes"
+            ]
+          },
+          {
+            "required": [
+              "door_to_door_duration_minutes"
+            ]
+          },
+          {
+            "required": [
+              "distance_km"
+            ]
+          },
+          {
+            "required": [
+              "operational_alert"
+            ]
+          }
+        ]
+      },
+      "then": {
+        "required": [
+          "certainty",
+          "evidence_refs"
+        ]
+      }
+    }
+  ]
 }
