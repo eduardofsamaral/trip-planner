@@ -38,7 +38,7 @@ test("renders canonical Egypt data using the existing site design system", async
   const abuSimbel = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" }).first();
   await expect(abuSimbel.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Diariamente · 06h–17h");
   await expect(abuSimbel.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Última entrada: 16h");
-  await expect(abuSimbel.locator('[data-indicator="duration"] .atlas-indicator__value')).toHaveText("1.5–2 h");
+  await expect(abuSimbel.locator('[data-indicator="duration"] .atlas-indicator__value')).toHaveText("1h30–2h");
   await expect(abuSimbel.locator('[data-indicator="admission"] .atlas-indicator__label')).toHaveText("Ingresso");
   await expect(abuSimbel.locator('[data-indicator="duration"] .atlas-indicator__icon')).toHaveAttribute("src", /timer\\.svg$/);
   await expect(gemAttraction).not.toContainText("Estimated Duration");
