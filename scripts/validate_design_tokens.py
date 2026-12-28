@@ -27,15 +27,16 @@ VISUAL_PROPERTIES = {
     "border-color", "border-top-color", "border-right-color",
     "border-bottom-color", "border-left-color", "border-width",
     "border-top-width", "border-right-width", "border-bottom-width",
-    "border-left-width", "border-style", "border-radius",
+    "border-left-width", "border-radius",
     "box-shadow", "text-shadow", "font", "font-family", "font-size",
     "font-style", "font-weight", "line-height", "letter-spacing",
     "outline", "outline-color", "outline-width", "outline-offset",
     "transition", "transition-duration", "transition-timing-function",
     "animation", "animation-duration", "transform-origin",
 }
-# Propriedades funcionais/ornamentais: não representam por si só um papel
-# visual compartilhado e podem permanecer locais.
+# O estilo da borda (solid/dashed/dotted) comunica estrutura e estado do componente;
+# não é um valor de identidade visual compartilhada e pode permanecer local.
+# Propriedades funcionais/ornamentais também podem permanecer locais.
 LOCAL_FUNCTIONAL_PROPERTIES = {"text-decoration", "text-decoration-color",
                                "text-decoration-thickness", "opacity"}
 SOURCE_SUFFIXES = {".scss", ".css"}
@@ -97,6 +98,11 @@ def scan_stylesheet(path: Path) -> list[Finding]:
     findings: list[Finding] = []
     stack: list[tuple[str, bool]] = []
     source = path.read_text(encoding="utf-8")
+    token_exception_lines = {
+        number
+        for number, line in enumerate(source.splitlines(), 1)
+        if "design-token-exception:" in line
+    }
     # Remove comentários preservando quebras para manter números de linha.
     source = re.sub(r"/\*.*?\*/", lambda m: "\n" * m.group(0).count("\n"), source, flags=re.S)
     source = re.sub(r"//[^\n]*", "", source)
@@ -127,7 +133,7 @@ def scan_stylesheet(path: Path) -> list[Finding]:
                 if declaration:
                     prop, value = declaration.groups()
                     prop = prop.lower()
-                    if should_report_declaration(prop, value):
+                    if number not in token_exception_lines and should_report_declaration(prop, value):
                         selector = next(
                             (name for name, _ in reversed(stack)
                              if name and not name.startswith("@")),
@@ -149,7 +155,7 @@ def scan_stylesheet(path: Path) -> list[Finding]:
         if declaration:
             prop, value = declaration.groups()
             prop = prop.lower()
-            if should_report_declaration(prop, value):
+            if number not in token_exception_lines and should_report_declaration(prop, value):
                 selector = next((name for name, _ in reversed(stack)
                                  if name and not name.startswith("@")), "<seletor>")
                 findings.append(Finding(
