@@ -33,7 +33,7 @@
 }
 .trip-bases--route > .trip-base {
   box-sizing: border-box;
-  flex: 0 0 min(420px, 78%);
+  flex: 0 0 clamp(280px, 72%, 720px);
   width: auto;
   min-width: 0;
   max-width: none;
