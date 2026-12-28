@@ -138,9 +138,10 @@ const cityBasePanels = bases.map((base) => {
     ) ??
     cityEditorialItems.find((item) => item.title === base.title);
   const regions = regionEditorialItems
-    .filter((item) =>
-      Array.isArray(item.subject_refs) &&
-      item.subject_refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id),
+    .filter(
+      (item) =>
+        Array.isArray(item.subject_refs) &&
+        item.subject_refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id),
     )
     .map((item) => {
       const imageUsage = Array.isArray(item.media_refs)
@@ -151,7 +152,8 @@ const cityBasePanels = bases.map((base) => {
       return {
         id: String(item.id),
         name: String(item.title),
-        role: item.role as "primary" | "alternative" | "conditional" | "not_recommended" | "experience",
+        role: item.role as
+          "primary" | "alternative" | "conditional" | "not_recommended" | "experience",
         area: typeof item.area === "string" ? item.area : undefined,
         profile: typeof item.profile === "string" ? item.profile : undefined,
         summary: typeof item.summary === "string" ? item.summary : undefined,
@@ -159,7 +161,15 @@ const cityBasePanels = bases.map((base) => {
         convenience: typeof item.convenience === "string" ? item.convenience : undefined,
         tradeoff: typeof item.tradeoff === "string" ? item.tradeoff : undefined,
         details: typeof item.details === "string" ? item.details : undefined,
-        ...(imageUsage ? { image: { src: imageUsage.uri, alt: imageUsage.alt, credit: [imageUsage.credit, imageUsage.license].filter(Boolean).join(" · ") } } : {}),
+        ...(imageUsage
+          ? {
+              image: {
+                src: imageUsage.uri,
+                alt: imageUsage.alt,
+                credit: [imageUsage.credit, imageUsage.license].filter(Boolean).join(" · "),
+              },
+            }
+          : {}),
       };
     });
   const attractions = attractionItems.filter((item) => {
