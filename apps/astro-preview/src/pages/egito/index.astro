@@ -128,7 +128,6 @@ const gallery = media
   .filter((item) => item.role === "gallery" && (item.position ?? 0) > 1)
   .sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
 const cityEditorialItems = editorialItems.filter((item) => item.type === "CityEditorial");
-const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
 const emergencyContacts = domainRecords.filter((record) => record.type === "EmergencyContact");
 const transversalItems = editorialItems.filter((item) =>
   ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)),
