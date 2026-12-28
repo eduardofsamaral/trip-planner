@@ -23,7 +23,12 @@ const sections = item.sections ?? {};
 const stayPriority = priority ?? classification("recommended");
 ---
 
-<EntityCard className="stay-card" classification={item.classification ?? "unclassified"} ariaLabel={item.title} testId="editorial-card-StayEditorial">
+<EntityCard
+  className="stay-card"
+  classification={item.classification ?? "unclassified"}
+  ariaLabel={item.title}
+  testId="editorial-card-StayEditorial"
+>
   <div class="stay-card__top">
     <figure class:list={["stay-card__photo", !images[0] && "stay-card__photo--fallback"]}>
       {images[0] ? (
@@ -72,15 +77,15 @@ const stayPriority = priority ?? classification("recommended");
         <div class="stay-card__facts">
           {details.map(([key, value]) => (
             <InfoSection title={titleFor(key)} className="stay-card__fact">
-                {Array.isArray(value) ? (
-                  <ul>
-                    {plainLines(value).map((line) => (
-                      <li>{line}</li>
-                    ))}
-                  </ul>
-                ) : (
-                  plainLines(value).map((line) => <p>{line}</p>)
-                )}
+              {Array.isArray(value) ? (
+                <ul>
+                  {plainLines(value).map((line) => (
+                    <li>{line}</li>
+                  ))}
+                </ul>
+              ) : (
+                plainLines(value).map((line) => <p>{line}</p>)
+              )}
             </InfoSection>
           ))}
         </div>

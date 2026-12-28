@@ -28,7 +28,11 @@ const {
 } = Astro.props;
 ---
 
-<EntityCard className="restaurant-card restaurant-card--compact" ariaLabel={item.title} testId="editorial-card-RestaurantEditorial">
+<EntityCard
+  className="restaurant-card restaurant-card--compact"
+  ariaLabel={item.title}
+  testId="editorial-card-RestaurantEditorial"
+>
   <div class="restaurant-card__restaurant-overview">
     <figure
       class:list={["restaurant-card__photo", !images[0] && "restaurant-card__photo--fallback"]}
@@ -85,15 +89,15 @@ const {
         <div class="restaurant-card__details">
           {details.map(([key, value]) => (
             <InfoSection title={titleFor(key)} className="restaurant-card__detail">
-                {Array.isArray(value) ? (
-                  <ul>
-                    {plainLines(value).map((line) => (
-                      <li>{line}</li>
-                    ))}
-                  </ul>
-                ) : (
-                  plainLines(value).map((line) => <p>{line}</p>)
-                )}
+              {Array.isArray(value) ? (
+                <ul>
+                  {plainLines(value).map((line) => (
+                    <li>{line}</li>
+                  ))}
+                </ul>
+              ) : (
+                plainLines(value).map((line) => <p>{line}</p>)
+              )}
             </InfoSection>
           ))}
         </div>

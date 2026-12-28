@@ -1040,7 +1040,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   }
 }
 
-/* Fichas gastronômicas: identidade própria para pratos e estabelecimentos *//* ClassificationBadge: apresentação compacta compartilhada para rótulos de classificação. */
+/* Fichas gastronômicas: identidade própria para pratos e estabelecimentos */ /* ClassificationBadge: apresentação compacta compartilhada para rótulos de classificação. */
 .atlas-classification-badge {
   display: inline-flex;
   flex: 0 1 auto;
@@ -1139,8 +1139,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 }
 
 /* Restaurantes: estrutura e estilos próprios; apenas tokens semânticos são compartilhados. */
-
-
 
 /* Transporte — resumo compacto e fichas editoriais */
 .transport-summary {
@@ -1784,8 +1782,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 }
 
 /* Accommodation comparison cards — Cycle 3 */
-
-
 
 /* Ciclo 3 — apresentação de regiões e hospedagens */
 .region-card-list {

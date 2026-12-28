@@ -119,15 +119,15 @@ const imageCredit = [image?.credit, image?.license]
           <div class="food-card__details">
             {details.map(([key, value]) => (
               <InfoSection title={titleFor(key)} className="food-card__detail">
-                  {Array.isArray(value) ? (
-                    <ul>
-                      {plainLines(value).map((line) => (
-                        <li>{line}</li>
-                      ))}
-                    </ul>
-                  ) : (
-                    plainLines(value).map((line) => <p>{line}</p>)
-                  )}
+                {Array.isArray(value) ? (
+                  <ul>
+                    {plainLines(value).map((line) => (
+                      <li>{line}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  plainLines(value).map((line) => <p>{line}</p>)
+                )}
               </InfoSection>
             ))}
           </div>

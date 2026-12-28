@@ -212,15 +212,15 @@ const indicators = [
       <div class="experience-card__details">
         {details.map(([key, value]) => (
           <InfoSection title={titleFor(key)} titleTag="h5" className="experience-card__detail">
-              {Array.isArray(value) ? (
-                <ul>
-                  {plainLines(value).map((line) => (
-                    <li>{line}</li>
-                  ))}
-                </ul>
-              ) : (
-                plainLines(value).map((line) => <p>{line}</p>)
-              )}
+            {Array.isArray(value) ? (
+              <ul>
+                {plainLines(value).map((line) => (
+                  <li>{line}</li>
+                ))}
+              </ul>
+            ) : (
+              plainLines(value).map((line) => <p>{line}</p>)
+            )}
           </InfoSection>
         ))}
       </div>
