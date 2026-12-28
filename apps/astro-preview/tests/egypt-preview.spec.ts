@@ -25,6 +25,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByText("Downtown Cairo").first()).toBeVisible();
   await expect(page.getByText("Corniche El Nile · Aswan, Egito").first()).toHaveCount(1);
   await expect(page.getByTestId("editorial-validation-preview")).toHaveCount(0);
+  await expect(page.getByText("Fichas em validação — não publicáveis", { exact: true })).toHaveCount(0);
 
   await expect(page.locator(".site-header")).toBeVisible();
   await expect(page.locator(".site-title")).toHaveText("Atlas Pessoal de Viagens");
