@@ -40,6 +40,54 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   await expect(page.getByTestId("day-trip-summary-card").first()).toContainText("Dia inteiro");
   await expect(page.getByTestId("day-trip-summary-card").first()).toContainText("Roteiro principal");
   await expect(page.getByTestId("day-trip-summary-card").nth(1)).toContainText("Extensão opcional");
+  await expect(page.getByTestId("day-trip-card")).toHaveCount(2);
+  const meknesLink = page.getByTestId("day-trip-summary-card").first().getByRole("link", { name: "Ver detalhes da excursão" });
+  const meknesTarget = (await meknesLink.getAttribute("href"))!.slice(1);
+  await meknesLink.click();
+  await expect(page).toHaveURL(new RegExp(`\\${meknesTarget.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\  await expect(page.getByTestId("day-trip-summary-card").nth(1)).toContainText("Extensão opcional");")}import AxeBuilder from "@axe-core/playwright";
+import { expect, test } from "@playwright/test";
+
+test("renders Morocco from structured aggregates with bases, circuit and editorial fiches", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto("marrocos/");
+
+  await expect(page).toHaveTitle(/Marrocos — Preview Astro/);
+  await expect(page.getByRole("heading", { name: "Marrocos", level: 1 })).toBeVisible();
+  await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
+  await expect(page.getByTestId("preview-status")).toContainText("23 fichas editoriais migradas");
+  await expect(page.getByTestId("preview-status")).toContainText("5 unidades permanecem pendentes");
+  await expect(page.getByTestId("editorial-content")).toBeVisible();
+
+  await expect(page.locator(".trip-bases .trip-base")).toHaveCount(5);
+  const routeTrack = page.getByTestId("intercity-route");
+  await expect(routeTrack).toHaveAttribute("role", "region");
+  await expect(routeTrack).toHaveAttribute("aria-roledescription", "carrossel");
+  await expect(routeTrack.locator(".trip-base")).toHaveCount(5);
+  await expect(routeTrack.locator(".trip-transfer")).toHaveCount(0);
+  await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(2);
+  const routeLayout = await routeTrack.evaluate((element) => {
+    const style = getComputedStyle(element);
+    const items = Array.from(element.children) as HTMLElement[];
+    const viewport = element.getBoundingClientRect();
+    const next = items[1]?.getBoundingClientRect();
+    return { direction: style.flexDirection, alignment: style.alignItems, overflow: element.scrollWidth > element.clientWidth, widths: items.map((item) => Math.round(item.getBoundingClientRect().width)), order: items.map((item) => item.getAttribute("data-route-item")), nextItemPeeks: Boolean(next && next.left < viewport.right && next.right > viewport.right), scrollbar: style.scrollbarWidth };
+  });
+  expect(routeLayout.direction).toBe("row");
+  expect(routeLayout.alignment).toBe("stretch");
+  expect(routeLayout.overflow).toBe(true);
+  expect(routeLayout.widths.filter((_, index) => routeLayout.order[index] !== "transfer").every((width) => width >= 360)).toBe(true);
+  expect(routeLayout.order).toEqual(["base", "circuit", "base", "base", "base"]);
+  expect(routeLayout.nextItemPeeks).toBe(true);
+  expect(routeLayout.scrollbar).toBe("none");
+  await expect(page.locator(".trip-timeline__item")).toHaveCount(20);
+  await expect(page.getByTestId("day-trip-overview")).toBeVisible();
+  await expect(page.getByTestId("day-trip-summary-card")).toHaveCount(2);
+  await expect(page.getByTestId("day-trip-summary-card").first()).toContainText("Fez → Meknes → Fez");
+  await expect(page.getByTestId("day-trip-summary-card").first()).toContainText("Dia inteiro");
+  await expect(page.getByTestId("day-trip-summary-card").first()).toContainText("Roteiro principal");
+));
+  await expect(page.locator(`[id="${meknesTarget}"]`)).toBeVisible();
+  await expect(page.locator(`[id="${meknesTarget}"]`)).toHaveAttribute("data-testid", "day-trip-card");
   await expect(page.locator(".experience-card")).toHaveCount(16);
   await expect(page.locator(".food-card")).toHaveCount(2);
   await expect(page.locator(".restaurant-card")).toHaveCount(1);
