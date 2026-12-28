@@ -446,6 +446,10 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
     getComputedStyle(gallery).gridTemplateColumns.split(" ").length,
   );
   expect(mobileGalleryColumns).toBe(1);
+  const regionGridColumns = await page.locator("#city-base-panel-cairo-gize .astro-region-section__grid").evaluate((grid) =>
+    getComputedStyle(grid).gridTemplateColumns.split(" ").length,
+  );
+  expect(regionGridColumns).toBe(1);
   const dimensions = await page.evaluate(() => ({
     viewport: document.documentElement.clientWidth,
     content: document.documentElement.scrollWidth,
