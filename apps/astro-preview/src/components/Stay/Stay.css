@@ -216,6 +216,7 @@
 .stay-card__indicator-notes strong { color: var(--ds-semantic-color-text-primary); }
 
 
-/* O disclosure encosta ao limite inferior do card, sem padding residual do EntityCard. */
+/* Mantém respiro entre a imagem/conteúdo e o separador, sem espaço após o disclosure. */
+.stay-card__top { margin-bottom: .8rem; }
 .entity-card.stay-card { padding-bottom: 0; }
 .stay-card .stay-card__more { margin-bottom: 0; }
