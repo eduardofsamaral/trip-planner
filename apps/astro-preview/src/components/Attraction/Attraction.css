@@ -191,8 +191,7 @@
 .experience-card--image-first > .experience-card__photo--wide {
   width: calc(100% + 2 * clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl)));
   max-width: none;
-  margin: 0 0 0
-    calc(-1 * clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl)));
+  margin: 0 0 0 calc(-1 * clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl)));
 
   img {
     display: block;
