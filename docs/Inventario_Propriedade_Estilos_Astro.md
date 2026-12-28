@@ -155,3 +155,21 @@ Antes de mover/remover uma regra de `editorial-contracts.css` ou `preview-compon
 7. verificar visualmente Egito e Marrocos em desktop e mobile antes de remover o bloco global.
 
 A coexistência de seletores homônimos nos dois renderers é esperada durante a migração e não é motivo para criar dependência entre eles.
+
+
+### 9.6 Comparação preliminar de blocos entre CSS Astro
+
+Foi feita uma comparação sintática de regras simples entre cada folha de componente e as duas folhas globais Astro. A contagem abaixo considera correspondências exatas de seletor + corpo de declaração e colisões de seletor com corpo diferente. É um filtro para orientar revisão, não uma substituição de parser CSS: regras aninhadas, grupos de seletores, comentários e contexto de media query exigem conferência no arquivo original.
+
+| Folha de componente | Regras idênticas encontradas nas globais | Colisões de seletor com declarações diferentes | Leitura |
+|---|---:|---:|---|
+| Attraction | 58 | 28 | Duplicação e divergência em `.experience-card*`; requer consolidar a propriedade e preservar breakpoints/estados |
+| City | 22 | 25 | Regras repetidas e variantes responsivas concorrentes em `.trip-city-chapter*` |
+| IntercityRoute | 0 | 0 | Não apareceu correspondência exata nessa comparação; nomes compartilhados não significam que o bloco seja duplicado |
+| Food | 72 | 40 | Duplicação relevante, mas há diferenças de layout, imagem e detalhes; não remover blocos globais em lote cego |
+| Restaurant | 64 | 117 | Muitas colisões, inclusive variantes responsivas e regras de cabeçalho; risco alto de regressão |
+| Stay | 92 | 133 | Muitas colisões, incluindo estrutura de foto, topo, detalhes e notas de pesquisa; risco alto de regressão |
+
+A ordem atual em `global.css` importa `editorial-contracts.css` antes de `preview-components.css`. Os CSS locais são importados pelos componentes Astro. Como existem declarações repetidas e divergentes, a migração precisa registrar o estilo efetivo renderizado antes de retirar regras. Não basta comparar nomes de classe nem copiar um bloco isolado.
+
+**Ordem sugerida de execução após o inventário:** começar por um domínio de escopo fechado com consumidor Astro inequívoco; tratar Food, Restaurant e Stay em lote coordenado, porque compartilham Chip/InfoSection e têm grande quantidade de colisões; tratar City e Attraction com snapshots/validação visual próprios; não mexer na implementação Liquid nessa etapa.
