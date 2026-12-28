@@ -16,7 +16,7 @@ interface RouteItem {
 
 interface DisplayRouteItem extends Omit<RouteItem, "kind"> {
   kind: "base" | "circuit" | "connection";
-  onwardTransfer?: RouteItem;
+  incomingTransfer?: RouteItem;
 }
 
 interface Props {
@@ -26,16 +26,18 @@ interface Props {
 
 const { items, label = "Sequência geográfica de cidades-base e deslocamentos" } = Astro.props;
 const cards: DisplayRouteItem[] = [];
+let pendingTransfer: RouteItem | undefined;
 for (const item of items) {
   if (item.kind === "transfer") {
-    const previous = cards[cards.length - 1];
-    if (previous) previous.onwardTransfer = item;
+    pendingTransfer = item;
     continue;
   }
-  cards.push(item as DisplayRouteItem);
+  cards.push({ ...item, incomingTransfer: pendingTransfer } as DisplayRouteItem);
+  pendingTransfer = undefined;
 }
 ---
-<div class="trip-bases trip-bases--route" role="region" aria-roledescription="carrossel" aria-label={label} tabindex="0" data-testid="intercity-route">
+<div class="intercity-route-carousel" data-carousel="intercity">
+  <div class="trip-bases trip-bases--route" role="region" aria-roledescription="carrossel" aria-label={label} tabindex="0" data-testid="intercity-route">
   {cards.map((item) => (
     <article class:list={["trip-base", item.kind === "circuit" && "trip-base--circuit", item.kind === "connection" && "trip-base--connection"]} data-route-item={item.kind} data-route-id={item.id}>
       <div class="trip-base__topline">
@@ -44,14 +46,39 @@ for (const item of items) {
       </div>
       <h3>{item.title}</h3>
       {item.description && <p>{item.description}</p>}
-      {item.onwardTransfer && (
+      {item.incomingTransfer && (
         <footer class="trip-base__transfer" data-testid="route-transfer-caption">
-          <span class="trip-base__transfer-label">{item.onwardTransfer.label ?? "Próximo deslocamento"}</span>
-          <strong>{item.onwardTransfer.route ?? item.onwardTransfer.title}</strong>
-          {item.onwardTransfer.detail && <span>{item.onwardTransfer.detail}</span>}
-          {item.onwardTransfer.status && <small>{item.onwardTransfer.status}</small>}
+          <span class="trip-base__transfer-label">Deslocamento</span>
+          <strong>{item.incomingTransfer.icon && <span class="trip-base__transfer-icon" aria-hidden="true">{item.incomingTransfer.icon}</span>}{item.incomingTransfer.route ?? item.incomingTransfer.title}</strong>
+          {item.incomingTransfer.detail && <span>{item.incomingTransfer.detail}</span>}
+          {item.incomingTransfer.status && <small>{item.incomingTransfer.status}</small>}
         </footer>
       )}
     </article>
   ))}
+  </div>
+  <nav class="horizontal-carousel-controls" aria-label="Navegação dos deslocamentos">
+    <button type="button" data-carousel-prev aria-label="Etapa anterior" disabled>‹</button>
+    <button type="button" data-carousel-next aria-label="Próxima etapa">›</button>
+  </nav>
 </div>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-carousel="intercity"]').forEach((carousel) => {
+    const track = carousel.querySelector<HTMLElement>('[data-testid="intercity-route"]');
+    const previous = carousel.querySelector<HTMLButtonElement>('[data-carousel-prev]');
+    const next = carousel.querySelector<HTMLButtonElement>('[data-carousel-next]');
+    if (!track || !previous || !next) return;
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth;
+      previous.disabled = track.scrollLeft <= 1;
+      next.disabled = track.scrollLeft >= max - 1;
+      carousel.classList.toggle('is-scrollable', max > 1);
+    };
+    previous.addEventListener('click', () => track.scrollBy({ left: -track.clientWidth * 0.8, behavior: 'smooth' }));
+    next.addEventListener('click', () => track.scrollBy({ left: track.clientWidth * 0.8, behavior: 'smooth' }));
+    track.addEventListener('scroll', update, { passive: true });
+    new ResizeObserver(update).observe(track);
+    update();
+  });
+</script>
