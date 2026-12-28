@@ -205,3 +205,10 @@ A leitura do markup das páginas Astro mostrou que nem todo seletor relacionado 
 ### Limite operacional desta rodada
 
 A integração GitHub disponível nesta execução permite consultar e versionar arquivos, mas não oferece um ambiente local de build/browser para executar as suítes Astro, E2E e capturas de tela. Como o lote de Attraction/City tem risco de regressão visual e a cascata contém blocos divergentes, não foi feita remoção de CSS sem validação. A próxima etapa segura é disponibilizar execução de testes/preview (CI já configurada ou ambiente de desenvolvimento) e então migrar um subconjunto fechado, comparando desktop/mobile. Esta limitação não é evidência de que os testes passam.
+
+
+## 9.9 Diagnóstico da validação automatizada disponível (28/12/2026)
+
+A workflow `.github/workflows/astro-preview.yml` está ativa e contempla formatação, `npm run check`, build Astro, Playwright e verificações responsivas/acessibilidade. Entretanto, sua execução para esta branch depende de `workflow_dispatch` ou de um evento `pull_request` para `main`. A consulta das execuções associadas à branch não encontrou runs. A integração disponível nesta sessão permite consultar workflows e execuções, mas não expõe a ação de disparo manual; criar PR apenas para disparar CI contrariaria a decisão de não abrir PR sem autorização.
+
+**Resultado verificável:** não há evidência de build/testes passando nesta branch. A migração de CSS continua bloqueada pela necessidade de validar o resultado renderizado. Próximo passo operacional: executar manualmente a workflow no GitHub para esta branch, ou autorizar a abertura de PR (preferencialmente draft) para habilitar a validação por evento, antes de remover blocos globais.
