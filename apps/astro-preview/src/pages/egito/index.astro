@@ -270,10 +270,7 @@ const transportModeLabel = (value?: string) =>
           <p class="trip-hero__eyebrow">Atlas pessoal de viagens · Norte da África</p>
           <h1 id="trip-title">{trip.title}</h1>
           <p class="trip-hero__subtitle">Entre as pirâmides e o Vale do Nilo</p>
-          <p class="trip-hero__summary">
-            Uma rota pelo Cairo, Aswan e Luxor, com o Nilo como eixo e visitas organizadas a partir
-            de bases definidas.
-          </p>
+          {trip.summary && <p class="trip-hero__summary">{trip.summary}</p>}
           <div class="trip-summary-chips" aria-label="Resumo da viagem">
             <span
               class="atlas-chip"
