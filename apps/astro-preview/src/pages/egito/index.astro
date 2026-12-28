@@ -195,9 +195,6 @@ const budgetCategoryTotals = document.budgetCategoryTotals;
 const budget = budgetSummary;
 const budgetPartySize =
   typeof budgetSummary?.party_size === "number" ? `${budgetSummary.party_size} pessoas` : undefined;
-const budgetLabel = budget
-  ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · ${budgetPartySize ?? "grupo"}`
-  : "Não consolidado";
 const plannedStayGroups = visitGroups.filter(
   (group) =>
     ["base", "transit_connection", "independent_overnight"].includes(group.groupType) &&
@@ -241,6 +238,9 @@ const formatBudgetRange = (min: unknown, max: unknown) => {
   const amount = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 });
   return `${currencySymbol} ${amount.format(min)}–${amount.format(max)}`;
 };
+const budgetLabel = budget
+  ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · ${budgetPartySize ?? "grupo"}`
+  : "Não consolidado";
 const transportModeLabel = (value?: string) =>
   ({
     flight: "Aéreo",
