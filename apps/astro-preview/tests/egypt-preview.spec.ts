@@ -1,495 +1,459 @@
 import AxeBuilder from "@axe-core/playwright";
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test } from "@playwright/test";
 
-async function openEgyptPreview(page: Page) {
+test("renders canonical Egypt data using the existing site design system", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto("egito/");
-}
 
-test.describe("Egypt Astro preview", () => {
-  test("page identity, hero and site shell", async ({ page }) => {
-    await openEgyptPreview(page);
+  await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
+  await expect(page.locator(".trip-hero__summary")).toHaveText("Das pirâmides de Gizé aos templos do Alto Egito, esta viagem combina arqueologia, história, paisagens do Nilo e cultura núbia");
+  await expect(page.locator(".trip-hero__subtitle")).toHaveText("Entre as pirâmides e o Vale do Nilo");
+  const tripHero = page.locator(".trip-hero");
+  const tripHeroTitle = tripHero.locator("h1");
+  const tripHeroSubtitle = tripHero.locator(".trip-hero__subtitle");
+  const tripHeroSummary = tripHero.locator(".trip-hero__summary");
+  const [titleBounds, subtitleBounds, summaryBounds, heroCopyBounds] = await Promise.all([
+    tripHeroTitle.boundingBox(),
+    tripHeroSubtitle.boundingBox(),
+    tripHeroSummary.boundingBox(),
+    tripHero.locator(".trip-hero__copy").boundingBox(),
+  ]);
+  expect(titleBounds).not.toBeNull();
+  expect(subtitleBounds).not.toBeNull();
+  expect(summaryBounds).not.toBeNull();
+  expect(heroCopyBounds).not.toBeNull();
+  expect(subtitleBounds!.y - (titleBounds!.y + titleBounds!.height)).toBeGreaterThanOrEqual(10);
+  expect(summaryBounds!.width).toBeCloseTo(heroCopyBounds!.width, 0);
+  await expect(page).toHaveTitle("Egito | Atlas Pessoal de Viagens");
+  await expect(page.getByTestId("preview-status")).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Visão geral" })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Orçamento e premissas" })).toHaveCount(0);
+  await expect(page.getByTestId("emergency-contacts").getByRole("heading", { name: "Contatos de emergência" })).toBeVisible();
+  await expect(page.getByTestId("visa-migration-gap")).toHaveCount(0);
+  await expect(page.locator(".emergency-contact-card")).toHaveCount(7);
+  await expect(page.getByRole("link", { name: "122" })).toHaveAttribute("href", "tel:122");
+  await expect(page.getByRole("link", { name: "+55 61 98260-0610" })).toHaveAttribute("href", "tel:+5561982600610");
+  await expect(page.getByRole("link", { name: "Abrir e-Consular" })).toHaveAttribute("href", "https://ec-cairo.itamaraty.gov.br/");
+  await expect(page.locator(".emergency-contact-card__icon")).toHaveCount(7);
+  await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
+  await expect(page.locator(".emergency-contacts__verification")).toContainText("16/12/2026");
+  await expect(page.getByTestId("emergency-contacts").getByText("Reconfirmar disponibilidade e escopo antes do embarque.", { exact: true })).toHaveCount(0);
+  await expect(page.getByTestId("emergency-contacts").getByText(/Reconfirme os contatos antes do embarque/)).toHaveCount(1);
+  const emergencySection = page.getByTestId("emergency-contacts");
+  const emergencyHeading = emergencySection.locator(".emergency-contacts__heading");
+  const emergencyCards = emergencySection.locator(".emergency-contacts__grid");
+  const [sectionBounds, headingBounds, cardsBounds] = await Promise.all([
+    emergencySection.boundingBox(),
+    emergencyHeading.boundingBox(),
+    emergencyCards.boundingBox(),
+  ]);
+  expect(sectionBounds).not.toBeNull();
+  expect(headingBounds).not.toBeNull();
+  expect(cardsBounds).not.toBeNull();
+  expect(Math.abs(headingBounds!.x - sectionBounds!.x)).toBeLessThanOrEqual(1);
+  expect(Math.abs(cardsBounds!.x - sectionBounds!.x)).toBeLessThanOrEqual(1);
+  expect(cardsBounds!.y).toBeGreaterThan(headingBounds!.y + headingBounds!.height);
+  expect(cardsBounds!.width).toBeGreaterThan(sectionBounds!.width * 0.95);
+  const emergencyGrid = await emergencyCards.evaluate((element) => getComputedStyle(element).gridTemplateColumns);
+  expect(emergencyGrid.split(" ").length).toBe(4);
+  await expect(page.locator(".emergency-contact-card__icon")).toHaveCount(7);
+  await emergencySection.scrollIntoViewIfNeeded();
+  await expect.poll(async () => {
+    const iconLoadStates = await page.locator(".emergency-contact-card__icon").evaluateAll((icons) =>
+      icons.map((icon) => ({ complete: (icon as HTMLImageElement).complete, width: (icon as HTMLImageElement).naturalWidth })),
+    );
+    return iconLoadStates.length === 7 && iconLoadStates.every((icon) => icon.complete && icon.width > 0);
+  }).toBe(true);
+  const cairoBase = page.getByRole("tabpanel", { name: "Cairo/Gizé" });
+  await expect(cairoBase.getByTestId("city-context")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-attractions")).toBeVisible();
+  await expect(cairoBase.getByTestId("excursion-cards")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-gastronomy")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-restaurants")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-accommodation")).toBeVisible();
+  const citySectionOrder = await cairoBase.locator(":scope > [data-testid]").evaluateAll((nodes) =>
+    nodes.map((node) => node.getAttribute("data-testid"))
+  );
+  expect(citySectionOrder).toEqual(["city-context", "city-attractions", "excursion-cards", "city-gastronomy", "city-restaurants", "city-accommodation"]);
+  await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first()).toBeVisible();
+  await expect(page.locator(".food-card__eyebrow").filter({ hasText: /Prato/ }).first()).toBeVisible();
+  await expect(page.getByText("Tahrir / Downtown").first()).toBeVisible();
+  await expect(page.getByText("Downtown Cairo").first()).toBeVisible();
+  await expect(page.getByText("Corniche El Nile · Aswan, Egito").first()).toHaveCount(1);
+  await expect(page.getByTestId("editorial-validation-preview")).toHaveCount(0);
+  await expect(page.getByText("Fichas em validação — não publicáveis", { exact: true })).toHaveCount(0);
 
-      await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
-      await expect(page.locator(".trip-hero__summary")).toHaveText("Das pirâmides de Gizé aos templos do Alto Egito, esta viagem combina arqueologia, história, paisagens do Nilo e cultura núbia");
-      await expect(page.locator(".trip-hero__subtitle")).toHaveText("Entre as pirâmides e o Vale do Nilo");
-      const tripHero = page.locator(".trip-hero");
-      const tripHeroTitle = tripHero.locator("h1");
-      const tripHeroSubtitle = tripHero.locator(".trip-hero__subtitle");
-      const tripHeroSummary = tripHero.locator(".trip-hero__summary");
-      const [titleBounds, subtitleBounds, summaryBounds, heroCopyBounds] = await Promise.all([
-        tripHeroTitle.boundingBox(),
-        tripHeroSubtitle.boundingBox(),
-        tripHeroSummary.boundingBox(),
-        tripHero.locator(".trip-hero__copy").boundingBox(),
-      ]);
-      expect(titleBounds).not.toBeNull();
-      expect(subtitleBounds).not.toBeNull();
-      expect(summaryBounds).not.toBeNull();
-      expect(heroCopyBounds).not.toBeNull();
-      expect(subtitleBounds!.y - (titleBounds!.y + titleBounds!.height)).toBeGreaterThanOrEqual(10);
-      expect(summaryBounds!.width).toBeCloseTo(heroCopyBounds!.width, 0);
-      await expect(page).toHaveTitle("Egito | Atlas Pessoal de Viagens");
-      await expect(page.getByTestId("preview-status")).toHaveCount(0);
-      await expect(page.getByRole("heading", { name: "Visão geral" })).toHaveCount(0);
-      await expect(page.getByRole("heading", { name: "Orçamento e premissas" })).toHaveCount(0);
+  await expect(page.locator(".site-header")).toBeVisible();
+  await expect(page.locator(".site-title")).toHaveText("Atlas Pessoal de Viagens");
+  await expect(page.locator('link[rel="stylesheet"][href*="/_astro/BaseLayout."]')).toHaveCount(1);
+  await expect(page.locator('link[href*="main.css"]')).toHaveCount(0);
+  const pageBackground = await page.locator("body").evaluate((element) => getComputedStyle(element).backgroundColor);
+  expect(pageBackground).toBe("rgb(247, 246, 242)");
 
-      await expect(page.locator(".site-header")).toBeVisible();
-      await expect(page.locator(".site-title")).toHaveText("Atlas Pessoal de Viagens");
-      await expect(page.locator('link[rel="stylesheet"][href*="/_astro/BaseLayout."]')).toHaveCount(1);
-      await expect(page.locator('link[href*="main.css"]')).toHaveCount(0);
-      const pageBackground = await page.locator("body").evaluate((element) => getComputedStyle(element).backgroundColor);
-      expect(pageBackground).toBe("rgb(247, 246, 242)");
-
+  await expect(page.locator(".experience-card")).toHaveCount(9);
+  const gemAttraction = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Grande Museu Egípcio" }).first();
+  await expect(gemAttraction.locator('[data-indicator="duration"]')).toContainText("Duração estimada");
+  await expect(gemAttraction.locator('[data-indicator="hours"]')).toContainText("Horários");
+  const gemAdmission = gemAttraction.locator('[data-indicator="admission"]');
+  await expect(gemAdmission).toHaveCount(1);
+  await expect(gemAdmission).toContainText("EGP");
+  await expect(gemAdmission.locator(".atlas-indicator__label")).toHaveText("Ingresso");
+  await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
+  await expect(gemAttraction.locator('[data-indicator="hours"] .atlas-indicator__value')).not.toContainText("Ministério");
+  await expect(gemAttraction.locator('[data-indicator="hours"] .atlas-indicator__note')).not.toContainText("planejar a sequência");
+  const abuSimbel = page.getByTestId("excursion-cards").getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" });
+  await expect(abuSimbel).toHaveCount(1);
+  await expect(page.getByTestId("city-attractions").getByText("Abu Simbel")).toHaveCount(0);
+  await expect(abuSimbel.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Diariamente · 06h–17h");
+  await expect(abuSimbel.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Última entrada: 16h");
+  await expect(abuSimbel.locator('[data-indicator="duration"] .atlas-indicator__value')).toHaveText("1h30–2h");
+  await expect(abuSimbel.locator('[data-indicator="admission"] .atlas-indicator__label')).toHaveText("Ingresso");
+  await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
+  const saqqaraCards = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Saqqara e Mênfis" });
+  await expect(saqqaraCards).toHaveCount(1);
+  const saqqara = saqqaraCards.first();
+  await expect(saqqara.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Saqqara · 08h–16h");
+  await expect(saqqara.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Ramadan: horário reduzido");
+  await expect(saqqara.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 600 · geral");
+  await expect(saqqara.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("inclusivo: EGP 1400 · Mênfis: EGP 200");
+  await expect(saqqara.getByTestId("attraction-indicator")).toHaveCount(3);
+  await expect(gemAttraction).not.toContainText("Estimated Duration");
+  await expect(gemAttraction).not.toContainText("access:");
+  await expect(gemAttraction).not.toContainText("notes:");
+  const firstAttraction = page.getByTestId("editorial-card-AttractionEditorial").first();
+  await expect(firstAttraction.locator(":scope > .experience-card__photo")).toHaveCount(1);
+  await expect(firstAttraction.locator(":scope > .experience-card__header")).toHaveCount(1);
+  const attractionOrder = await firstAttraction.evaluate((card) =>
+    Array.from(card.children).slice(0, 2).map((child) =>
+      child.classList.contains("experience-card__photo") ? "image" :
+      child.classList.contains("experience-card__header") ? "heading" : child.tagName.toLowerCase()
+    )
+  );
+  expect(attractionOrder).toEqual(["image", "heading"]);
+  const leadImage = firstAttraction.locator(".experience-card__photo img");
+  await expect(leadImage).toBeVisible();
+  await expect
+    .poll(() =>
+      leadImage.evaluate((image) => {
+        const element = image as HTMLImageElement;
+        return element.complete && element.naturalWidth > 0;
+      }),
+    )
+    .toBe(true);
+  const leadImageDimensions = await leadImage.evaluate((image) => {
+    const element = image as HTMLImageElement;
+    const bounds = element.getBoundingClientRect();
+    const card = element.closest(".experience-card")!;
+    const cardBounds = card.getBoundingClientRect();
+    return {
+      imageLeft: bounds.left,
+      imageRight: bounds.right,
+      imageHeight: bounds.height,
+      cardLeft: cardBounds.left,
+      cardRight: cardBounds.right,
+      objectFit: getComputedStyle(element).objectFit,
+    };
   });
+  expect(leadImageDimensions.objectFit).toBe("cover");
+  expect(Math.abs(leadImageDimensions.imageLeft - leadImageDimensions.cardLeft)).toBeLessThan(2);
+  expect(Math.abs(leadImageDimensions.imageRight - leadImageDimensions.cardRight)).toBeLessThan(2);
+  expect(leadImageDimensions.imageHeight).toBeLessThanOrEqual(432);
+  await expect(firstAttraction.locator(".experience-card__photo figcaption")).toBeVisible();
+  await expect(page.locator("[data-tab-panel]")).toHaveCount(3);
+  await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
+  await expect(page.locator(".trip-gallery__item")).toHaveCount(5);
+  await expect(page.locator(".trip-hero > .trip-hero__copy + .trip-gallery")).toHaveCount(1);
+  const templateSectionOrder = await page.locator("main[data-testid='egypt-preview'] > [data-template-section]").evaluateAll((nodes) =>
+    nodes.map((node) => node.getAttribute("data-template-section"))
+  );
+  expect(templateSectionOrder).toEqual(["opening", "route", "groups", "seasonality", "transversal", "execution", "budget", "preparation", "sources", "diagnostics"]);
+  await expect(page.locator(".trip-hero__copy .trip-summary-chips [data-summary-chip]")).toHaveCount(4);
+  await expect(page.locator(".trip-hero > .trip-hero__copy + .trip-gallery")).toHaveCount(1);
+  await expect(page.getByRole("heading", { name: "Transportes e conexões", exact: true })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Preparação e informações práticas", exact: true })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Contatos de emergência", exact: true })).toBeVisible();
+  const summaryChips = page.locator(".trip-summary-chips [data-summary-chip]");
+  await expect(summaryChips).toHaveCount(4);
+  await expect(summaryChips.nth(0)).toContainText("Entre 23 fev. e 10 mar. 2027");
+  await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
+  await expect(summaryChips.nth(1)).toHaveText("13 noites");
+  await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
+  await expect(summaryChips.nth(2)).toHaveText("4 hospedagens");
+  await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
+  await expect(summaryChips.nth(3)).toContainText("R$ 37.222–53.832 · 2 pessoas");
+  await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
+  await expect(page.locator(".trip-summary-chips .atlas-chip__label")).toHaveCount(0);
+  await expect(page.locator(".trip-hero .trip-fact, .trip-hero .financial-indicator, .trip-hero .trip-facts")).toHaveCount(0);
+  await expect(page.locator(".trip-summary-chips").locator("xpath=..")).not.toHaveClass(/trip-facts/);
+  await expect(page.locator("[data-tab-trigger]")).toHaveCount(3);
+  // Every city-base panel must render its city context exactly once.
+  for (const panelId of ["city-base-panel-cairo-gize", "city-base-panel-aswan", "city-base-panel-luxor"]) {
+    const panel = page.locator(`#${panelId}`);
+    await expect(panel.locator(".city-editorial-context")).toHaveCount(1);
+    await expect(panel.locator('[data-testid="editorial-group-CityEditorial"] > .catalog-heading h2')).toHaveText("Sobre a cidade");
+  }
+  await page.getByRole("tab", { name: "Aswan" }).click();
+  await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
+  await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toContainText("Núbia");
+  await expect(page.getByTestId("editorial-group-CityEditorial")).toHaveCount(3);
+  await expect(page.locator(".editorial-group-CityEditorial .editorial-group-CityEditorial")).toHaveCount(0);
+  await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-aswan").getByRole("heading", { name: "Sobre a cidade", exact: true })).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-aswan .city-editorial-context").locator("p")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-cairo-gize")).toBeHidden();
+  await page.getByRole("tab", { name: "Luxor" }).click();
+  await expect(page.locator("#city-base-panel-luxor")).toBeVisible();
+  await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toContainText("antiga Tebas");
+  await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-luxor .city-editorial-context").locator("p")).toHaveCount(1);
+  await page.getByRole("tab", { name: "Cairo/Gizé" }).click();
+  await expect(page.locator(".trip-map")).toBeVisible();
+  await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" })).toHaveCount(1);
+  const routeTrack = page.getByTestId("intercity-route");
+  await expect(routeTrack.locator(".trip-base")).toHaveCount(4);
+  await expect(routeTrack.locator(".trip-transfer")).toHaveCount(0);
+  await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(3);
+  await expect(routeTrack.locator(".trip-base").first().getByTestId("route-transfer-caption")).toHaveCount(0);
+  await expect(routeTrack.locator(".trip-base").nth(1).getByTestId("route-transfer-caption")).toContainText("Cairo/Gizé → Aswan");
+  await expect(routeTrack.locator(".trip-base").nth(1).locator(".trip-base__transfer-icon")).toContainText("✈️");
+  await expect(routeTrack.locator(".trip-base").nth(2).getByTestId("route-transfer-caption")).toContainText("Aswan → Luxor");
+  await expect(routeTrack.locator(".trip-base").nth(2).locator(".trip-base__transfer-icon")).toContainText("🚆");
+  await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
+  await expect(page.getByText("Deslocamento contínuo", { exact: true })).toHaveCount(0);
+  const routeNext = page.getByRole("button", { name: "Próxima etapa" });
+  await expect(routeNext).toBeVisible();
+  const routeStart = await routeTrack.evaluate((el) => el.scrollLeft);
+  await routeNext.click();
+  await expect.poll(() => routeTrack.evaluate((el) => el.scrollLeft)).toBeGreaterThan(routeStart);
+  await expect(routeTrack).toHaveAttribute("aria-roledescription", "carrossel");
+  await routeTrack.evaluate((element) => element.scrollTo({ left: 0 }));
+  const routeLayout = await routeTrack.evaluate((element) => ({
+    direction: getComputedStyle(element).flexDirection,
+    alignment: getComputedStyle(element).alignItems,
+    order: Array.from(element.children).map((item) => item.getAttribute("data-route-item")),
+    nextItemPeeks: (() => { const cards = Array.from(element.children) as HTMLElement[]; const viewport = element.getBoundingClientRect(); return cards.some((card) => { const rect = card.getBoundingClientRect(); return rect.left < viewport.right && rect.right > viewport.right; }); })(),
+  }));
+  expect(routeLayout.direction).toBe("row");
+  expect(routeLayout.alignment).toBe("stretch");
+  expect(routeLayout.order).toEqual(["base", "base", "base", "connection"]);
+  expect(routeLayout.nextItemPeeks).toBe(true);
+  await expect(page.locator(".food-card")).toHaveCount(6);
+  await expect(page.locator(".restaurant-card")).toHaveCount(3);
+  await expect(page.locator(".stay-card")).toHaveCount(10);
+  const stayCard = (title: string) =>
+    page.locator(".stay-card").filter({
+      has: page.locator(".stay-card__title").getByText(title, { exact: true }),
+    });
+  const stayTitles = (await page.locator(".stay-card__title").allTextContents()).map((title) =>
+    title.replace(/\s+/g, " ").trim(),
+  );
+  expect(stayTitles).toHaveLength(10);
+  expect(stayTitles.sort()).toEqual(
+    [
+      "Steigenberger El Tahrir — Cairo inicial",
+      "Hapi Hotel — Aswan",
+      "Basma Hotel Aswan",
+      "Aracan Eatabe Luxor Hotel",
+      "Iberotel Luxor Hotel",
+      "Steigenberger El Tahrir — Cairo final",
+      "Tahrir Plaza Suites",
+      "Grand City Palace Hotel",
+      "Aswan Plaza Corniche Hotel",
+      "Obelisk Nile Hotel",
+    ].sort(),
+  );
+  await expect(stayCard("Hapi Hotel — Aswan")).toContainText("Alternativa econômica e central");
+  await expect(stayCard("Basma Hotel Aswan")).toContainText("Alternativa de conforto e paisagem");
+  await expect(stayCard("Aracan Eatabe Luxor Hotel")).toContainText("forte adequação territorial");
+  await expect(stayCard("Steigenberger El Tahrir — Cairo inicial").locator(".stay-card__area")).toHaveText("Tahrir / Downtown");
+  await expect(stayCard("Obelisk Nile Hotel").locator(".stay-card__area")).toHaveText("Corniche El Nile · Aswan, Egito");
+  await expect(stayCard("Hapi Hotel — Aswan").locator(".stay-card__area")).toHaveText("Centro de Aswan");
+  await expect(stayCard("Basma Hotel Aswan").locator(".stay-card__area")).toHaveText("Sul do centro / Museu Núbio");
+  await expect(stayCard("Aracan Eatabe Luxor Hotel").locator(".stay-card__area")).toHaveText("Centro da margem leste / Corniche central");
+  await expect(stayCard("Iberotel Luxor Hotel").locator(".stay-card__area")).toHaveText("Corniche do Nilo / margem leste");
+  await expect(stayCard("Tahrir Plaza Suites").locator(".stay-card__area")).toHaveText("Tahrir / Downtown");
+  await expect(stayCard("Grand City Palace Hotel").locator(".stay-card__area")).toHaveText("Abdeen / Downtown");
+  await expect(stayCard("Aswan Plaza Corniche Hotel").locator(".stay-card__area")).toHaveText("Corniche El Nile · Aswan, Egito");
+  const stayAreaTexts = await page.locator(".stay-card__area").allTextContents();
+  expect(stayAreaTexts.every((area) => !area.includes("Localização não informada"))).toBe(true);
 
-  test("emergency contacts remain complete and correctly laid out", async ({ page }) => {
-    await openEgyptPreview(page);
-      await expect(page.getByTestId("emergency-contacts").getByRole("heading", { name: "Contatos de emergência" })).toBeVisible();
-      await expect(page.getByTestId("visa-migration-gap")).toHaveCount(0);
-      await expect(page.locator(".emergency-contact-card")).toHaveCount(7);
-      await expect(page.getByRole("link", { name: "122" })).toHaveAttribute("href", "tel:122");
-      await expect(page.getByRole("link", { name: "+55 61 98260-0610" })).toHaveAttribute("href", "tel:+5561982600610");
-      await expect(page.getByRole("link", { name: "Abrir e-Consular" })).toHaveAttribute("href", "https://ec-cairo.itamaraty.gov.br/");
-      await expect(page.locator(".emergency-contact-card__icon")).toHaveCount(7);
-      await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
-      await expect(page.locator(".emergency-contacts__verification")).toContainText("16/12/2026");
-      await expect(page.getByTestId("emergency-contacts").getByText("Reconfirmar disponibilidade e escopo antes do embarque.", { exact: true })).toHaveCount(0);
-      await expect(page.getByTestId("emergency-contacts").getByText(/Reconfirme os contatos antes do embarque/)).toHaveCount(1);
-      const emergencySection = page.getByTestId("emergency-contacts");
-      const emergencyHeading = emergencySection.locator(".emergency-contacts__heading");
-      const emergencyCards = emergencySection.locator(".emergency-contacts__grid");
-      const [sectionBounds, headingBounds, cardsBounds] = await Promise.all([
-        emergencySection.boundingBox(),
-        emergencyHeading.boundingBox(),
-        emergencyCards.boundingBox(),
-      ]);
-      expect(sectionBounds).not.toBeNull();
-      expect(headingBounds).not.toBeNull();
-      expect(cardsBounds).not.toBeNull();
-      expect(Math.abs(headingBounds!.x - sectionBounds!.x)).toBeLessThanOrEqual(1);
-      expect(Math.abs(cardsBounds!.x - sectionBounds!.x)).toBeLessThanOrEqual(1);
-      expect(cardsBounds!.y).toBeGreaterThan(headingBounds!.y + headingBounds!.height);
-      expect(cardsBounds!.width).toBeGreaterThan(sectionBounds!.width * 0.95);
-      const emergencyGrid = await emergencyCards.evaluate((element) => getComputedStyle(element).gridTemplateColumns);
-      expect(emergencyGrid.split(" ").length).toBe(4);
-      await expect(page.locator(".emergency-contact-card__icon")).toHaveCount(7);
-      await emergencySection.scrollIntoViewIfNeeded();
-      await expect.poll(async () => {
-        const iconLoadStates = await page.locator(".emergency-contact-card__icon").evaluateAll((icons) =>
-          icons.map((icon) => ({ complete: (icon as HTMLImageElement).complete, width: (icon as HTMLImageElement).naturalWidth })),
-        );
-        return iconLoadStates.length === 7 && iconLoadStates.every((icon) => icon.complete && icon.width > 0);
-      }).toBe(true);
+  await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(9);
+  await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(6);
+  const foodImageAttribution = page.getByTestId("editorial-card-FoodEditorial").first().getByTestId("food-image-attribution");
+  await expect(foodImageAttribution).toBeVisible();
+  await expect(foodImageAttribution).toContainText("Basma");
+  await expect(foodImageAttribution).toContainText("CC BY-SA 4.0");
+  const attributionBounds = await foodImageAttribution.boundingBox();
+  const foodFigureBounds = await page.getByTestId("editorial-card-FoodEditorial").first().locator("figure").boundingBox();
+  expect(attributionBounds).not.toBeNull();
+  expect(foodFigureBounds).not.toBeNull();
+  expect(attributionBounds!.y + attributionBounds!.height).toBeLessThanOrEqual(foodFigureBounds!.y + foodFigureBounds!.height + 1);
+  await expect(foodImageAttribution.getByRole("link", { name: "Fonte e licença" })).toBeVisible();
+  await expect(foodImageAttribution.getByRole("link", { name: "Fonte e licença" })).toHaveAttribute("href", /commons\.wikimedia\.org\/wiki\/File:/);
+  await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(3);
+  await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(10);
+  await expect(page.getByTestId("excursion-overview")).toBeVisible();
+  await expect(page.getByTestId("excursion-overview-card")).toHaveCount(3);
+  await expect(page.getByTestId("excursion-overview-card").nth(0)).toContainText("Cairo/Gizé → Saqqara e Mênfis → Cairo/Gizé");
+  await expect(page.getByTestId("excursion-overview-card").nth(0)).toContainText("Roteiro principal");
+  await expect(page.getByTestId("excursion-overview-card").nth(1)).toContainText("Extensão opcional");
+  await expect(page.getByTestId("excursion-overview-card").nth(2)).toContainText("Sugestão");
+  await expect(page.getByTestId("excursion-card")).toHaveCount(3);
+  await expect(page.locator("#city-base-panel-cairo-gize").getByTestId("excursion-card")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-aswan").getByTestId("excursion-card")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-luxor").getByTestId("excursion-card")).toHaveCount(1);
+  const overview = page.getByTestId("excursion-overview");
+  const map = page.locator(".trip-map");
+  expect(await map.evaluate((node) => node.compareDocumentPosition(document.querySelector('[data-testid="excursion-overview"]')!) & Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();
+  expect(await overview.evaluate((node) => node.compareDocumentPosition(document.querySelector("#bases-title")!) & Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();
+  await expect(page.getByTestId("day-card")).toHaveCount(16);
+  await expect(page.locator(".daily-timeline__entry:not(:has(p))")).toHaveCount(0);
+  await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Atração" })).toHaveCount(0);
+  await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Sugestão" })).toHaveCount(0);
+  await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: /Aéreo|Ônibus|Transporte|Excursão/ })).toHaveCount(0);
+  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /Voo aéreo.*Cairo\/Gizé.*Aswan/ })).toBeVisible();
+  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /Excursão de ônibus.*Abu Simbel/ })).toBeVisible();
+  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /^\s*🚐\s*Aeroporto → hospedagem/i })).toBeVisible();
+  for (const dayNumber of [7, 9, 14]) {
+    const day = page.getByTestId("day-card").nth(dayNumber - 1);
+    await expect(day.locator(".daily-timeline__mobility-legend")).toHaveCount(1);
+    await expect(day.locator(".daily-timeline__entry-label").filter({ hasText: /Aéreo|Ônibus|Excursão|Transporte/ })).toHaveCount(0);
+  }
+  await expect(page.locator(".daily-timeline__mobility-legend").first()).toHaveCSS("font-size", "16px");
+  const timeline = page.locator(".daily-timeline");
+  await expect(timeline).toHaveAttribute("aria-label", "Calendário diário da viagem");
+  const timelineWidth = await timeline.evaluate((element) => ({
+    width: element.getBoundingClientRect().width,
+    maxWidth: getComputedStyle(element).maxWidth,
+  }));
+  expect(timelineWidth.maxWidth).toBe("none");
+  expect(timelineWidth.width).toBeGreaterThan(900);
+  await expect(page.locator(".daily-timeline__card")).toHaveCount(16);
+  await expect(page.locator(".daily-timeline__logistics").first()).not.toContainText("Base:");
+  await expect(page.locator(".daily-timeline__logistics").first()).not.toContainText("Noite em:");
+  await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Cairo/Gizé" }).first()).toBeVisible();
+  await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Aswan" }).first()).toBeVisible();
+  await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Luxor" }).first()).toBeVisible();
+  await expect(page.locator(".daily-timeline__overnight").first()).toContainText("Cairo/Gizé");
+  await expect(page.locator(".daily-timeline__card").first()).not.toHaveCSS("background-color", "rgb(245, 243, 237)");
+
+  await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
+  const mapToTransfers = await page.locator(".trip-map").evaluate((map) => map.parentElement?.parentElement?.innerText ?? "");
+  expect(mapToTransfers.indexOf("Percurso e mapa")).toBeLessThan(mapToTransfers.indexOf("Deslocamento entre etapas"));
+  await expect(page.getByRole("heading", { name: "Cidades-base", exact: true })).toBeVisible();
+  const templateOrder = await page.locator("[data-template-section]").evaluateAll((nodes) => nodes.map((node) => node.getAttribute("data-template-section")));
+  expect(templateOrder).toEqual(["opening", "route", "groups", "seasonality", "transversal", "execution", "budget", "preparation", "sources", "diagnostics"]);
+  await expect(page.locator('[data-template-section="route"] .trip-map')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="groups"] [data-tabs="city-navigation"]')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="execution"] .daily-timeline')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="budget"] [data-testid="trip-budget-summary"]')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="preparation"] [data-testid="emergency-contacts"]')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="diagnostics"] > *')).toHaveCount(0);
+  const renderedSectionOrder = await page.locator("main[data-testid='egypt-preview'] > [data-template-section]").evaluateAll((nodes) =>
+    nodes.filter((node) => node.children.length > 0).map((node) => node.getAttribute("data-template-section"))
+  );
+  expect(renderedSectionOrder.indexOf("route")).toBeLessThan(renderedSectionOrder.indexOf("groups"));
+  expect(renderedSectionOrder.indexOf("route")).toBeLessThan(renderedSectionOrder.indexOf("groups"));
+  expect(renderedSectionOrder.indexOf("groups")).toBeLessThan(renderedSectionOrder.indexOf("execution"));
+  expect(renderedSectionOrder.indexOf("execution")).toBeLessThan(renderedSectionOrder.indexOf("budget"));
+  await expect(page.getByRole("heading", { name: "Execução detalhada" })).toBeVisible();
+  const executionHeading = page.getByRole("heading", { name: "Execução detalhada" });
+  const executionSection = executionHeading.locator("xpath=ancestor::section[1]");
+  const executionSubtitle = executionSection.locator(".catalog-heading p");
+  await expect(executionSubtitle).toHaveCSS("max-width", "none");
+  await expect(executionSubtitle).toHaveCSS("text-wrap", "pretty");
+  const firstDay = page.getByTestId("day-card").first();
+  await expect(firstDay.locator(".daily-timeline__summary")).toContainText("Saída de Recife (REC)");
+  await expect(firstDay.locator(".daily-timeline__entry p").filter({ hasText: "Saída de Recife (REC)" })).toHaveCount(0);
+  await expect(firstDay.locator(".daily-timeline__mobility-legend")).toContainText(/voo internacional/i);
+  await expect(firstDay.locator(".daily-timeline__entry-label")).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Orçamento", exact: true })).toBeVisible();
+  const cityNames = await page.locator(".trip-city-chapter h3").allTextContents();
+  expect(cityNames).toHaveLength(3);
+  expect(new Set(cityNames.map((name) => name.trim())).size).toBe(3);
+  expect(cityNames.every((name) => name.trim().length > 0)).toBe(true);
+  await expect(page.locator(".city-editorial-context p")).toHaveCount(3);
+  await expect(page.locator('[data-template-section="budget"] [data-testid="trip-budget-summary"]')).toHaveCount(1);
+  const budgetSummary = page.getByTestId("trip-budget-summary");
+  await expect(budgetSummary).toHaveAttribute("data-budget-status", "complete");
+  await expect(page.getByTestId("trip-budget-summary-total")).toContainText("37.222");
+  await expect(budgetSummary).toContainText("Orçamento · 2 pessoas · estimativa consolidada");
+  await expect(page.getByTestId("budget-category-summary")).toHaveCount(9);
+  await expect(page.locator('[data-budget-category="attractions"]')).toContainText("1.749");
+  await expect(page.locator('[data-budget-category="visas"]')).toContainText("339");
+  await expect(page.locator('[data-budget-category="international_airfare"]')).toContainText("14.000");
+  await expect(page.locator('[data-budget-category="accommodation"]')).toContainText("5.900");
+  await expect(page.locator('[data-budget-category="internal_transport"]')).toContainText("4.500");
+
+
+  await expect(page.getByRole("heading", { name: "Atrações e experiências" }).first()).toBeVisible();
+  await expect(page.locator(".editorial-card, .site-shell, .topbar")).toHaveCount(0);
+
+  const bodyText = await page.locator("body").innerText();
+  expect(bodyText).not.toContain("PUBLIC:START");
+  expect(bodyText).not.toContain("INTERNAL:START");
+  expect(bodyText).not.toContain("{% include");
+  expect(bodyText).not.toContain("{% capture");
+
+  await page.screenshot({ path: "test-results/egypt-desktop.png", fullPage: true });
+});
+
+test("remains usable on a narrow mobile viewport without horizontal overflow", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("egito/");
+
+  await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
+  await expect(page.getByTestId("day-card")).toHaveCount(16);
+  await expect(page.locator(".trip-summary-chips .atlas-chip")).toHaveCount(4);
+  const dimensions = await page.evaluate(() => ({
+    viewport: document.documentElement.clientWidth,
+    content: document.documentElement.scrollWidth,
+  }));
+  const overflowElements = await page.evaluate(() => {
+    const viewport = document.documentElement.clientWidth;
+    return Array.from(document.querySelectorAll("body *"))
+      .map((element) => {
+        const rect = element.getBoundingClientRect();
+        return {
+          tag: element.tagName.toLowerCase(),
+          className: typeof element.className === "string" ? element.className : "",
+          left: Math.round(rect.left),
+          right: Math.round(rect.right),
+          width: Math.round(rect.width),
+          scrollWidth: element.scrollWidth,
+          clientWidth: element.clientWidth,
+          text: (element.textContent ?? "").trim().slice(0, 90),
+        };
+      })
+      .filter((element) => element.right > viewport + 1 || element.left < -1)
+      .sort((a, b) => b.right - a.right)
+      .slice(0, 20);
   });
+  await page.screenshot({ path: "test-results/egypt-mobile.png", fullPage: true });
+  expect(dimensions.content, JSON.stringify({ dimensions, overflowElements })).toBeLessThanOrEqual(dimensions.viewport);
+});
 
-  test("city-base sections and editorial context are independently rendered", async ({ page }) => {
-    await openEgyptPreview(page);
-      const cairoBase = page.getByRole("tabpanel", { name: "Cairo/Gizé" });
-      await expect(cairoBase.getByTestId("city-context")).toBeVisible();
-      await expect(cairoBase.getByTestId("city-attractions")).toBeVisible();
-      await expect(cairoBase.getByTestId("excursion-cards")).toBeVisible();
-      await expect(cairoBase.getByTestId("city-gastronomy")).toBeVisible();
-      await expect(cairoBase.getByTestId("city-restaurants")).toBeVisible();
-      await expect(cairoBase.getByTestId("city-accommodation")).toBeVisible();
-      const citySectionOrder = await cairoBase.locator(":scope > [data-testid]").evaluateAll((nodes) =>
-        nodes.map((node) => node.getAttribute("data-testid"))
-      );
-      expect(citySectionOrder).toEqual(["city-context", "city-attractions", "excursion-cards", "city-gastronomy", "city-restaurants", "city-accommodation"]);
+test("has no WCAG 2.1 A/AA accessibility violations", async ({ page }) => {
+  await page.goto("egito/");
+  const results = await new AxeBuilder({ page: page as never })
+    .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
+    .analyze();
 
-      // Every city-base panel must render its city context exactly once.
-      for (const panelId of ["city-base-panel-cairo-gize", "city-base-panel-aswan", "city-base-panel-luxor"]) {
-        const panel = page.locator(`#${panelId}`);
-        await expect(panel.locator(".city-editorial-context")).toHaveCount(1);
-        await expect(panel.locator('[data-testid="editorial-group-CityEditorial"] > .catalog-heading h2')).toHaveText("Sobre a cidade");
-      }
-      await page.getByRole("tab", { name: "Aswan" }).click();
-      await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
-      await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toContainText("Núbia");
-      await expect(page.getByTestId("editorial-group-CityEditorial")).toHaveCount(3);
-      await expect(page.locator(".editorial-group-CityEditorial .editorial-group-CityEditorial")).toHaveCount(0);
-      await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toHaveCount(1);
-      await expect(page.locator("#city-base-panel-aswan").getByRole("heading", { name: "Sobre a cidade", exact: true })).toHaveCount(1);
-      await expect(page.locator("#city-base-panel-aswan .city-editorial-context").locator("p")).toHaveCount(1);
-      await expect(page.locator("#city-base-panel-cairo-gize")).toBeHidden();
-      await page.getByRole("tab", { name: "Luxor" }).click();
-      await expect(page.locator("#city-base-panel-luxor")).toBeVisible();
-      await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toContainText("antiga Tebas");
-      await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toHaveCount(1);
-      await expect(page.locator("#city-base-panel-luxor .city-editorial-context").locator("p")).toHaveCount(1);
-  });
+  expect(results.violations).toEqual([]);
+});
 
-  test("attraction inventory, indicators, imagery and admission details", async ({ page }) => {
-    await openEgyptPreview(page);
-      await expect(page.locator(".experience-card")).toHaveCount(9);
-      const gemAttraction = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Grande Museu Egípcio" }).first();
-      await expect(gemAttraction.locator('[data-indicator="duration"]')).toContainText("Duração estimada");
-      await expect(gemAttraction.locator('[data-indicator="hours"]')).toContainText("Horários");
-      const gemAdmission = gemAttraction.locator('[data-indicator="admission"]');
-      await expect(gemAdmission).toHaveCount(1);
-      await expect(gemAdmission).toContainText("EGP");
-      await expect(gemAdmission.locator(".atlas-indicator__label")).toHaveText("Ingresso");
-      await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
-      await expect(gemAttraction.locator('[data-indicator="hours"] .atlas-indicator__value')).not.toContainText("Ministério");
-      await expect(gemAttraction.locator('[data-indicator="hours"] .atlas-indicator__note')).not.toContainText("planejar a sequência");
-      const abuSimbel = page.getByTestId("excursion-cards").getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" });
-      await expect(abuSimbel).toHaveCount(1);
-      await expect(page.getByTestId("city-attractions").getByText("Abu Simbel")).toHaveCount(0);
-      await expect(abuSimbel.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Diariamente · 06h–17h");
-      await expect(abuSimbel.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Última entrada: 16h");
-      await expect(abuSimbel.locator('[data-indicator="duration"] .atlas-indicator__value')).toHaveText("1h30–2h");
-      await expect(abuSimbel.locator('[data-indicator="admission"] .atlas-indicator__label')).toHaveText("Ingresso");
-      await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
-      const saqqaraCards = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Saqqara e Mênfis" });
-      await expect(saqqaraCards).toHaveCount(1);
-      const saqqara = saqqaraCards.first();
-      await expect(saqqara.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Saqqara · 08h–16h");
-      await expect(saqqara.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Ramadan: horário reduzido");
-      await expect(saqqara.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 600 · geral");
-      await expect(saqqara.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("inclusivo: EGP 1400 · Mênfis: EGP 200");
-      await expect(saqqara.getByTestId("attraction-indicator")).toHaveCount(3);
-      await expect(gemAttraction).not.toContainText("Estimated Duration");
-      await expect(gemAttraction).not.toContainText("access:");
-      await expect(gemAttraction).not.toContainText("notes:");
-      const firstAttraction = page.getByTestId("editorial-card-AttractionEditorial").first();
-      await expect(firstAttraction.locator(":scope > .experience-card__photo")).toHaveCount(1);
-      await expect(firstAttraction.locator(":scope > .experience-card__header")).toHaveCount(1);
-      const attractionOrder = await firstAttraction.evaluate((card) =>
-        Array.from(card.children).slice(0, 2).map((child) =>
-          child.classList.contains("experience-card__photo") ? "image" :
-          child.classList.contains("experience-card__header") ? "heading" : child.tagName.toLowerCase()
-        )
-      );
-      expect(attractionOrder).toEqual(["image", "heading"]);
-      const leadImage = firstAttraction.locator(".experience-card__photo img");
-      await expect(leadImage).toBeVisible();
-      await expect(firstAttraction.locator(".experience-card__photo figcaption")).toBeVisible();
+test("day-trip overview links activate the origin tab and scroll to the matching detail card", async ({ page }) => {
+  await page.goto("egito/");
+  const summary = page.getByTestId("excursion-overview-card").nth(1);
+  const link = summary.getByRole("link", { name: "Ver detalhes da excursão" });
+  const href = await link.getAttribute("href");
+  expect(href).toMatch(/^#day-trip-/);
+  const targetId = href!.slice(1);
 
-      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(9);
-  });
+  await link.click();
 
-  test("gastronomy cards and image attribution", async ({ page }) => {
-    await openEgyptPreview(page);
-      await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first()).toBeVisible();
-      await expect(page.locator(".food-card__eyebrow").filter({ hasText: /Prato/ }).first()).toBeVisible();
-
-      await expect(page.locator(".food-card")).toHaveCount(6);
-
-      await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(6);
-      const foodImageAttribution = page.getByTestId("editorial-card-FoodEditorial").first().getByTestId("food-image-attribution");
-      await expect(foodImageAttribution).toBeVisible();
-      await expect(foodImageAttribution).toContainText("Basma");
-      await expect(foodImageAttribution).toContainText("CC BY-SA 4.0");
-      const attributionBounds = await foodImageAttribution.boundingBox();
-      const foodFigureBounds = await page.getByTestId("editorial-card-FoodEditorial").first().locator("figure").boundingBox();
-      expect(attributionBounds).not.toBeNull();
-      expect(foodFigureBounds).not.toBeNull();
-      expect(attributionBounds!.y + attributionBounds!.height).toBeLessThanOrEqual(foodFigureBounds!.y + foodFigureBounds!.height + 1);
-      await expect(foodImageAttribution.getByRole("link", { name: "Fonte e licença" })).toBeVisible();
-      await expect(foodImageAttribution.getByRole("link", { name: "Fonte e licença" })).toHaveAttribute("href", /commons\.wikimedia\.org\/wiki\/File:/);
-  });
-
-  test("restaurant inventory", async ({ page }) => {
-    await openEgyptPreview(page);
-      await expect(page.locator(".restaurant-card")).toHaveCount(3);
-
-      await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(3);
-  });
-
-  test("accommodation inventory, classifications and locations", async ({ page }) => {
-    await openEgyptPreview(page);
-      await expect(page.getByText("Tahrir / Downtown").first()).toBeVisible();
-      await expect(page.getByText("Downtown Cairo").first()).toBeVisible();
-      await expect(page.getByText("Corniche El Nile · Aswan, Egito").first()).toHaveCount(1);
-
-      await expect(page.locator(".stay-card")).toHaveCount(10);
-      const stayCard = (title: string) =>
-        page.locator(".stay-card").filter({
-          has: page.locator(".stay-card__title").getByText(title, { exact: true }),
-        });
-      const stayTitles = (await page.locator(".stay-card__title").allTextContents()).map((title) =>
-        title.replace(/\s+/g, " ").trim(),
-      );
-      expect(stayTitles).toHaveLength(10);
-      expect(stayTitles.sort()).toEqual(
-        [
-          "Steigenberger El Tahrir — Cairo inicial",
-          "Hapi Hotel — Aswan",
-          "Basma Hotel Aswan",
-          "Aracan Eatabe Luxor Hotel",
-          "Iberotel Luxor Hotel",
-          "Steigenberger El Tahrir — Cairo final",
-          "Tahrir Plaza Suites",
-          "Grand City Palace Hotel",
-          "Aswan Plaza Corniche Hotel",
-          "Obelisk Nile Hotel",
-        ].sort(),
-      );
-      await expect(stayCard("Hapi Hotel — Aswan")).toContainText("Alternativa econômica e central");
-      await expect(stayCard("Basma Hotel Aswan")).toContainText("Alternativa de conforto e paisagem");
-      await expect(stayCard("Aracan Eatabe Luxor Hotel")).toContainText("forte adequação territorial");
-      await expect(stayCard("Steigenberger El Tahrir — Cairo inicial").locator(".stay-card__area")).toHaveText("Tahrir / Downtown");
-      await expect(stayCard("Obelisk Nile Hotel").locator(".stay-card__area")).toHaveText("Corniche El Nile · Aswan, Egito");
-      await expect(stayCard("Hapi Hotel — Aswan").locator(".stay-card__area")).toHaveText("Centro de Aswan");
-      await expect(stayCard("Basma Hotel Aswan").locator(".stay-card__area")).toHaveText("Sul do centro / Museu Núbio");
-      await expect(stayCard("Aracan Eatabe Luxor Hotel").locator(".stay-card__area")).toHaveText("Centro da margem leste / Corniche central");
-      await expect(stayCard("Iberotel Luxor Hotel").locator(".stay-card__area")).toHaveText("Corniche do Nilo / margem leste");
-      await expect(stayCard("Tahrir Plaza Suites").locator(".stay-card__area")).toHaveText("Tahrir / Downtown");
-      await expect(stayCard("Grand City Palace Hotel").locator(".stay-card__area")).toHaveText("Abdeen / Downtown");
-      await expect(stayCard("Aswan Plaza Corniche Hotel").locator(".stay-card__area")).toHaveText("Corniche El Nile · Aswan, Egito");
-      const stayAreaTexts = await page.locator(".stay-card__area").allTextContents();
-      expect(stayAreaTexts.every((area) => !area.includes("Localização não informada"))).toBe(true);
-
-
-      await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(10);
-  });
-
-  test("intercity route and transport carousel", async ({ page }) => {
-    await openEgyptPreview(page);
-      await page.getByRole("tab", { name: "Cairo/Gizé" }).click();
-      await expect(page.locator(".trip-map")).toBeVisible();
-      await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" })).toHaveCount(1);
-      const routeTrack = page.getByTestId("intercity-route");
-      await expect(routeTrack.locator(".trip-base")).toHaveCount(4);
-      await expect(routeTrack.locator(".trip-transfer")).toHaveCount(0);
-      await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(3);
-      await expect(routeTrack.locator(".trip-base").first().getByTestId("route-transfer-caption")).toHaveCount(0);
-      await expect(routeTrack.locator(".trip-base").nth(1).getByTestId("route-transfer-caption")).toContainText("Cairo/Gizé → Aswan");
-      await expect(routeTrack.locator(".trip-base").nth(1).locator(".trip-base__transfer-icon")).toContainText("✈️");
-      await expect(routeTrack.locator(".trip-base").nth(2).getByTestId("route-transfer-caption")).toContainText("Aswan → Luxor");
-      await expect(routeTrack.locator(".trip-base").nth(2).locator(".trip-base__transfer-icon")).toContainText("🚆");
-      await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
-      await expect(page.getByText("Deslocamento contínuo", { exact: true })).toHaveCount(0);
-      const routeNext = page.getByRole("button", { name: "Próxima etapa" });
-      await expect(routeNext).toBeVisible();
-      const routeStart = await routeTrack.evaluate((el) => el.scrollLeft);
-      await routeNext.click();
-      await expect.poll(() => routeTrack.evaluate((el) => el.scrollLeft)).toBeGreaterThan(routeStart);
-      await expect(routeTrack).toHaveAttribute("aria-roledescription", "carrossel");
-      await routeTrack.evaluate((element) => element.scrollTo({ left: 0 }));
-      const routeLayout = await routeTrack.evaluate((element) => ({
-        direction: getComputedStyle(element).flexDirection,
-        alignment: getComputedStyle(element).alignItems,
-        order: Array.from(element.children).map((item) => item.getAttribute("data-route-item")),
-        nextItemPeeks: (() => { const cards = Array.from(element.children) as HTMLElement[]; const viewport = element.getBoundingClientRect(); return cards.some((card) => { const rect = card.getBoundingClientRect(); return rect.left < viewport.right && rect.right > viewport.right; }); })(),
-      }));
-      expect(routeLayout.direction).toBe("row");
-      expect(routeLayout.alignment).toBe("stretch");
-      expect(routeLayout.order).toEqual(["base", "base", "base", "connection"]);
-      expect(routeLayout.nextItemPeeks).toBe(true);
-
-      await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
-      const mapToTransfers = await page.locator(".trip-map").evaluate((map) => map.parentElement?.parentElement?.innerText ?? "");
-      expect(mapToTransfers.indexOf("Percurso e mapa")).toBeLessThan(mapToTransfers.indexOf("Deslocamento entre etapas"));
-      await expect(page.getByRole("heading", { name: "Cidades-base", exact: true })).toBeVisible();
-  });
-
-  test("excursion overview and links to independent visit details", async ({ page }) => {
-    await openEgyptPreview(page);
-      await expect(page.getByTestId("excursion-overview")).toBeVisible();
-      await expect(page.getByTestId("excursion-overview-card")).toHaveCount(3);
-      await expect(page.getByTestId("excursion-overview-card").nth(0)).toContainText("Cairo/Gizé → Saqqara e Mênfis → Cairo/Gizé");
-      await expect(page.getByTestId("excursion-overview-card").nth(0)).toContainText("Roteiro principal");
-      await expect(page.getByTestId("excursion-overview-card").nth(1)).toContainText("Extensão opcional");
-      await expect(page.getByTestId("excursion-overview-card").nth(2)).toContainText("Sugestão");
-      await expect(page.getByTestId("excursion-card")).toHaveCount(3);
-      await expect(page.locator("#city-base-panel-cairo-gize").getByTestId("excursion-card")).toHaveCount(1);
-      await expect(page.locator("#city-base-panel-aswan").getByTestId("excursion-card")).toHaveCount(1);
-      await expect(page.locator("#city-base-panel-luxor").getByTestId("excursion-card")).toHaveCount(1);
-      const overview = page.getByTestId("excursion-overview");
-      const map = page.locator(".trip-map");
-      expect(await map.evaluate((node) => node.compareDocumentPosition(document.querySelector('[data-testid="excursion-overview"]')!) & Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();
-      expect(await overview.evaluate((node) => node.compareDocumentPosition(document.querySelector("#bases-title")!) & Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();
-  });
-
-  test("daily execution timeline and overnight allocation", async ({ page }) => {
-    await openEgyptPreview(page);
-      await expect(page.getByTestId("day-card")).toHaveCount(16);
-      await expect(page.locator(".daily-timeline__entry:not(:has(p))")).toHaveCount(0);
-      await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Atração" })).toHaveCount(0);
-      await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Sugestão" })).toHaveCount(0);
-      await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: /Aéreo|Ônibus|Transporte|Excursão/ })).toHaveCount(0);
-      await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /Voo aéreo.*Cairo\/Gizé.*Aswan/ })).toBeVisible();
-      await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /Excursão de ônibus.*Abu Simbel/ })).toBeVisible();
-      await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /^\s*🚐\s*Aeroporto → hospedagem/i })).toBeVisible();
-      for (const dayNumber of [7, 9, 14]) {
-        const day = page.getByTestId("day-card").nth(dayNumber - 1);
-        await expect(day.locator(".daily-timeline__mobility-legend")).toHaveCount(1);
-        await expect(day.locator(".daily-timeline__entry-label").filter({ hasText: /Aéreo|Ônibus|Excursão|Transporte/ })).toHaveCount(0);
-      }
-      await expect(page.locator(".daily-timeline__mobility-legend").first()).toHaveCSS("font-size", "16px");
-      const timeline = page.locator(".daily-timeline");
-      await expect(timeline).toHaveAttribute("aria-label", "Calendário diário da viagem");
-      const timelineWidth = await timeline.evaluate((element) => ({
-        width: element.getBoundingClientRect().width,
-        maxWidth: getComputedStyle(element).maxWidth,
-      }));
-      expect(timelineWidth.maxWidth).toBe("none");
-      expect(timelineWidth.width).toBeGreaterThan(900);
-      await expect(page.locator(".daily-timeline__card")).toHaveCount(16);
-      await expect(page.locator(".daily-timeline__logistics").first()).not.toContainText("Base:");
-      await expect(page.locator(".daily-timeline__logistics").first()).not.toContainText("Noite em:");
-      await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Cairo/Gizé" }).first()).toBeVisible();
-      await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Aswan" }).first()).toBeVisible();
-      await expect(page.locator(".daily-timeline__overnight").filter({ hasText: "Luxor" }).first()).toBeVisible();
-      await expect(page.locator(".daily-timeline__overnight").first()).toContainText("Cairo/Gizé");
-      await expect(page.locator(".daily-timeline__card").first()).not.toHaveCSS("background-color", "rgb(245, 243, 237)");
-
-
-      await expect(page.getByRole("heading", { name: "Execução detalhada" })).toBeVisible();
-      const executionHeading = page.getByRole("heading", { name: "Execução detalhada" });
-      const executionSection = executionHeading.locator("xpath=ancestor::section[1]");
-      const executionSubtitle = executionSection.locator(".catalog-heading p");
-      await expect(executionSubtitle).toHaveCSS("max-width", "none");
-      await expect(executionSubtitle).toHaveCSS("text-wrap", "pretty");
-      const firstDay = page.getByTestId("day-card").first();
-      await expect(firstDay.locator(".daily-timeline__summary")).toContainText("Saída de Recife (REC)");
-      await expect(firstDay.locator(".daily-timeline__entry p").filter({ hasText: "Saída de Recife (REC)" })).toHaveCount(0);
-      await expect(firstDay.locator(".daily-timeline__mobility-legend")).toContainText(/voo internacional/i);
-      await expect(firstDay.locator(".daily-timeline__entry-label")).toHaveCount(0);
-  });
-
-  test("page template order, hero summary and Astro composition", async ({ page }) => {
-    await openEgyptPreview(page);
-      await expect(page.getByTestId("editorial-validation-preview")).toHaveCount(0);
-      await expect(page.getByText("Fichas em validação — não publicáveis", { exact: true })).toHaveCount(0);
-
-
-      await expect(page.locator("[data-tab-panel]")).toHaveCount(3);
-      await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
-      await expect(page.locator(".trip-gallery__item")).toHaveCount(5);
-      await expect(page.locator(".trip-hero > .trip-hero__copy + .trip-gallery")).toHaveCount(1);
-      const templateSectionOrder = await page.locator("main[data-testid='egypt-preview'] > [data-template-section]").evaluateAll((nodes) =>
-        nodes.map((node) => node.getAttribute("data-template-section"))
-      );
-      expect(templateSectionOrder).toEqual(["opening", "route", "groups", "seasonality", "transversal", "execution", "budget", "preparation", "sources", "diagnostics"]);
-      await expect(page.locator(".trip-hero__copy .trip-summary-chips [data-summary-chip]")).toHaveCount(4);
-      await expect(page.locator(".trip-hero > .trip-hero__copy + .trip-gallery")).toHaveCount(1);
-      await expect(page.getByRole("heading", { name: "Transportes e conexões", exact: true })).toHaveCount(0);
-      await expect(page.getByRole("heading", { name: "Preparação e informações práticas", exact: true })).toHaveCount(0);
-      await expect(page.getByRole("heading", { name: "Contatos de emergência", exact: true })).toBeVisible();
-      const summaryChips = page.locator(".trip-summary-chips [data-summary-chip]");
-      await expect(summaryChips).toHaveCount(4);
-      await expect(summaryChips.nth(0)).toContainText("Entre 23 fev. e 10 mar. 2027");
-      await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
-      await expect(summaryChips.nth(1)).toHaveText("13 noites");
-      await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
-      await expect(summaryChips.nth(2)).toHaveText("4 hospedagens");
-      await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
-      await expect(summaryChips.nth(3)).toContainText("R$ 37.222–53.832 · 2 pessoas");
-      await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
-      await expect(page.locator(".trip-summary-chips .atlas-chip__label")).toHaveCount(0);
-      await expect(page.locator(".trip-hero .trip-fact, .trip-hero .financial-indicator, .trip-hero .trip-facts")).toHaveCount(0);
-      await expect(page.locator(".trip-summary-chips").locator("xpath=..")).not.toHaveClass(/trip-facts/);
-      await expect(page.locator("[data-tab-trigger]")).toHaveCount(3);
-
-      const templateOrder = await page.locator("[data-template-section]").evaluateAll((nodes) => nodes.map((node) => node.getAttribute("data-template-section")));
-      expect(templateOrder).toEqual(["opening", "route", "groups", "seasonality", "transversal", "execution", "budget", "preparation", "sources", "diagnostics"]);
-      await expect(page.locator('[data-template-section="route"] .trip-map')).toHaveCount(1);
-      await expect(page.locator('[data-template-section="groups"] [data-tabs="city-navigation"]')).toHaveCount(1);
-      await expect(page.locator('[data-template-section="execution"] .daily-timeline')).toHaveCount(1);
-      await expect(page.locator('[data-template-section="budget"] [data-testid="trip-budget-summary"]')).toHaveCount(1);
-      await expect(page.locator('[data-template-section="preparation"] [data-testid="emergency-contacts"]')).toHaveCount(1);
-      await expect(page.locator('[data-template-section="diagnostics"] > *')).toHaveCount(0);
-      const renderedSectionOrder = await page.locator("main[data-testid='egypt-preview'] > [data-template-section]").evaluateAll((nodes) =>
-        nodes.filter((node) => node.children.length > 0).map((node) => node.getAttribute("data-template-section"))
-      );
-      expect(renderedSectionOrder.indexOf("route")).toBeLessThan(renderedSectionOrder.indexOf("groups"));
-      expect(renderedSectionOrder.indexOf("route")).toBeLessThan(renderedSectionOrder.indexOf("groups"));
-      expect(renderedSectionOrder.indexOf("groups")).toBeLessThan(renderedSectionOrder.indexOf("execution"));
-      expect(renderedSectionOrder.indexOf("execution")).toBeLessThan(renderedSectionOrder.indexOf("budget"));
-
-      await expect(page.getByRole("heading", { name: "Atrações e experiências" }).first()).toBeVisible();
-      await expect(page.locator(".editorial-card, .site-shell, .topbar")).toHaveCount(0);
-
-      const bodyText = await page.locator("body").innerText();
-      expect(bodyText).not.toContain("PUBLIC:START");
-      expect(bodyText).not.toContain("INTERNAL:START");
-      expect(bodyText).not.toContain("{% include");
-      expect(bodyText).not.toContain("{% capture");
-
-      await page.screenshot({ path: "test-results/egypt-desktop.png", fullPage: true });
-  });
-
-  test("consolidated trip budget and category breakdown", async ({ page }) => {
-    await openEgyptPreview(page);
-      await expect(page.getByRole("heading", { name: "Orçamento", exact: true })).toBeVisible();
-      const cityNames = await page.locator(".trip-city-chapter h3").allTextContents();
-      expect(cityNames).toHaveLength(3);
-      expect(new Set(cityNames.map((name) => name.trim())).size).toBe(3);
-      expect(cityNames.every((name) => name.trim().length > 0)).toBe(true);
-      await expect(page.locator(".city-editorial-context p")).toHaveCount(3);
-      await expect(page.locator('[data-template-section="budget"] [data-testid="trip-budget-summary"]')).toHaveCount(1);
-      const budgetSummary = page.getByTestId("trip-budget-summary");
-      await expect(budgetSummary).toHaveAttribute("data-budget-status", "complete");
-      await expect(page.getByTestId("trip-budget-summary-total")).toContainText("37.222");
-      await expect(budgetSummary).toContainText("Orçamento · 2 pessoas · estimativa consolidada");
-      await expect(page.getByTestId("budget-category-summary")).toHaveCount(9);
-      await expect(page.locator('[data-budget-category="attractions"]')).toContainText("1.749");
-      await expect(page.locator('[data-budget-category="visas"]')).toContainText("339");
-      await expect(page.locator('[data-budget-category="international_airfare"]')).toContainText("14.000");
-      await expect(page.locator('[data-budget-category="accommodation"]')).toContainText("5.900");
-      await expect(page.locator('[data-budget-category="internal_transport"]')).toContainText("4.500");
-  });
-
-  test("remains usable on a narrow mobile viewport without horizontal overflow", async ({ page }) => {
-      await page.setViewportSize({ width: 390, height: 844 });
-      await page.goto("egito/");
-
-      await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
-      await expect(page.getByTestId("day-card")).toHaveCount(16);
-      await expect(page.locator(".trip-summary-chips .atlas-chip")).toHaveCount(4);
-      const dimensions = await page.evaluate(() => ({
-        viewport: document.documentElement.clientWidth,
-        content: document.documentElement.scrollWidth,
-      }));
-      const overflowElements = await page.evaluate(() => {
-        const viewport = document.documentElement.clientWidth;
-        return Array.from(document.querySelectorAll("body *"))
-          .map((element) => {
-            const rect = element.getBoundingClientRect();
-            return {
-              tag: element.tagName.toLowerCase(),
-              className: typeof element.className === "string" ? element.className : "",
-              left: Math.round(rect.left),
-              right: Math.round(rect.right),
-              width: Math.round(rect.width),
-              scrollWidth: element.scrollWidth,
-              clientWidth: element.clientWidth,
-              text: (element.textContent ?? "").trim().slice(0, 90),
-            };
-          })
-          .filter((element) => element.right > viewport + 1 || element.left < -1)
-          .sort((a, b) => b.right - a.right)
-          .slice(0, 20);
-      });
-      await page.screenshot({ path: "test-results/egypt-mobile.png", fullPage: true });
-      expect(dimensions.content, JSON.stringify({ dimensions, overflowElements })).toBeLessThanOrEqual(dimensions.viewport);
-  });
-
-  test("has no WCAG 2.1 A/AA accessibility violations", async ({ page }) => {
-      await page.goto("egito/");
-      const results = await new AxeBuilder({ page: page as never })
-        .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"])
-        .analyze();
-
-      expect(results.violations).toEqual([]);
-  });
-
-  test("day-trip overview links activate the origin tab and scroll to the matching detail card", async ({ page }) => {
-      await page.goto("egito/");
-      const summary = page.getByTestId("excursion-overview-card").nth(1);
-      const link = summary.getByRole("link", { name: "Ver detalhes da excursão" });
-      const href = await link.getAttribute("href");
-      expect(href).toMatch(/^#day-trip-/);
-      const targetId = href!.slice(1);
-
-      await link.click();
-
-      await expect.poll(() => new URL(page.url()).hash).toBe(`#${targetId}`);
-      await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
-      await expect(page.locator(`[id="${targetId}"]`)).toBeVisible();
-    await expect(page.locator(`[id="${targetId}"]`)).toHaveAttribute("data-testid", "excursion-card");
-  });
-
+  await expect.poll(() => new URL(page.url()).hash).toBe(`#${targetId}`);
+  await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
+  await expect(page.locator(`[id="${targetId}"]`)).toBeVisible();
+  await expect(page.locator(`[id="${targetId}"]`)).toHaveAttribute("data-testid", "excursion-card");
 });
