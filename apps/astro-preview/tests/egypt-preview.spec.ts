@@ -123,8 +123,10 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".daily-timeline__entry:not(:has(p))")).toHaveCount(0);
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Atração" })).toHaveCount(0);
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Sugestão" })).toHaveCount(0);
-  await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Aéreo" }).first()).toBeVisible();
-  await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Ônibus" }).first()).toBeVisible();
+  await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: /Aéreo|Ônibus|Transporte|Excursão/ })).toHaveCount(0);
+  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /Voo aéreo.*Cairo\/Gizé.*Aswan/ })).toBeVisible();
+  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /Excursão de ônibus.*Abu Simbel/ })).toBeVisible();
+  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /^\s*🚐\s*Aeroporto → hospedagem/i })).toBeVisible();
   const timeline = page.locator(".daily-timeline");
   await expect(timeline).toHaveAttribute("aria-label", "Calendário diário da viagem");
   const timelineWidth = await timeline.evaluate((element) => ({
