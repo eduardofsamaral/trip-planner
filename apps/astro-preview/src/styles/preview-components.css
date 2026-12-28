@@ -78,7 +78,8 @@
   font-size: var(--ds-semantic-font-size-heading-subsection);
 }
 .trip-hero__summary {
-  max-width: 76ch;
+  width: 100%;
+  max-width: none;
   color: var(--ds-semantic-color-text-secondary);
 }
 .trip-gallery {
