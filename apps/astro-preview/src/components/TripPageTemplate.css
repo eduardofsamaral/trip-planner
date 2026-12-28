@@ -411,16 +411,7 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* A galeria mantém três colunas no desktop e reduz a composição por breakpoint. */
-@media (max-width: 900px) {
-  .trip-gallery {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 
-  .trip-gallery__item:first-child {
-    grid-column: 1 / -1;
-  }
-}
 
 .trip-city-section {
   margin-block: var(--ds-semantic-space-2xl);
