@@ -9,10 +9,12 @@ import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
 import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
+import type { PublicationDocument } from "../../../../packages/domain/src/publication-composition.js";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places, budgetItems } =
   document;
+const tripHeader: PublicationDocument["trip"] = trip;
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
@@ -357,6 +359,8 @@ const transportModeLabel = (value?: string) =>
         <Fragment slot="opening-copy">
           <p class="trip-hero__eyebrow">Atlas pessoal de viagens · Norte da África</p>
           <h1 id="trip-title">{trip.title}</h1>
+          {tripHeader.subtitle && <p class="trip-hero__subtitle">{tripHeader.subtitle}</p>}
+          {tripHeader.summary && <p class="trip-hero__summary">{tripHeader.summary}</p>}
           <div class="trip-summary-chips" aria-label="Resumo da viagem">
             <span
               class="atlas-chip"
