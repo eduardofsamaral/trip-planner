@@ -1785,11 +1785,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 
 /* Accommodation comparison cards — Cycle 3 */
 
-@media (max-width: 36rem) {
-  .entity-card {
-    padding: 0.85rem;
-  }
-}
+
 
 /* Ciclo 3 — apresentação de regiões e hospedagens */
 .region-card-list {
@@ -2349,16 +2345,9 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 
 /* Hospedagem: fontes junto à identificação e subseções recolhíveis no padrão dos restaurantes. */
 
-/* Variante highlight: ênfase informativa sem semântica de alerta. *//* InfoSection: contrato visual compartilhado para subseções informativas. */.info-section__content {
-  min-width: 0;
-  overflow-wrap: anywhere;
-}@media (max-width: 520px) {
-  .info-section--layout-inline .info-section__content {
-    flex-direction: column;
-    align-items: stretch;
-    gap: var(--ds-semantic-space-xs);
-  }
-}
+/* Variante highlight: ênfase informativa sem semântica de alerta. */
+
+/* InfoSection: apresentação migrada para o componente Astro. */
 
 /* Ícones de subseção: regra visual comum, seletores isolados por componente. */
 
