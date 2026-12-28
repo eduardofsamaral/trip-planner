@@ -75,7 +75,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     const parsed = parsePublicationPlan(read("data/trips/egito/publication.yaml"), validators.get("https://trip-planner.local/schemas/publication-plan.schema.json"));
     expect(parsed.issues).toEqual([]);
     const publication = composePublicationDocument(result.dataset!, parsed.plan!);
-    expect(publication.status).toBe("partial");
+    expect(publication.status).toBe("ready");
     expect(publication.editorialItems).toHaveLength(31);
   });
   it("composes Morocco with its unchanged publication plan", () => {
