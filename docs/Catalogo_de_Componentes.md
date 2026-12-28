@@ -78,6 +78,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 #### StayCard — hospedagem
 - **Natureza:** componente de domínio.
 - **Estado e referência:** implementação própria em `_includes/trip/stay-card.html`.
+- **Separação Astro/Liquid:** `Stay.astro`/`Stay.css` é a implementação Astro; `stay-evidence` e `stay-territory-sources` são detalhes editoriais do inventário legado em `trips/egito.md`, não classes do componente Astro. Seus estilos permanecem em `assets/main.scss` e não devem ser reintroduzidos em `editorial-contracts.css`.
 - **Finalidade/contexto:** apresentar e comparar opções de hospedagem.
 - **Estrutura e hierarquia:** imagem/fallback; nome e área; canais oficiais; classificação de pesquisa; avaliação e adequação; chips de preço/localização/acomodação; fatos e condições; detalhes complementares.
 - **Dados e variações:** propriedade, área, fontes, links, avaliação, quantidade/data de avaliações, adequação, prioridade, estados independentes de evidência/cotação/elegibilidade, notas de pesquisa e notas explicativas de preço/localização/acomodação, exibidas fora dos Chips, além de preço, localização, quarto, condições, privacidade e detalhes. A API semântica é definida em `docs/Contratos_Semanticos_Componentes.md`; campos posicionais ou status genérico não são válidos.
