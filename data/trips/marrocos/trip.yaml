@@ -95,6 +95,8 @@ records:
     type: VisitGroup
     group_type: day_trip
     title: Meknes
+    status_state: primary
+    duration_label: Dia inteiro
     places:
       - scope: shared
         type: Place
