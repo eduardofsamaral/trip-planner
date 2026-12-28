@@ -181,7 +181,7 @@ const routeMapPoints = routeSequenceGroups.flatMap((group) => {
 const optionalMapPlace = places.find((place) => place.id === "place:attraction:abu-simbel");
 const routeMap = {
   description:
-    "Rota principal: Cairo/Gizé → Aswan → Luxor → Cairo. Abu Simbel é uma excursão incluída no roteiro, com retorno à base de Aswan.",
+    "Rota principal: Cairo/Gizé → Aswan → Luxor → Cairo; Abu Simbel é excursão desde Aswan.",
   sequence: routeSequenceGroups.map((group) => group.title),
   route: routeMapPoints.map((point) => [point.lat, point.lon]),
   points: [
@@ -203,6 +203,9 @@ const budgetCategoryTotals = document.budgetCategoryTotals;
 const budget = budgetSummary;
 const budgetPartySize =
   typeof budgetSummary?.party_size === "number" ? `${budgetSummary.party_size} pessoas` : undefined;
+const budgetLabel = budget
+  ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · ${budgetPartySize ?? "grupo"}`
+  : "Não consolidado";
 const plannedStayGroups = visitGroups.filter(
   (group) =>
     ["base", "transit_connection", "independent_overnight"].includes(group.groupType) &&
@@ -259,8 +262,8 @@ const transportModeLabel = (value?: string) =>
 ---
 
 <BaseLayout
-  title="Egito — Preview Astro | Atlas Pessoal de Viagens"
-  description="Preview técnico do roteiro do Egito usando dados canônicos e composição editorial isolada."
+  title="Egito | Atlas Pessoal de Viagens"
+  description="Roteiro pelo Egito, com bases no Cairo/Gizé, Aswan e Luxor."
 >
   <div>
     {document.status === "withheld" ? (
@@ -356,11 +359,7 @@ const transportModeLabel = (value?: string) =>
                   class="atlas-chip"
                   data-summary-chip="budget"
                   role="group"
-                  aria-label={
-                    budget
-                      ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · ${budgetPartySize ?? "grupo"}`
-                      : "Orçamento não consolidado"
-                  }
+                  aria-label={budgetLabel}
                 >
                   <img
                     class="atlas-chip__icon"
@@ -369,9 +368,7 @@ const transportModeLabel = (value?: string) =>
                     aria-hidden="true"
                   />
                   <strong class="atlas-chip__value">
-                    {budget
-                      ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · ${budgetPartySize ?? "grupo"}`
-                      : "Não consolidado"}
+                    {budgetLabel}
                   </strong>
                 </span>
               </div>
