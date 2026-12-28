@@ -6,7 +6,7 @@ permalink: /metodo/template-editorial-astro/
 
 # Contrato do Template Editorial Compartilhado — Astro
 
-**Versão:** 1.8  
+**Versão:** 1.9  
 **Status:** normativo para a implementação Astro  
 **Escopo:** todos os roteiros atuais e futuros do Planejador de Viagens.
 
@@ -123,12 +123,9 @@ Se não houver comparação útil ou evidência suficiente, omitir a seção sem
 
 ### 3.6 Informações transversais
 
-Reunir informações que atravessam mais de uma etapa ou afetam a viagem como um todo, conforme aplicável:
-- voos internacionais de ida e retorno;
-- requisitos e decisões comuns a mais de uma etapa;
-- comparações consolidadas que realmente envolvam várias etapas.
+Reunir informações que atravessam mais de uma etapa ou afetam a viagem como um todo, desde que não pertençam a uma seção operacional específica. Podem entrar aqui requisitos comuns, decisões transversais e comparações consolidadas não relacionadas ao transporte.
 
-Os deslocamentos interurbanos entre etapas pertencem à seção própria imediatamente após o mapa. Não incluir transporte urbano de uma cidade nem detalhes operacionais internos de um circuito; esses conteúdos pertencem à etapa correspondente. Omitir blocos sem conteúdo relevante.
+Voos internacionais, deslocamentos entre cidades-base, transporte local e excursões não pertencem a esta seção: suas comparações e condições operacionais ficam reunidas em **Execução detalhada → Transportes**, evitando dispersão e duplicação. Omitir blocos sem conteúdo relevante.
 
 ### 3.7 Execução detalhada
 
@@ -136,6 +133,16 @@ Apresentar como realizar a viagem, nesta ordem:
 1. **Roteiro diário de referência** — calendário, sequência cronológica e referências às atividades e trechos.
 2. **Transportes** — seção operacional própria, semelhante à composição já aprovada no site publicado, com voos internacionais, deslocamentos entre cidades-base, excursões e deslocamentos especiais, conforme a alocação do roteiro. Apresentar alternativas comparadas, duração porta a porta, custo, conforto, frequência, risco de conexão, condições, recomendação e reconfirmação. Não duplicar fichas completas que tenham outro local primário.
 3. **Mapas complementares** necessários à execução, quando agregarem orientação prática.
+
+#### Transportes — estrutura interna obrigatória quando houver conteúdo
+
+A seção operacional de transportes integra Execução detalhada e segue esta ordem:
+1. **Voos internacionais** — ida e retorno, aeroportos, escalas, duração porta a porta, bilhete único, proteção de conexão, bagagem, custo e documentação de trânsito.
+2. **Deslocamentos entre cidades-base** — trechos na ordem real, comparando modalidades, duração, custo, conforto, frequência, conexões, condições de compra e margem operacional.
+3. **Excursões e deslocamentos especiais** — somente quando houver transporte transversal à programação diária que mereça comparação própria.
+4. **Contratação e reconfirmação** — condições de emissão/compra, cancelamento, confirmação de operadores, horários e pontos de encontro.
+
+O resumo geográfico após o mapa pode identificar as ligações do percurso, mas não substitui nem duplica as comparações completas desta seção. Transporte local permanece no fim da respectiva cidade-base.
 
 Distinguir esta seção do Percurso e mapa: aqui o foco é calendário e operação, não a visão geográfica panorâmica. O calendário referencia atividades, excursões e trechos; não duplica suas fichas editoriais. Quando um detalhe já estiver em um agrupamento, apresentar síntese e referência.
 
@@ -178,7 +185,7 @@ Permanece ao final. As fontes, proveniência e datas de consulta acompanham as i
 - Informação específica de uma cidade-base pertence à sua tab.
 - Informação própria de um circuito pertence à tab do circuito.
 - Bate-volta pertence à cidade-base de origem.
-- Deslocamentos interurbanos entre etapas pertencem à seção própria após o mapa; voos internacionais permanecem em Informações transversais.
+- O mapa pode resumir as ligações entre etapas; as comparações completas de voos internacionais, deslocamentos entre bases e excursões ficam em Execução detalhada → Transportes. Transporte local permanece na cidade-base.
 - Mapa e rota apresentam a visão global; não substituem fichas locais.
 - Calendário ordena a execução; não recria as fichas das atividades.
 - Orçamento detalha custos; a abertura apenas resume o total.
