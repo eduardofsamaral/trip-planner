@@ -324,3 +324,13 @@
 .experience-card__detail .info-section__title { display: flex; align-items: center; gap: var(--ds-semantic-space-sm); }
 
 .experience-card__detail .info-section__title img { display: block; flex: 0 0 18px; width: 18px; height: 18px; object-fit: contain; opacity: .86; }
+
+
+/* Os ícones dos indicadores de Attraction são glifos textuais, não imagens. */
+.experience-card .atlas-indicator__icon {
+  display: grid;
+  place-items: center;
+  font-size: 1.15rem;
+  line-height: 1;
+  text-align: center;
+}
