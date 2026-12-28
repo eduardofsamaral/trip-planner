@@ -1,0 +1,214 @@
+# Inventário de propriedade dos estilos Astro
+
+> Issue de referência: [#496 — Migrar e consolidar estilos globais nos componentes Astro](https://github.com/eduardofsamaral/trip-planner/issues/496)  
+> Estado deste inventário: diagnóstico inicial da `main` em 28/12/2026. Nenhuma regra foi removida ou movida nesta etapa.
+
+## 1. Escopo e fronteira
+
+A aplicação Astro está isolada em `apps/astro-preview`. O layout `src/layouts/BaseLayout.astro` importa somente `src/styles/global.css`; essa folha, por sua vez, importa os tokens gerados, `editorial-contracts.css` e `preview-components.css`. Portanto, todas as páginas Astro recebem hoje as três folhas globais, mesmo quando não usam os componentes correspondentes.
+
+A coexistência com Jekyll/Liquid é intencional durante a migração. Arquivos em `assets/main.scss`, `_sass/` e `_includes/` continuam atendendo o site publicado e não podem ser alterados/removidos por esta issue apenas porque existe um componente Astro equivalente. A extração de tokens também continua tendo `assets/main.scss` como fonte oficial até decisão arquitetural separada.
+
+## 2. Inventário das folhas carregadas globalmente
+
+| Folha | Evidência na versão consultada | Responsabilidade atual observada | Destino pretendido |
+|---|---:|---|---|
+| `styles/global.css` | 1.668 caracteres; 11 grupos de seletores | Imports, fonte Manrope, reset/box-sizing, base de html/body, links, foco, controles, imagens, headings e seleção | Permanecer como entrada global mínima; remover imports de estilos de componentes após migração |
+| `styles/design-tokens.generated.css` | Gerada por `scripts/extract-design-tokens.mjs` antes de check/build/dev | Tokens derivados do bloco `:root` de `assets/main.scss`; não é artefato versionado na árvore consultada | Continuar global, com geração determinística; não duplicar tokens em folhas locais |
+| `styles/editorial-contracts.css` | 158.907 caracteres; 658 grupos de seletores | Mistura estilos de componentes Astro, contratos compartilhados, composição de página e regras do site Jekyll | Decompor por propriedade: componentes Astro, compartilhados Astro explícitos e legado ainda necessário |
+| `styles/preview-components.css` | 12.931 caracteres; 73 grupos de seletores | Shell, landing, composição da página/rota, mapa, cartões editoriais e excursões; há sobreposição com outras folhas | Separar shell/layout Astro, composição de página e estilos de componentes; não manter como folha agregadora genérica |
+
+Os números de seletores são uma contagem sintática inicial de blocos de regra, não uma contagem de seletores CSS atômicos: grupos separados por vírgula contam como um bloco. Regras aninhadas, `@media`, pseudo-estados e seletores compostos precisam ser preservados na análise de migração.
+
+## 3. Proprietários Astro já existentes
+
+| Componente / domínio | Folha própria | Contrato de apresentação observado | Próxima ação |
+|---|---|---|---|
+| Attraction | `components/Attraction/Attraction.css` | `.experience-card*`, galeria, prioridade, detalhes e indicadores | Comparar e retirar duplicatas globais somente após verificar todos os consumidores Astro e Jekyll |
+| Budget | `components/Budget/Budget.css` | Detalhamento de itens e categorias | Separar do resumo financeiro; verificar regras compartilhadas com composição da página |
+| City | `components/City/City.css` | `.trip-city-chapter*` e variantes de circuito | Resolver sobreposição com `preview-components.css` e `editorial-contracts.css` |
+| DailyTimeline | `components/DailyTimeline/DailyTimeline.css` | Linha do tempo diária, entradas, logística e variante circuito | Manter como propriedade do componente |
+| ExcursionOverview | `components/ExcursionOverview/ExcursionOverview.css` | Resumo/grade de bate-voltas, rota, período e estado | Manter como propriedade do componente |
+| Food | `components/Food/Food.css` | Fichas gastronômicas, detalhes e carrossel | Identificar estilos compartilhados de chip/info-section sem duplicá-los |
+| Indicator | `components/Indicator/Indicator.css` | `.atlas-indicator*` | Manter como propriedade do primitivo; conferir estilos residuais e contratos de atração |
+| IntercityRoute | `components/IntercityRoute/IntercityRoute.css` | Rota horizontal, bases, transferências e controles | Resolver sobreposição com estilos globais de percurso |
+| Restaurant | `components/Restaurant/Restaurant.css` | `.restaurant-card*`, detalhes e variantes compactas | Extrair apenas padrões realmente compartilhados com Stay para módulo comum |
+| Stay | `components/Stay/Stay.css` | `.stay-card*`, adequação, indicadores, fontes e detalhes | Extrair apenas padrões realmente compartilhados com Restaurant para módulo comum |
+| TripBudgetSummary | `components/TripBudgetSummary/TripBudgetSummary.css` | Resumo financeiro e categorias agregadas | Manter distinto do componente Budget |
+| TripPageTemplate | `components/TripPageTemplate.css` | Conteúdo da abertura do roteiro | Definir propriedade da composição da abertura sem movê-la para reset/global |
+| EmergencyContacts | `components/EmergencyContacts.css` | Contatos de emergência e canais | Manter como propriedade do componente |
+
+Componentes Astro sem folha própria identificada nesta amostra: `EditorialSections`, `DayTripCards` e `ExcursionCards`. Isso não prova ausência de estilo: parte da apresentação pode estar em folhas globais ou herdada de contratos compartilhados. O inventário de consumidores precisa fechar essa lacuna antes de qualquer remoção.
+
+## 4. Mapa inicial de responsabilidade das regras globais
+
+| Grupo de seletores / classes | Consumidor ou contexto Astro identificado | Proprietário proposto | Observação / risco |
+|---|---|---|---|
+| `.site-header`, `.site-title`, `.site-nav__links`, `.site-footer`, `.footer-*` | `BaseLayout.astro` | Shell Astro compartilhado (folha do layout) | Não é estilo de componente de domínio; não deve ficar misturado com cards |
+| `.landing`, `.link-card`, `.eyebrow` | `pages/index.astro` | Landing Astro | Não é contrato global; pode ser folha da página |
+| `.trip-page`, `.trip-content`, `.trip-gallery*`, `.trip-facts*`, `.trip-route*`, `.trip-bases*`, `.trip-map*` | Páginas de roteiro e template | Composição de página ou componente correspondente | Exige leitura de todos os consumidores e estados antes de dividir |
+| `.experience-card*` | `Attraction.astro` | Attraction | Regras equivalentes já existem em `Attraction.css`; há duplicação/precedência a resolver |
+| `.trip-city-chapter*` | `City.astro` | City | Regras também aparecem em `City.css` e nas folhas globais |
+| `.trip-bases--route`, `.trip-base__transfer*` | `IntercityRoute.astro` | IntercityRoute | Há regras específicas em `IntercityRoute.css`; separar regras genéricas de rota |
+| `.financial-indicator`, `.trip-fact` | Template e componentes de síntese | Primitivo compartilhado de indicador/fato, se confirmado por múltiplos consumidores | Não confundir com `.atlas-indicator`, API própria de Indicator |
+| `.atlas-chip*`, `.info-section*`, `.entity-card*` | Food, Restaurant, Stay e demais fichas | Módulos compartilhados Astro explícitos | Candidatos a `styles/shared/`; confirmar markup e variações reais antes de extrair |
+| `.excursion-list*`, `.excursion-card*`, `.excursion-place*` | ExcursionCards e composição de roteiro | ExcursionCards | A folha global não deve continuar como proprietária se o componente tem API própria |
+| `.home-hero*`, `.trip-card*`, `.catalog-controls*`, `.status-pill`, estilos de catálogos e outras páginas publicadas | Site Jekyll e/ou páginas não presentes no preview Astro | CSS legado/Jekyll | Não migrar nem apagar nesta issue sem identificar a dependência legada e o momento de corte |
+
+A matriz é deliberadamente conservadora: “proprietário proposto” não significa que a regra já foi movida nem autoriza remover o seletor da folha atual.
+
+## 5. Sobreposições e riscos confirmados
+
+1. `global.css` importa as duas folhas extensas de estilos de apresentação, fazendo com que todos os roteiros Astro recebam regras de landing, catálogos e componentes não utilizados naquela página.
+2. `Attraction.css` contém regras de `.experience-card*` que também aparecem nas folhas globais. Remover uma das versões sem comparar especificidade, ordem de importação, media queries e estados pode alterar a aparência.
+3. `City.css` e `IntercityRoute.css` já implementam contratos locais para classes que também aparecem nas folhas globais.
+4. `preview-components.css` e `editorial-contracts.css` compartilham responsabilidades de composição de roteiro, galeria, fatos, rota e cartões editoriais.
+5. `editorial-contracts.css` não é uma folha puramente “compartilhada Astro”: contém grupos de classes de páginas e componentes que não são importados por componentes Astro identificados nesta primeira passagem.
+6. `global.css` carrega o CSS de todos os domínios por importação transitiva. A migração deve remover a dependência global, não apenas adicionar imports locais que coexistam com as regras antigas.
+7. `design-tokens.generated.css` é gerada em `predev`, `precheck` e `prebuild`; não editar manualmente nem confundir sua ausência no Git com ausência de tokens em runtime.
+
+## 6. Plano de migração e validação
+
+1. Fechar a matriz seletor → folha atual → consumidor Astro → consumidor legado → proprietário → destino. Incluir regras dentro de media queries, estados, pseudo-elementos e breakpoints.
+2. Separar a composição de shell/página das fichas de domínio. O shell fica no layout; cada componente mantém seu CSS local; padrões usados por mais de um componente ficam em módulos compartilhados explícitos.
+3. Migrar em lotes funcionais: (a) shell/landing/template; (b) Attraction/City/IntercityRoute; (c) Food/Restaurant/Stay e primitivos compartilhados; (d) orçamento, linha do tempo, excursões, contatos e mapa.
+4. Para cada lote, comparar DOM e aparência antes/depois em Egito e Marrocos, desktop e mobile, estados abertos/fechados, foco por teclado e ausência de conteúdo opcional.
+5. Remover regras antigas somente após confirmar que os consumidores Jekyll continuam cobertos pelo CSS legado apropriado e que nenhum componente Astro depende da regra removida.
+6. Adicionar verificação automatizada que impeça componentes/páginas Astro de dependerem das folhas globais de apresentação ou de seletores legados já migrados. A verificação deve usar allowlist explícita para reset, tokens e contratos compartilhados aprovados.
+7. Rodar `npm run format:check`, `npm run check`, `npm run build` e `npm run test:e2e` em `apps/astro-preview`; executar também a suíte estrutural pertinente e as verificações visuais de Egito/Marrocos. Falhas devem ser diagnosticadas por domínio, sem reduzir expectativas.
+8. Atualizar este inventário a cada lote, documentando exceções e a evidência de ausência de consumidores antes da remoção.
+
+## 7. Fora do escopo desta etapa
+
+- Não redesenhar componentes nem alterar conteúdo editorial.
+- Não antecipar a migração de roteiros que ainda não foram migrados para Astro.
+- Não remover estilos usados pelo site Jekyll publicado.
+- Não substituir tokens ou criar tokens numéricos sem necessidade semântica.
+- Não fazer merge ou deploy sem autorização explícita.
+
+## 8. Estado da execução
+
+- [x] Consultada a issue e a versão atual da `main`.
+- [x] Identificadas as folhas globais, seus imports e a ordem de carregamento.
+- [x] Identificados componentes Astro com folhas próprias.
+- [x] Registradas sobreposições conhecidas e riscos de precedência.
+- [x] Inventário inicial de consumidores Liquid para os contratos de componentes principais; falta concluir a busca exaustiva de todos os seletores, templates e consumidores indiretos.
+- [ ] Migração dos lotes.
+- [ ] Verificação automatizada contra dependências globais indevidas.
+- [ ] Testes e validação visual desktop/mobile.
+- [ ] Atualização final da documentação e conclusão da issue.
+
+
+## 9. Cruzamento com consumidores Jekyll/Liquid
+
+### 9.1 Carregamento legado confirmado
+
+- `_includes/head.html` carrega `/assets/main.css` e `/assets/transport-comparison.css` para o site Jekyll.
+- `assets/main.scss` é a fonte de `assets/main.css` e contém, nesta revisão, 702 blocos de regras e 406 nomes de classes distintos (extração sintática por nomes de classe).
+- `assets/transport-comparison.scss` importa `_sass/components/_transport-comparison.scss`; essa folha permanece ligada à página Jekyll pelo segundo stylesheet de `_includes/head.html`.
+- `_layouts/trip.html` ainda emite `.trip-page`, `.trip-hero`, `.trip-gallery*`, `.trip-route`, `.trip-bases*` e demais estruturas de roteiro. `_includes/header.html` e `footer.html` emitem o shell compartilhado.
+- Logo, a folha legada não pode ser removida ou esvaziada nesta issue: ela continua sendo a implementação visual do site publicado.
+
+### 9.2 Classes legadas com consumidor Liquid confirmado
+
+| Classes / contrato | Consumidor Liquid verificado | Situação para a migração |
+|---|---|---|
+| `.experience-card*`, `.atlas-indicator*` | `_includes/trip/experience-card.html` inclui `components/indicator.html`; o componente emite os elementos `.atlas-indicator*` | Manter em `assets/main.scss` até a troca controlada do renderer Jekyll. A folha Astro local não substitui o CSS legado |
+| `.trip-city-chapter*` | `_includes/components/chapter-header.html`, chamado por `trip/city-chapter.html` e `trip/visit-group-chapter.html` | Manter no legado; há implementação Astro em `City.css` |
+| `.trip-timeline*` | `_includes/trip/daily-timeline.html` | Não confundir com `.daily-timeline*` de Astro; são contratos de markup diferentes |
+| `.emergency-contact*` | `_includes/trip/emergency-contact.html` | Não confundir com `.emergency-contact-card*` do componente Astro |
+| `.financial-indicator*`, `.trip-fact*`, `.trip-facts*` | `_includes/trip/trip-facts.html` inclui `financial-indicator.html` e `trip-fact.html` | Manter no legado; são componentes diferentes de `Indicator` e `TripBudgetSummary` |
+| `.info-section*` | `_includes/trip/info-section.html`, usado por ExperienceCard, RestaurantCard, StayCard e outros includes | Manter no legado até migrar todos os consumidores Jekyll; avaliar contrato compartilhado Astro separadamente |
+| `.atlas-chip*` | `_includes/components/chip.html`, composto por FoodCard, RestaurantCard e StayCard | Manter no legado; o Chip Astro ainda não tem primitivo compartilhado identificado nesta amostra |
+| `.food-card--dish*` | `_includes/trip/food-card.html` | Manter no legado; também há implementação Astro em `Food.css` |
+| `.restaurant-card*` | `_includes/trip/restaurant-card.html` | Manter no legado; também há implementação Astro em `Restaurant.css` |
+| `.stay-card*` | `_includes/trip/stay-card.html` | Manter no legado; também há implementação Astro em `Stay.css` |
+| `.trip-map*` | `_includes/trip/map.html`, chamado pelo layout de roteiro | O mapa Astro deve ter CSS próprio; não remover o estilo Jekyll |
+| `.visit-card*`, `.trip-visit-chapter*` | `_includes/trip/visit-card.html` e `components/chapter-header.html` | Não presumir equivalência com ExcursionOverview Astro; markup e API precisam ser comparados |
+
+A lista acima registra consumidores encontrados, não necessariamente todos os consumidores de cada seletor. Classes dinâmicas Liquid, includes indiretos e conteúdo Markdown podem ampliar a lista. A confirmação final de ausência de consumidores requer busca no repositório completo, não apenas nos templates mais evidentes.
+
+### 9.3 Sobreposição de nomes entre as implementações
+
+A comparação de nomes de classes encontrou sobreposição entre folhas locais Astro e `assets/main.scss`. Exemplos: Attraction (25 nomes), City (11), Food (24), Indicator (7), IntercityRoute (5), Restaurant (25) e Stay (30). Esses números representam nomes de classe coincidentes, não provam que todas as declarações sejam iguais ou que haja colisão de cascata entre os renderers: o Astro não importa `assets/main.scss`; Jekyll não importa as folhas locais Astro.
+
+A sobreposição relevante para a issue está dentro da aplicação Astro: `editorial-contracts.css` compartilha nomes de classes com Attraction (24), City (11), Food (25), Restaurant (27), Stay (30) e IntercityRoute (5). `preview-components.css` também compartilha nomes com Attraction (9), City (5) e IntercityRoute (2). Esses totais são nomes de classe distintos encontrados em ambos os arquivos; cada par ainda exige comparação de blocos, especificidade, media queries, ordem e estado antes da migração.
+
+Não converter automaticamente nomes coincidentes em um componente compartilhado. Um seletor pode ter semântica histórica igual e estrutura visual diferente nos dois renderers; o contrato compartilhado só deve existir quando a API e a apresentação Astro forem realmente comuns.
+
+### 9.4 Testes e contratos que condicionam a migração
+
+- `tests/test_astro_attraction_indicators.py` exige que Indicator tenha markup e CSS próprios e que os estilos de `.atlas-indicator*` não sejam duplicados em `editorial-contracts.css`. Também atribui o layout da coleção de indicadores ao CSS de Attraction.
+- `tests/test_astro_recommended_stay_and_restaurant_spacing.py` verifica regras diretamente em `Stay.css` e `Restaurant.css`, incluindo espaçamento, superfície neutra e classificação.
+- Testes legados, como `tests/test_design_token_typography.py`, `tests/test_design_token_contrast.py`, `tests/test_shared_chip_component.py`, `tests/test_experience_card_semantic_api.py` e `tests/test_stay_card_layout.py`, leem `assets/main.scss` e/ou includes Liquid. Eles são evidência de contratos do renderer publicado e não devem ser reescritos para aceitar regressões durante esta issue.
+- Os testes E2E Astro verificam o DOM renderizado e os estilos locais de componentes. Devem continuar independentes dos testes estruturais Jekyll.
+
+### 9.5 Critério para mover cada regra
+
+Antes de mover/remover uma regra de `editorial-contracts.css` ou `preview-components.css`:
+1. identificar o componente Astro que emite o seletor e todos os seus usos;
+2. localizar regras concorrentes em ambas as folhas globais e na folha local;
+3. comparar declarações completas e contexto de breakpoint/estado;
+4. mover somente a responsabilidade Astro para a folha local ou para um módulo compartilhado Astro com mais de um consumidor real;
+5. manter a regra correspondente em `assets/main.scss` enquanto o template Liquid que a consome permanecer ativo;
+6. atualizar testes que validam o proprietário da regra e executar os testes estruturais e E2E correspondentes;
+7. verificar visualmente Egito e Marrocos em desktop e mobile antes de remover o bloco global.
+
+A coexistência de seletores homônimos nos dois renderers é esperada durante a migração e não é motivo para criar dependência entre eles.
+
+
+### 9.6 Comparação preliminar de blocos entre CSS Astro
+
+Foi feita uma comparação sintática de regras simples entre cada folha de componente e as duas folhas globais Astro. A contagem abaixo considera correspondências exatas de seletor + corpo de declaração e colisões de seletor com corpo diferente. É um filtro para orientar revisão, não uma substituição de parser CSS: regras aninhadas, grupos de seletores, comentários e contexto de media query exigem conferência no arquivo original.
+
+| Folha de componente | Regras idênticas encontradas nas globais | Colisões de seletor com declarações diferentes | Leitura |
+|---|---:|---:|---|
+| Attraction | 58 | 28 | Duplicação e divergência em `.experience-card*`; requer consolidar a propriedade e preservar breakpoints/estados |
+| City | 22 | 25 | Regras repetidas e variantes responsivas concorrentes em `.trip-city-chapter*` |
+| IntercityRoute | 0 | 0 | Não apareceu correspondência exata nessa comparação; nomes compartilhados não significam que o bloco seja duplicado |
+| Food | 72 | 40 | Duplicação relevante, mas há diferenças de layout, imagem e detalhes; não remover blocos globais em lote cego |
+| Restaurant | 64 | 117 | Muitas colisões, inclusive variantes responsivas e regras de cabeçalho; risco alto de regressão |
+| Stay | 92 | 133 | Muitas colisões, incluindo estrutura de foto, topo, detalhes e notas de pesquisa; risco alto de regressão |
+
+A ordem atual em `global.css` importa `editorial-contracts.css` antes de `preview-components.css`. Os CSS locais são importados pelos componentes Astro. Como existem declarações repetidas e divergentes, a migração precisa registrar o estilo efetivo renderizado antes de retirar regras. Não basta comparar nomes de classe nem copiar um bloco isolado.
+
+**Ordem sugerida de execução após o inventário:** começar por um domínio de escopo fechado com consumidor Astro inequívoco; tratar Food, Restaurant e Stay em lote coordenado, porque compartilham Chip/InfoSection e têm grande quantidade de colisões; tratar City e Attraction com snapshots/validação visual próprios; não mexer na implementação Liquid nessa etapa.
+
+
+## 9.7 Auditoria complementar dos proprietários atuais (28/12/2026)
+
+A inspeção direta dos componentes, folhas locais e testes existentes refinou a seleção do primeiro lote:
+
+- **Indicator já possui propriedade local consolidada.** `Indicator.astro` importa `Indicator.css`; `tests/test_astro_attraction_indicators.py` verifica a API, acessibilidade e estilos locais e exige ausência dos seletores `.atlas-indicator*` em `editorial-contracts.css`. Portanto, Indicator não deve ser tratado como migração pendente. A implementação homônima em `assets/main.scss` continua necessária ao renderer Liquid e não deve ser removida.
+- **Attraction permanece duplicada em três camadas Astro.** Foram encontrados blocos `.experience-card*` em `editorial-contracts.css`, `preview-components.css` e `components/Attraction/Attraction.css`. Os blocos não são equivalentes: variam padding, dimensão e ajuste das imagens, hierarquia dos títulos, variantes de prioridade, disclosure e breakpoints. `global.css` importa primeiro `editorial-contracts.css` e depois `preview-components.css`; a folha local do componente também participa da cascata.
+- **City também possui sobreposição não equivalente.** `.trip-city-chapter*` aparece nas folhas globais e em `components/City/City.css`. A folha local inclui contratos não reproduzidos integralmente nas globais, como topline, perfil, chegada, variante de circuito e breakpoint específico de 520px.
+- **A fronteira de renderer foi confirmada:** `editorial-contracts.css` e `preview-components.css` são importados pelo `global.css` da aplicação Astro. `assets/main.scss` alimenta o site Jekyll e continua atendendo includes Liquid. Não se deve usar a existência de seletores homônimos no SCSS legado como justificativa para preservar duplicações nas folhas globais Astro.
+
+### Consequência para a execução
+
+Indicator está consolidado e sai da fila de migração. Attraction e City seguem como candidatos, mas não é seguro remover blocos por comparação textual simples: as diferenças de declarações, contexto responsivo e ordem de importação podem alterar o resultado visual. Antes de remover regras, comparar o estilo efetivamente renderizado, transferir apenas responsabilidades comprovadamente equivalentes, atualizar testes de propriedade e validar Egito e Marrocos em desktop e mobile.
+
+Esta auditoria foi estática e remota. Nenhuma regra CSS foi movida/removida e nenhum teste/build foi executado nesta etapa. O próximo lote de código deve ocorrer em ambiente capaz de executar as suítes e capturar a validação visual, sem tocar em `assets/main.scss` ou nos templates Liquid.
+
+
+## 9.8 Fronteira de composição de página versus componente (28/12/2026)
+
+A leitura do markup das páginas Astro mostrou que nem todo seletor relacionado a City deve ser movido para `City.css`:
+
+- `.trip-city-chapter` é markup emitido por `City.astro` e sua apresentação deve ser propriedade local do componente. O componente já importa `City.css`, que implementa a versão mais completa do capítulo, inclusive variante `--circuit` e breakpoint de 520px.
+- `.trip-city-section` e `.trip-city-navigation` são wrappers/áreas de composição das páginas (tabs/painéis), não elementos emitidos pelo componente `City`. Em Egito e Marrocos, os painéis são montados nas próprias páginas Astro; o estilo desses wrappers deve pertencer a um módulo de composição de página/tabs, não ser acoplado artificialmente a `City.css`.
+- `.trip-content > ... > h4` e regras relacionadas à hierarquia de títulos Markdown têm contrato de conteúdo editorial mais amplo. Não devem ser removidas junto com os estilos de capítulo sem identificar todos os nós gerados por Markdown e os testes que verificam H4/H5.
+- `.trip-city-chapter--circuit` é uma variante do mesmo componente City, não uma segunda implementação independente; sua propriedade deve permanecer junto de `City.css` após a consolidação.
+
+**Implicação:** a migração de City deve ser dividida em duas responsabilidades: (1) estilos do markup de City, centralizados em `City.css`; (2) estilos dos wrappers e navegação de abas, mantidos num contrato de composição Astro até existir um módulo explícito de composição/tabs. Não mover wrappers para a folha do componente apenas para reduzir o tamanho do CSS global.
+
+### Limite operacional desta rodada
+
+A integração GitHub disponível nesta execução permite consultar e versionar arquivos, mas não oferece um ambiente local de build/browser para executar as suítes Astro, E2E e capturas de tela. Como o lote de Attraction/City tem risco de regressão visual e a cascata contém blocos divergentes, não foi feita remoção de CSS sem validação. A próxima etapa segura é disponibilizar execução de testes/preview (CI já configurada ou ambiente de desenvolvimento) e então migrar um subconjunto fechado, comparando desktop/mobile. Esta limitação não é evidência de que os testes passam.
+
+
+## 9.9 Diagnóstico da validação automatizada disponível (28/12/2026)
+
+A workflow `.github/workflows/astro-preview.yml` está ativa e contempla formatação, `npm run check`, build Astro, Playwright e verificações responsivas/acessibilidade. Entretanto, sua execução para esta branch depende de `workflow_dispatch` ou de um evento `pull_request` para `main`. A consulta das execuções associadas à branch não encontrou runs. A integração disponível nesta sessão permite consultar workflows e execuções, mas não expõe a ação de disparo manual; criar PR apenas para disparar CI contrariaria a decisão de não abrir PR sem autorização.
+
+**Resultado verificável:** não há evidência de build/testes passando nesta branch. A migração de CSS continua bloqueada pela necessidade de validar o resultado renderizado. Próximo passo operacional: executar manualmente a workflow no GitHub para esta branch, ou autorizar a abertura de PR (preferencialmente draft) para habilitar a validação por evento, antes de remover blocos globais.
