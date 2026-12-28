@@ -146,17 +146,17 @@ test("renders canonical Egypt data using the existing site design system", async
     const card = element.closest(".experience-card")!;
     const cardBounds = card.getBoundingClientRect();
     return {
-      naturalRatio: element.naturalWidth / element.naturalHeight,
-      renderedRatio: bounds.width / bounds.height,
-      imageWidth: bounds.width,
+      imageLeft: bounds.left,
+      imageRight: bounds.right,
       imageHeight: bounds.height,
-      cardWidth: cardBounds.width,
+      cardLeft: cardBounds.left,
+      cardRight: cardBounds.right,
       objectFit: getComputedStyle(element).objectFit,
     };
   });
-  expect(leadImageDimensions.objectFit).toBe("contain");
-  expect(Math.abs(leadImageDimensions.renderedRatio - leadImageDimensions.naturalRatio)).toBeLessThan(0.02);
-  expect(Math.abs(leadImageDimensions.imageWidth - leadImageDimensions.cardWidth)).toBeLessThan(2);
+  expect(leadImageDimensions.objectFit).toBe("cover");
+  expect(Math.abs(leadImageDimensions.imageLeft - leadImageDimensions.cardLeft)).toBeLessThan(2);
+  expect(Math.abs(leadImageDimensions.imageRight - leadImageDimensions.cardRight)).toBeLessThan(2);
   expect(leadImageDimensions.imageHeight).toBeLessThanOrEqual(432);
   await expect(firstAttraction.locator(".experience-card__photo figcaption")).toBeVisible();
   await expect(page.locator("[data-tab-panel]")).toHaveCount(3);
