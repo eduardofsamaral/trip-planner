@@ -258,6 +258,11 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByRole("heading", { name: "Cidades-base", exact: true })).toBeVisible();
   const templateOrder = await page.locator("[data-template-section]").evaluateAll((nodes) => nodes.map((node) => node.getAttribute("data-template-section")));
   expect(templateOrder).toEqual(["opening", "route", "groups", "seasonality", "transversal", "execution", "budget", "preparation", "sources", "diagnostics"]);
+  await expect(page.locator('[data-template-section="route"] .trip-map')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="groups"] [data-tabs="city-navigation"]')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="execution"] .daily-timeline')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="budget"] [data-testid="trip-budget-summary"]')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="preparation"] [data-testid="emergency-contacts"]')).toHaveCount(1);
   const renderedSectionOrder = await page.locator("main[data-testid='egypt-preview'] > [data-template-section]").evaluateAll((nodes) =>
     nodes.filter((node) => node.children.length > 0).map((node) => node.getAttribute("data-template-section"))
   );
