@@ -569,3 +569,15 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Responsabilidade:** moldura externa compartilhada para fichas de entidades, sem assumir layout interno, conteúdo ou regras de domínio.
 - **Consumidores migrados:** Restaurant e Stay.
 - **Limites:** não substitui os componentes de domínio nem unifica seus contratos internos. Não deve ser aplicado a cards de outras famílias apenas por semelhança visual.
+
+
+### Chip — componente visual compartilhado Astro
+
+- **Implementação Astro:** `apps/astro-preview/src/components/Chip/Chip.astro`.
+- **Estilos:** `Chip.css`, importado pelo próprio componente.
+- **Responsabilidade:** apresentar um único valor compacto, com rótulo opcional e ícone decorativo opcional. Não interpreta dados nem regras de domínio.
+- **API:** `value` obrigatório; `label`, `icon`, `ariaLabel`, `title`, `className`, `testId` e `summaryKind` opcionais.
+- **Acessibilidade:** o ícone é sempre decorativo (`alt=""`, `aria-hidden="true"`); o nome acessível é explícito por `ariaLabel` ou derivado de rótulo e valor. Não depender somente de ícone ou cor.
+- **Consumidores Astro migrados:** Food, Restaurant e resumo de abertura do Egito.
+- **Limites:** não substitui Indicator, ClassificationBadge ou Alert; não contém lógica de orçamento, período, hospedagem ou domínio. A composição e a ordem dos chips permanecem com o consumidor.
+- **Legado:** o include Liquid `_includes/components/chip.html` e os estilos Jekyll em `assets/main.scss` permanecem inalterados enquanto houver consumidores Liquid. O componente Astro não importa nem consome arquivos gerados pelo build Jekyll.
