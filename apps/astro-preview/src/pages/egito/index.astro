@@ -9,7 +9,6 @@ import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.astro";
 import DayTripCards from "../../components/DayTripCards/DayTripCards.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
-import OverviewContent from "../../../../../editorial/trips/egypt-2027/overview.md";
 import TransportContent from "../../../../../editorial/trips/egypt-2027/transport.md";
 import BudgetContent from "../../../../../editorial/trips/egypt-2027/budget.md";
 import PreparationContent from "../../../../../editorial/trips/egypt-2027/preparation.md";
@@ -23,7 +22,6 @@ const {
   editorialItems,
   editorialPreviewItems,
   media,
-  coverage,
   places,
   budgetItems,
 } = document;
@@ -252,12 +250,6 @@ const formatBudgetRange = (min: unknown, max: unknown) => {
   const amount = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 });
   return `${currencySymbol} ${amount.format(min)}–${amount.format(max)}`;
 };
-const statusLabel =
-  document.status === "partial"
-    ? "Preview parcial"
-    : document.status === "ready"
-      ? "Conteúdo editorial completo"
-      : document.status;
 const transportModeLabel = (value?: string) =>
   ({
     flight: "Aéreo",
@@ -390,29 +382,6 @@ const transportModeLabel = (value?: string) =>
             )}
           </section>
 
-          <aside
-            class="trip-hero__status"
-            aria-labelledby="preview-status-title"
-            data-testid="preview-status"
-          >
-            <p class="trip-status-tag" id="preview-status-title">
-              {statusLabel} · Ambiente de validação
-            </p>
-            <p>
-              Este preview é composto pelo Publication Plan estruturado.{" "}
-              {coverage.migratedEditorialUnitCount} fichas editoriais migradas são exibidas;{" "}
-              {coverage.pendingEditorialUnitCount} unidades declaradas permanecem pendentes. O
-              inventário editorial continua{" "}
-              {coverage.inventoryStatus === "complete" ? "completo" : "incompleto"}; conteúdo ainda
-              não mapeado não é tratado como concluído nem publicado.
-            </p>
-            <p class="trip-facts__note">
-              {coverage.publicEditorialUnitCount} unidades editoriais públicas previstas ·{" "}
-              {coverage.migratedEditorialUnitCount} migradas · {coverage.pendingEditorialUnitCount}{" "}
-              pendentes · {coverage.excludedEditorialUnitCount} excluídas com justificativa.
-            </p>
-          </aside>
-          <OverviewContent />
         </Fragment>
         <Fragment slot="route">
           <section class="trip-route" aria-labelledby="map-title">
