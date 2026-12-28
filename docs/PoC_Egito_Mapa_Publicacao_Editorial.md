@@ -1,10 +1,10 @@
 # Mapa de publicação e transformação editorial — PoC do Egito
 
-**Versão:** 0.4 — conciliação de 31 fichas tipadas e estruturação dos contatos de emergência, mantendo a cobertura global parcial  
+**Versão:** 0.5 — migração completa dos cinco blocos PUBLIC, com 31 fichas tipadas e quatro documentos narrativos  
 **Data:** 27/12/2026  
-**Base:** `main` antes da migração, commit `23c19ff965e37ddff00b86f33cd87fca48e6fa607143ac658037447afdb8563a`  
+**Base:** `main` consultada em 27/12/2026, commit `2c3a3555192df24057722cb2da319923901f66c03170eedfd06ef6af749df93d`  
 **Fonte protegida:** `trips/egito.md`, SHA-256 `be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750`  
-**Corpo editorial versionado:** `data/trips/egito/editorial-source.md`, 215.571 caracteres; conferido byte a byte com o corpo de `trips/egito.md` após o front matter.  
+**Fonte primária:** `trips/egito.md`, SHA-256 `be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750`. `data/trips/egito/editorial-source.md` é snapshot histórico de uma versão anterior e foi mantido apenas para auditoria; não foi usado como fonte principal.  
 **Escopo:** somente Egito; fonte legada protegida e sem deploy.
 
 ## 1. Objetivo
@@ -13,7 +13,7 @@ Este mapa faz a ligação entre os cinco blocos explicitamente marcados como `PU
 
 **Um bloco PUBLIC não equivale a uma entidade nem a uma ficha editorial.** Cada bloco contém várias unidades de conteúdo, com naturezas distintas. A conversão será feita por ocorrência e por unidade semântica, nunca copiando o bloco inteiro para um campo genérico.
 
-Este documento é um inventário de transformação e não executa nem autoriza a migração dos registros reais. `trips/egito.md` permanece somente leitura. O estado da composição continua `partial` até que cada bloco público esteja representado por dados tipados ou narrativa editorial elegível, com cobertura e paridade demonstradas.
+Este documento registra a transformação executada e sua evidência. `trips/egito.md` permanece somente leitura. Os cinco blocos públicos estão conciliados entre dados canônicos e narrativa editorial elegível; a composição passa a `ready`. Isso não autoriza merge, deploy, reserva ou confirmação da viagem.
 
 ## 2. Integridade da origem e limites de publicação
 
@@ -85,7 +85,7 @@ Os grupos EG-001–EG-005 também incluem dados do front matter fora dos cinco b
 
 Não se deve executar Liquid, renderizar HTML legado, inferir dados por heading/classe, copiar o bloco integral para um campo de texto, editar a fonte protegida ou alterar Jekyll/GitHub Pages nesta fase.
 
-## 6. Sequência de migração proposta
+## 6. Sequência de migração executada
 
 | Etapa | Entrega | Gate de aceite |
 |---|---|---|
@@ -96,7 +96,7 @@ Não se deve executar Liquid, renderizar HTML legado, inferir dados por heading/
 | E | Composição dos registros editoriais no preview | Cinco blocos cobertos, estado deixa de ser partial somente quando cobertura estiver completa e validada |
 | F | Comparação editorial/funcional e inspeção visual | DOM, acessibilidade, responsividade e conteúdo equivalentes; sem deploy nesta PoC |
 
-A implementação atual persiste 31 fichas tipadas de PUBLIC-01: 3 `CityEditorial`, 9 `AttractionEditorial`, 6 `FoodEditorial`, 3 `RestaurantEditorial` e 10 `StayEditorial`. A conciliação inclui os cinco cards gastronômicos ausentes, os dois restaurantes de Aswan/Luxor e três hospedagens omitidas (Tahrir Plaza Suites, Grand City Palace e Aswan Plaza Corniche). PUBLIC-01 permanece parcial porque bairros, logística local e narrativa comparativa ainda exigem conciliação. PUBLIC-02–04 já possuem dados de domínio; PUBLIC-05 passa a ter sete `EmergencyContact` com fontes e data de verificação. Os blocos permanecem parciais até a conciliação de suas narrativas e da apresentação.
+A migração final reúne 31 fichas tipadas de PUBLIC-01 (3 `CityEditorial`, 9 `AttractionEditorial`, 6 `FoodEditorial`, 3 `RestaurantEditorial` e 10 `StayEditorial`), quatro documentos narrativos (`overview.md`, `transport.md`, `budget.md` e `preparation.md`) e sete `EmergencyContact` com fontes e data de verificação. PUBLIC-01–05 passam a constar como completos na rastreabilidade. Os campos pendentes de voos internacionais e visto foram mapeados para `transport.md` e `preparation.md`; `traceability.json` não mantém pendências.
 
 ## 7. Critérios de conclusão deste mapa
 
@@ -105,4 +105,16 @@ A implementação atual persiste 31 fichas tipadas de PUBLIC-01: 3 `CityEditoria
 - Cada família foi classificada como dado canônico, ficha editorial tipada, narrativa, evidência ou metadado de publicação.
 - Ausências contratuais e limites de agregação foram explicitados; não se introduziu um tipo genérico de conteúdo.
 - Fonte legada, dataset canônico, schemas, componentes, site e deploy permanecem inalterados nesta etapa.
-- As 31 fichas tipadas de PUBLIC-01 foram conciliadas com entidades, relações, evidências, mídia e proveniência; sete contatos oficiais foram estruturados em `preparation.yaml`. A rastreabilidade distingue os registros de domínio já existentes das narrativas que ainda precisam ser convertidas. O inventário global permanece `partial`; a fonte legada continua inalterada.
+- As 31 fichas tipadas de PUBLIC-01 foram conciliadas com entidades, relações, evidências, mídia e proveniência; sete contatos oficiais foram estruturados em `preparation.yaml`. A rastreabilidade distingue os registros de domínio já existentes das narrativas que ainda precisam ser convertidas. O inventário público está completo; a fonte legada continua inalterada. O status da viagem permanece `research` e nenhuma reserva foi criada.
+
+
+## 7. Conciliação final — 27/12/2026
+
+- **PUBLIC-01:** 31 fichas tipadas e três documentos de cidade, com gastronomia, restaurantes e hospedagens de Cairo/Gizé, Aswan e Luxor conciliados.
+- **PUBLIC-02:** orçamento e ingressos preservados em `BudgetItem`/`Evidence`, com metodologia e ressalvas em `budget.md`.
+- **PUBLIC-03:** calendário, etapas e deslocamentos canônicos preservados; alternativas internacionais e opções não selecionadas detalhadas em `transport.md`.
+- **PUBLIC-04:** resumo de orçamento e premissas sazonais explicados em `overview.md` e `budget.md`.
+- **PUBLIC-05:** sete contatos oficiais em `EmergencyContact`; visto, documentos, cultura, segurança, saúde e acessibilidade em `preparation.md`.
+- **Campos de front matter remanescentes:** 62 ponteiros de `international_flights` e `visa_status` agora mapeados para os documentos correspondentes; pendências = 0.
+- **Validação de publicação:** Publication Plan com inventário completo; rastreabilidade dos cinco blocos como completa; preview Astro renderiza os quatro documentos e os contatos.
+- **Limite de governança:** a migração está preparada para revisão; não houve merge nem deploy. A viagem continua em pesquisa, sem reservas.

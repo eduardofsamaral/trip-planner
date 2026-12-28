@@ -1,10 +1,9 @@
 schema_version: 1.0.0
 trip_id: egypt-2027
 scope: editorial
-inventory_status: incomplete
+inventory_status: complete
 inventory_note: >-
-  Inventário editorial ainda incompleto: 31 fichas tipadas conhecidas foram conciliadas individualmente com seus campos e proveniência e estão migradas: 3 cidades, 9 atrações, 6 experiências gastronômicas, 3 restaurantes e 10 hospedagens. As referências tarifárias preservam a condição de estimativa e não representam seleção ou reserva.
-  Permanecem narrativas, comparações e unidades de apresentação sem conciliação integral; a migração dessas fichas não declara PUBLIC-01 nem os demais blocos como completos.
+  Inventário editorial completo: 31 fichas tipadas reconciliadas (3 cidades, 9 atrações, 6 experiências gastronômicas, 3 restaurantes e 10 hospedagens) e quatro documentos narrativos que concluem os blocos PUBLIC-02–05. Os campos remanescentes do front matter de voos internacionais e visto foram preservados em transport.md e preparation.md, com mapeamento de proveniência. A conclusão da migração não significa reserva, escolha de hospedagem, disponibilidade ou confirmação da viagem; dados temporais devem ser reconfirmados.
 sections:
   - id: city-context
     title: Sobre a cidade

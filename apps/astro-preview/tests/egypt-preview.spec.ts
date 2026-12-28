@@ -7,9 +7,14 @@ test("renders canonical Egypt data using the existing site design system", async
 
   await expect(page).toHaveTitle(/Egito — Preview Astro/);
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
-  await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
+  await expect(page.getByTestId("preview-status")).toContainText("Conteúdo editorial completo");
   await expect(page.getByTestId("preview-status")).toContainText("31 fichas editoriais migradas são exibidas");
+  await expect(page.getByRole("heading", { name: "Visão geral" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Transportes e conexões" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Orçamento e premissas" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Preparação e informações práticas" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Contatos de emergência" })).toBeVisible();
+  await expect(page.getByTestId("visa-migration-gap")).toHaveCount(0);
   await expect(page.locator(".emergency-contact-card")).toHaveCount(7);
   await expect(page.getByRole("link", { name: "122" })).toHaveAttribute("href", "tel:122");
   await expect(page.getByRole("link", { name: "+55 61 98260-0610" })).toHaveAttribute("href", "tel:+5561982600610");

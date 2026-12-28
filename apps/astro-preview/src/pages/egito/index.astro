@@ -252,7 +252,7 @@ const formatBudgetRange = (min: unknown, max: unknown) => {
   const amount = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 });
   return `${currencySymbol} ${amount.format(min)}–${amount.format(max)}`;
 };
-const statusLabel = document.status === "partial" ? "Preview parcial" : document.status;
+const statusLabel = document.status === "partial" ? "Preview parcial" : document.status === "ready" ? "Conteúdo editorial completo" : document.status;
 const transportModeLabel = (value?: string) =>
   ({
     flight: "Aéreo",

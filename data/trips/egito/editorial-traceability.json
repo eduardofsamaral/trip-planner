@@ -54,8 +54,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -104,8 +104,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -154,8 +154,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -257,8 +257,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -370,8 +370,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -465,8 +465,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -638,8 +638,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -772,8 +772,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -906,8 +906,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1060,8 +1060,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1197,8 +1197,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1326,8 +1326,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1463,8 +1463,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1592,8 +1592,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1744,8 +1744,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1836,8 +1836,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -1928,8 +1928,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2020,8 +2020,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2112,8 +2112,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2204,8 +2204,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2290,8 +2290,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2371,8 +2371,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2426,8 +2426,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2481,8 +2481,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2536,8 +2536,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2591,8 +2591,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2646,8 +2646,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2701,8 +2701,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2756,8 +2756,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2811,8 +2811,8 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     },
     {
@@ -2866,38 +2866,37 @@
       "publication": {
         "source_visibility": "PUBLIC",
         "record_status": "structured",
-        "block_composition": "incomplete",
-        "eligible": false
+        "block_composition": "complete",
+        "eligible": true
       }
     }
   ],
   "coverage": {
     "selected_public_blocks": 5,
-    "fully_structured_public_blocks": [],
-    "partially_structured_public_blocks": [
-      1
-    ],
-    "unstructured_public_blocks": [
+    "fully_structured_public_blocks": [
+      1,
       2,
       3,
       4,
       5
     ],
+    "partially_structured_public_blocks": [],
+    "unstructured_public_blocks": [],
     "structured_editorial_record_count": 31,
     "internal_content_included": false,
-    "publication_status": "partial",
-    "publication_eligible": false
+    "publication_status": "complete",
+    "publication_eligible": true,
+    "editorial_document_count": 4
   },
   "limitations": [
-    "PUBLIC-01 contém 31 fichas editoriais tipadas: 3 cidades, 9 atrações, 6 experiências gastronômicas, 3 restaurantes e 10 hospedagens. A narrativa territorial e a logística local ainda exigem conciliação.",
-    "PUBLIC-02–05 possuem registros de domínio estruturados, mas permanecem parciais enquanto as narrativas, comparativos e instruções de apresentação não forem conciliados.",
+    "Voos internacionais, tarifas, horários, regras de visto, alertas de segurança e contatos são informações temporais e exigem reconfirmação antes da viagem.",
     "Hospedagens e restaurantes permanecem candidatos/referências; não representam seleção, disponibilidade ou reserva.",
-    "A elegibilidade depende da seleção PUBLIC, da composição integral dos blocos e da validação da publicação.",
+    "A conclusão da migração editorial não altera planning_status research nem confirma a viagem.",
     "Atributos canônicos de Place, FoodExperience, Restaurant, Stay e VisitGroup não são duplicados em campos editoriais."
   ],
   "domain_block_coverage": {
     "PUBLIC-01": {
-      "status": "partial",
+      "status": "complete",
       "records": [
         "CityEditorial:3",
         "AttractionEditorial:9",
@@ -2905,18 +2904,26 @@
         "RestaurantEditorial:3",
         "StayEditorial:10"
       ],
-      "pending": "Bairros, logística local, comparativos e narrativa territorial ainda exigem conciliação."
+      "documents": [
+        "destinations/place-city-cairo-giza.md",
+        "destinations/place-city-aswan.md",
+        "destinations/place-city-luxor.md"
+      ],
+      "pending": null
     },
     "PUBLIC-02": {
-      "status": "partial",
+      "status": "complete",
       "records": [
         "BudgetItem",
         "Evidence"
       ],
-      "pending": "Conferir paridade final da cesta, ressalvas e apresentação."
+      "documents": [
+        "budget.md"
+      ],
+      "pending": null
     },
     "PUBLIC-03": {
-      "status": "partial",
+      "status": "complete",
       "records": [
         "DayPlan:16",
         "Activity:13",
@@ -2925,24 +2932,70 @@
         "TransportLeg:2",
         "VisitGroup:7"
       ],
-      "pending": "Alternativas internacionais e não selecionadas, mapas e instruções de contratação continuam narrativos."
+      "documents": [
+        "transport.md"
+      ],
+      "pending": null
     },
     "PUBLIC-04": {
-      "status": "partial",
+      "status": "complete",
       "records": [
         "TripBudgetSummary",
         "BudgetItem",
         "Evidence"
       ],
-      "pending": "Comparativo sazonal e justificativas permanecem narrativa editorial."
+      "documents": [
+        "overview.md",
+        "budget.md"
+      ],
+      "pending": null
     },
     "PUBLIC-05": {
-      "status": "partial",
+      "status": "complete",
       "records": [
         "EmergencyContact:7",
         "Evidence"
       ],
-      "pending": "Checklist, cultura, segurança, saúde e acessibilidade permanecem narrativa editorial."
+      "documents": [
+        "preparation.md"
+      ],
+      "pending": null
     }
-  }
+  },
+  "documents": [
+    {
+      "id": "overview",
+      "path": "editorial/trips/egypt-2027/overview.md",
+      "source_blocks": [
+        1,
+        4
+      ],
+      "status": "migrated"
+    },
+    {
+      "id": "transport",
+      "path": "editorial/trips/egypt-2027/transport.md",
+      "source_blocks": [
+        3
+      ],
+      "status": "migrated"
+    },
+    {
+      "id": "budget",
+      "path": "editorial/trips/egypt-2027/budget.md",
+      "source_blocks": [
+        2,
+        4
+      ],
+      "status": "migrated"
+    },
+    {
+      "id": "preparation",
+      "path": "editorial/trips/egypt-2027/preparation.md",
+      "source_blocks": [
+        5
+      ],
+      "status": "migrated"
+    }
+  ]
 }

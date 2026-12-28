@@ -57,7 +57,7 @@ describe("Egypt typed editorial aggregate", () => {
     }
   });
 
-  it("publishes the 31 migrated Egypt fiches while keeping the wider inventory partial", () => {
+  it("publishes all 31 migrated Egypt fiches with complete public-block coverage", () => {
     const loaded = loadEgypt();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -69,9 +69,9 @@ describe("Egypt typed editorial aggregate", () => {
     expect(parsedPlan.plan).toBeTruthy();
     const publication = composePublicationDocument(loaded.dataset!, parsedPlan.plan!);
 
-    expect(publication.status).toBe("partial");
+    expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
-      inventoryStatus: "incomplete",
+      inventoryStatus: "complete",
       publicEditorialUnitCount: 31,
       migratedEditorialUnitCount: 31,
       pendingEditorialUnitCount: 0,
@@ -106,7 +106,7 @@ describe("Egypt typed editorial aggregate", () => {
     expect(loader).toContain("data/trips/egito/publication.yaml");
   });
 
-  it("reports PUBLIC-01 as partially structured, not fully structured", () => {
+  it("reports all five PUBLIC blocks as fully structured", () => {
     const traceability = JSON.parse(read("data/trips/egito/editorial-traceability.json")) as {
       source: { sha256: string };
       records: Array<{ source_block: number; publication: { eligible: boolean } }>;
@@ -120,21 +120,26 @@ describe("Egypt typed editorial aggregate", () => {
         publication_status: string;
         publication_eligible: boolean;
       };
+      documents: Array<{ id: string; path: string; status: string }>;
     };
     const source = read("trips/egito.md");
     expect(traceability.source.sha256).toBe(createHash("sha256").update(source, "utf8").digest("hex"));
     expect(traceability.coverage).toMatchObject({
       selected_public_blocks: 5,
-      fully_structured_public_blocks: [],
-      partially_structured_public_blocks: [1],
-      unstructured_public_blocks: [2, 3, 4, 5],
+      fully_structured_public_blocks: [1, 2, 3, 4, 5],
+      partially_structured_public_blocks: [],
+      unstructured_public_blocks: [],
       structured_editorial_record_count: 31,
       internal_content_included: false,
-      publication_status: "partial",
-      publication_eligible: false,
+      publication_status: "complete",
+      publication_eligible: true,
     });
     expect(traceability.records).toHaveLength(31);
-    expect(traceability.records.every((record) => record.source_block === 1 && record.publication.eligible === false)).toBe(true);
+    expect(traceability.documents).toHaveLength(4);
+    expect(traceability.records.every((record) => record.source_block === 1 && record.publication.eligible === true)).toBe(true);
+    const sourceTraceability = JSON.parse(read("data/trips/egito/traceability.json")) as { pending: string[]; summary: { pending_frontmatter_fields: number } };
+    expect(sourceTraceability.pending).toEqual([]);
+    expect(sourceTraceability.summary.pending_frontmatter_fields).toBe(0);
   });
 
   
