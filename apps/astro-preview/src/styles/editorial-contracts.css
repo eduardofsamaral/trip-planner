@@ -1517,7 +1517,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   line-height: var(--ds-semantic-line-height-compact);
 }
 
-
 @media (max-width: 680px) {
   .circuit-stages,
   .flight-comparison,
