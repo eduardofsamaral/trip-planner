@@ -28,6 +28,7 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   const routeStart = await routeTrack.evaluate((el) => el.scrollLeft);
   await routeNext.click();
   await expect.poll(() => routeTrack.evaluate((el) => el.scrollLeft)).toBeGreaterThan(routeStart);
+  await routeTrack.evaluate((element) => element.scrollTo({ left: 0 }));
   const routeLayout = await routeTrack.evaluate((element) => {
     const style = getComputedStyle(element);
     const items = Array.from(element.children) as HTMLElement[];
@@ -74,7 +75,7 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   });
   expect(foodCarouselLayout.overflow).toBe(true);
   expect(foodCarouselLayout.scrollbar).toBe("none");
-  expect(foodCarouselLayout.firstWidth).toBeLessThan(400);
+  expect(foodCarouselLayout.firstWidth).toBeLessThanOrEqual(await foodCarousel.evaluate((element) => element.clientWidth * 0.8));
   expect(foodCarouselLayout.imageFirst).toBe(true);
   expect(foodCarouselLayout.titleAfterImage).toBe(true);
   expect(foodCarouselLayout.nextItemPeeks).toBe(true);
