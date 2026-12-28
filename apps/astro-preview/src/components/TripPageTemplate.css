@@ -121,10 +121,7 @@
   gap: 0.15rem;
   padding: 2.1rem 0.9rem 0.75rem;
   color: white; /* design-token-exception: texto branco sobre overlay fotográfico; token text-on-soft não garante contraste equivalente. */
-  background: linear-gradient(
-    transparent,
-    rgba(18, 27, 24, 0.82)
-  ); /* design-token-exception: gradiente localizado de legibilidade da legenda sobre fotografia, sem papel semântico equivalente. */
+  background: var(--ds-component-trip-gallery-caption-overlay);
   line-height: 1.35; /* design-token-exception: entrelinha histórica da legenda preservada para evitar alteração visual nesta migração. */
 }
 
@@ -227,11 +224,7 @@
   gap: 0.15rem;
   padding: 2.2rem 0.9rem 0.75rem;
   color: white; /* design-token-exception: texto branco sobre overlay fotográfico; token text-on-soft não garante contraste equivalente. */
-  background: linear-gradient(
-    /* design-token-exception: gradiente localizado de legibilidade da legenda sobre fotografia, sem papel semântico equivalente. */
-    transparent,
-    rgba(18, 27, 24, 0.82)
-  );
+  background: var(--ds-component-trip-gallery-caption-overlay);
 }
 
 .trip-gallery__item figcaption strong {
