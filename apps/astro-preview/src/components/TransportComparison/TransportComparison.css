@@ -46,7 +46,7 @@
 }
 
 .astro-transport-option--preferred {
-  border-color: var(--ds-semantic-color-border-success);
+  border-color: var(--ds-semantic-color-border-strong);
   background: var(--ds-semantic-color-surface-success);
 }
 
