@@ -1719,10 +1719,12 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   font-size: 0.67rem;
   font-weight: 750;
 }
-:is(.day-trip-overview__card--optional, .excursion-overview__card--optional) :is(.day-trip-overview__status, .excursion-overview__status) {
+:is(.day-trip-overview__card--optional, .excursion-overview__card--optional)
+  :is(.day-trip-overview__status, .excursion-overview__status) {
   color: var(--ds-semantic-color-circuit);
 }
-:is(.day-trip-overview__card--suggestion, .excursion-overview__card--suggestion) :is(.day-trip-overview__status, .excursion-overview__status) {
+:is(.day-trip-overview__card--suggestion, .excursion-overview__card--suggestion)
+  :is(.day-trip-overview__status, .excursion-overview__status) {
   color: var(--ds-semantic-color-text-secondary);
 }
 :is(.day-trip-overview__footer, .excursion-overview__footer) a {
