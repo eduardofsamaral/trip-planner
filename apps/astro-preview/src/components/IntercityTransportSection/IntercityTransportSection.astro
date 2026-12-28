@@ -1,0 +1,158 @@
+---
+import "./IntercityTransportSection.css";
+
+type Certainty = "fact" | "estimate" | "suggestion" | "confirmed";
+type TransportMode = "flight" | "train" | "bus" | "car" | "ferry" | "boat" | "walk" | "transfer" | "other";
+
+interface PlaceRef {
+  id: string;
+  name: string;
+}
+
+interface RouteStage {
+  id: string;
+  sequence: number;
+  from: PlaceRef;
+  to: PlaceRef;
+  notes?: string;
+}
+
+interface TransportLeg {
+  id: string;
+  mode: TransportMode;
+  fromId: string;
+  toId: string;
+  durationMinutes?: number;
+  durationScope?: "segment" | "door_to_door";
+  distanceKm?: number;
+  operator?: string;
+  certainty?: Certainty;
+  cost?: {
+    amount: number;
+    currency: string;
+    scope?: "per_person" | "per_group" | "per_vehicle";
+  };
+}
+
+interface Props {
+  stages: RouteStage[];
+  legs: TransportLeg[];
+}
+
+const { stages, legs } = Astro.props;
+
+const modeLabels: Record<TransportMode, string> = {
+  flight: "Aéreo",
+  train: "Trem",
+  bus: "Ônibus",
+  car: "Carro",
+  ferry: "Balsa",
+  boat: "Barco",
+  walk: "A pé",
+  transfer: "Transfer",
+  other: "Outro modal",
+};
+
+const modeIcons: Record<TransportMode, string> = {
+  flight: "✈️",
+  train: "🚆",
+  bus: "🚌",
+  car: "🚗",
+  ferry: "⛴️",
+  boat: "⛵",
+  walk: "🚶",
+  transfer: "🚐",
+  other: "↗",
+};
+
+const certaintyLabels: Record<Certainty, string> = {
+  fact: "Referência factual",
+  estimate: "Estimativa",
+  suggestion: "Previsto no planejamento",
+  confirmed: "Informação confirmada",
+};
+
+const formatDuration = (minutes: number) => {
+  const hours = Math.floor(minutes / 60);
+  const remaining = minutes % 60;
+  if (hours === 0) return `${remaining} min`;
+  if (remaining === 0) return `${hours} h`;
+  return `${hours} h ${remaining} min`;
+};
+
+const formatCost = (cost: NonNullable<TransportLeg["cost"]>) => {
+  const value = new Intl.NumberFormat("pt-BR", {
+    style: "currency",
+    currency: cost.currency,
+    maximumFractionDigits: 2,
+  }).format(cost.amount);
+  const scope = cost.scope === "per_person"
+    ? "por pessoa"
+    : cost.scope === "per_group"
+      ? "pelo grupo"
+      : cost.scope === "per_vehicle"
+        ? "por veículo"
+        : "";
+  return [value, scope].filter(Boolean).join(" · ");
+};
+
+const cards = stages.map((stage) => ({
+  ...stage,
+  leg: legs.find((leg) => leg.fromId === stage.from.id && leg.toId === stage.to.id),
+}));
+---
+
+{cards.length > 0 && (
+  <section class="intercity-transport" data-testid="intercity-transport" aria-labelledby="intercity-transport-title">
+    <header class="intercity-transport__heading">
+      <h3 id="intercity-transport-title">Transportes</h3>
+      <p>Deslocamentos entre cidades-base, com detalhes operacionais apresentados somente quando disponíveis nos dados do roteiro.</p>
+    </header>
+
+    <section class="intercity-transport__group" aria-labelledby="intercity-transport-stages-title">
+      <h4 id="intercity-transport-stages-title">Deslocamentos entre cidades-base</h4>
+      <div class="intercity-transport__grid">
+        {cards.map((card) => (
+          <article
+            class="intercity-transport-card"
+            data-testid="intercity-transport-card"
+            data-route-stage={card.id}
+            data-certainty={card.leg?.certainty}
+            data-transport-mode={card.leg?.mode}
+          >
+            <h5>{card.from.name} <span aria-hidden="true">→</span> {card.to.name}</h5>
+            {card.leg && (
+              <div class="intercity-transport-card__mode">
+                <span aria-hidden="true">{modeIcons[card.leg.mode]}</span>
+                <strong>{modeLabels[card.leg.mode]}</strong>
+                {card.leg.certainty && (
+                  <span class="intercity-transport-card__certainty">{certaintyLabels[card.leg.certainty]}</span>
+                )}
+              </div>
+            )}
+            <dl class="intercity-transport-card__facts">
+              {card.leg?.operator && (
+                <div><dt>Operador</dt><dd>{card.leg.operator}</dd></div>
+              )}
+              {card.leg?.durationMinutes !== undefined && card.leg.durationScope && (
+                <div>
+                  <dt>{card.leg.durationScope === "door_to_door" ? "Duração porta a porta" : "Duração do trecho"}</dt>
+                  <dd>{formatDuration(card.leg.durationMinutes)}</dd>
+                </div>
+              )}
+              {card.leg?.distanceKm !== undefined && (
+                <div><dt>Distância</dt><dd>{new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 }).format(card.leg.distanceKm)} km</dd></div>
+              )}
+              {card.leg?.cost && (
+                <div><dt>Custo</dt><dd>{formatCost(card.leg.cost)}</dd></div>
+              )}
+            </dl>
+            {(card.notes || card.leg?.notes) && (
+              <p class="intercity-transport-card__notes">{card.notes ?? card.leg?.notes}</p>
+            )}
+          </article>
+        ))}
+      </div>
+    </section>
+  </section>
+)}

@@ -326,3 +326,15 @@ A auditoria dos 16 roteiros da `main` não encontrou ocorrências de `evidence_s
 ## 18. ChapterHeader — apresentação editorial da cidade-base
 
 O campo `role` utilizado pelo `trip/city-chapter.html` no cabeçalho de cidade-base funciona como descrição editorial do destino, não como função logística da cidade na rota. O texto deve priorizar identidade, patrimônio, cultura, gastronomia, paisagem, atmosfera e experiências efetivamente contempladas no roteiro. Bate-voltas, conexões e travessias são informações complementares e não devem definir a cidade. Sua menção é opcional. Evitar reduzir o destino a “ponto de partida”, “base de entrada”, “base de apoio” ou “preparação para” outro trecho. A descrição deve ser concisa, específica, factual e não redundante com o conteúdo detalhado do agrupamento. O contrato visual do ChapterHeader permanece inalterado.
+
+
+## 19. TransportLeg — dados operacionais dos deslocamentos
+
+- TransportLeg representa um trecho operacional do roteiro, não uma alternativa de pesquisa nem uma reserva por si só.
+- Campos opcionais de apresentação: operator, distance_km e cost (amount, currency e scope). O renderer omite campos ausentes e não calcula valores derivados.
+- duration_minutes só pode ser informado junto de duration_scope. Valores aceitos: segment (duração do trecho/viagem embarcada) e door_to_door (duração porta a porta). O schema exige os dois campos em conjunto; não publicar duração sem escopo.
+- certainty mantém os estados fact, estimate, suggestion e confirmed. O estado descreve a certeza do dado, não o ciclo de contratação, emissão ou reserva.
+- cost.scope, quando informado, distingue per_person, per_group e per_vehicle. Moeda e escopo permanecem visíveis; não comparar valores de escopos diferentes como equivalentes.
+- operator e distance_km não são inferidos a partir de nomes de empresas, terminais, rotas ou fontes narrativas. Só preencher quando houver dado estruturado sustentado.
+- RouteStage mantém a sequência geográfica e o contexto do trecho; TransportLeg é associado por correspondência exata das referências from/to. Não associar apenas pela posição de arrays ou semelhança textual.
+- Alternativas não selecionadas não devem ser modeladas como TransportLeg operacional. Usar uma estrutura de opções de comparação própria e TransportComparison quando houver dados comparáveis; até lá, preservar a nota de avaliação sem escolher uma opção.

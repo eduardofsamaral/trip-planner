@@ -71,7 +71,7 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
       "domain/route-stage": { id: "egypt:route-stage:one", type: "RouteStage", sequence: 1, from: { scope: "shared", type: "Place", id: "place:city:cairo" }, to: { scope: "shared", type: "Place", id: "place:city:aswan" } },
       "domain/day-plan": { id: "egypt:day:one", type: "DayPlan", day_number: 1, entries: [] },
       "domain/activity": { id: "egypt:activity:free", type: "Activity", title: "Tempo livre", activity_type: "free_time" },
-      "domain/transport-leg": { id: "egypt:transport-leg:one", type: "TransportLeg", mode: "train", from: { scope: "shared", type: "Place", id: "place:city:cairo" }, to: { scope: "shared", type: "Place", id: "place:city:aswan" } },
+      "domain/transport-leg": { id: "egypt:transport-leg:one", type: "TransportLeg", mode: "train", from: { scope: "shared", type: "Place", id: "place:city:cairo" }, to: { scope: "shared", type: "Place", id: "place:city:aswan" }, operator: "Operador de teste", duration_minutes: 240, duration_scope: "segment", distance_km: 850, cost: { amount: 120, currency: "EGP", scope: "per_person" } },
       "domain/evidence": { id: "egypt:evidence:one", type: "Evidence", claim: "Informação de teste", status: "current", sources: ["https://example.org"] },
       "domain/decision": { id: "egypt:decision:one", type: "Decision", subject: { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Base definida", decided_at: "2026-12-26T12:00:00Z" },
       "domain/budget-item": { id: "egypt:budget-item:one", type: "BudgetItem", label: "Ingresso", amount_min: 20, amount_max: 20, currency: "EGP", cost_scope: "per_person", certainty: "estimate" },
@@ -84,5 +84,21 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
       "domain/transit-connection": { id: "egypt:transit:one", type: "TransitConnection", place: { scope: "shared", type: "Place", id: "place:airport:rec" }, arrival_leg: { scope: "trip", type: "TransportLeg", id: "egypt:transport-leg:in" }, departure_leg: { scope: "trip", type: "TransportLeg", id: "egypt:transport-leg:out" } }
     };
     for (const [name, example] of Object.entries(examples)) expect(schema(name)?.(example), name).toBe(true);
+  });
+
+  it("requires an explicit scope whenever a TransportLeg duration is supplied", () => {
+    const validate = schema("domain/transport-leg");
+    const base = {
+      id: "egypt:transport-leg:duration",
+      type: "TransportLeg",
+      mode: "train",
+      from: { scope: "shared", type: "Place", id: "place:city:cairo" },
+      to: { scope: "shared", type: "Place", id: "place:city:aswan" },
+    };
+    expect(validate?.({ ...base, duration_minutes: 240 })).toBe(false);
+    expect(validate?.({ ...base, duration_scope: "segment" })).toBe(false);
+    expect(validate?.({ ...base, duration_minutes: 240, duration_scope: "segment" })).toBe(true);
+    expect(validate?.({ ...base, duration_minutes: 240, duration_scope: "door_to_door" })).toBe(true);
+    expect(validate?.({ ...base, duration_minutes: 240, duration_scope: "unknown" })).toBe(false);
   });
 });
