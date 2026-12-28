@@ -32,6 +32,18 @@ Cada fato tem uma única fonte de verdade. Entidades de domínio guardam identid
 
 `subject_refs` liga a ficha editorial à entidade canônica. `area`, `where_to_find`, `cost_refs` e `price_refs` são relações/refs, não texto livre. O renderer pode compor rótulos a partir das relações. `PublicationPlan.sections` organiza a publicação e não deve ser confundido com `record.sections`, que contém narrativa editorial.
 
+## Excursões, localidades e atrações
+
+A regra é universal: Excursion representa a experiência de deslocamento e visita fora da cidade-base; Place representa cada localidade ou sítio visitado; AttractionEditorial representa cada monumento, museu, sítio ou ponto específico de interesse dentro de um Place. Um bate-volta nunca deve ser modelado como AttractionEditorial.
+
+A relação entre excursão, localidades e atrações deve ser tipada e explícita. A composição pública agrupa as atrações relacionadas sob cada Place de destino dentro do card da excursão. Não inferir relações por título, proximidade textual ou coincidência de nomes.
+
+Atrações de uma excursão não integram a lista de atrações locais da cidade-base. Cada atração aparece uma única vez, no contexto de visita correto. VisitGroup não deve duplicar os atributos canônicos da Excursion; quando necessário para organização editorial, deve referenciá-la, sem manter uma segunda fonte de verdade para título, destinos, duração ou logística.
+
 ## Migração
 
-Esta revisão altera contratos e validações. Registros reais de Egito e Marrocos permanecem intocados. A migração deverá mapear cada ocorrência para a entidade canônica, criar Places de bairro/área somente com fonte suficiente, preservar evidências e atualizar consumidores Astro no mesmo lote. Nenhuma área, categoria, duração ou preço deve ser inferido para preencher lacunas.
+As regras de domínio, modelagem, apresentação, conteúdo e validação são universais e independem do estado de migração de cada roteiro. A migração individual é responsável por adequar integralmente o roteiro legado a todas as regras vigentes.
+
+Não se mantém um padrão legado permanente nem se antecipam alterações transversais nos roteiros ainda não migrados. A adequação de cada legado ocorre no escopo da sua própria migração, preservando conteúdo, fontes, evidências, decisões e estados válidos. Nenhum dado ausente deve ser inferido para preencher lacunas.
+
+Antes da implementação, auditar divergências em cinco dimensões: domínio e relações; atributos versus narrativa editorial; composição e apresentação; integridade e proveniência do conteúdo; validação automatizada. Corrigir as divergências encontradas no mesmo lote da migração e incluir critérios e testes observáveis para cada regra aplicável.
