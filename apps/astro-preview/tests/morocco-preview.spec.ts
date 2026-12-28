@@ -52,7 +52,7 @@ test.describe("Morocco Astro preview", () => {
       expect(routeLayout.order).toEqual(["base", "circuit", "base", "base", "base"]);
       expect(routeLayout.nextItemPeeks).toBe(true);
       expect(routeLayout.scrollbar).toBe("none");
-      await expect(page.locator(".trip-timeline__item")).toHaveCount(20);
+      await expect(page.locator(".daily-timeline__item")).toHaveCount(20);
   });
 
   test("visit-group inventory and excursion navigation", async ({ page }) => {
