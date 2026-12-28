@@ -311,7 +311,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(cairoAswan).toContainText("Aéreo");
   await expect(cairoAswan).toContainText("Previsto no planejamento");
   await expect(cairoAswan).toContainText("transfer de chegada a confirmar");
-  await expect(cairoAswan).not.toContainText(/Duração|Distância|Custo|Operador/);
+  await expect(cairoAswan.locator(".intercity-transport-card__facts dt")).toHaveCount(0);
 
   const aswanLuxor = intercityCards.nth(1);
   await expect(aswanLuxor).not.toHaveAttribute("data-transport-mode", /.+/);
@@ -319,7 +319,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(aswanLuxor).toContainText("Luxor");
   await expect(aswanLuxor).toContainText("Trem diurno direto ou transfer rodoviário organizado");
   await expect(aswanLuxor).toContainText("Modalidade ainda não selecionada");
-  await expect(aswanLuxor).not.toContainText(/Duração|Distância|Custo|Operador/);
+  await expect(aswanLuxor.locator(".intercity-transport-card__facts dt")).toHaveCount(0);
 
   const luxorCairo = intercityCards.nth(2);
   await expect(luxorCairo).toHaveAttribute("data-certainty", "suggestion");
@@ -329,7 +329,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(luxorCairo).toContainText("Aéreo");
   await expect(luxorCairo).toContainText("Previsto no planejamento");
   await expect(luxorCairo).toContainText("noite logística em Cairo");
-  await expect(luxorCairo).not.toContainText(/Duração|Distância|Custo|Operador/);
+  await expect(luxorCairo.locator(".intercity-transport-card__facts dt")).toHaveCount(0);
 
   await routeTrack.evaluate((element) => element.scrollTo({ left: 0 }));
   const routeLayout = await routeTrack.evaluate((element) => ({
