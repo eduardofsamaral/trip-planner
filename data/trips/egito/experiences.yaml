@@ -22,39 +22,3 @@ records:
         id: egypt-2027:restaurant:koshary-abou-tarek
     meal_period: any
     category: dish
-  - id: egypt-2027:food-experience:ful-medames-taameya
-    type: FoodExperience
-    name: Ful medames e ta’ameya (فول مدمس / طعمية)
-    description: Favas cozidas lentamente e bolinhos fritos de fava e ervas, servidos com pão baladi, saladas e conservas; combinação comum no café da manhã e em refeições rápidas.
-    ingredients: [Favas cozidas lentamente, Bolinhos fritos de fava e ervas, Pão baladi, Saladas, Conservas]
-    allergens: [O pão baladi contém trigo/glúten; confirmar se está incluído e o risco de contaminação cruzada.]
-    meal_period: breakfast
-    category: meal
-  - id: egypt-2027:food-experience:nubian-culinary-experience
-    type: FoodExperience
-    name: Culinária núbia, guisados e pão gourrasa
-    description: Experiência culinária regional de Aswan; receitas variam e podem incluir ensopados, arroz, legumes, carnes, molhos e pães locais como gourrasa.
-    ingredients: [Ensopados, Arroz, Legumes, Carnes, Molhos, Pães locais, como gourrasa]
-    category: culinary_experience
-  - id: egypt-2027:food-experience:karkadeh
-    type: FoodExperience
-    name: Karkadeh (كركديه)
-    description: Infusão de hibisco seco, servida quente ou fria e eventualmente adoçada.
-    ingredients: [Hibisco seco, Água, Açúcar (opcional)]
-    meal_period: any
-    category: drink
-  - id: egypt-2027:food-experience:molokhia-fatta
-    type: FoodExperience
-    name: Molokhia e fatta
-    description: Molokhia preparada com folhas de jute, alho e coentro, frequentemente servida com arroz e carne; fatta combina pão, arroz e molho de alho e vinagre, podendo levar carne.
-    ingredients: [Folhas de jute (molokhia), Alho, Coentro, Arroz, Carne (variável), Pão, Molho de alho e vinagre]
-    allergens: [A fatta inclui pão e pode conter trigo/glúten; confirmar a composição e o risco de contaminação cruzada.]
-    category: dish
-  - id: egypt-2027:food-experience:hamam-mahshi
-    type: FoodExperience
-    name: Hamam mahshi (pombo recheado)
-    description: Pombo recheado com arroz ou freekeh (trigo verde), conforme a receita da casa, normalmente assado ou grelhado após o recheio.
-    ingredients: [Pombo, Arroz ou freekeh (trigo verde)]
-    allergens: [Freekeh é trigo e contém glúten; a receita pode usar arroz em alternativa. Confirmar o recheio.]
-    category: dish
-

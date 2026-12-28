@@ -1,11 +1,11 @@
 # Mapa de publicação e transformação editorial — PoC do Egito
 
-**Versão:** 0.3 — publicação individual das 15 fichas tipadas, mantendo a cobertura global parcial  
+**Versão:** 0.4 — conciliação de 31 fichas tipadas e estruturação dos contatos de emergência, mantendo a cobertura global parcial  
 **Data:** 27/12/2026  
-**Base:** `main` após PR #424, commit `5473ebcc2746a847f6aaab2020793495014987035ed998677824e687d5c36784`  
-**Fonte protegida:** `trips/egito.md`, SHA-256 `421079cbed7ce19f75d26b74592c49ef1fd4c3d82dd90998a10207203a98943e`  
+**Base:** `main` antes da migração, commit `23c19ff965e37ddff00b86f33cd87fca48e6fa607143ac658037447afdb8563a`  
+**Fonte protegida:** `trips/egito.md`, SHA-256 `be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750`  
 **Corpo editorial versionado:** `data/trips/egito/editorial-source.md`, 215.571 caracteres; conferido byte a byte com o corpo de `trips/egito.md` após o front matter.  
-**Escopo:** somente Egito; sem alteração da fonte, dos dados canônicos, da publicação ou do deploy.
+**Escopo:** somente Egito; fonte legada protegida e sem deploy.
 
 ## 1. Objetivo
 
@@ -96,7 +96,7 @@ Não se deve executar Liquid, renderizar HTML legado, inferir dados por heading/
 | E | Composição dos registros editoriais no preview | Cinco blocos cobertos, estado deixa de ser partial somente quando cobertura estiver completa e validada |
 | F | Comparação editorial/funcional e inspeção visual | DOM, acessibilidade, responsividade e conteúdo equivalentes; sem deploy nesta PoC |
 
-A implementação atual persiste e publica individualmente 15 fichas tipadas de PUBLIC-01: 3 `CityEditorial`, 9 `AttractionEditorial`, 1 `FoodEditorial`, 1 `RestaurantEditorial` e 1 `StayEditorial`. As 15 unidades estão marcadas como `migrated` no Publication Plan, com referências tipadas e proveniência. Isso não conclui PUBLIC-01: logística local, outras fichas, narrativa e conteúdo comparativo ainda precisam de conciliação. PUBLIC-02–05 continuam sem migração estruturada. O preview exibe as 15 fichas e mantém o inventário global em `partial`.
+A implementação atual persiste 31 fichas tipadas de PUBLIC-01: 3 `CityEditorial`, 9 `AttractionEditorial`, 6 `FoodEditorial`, 3 `RestaurantEditorial` e 10 `StayEditorial`. A conciliação inclui os cinco cards gastronômicos ausentes, os dois restaurantes de Aswan/Luxor e três hospedagens omitidas (Tahrir Plaza Suites, Grand City Palace e Aswan Plaza Corniche). PUBLIC-01 permanece parcial porque bairros, logística local e narrativa comparativa ainda exigem conciliação. PUBLIC-02–04 já possuem dados de domínio; PUBLIC-05 passa a ter sete `EmergencyContact` com fontes e data de verificação. Os blocos permanecem parciais até a conciliação de suas narrativas e da apresentação.
 
 ## 7. Critérios de conclusão deste mapa
 
@@ -105,4 +105,4 @@ A implementação atual persiste e publica individualmente 15 fichas tipadas de 
 - Cada família foi classificada como dado canônico, ficha editorial tipada, narrativa, evidência ou metadado de publicação.
 - Ausências contratuais e limites de agregação foram explicitados; não se introduziu um tipo genérico de conteúdo.
 - Fonte legada, dataset canônico, schemas, componentes, site e deploy permanecem inalterados nesta etapa.
-- As 15 fichas tipadas existentes foram promovidas individualmente após validação de schema, referências e proveniência; 9 atrações, 3 cidades, 1 ficha gastronômica, 1 restaurante e 1 hospedagem aparecem no preview. A cobertura de PUBLIC-01 permanece parcial e PUBLIC-02–05 continuam pendentes. A fonte legada permanece inalterada.
+- As 31 fichas tipadas de PUBLIC-01 foram conciliadas com entidades, relações, evidências, mídia e proveniência; sete contatos oficiais foram estruturados em `preparation.yaml`. A rastreabilidade distingue os registros de domínio já existentes das narrativas que ainda precisam ser convertidas. O inventário global permanece `partial`; a fonte legada continua inalterada.
