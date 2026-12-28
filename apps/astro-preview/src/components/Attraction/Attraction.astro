@@ -1,6 +1,7 @@
 ---
 import "./Attraction.css";
 import Indicator from "../Indicator/Indicator.astro";
+import InfoSection from "../InfoSection/InfoSection.astro";
 
 interface Props {
   item: Record<string, any>;
@@ -210,9 +211,7 @@ const indicators = [
       <summary class="experience-card__disclosure-summary">Detalhes da visita e contexto</summary>
       <div class="experience-card__details">
         {details.map(([key, value]) => (
-          <section class="info-section experience-card__detail">
-            <h5 class="info-section__title">{titleFor(key)}</h5>
-            <div class="info-section__content">
+          <InfoSection title={titleFor(key)} titleTag="h5" className="experience-card__detail">
               {Array.isArray(value) ? (
                 <ul>
                   {plainLines(value).map((line) => (
@@ -222,8 +221,7 @@ const indicators = [
               ) : (
                 plainLines(value).map((line) => <p>{line}</p>)
               )}
-            </div>
-          </section>
+          </InfoSection>
         ))}
       </div>
     </details>
