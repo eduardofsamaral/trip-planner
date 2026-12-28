@@ -3,7 +3,7 @@ name: Astro isolated preview — independent of Jekyll
 on:
   workflow_dispatch:
   push:
-    branches: [chore/prettier-formatting]
+    branches: [chore/prettier-formatting, feat/egypt-complete-editorial-migration]
     paths:
       - "apps/astro-preview/package.json"
       - "apps/astro-preview/package-lock.json"
