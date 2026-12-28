@@ -2,13 +2,14 @@
 
 **Versão:** 0.5 — migração completa dos cinco blocos PUBLIC, com 31 fichas tipadas e quatro documentos narrativos  
 **Data:** 27/12/2026  
-**Base:** `main` consultada em 27/12/2026, commit `2c3a3555192df24057722cb2da319923901f66c03170eedfd06ef6af749df93d`  
+**Base inicial:** `main` em 27/12/2026, commit `2c3a3555192df24057722cb2da319923901f66c03170eedfd06ef6af749df93d`  
+**Base final de validação:** `main` atualizada com o PR #489, commit `658eb51f863891f896c459fd8db31124a30d439255618c2e1d2658c9e9224ab5`  
 **Fonte primária:** `trips/egito.md`, SHA-256 `be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750`. `data/trips/egito/editorial-source.md` é snapshot histórico de uma versão anterior e foi mantido apenas para auditoria; não foi usado como fonte principal.  
 **Escopo:** somente Egito; fonte legada protegida e sem deploy.
 
 ## 1. Objetivo
 
-Este mapa faz a ligação entre os cinco blocos explicitamente marcados como `PUBLIC` na fonte protegida e os 37 grupos temáticos EG-001–EG-037 da matriz de rastreabilidade. Ele identifica, para cada bloco, o que já está representado no dataset canônico, o que deve se tornar ficha editorial tipada e o que deve permanecer narrativa Markdown ou metadado de publicação.
+Este mapa registra a ligação entre os cinco blocos `PUBLIC` da fonte protegida e os 37 grupos temáticos EG-001–EG-037. Para cada bloco, documenta o destino efetivamente aplicado: dados canônicos, fichas editoriais tipadas, documentos Markdown, evidências e metadados de publicação.
 
 **Um bloco PUBLIC não equivale a uma entidade nem a uma ficha editorial.** Cada bloco contém várias unidades de conteúdo, com naturezas distintas. A conversão será feita por ocorrência e por unidade semântica, nunca copiando o bloco inteiro para um campo genérico.
 
@@ -38,7 +39,7 @@ O sexto par de marcadores é `INTERNAL` e permanece fora da seleção pública. 
 | PUBLIC-04 — orçamento e sazonalidade | EG-028–EG-030 | `BudgetItem` para categorias e valores em faixa; `TripBudgetSummary` como agregador canônico com escopo, moeda-base e contingência | Metodologia sazonal, trade-offs de clima/lotação/risco e comparação derivada com data e premissas em `overview.md`/`budget.md`. |
 | PUBLIC-05 — preparação e informações práticas | EG-004, EG-031–EG-033 | `Evidence` para requisitos, tarifas, regras, afirmações de segurança/saúde e fontes; sete `EmergencyContact` com canais, jurisdição e verificação | Checklist de documentos, e-Visa, cultura/etiqueta, segurança, saúde e contingências em `preparation.md`. Não criar entidade Visa nem transformar URL bibliográfica em Evidence sem afirmação sustentada. |
 
-Os grupos EG-001–EG-005 também incluem dados do front matter fora dos cinco blocos: identidade, rota, opções internacionais, regras de visto e calendário. A presença de conteúdo relacionado dentro de PUBLIC-03 ou PUBLIC-05 não muda a origem canônica dos dados do front matter.
+Os grupos EG-001–EG-005 também incluem dados do front matter fora dos cinco blocos: identidade, rota, opções internacionais, regras de visto e calendário. Os 51 ponteiros de `international_flights` foram mapeados para `transport.md`; os 12 ponteiros de `visa_status` foram mapeados para `preparation.md`, preservando a origem do front matter.
 
 ## 4. Regras de transformação por família
 
@@ -115,6 +116,6 @@ A migração final reúne 31 fichas tipadas de PUBLIC-01 (3 `CityEditorial`, 9 `
 - **PUBLIC-03:** calendário, etapas e deslocamentos canônicos preservados; alternativas internacionais e opções não selecionadas detalhadas em `transport.md`.
 - **PUBLIC-04:** resumo de orçamento e premissas sazonais explicados em `overview.md` e `budget.md`.
 - **PUBLIC-05:** sete contatos oficiais em `EmergencyContact`; visto, documentos, cultura, segurança, saúde e acessibilidade em `preparation.md`.
-- **Campos de front matter remanescentes:** 62 ponteiros de `international_flights` e `visa_status` agora mapeados para os documentos correspondentes; pendências = 0.
+- **Campos de front matter remanescentes:** 63 ponteiros (51 de `international_flights` e 12 de `visa_status`) agora mapeados para os documentos correspondentes; pendências = 0.
 - **Validação de publicação:** Publication Plan com inventário completo; rastreabilidade dos cinco blocos como completa; preview Astro renderiza os quatro documentos e os contatos.
 - **Limite de governança:** a migração está preparada para revisão; não houve merge nem deploy. A viagem continua em pesquisa, sem reservas.
