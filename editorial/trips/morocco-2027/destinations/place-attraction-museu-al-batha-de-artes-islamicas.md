@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-museu-al-batha-de-artes-islamicas
+    typical_visit_duration:
+      minimum: 45
+      maximum: 75
+      unit: minutes
+      scope: on_site
     sections:
       observation: |-
         Museu de artes islâmicas com manuscritos, têxteis, cerâmicas, objetos de metal e jardim andaluz.
@@ -36,7 +41,6 @@ records:
       precautions:
         - Verificar quais coleções e salas estão abertas no dia. Respeitar as regras de conservação e não tocar nos objetos expostos.
       itinerary_integration: Agrupar com a medina e a Madraça Bou Inania, considerando a localização da hospedagem e o horário de fechamento às terças.
-      estimated_duration: 45–75 min
     classification: recommended
 ---
 

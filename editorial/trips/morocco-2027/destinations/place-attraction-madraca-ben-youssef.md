@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-madraca-ben-youssef
+    typical_visit_duration:
+      minimum: 45
+      maximum: 60
+      unit: minutes
+      scope: on_site
     sections:
       observation: |-
         Um dos conjuntos arquitetônicos mais importantes da medina, com pátio central e antigas câmaras de estudantes.
@@ -36,7 +41,6 @@ records:
       precautions:
         - A visita ocorre em espaços históricos com escadas e áreas de circulação estreitas. Confirmar acessibilidade, eventuais restrições e a operação durante o período de viagem.
       itinerary_integration: Agrupar com os souks, o Museu de Marrakech e a área central da medina. Pode ser combinada com a visita a Jemaa el-Fna em outro período do mesmo dia.
-      estimated_duration: 45–60 min
     classification: must_see
 ---
 

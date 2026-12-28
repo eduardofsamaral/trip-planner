@@ -9,6 +9,8 @@ interface Props {
   details: [string, unknown][];
   titleFor: (key: string) => string;
   plainLines: (value: unknown) => string[];
+  areaName?: string;
+  specialties?: string[];
 }
 
 const {
@@ -19,9 +21,11 @@ const {
   details,
   titleFor,
   plainLines,
+  areaName,
+  specialties = [],
 } = Astro.props;
 
-const sections = item.sections ?? {};
+
 ---
 
 <article
@@ -60,7 +64,7 @@ const sections = item.sections ?? {};
           <div class="restaurant-card__identity-copy">
             <h4 class="restaurant-card__title">{item.title}</h4>
             <p class="restaurant-card__area">
-              {sections.area_label ?? "Localização não informada"}
+              {areaName ?? "Localização não informada"}
             </p>
           </div>
         </div>
@@ -81,12 +85,12 @@ const sections = item.sections ?? {};
       {summary && <p class="restaurant-card__lead">{summary}</p>}
 
       {
-        sections.specialties && (
+        specialties.length > 0 && (
           <div class="restaurant-card__facts">
             <span class="atlas-chip">
               <span class="atlas-chip__label">Especialidade</span>
               <strong class="atlas-chip__value">
-                {plainLines(sections.specialties).join(" · ")}
+                {plainLines(specialties).join(" · ")}
               </strong>
             </span>
           </div>

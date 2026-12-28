@@ -27,7 +27,6 @@ records:
       consumption: É consumido no almoço ou jantar ao longo do ano; ingredientes acompanham a estação. Perguntar sobre a composição específica e os acompanhamentos, pois as receitas variam por casa e região.
       caveats:
         - Possíveis frutos secos, gergelim, laticínios ou glúten em acompanhamentos; confirmar composição e risco de contaminação cruzada diretamente com o estabelecimento.
-      category_label: Gastronomia marroquina
   - id: morocco-2027:editorial:food-cha-marroquino-de-hortela
     type: FoodEditorial
     title: Chá marroquino de hortelã
@@ -52,7 +51,6 @@ records:
       consumption: Consumido ao longo do dia e oferecido a visitantes; não depende de estação específica. Perguntar se é preparado com açúcar e se há misturas ou ervas adicionais.
       caveats:
         - A receita simples não costuma incluir alergênicos prioritários, mas confirmar misturas, ervas adicionais e utensílios em caso de sensibilidade.
-      category_label: Gastronomia marroquina
 ---
 
 # Marrocos

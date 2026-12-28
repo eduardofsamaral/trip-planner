@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-palacio-el-badi
+    typical_visit_duration:
+      minimum: 45
+      maximum: 60
+      unit: minutes
+      scope: on_site
     sections:
       observation: |-
         Grande complexo palaciano saadiano, hoje visitado como conjunto monumental de ruínas e pátios.
@@ -36,7 +41,6 @@ records:
       precautions:
         - Há exposição ao sol e áreas abertas; levar água, proteção solar e calçado firme. Confirmar acessibilidade e condições do percurso diretamente, pois a gratuidade para pessoas com mobilidade reduzida não descreve o trajeto.
       itinerary_integration: Agrupar com os Túmulos Saadianos e a Kasbah no mesmo setor da cidade, sem sobrecarregar o dia reservado ao Palácio Bahia e à medina central.
-      estimated_duration: 45–60 min
     classification: recommended
 ---
 

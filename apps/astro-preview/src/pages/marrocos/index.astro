@@ -6,7 +6,7 @@ import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.as
 import DayTripCards from "../../components/DayTripCards/DayTripCards.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 
-const { document, publicationPlan } = loadMoroccoPreview();
+const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } = document;
 const hero = media.find((item) => item.role === "hero");
 const bases = visitGroups.filter((item) => item.groupType === "base");
@@ -129,7 +129,7 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
     )}
 
     <div id="editorial-content" data-testid="editorial-content">
-      <EditorialSections items={editorialItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections} />
+      <EditorialSections items={editorialItems as Array<Record<string, any>>} domainRecords={domainRecords} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections} />
     </div>
 
     <section class="trip-route" aria-labelledby="budget-title">

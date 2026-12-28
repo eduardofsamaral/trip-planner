@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-tumulos-saadianos
+    typical_visit_duration:
+      minimum: 30
+      maximum: 45
+      unit: minutes
+      scope: on_site
     sections:
       observation: |-
         Conjunto funerário da dinastia saadiana, reconhecido pela ornamentação das salas e dos túmulos.
@@ -36,7 +41,6 @@ records:
       precautions:
         - Espaços internos podem ficar congestionados. Respeitar o fluxo de visita, não tocar nas superfícies decoradas e confirmar eventuais restrições de fotografia.
       itinerary_integration: Combinar com El Badi e a Kasbah em um mesmo bloco geográfico. Evitar encaixar antes de uma excursão longa ou de um deslocamento intermunicipal.
-      estimated_duration: 30–45 min
     classification: recommended
 ---
 

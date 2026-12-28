@@ -54,18 +54,17 @@ records:
         type: Evidence
         id: morocco-2027:evidence:restaurant-argana
     classification: recommended
+    price_refs:
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:restaurant-argana-tajine
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:restaurant-argana-tanjia
     sections:
-      context: Restaurante · Jemaa el-Fna, Marrakech
-      specialties:
-        - Tajines e tanjia marrakchia
-        - Menu oficial consultado em 13/12/2026 lista tajines de frango, kefta, cordeiro e carne bovina, além de tanjia marrakchia. A oferta deve ser reconfirmada diretamente antes da visita.
-      price_range: "Preços publicados no menu online: tajines de 70 a 110 MAD conforme a versão; tanjia marrakchia 150 MAD. Valores sujeitos a alteração e confirmação presencial."
-      opening_hours: "Horário publicado: diariamente, 8h–23h. Reconfirmar antes da visita."
-      payment_methods:
-        - Meios de pagamento não identificados nas informações consultadas; confirmar diretamente com o estabelecimento.
-      location_access: Place Jamaa El Fna, Marrakech. Consultar os canais oficiais para contato e informações atualizadas.
-      suitability: A oferta de tajines e tanjia está identificada no menu online; reconfirmar disponibilidade, preço e condições diretamente.
-      area_label: Jemaa el-Fna · Marrakech, Marrocos
+      context: Restaurante na praça Jemaa el-Fna, em Marrakech.
+      location_access: Consultar os canais oficiais para contato e informações atualizadas. Meios de pagamento não identificados nas informações consultadas; confirmar diretamente com o estabelecimento.
+      suitability: Menu oficial consultado em 13/12/2026 lista tajines de frango, kefta, cordeiro e carne bovina, além de tanjia marrakchia. Os preços referenciados são 70–110 MAD para tajines e 150 MAD para tanjia; valores sujeitos a alteração. Reconfirmar disponibilidade, preço e condições diretamente antes da visita.
 ---
 
 # Marrakech

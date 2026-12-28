@@ -4,6 +4,7 @@ import { loadTripDataset } from "../../../../packages/domain/src/dataset-loader.
 import { composePublicationDocument } from "../../../../packages/domain/src/publication-composition.js";
 import { createDomainSchemaValidators } from "../../../../packages/domain/src/schema-validation.js";
 import { parsePublicationPlan } from "../../../../packages/domain/src/publication-plan.js";
+import { enrichFoodEditorialCategories } from "./food-category-enrichment.js";
 
 const repositoryRoot = resolve(process.cwd(), "../..");
 const readRepositoryFile = (path: string) => readFileSync(resolve(repositoryRoot, path), "utf8");
@@ -54,5 +55,10 @@ export function loadMoroccoPreview() {
   if (document.status === "blocked") {
     throw new Error("Composição de Morocco bloqueada: " + document.issues.map((item) => item.message).join("; "));
   }
-  return { document, publicationPlan: planResult.plan };
+  const domainRecords = [...(loaded.dataset.sharedRecords ?? []), ...loaded.dataset.records];
+  return {
+    document: enrichFoodEditorialCategories(document, domainRecords),
+    publicationPlan: planResult.plan,
+    domainRecords,
+  };
 }

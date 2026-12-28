@@ -11,10 +11,13 @@ Cada fato tem uma única fonte de verdade. Entidades de domínio guardam identid
 | Ingredientes, alergênicos e período de refeição | `FoodExperience` | Não duplicar em `FoodEditorial.sections` |
 | Categoria gastronômica | `FoodExperience.category` | Vocabulário controlado; sem `category_label` |
 | Onde encontrar uma comida | `FoodExperience.where_to_find` | Relação com `Restaurant`; não repetir em `FoodEditorial` |
-| Área/bairro | `Restaurant.area` / `Stay.area` → `Place` | Sem `area_label`; Place aceita district, neighborhood e locality |
+| Área/bairro de restaurante | `Restaurant.area` → `Place` | Sem `area_label` em `RestaurantEditorial.sections`; Place aceita district, neighborhood e locality |
+| Área/bairro de hospedagem | `StayEditorial.sections.area_label` | Preservar a localização pesquisada no editorial; não projetar `Stay.area` até contrato e renderer aprovados |
 | Endereço físico | `Place.address` | Não embutir como fonte canônica em texto editorial |
-| Horários e meios de pagamento | `Restaurant` | A ficha pode explicar ressalvas, não repetir os mesmos valores |
+| Especialidades do restaurante | `Restaurant.specialties` | Classificação/lista factual; não duplicar em `RestaurantEditorial.sections` |
+| Horários e meios de pagamento | `Restaurant.opening_hours_note` / `Restaurant.payment_methods` | A ficha pode explicar divergências e ressalvas, não repetir os valores |
 | Nível de preço | `Restaurant.price_level` | Classificação comparativa, não faixa monetária |
+| Preços observados de restaurantes | `BudgetItem` + `RestaurantEditorial.price_refs` | Não armazenar faixa monetária em `sections.price_range` |
 | Preços observados | `BudgetItem` | Referenciar por `price_refs`, com moeda, escopo e evidência |
 | Duração típica da visita | `AttractionEditorial.typical_visit_duration` | Atributo estruturado fora de `sections`; distinto de `Activity.duration_minutes` |
 | Melhor janela de visita | `AttractionEditorial.best_visit_window` | Atributo fora de `sections` |
@@ -22,10 +25,10 @@ Cada fato tem uma única fonte de verdade. Entidades de domínio guardam identid
 
 ## Contrato por família
 
-- **AttractionEditorial:** observação, experiência, acesso, precauções e integração no roteiro são editoriais. Duração típica, melhor janela e referências de custo são atributos próprios fora de `sections`. `Activity.duration_minutes` continua representando uma atividade concreta planejada.
+- **AttractionEditorial:** observação, experiência, acesso, precauções e integração no roteiro são editoriais. Duração típica (`typical_visit_duration`), melhor janela (`best_visit_window`) e referências de custo (`cost_refs`) são atributos próprios fora de `sections`. `Activity.duration_minutes` continua representando uma atividade concreta planejada.
 - **FoodEditorial:** contexto cultural, experiência de consumo e ressalvas são editoriais. Categoria, ingredientes, alergênicos, período e locais onde encontrar pertencem a `FoodExperience`.
-- **RestaurantEditorial:** contexto, especialidades, adequação e orientação de acesso podem ser editoriais. Área, endereço, horários, pagamentos e classificação de preço pertencem ao domínio; preços observados são `BudgetItem` referenciados.
-- **StayEditorial:** perfil, vantagens, limitações, serviços e adequação são editoriais. Área e preço pertencem a `Stay`/`Place`; não repetir valores em texto.
+- **RestaurantEditorial:** contexto, adequação e orientação de acesso podem ser editoriais. Especialidades, área, endereço, horários, pagamentos e classificação de preço pertencem ao domínio; preços observados são `BudgetItem` referenciados por `price_refs`.
+- **StayEditorial:** perfil, área pesquisada, vantagens, limitações, serviços e adequação permanecem editoriais no contrato vigente. Não inferir nem projetar `Stay.area` sem uma migração aprovada de ponta a ponta.
 - **CityEditorial:** identidade, atmosfera, patrimônio, experiências e papel no percurso permanecem editoriais.
 
 ## Relações e apresentação

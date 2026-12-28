@@ -3,6 +3,7 @@ import "./Food.css";
 
 interface Props {
   item: Record<string, any>;
+  category?: string;
   images: Record<string, any>[];
   priority?: Record<string, any>;
   summary: string;
@@ -13,6 +14,7 @@ interface Props {
 
 const {
   item,
+  category,
   images,
   priority,
   summary,
@@ -22,6 +24,20 @@ const {
 } = Astro.props;
 
 const sections = item.sections ?? {};
+const categoryLabels: Record<string, string> = {
+  dish: "Prato",
+  drink: "Bebida",
+  dessert: "Sobremesa",
+  snack: "Lanche",
+  street_food: "Comida de rua",
+  bread: "Pão",
+  sauce: "Molho",
+  ingredient: "Ingrediente",
+  meal: "Refeição",
+  culinary_experience: "Experiência culinária",
+  other: "Gastronomia",
+};
+const categoryLabel = category ? categoryLabels[category] ?? "Gastronomia local" : "Gastronomia local";
 const image = images[0];
 const imageCredit = [image?.credit, image?.license]
   .filter((value, index, values) =>
@@ -37,6 +53,7 @@ const imageCredit = [image?.credit, image?.license]
   class="food-card food-card--dish"
   aria-label={item.title}
   data-testid="editorial-card-FoodEditorial"
+  data-category={category ?? "missing"}
 >
   <figure
     class:list={[
@@ -88,7 +105,7 @@ const imageCredit = [image?.credit, image?.license]
       <div>
         <h4 class="food-card__title">{item.title}</h4>
         <p class="food-card__eyebrow">
-          {sections.category_label ?? "Gastronomia local"}
+          {categoryLabel}
         </p>
       </div>
       {

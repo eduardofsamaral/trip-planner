@@ -80,7 +80,7 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
       "domain/excursion": { id: "egypt:excursion:abu-simbel", type: "Excursion", title: "Abu Simbel", departure_base: { scope: "shared", type: "Place", id: "place:city:aswan" }, destinations: [{ scope: "shared", type: "Place", id: "place:site:abu-simbel" }], transport_mode: "bus" },
       "domain/stay": { id: "egypt:stay:cairo", type: "Stay", name: "Hotel", place: { scope: "shared", type: "Place", id: "place:city:cairo" }, stay_type: "hotel" },
       "domain/restaurant": { id: "egypt:restaurant:cairo", type: "Restaurant", name: "Restaurant", place: { scope: "shared", type: "Place", id: "place:city:cairo" } },
-      "domain/food-experience": { id: "egypt:food:koshari", type: "FoodExperience", name: "Koshari", ingredients: ["arroz", "lentilha"] },
+      "domain/food-experience": { id: "egypt:food:koshari", type: "FoodExperience", name: "Koshari", category: "dish", ingredients: ["arroz", "lentilha"] },
       "domain/transit-connection": { id: "egypt:transit:one", type: "TransitConnection", place: { scope: "shared", type: "Place", id: "place:airport:rec" }, arrival_leg: { scope: "trip", type: "TransportLeg", id: "egypt:transport-leg:in" }, departure_leg: { scope: "trip", type: "TransportLeg", id: "egypt:transport-leg:out" } }
     };
     for (const [name, example] of Object.entries(examples)) expect(schema(name)?.(example), name).toBe(true);

@@ -15,9 +15,10 @@ records:
       - Alho
       - Vinagre
     allergens:
-      - Trigo/glúten (massa)
+      - Contém trigo/glúten na massa. A composição dos molhos e o risco de contaminação cruzada devem ser confirmados diretamente com o estabelecimento.
     where_to_find:
       - scope: trip
         type: Restaurant
         id: egypt-2027:restaurant:koshary-abou-tarek
     meal_period: any
+    category: dish

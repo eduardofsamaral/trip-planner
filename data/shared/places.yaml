@@ -498,3 +498,41 @@ records:
       scope: shared
       type: Place
       id: place:city:casablanca
+  - id: place:district:downtown-cairo
+    type: Place
+    name: Downtown Cairo
+    place_type: district
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:cairo-giza
+  - id: place:neighborhood:jemaa-el-fna
+    type: Place
+    name: Jemaa el-Fna
+    place_type: neighborhood
+    country_code: MA
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:marrakech
+  - id: place:locality:koshary-abou-tarek
+    type: Place
+    name: Koshary Abou Tarek — Shamblion/West El Balad
+    place_type: locality
+    country_code: EG
+    address: 16 Maarouf St., esquina com Champollion St., filial Shamblion/West El Balad, Downtown Cairo
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:cairo-giza
+  - id: place:locality:restaurant-argana
+    type: Place
+    name: Restaurant Argana
+    place_type: locality
+    country_code: MA
+    address: Place Jamaa El Fna, Marrakech
+    parent:
+      scope: shared
+      type: Place
+      id: place:city:marrakech

@@ -22,6 +22,11 @@ records:
       - scope: trip
         type: Evidence
         id: morocco-2027:evidence:attraction-kasbah-dos-oudaias
+    typical_visit_duration:
+      minimum: 1
+      maximum: 1.5
+      unit: hours
+      scope: on_site
     sections:
       observation: |-
         Bairro histórico fortificado com vistas para o Atlântico; visita de ritmo tranquilo integrada ao centro de Rabat.
@@ -36,7 +41,6 @@ records:
       precautions:
         - Ruas estreitas e pavimento irregular; acessibilidade integral não confirmada. O museu fecha às terças, conforme a referência consultada.
       itinerary_integration: Durante as três noites de hospedagem em Rabat; agrupar com Torre Hassan e Mausoléu de Mohammed V, mantendo Chellah em dia próprio.
-      estimated_duration: 1–1h30
     classification: recommended
 ---
 

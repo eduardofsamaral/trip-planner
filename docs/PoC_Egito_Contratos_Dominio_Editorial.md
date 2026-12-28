@@ -76,7 +76,7 @@ Campos comuns propostos:
 | Tipo proposto | Referência canônica | Conteúdo que deve preservar |
 |---|---|---|
 | `AttractionEditorial` | Place e, quando aplicável, Activity | Observação; percurso/experiência; acesso e custo; cuidados; integração ao roteiro; duração estimada; quando visitar; prioridade editorial; fontes e mídia |
-| `FoodEditorial` | FoodExperience | Contexto do prato/experiência; ingredientes conhecidos; alérgenos documentados; modo de consumo; onde encontrar; período de refeição; ressalvas |
+| `FoodEditorial` | FoodExperience | Contexto cultural; experiência de consumo; ressalvas narrativas. Categoria, ingredientes, alergênicos, período e relações de onde encontrar permanecem em `FoodExperience`. |
 | `RestaurantEditorial` | Restaurant e Place | Proposta e contexto; especialidades; faixa de preço; horário; pagamento; localização/acesso; adequação; fontes |
 | `StayEditorial` | Stay e Place | Perfil; localização e entorno; quartos/serviços relevantes; vantagens; limitações; preço e condições observadas; classificação de adequação; fontes |
 | `CityEditorial` | Place e VisitGroup | Identidade cultural/geográfica; patrimônio; atmosfera; gastronomia; experiências; função na rota sem reduzir a cidade a mero ponto logístico |
@@ -464,7 +464,7 @@ Além da validação JSON Schema, o domínio deve validar relações e invariant
 
 Implementado em `validateDomain`:
 - `editorial-subject-required`, `editorial-subject-type` e `editorial-classification-valid`; as referências são resolvidas pelo validador geral.
-- `editorial-duplicate-facts` para ingredientes, alérgenos e período de refeição de `FoodExperience`, e horários/pagamentos de `Restaurant`, quando os mesmos fatos aparecem na ficha editorial.
+- A validação estrutural dos schemas editoriais rejeita atributos canônicos indevidamente colocados em `sections` por meio de `additionalProperties: false`. A antiga regra runtime `editorial-duplicate-facts` foi supersedida; não documentar nem reintroduzir essa regra como mecanismo vigente.
 - `budget-range-order`, `budget-currency-valid` (códigos ISO 4217 reconhecidos pelo runtime) e `budget-quantity-scope` (escopo de custo reconhecido).
 - `emergency-source-required` e `emergency-expired-source` para contatos oficiais.
 - `excursion-base-membership`, `excursion-destination-duplicate`, `excursion-long-duration-exception`, `excursion-f04-insufficient-visit` e `excursion-abu-simbel-preservation`.

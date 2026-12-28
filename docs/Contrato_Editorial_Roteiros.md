@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 3.2  
+**Versão:** 3.3  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -171,7 +171,7 @@ As tabs compartilham o mesmo contrato visual, interação, hierarquia e acessibi
 
 **Cidade-base** — `CityEditorial.about` é obrigatório e deve conter um único parágrafo objetivo sobre a cidade: sua importância histórica, cultural, geográfica ou seu papel no percurso. O campo `about` é um descritivo, não uma seção editorial: deve conter um único parágrafo objetivo sobre a cidade como um todo, explicando sua importância histórica, cultural, geográfica ou urbana. O cabeçalho da cidade já informa sua função e quantidade de noites; não criar texto de perfil que repita a logística, a permanência ou a justificativa do agrupamento. Não criar `sections.context` nem subdivisões para esse conteúdo. O renderer apresenta `about` diretamente sob o título “Sobre a cidade”.
 
-No modelo editorial estruturado, `CityEditorial` pode registrar `profile`, `arrival_and_mobility` e `local_transport`; `FoodEditorial` declara `category_label`; `RestaurantEditorial` e `StayEditorial` declaram `area_label` quando houver localização pesquisada. Esses rótulos são dados editoriais, não texto fixo do renderer. Os campos são condicionais: preservar o conteúdo efetivamente pesquisado sem criar blocos vazios nem misturar transporte local com o circuito interurbano.
+No modelo editorial estruturado, `CityEditorial` pode registrar `profile`, `arrival_and_mobility` e `local_transport`; `FoodEditorial` pode registrar `category_label` como classificação editorial. A área de restaurantes e hospedagens é relação canônica (`Restaurant.area` / `Stay.area`) com `Place` do tipo `district`, `neighborhood` ou `locality`; não declarar `area_label` em `RestaurantEditorial.sections` nem em `StayEditorial.sections`. O renderer compõe o rótulo a partir do `Place` referenciado.
 1. Contexto objetivo da cidade; logística de chegada/permanência somente quando acrescentar informação que não esteja no cabeçalho.
 2. Atrações e experiências locais.
 3. Bate-voltas e excursões vinculados à base, com duração porta a porta e comparação de transporte junto à excursão específica.
@@ -563,3 +563,13 @@ A regra abrange todos os 16 roteiros existentes e novos roteiros. Conexões téc
 
 
 **Vocabulário de hospedagem:** usar “noite/noites” para quantidades e indicadores (por exemplo, “5 noites em Cairo”); preservar “pernoite” quando designar o ato ou a necessidade de passar a noite em um local (por exemplo, “pernoite em Midelt”, “exige pernoite no deserto” ou “pernoite logístico”). Não substituir termos de domínio como `overnightCount` e `overnightPlace`.
+
+
+### 3.3 — 28/12/2026: propriedade canônica de atributos factuais
+
+- Categoria gastronômica pertence a `FoodExperience.category`; não declarar `category_label` em `FoodEditorial.sections`.
+- Ingredientes, alergênicos, período de consumo e locais onde encontrar pertencem a `FoodExperience`.
+- Área de restaurantes é relação `Restaurant.area` com `Place`; não declarar `area_label` em `RestaurantEditorial.sections`. Hospedagens preservam `StayEditorial.sections.area_label` no contrato vigente.
+- Especialidades, horários e meios de pagamento conhecidos pertencem a `Restaurant`; preços observados pertencem a `BudgetItem` e são referenciados por `RestaurantEditorial.price_refs`.
+- Duração e janela de visita pertencem a `AttractionEditorial.typical_visit_duration` e `AttractionEditorial.best_visit_window`; custos são ligados por `cost_refs`. Esses atributos não pertencem a `sections`.
+- `sections` permanece reservado a contexto, experiência, observações, ressalvas, cuidados e adequação narrativa.

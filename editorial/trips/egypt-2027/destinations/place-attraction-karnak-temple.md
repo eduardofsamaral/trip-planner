@@ -25,6 +25,16 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:karnak-admission-hours
+    typical_visit_duration:
+      minimum: 2
+      maximum: 3
+      unit: hours
+      scope: on_site
+    best_visit_window: Outubro–março, preferencialmente no início da manhã; tardes de abril a setembro são menos favoráveis.
+    cost_refs:
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:karnak-admission
     sections:
       observation: Avenida de esfinges, pilones, salão hipostilo, obeliscos e inscrições. Um guia de egiptologia ajuda a distinguir fases construtivas, mas não é obrigatório.
       experience:
@@ -33,16 +43,10 @@ records:
       access_and_cost:
         access: O ingresso geral para adulto estrangeiro custa EGP 600 e inclui o Templo de Karnak e o Museu a Céu Aberto. O Templo de Mut tem bilhete separado de EGP 200.
         notes: A bilheteria oficial informa Visa e Mastercard nos canais oficiais. Confirmar valor, áreas abertas e eventuais adicionais antes da visita.
-        cost_refs:
-          - scope: trip
-            type: BudgetItem
-            id: egypt-2027:budget:karnak-admission
       opening_hours: Diariamente, 06h–17h conforme o Ministério. A bilheteria oficial informa última entrada às 16h.
       precautions:
         - O complexo exige caminhada extensa em área aberta e piso irregular. Priorizar a manhã, levar água, chapéu e proteção solar e reservar pausas.
       itinerary_integration: Reservar um bloco próprio na margem leste de Luxor. Pode ser combinado com o Templo de Luxor no mesmo dia, mas a distância, o calor e o ritmo da visita devem orientar a decisão; não tratar a combinação como obrigatória.
-      estimated_duration: 2–3 h para visitar o complexo.
-      when_to_visit: Outubro–março, preferencialmente no início da manhã; tardes de abril a setembro são menos favoráveis.
     classification: must_see
 ---
 

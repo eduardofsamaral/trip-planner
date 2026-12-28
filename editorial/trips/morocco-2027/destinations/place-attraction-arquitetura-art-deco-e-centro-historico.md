@@ -18,6 +18,11 @@ records:
       - scope: trip
         type: MediaUsage
         id: morocco-2027:media-usage:attraction-arquitetura-art-deco-e-centro-historico
+    typical_visit_duration:
+      minimum: 1.5
+      maximum: 2
+      unit: hours
+      scope: on_site
     sections:
       observation: |-
         Caminhada urbana por edifícios Art Déco e espaços públicos do centro de Casablanca.
@@ -31,7 +36,6 @@ records:
       precautions:
         - O percurso ocorre em ruas urbanas com tráfego e travessias. Evitar fotografar pessoas sem consentimento e considerar o calor e a distância entre os setores. Confirmar quais edifícios permitem entrada interna.
       itinerary_integration: Usar como bloco urbano no Dia 16, após a chegada desde Rabat. O Dia 17 fica reservado à Mesquita Hassan II, com tempo próprio para a visita guiada.
-      estimated_duration: 1h30–2h
     classification: recommended
 ---
 

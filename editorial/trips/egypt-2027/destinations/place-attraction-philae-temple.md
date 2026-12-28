@@ -25,6 +25,16 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:philae-admission-hours
+    typical_visit_duration:
+      minimum: 2
+      maximum: 3
+      unit: hours
+      scope: full_experience
+    best_visit_window: Outubro–março; preferir manhã ou fim da tarde.
+    cost_refs:
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:philae-admission
     sections:
       observation: Pavilhões, colunatas, relevos e paisagem da ilha. A travessia de barco faz parte da experiência; combinar preço e espera antes de embarcar.
       experience:
@@ -33,17 +43,11 @@ records:
       access_and_cost:
         access: A entrada para adulto estrangeiro custa EGP 550. O barco até a ilha é serviço separado e deve ser cotado no embarcadouro; não está incluído no ingresso do sítio.
         notes: A bilheteria oficial informa Visa e Mastercard nos canais oficiais de venda. O meio de pagamento, preço da travessia e último retorno do barco precisam ser confirmados diretamente com o operador.
-        cost_refs:
-          - scope: trip
-            type: BudgetItem
-            id: egypt-2027:budget:philae-admission
       opening_hours: "Sítio: diariamente a partir das 07h; a bilheteria oficial informa última entrada às 15h, inclusive no Ramadan. A travessia de barco e o último retorno à margem têm operação própria."
       precautions:
         - A visita depende de barco e inclui embarcadouro, escadas e piso irregular. Confirmar preço da travessia, tempo de espera e ponto de retorno antes de embarcar.
         - Levar água e proteção solar, especialmente nas horas de maior exposição.
       itinerary_integration: Reservar meio período em Aswan, considerando deslocamento até a marina, embarque, visita e retorno. Pode ser combinado com outra atividade leve na cidade, mas não presumir que a espera do barco seja fixa.
-      estimated_duration: 2–3 h, incluindo embarque e visita; a espera do barco pode ampliar o tempo.
-      when_to_visit: Outubro–março; preferir manhã ou fim da tarde.
     classification: must_see
 ---
 

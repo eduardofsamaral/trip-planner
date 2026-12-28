@@ -25,10 +25,22 @@ const {
 } = Astro.props;
 
 const sections = item.sections ?? {};
-const accessAndCost = sections.access_and_cost ?? {};
-const referencedCosts = Array.isArray(accessAndCost.cost_refs)
-  ? accessAndCost.cost_refs.map((reference: Record<string, any>) => budgetItems.find((budget) => budget.id === reference.id)).filter(Boolean)
+const referencedCosts = Array.isArray(item.cost_refs)
+  ? item.cost_refs
+      .map((reference: Record<string, any>) => budgetItems.find((budget) => budget.id === reference.id))
+      .filter((budget): budget is Record<string, any> => Boolean(budget))
   : [];
+const duration = item.typical_visit_duration;
+const formatDuration = (value: Record<string, any> | undefined) => {
+  if (!value || typeof value.minimum !== "number" || typeof value.maximum !== "number") return "";
+  const unit = value.unit === "minutes" ? "min" : value.unit === "days" ? "dias" : "h";
+  const amount = value.minimum === value.maximum
+    ? String(value.minimum)
+    : `${value.minimum}–${value.maximum}`;
+  const scope = value.scope === "door_to_door" ? "porta a porta" :
+    value.scope === "full_experience" ? "experiência completa" : "no local";
+  return `${amount} ${unit} · ${scope}`;
+};
 const formatPrice = (budget: Record<string, any>) => {
   if (typeof budget.amount_min !== "number" || typeof budget.amount_max !== "number") return "Valor não informado";
   if (typeof budget.currency !== "string" || !budget.currency) return "Valor não informado";
@@ -39,8 +51,8 @@ const formatPrice = (budget: Record<string, any>) => {
   return scope ? `${amount} · ${scope}` : amount;
 };
 const indicators = [
-  ...(sections.estimated_duration ? [{ key: "duration", label: "Duração estimada", value: sections.estimated_duration, icon: "◷" }] : []),
-  ...(sections.opening_hours ? [{ key: "hours", label: "Horários", value: sections.opening_hours, icon: "◷" }] : []),
+  ...(duration ? [{ key: "duration", label: "Duração estimada", value: formatDuration(duration), note: "", icon: "◷" }] : []),
+  ...(sections.opening_hours ? [{ key: "hours", label: "Horários", value: sections.opening_hours, note: "", icon: "◷" }] : []),
   ...referencedCosts.map((budget: Record<string, any>) => ({ key: budget.id, label: budget.label ?? "Ingresso", value: formatPrice(budget), note: budget.certainty === "estimate" ? "Estimativa" : budget.certainty === "fact" ? "Referência registrada" : "Valor registrado", icon: "¤" })),
 ];
 ---

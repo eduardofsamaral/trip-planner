@@ -96,8 +96,11 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
     expect(foodCarouselLayout.nextItemPeeks).toBe(false);
     await expect(foodNext).toBeHidden();
   }
-  await expect(page.getByText("Gastronomia marroquina").first()).toBeVisible();
-  await expect(page.getByText("Jemaa el-Fna · Marrakech, Marrocos").first()).toBeVisible();
+  await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first()).toBeVisible();
+  await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="drink"]').first()).toBeVisible();
+  await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first().getByText("Prato", { exact: true })).toBeVisible();
+  await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="drink"]').first().getByText("Bebida", { exact: true })).toBeVisible();
+  await expect(page.getByText("Jemaa el-Fna").first()).toBeVisible();
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
   await expect(page.locator(".trip-city-chapter")).toHaveCount(4);
   await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(5);

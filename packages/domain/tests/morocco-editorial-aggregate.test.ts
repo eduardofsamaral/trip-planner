@@ -49,12 +49,38 @@ describe("Morocco structured publication aggregate", () => {
     expect(cityEditorial.every((record) => Array.isArray((record.sections as Record<string, unknown>)?.local_transport) && ((record.sections as Record<string, unknown>).local_transport as unknown[]).length > 0)).toBe(true);
     expect(records.filter((record) => record.type === "Evidence")).toHaveLength(21);
     expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(16);
+    const attractionEditorials = records.filter((record) => record.type === "AttractionEditorial");
+    expect(attractionEditorials.every((record) => typeof record.typical_visit_duration === "object")).toBe(true);
+    expect(attractionEditorials.every((record) => !(record.sections as Record<string, unknown>)?.estimated_duration && !(record.sections as Record<string, unknown>)?.when_to_visit)).toBe(true);
     expect(records.filter((record) => record.type === "FoodEditorial")).toHaveLength(2);
     expect(records.filter((record) => record.type === "RestaurantEditorial")).toHaveLength(1);
     const foodRecords = records.filter((record) => record.type === "FoodEditorial");
-    expect(foodRecords.every((record) => (record.sections as Record<string, unknown>).category_label === "Gastronomia marroquina")).toBe(true);
+    const foodExperiences = records.filter((record) => record.type === "FoodExperience");
+    expect(foodExperiences.find((record) => record.id.endsWith(":tajine"))?.category).toBe("dish");
+    expect(foodExperiences.find((record) => record.id.endsWith(":cha-marroquino-de-hortela"))?.category).toBe("drink");
+    expect(foodRecords.every((record) => !("category_label" in (record.sections as Record<string, unknown>)))).toBe(true);
     const restaurantEditorial = records.find((record) => record.type === "RestaurantEditorial");
-    expect((restaurantEditorial?.sections as Record<string, unknown>)?.area_label).toBe("Jemaa el-Fna · Marrakech, Marrocos");
+    const restaurant = records.find((record) => record.type === "Restaurant");
+    expect(restaurant).toMatchObject({
+      area: { scope: "shared", type: "Place", id: "place:neighborhood:jemaa-el-fna" },
+      place: { scope: "shared", type: "Place", id: "place:locality:restaurant-argana" },
+      specialties: ["Tajines", "Tanjia marrakchia"],
+      opening_hours_note: "Horário publicado: diariamente, 8h–23h. Reconfirmar antes da visita.",
+    });
+    expect(restaurantEditorial?.sections).not.toHaveProperty("area_label");
+    expect(restaurantEditorial?.sections).not.toHaveProperty("specialties");
+    expect(restaurantEditorial?.sections).not.toHaveProperty("price_range");
+    expect(restaurantEditorial?.sections).not.toHaveProperty("opening_hours");
+    expect(records.find((record) => record.id === "morocco-2027:budget:restaurant-argana-tajine")).toMatchObject({
+      amount_min: 70, amount_max: 110, currency: "MAD", cost_scope: "per_item",
+    });
+    expect(records.find((record) => record.id === "morocco-2027:budget:restaurant-argana-tanjia")).toMatchObject({
+      amount_min: 150, amount_max: 150, currency: "MAD", cost_scope: "per_item",
+    });
+    expect(restaurantEditorial?.price_refs).toEqual([
+      { scope: "trip", type: "BudgetItem", id: "morocco-2027:budget:restaurant-argana-tajine" },
+      { scope: "trip", type: "BudgetItem", id: "morocco-2027:budget:restaurant-argana-tanjia" },
+    ]);
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(20);
 
     const groups = records.filter((record) => record.type === "VisitGroup");

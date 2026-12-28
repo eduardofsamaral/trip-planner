@@ -7,6 +7,7 @@ import Stay from "./Stay/Stay.astro";
 
 interface Props {
   items: Array<Record<string, any>>;
+  domainRecords?: Array<Record<string, any>>;
   media: Array<Record<string, any>>;
   budgetItems?: Array<Record<string, any>>;
   compactCityHeader?: boolean;
@@ -27,6 +28,7 @@ interface Props {
 
 const {
   items,
+  domainRecords = [],
   media,
   budgetItems = [],
   sections,
@@ -65,14 +67,18 @@ const sectionTitles: Record<string, string> = {
   access: "Acesso",
   notes: "Observações",
   opening_hours: "Horários",
+  opening_hours_note: "Horários publicados",
+  observed_prices: "Preços observados",
+  best_visit_window: "Quando visitar",
   precautions: "Cuidados",
   itinerary_integration: "Integração ao roteiro",
   context: "Contexto",
   consumption: "Consumo e experiência",
   where_to_find: "Onde encontrar",
+  ingredients: "Ingredientes",
+  allergens: "Alergênicos",
+  meal_period: "Período de consumo",
   caveats: "Ressalvas",
-  specialties: "Especialidades",
-  price_range: "Preços",
   payment_methods: "Meios de pagamento",
   location_access: "Localização e contato",
   suitability: "Adequação",
@@ -160,6 +166,106 @@ const detailEntries = (
     ([key, value]) =>
       !excluded.includes(key) && plainLines(value).length > 0,
   );
+
+const subjectRefsFor = (item: Record<string, any>) =>
+  Array.isArray(item.subject_refs) ? item.subject_refs :
+  Array.isArray(item.subjectRefs) ? item.subjectRefs : [];
+
+const domainRecordFor = (reference: Record<string, any> | undefined) => {
+  if (!reference || typeof reference.id !== "string") return undefined;
+  const matches = domainRecords.filter((record) =>
+    record.id === reference.id &&
+    (!reference.type || record.type === reference.type) &&
+    (!reference.scope || !record.scope || record.scope === reference.scope)
+  );
+  if (matches.length === 1) return matches[0];
+  const byId = domainRecords.filter((record) => record.id === reference.id);
+  return byId.length === 1 ? byId[0] : undefined;
+};
+
+const uniqueDomainRecordByName = (item: Record<string, any>, type: string) => {
+  const matches = domainRecords.filter((record) =>
+    record.type === type && typeof record.name === "string" && record.name === item.title
+  );
+  return matches.length === 1 ? matches[0] : undefined;
+};
+
+const foodExperienceFor = (item: Record<string, any>) =>
+  domainRecordFor(subjectRefsFor(item).find((reference: Record<string, any>) => reference.type === "FoodExperience")) ??
+  uniqueDomainRecordByName(item, "FoodExperience");
+
+const relatedDomainRecordFor = (item: Record<string, any>, type: string) =>
+  domainRecordFor(subjectRefsFor(item).find((reference: Record<string, any>) => reference.type === type)) ??
+  uniqueDomainRecordByName(item, type);
+
+const areaNameFor = (item: Record<string, any>) => {
+  const entity = relatedDomainRecordFor(item, "Restaurant");
+  const area = entity?.area;
+  if (!area || typeof area !== "object") return undefined;
+  return domainRecordFor(area as Record<string, any>)?.name;
+};
+
+const foodCategoryFor = (item: Record<string, any>) =>
+  foodExperienceFor(item)?.category ?? item.category;
+
+const attractionDetailsFor = (item: Record<string, any>): [string, unknown][] => [
+  ...detailEntries(asRecord(item.sections)),
+  ...(typeof item.best_visit_window === "string" ? [["best_visit_window", item.best_visit_window] as [string, unknown]] : []),
+];
+
+const restaurantDetailsFor = (item: Record<string, any>): [string, unknown][] => {
+  const restaurant = relatedDomainRecordFor(item, "Restaurant");
+  const budgetDetails = Array.isArray(item.price_refs)
+    ? item.price_refs.map((reference: Record<string, any>) => {
+        const budget = budgetItems.find((candidate) => candidate.id === reference.id);
+        if (!budget) return undefined;
+        const currency = typeof budget.currency === "string" ? budget.currency : "";
+        const amount = typeof budget.amount_min === "number" && typeof budget.amount_max === "number"
+          ? budget.amount_min === budget.amount_max ? String(budget.amount_min) : `${budget.amount_min}–${budget.amount_max}`
+          : "valor não informado";
+        return `${budget.label}: ${amount} ${currency}${budget.certainty === "estimate" ? " (estimativa)" : ""}`;
+      }).filter((entry): entry is string => Boolean(entry))
+    : [];
+  const domainDetails = ([
+    ["opening_hours_note", restaurant?.opening_hours_note],
+    ["payment_methods", restaurant?.payment_methods],
+  ] as [string, unknown][]).filter(([, value]) => plainLines(value).length > 0);
+  return [
+    ...detailEntries(asRecord(item.sections)),
+    ...domainDetails,
+    ...(budgetDetails.length > 0 ? [["observed_prices", budgetDetails] as [string, unknown]] : []),
+  ];
+};
+
+const foodDetailsFor = (item: Record<string, any>): [string, unknown][] => {
+  const food = foodExperienceFor(item);
+  const restaurantNames = Array.isArray(food?.where_to_find)
+    ? food.where_to_find.map((reference: Record<string, any>) =>
+        domainRecords.find((record) =>
+          record.scope === reference.scope &&
+          record.type === reference.type &&
+          record.id === reference.id
+        )?.name
+      ).filter((name: unknown): name is string => typeof name === "string" && name.trim().length > 0)
+    : [];
+  const mealPeriodLabels: Record<string, string> = {
+    breakfast: "Café da manhã",
+    lunch: "Almoço",
+    dinner: "Jantar",
+    snack: "Lanche",
+    any: "Ao longo do dia",
+  };
+  const canonicalDetails: [string, unknown][] = [
+    ["ingredients", food?.ingredients],
+    ["allergens", food?.allergens],
+    ["meal_period", typeof food?.meal_period === "string" ? mealPeriodLabels[food.meal_period] ?? food.meal_period : undefined],
+    ["where_to_find", restaurantNames],
+  ];
+  return [
+    ...detailEntries(asRecord(item.sections), ["context"]),
+    ...canonicalDetails.filter(([, value]) => plainLines(value).length > 0),
+  ];
+};
 
 const editorialComponents = {
   AttractionEditorial: Attraction,
@@ -255,11 +361,12 @@ const editorialComponents = {
                 {entries.map((item) => {
                   const props = {
                     item,
+                    category: foodCategoryFor(item),
                     images: mediaFor(item),
                     priority: classification(item.classification),
                     summary:
                       typeof item.summary === "string" ? item.summary : "",
-                    details: detailEntries(asRecord(item.sections)),
+                    details: foodDetailsFor(item),
                     titleFor,
                     plainLines,
                     detailEntries,
@@ -296,11 +403,13 @@ const editorialComponents = {
             const props = {
               item,
               images: mediaFor(item),
+              areaName: group.type === "RestaurantEditorial" ? areaNameFor(item) : undefined,
+              specialties: relatedDomainRecordFor(item, "Restaurant")?.specialties,
               budgetItems,
               priority: classification(item.classification),
               summary:
                 typeof item.summary === "string" ? item.summary : "",
-              details: detailEntries(asRecord(item.sections)),
+              details: group.type === "AttractionEditorial" ? attractionDetailsFor(item) : group.type === "RestaurantEditorial" ? restaurantDetailsFor(item) : group.type === "StayEditorial" ? detailEntries(asRecord(item.sections), ["area_label"]) : detailEntries(asRecord(item.sections)),
               titleFor,
               plainLines,
               detailEntries,

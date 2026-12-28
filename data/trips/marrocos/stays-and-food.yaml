@@ -7,7 +7,14 @@ records:
     place:
       scope: shared
       type: Place
-      id: place:city:marrakech
-    price_level: unknown
+      id: place:locality:restaurant-argana
+    area:
+      scope: shared
+      type: Place
+      id: place:neighborhood:jemaa-el-fna
+    specialties:
+      - Tajines
+      - Tanjia marrakchia
     opening_hours_note: "Horário publicado: diariamente, 8h–23h. Reconfirmar antes da visita."
+    price_level: unknown
     certainty: fact
