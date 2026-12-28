@@ -3,7 +3,7 @@ trip_id: egypt-2027
 scope: editorial
 inventory_status: incomplete
 inventory_note: >-
-  Inventário editorial ainda incompleto: 21 fichas tipadas conhecidas foram conciliadas individualmente com seus campos e proveniência e estão migradas, incluindo seis candidatas comparativas de hospedagem. As referências tarifárias preservam a condição de estimativa e não representam seleção ou reserva.
+  Inventário editorial ainda incompleto: 31 fichas tipadas conhecidas foram conciliadas individualmente com seus campos e proveniência e estão migradas, incluindo dez candidatas comparativas de hospedagem, seis experiências gastronômicas e três restaurantes. As referências tarifárias preservam a condição de estimativa e não representam seleção ou reserva.
   Permanecem conteúdos públicos adicionais sem unidades tipadas; a migração
   dessas fichas não declara o bloco PUBLIC-01 nem os demais blocos como completos.
 sections:
@@ -100,6 +100,37 @@ sections:
         status: migrated
         reference: { scope: trip, type: FoodEditorial, id: egypt-2027:editorial:koshari }
         source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Gastronomia > Koshari", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+
+      - id: ful-medames-taameya
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: FoodEditorial, id: egypt-2027:editorial:ful-medames-taameya }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Gastronomia > Ful medames e ta’ameya", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: nubian-culinary-experience
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: FoodEditorial, id: egypt-2027:editorial:nubian-culinary-experience }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Gastronomia > Culinária núbia, guisados e pão gourrasa", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: karkadeh
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: FoodEditorial, id: egypt-2027:editorial:karkadeh }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Gastronomia > Karkadeh", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: molokhia-fatta
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: FoodEditorial, id: egypt-2027:editorial:molokhia-fatta }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Gastronomia > Molokhia e fatta", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: hamam-mahshi
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: FoodEditorial, id: egypt-2027:editorial:hamam-mahshi }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Gastronomia > Hamam mahshi", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
   - id: restaurants
     title: Restaurantes
     sequence: 4
@@ -111,6 +142,18 @@ sections:
         status: migrated
         reference: { scope: trip, type: RestaurantEditorial, id: egypt-2027:editorial:koshary-abou-tarek }
         source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Restaurantes > Koshary Abou Tarek", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: nubian-dreams
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RestaurantEditorial, id: egypt-2027:editorial:nubian-dreams }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Restaurantes > Nubian Dreams Restaurant & Café", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: sofra-luxor
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: RestaurantEditorial, id: egypt-2027:editorial:sofra-luxor }
+        source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Restaurantes > Sofra Restaurant & Café", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
   - id: accommodation
     title: Hospedagem
     sequence: 5
@@ -158,3 +201,21 @@ sections:
         status: migrated
         reference: { scope: trip, type: StayEditorial, id: egypt-2027:editorial:obelisk-nile-hotel }
         source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Bairros e hospedagem > Comparação de hospedagens", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: tahrir-plaza-suites
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: StayEditorial, id: egypt-2027:editorial:tahrir-plaza-suites }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Bairros e hospedagem > Tahrir Plaza Suites", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: grand-city-palace
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: StayEditorial, id: egypt-2027:editorial:grand-city-palace }
+        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Bairros e hospedagem > Grand City Palace Hotel", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }
+      - id: aswan-plaza-corniche
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: StayEditorial, id: egypt-2027:editorial:aswan-plaza-corniche }
+        source: { path: trips/egito.md, heading: "Cidades-base > Aswan > Bairros e hospedagem > Aswan Plaza Corniche Hotel", sha256: f0d7f82c05b963692a0ca5d91c3297e7267be53ec5e357c5ba234f04a853ff4d }

@@ -388,3 +388,89 @@ records:
     caption: Panorama do Vale dos Reis
     alt: Panorama do Vale dos Reis, em Luxor
     visibility: public
+
+  - id: egypt-2027:media-asset:ful-medames-taameya
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Fool_and_falafel.jpg?width=960
+    media_type: image
+    credit: Hosary · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Fool_and_falafel.jpg
+    alt_default: Café da manhã egípcio com ful e falafel
+  - id: egypt-2027:media-usage:ful-medames-taameya
+    type: MediaUsage
+    asset: { scope: trip, type: MediaAsset, id: egypt-2027:media-asset:ful-medames-taameya }
+    subject: { scope: trip, type: FoodExperience, id: egypt-2027:food-experience:ful-medames-taameya }
+    role: hero
+    position: 0
+    caption: Ful medames e ta’ameya · foto: Hosary, Wikimedia Commons, CC BY-SA 4.0
+    alt: Café da manhã egípcio com ful e falafel
+    visibility: public
+  - id: egypt-2027:media-asset:nubian-culinary-experience
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil%2C_Arti_ka_Hotel_%26_Restaurant%2C_Aswan_at_7_September_2021.jpg?width=960
+    media_type: image
+    credit: Same7.sabry · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Delcious_Egyptian_breakfast_at_nubian_village_Gharb_Soheil,_Arti_ka_Hotel_%26_Restaurant,_Aswan_at_7_September_2021.jpg
+    alt_default: Café da manhã servido em restaurante da vila núbia de Gharb Soheil
+  - id: egypt-2027:media-usage:nubian-culinary-experience
+    type: MediaUsage
+    asset: { scope: trip, type: MediaAsset, id: egypt-2027:media-asset:nubian-culinary-experience }
+    subject: { scope: trip, type: FoodExperience, id: egypt-2027:food-experience:nubian-culinary-experience }
+    role: hero
+    position: 0
+    caption: Foto: Same7.sabry, Wikimedia Commons, CC BY-SA 4.0. Registro feito no Arti ka Hotel & Restaurant em 2021; não é fotografia do Nubian Dreams nem prova de seu menu.
+    alt: Café da manhã servido em restaurante da vila núbia de Gharb Soheil
+    visibility: public
+  - id: egypt-2027:media-asset:karkadeh
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Karkade_tea_202406.jpg?width=960
+    media_type: image
+    credit: Steven Sun · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Karkade_tea_202406.jpg
+    alt_default: Chá de karkadeh (hibisco)
+  - id: egypt-2027:media-usage:karkadeh
+    type: MediaUsage
+    asset: { scope: trip, type: MediaAsset, id: egypt-2027:media-asset:karkadeh }
+    subject: { scope: trip, type: FoodExperience, id: egypt-2027:food-experience:karkadeh }
+    role: hero
+    position: 0
+    caption: Chá de karkadeh · foto: Steven Sun, Wikimedia Commons, CC BY-SA 4.0
+    alt: Chá de karkadeh (hibisco)
+    visibility: public
+  - id: egypt-2027:media-asset:molokhia-fatta
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/EgyptianMolokheya.jpg?width=960
+    media_type: image
+    credit: Rakkalrast · CC0
+    license: CC0
+    source_uri: https://commons.wikimedia.org/wiki/File:EgyptianMolokheya.jpg
+    alt_default: Molokhia egípcia
+  - id: egypt-2027:media-usage:molokhia-fatta
+    type: MediaUsage
+    asset: { scope: trip, type: MediaAsset, id: egypt-2027:media-asset:molokhia-fatta }
+    subject: { scope: trip, type: FoodExperience, id: egypt-2027:food-experience:molokhia-fatta }
+    role: hero
+    position: 0
+    caption: Molokhia egípcia · foto: Rakkalrast, Wikimedia Commons, CC0. A imagem representa a molokhia, não a fatta.
+    alt: Molokhia egípcia
+    visibility: public
+  - id: egypt-2027:media-asset:hamam-mahshi
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Hamam_mahshi.jpg?width=960
+    media_type: image
+    credit: medea_material · CC BY 2.0
+    license: CC BY 2.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Hamam_mahshi.jpg
+    alt_default: Hamam mahshi, pombo recheado
+  - id: egypt-2027:media-usage:hamam-mahshi
+    type: MediaUsage
+    asset: { scope: trip, type: MediaAsset, id: egypt-2027:media-asset:hamam-mahshi }
+    subject: { scope: trip, type: FoodExperience, id: egypt-2027:food-experience:hamam-mahshi }
+    role: hero
+    position: 0
+    caption: Hamam mahshi · foto: medea_material, Wikimedia Commons, CC BY 2.0
+    alt: Hamam mahshi, pombo recheado
+    visibility: public

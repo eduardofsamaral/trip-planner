@@ -1,3 +1,140 @@
 schema_version: 0.1.0
 trip_id: egypt-2027
-records: []
+records:
+  - id: egypt-2027:emergency-contact:police
+    type: EmergencyContact
+    service_type: police
+    name: Polícia
+    contact_kind: official
+    phone: "122"
+    channels:
+      - type: phone
+        value: "122"
+        purpose: Emergência policial local
+    jurisdiction: Egito
+    availability:
+      status: requires_verification
+      hours_note: Reconfirmar disponibilidade e escopo antes do embarque.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:egypt-emergency-local-numbers
+    verification_date: "2026-12-16"
+  - id: egypt-2027:emergency-contact:ambulance
+    type: EmergencyContact
+    service_type: ambulance
+    name: Ambulância
+    contact_kind: official
+    phone: "123"
+    channels:
+      - type: phone
+        value: "123"
+        purpose: Emergência médica
+    jurisdiction: Egito
+    availability:
+      status: requires_verification
+      hours_note: Reconfirmar disponibilidade e escopo antes do embarque.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:egypt-emergency-local-numbers
+    verification_date: "2026-12-16"
+  - id: egypt-2027:emergency-contact:fire
+    type: EmergencyContact
+    service_type: fire
+    name: Bombeiros
+    contact_kind: official
+    phone: "180"
+    channels:
+      - type: phone
+        value: "180"
+        purpose: Incêndio e resgate
+    jurisdiction: Egito
+    availability:
+      status: requires_verification
+      hours_note: Reconfirmar disponibilidade e escopo antes do embarque.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:egypt-emergency-local-numbers
+    verification_date: "2026-12-16"
+  - id: egypt-2027:emergency-contact:tourist-police
+    type: EmergencyContact
+    service_type: police
+    name: Polícia turística
+    contact_kind: official
+    phone: "126"
+    channels:
+      - type: phone
+        value: "126"
+        purpose: Ocorrências e apoio a visitantes
+    jurisdiction: Egito
+    availability:
+      status: requires_verification
+      hours_note: Reconfirmar disponibilidade e escopo antes do embarque.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:egypt-emergency-local-numbers
+    verification_date: "2026-12-16"
+  - id: egypt-2027:emergency-contact:tourism-hotline
+    type: EmergencyContact
+    service_type: other
+    name: Ministério do Turismo e Antiguidades
+    contact_kind: official
+    phone: "19654"
+    channels:
+      - type: phone
+        value: "19654"
+        purpose: Reclamações sobre serviços e locais turísticos
+    jurisdiction: Egito
+    availability:
+      status: requires_verification
+      hours_note: Reconfirmar disponibilidade e escopo antes do embarque.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:egypt-emergency-local-numbers
+    verification_date: "2026-12-16"
+  - id: egypt-2027:emergency-contact:brazil-embassy-cairo
+    type: EmergencyContact
+    service_type: consulate
+    name: Embaixada do Brasil no Cairo
+    contact_kind: official
+    channels:
+      - type: form
+        value: https://ec-cairo.itamaraty.gov.br/
+        purpose: Agendamento e orientações consulares; confirmar contato de plantão antes da viagem.
+    jurisdiction: Egito · circunscrição consular da Embaixada no Cairo
+    availability:
+      status: requires_verification
+      hours_note: Confirmar horário e contato de plantão diretamente com a Embaixada.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:brazil-embassy-cairo-econsular
+    verification_date: "2026-12-16"
+    notes: O portal e-Consular é canal de serviços consulares, não substitui serviços locais de emergência.
+  - id: egypt-2027:emergency-contact:itamaraty-consular-duty
+    type: EmergencyContact
+    service_type: consulate
+    name: Plantão Consular do Itamaraty · Brasil
+    contact_kind: official
+    phone: "+55 61 98260-0610"
+    channels:
+      - type: phone
+        value: "+55 61 98260-0610"
+        purpose: Emergências consulares graves e imediatas fora do horário comercial
+      - type: email
+        value: dac@itamaraty.gov.br
+        purpose: Divisão de Assistência Consular
+    jurisdiction: Brasil · assistência consular a brasileiros no exterior
+    availability:
+      status: requires_verification
+      hours_note: Plantão fora do horário comercial; reconfirmar escopo e disponibilidade.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:brazil-itamaraty-consular-duty
+    verification_date: "2026-12-16"
+    notes: Não substitui os serviços locais nem o atendimento da Embaixada no Cairo.
