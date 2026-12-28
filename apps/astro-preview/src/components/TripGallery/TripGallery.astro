@@ -1,0 +1,54 @@
+---
+import "./TripGallery.css";
+
+interface GalleryImage {
+  uri: string;
+  alt: string;
+  caption?: string;
+  credit?: string;
+  license?: string;
+}
+interface Props {
+  images: GalleryImage[];
+  variant?: "opening" | "single" | "collection";
+  label?: string;
+  testId?: string;
+}
+const { images, variant = "opening", label = "Galeria de imagens", testId } = Astro.props;
+const visibleImages = images.filter((image) => Boolean(image?.uri));
+const isEditorialOpening = variant === "opening";
+---
+{visibleImages.length > 0 && (
+  <div
+    class:list={["trip-gallery", `trip-gallery--${variant}`]}
+    aria-label={label}
+    role="group"
+    data-testid={testId}
+    data-component="trip-gallery"
+  >
+    {visibleImages.map((image, index) => (
+      <figure class:list={["trip-gallery__item", index === 0 && isEditorialOpening && "trip-gallery__item--lead"]}>
+        <img
+          src={image.uri}
+          alt={image.alt}
+          loading={index === 0 && variant !== "collection" ? "eager" : "lazy"}
+          fetchpriority={index === 0 && isEditorialOpening ? "high" : undefined}
+        />
+        {(image.caption || image.credit || image.license) && (
+          <figcaption class:list={["trip-gallery__caption", (isEditorialOpening || variant === "single") && "trip-gallery__caption--overlay"]}>
+            {isEditorialOpening ? (
+              <>
+                {image.caption && <strong>{image.caption}</strong>}
+                {(image.credit || image.license) && (
+                  <small>{image.credit}{image.credit && image.license ? " · " : ""}{image.license}</small>
+                )}
+              </>
+            ) : (
+              <>{image.caption}{image.credit ? " · " + image.credit : ""}{image.license ? " · " + image.license : ""}</>
+            )}
+          </figcaption>
+        )}
+      </figure>
+    ))}
+  </div>
+)}
