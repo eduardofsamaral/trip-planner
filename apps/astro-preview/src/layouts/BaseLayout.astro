@@ -7,6 +7,7 @@ interface Props {
 const { title, description = "Preview de migração do Planejador de Viagens." } = Astro.props;
 import "../styles/global.css";
 ---
+
 <!doctype html>
 <html lang="pt-BR">
   <head>
@@ -14,13 +15,20 @@ import "../styles/global.css";
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="robots" content="noindex,nofollow" />
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
     <title>{title}</title>
   </head>
   <body>
     <header class="site-header" role="banner">
       <div class="wrapper">
-        <a class="site-title" rel="author" href="/trip-planner/">Atlas Pessoal de Viagens</a>
+        <a class="site-title" rel="author" href="/trip-planner/">
+          Atlas Pessoal de Viagens
+        </a>
         <nav class="site-nav__links" aria-label="Navegação principal">
           <a href="/trip-planner/">Início</a>
           <a href="/trip-planner/#explorar-roteiros">Roteiros</a>
@@ -30,7 +38,12 @@ import "../styles/global.css";
       </div>
     </header>
     <slot />
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+      defer
+    ></script>
     <script src="/trip-planner/assets/js/tabs.js" defer></script>
     <script src="/trip-planner/assets/js/trip-map.js" defer></script>
     <footer class="site-footer h-card">

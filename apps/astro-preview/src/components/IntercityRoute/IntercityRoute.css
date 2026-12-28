@@ -24,7 +24,8 @@
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
 }
-.trip-bases--route::-webkit-scrollbar { display: none;
+.trip-bases--route::-webkit-scrollbar {
+  display: none;
 }
 .trip-bases--route:focus-visible {
   outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
@@ -86,7 +87,9 @@
   border-color: var(--ds-semantic-color-circuit);
   background: var(--ds-semantic-color-surface-soft);
 }
-.trip-bases--route .trip-base--circuit .trip-base__nights { color: var(--ds-semantic-color-circuit); }
+.trip-bases--route .trip-base--circuit .trip-base__nights {
+  color: var(--ds-semantic-color-circuit);
+}
 .trip-bases--route .trip-base--connection {
   border: var(--ds-semantic-border-width) dashed var(--ds-semantic-color-border-subtle);
 }
@@ -146,9 +149,14 @@
   font-size: var(--ds-semantic-font-size-xl);
   cursor: pointer;
 }
-.horizontal-carousel-controls button:disabled { opacity: .35; cursor: default; }
+.horizontal-carousel-controls button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
 .horizontal-carousel-controls button:focus-visible {
   outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
   outline-offset: var(--ds-semantic-focus-offset);
 }
-.intercity-route-carousel.is-scrollable .horizontal-carousel-controls { display: flex; }
+.intercity-route-carousel.is-scrollable .horizontal-carousel-controls {
+  display: flex;
+}

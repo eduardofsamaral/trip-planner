@@ -51,26 +51,36 @@ const formatRange = (total: CategoryTotal) =>
     ? formatMoney(total.amountMin, total.currency)
     : `${formatMoney(total.amountMin, total.currency)}–${formatMoney(total.amountMax, total.currency)}`;
 
-const isComplete = summary.status === "complete"
-  && typeof summary.amount_min === "number"
-  && typeof summary.amount_max === "number";
+const isComplete =
+  summary.status === "complete" &&
+  typeof summary.amount_min === "number" &&
+  typeof summary.amount_max === "number";
 
 const totalLabel = isComplete
   ? `${formatMoney(summary.amount_min!, summary.base_currency)}–${formatMoney(summary.amount_max!, summary.base_currency)}`
   : "Não consolidado";
 ---
 
-<section class="trip-budget-summary" aria-labelledby="trip-budget-summary-title" data-testid="trip-budget-summary" data-budget-status={summary.status}>
+<section
+  class="trip-budget-summary"
+  aria-labelledby="trip-budget-summary-title"
+  data-testid="trip-budget-summary"
+  data-budget-status={summary.status}
+>
   <h2 id="trip-budget-summary-title">Orçamento</h2>
 
   <div class="trip-budget-summary__panel">
     <header class="trip-budget-summary__header">
       <p class="trip-budget-summary__eyebrow">
-        Orçamento · {summary.party_size} pessoas · {isComplete ? "estimativa consolidada" : "estimativa preliminar"}
+        Orçamento · {summary.party_size} pessoas ·{" "}
+        {isComplete ? "estimativa consolidada" : "estimativa preliminar"}
       </p>
-      <p class="trip-budget-summary__total" data-testid="trip-budget-summary-total">{totalLabel}</p>
+      <p class="trip-budget-summary__total" data-testid="trip-budget-summary-total">
+        {totalLabel}
+      </p>
       <p class="trip-budget-summary__note">
-        {summary.duration_days} dias e {summary.duration_nights} noites · faixa inclui contingência de {summary.contingency_percent}% · valores não são cotações nem reservas.
+        {summary.duration_days} dias e {summary.duration_nights} noites · faixa inclui contingência
+        de {summary.contingency_percent}% · valores não são cotações nem reservas.
       </p>
     </header>
 
@@ -78,7 +88,11 @@ const totalLabel = isComplete
       {categories.map((category) => {
         const totals = categoryTotals.filter((total) => total.category === category.id);
         return (
-          <article class="trip-budget-summary__category" data-testid="budget-category-summary" data-budget-category={category.id}>
+          <article
+            class="trip-budget-summary__category"
+            data-testid="budget-category-summary"
+            data-budget-category={category.id}
+          >
             <div class="trip-budget-summary__category-heading">
               <img src={`/trip-planner/assets/icons/${category.icon}`} alt="" aria-hidden="true" />
               <h3>{category.label}</h3>
@@ -86,7 +100,10 @@ const totalLabel = isComplete
             {totals.length > 0 ? (
               <div class="trip-budget-summary__category-values">
                 {totals.map((total) => (
-                  <p>{formatRange(total)}{totals.length > 1 ? ` · ${total.currency}` : ""}</p>
+                  <p>
+                    {formatRange(total)}
+                    {totals.length > 1 ? ` · ${total.currency}` : ""}
+                  </p>
                 ))}
               </div>
             ) : (
