@@ -72,13 +72,40 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(cairoBase.getByTestId("city-restaurants")).toBeVisible();
   await expect(cairoBase.getByTestId("city-regions")).toBeVisible();
   await expect(cairoBase.getByTestId("city-accommodation")).toBeVisible();
+  await expect(cairoBase.getByTestId("city-local-transport")).toBeVisible();
   const citySectionOrder = await cairoBase.locator(":scope > [data-testid]").evaluateAll((nodes) =>
     nodes.map((node) => node.getAttribute("data-testid"))
   );
-  expect(citySectionOrder).toEqual(["city-context", "city-attractions", "excursion-cards", "city-gastronomy", "city-restaurants", "city-regions", "city-accommodation"]);
+  expect(citySectionOrder).toEqual(["city-context", "city-attractions", "excursion-cards", "city-gastronomy", "city-restaurants", "city-regions", "city-accommodation", "city-local-transport"]);
   await expect(cairoBase.getByTestId("city-regions").getByTestId("region-card")).toHaveCount(5);
   await expect(page.locator("#city-base-panel-aswan").getByTestId("region-card")).toHaveCount(4);
   await expect(page.locator("#city-base-panel-luxor").getByTestId("region-card")).toHaveCount(4);
+  await expect(cairoBase.getByTestId("city-local-transport").locator("[data-testid='transport-comparison']")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-aswan").getByTestId("city-local-transport").locator("[data-transport-option]")).toHaveCount(3);
+  await expect(page.locator("#city-base-panel-luxor").getByTestId("city-local-transport").locator("[data-transport-option]")).toHaveCount(3);
+  const cairoTransport = cairoBase.getByTestId("city-local-transport");
+  await expect(cairoTransport.getByRole("heading", { name: "Transporte local", level: 4 })).toBeVisible();
+  await expect(cairoTransport.locator("[data-transport-option]").nth(0)).toHaveAttribute("data-transport-status", "preferred");
+  await expect(cairoTransport.locator("[data-transport-option]").nth(1)).toHaveAttribute("data-transport-status", "preferred");
+  await expect(cairoTransport.locator("[data-transport-option]").nth(2)).toHaveAttribute("data-transport-status", "reference");
+  await expect(cairoTransport.getByText(/EGP 10–20/)).toBeVisible();
+  await expect(cairoTransport.getByText(/por pessoa e viagem/)).toBeVisible();
+  await expect(cairoTransport.getByText("Quando usar:", { exact: false }).first()).toBeVisible();
+  await expect(cairoTransport.getByText("Limitações e cuidados", { exact: true }).first()).toBeVisible();
+  const aswanTransport = page.locator("#city-base-panel-aswan").getByTestId("city-local-transport");
+  const luxorTransport = page.locator("#city-base-panel-luxor").getByTestId("city-local-transport");
+  for (const section of [aswanTransport, luxorTransport]) {
+    await expect(section.locator(".astro-transport-comparison__header h4")).toHaveCount(1);
+    await expect(section.locator("[data-transport-option]")).toHaveCount(3);
+    await expect(section.locator("[data-transport-option]").nth(0)).toHaveAttribute("data-transport-status", "preferred");
+    await expect(section.locator("[data-transport-option]").nth(1)).toHaveAttribute("data-transport-status", "reference");
+    await expect(section.locator("[data-transport-option]").nth(2)).toHaveAttribute("data-transport-status", "alternative");
+  }
+  await expect(aswanTransport).toContainText("EGP 17 de bandeirada + EGP 9/km");
+  await expect(aswanTransport).toContainText("EGP 200–300");
+  await expect(aswanTransport).toContainText("EGP 7–8 no micro-ônibus");
+  await expect(luxorTransport).toContainText("EGP 10–25");
+  await expect(luxorTransport).toContainText("por pessoa e sentido");
   await expect(cairoBase.getByTestId("region-card").first()).toHaveAttribute("data-region-role", "primary");
   await expect(cairoBase.getByTestId("region-card").nth(1)).toHaveAttribute("data-region-role", "alternative");
   await expect(cairoBase.getByTestId("region-card").nth(2)).toHaveAttribute("data-region-role", "conditional");
@@ -450,6 +477,10 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
     getComputedStyle(grid).gridTemplateColumns.split(" ").length,
   );
   expect(regionGridColumns).toBe(1);
+  const localTransportColumns = await page.locator("#city-base-panel-cairo-gize .astro-transport-comparison__options").evaluate((grid) =>
+    getComputedStyle(grid).gridTemplateColumns.split(" ").length,
+  );
+  expect(localTransportColumns).toBe(1);
   const dimensions = await page.evaluate(() => ({
     viewport: document.documentElement.clientWidth,
     content: document.documentElement.scrollWidth,

@@ -485,3 +485,40 @@ records:
       - https://hrewards.com/en/steigenberger-nile-palace-luxor/location-direction
       - https://www.karnak-group.com/en/destinations/luxor/hotels/aracan-eatabe-luxor-hotel
     notes: Síntese editorial territorial; tempos de travessia e acesso dependem do endereço e do transporte escolhido. Não aprova propriedade nem reserva.
+
+  - id: egypt-2027:evidence:local-transport-cairo
+    type: Evidence
+    claim: Opções de mobilidade urbana no Cairo e Gizé, incluindo faixas de metrô e estimativas de táxi/aplicativo.
+    subject: { scope: trip, type: VisitGroup, id: egypt-2027:visit-group:cairo-gize }
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-28T00:00:00Z
+    sources:
+      - https://www.cairo.gov.eg/en/news/news-eng/2026/374fc0a6e09f4eecb850e5aa7b859abe
+      - https://english.ahram.org.eg/NewsContentP/1/564753/Egypt/BREAKING-Egypt-raises-train-and-metro-tickets-star.aspx
+      - https://www.cairo.gov.eg/en/news/news-eng/2026/374fc0a6e09f4eecb850e5aa7b859abe
+      - https://english.ahram.org.eg/NewsContentP/1/564753/Egypt/BREAKING-Egypt-raises-train-and-metro-tickets-star.aspx
+    notes: Tarifas do metrô por número de estações anunciadas em março de 2026. O valor de táxi/aplicativo não é fixo e deve ser consultado no app ou acordado antes da partida. Contratar motorista para Saqqara/Mênfis mediante cotação escrita.
+  - id: egypt-2027:evidence:local-transport-aswan
+    type: Evidence
+    claim: Mobilidade local em Aswan, acesso terrestre e travessia de barco para Philae e passeios no Nilo.
+    subject: { scope: trip, type: VisitGroup, id: egypt-2027:visit-group:aswan }
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-28T00:00:00Z
+    sources:
+      - https://indrive.com/en-eg/cities/aswan
+      - https://philaetemple.org/travel-tips/how-to-get-there/
+      - https://comeegypt.org/en/guides/getting-around-aswan/
+    notes: Tarifa de táxi de Aswan com bandeirada de EGP 17 + EGP 9/km e micro-ônibus locais de EGP 7–8, em vigor desde 10/12/2026; o inDrive confirma cobertura na cidade. O acesso a Philae requer barco de Marina Philae/Shellal, com custo publicado de EGP 200–300. Confirmar quadro de preços, espera e retorno.
+  - id: egypt-2027:evidence:local-transport-luxor
+    type: Evidence
+    claim: Mobilidade entre margens e deslocamentos locais em Luxor, incluindo balsa pública, táxis/aplicativo e motorista.
+    subject: { scope: trip, type: VisitGroup, id: egypt-2027:visit-group:luxor }
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-28T00:00:00Z
+    sources:
+      - https://www.luxoregypthotels.com/blog/luxor-taxi-scams-and-fair-prices/
+      - https://comeegypt.org/en/guides/getting-around-luxor-ferry-taxi/
+    notes: Faixa de táxi para corridas curtas na margem leste revisada em dezembro de 2026. Fontes divergem sobre a tarifa da balsa (EGP 10–25); confirmar o valor no cais. Valores de motorista variam por rota, espera e número de sítios.

@@ -20,6 +20,9 @@
     },
     {
       "$ref": "editorial-region.schema.json"
+    },
+    {
+      "$ref": "editorial-local-transport.schema.json"
     }
   ]
 }

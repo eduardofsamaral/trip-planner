@@ -5,6 +5,7 @@ import EditorialSections from "../../components/EditorialSections.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
 import RegionSection from "../../components/RegionSection/RegionSection.astro";
+import TransportComparison from "../../components/TransportComparison/TransportComparison.astro";
 import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSummary.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
@@ -119,6 +120,9 @@ const gallery = media
   .sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
 const cityEditorialItems = editorialItems.filter((item) => item.type === "CityEditorial");
 const regionEditorialItems = editorialItems.filter((item) => item.type === "RegionEditorial");
+const localTransportItems = editorialItems.filter(
+  (item) => item.type === "LocalTransportEditorial",
+);
 const emergencyContacts = domainRecords.filter((record) => record.type === "EmergencyContact");
 const transversalItems = editorialItems.filter((item) =>
   ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)),
@@ -172,6 +176,63 @@ const cityBasePanels = bases.map((base) => {
           : {}),
       };
     });
+  const localTransportRecord = localTransportItems.find(
+    (item) =>
+      Array.isArray(item.subject_refs) &&
+      item.subject_refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id),
+  );
+  const transportStatusRank: Record<string, number> = {
+    preferred: 0,
+    reference: 1,
+    alternative: 2,
+    conditional: 3,
+    unconfirmed: 4,
+    not_recommended: 5,
+    not_approved: 6,
+  };
+  const localTransport = Array.isArray(localTransportRecord?.options)
+    ? [...localTransportRecord.options]
+        .map((option, index) => ({ option, index }))
+        .sort(
+          (a, b) =>
+            (transportStatusRank[String(a.option.status)] ?? 99) -
+              (transportStatusRank[String(b.option.status)] ?? 99) || a.index - b.index,
+        )
+        .map(({ option }) => {
+          const baseOption = {
+            id: String(option.id),
+            mode: String(option.mode),
+            status: option.status as
+              | "preferred"
+              | "reference"
+              | "alternative"
+              | "conditional"
+              | "unconfirmed"
+              | "not_recommended"
+              | "not_approved",
+            label: String(option.label),
+            whenToUse: String(option.when_to_use),
+            description: String(option.description),
+            ...(typeof option.duration === "string" ? { duration: option.duration } : {}),
+            ...(typeof option.comfort === "string" ? { comfort: option.comfort } : {}),
+            ...(typeof option.frequency === "string" ? { frequency: option.frequency } : {}),
+            ...(typeof option.connection_risk === "string"
+              ? { connectionRisk: option.connection_risk }
+              : {}),
+            ...(typeof option.limitations === "string" ? { limitations: option.limitations } : {}),
+          };
+          return typeof option.cost === "string" &&
+            typeof option.currency === "string" &&
+            typeof option.cost_scope === "string"
+            ? {
+                ...baseOption,
+                cost: option.cost,
+                currency: option.currency,
+                costScope: option.cost_scope,
+              }
+            : baseOption;
+        })
+    : [];
   const attractions = attractionItems.filter((item) => {
     const refs = Array.isArray(item.subject_refs) ? item.subject_refs : [];
     const activityIds = refs.filter((ref) => ref.type === "Activity").map((ref) => ref.id);
@@ -235,6 +296,7 @@ const cityBasePanels = bases.map((base) => {
     ...base,
     cityEditorial: city,
     regions,
+    localTransport,
     editorialItems: [...(city ? [city] : []), ...attractions, ...localDomainItems],
     dayTrips: dayTrips.filter((group) => group.parentGroupId === base.id),
   };
@@ -663,6 +725,18 @@ const transportModeLabel = (value?: string) =>
                           )}
                           domainRecords={domainRecords}
                           compactCityHeader={true}
+                        />
+                      </div>
+                    )}
+                    {base.localTransport.length > 0 && (
+                      <div data-testid="city-local-transport">
+                        <TransportComparison
+                          title="Transporte local"
+                          titleLevel="h4"
+                          context="Modalidades para deslocamentos urbanos e acesso às atrações."
+                          options={base.localTransport}
+                          operationStatus="Custos indicativos; confirmar preço, disponibilidade e retorno antes de contratar."
+                          ariaLabel={`Opções de transporte local em ${base.title}`}
                         />
                       </div>
                     )}

@@ -20,6 +20,8 @@ type TransportOption = {
   frequency?: string;
   connectionRisk?: string;
   description?: string;
+  whenToUse?: string;
+  limitations?: string;
 } & (
   | { cost?: undefined; currency?: undefined; costScope?: undefined }
   | { cost: string; currency: string; costScope?: string }
@@ -31,6 +33,7 @@ interface Props {
   options: TransportOption[];
   operationStatus?: string;
   ariaLabel?: string;
+  titleLevel?: "h3" | "h4";
 }
 
 const {
@@ -39,7 +42,9 @@ const {
   options,
   operationStatus,
   ariaLabel = "Opções de transporte",
+  titleLevel = "h3",
 } = Astro.props;
+const HeadingTag = titleLevel;
 
 const criteriaText = (option: TransportOption) =>
   [
@@ -61,7 +66,7 @@ const criteriaText = (option: TransportOption) =>
   >
     <header class="astro-transport-comparison__header">
       <div>
-        <h3>{title}</h3>
+        <HeadingTag>{title}</HeadingTag>
         {context && <p>{context}</p>}
       </div>
       {operationStatus && <p class="astro-transport-comparison__operation">{operationStatus}</p>}
@@ -83,6 +88,17 @@ const criteriaText = (option: TransportOption) =>
           </header>
           {option.description && (
             <p class="astro-transport-option__description">{option.description}</p>
+          )}
+          {option.whenToUse && (
+            <p class="astro-transport-option__when">
+              <strong>Quando usar:</strong> {option.whenToUse}
+            </p>
+          )}
+          {option.limitations && (
+            <details class="astro-transport-option__details">
+              <summary>Limitações e cuidados</summary>
+              <p>{option.limitations}</p>
+            </details>
           )}
           {criteriaText(option).length > 0 && (
             <p class="astro-transport-option__criteria">{criteriaText(option).join(" · ")}</p>
