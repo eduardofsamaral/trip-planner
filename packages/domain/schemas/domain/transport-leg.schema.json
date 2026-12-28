@@ -107,8 +107,4 @@
       }
     }
   },
-  "dependentRequired": {
-    "duration_minutes": ["duration_scope"],
-    "duration_scope": ["duration_minutes"]
-  }
 }
