@@ -127,6 +127,19 @@
       "enum": [
         "segment",
         "door_to_door"
+      ],
+      "deprecated": true,
+      "description": "Campo transitório para interpretar duration_minutes em registros legados; novos registros devem usar segment_duration_minutes e/ou door_to_door_duration_minutes."
+    },
+    "distance_basis": {
+      "enum": [
+        "road",
+        "rail",
+        "air",
+        "water",
+        "route",
+        "straight_line",
+        "other"
       ]
     }
   },
@@ -170,6 +183,42 @@
         "required": [
           "certainty",
           "evidence_refs"
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "duration_scope"
+        ]
+      },
+      "then": {
+        "required": [
+          "duration_minutes"
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "distance_km"
+        ]
+      },
+      "then": {
+        "required": [
+          "distance_basis"
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "distance_basis"
+        ]
+      },
+      "then": {
+        "required": [
+          "distance_km"
         ]
       }
     }
