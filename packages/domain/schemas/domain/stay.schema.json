@@ -68,8 +68,9 @@
       ]
     },
     "area": {
-      "$ref": "../common/reference.schema.json",
-      "description": "Referência a Place do tipo district, neighborhood ou locality."
+      "type": "string",
+      "minLength": 1,
+      "description": "Descrição textual da área de localização da hospedagem; não implica bairro ou Place formalmente identificado."
     }
   }
 }

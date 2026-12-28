@@ -27,7 +27,7 @@ export interface PublicationVisitGroup {
 export interface PublicationStay {
   id: string;
   name: string;
-  area?: PublicationPlace;
+  area?: string;
 }
 
 export interface PublicationRouteStage {
@@ -333,9 +333,7 @@ export function composePublicationDocument(
 
   const places = allRecords.filter((record) => record.type === "Place").map(toPlace);
   const stays: PublicationStay[] = recordsOf("Stay").map((record) => {
-    const area = record.area
-      ? resolvePlace(record.area, index, `Stay[${record.id}].area`, issues)
-      : undefined;
+    const area = asString(record.area);
     return {
       id: record.id,
       name: asString(record.name) ?? record.id,

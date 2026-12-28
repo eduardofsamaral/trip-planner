@@ -305,7 +305,7 @@ const editorialComponents = {
               item,
               images: mediaFor(item),
               budgetItems,
-              stay: canonicalStay,
+              area: canonicalStay?.area,
               priority: classification(item.classification),
               summary:
                 typeof item.summary === "string" ? item.summary : "",
