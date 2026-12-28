@@ -650,20 +650,25 @@
   font-variant-numeric: tabular-nums;
 }
 
-.trip-gallery {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+/* A galeria mantém três colunas no desktop e reduz a composição por breakpoint. */
+@media (max-width: 900px) {
+  .trip-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .trip-gallery__item:first-child {
+    grid-column: 1 / -1;
+  }
 }
 
-.trip-gallery__item:first-child {
-  grid-column: 1 / -1;
-}
+@media (max-width: 640px) {
+  .trip-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
 
-.trip-gallery {
-  grid-template-columns: 1fr;
-}
-
-.trip-gallery__item:first-child {
-  grid-column: auto;
+  .trip-gallery__item:first-child {
+    grid-column: auto;
+  }
 }
 
 .trip-city-section {
