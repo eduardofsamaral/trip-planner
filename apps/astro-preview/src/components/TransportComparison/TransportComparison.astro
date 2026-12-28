@@ -64,9 +64,7 @@ const criteriaText = (option: TransportOption) =>
         <h3>{title}</h3>
         {context && <p>{context}</p>}
       </div>
-      {operationStatus && (
-        <p class="astro-transport-comparison__operation">{operationStatus}</p>
-      )}
+      {operationStatus && <p class="astro-transport-comparison__operation">{operationStatus}</p>}
     </header>
 
     <div class="astro-transport-comparison__options">
@@ -83,7 +81,9 @@ const criteriaText = (option: TransportOption) =>
             <h4>{option.mode}</h4>
             <span class="astro-transport-option__status">{option.label}</span>
           </header>
-          {option.description && <p class="astro-transport-option__description">{option.description}</p>}
+          {option.description && (
+            <p class="astro-transport-option__description">{option.description}</p>
+          )}
           {criteriaText(option).length > 0 && (
             <p class="astro-transport-option__criteria">{criteriaText(option).join(" · ")}</p>
           )}
