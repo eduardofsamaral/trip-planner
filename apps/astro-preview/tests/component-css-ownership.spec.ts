@@ -10,6 +10,7 @@ test("TransportComparison owns its Astro structure and CSS", async () => {
   expect(astro).toContain('import "./TransportComparison.css";');
   expect(astro).not.toMatch(/<style\b/i);
   expect(astro).not.toMatch(/\sstyle\s*=/i);
+  expect(astro).not.toMatch(/global\\.css|editorial-contracts\\.css|preview-components\\.css|main\\.scss/i);
   expect(astro).toContain('data-testid="transport-comparison"');
   expect(css).toContain(".astro-transport-comparison");
   expect(css).toContain("var(--ds-semantic-");
