@@ -51,13 +51,18 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   await expect(page.getByTestId("day-trip-summary-card").first()).toContainText("Dia inteiro");
   await expect(page.getByTestId("day-trip-summary-card").first()).toContainText("Roteiro principal");
   await expect(page.getByTestId("day-trip-summary-card").nth(1)).toContainText("Extensão opcional");
+  await expect(page.locator("[data-tab-panel]")).toHaveCount(4);
+  await expect(page.locator("[data-tab-trigger]")).toHaveCount(4);
   await expect(page.getByTestId("excursion-card")).toHaveCount(2);
+  await expect(page.locator("#city-base-panel-fez").getByTestId("excursion-card")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-rabat").getByTestId("excursion-card")).toHaveCount(1);
   await expect(page.getByTestId("excursion-card").first().getByTestId("excursion-place")).toHaveCount(1);
   await expect(page.getByTestId("excursion-card").first()).toContainText("Nenhuma ficha de atração migrada está vinculada a esta localidade.");
   const meknesLink = page.getByTestId("day-trip-summary-card").first().getByRole("link", { name: "Ver detalhes da excursão" });
   const meknesTarget = (await meknesLink.getAttribute("href"))!.slice(1);
   await meknesLink.click();
   await expect.poll(() => new URL(page.url()).hash).toBe(`#${meknesTarget}`);
+  await expect(page.locator("#city-base-panel-fez")).toBeVisible();
   await expect(page.locator(`[id="${meknesTarget}"]`)).toBeVisible();
   await expect(page.locator(`[id="${meknesTarget}"]`)).toHaveAttribute("data-testid", "excursion-card");
   await expect(page.locator(".experience-card")).toHaveCount(16);
