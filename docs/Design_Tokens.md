@@ -47,6 +47,14 @@ permalink: /metodo/design-tokens/
 | `--ds-semantic-color-surface-sand` | `#e9e1d1` | Superfície temática quente |
 | `--ds-semantic-radius-lg` | `18px` | Raio legado de cards |
 
+### Tokens de componente
+
+| Token | Valor efetivo | Intenção e consumidores |
+|---|---|---|
+| `--ds-component-trip-gallery-caption-overlay` | `linear-gradient(transparent, rgba(18, 27, 24, 0.82))` | Overlay de contraste das legendas sobre fotografias na galeria dos roteiros. Centraliza o mesmo tratamento usado nas variações de composição da galeria. |
+
+Tokens de componente são apropriados quando um valor tem intenção específica, mas é reutilizado por mais de um estado ou regra do mesmo componente. Não devem ser criados para ajustes isolados.
+
 ### Tipografia
 
 A especificação abaixo registra os valores efetivamente declarados em `assets/main.scss`. Esta tabela é a referência documental única para a escala tipográfica compartilhada; não implica que todos os seletores existentes já consumam tokens.
