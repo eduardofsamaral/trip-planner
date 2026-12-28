@@ -1,5 +1,6 @@
 ---
 import "./EmergencyContacts.css";
+import SectionHeading from "./SectionHeading/SectionHeading.astro";
 
 interface Props {
   contacts: Array<Record<string, any>>;
@@ -51,13 +52,8 @@ const formatDate = (date?: string) => (date ? date.split("-").reverse().join("/"
     aria-labelledby="emergency-contacts-title"
     data-testid="emergency-contacts"
   >
-    <header class="emergency-contacts__heading">
-      <div>
-        <h2 id="emergency-contacts-title">Contatos de emergência</h2>
-        <p>
-          Serviços locais e assistência consular para situações que exigem apoio durante a viagem.
-        </p>
-      </div>
+    <div class="emergency-contacts__heading">
+      <SectionHeading title="Contatos de emergência" id="emergency-contacts-title" subtitle="Serviços locais e assistência consular para situações que exigem apoio durante a viagem." />
       {latestVerificationDate && (
         <p class="emergency-contacts__verification">
           Última verificação registrada:{" "}
@@ -65,7 +61,7 @@ const formatDate = (date?: string) => (date ? date.split("-").reverse().join("/"
           Reconfirme os contatos antes do embarque.
         </p>
       )}
-    </header>
+    </div>
 
     <div class="emergency-contacts__grid">
       {contacts.map((contact) => (
