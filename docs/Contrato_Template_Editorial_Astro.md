@@ -6,7 +6,7 @@ permalink: /metodo/template-editorial-astro/
 
 # Contrato do Template Editorial Compartilhado — Astro
 
-**Versão:** 1.9  
+**Versão:** 2.0  
 **Status:** normativo para a implementação Astro  
 **Escopo:** todos os roteiros atuais e futuros do Planejador de Viagens.
 
@@ -42,7 +42,7 @@ A ordem prioriza a compreensão da viagem como experiência antes do aprofundame
 
 Apresentar, nesta ordem:
 1. Título da viagem.
-2. Descrição/síntese editorial.
+2. Descrição/síntese editorial, lida do campo canônico `TripManifest.summary`; o componente não deve conter redação específica de destino.
 3. Exatamente quatro chips simples, sem card ou painel envolvendo o conjunto, nesta ordem: **Período**, **Noites**, **Hospedagens** e **Orçamento**.
 4. Galeria principal, preferencialmente com cinco imagens relevantes quando houver mídia pública suficiente; não repetir imagens para completar quantidade.
 
