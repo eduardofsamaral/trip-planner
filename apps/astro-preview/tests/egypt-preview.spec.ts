@@ -100,8 +100,15 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(9);
   await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(1);
   const foodImageAttribution = page.getByTestId("editorial-card-FoodEditorial").getByTestId("food-image-attribution");
+  await expect(foodImageAttribution).toBeVisible();
   await expect(foodImageAttribution).toContainText("Basma");
   await expect(foodImageAttribution).toContainText("CC BY-SA 4.0");
+  const attributionBounds = await foodImageAttribution.boundingBox();
+  const foodFigureBounds = await page.getByTestId("editorial-card-FoodEditorial").locator("figure").boundingBox();
+  expect(attributionBounds).not.toBeNull();
+  expect(foodFigureBounds).not.toBeNull();
+  expect(attributionBounds!.y + attributionBounds!.height).toBeLessThanOrEqual(foodFigureBounds!.y + foodFigureBounds!.height + 1);
+  await expect(foodImageAttribution.getByRole("link", { name: "Fonte e licença" })).toBeVisible();
   await expect(foodImageAttribution.getByRole("link", { name: "Fonte e licença" })).toHaveAttribute("href", /commons\.wikimedia\.org\/wiki\/File:/);
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
   await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(7);
