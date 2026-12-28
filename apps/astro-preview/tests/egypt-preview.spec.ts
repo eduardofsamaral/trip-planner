@@ -7,6 +7,7 @@ test("renders canonical Egypt data using the existing site design system", async
 
   await expect(page).toHaveTitle(/Egito — Preview Astro/);
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
+  await expect(page).toHaveTitle("Egito | Atlas Pessoal de Viagens");
   await expect(page.getByTestId("preview-status")).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Visão geral" })).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Transportes e conexões" })).toBeVisible();
