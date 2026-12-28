@@ -267,101 +267,101 @@ const transportModeLabel = (value?: string) =>
     ) : (
       <TripPageTemplate pageClass="trip-page--egypt" testId="egypt-preview">
         <Fragment slot="opening-copy">
-              <p class="trip-hero__eyebrow">Atlas pessoal de viagens · Norte da África</p>
-              <h1 id="trip-title">{trip.title}</h1>
-              <p class="trip-hero__subtitle">Entre as pirâmides e o Vale do Nilo</p>
-              <p class="trip-hero__summary">
-                Uma rota pelo Cairo, Aswan e Luxor, com o Nilo como eixo e visitas organizadas a
-                partir de bases definidas.
-              </p>
-              <div class="trip-summary-chips" aria-label="Resumo da viagem">
-                <span
-                  class="atlas-chip"
-                  data-summary-chip="period"
-                  role="group"
-                  aria-label={formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}
-                >
-                  <img
-                    class="atlas-chip__icon"
-                    src="/trip-planner/assets/icons/calendar-check.svg"
-                    alt=""
-                    aria-hidden="true"
-                  />
-                  <strong class="atlas-chip__value">
-                    {formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}
-                  </strong>
-                </span>
-                <span
-                  class="atlas-chip"
-                  data-summary-chip="nights"
-                  role="group"
-                  aria-label={`${totalNights} noites`}
-                >
-                  <img
-                    class="atlas-chip__icon"
-                    src="/trip-planner/assets/icons/moon.svg"
-                    alt=""
-                    aria-hidden="true"
-                  />
-                  <strong class="atlas-chip__value">{totalNights} noites</strong>
-                </span>
-                <span
-                  class="atlas-chip"
-                  data-summary-chip="stays"
-                  role="group"
-                  aria-label={`${plannedStayGroups.length} hospedagens`}
-                >
-                  <img
-                    class="atlas-chip__icon"
-                    src="/trip-planner/assets/icons/bed.svg"
-                    alt=""
-                    aria-hidden="true"
-                  />
-                  <strong class="atlas-chip__value">{plannedStayGroups.length} hospedagens</strong>
-                </span>
-                <span
-                  class="atlas-chip"
-                  data-summary-chip="budget"
-                  role="group"
-                  aria-label={budgetLabel}
-                >
-                  <img
-                    class="atlas-chip__icon"
-                    src="/trip-planner/assets/icons/price-tag.svg"
-                    alt=""
-                    aria-hidden="true"
-                  />
-                  <strong class="atlas-chip__value">{budgetLabel}</strong>
-                </span>
-              </div>
+          <p class="trip-hero__eyebrow">Atlas pessoal de viagens · Norte da África</p>
+          <h1 id="trip-title">{trip.title}</h1>
+          <p class="trip-hero__subtitle">Entre as pirâmides e o Vale do Nilo</p>
+          <p class="trip-hero__summary">
+            Uma rota pelo Cairo, Aswan e Luxor, com o Nilo como eixo e visitas organizadas a partir
+            de bases definidas.
+          </p>
+          <div class="trip-summary-chips" aria-label="Resumo da viagem">
+            <span
+              class="atlas-chip"
+              data-summary-chip="period"
+              role="group"
+              aria-label={formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}
+            >
+              <img
+                class="atlas-chip__icon"
+                src="/trip-planner/assets/icons/calendar-check.svg"
+                alt=""
+                aria-hidden="true"
+              />
+              <strong class="atlas-chip__value">
+                {formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}
+              </strong>
+            </span>
+            <span
+              class="atlas-chip"
+              data-summary-chip="nights"
+              role="group"
+              aria-label={`${totalNights} noites`}
+            >
+              <img
+                class="atlas-chip__icon"
+                src="/trip-planner/assets/icons/moon.svg"
+                alt=""
+                aria-hidden="true"
+              />
+              <strong class="atlas-chip__value">{totalNights} noites</strong>
+            </span>
+            <span
+              class="atlas-chip"
+              data-summary-chip="stays"
+              role="group"
+              aria-label={`${plannedStayGroups.length} hospedagens`}
+            >
+              <img
+                class="atlas-chip__icon"
+                src="/trip-planner/assets/icons/bed.svg"
+                alt=""
+                aria-hidden="true"
+              />
+              <strong class="atlas-chip__value">{plannedStayGroups.length} hospedagens</strong>
+            </span>
+            <span
+              class="atlas-chip"
+              data-summary-chip="budget"
+              role="group"
+              aria-label={budgetLabel}
+            >
+              <img
+                class="atlas-chip__icon"
+                src="/trip-planner/assets/icons/price-tag.svg"
+                alt=""
+                aria-hidden="true"
+              />
+              <strong class="atlas-chip__value">{budgetLabel}</strong>
+            </span>
+          </div>
         </Fragment>
         <Fragment slot="opening-gallery">
-                      {hero && (
-                        <div class="trip-gallery" aria-label="Galeria do roteiro">
-                          <figure class="trip-gallery__item trip-gallery__item--lead">
-                            <img src={hero.uri} alt={hero.alt} loading="eager" fetchpriority="high" />
-                            <figcaption>
-                              <strong>{hero.caption}</strong>
-                              <small>
-                                {hero.credit}
-                                {hero.license ? " · " + hero.license : ""}
-                              </small>
-                            </figcaption>
-                          </figure>
-                          {gallery.map((image) => (
-                            <figure class="trip-gallery__item">
-                              <img src={image.uri} alt={image.alt} loading="lazy" />
-                              <figcaption>
-                                <strong>{image.caption}</strong>
-                                <small>
-                                  {image.credit}
-                                  {image.license ? " · " + image.license : ""}
-                                </small>
-                              </figcaption>
-                            </figure>
-                          ))}
-                        </div>
-                      )}
+          {hero && (
+            <div class="trip-gallery" aria-label="Galeria do roteiro">
+              <figure class="trip-gallery__item trip-gallery__item--lead">
+                <img src={hero.uri} alt={hero.alt} loading="eager" fetchpriority="high" />
+                <figcaption>
+                  <strong>{hero.caption}</strong>
+                  <small>
+                    {hero.credit}
+                    {hero.license ? " · " + hero.license : ""}
+                  </small>
+                </figcaption>
+              </figure>
+              {gallery.map((image) => (
+                <figure class="trip-gallery__item">
+                  <img src={image.uri} alt={image.alt} loading="lazy" />
+                  <figcaption>
+                    <strong>{image.caption}</strong>
+                    <small>
+                      {image.credit}
+                      {image.license ? " · " + image.license : ""}
+                    </small>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          )}
         </Fragment>
         <Fragment slot="route">
           <section class="trip-route" aria-labelledby="map-title">
