@@ -1,0 +1,38 @@
+---
+import "./InfoSection.css";
+
+type TitleTag = "h2" | "h3" | "h4" | "h5" | "h6" | "p";
+type Layout = "stack" | "inline";
+type Variant = "default" | "highlight";
+
+interface Props {
+  title: string;
+  titleTag?: TitleTag;
+  layout?: Layout;
+  variant?: Variant;
+  className?: string;
+}
+
+const {
+  title,
+  titleTag = "h6",
+  layout = "stack",
+  variant = "default",
+  className = "",
+} = Astro.props;
+const Heading = titleTag;
+---
+
+<section
+  class:list={[
+    "info-section",
+    layout === "inline" && "info-section--layout-inline",
+    variant === "highlight" && "info-section--highlight",
+    className,
+  ]}
+>
+  <Heading class="info-section__title">{title}</Heading>
+  <div class="info-section__content">
+    <slot />
+  </div>
+</section>
