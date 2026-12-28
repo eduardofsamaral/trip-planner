@@ -134,6 +134,12 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
             with self.subTest(pattern=pattern, stylesheet="preview-components.css"):
                 self.assertNotRegex(PREVIEW_CSS, pattern)
 
+    def test_obsolete_day_trip_cards_component_is_removed(self):
+        obsolete_component = ASTRO / "components/DayTripCards/DayTripCards.astro"
+        self.assertFalse(obsolete_component.exists())
+        self.assertIn('import "./ExcursionOverview.css";', (ASTRO / "components/ExcursionOverview/ExcursionOverview.astro").read_text(encoding="utf-8"))
+        self.assertIn('import "./ExcursionCards.css";', EXCURSION_CARDS)
+
     def test_shared_restaurant_link_contract_is_preserved(self):
         self.assertIn(".restaurant-card__official-links a", EDITORIAL_CSS)
 
