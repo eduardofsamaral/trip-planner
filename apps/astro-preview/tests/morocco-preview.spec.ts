@@ -83,6 +83,7 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   });
   expect(foodCarouselLayout.overflow).toBe(true);
   expect(foodCarouselLayout.scrollbar).toBe("none");
+  expect(foodCarouselLayout.firstWidth).toBeLessThanOrEqual(560);
   expect(foodCarouselLayout.firstWidth).toBeLessThanOrEqual(await foodCarousel.evaluate((element) => element.clientWidth * 0.8));
   expect(foodCarouselLayout.imageFirst).toBe(true);
   expect(foodCarouselLayout.titleAfterImage).toBe(true);
