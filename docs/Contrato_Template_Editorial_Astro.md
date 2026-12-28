@@ -6,7 +6,7 @@ permalink: /metodo/template-editorial-astro/
 
 # Contrato do Template Editorial Compartilhado — Astro
 
-**Versão:** 1.6  
+**Versão:** 1.7  
 **Status:** normativo para a implementação Astro  
 **Escopo:** todos os roteiros atuais e futuros do Planejador de Viagens.
 
@@ -41,10 +41,10 @@ A ordem prioriza a compreensão da viagem como experiência antes do aprofundame
 ### 3.1 Abertura
 
 Apresentar, nesta ordem:
-1. Galeria principal, preferencialmente com cinco imagens relevantes quando houver mídia pública suficiente; não repetir imagens para completar quantidade.
-2. Título da viagem.
-3. Descrição/síntese editorial.
-4. Exatamente quatro chips simples, sem card ou painel envolvendo o conjunto, nesta ordem: **Período**, **Noites**, **Hospedagens** e **Orçamento**.
+1. Título da viagem.
+2. Descrição/síntese editorial.
+3. Exatamente quatro chips simples, sem card ou painel envolvendo o conjunto, nesta ordem: **Período**, **Noites**, **Hospedagens** e **Orçamento**.
+4. Galeria principal, preferencialmente com cinco imagens relevantes quando houver mídia pública suficiente; não repetir imagens para completar quantidade.
 
 A situação de visto para brasileiros deve aparecer próxima aos chips como aviso compacto ou indicador secundário, sem criar um quinto chip nem substituir um dos quatro. A mensagem deve distinguir visto obrigatório, dispensa, autorização eletrônica ou outra modalidade conforme dados estruturados e fontes atuais. Procedimentos, documentos, custos, validade e ressalvas ficam em Preparação e informações práticas. Não inferir nem hardcodear a situação documental no componente; sem registro estruturado confiável, não exibir uma conclusão e manter a lacuna no inventário de migração.
 
@@ -251,7 +251,7 @@ A implementação só atende a este contrato quando:
 
 - [ ] existe um único layout compartilhado para todos os roteiros;
 - [ ] a sequência global de seções corresponde à seção 3, respeitando omissões condicionais;
-- [ ] a abertura apresenta galeria, identidade e os quatro chips na ordem e sem painel externo;
+- [ ] a abertura apresenta título, descrição/síntese, os quatro chips e galeria nessa ordem, sem painel externo;
 - [ ] mapa e rota representam os agrupamentos e a sequência geográfica corretos;
 - [ ] informações transversais estão fora das tabs locais;
 - [ ] tabs seguem a ordem real do percurso e têm fallback acessível sem JavaScript;
@@ -285,6 +285,7 @@ Cada incremento deve ter escopo fechado, critérios observáveis e testes execut
 
 ## Histórico
 
+- **1.7 — 28/12/2026:** fixa a abertura como título, descrição/síntese, quatro chips e galeria; `TripPageTemplate` controla essa ordem por slots separados, impedindo inversão acidental.
 - **1.5 — 28/12/2026:** define `Indicator` como componente Astro reutilizável, com API tipada, estilos próprios e responsabilidade semântica independente dos componentes de domínio.
 
 - **1.4 — 27/12/2026:** posiciona “Deslocamentos entre etapas” imediatamente após “Percurso e mapa”, antes das etapas detalhadas; renomeia a seção de agrupamentos para “Etapas da viagem” e restringe Informações transversais ao conteúdo que não pertence à nova seção.
