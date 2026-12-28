@@ -178,6 +178,7 @@
 
 /* Food editorial carousel: compact image-first cards with a visible next item. */
 .food-carousel {
+  container-type: inline-size;
   box-sizing: border-box;
   box-sizing: border-box;
   width: 100%;
@@ -208,7 +209,7 @@
 
 .food-carousel__track > .food-card--dish {
   box-sizing: border-box;
-  flex: 0 0 clamp(240px, 78%, 560px);
+  flex: 0 0 clamp(240px, 78cqi, 560px);
   width: auto;
   max-width: none;
   min-width: 0;
