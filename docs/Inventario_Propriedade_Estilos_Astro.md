@@ -173,3 +173,19 @@ Foi feita uma comparação sintática de regras simples entre cada folha de comp
 A ordem atual em `global.css` importa `editorial-contracts.css` antes de `preview-components.css`. Os CSS locais são importados pelos componentes Astro. Como existem declarações repetidas e divergentes, a migração precisa registrar o estilo efetivo renderizado antes de retirar regras. Não basta comparar nomes de classe nem copiar um bloco isolado.
 
 **Ordem sugerida de execução após o inventário:** começar por um domínio de escopo fechado com consumidor Astro inequívoco; tratar Food, Restaurant e Stay em lote coordenado, porque compartilham Chip/InfoSection e têm grande quantidade de colisões; tratar City e Attraction com snapshots/validação visual próprios; não mexer na implementação Liquid nessa etapa.
+
+
+## 9.7 Auditoria complementar dos proprietários atuais (28/12/2026)
+
+A inspeção direta dos componentes, folhas locais e testes existentes refinou a seleção do primeiro lote:
+
+- **Indicator já possui propriedade local consolidada.** `Indicator.astro` importa `Indicator.css`; `tests/test_astro_attraction_indicators.py` verifica a API, acessibilidade e estilos locais e exige ausência dos seletores `.atlas-indicator*` em `editorial-contracts.css`. Portanto, Indicator não deve ser tratado como migração pendente. A implementação homônima em `assets/main.scss` continua necessária ao renderer Liquid e não deve ser removida.
+- **Attraction permanece duplicada em três camadas Astro.** Foram encontrados blocos `.experience-card*` em `editorial-contracts.css`, `preview-components.css` e `components/Attraction/Attraction.css`. Os blocos não são equivalentes: variam padding, dimensão e ajuste das imagens, hierarquia dos títulos, variantes de prioridade, disclosure e breakpoints. `global.css` importa primeiro `editorial-contracts.css` e depois `preview-components.css`; a folha local do componente também participa da cascata.
+- **City também possui sobreposição não equivalente.** `.trip-city-chapter*` aparece nas folhas globais e em `components/City/City.css`. A folha local inclui contratos não reproduzidos integralmente nas globais, como topline, perfil, chegada, variante de circuito e breakpoint específico de 520px.
+- **A fronteira de renderer foi confirmada:** `editorial-contracts.css` e `preview-components.css` são importados pelo `global.css` da aplicação Astro. `assets/main.scss` alimenta o site Jekyll e continua atendendo includes Liquid. Não se deve usar a existência de seletores homônimos no SCSS legado como justificativa para preservar duplicações nas folhas globais Astro.
+
+### Consequência para a execução
+
+Indicator está consolidado e sai da fila de migração. Attraction e City seguem como candidatos, mas não é seguro remover blocos por comparação textual simples: as diferenças de declarações, contexto responsivo e ordem de importação podem alterar o resultado visual. Antes de remover regras, comparar o estilo efetivamente renderizado, transferir apenas responsabilidades comprovadamente equivalentes, atualizar testes de propriedade e validar Egito e Marrocos em desktop e mobile.
+
+Esta auditoria foi estática e remota. Nenhuma regra CSS foi movida/removida e nenhum teste/build foi executado nesta etapa. O próximo lote de código deve ocorrer em ambiente capaz de executar as suítes e capturar a validação visual, sem tocar em `assets/main.scss` ou nos templates Liquid.
