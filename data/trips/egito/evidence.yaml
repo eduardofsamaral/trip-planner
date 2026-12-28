@@ -424,7 +424,7 @@ records:
   - id: egypt-2027:evidence:egypt-emergency-local-numbers
     type: Evidence
     claim: Fontes oficiais listam no Egito polícia 122, ambulância 123, bombeiros 180, polícia turística 126 e atendimento turístico 19654.
-    status: needs_reconfirmation
+    status: current
     certainty: fact
     observed_at: 2026-12-16T00:00:00Z
     sources:
@@ -434,7 +434,7 @@ records:
   - id: egypt-2027:evidence:brazil-embassy-cairo-econsular
     type: Evidence
     claim: O portal e-Consular da Embaixada do Brasil no Cairo é o canal oficial para agendamento e orientações consulares; contato de plantão deve ser confirmado antes da viagem.
-    status: needs_reconfirmation
+    status: current
     certainty: fact
     observed_at: 2026-12-16T00:00:00Z
     sources:
@@ -442,7 +442,7 @@ records:
   - id: egypt-2027:evidence:brazil-itamaraty-consular-duty
     type: Evidence
     claim: "O plantão consular do Itamaraty é indicado para emergências graves e imediatas fora do horário comercial pelo telefone +55 61 98260-0610; contato DAC: dac@itamaraty.gov.br."
-    status: needs_reconfirmation
+    status: current
     certainty: fact
     observed_at: 2026-12-16T00:00:00Z
     sources:

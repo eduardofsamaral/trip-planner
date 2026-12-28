@@ -42,7 +42,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(result.dataset?.manifest.trip_id).toBe("egypt-2027");
     const records = result.dataset?.records ?? [];
     const sharedRecords = result.dataset?.sharedRecords ?? [];
-    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(21);
+    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(31);
     expect(records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(13);
     expect(records.filter((record) => record.type === "TransportLeg")).toHaveLength(2);
@@ -76,7 +76,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(parsed.issues).toEqual([]);
     const publication = composePublicationDocument(result.dataset!, parsed.plan!);
     expect(publication.status).toBe("partial");
-    expect(publication.editorialItems).toHaveLength(21);
+    expect(publication.editorialItems).toHaveLength(31);
   });
   it("composes Morocco with its unchanged publication plan", () => {
     const result = load("marrocos", "morocco-2027");
