@@ -13,7 +13,6 @@
     "preview": "astro preview",
     "test:e2e": "playwright test",
     "test": "npm run check && npm run build && npm run test:e2e",
-    "format:install": "npm install --no-save --package-lock=false --ignore-scripts prettier@3.10.3 prettier-plugin-astro@1.1.2",
     "format": "prettier --plugin prettier-plugin-astro --write \"src/**/*.{astro,css,ts,js,json}\" \"astro.config.mjs\"",
     "format:check": "prettier --plugin prettier-plugin-astro --check \"src/**/*.{astro,css,ts,js,json}\" \"astro.config.mjs\""
   },
@@ -25,6 +24,8 @@
     "@astrojs/check": "0.9.4",
     "@playwright/test": "1.57.0",
     "typescript": "5.8.3",
-    "@types/node": "22.15.30"
+    "@types/node": "22.15.30",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2"
   }
 }
