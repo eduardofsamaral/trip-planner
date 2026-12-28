@@ -90,8 +90,8 @@
   min-height: 0;
   overflow: hidden;
   margin: 0;
-  border-radius: 16px;
-  background: #e8e5dc;
+  border-radius: 16px; /* design-token-exception: raio histórico da galeria preservado nesta migração de propriedade; não redesenhar sem baseline visual. */
+  background: #e8e5dc; /* design-token-exception: placeholder histórico da galeria sem token semântico de equivalência cromática. */
 }
 
 .trip-gallery__item--lead {
@@ -105,7 +105,7 @@
   min-height: 0;
   object-fit: cover;
   border-radius: 0;
-  transition: transform 0.25s ease;
+  transition: transform 0.25s ease; /* design-token-exception: duração e easing do hover legado preservados; token motion atual não tem equivalência comprovada. */
 }
 
 .trip-gallery__item:hover img {
@@ -120,14 +120,14 @@
   display: grid;
   gap: 0.15rem;
   padding: 2.1rem 0.9rem 0.75rem;
-  color: white;
-  background: linear-gradient(transparent, rgba(18, 27, 24, 0.82));
-  line-height: 1.35;
+  color: white; /* design-token-exception: texto branco sobre overlay fotográfico; token text-on-soft não garante contraste equivalente. */
+  background: linear-gradient(transparent, rgba(18, 27, 24, 0.82)); /* design-token-exception: gradiente localizado de legibilidade da legenda sobre fotografia, sem papel semântico equivalente. */
+  line-height: 1.35; /* design-token-exception: entrelinha histórica da legenda preservada para evitar alteração visual nesta migração. */
 }
 
 .trip-gallery__item figcaption strong {
   font-family: var(--ds-semantic-font-family-display);
-  font-size: 1.05rem;
+  font-size: 1.05rem; /* design-token-exception: escala histórica da legenda preservada; papel/tamanho não equivale ao catálogo compacto. */
 }
 
 .trip-gallery__item figcaption small {
@@ -136,7 +136,7 @@
 }
 
 .trip-gallery__item figcaption a {
-  color: white;
+  color: white; /* design-token-exception: texto branco sobre overlay fotográfico; token text-on-soft não garante contraste equivalente. */
   text-decoration: underline;
 }
 
@@ -160,11 +160,11 @@
 }
 
 .trip-gallery__item figcaption strong {
-  font-size: 0.88rem;
+  font-size: 0.88rem; /* design-token-exception: escala histórica da legenda compacta preservada; não alterar hierarquia nesta migração. */
 }
 
 .trip-gallery__item figcaption small {
-  font-size: 0.59rem;
+  font-size: 0.59rem; /* design-token-exception: escala histórica de metadado da legenda preservada. */
 }
 
 /* Editorial layout for individual trip publications */
@@ -187,8 +187,8 @@
   min-height: 0;
   overflow: hidden;
   margin: 0;
-  border-radius: 16px;
-  background: #e8e5dc;
+  border-radius: 16px; /* design-token-exception: raio histórico da galeria preservado nesta migração de propriedade; não redesenhar sem baseline visual. */
+  background: #e8e5dc; /* design-token-exception: placeholder histórico da galeria sem token semântico de equivalência cromática. */
 }
 
 .trip-gallery__item--lead {
@@ -223,23 +223,23 @@
   display: grid;
   gap: 0.15rem;
   padding: 2.2rem 0.9rem 0.75rem;
-  color: white;
-  background: linear-gradient(transparent, rgba(18, 27, 24, 0.82));
+  color: white; /* design-token-exception: texto branco sobre overlay fotográfico; token text-on-soft não garante contraste equivalente. */
+  background: linear-gradient(transparent, rgba(18, 27, 24, 0.82)); /* design-token-exception: gradiente localizado de legibilidade da legenda sobre fotografia, sem papel semântico equivalente. */
 }
 
 .trip-gallery__item figcaption strong {
   font-family: var(--ds-semantic-font-family-display);
-  font-size: 1.02rem;
+  font-size: 1.02rem; /* design-token-exception: escala histórica da legenda preservada; tamanho fluido/contextual ainda não definido no catálogo. */
 }
 
 .trip-gallery__item figcaption small {
   font-size: var(--ds-semantic-font-size-xs);
   opacity: 0.95;
-  line-height: 1.35;
+  line-height: 1.35; /* design-token-exception: entrelinha histórica da legenda preservada para evitar alteração visual nesta migração. */
 }
 
 .trip-gallery__item figcaption a {
-  color: white;
+  color: white; /* design-token-exception: texto branco sobre overlay fotográfico; token text-on-soft não garante contraste equivalente. */
   text-decoration: underline;
 }
 
@@ -362,7 +362,7 @@
   overflow: hidden;
   border: 1px solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-lg);
-  background: #e9e7df;
+  background: #e9e7df; /* design-token-exception: fundo histórico do mapa preservado; superfície sem token de equivalência exata. */
   z-index: 0;
 }
 
@@ -380,10 +380,10 @@
   margin: 2.5rem 0 0.75rem;
   color: var(--ds-semantic-color-accent);
   font-family: inherit;
-  font-size: 0.76rem;
-  font-weight: 750;
-  line-height: 1.45;
-  letter-spacing: 0.13em;
+  font-size: 0.76rem; /* design-token-exception: escala histórica de heading de seção preservada; não reduzir hierarquia sem validação visual. */
+  font-weight: 750; /* design-token-exception: peso intermediário histórico preservado; catálogo não oferece 750 e arredondar altera hierarquia. */
+  line-height: 1.45; /* design-token-exception: entrelinha histórica de heading preservada. */
+  letter-spacing: 0.13em; /* design-token-exception: tracking editorial histórico preservado; não equivale ao papel de label. */
   text-transform: uppercase;
 }
 
@@ -431,7 +431,7 @@
 }
 
 .trip-gallery__item figcaption small {
-  font-size: 0.58rem;
+  font-size: 0.58rem; /* design-token-exception: escala histórica de metadado da legenda preservada. */
 }
 
 .trip-facts {
@@ -528,7 +528,7 @@
 
 .catalog-heading h2 {
   font-family: var(--ds-semantic-font-family-display);
-  font-size: clamp(1.8rem, 3vw, 2.35rem);
+  font-size: clamp(1.8rem, 3vw, 2.35rem); /* design-token-exception: escala fluida contextual do título de catálogo preservada; token de seção é fixo e não equivalente. */
   font-weight: var(--ds-semantic-font-weight-bold);
   letter-spacing: normal;
   line-height: var(--ds-semantic-line-height-tight);
