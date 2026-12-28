@@ -13,6 +13,7 @@ import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
 import TripGallery from "../../components/TripGallery/TripGallery.astro";
 import Chip from "../../components/Chip/Chip.astro";
+import IntercityTransportSection from "../../components/IntercityTransportSection/IntercityTransportSection.astro";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places, budgetItems } =
@@ -302,6 +303,30 @@ const cityBasePanels = bases.map((base) => {
     dayTrips: dayTrips.filter((group) => group.parentGroupId === base.id),
   };
 });
+const intercityTransportLegs = domainRecords
+  .filter((record) => record.type === "TransportLeg")
+  .map((record) => {
+    const from = record.from as { id?: string } | undefined;
+    const to = record.to as { id?: string } | undefined;
+    const cost = record.cost as
+      | { amount: number; currency: string; scope?: "per_person" | "per_group" | "per_vehicle" }
+      | undefined;
+    return {
+      id: record.id,
+      mode: record.mode as
+        "flight" | "train" | "bus" | "car" | "ferry" | "boat" | "walk" | "transfer" | "other",
+      fromId: from?.id ?? "",
+      toId: to?.id ?? "",
+      durationMinutes:
+        typeof record.duration_minutes === "number" ? record.duration_minutes : undefined,
+      durationScope: record.duration_scope as "segment" | "door_to_door" | undefined,
+      distanceKm: typeof record.distance_km === "number" ? record.distance_km : undefined,
+      operator: typeof record.operator === "string" ? record.operator : undefined,
+      certainty: record.certainty as "fact" | "estimate" | "suggestion" | "confirmed" | undefined,
+      notes: typeof record.notes === "string" ? record.notes : undefined,
+      cost,
+    };
+  });
 const routeSequenceGroups = [...bases, ...transitConnections];
 const routeIconByCity: Record<string, string> = { "Cairo/Gizé": "🏛️", Aswan: "⛵", Luxor: "🏛️" };
 type IntercityRouteItem = {
@@ -725,6 +750,7 @@ const transportModeLabel = (value?: string) =>
               formatDate={formatDate}
               transportModeLabel={transportModeLabel}
             />
+            <IntercityTransportSection stages={routeStages} legs={intercityTransportLegs} />
           </section>
         </Fragment>
         <Fragment slot="budget">
