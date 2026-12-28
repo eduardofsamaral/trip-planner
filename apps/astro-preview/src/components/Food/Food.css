@@ -1,4 +1,3 @@
-
 .food-card {
   margin: var(--ds-semantic-space-lg) 0 var(--ds-semantic-space-xl);
   padding: clamp(var(--ds-semantic-space-lg), 2.2vw, var(--ds-semantic-space-xl));
@@ -162,12 +161,14 @@
   }
   .food-card__photo img {
     max-height: 280px;
-  }}
+  }
+}
 @media (max-width: 640px) {
   .food-card__fact-heading span {
     min-width: 0;
     overflow-wrap: anywhere;
-  }}
+  }
+}
 .food-card__caution {
   margin-top: var(--ds-semantic-space-md);
 }
@@ -369,7 +370,8 @@
   }
   .food-card--dish .food-card__details {
     grid-template-columns: 1fr;
-  }}
+  }
+}
 @media (max-width: 420px) {
   .food-card--dish .food-card__header {
     align-items: flex-start;
@@ -396,7 +398,8 @@
   }
   .food-card--dish .food-card__more {
     margin-left: 0;
-  }}
+  }
+}
 .food-card__detail .info-section__title,
 .food-card__where > strong,
 .food-card__links-label {
