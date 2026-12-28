@@ -120,6 +120,88 @@ records:
 
       area_label: Tahrir / Downtown
     classification: reference
+
+  - id: egypt-2027:editorial:ful-medames-taameya
+    type: FoodEditorial
+    title: Ful medames e ta’ameya (فول مدمس / طعمية)
+    summary: Combinação comum no café da manhã e em refeições rápidas; a ta’ameya egípcia costuma usar fava, não grão-de-bico.
+    subject_refs:
+      - scope: trip
+        type: FoodExperience
+        id: egypt-2027:food-experience:ful-medames-taameya
+      - scope: shared
+        type: Place
+        id: place:city:cairo-giza
+    media_refs:
+      - scope: trip
+        type: MediaUsage
+        id: egypt-2027:media-usage:ful-medames-taameya
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:ful-medames-traditional-breakfast
+    sections:
+      context: Culinária nacional · café da manhã.
+      consumption: Verificar se acompanhamentos e picles estão incluídos; a oferta pode variar ao longo do dia.
+      caveats:
+        - Lojas e carrinhos de café da manhã no centro são pistas adequadas; não foi encontrada confirmação recente e específica de ful/ta’ameya em uma unidade de Felfela ou Gad. Oferta por estabelecimento não confirmada.
+  - id: egypt-2027:editorial:tahrir-plaza-suites
+    type: StayEditorial
+    title: Tahrir Plaza Suites
+    summary: Candidato bem localizado no eixo Tahrir, com categorias duplas documentadas, mas sem cotação para as datas do roteiro.
+    subject_refs:
+      - scope: trip
+        type: Stay
+        id: egypt-2027:stay:tahrir-plaza-suites
+      - scope: shared
+        type: Place
+        id: place:city:cairo-giza
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:tahrir-plaza-room-category
+    sections:
+      profile: Candidato de hospedagem no eixo Tahrir, próximo ao Museu Egípcio.
+      location_and_surroundings: 19 Meret Basha Street, região de Tahrir/Downtown; validar percursos porta a porta para as atrações e o aeroporto.
+      rooms_and_services:
+        - O canal de reservas descreve Hathor Deluxe Double (18 m²), Queen (20–22 m²) e King com banheiro privativo e ar-condicionado.
+      advantages:
+        - Localização no eixo Tahrir, conveniente para comparar com a referência de Downtown.
+      limitations:
+        - O calendário público consultado não apresentou as datas de 24/02–01/03/2027.
+        - O vínculo do canal de reservas com a propriedade e a categoria exata precisam ser reconfirmados.
+      conditions: Sem total confirmado para cinco noites, dois adultos e um quarto. Confirmar categoria dupla específica, disponibilidade, tarifa total com impostos/taxas, cancelamento, cama e ruído.
+      suitability: Candidato recomendado para cotação paralela; não representa seleção nem reserva.
+    classification: recommended
+  - id: egypt-2027:editorial:grand-city-palace
+    type: StayEditorial
+    title: Grand City Palace Hotel
+    summary: Alternativa central para cotação paralela ao candidato prioritário, sem tarifa confirmada para as datas.
+    subject_refs:
+      - scope: trip
+        type: Stay
+        id: egypt-2027:stay:grand-city-palace
+      - scope: shared
+        type: Place
+        id: place:city:cairo-giza
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:grand-city-palace-room-category
+    sections:
+      profile: Hotel candidato na região central do Cairo, no entorno de Tahrir.
+      location_and_surroundings: Al Amir Kedadar, Downtown/entorno de Tahrir; confirmar o endereço e o percurso real até as bases de visita.
+      rooms_and_services:
+        - Booking.com descreve quartos Deluxe Double ou Twin para dois hóspedes, com banheiro privativo e ar-condicionado.
+      advantages:
+        - Alternativa central para comparação com Tahrir Plaza Suites e Steigenberger El Tahrir.
+        - Snapshot de 15/12/2026 registrava 8,3/10 em 160 avaliações no Booking.com.
+      limitations:
+        - Não há tarifa confirmada para 24/02–01/03/2027.
+        - Revalidar manutenção, limpeza, ruído, configuração de cama, taxas e cancelamento.
+      conditions: Preços de outras datas não foram usados como cotação para o roteiro. Confirmar disponibilidade e total final para cinco noites, dois adultos e um quarto.
+      suitability: Alternativa de localização central; elegibilidade depende da validação da unidade e das condições finais.
+    classification: alternative
 ---
 
 # Cairo/Gizé

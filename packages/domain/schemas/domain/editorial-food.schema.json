@@ -103,6 +103,29 @@
                 "$ref": "../common/id.schema.json"
               }
             }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "scope",
+              "type",
+              "id"
+            ],
+            "properties": {
+              "scope": {
+                "enum": [
+                  "shared",
+                  "trip"
+                ]
+              },
+              "type": {
+                "const": "Place"
+              },
+              "id": {
+                "$ref": "../common/id.schema.json"
+              }
+            }
           }
         ]
       }
