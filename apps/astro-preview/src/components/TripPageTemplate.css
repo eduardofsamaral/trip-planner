@@ -1,0 +1,53 @@
+/* TripPageTemplate — abertura editorial compartilhada dos roteiros. */
+.trip-hero {
+  display: grid;
+  gap: var(--ds-semantic-space-lg);
+  margin-bottom: var(--ds-semantic-space-2xl);
+}
+
+.trip-hero__copy {
+  width: 100%;
+  max-width: none;
+}
+
+.trip-hero__eyebrow {
+  margin: 0 0 var(--ds-semantic-space-sm);
+  color: var(--ds-semantic-color-accent-strong);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-bold);
+  letter-spacing: var(--ds-semantic-letter-spacing-label);
+  text-transform: uppercase;
+}
+
+.trip-hero h1 {
+  margin: 0;
+  font-family: var(--ds-semantic-font-family-display);
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: var(--ds-semantic-font-weight-medium);
+  line-height: var(--ds-semantic-line-height-tight);
+  letter-spacing: normal;
+}
+
+.trip-hero__subtitle {
+  max-width: 68ch;
+  margin: var(--ds-semantic-space-md) 0 var(--ds-semantic-space-lg);
+  color: var(--ds-semantic-color-text-secondary);
+  font-family: var(--ds-semantic-font-family-body);
+  font-size: var(--ds-semantic-font-size-heading-subsection);
+  font-weight: var(--ds-semantic-font-weight-medium);
+  line-height: 1.4;
+  letter-spacing: normal;
+}
+
+.trip-hero__summary {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+  line-height: var(--ds-semantic-line-height-body);
+}
+
+.trip-hero__status {
+  margin: var(--ds-semantic-space-lg) 0 0;
+}
