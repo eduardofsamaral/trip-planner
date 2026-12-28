@@ -556,3 +556,16 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Preservadas as regras em `assets/main.scss`, os includes e o conteúdo dos roteiros. Nenhum componente Astro, markup, dado, conteúdo editorial ou token foi alterado.
 - Adicionado teste estrutural para verificar a ausência na folha global e nas páginas Astro, e a preservação do include e dos estilos legados.
 - A migração do domínio de preparação e dos componentes de orientação prática permanece futura; esta alteração apenas evita que o CSS global Astro carregue apresentação exclusiva do legado.
+
+
+## 9.27 Propriedade independente de EmergencyContacts
+
+**Branch:** `refactor/issue-496-emergency-contacts-ownership`.
+
+- Auditoria confirmou que `EmergencyContacts.astro` já é consumido pela página Astro do Egito e importa `EmergencyContacts.css`.
+- O componente Astro apresenta registros tipados com canais (telefone, e-mail, portal e site), jurisdição e data de verificação; sua folha local contém os estilos de `.emergency-contacts*` e `.emergency-contact-card*`.
+- O include Liquid `_includes/trip/emergency-contact.html` tem API e markup próprios (`.emergency-contact*`) e permanece estilizado por `assets/main.scss`.
+- `editorial-contracts.css` não contém seletores dessas famílias; não havia CSS global Astro indevido para remover. Portanto, esta etapa não altera CSS de produção.
+- Atualizado o Catálogo para distinguir explicitamente os contratos Astro e Liquid. Adicionado teste estrutural para garantir consumidor, import local e ausência de dependência da folha global/build Jekyll.
+- Não foi extraído um componente filho adicional: os cards são composição interna de um único consumidor; não há segundo uso independente que justifique fragmentação.
+- Nenhum dado, conteúdo editorial, markup, token, include ou CSS foi alterado.
