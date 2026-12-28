@@ -153,21 +153,21 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(foodImageAttribution.getByRole("link", { name: "Fonte e licença" })).toHaveAttribute("href", /commons\.wikimedia\.org\/wiki\/File:/);
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
   await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(7);
-  await expect(page.getByTestId("day-trip-overview")).toBeVisible();
-  await expect(page.getByTestId("day-trip-summary-card")).toHaveCount(3);
-  await expect(page.getByTestId("day-trip-summary-card").nth(0)).toContainText("Cairo/Gizé → Saqqara e Mênfis → Cairo/Gizé");
-  await expect(page.getByTestId("day-trip-summary-card").nth(0)).toContainText("Roteiro principal");
-  await expect(page.getByTestId("day-trip-summary-card").nth(1)).toContainText("Extensão opcional");
-  await expect(page.getByTestId("day-trip-summary-card").nth(2)).toContainText("Sugestão");
+  await expect(page.getByTestId("excursion-overview")).toBeVisible();
+  await expect(page.getByTestId("excursion-overview-card")).toHaveCount(3);
+  await expect(page.getByTestId("excursion-overview-card").nth(0)).toContainText("Cairo/Gizé → Saqqara e Mênfis → Cairo/Gizé");
+  await expect(page.getByTestId("excursion-overview-card").nth(0)).toContainText("Roteiro principal");
+  await expect(page.getByTestId("excursion-overview-card").nth(1)).toContainText("Extensão opcional");
+  await expect(page.getByTestId("excursion-overview-card").nth(2)).toContainText("Sugestão");
   await expect(page.getByTestId("excursion-card")).toHaveCount(3);
   await expect(page.getByTestId("excursion-card").first().getByTestId("excursion-place")).toHaveCount(2);
   await expect(page.getByTestId("excursion-card").nth(1).getByTestId("editorial-card-AttractionEditorial")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-cairo-gize").getByTestId("excursion-card")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-aswan").getByTestId("excursion-card")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-luxor").getByTestId("excursion-card")).toHaveCount(1);
-  const overview = page.getByTestId("day-trip-overview");
+  const overview = page.getByTestId("excursion-overview");
   const map = page.locator(".trip-map");
-  expect(await map.evaluate((node) => node.compareDocumentPosition(document.querySelector('[data-testid="day-trip-overview"]')!) & Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();
+  expect(await map.evaluate((node) => node.compareDocumentPosition(document.querySelector('[data-testid="excursion-overview"]')!) & Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();
   expect(await overview.evaluate((node) => node.compareDocumentPosition(document.querySelector("#bases-title")!) & Node.DOCUMENT_POSITION_FOLLOWING)).toBeTruthy();
   await expect(page.getByTestId("day-card")).toHaveCount(16);
   await expect(page.locator(".daily-timeline__entry:not(:has(p))")).toHaveCount(0);
@@ -301,7 +301,7 @@ test("has no WCAG 2.1 A/AA accessibility violations", async ({ page }) => {
 
 test("day-trip overview links activate the origin tab and scroll to the matching detail card", async ({ page }) => {
   await page.goto("egito/");
-  const summary = page.getByTestId("day-trip-summary-card").nth(1);
+  const summary = page.getByTestId("excursion-overview-card").nth(1);
   const link = summary.getByRole("link", { name: "Ver detalhes da excursão" });
   const href = await link.getAttribute("href");
   expect(href).toMatch(/^#day-trip-/);

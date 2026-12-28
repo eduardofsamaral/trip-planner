@@ -45,12 +45,12 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   expect(routeLayout.nextItemPeeks).toBe(true);
   expect(routeLayout.scrollbar).toBe("none");
   await expect(page.locator(".trip-timeline__item")).toHaveCount(20);
-  await expect(page.getByTestId("day-trip-overview")).toBeVisible();
-  await expect(page.getByTestId("day-trip-summary-card")).toHaveCount(2);
-  await expect(page.getByTestId("day-trip-summary-card").first()).toContainText("Fez → Meknes → Fez");
-  await expect(page.getByTestId("day-trip-summary-card").first()).toContainText("Dia inteiro");
-  await expect(page.getByTestId("day-trip-summary-card").first()).toContainText("Roteiro principal");
-  await expect(page.getByTestId("day-trip-summary-card").nth(1)).toContainText("Extensão opcional");
+  await expect(page.getByTestId("excursion-overview")).toBeVisible();
+  await expect(page.getByTestId("excursion-overview-card")).toHaveCount(2);
+  await expect(page.getByTestId("excursion-overview-card").first()).toContainText("Fez → Meknes → Fez");
+  await expect(page.getByTestId("excursion-overview-card").first()).toContainText("Dia inteiro");
+  await expect(page.getByTestId("excursion-overview-card").first()).toContainText("Roteiro principal");
+  await expect(page.getByTestId("excursion-overview-card").nth(1)).toContainText("Extensão opcional");
   await expect(page.locator("[data-tab-panel]")).toHaveCount(4);
   await expect(page.locator("[data-tab-trigger]")).toHaveCount(4);
   await expect(page.getByTestId("excursion-card")).toHaveCount(2);
@@ -58,7 +58,7 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   await expect(page.locator("#city-base-panel-rabat").getByTestId("excursion-card")).toHaveCount(1);
   await expect(page.getByTestId("excursion-card").first().getByTestId("excursion-place")).toHaveCount(1);
   await expect(page.getByTestId("excursion-card").first()).toContainText("Nenhuma ficha de atração migrada está vinculada a esta localidade.");
-  const meknesLink = page.getByTestId("day-trip-summary-card").first().getByRole("link", { name: "Ver detalhes da excursão" });
+  const meknesLink = page.getByTestId("excursion-overview-card").first().getByRole("link", { name: "Ver detalhes da excursão" });
   const meknesTarget = (await meknesLink.getAttribute("href"))!.slice(1);
   await meknesLink.click();
   await expect.poll(() => new URL(page.url()).hash).toBe(`#${meknesTarget}`);

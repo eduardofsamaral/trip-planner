@@ -295,13 +295,13 @@ Mapeamento canônico: `primary` → “Região recomendada” (positive); `alter
 Mapeamento canônico: `required` → “Visto obrigatório” (warning); `exempt` → “Dispensa de visto” (positive); `conditional` → “Verificar condições de visto” (warning); `unconfirmed` → “Exigência não confirmada” (neutral). O badge comunica somente a exigência de entrada aplicável ao planejamento. Não representa solicitação, emissão, aprovação ou posse de visto pelo viajante. Não criar estados como “não solicitado” ou “em solicitação”. Estado ausente ou inválido não recebe badge. Modalidade, custo, validade do passaporte, documentos, fontes, data de consulta, reconfirmação e link de procedimento permanecem independentes.
 
 
-## 15. DayTripOverview — classificação de bate-voltas e extensões
+## 15. ExcursionOverview — classificação de bate-voltas e extensões
 
 | Campo | Valores aceitos | Rótulo apresentado | Variante |
 |---|---|---|---|
 | `status_state` | `primary` | Roteiro principal | padrão |
-| `status_state` | `suggestion` | Sugestão | `day-trip-overview__card--suggestion` |
-| `status_state` | `optional` | Extensão opcional | `day-trip-overview__card--optional` |
+| `status_state` | `suggestion` | Sugestão | `excursion-overview__card--suggestion` |
+| `status_state` | `optional` | Extensão opcional | `excursion-overview__card--optional` |
 
 `status_state` é obrigatório para os resumos globais. O estado determina rótulo e variante; o renderer não lê texto livre para decidir apresentação. Estado ausente ou inválido não recebe rótulo nem variante, sem fallback. O texto descritivo permanece em `summary`; a origem, o destino, o período e o link para a ficha detalhada são campos independentes. Não confundir o papel da visita com a recomendação ou disponibilidade do transporte.
 
