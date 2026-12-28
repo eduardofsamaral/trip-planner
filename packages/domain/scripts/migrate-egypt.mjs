@@ -216,7 +216,7 @@ function convert(raw) {
 
   const manifest = {
     schema_version: '0.1.0', trip_id: tripId, title: must(fm.title, 'title'),
-    summary: 'Uma rota pelo Cairo, Aswan e Luxor, com o Nilo como eixo e visitas organizadas a partir de bases definidas.',
+    summary: 'Das pirâmides de Gizé aos templos do Alto Egito, esta viagem combina arqueologia, história, paisagens do Nilo e cultura núbia',
     subtitle: 'Entre as pirâmides e o Vale do Nilo',
     planning_status: 'research', site_visibility: 'public',
     origin: shared('Place', 'place:airport:rec'), destination: shared('Place', 'place:country:egypt'), return: shared('Place', 'place:airport:rec'),
