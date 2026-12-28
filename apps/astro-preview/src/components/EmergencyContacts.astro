@@ -23,7 +23,7 @@ const channelText = (type: string, value: string) =>
       : value;
 
 const channelHref = (type: string, value: string) => {
-  if (type === "phone") return `tel:${value.replace(/[^+\\d]/g, "")}`;
+  if (type === "phone") return `tel:${value.replace(/[^+\d]/g, "")}`;
   if (type === "email") return `mailto:${value}`;
   return value;
 };
