@@ -328,6 +328,28 @@ O contrato só é generalizado quando um roteiro novo, com agrupamentos diferent
 - O Publication Plan não contém HTML, Liquid, classes CSS ou nomes de componentes. O renderer escolhe componentes conforme os tipos semânticos e os contratos de domínio.
 - Os marcadores legados permanecem somente enquanto o Jekyll atual depender deles. Sua remoção exige corte autorizado e não faz parte da migração de conteúdo em andamento.
 
+
+### 3.5.7 Propriedade de campos e fronteira entre domínio e editorial
+
+Esta regra complementa a estrutura de apresentação: a decisão de onde uma informação aparece no roteiro não determina onde ela é armazenada. **Localização editorial e propriedade do dado são decisões distintas.** Uma informação pode ser apresentada junto a uma ficha editorial e, ainda assim, pertencer à entidade canônica referenciada.
+
+1. **Atributo de domínio:** característica própria, verificável e reutilizável de uma entidade. Deve ser modelada como campo tipado na entidade responsável.
+2. **Atributo editorial:** característica da própria interpretação ou orientação editorial, estruturada em campo próprio quando houver vocabulário, unidade ou validação definidos. Não deve copiar um fato da entidade relacionada.
+3. **Conteúdo de seção (`sections`):** narrativa ou composição editorial com desenvolvimento próprio — contexto, experiência, observações, limitações, cuidados, adequação e integração no roteiro. Não usar para atributos compactos ou relações.
+4. **Relação:** ligação entre entidades deve usar referência tipada, não rótulo textual. A apresentação pode resolver e compor o nome a partir da relação.
+5. **Dado derivado:** calcular na camada apropriada; não manter cópia editável concorrente. Quando um snapshot histórico for necessário, registrar explicitamente seu escopo e data.
+
+Aplicações obrigatórias:
+- **Atrações:** duração típica de visita e melhor janela são atributos estruturados do registro de atração, fora de `sections`. Não confundir duração típica com `Activity.duration_minutes`, que representa uma atividade planejada concreta. Custos são referências a itens de orçamento, não texto monetário duplicado.
+- **Gastronomia:** categoria, ingredientes, alergênicos, período de consumo e relação de locais onde encontrar pertencem a `FoodExperience`. `FoodEditorial` mantém contexto cultural, experiência de consumo e ressalvas narrativas.
+- **Restaurantes:** identidade, local, área, atributos operacionais e classificação comparativa pertencem às entidades `Restaurant`/`Place`. Área é referência geográfica, não `area_label`. Horários e pagamentos não devem ser copiados para `RestaurantEditorial`; ressalvas editoriais podem explicar limitações sem republicar listas concorrentes. Nível de preço não substitui valores observados; estes pertencem a `BudgetItem`.
+- **Hospedagem:** identidade, tipo, local, área e valores/condições estruturáveis pertencem a `Stay`/`Place`. Perfil, vantagens, limitações e adequação podem permanecer como conteúdo editorial.
+- **Cidades e lugares:** nomes, tipos, hierarquia territorial, endereço e coordenadas pertencem a `Place`; a ficha editorial explica identidade, atmosfera, patrimônio e experiência.
+
+É proibido introduzir um campo em `sections` apenas porque o componente atual o consome dali. A correção deve começar no contrato de domínio/editorial, seguir para validação e fixtures e só então atualizar transformadores e componentes. Não remover conteúdo existente até mapear sua fonte, semântica, evidência e consumidor.
+
+A matriz detalhada está em [Modelo de Domínio e Conteúdo Editorial](./Modelo_Dominio_Editorial.md). Esta regra prevalece sobre estruturas de PoC anteriores que tratem atributos canônicos como conteúdo de seção; tais documentos devem ser atualizados antes de orientar novas migrações.
+
 ## 4. Contratos de conteúdo e componentes
 
 ### 4.1 Atrações e experiências
