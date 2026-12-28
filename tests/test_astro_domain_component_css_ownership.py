@@ -214,6 +214,19 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.trip-timeline(?:[-_:#. >~+\\[]|\\s|\\{)")
         self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.daily-timeline(?:[-_:#. >~+\\[]|\\s|\\{)")
 
+    def test_emergency_contacts_component_isolated_from_legacy_global_selectors(self):
+        component = (ASTRO / "components/EmergencyContacts.astro").read_text(encoding="utf-8")
+        component_css = (ASTRO / "components/EmergencyContacts.css").read_text(encoding="utf-8")
+
+        self.assertIn('import "./EmergencyContacts.css";', component)
+        self.assertIn('class="emergency-contacts"', component)
+        self.assertIn(".emergency-contacts {", component_css)
+        self.assertIn(".emergency-contacts__grid {", component_css)
+        self.assertIn(".emergency-contact-card {", component_css)
+        for selector in (".emergency-grid", ".emergency-contact", ".emergency-contacts {"):
+            self.assertNotIn(selector, EDITORIAL_CSS)
+            self.assertIn(selector, LEGACY_SCSS)
+
     def test_chip_is_an_astro_component_and_owns_its_visual_contract(self):
         chip = (ASTRO / "components/Chip/Chip.astro").read_text(encoding="utf-8")
         chip_css = (ASTRO / "components/Chip/Chip.css").read_text(encoding="utf-8")
