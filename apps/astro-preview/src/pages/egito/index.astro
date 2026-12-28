@@ -6,11 +6,14 @@ import TripPageTemplate from "../../components/TripPageTemplate.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
 import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSummary.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
+import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.astro";
+import DayTripCards from "../../components/DayTripCards/DayTripCards.astro";
 
 const { document, publicationPlan } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, editorialPreviewItems, media, coverage, places, budgetItems } = document;
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
+const dayTripOverviewItems = dayTrips.map((item) => ({ id: item.id, origin: item.parentGroupTitle ?? "Base de origem", destination: item.title, returnTo: item.parentGroupTitle ?? "Base de origem", durationLabel: item.durationLabel, summary: item.notes, statusState: item.statusState ?? "suggestion" }));
 const transitConnections = visitGroups.filter((item) => item.groupType === "transit_connection");
 const hero = media.find((item) => item.id === "egypt-2027:media-usage:cover");
 const gallery = media.filter((item) => item.role === "gallery" && (item.position ?? 0) > 1).sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
@@ -213,6 +216,7 @@ const transportModeLabel = (value?: string) => ({
             <div class="trip-map__fallback"><p><strong>Sequência geográfica:</strong> {routeMap.sequence.join(" → ")}</p><p>Abu Simbel aparece separadamente como excursão opcional desde Aswan.</p><p>O mapa interativo requer JavaScript e conexão para carregar a cartografia.</p></div>
           </div>
         </section>
+        <DayTripOverview items={dayTripOverviewItems} />
 
 
         </Fragment>
@@ -235,7 +239,7 @@ const transportModeLabel = (value?: string) => ({
                     <div class="trip-city-chapter__identity"><div class="trip-city-chapter__copy"><h3>{base.title}</h3><p>{base.notes}</p></div></div>
                   </header>
                   {base.editorialItems.length > 0 && <div data-testid="editorial-content"><EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["city-context", "attractions"].includes(section.id))} compactCityHeader={true} /></div>}
-                  {base.dayTrips.length > 0 && <section class="day-trip-overview" aria-label={`Bate-voltas a partir de ${base.title}`}><h4>Bate-voltas e excursões</h4><div class="day-trip-overview__grid">{base.dayTrips.map((tripGroup) => <article class="day-trip-overview__card" data-testid="day-trip-card"><h5>{tripGroup.title}</h5><p>{tripGroup.notes}</p><span class="day-trip-overview__route">{tripGroup.places.map((place) => place.name).join(" · ")}</span></article>)}</div></section>}
+                  {base.dayTrips.length > 0 && <DayTripCards items={base.dayTrips.map((tripGroup) => ({ id: tripGroup.id, title: tripGroup.title, notes: tripGroup.notes, destinationNames: tripGroup.places.map((place) => place.name), durationLabel: tripGroup.durationLabel, statusState: tripGroup.statusState }))} />}
                   {base.editorialItems.length > 0 && <EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["gastronomy", "restaurants", "accommodation"].includes(section.id))} compactCityHeader={true} />}
                 </section>
               );
