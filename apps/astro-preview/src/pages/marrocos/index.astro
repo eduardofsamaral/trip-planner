@@ -368,7 +368,7 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
             : ""
         }
         transportModeLabel={(mode) =>
-          ({ plane: "Aéreo", train: "Trem", bus: "Ônibus", car: "Carro", boat: "Barco", walking: "A pé" })[mode ?? ""] ??
+          (({ plane: "Aéreo", train: "Trem", bus: "Ônibus", car: "Carro", boat: "Barco", walking: "A pé" }) as Record<string, string>)[mode ?? ""] ??
           mode ??
           "Não informado"
         }
