@@ -9,14 +9,14 @@
   box-shadow: none;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 680px) {
   .entity-card {
     padding: 0.9rem;
     border-radius: var(--ds-semantic-radius-md);
   }
 }
 
-@media (max-width: 520px) {
+@media (max-width: 36rem) {
   .entity-card {
     padding: 0.85rem;
   }
