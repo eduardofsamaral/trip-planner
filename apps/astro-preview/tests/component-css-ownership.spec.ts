@@ -16,3 +16,16 @@ test("TransportComparison owns its Astro structure and CSS", async () => {
   expect(css).toContain("var(--ds-semantic-");
   expect(css).not.toMatch(/#[0-9a-f]{3,8}\b|\brgba?\s*\(/i);
 });
+
+test("TransportComparison legacy selectors stay out of Astro global CSS", async () => {
+  const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+  const legacyCss = await readFile("../../../assets/main.scss", "utf8");
+  const egyptPage = await readFile("src/pages/egito/index.astro", "utf8");
+
+  expect(egyptPage).toContain('import TransportComparison from "../../components/TransportComparison/TransportComparison.astro";');
+  expect(egyptPage).toContain("<TransportComparison");
+  expect(globalCss).not.toMatch(/\.transport-card(?:__[-\w]+)?\b|\.transport-options\b|\.transport-option(?:[-_][\w-]+)?\b/);
+  expect(legacyCss).toContain(".transport-card {");
+  expect(legacyCss).toContain(".transport-options {");
+  expect(legacyCss).toContain(".transport-option {");
+});
