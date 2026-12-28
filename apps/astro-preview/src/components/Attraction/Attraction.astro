@@ -34,11 +34,15 @@ const duration = item.typical_visit_duration;
 const formatDuration = (value: Record<string, any> | undefined) => {
   if (!value || typeof value.minimum !== "number" || typeof value.maximum !== "number") return "";
   if (value.unit === "days") return value.minimum === 1 && value.maximum === 1 ? "Dia inteiro" : `${value.minimum}–${value.maximum} dias`;
-  const unit = value.unit === "minutes" ? "min" : "h";
-  const amount = value.minimum === value.maximum
-    ? String(value.minimum)
-    : `${value.minimum}–${value.maximum}`;
-  return `${amount} ${unit}`;
+  const formatHours = (amount: number) => {
+    const hours = Math.floor(amount);
+    const minutes = Math.round((amount - hours) * 60);
+    return hours === 0 ? `${minutes} min` : `${hours}h${minutes ? String(minutes).padStart(2, "0") : ""}`;
+  };
+  if (value.unit === "minutes") return `${value.minimum}–${value.maximum} min`;
+  const minimum = formatHours(value.minimum);
+  const maximum = formatHours(value.maximum);
+  return minimum === maximum ? minimum : `${minimum}–${maximum}`;
 };
 const durationNote = duration?.scope === "on_site"
   ? "No local"
@@ -71,6 +75,7 @@ const shortTicketType = (label: unknown) => {
   if (typeof label !== "string") return "";
   if (/inclusiv/i.test(label)) return "inclusivo";
   if (/entrada geral/i.test(label)) return "geral";
+  if (/mênfis/i.test(label)) return "Mênfis";
   return "";
 };
 const hours = summarizeOpeningHours(sections.opening_hours);
