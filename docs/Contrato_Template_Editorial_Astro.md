@@ -6,7 +6,7 @@ permalink: /metodo/template-editorial-astro/
 
 # Contrato do Template Editorial Compartilhado — Astro
 
-**Versão:** 1.7  
+**Versão:** 1.8  
 **Status:** normativo para a implementação Astro  
 **Escopo:** todos os roteiros atuais e futuros do Planejador de Viagens.
 
@@ -92,8 +92,9 @@ O cabeçalho apresenta perfil, função no roteiro, permanência e logística de
 2. **Bate-voltas e excursões**, vinculados à base de origem.
 3. **Gastronomia.**
 4. **Restaurantes**, como subseção própria e condicional.
-5. **Bairros e hospedagem.**
-6. **Transporte local**, quando houver informação operacional relevante.
+5. **Bairros e regiões**, com comparação territorial por RegionCard quando houver pesquisa suficiente.
+6. **Hospedagem**, com StayCard e relação explícita com a região correspondente.
+7. **Transporte local**, sempre como último bloco da cidade-base, quando houver informação operacional relevante.
 
 Pratos e experiências culinárias pertencem a Gastronomia; estabelecimentos pesquisados pertencem a Restaurantes. Blocos sem conteúdo útil são omitidos sem alterar a ordem relativa dos demais.
 
@@ -116,7 +117,7 @@ A estrutura reflete a geografia e a lógica de visita reais, identifica localida
 
 ### 3.5 Decisão sazonal
 
-Quando houver análise relevante e suficientemente pesquisada, apresentar período recomendado, justificativa, alternativa principal, vantagens, desvantagens, riscos e dependências. Esta seção vem depois dos agrupamentos: a abertura, o percurso e o conteúdo turístico já terão apresentado o que a viagem oferece.
+Quando houver análise relevante e suficientemente pesquisada, apresentar período recomendado, justificativa, alternativa principal, vantagens, desvantagens, riscos e dependências. Esta seção vem imediatamente depois dos agrupamentos e antes das informações transversais e da execução detalhada. A abertura, o percurso e o conteúdo turístico já terão apresentado o que a viagem oferece.
 
 Se não houver comparação útil ou evidência suficiente, omitir a seção sem placeholder. Não transformar a decisão sazonal em inventário metodológico nem repetir a mesma justificativa em vários pontos.
 
@@ -131,11 +132,10 @@ Os deslocamentos interurbanos entre etapas pertencem à seção própria imediat
 
 ### 3.7 Execução detalhada
 
-Apresentar como realizar a viagem:
-- calendário ou roteiro dia a dia, quando disponível e útil;
-- sequência cronológica e referências às atividades e trechos;
-- logística operacional integrada;
-- mapas complementares necessários à execução.
+Apresentar como realizar a viagem, nesta ordem:
+1. **Roteiro diário de referência** — calendário, sequência cronológica e referências às atividades e trechos.
+2. **Transportes** — seção operacional própria, semelhante à composição já aprovada no site publicado, com voos internacionais, deslocamentos entre cidades-base, excursões e deslocamentos especiais, conforme a alocação do roteiro. Apresentar alternativas comparadas, duração porta a porta, custo, conforto, frequência, risco de conexão, condições, recomendação e reconfirmação. Não duplicar fichas completas que tenham outro local primário.
+3. **Mapas complementares** necessários à execução, quando agregarem orientação prática.
 
 Distinguir esta seção do Percurso e mapa: aqui o foco é calendário e operação, não a visão geográfica panorâmica. O calendário referencia atividades, excursões e trechos; não duplica suas fichas editoriais. Quando um detalhe já estiver em um agrupamento, apresentar síntese e referência.
 
@@ -158,9 +158,16 @@ O chip da abertura é apenas síntese. A seção detalhada não deve repetir um 
 
 ### 3.9 Preparação e informações práticas
 
-Reunir documentos, vistos e procedimentos de entrada, seguro, saúde, segurança, cultura, acessibilidade, contatos de emergência, conectividade, pagamentos e contingências, conforme aplicável.
+A seção de preparação reúne documentos, vistos e procedimentos de entrada, cultura, etiqueta, segurança, saúde, acessibilidade, contatos de emergência, conectividade, pagamentos e contingências, conforme aplicável.
 
-A sinalização compacta de visto na abertura não substitui os detalhes aqui. Alertas críticos que alterem uma decisão ou a execução também podem ser contextualizados junto ao trecho afetado, com referência à informação completa. Não presumir ausência de risco ou exigência documental.
+A ordem interna é fixa:
+1. **Visto** — modalidade e exigência aplicável aos viajantes, custo, validade do passaporte, documentos, fonte, data de consulta, procedimento oficial e reconfirmação.
+2. **Cultura, etiqueta e segurança** — alertas de viagem com severidade, escopo, data e fontes; orientações práticas agrupadas por tema, incluindo cultura/etiqueta, segurança pessoal, saúde e prevenção, acessibilidade e mobilidade, quando houver conteúdo útil.
+3. **Contatos úteis e emergência** — sempre por último, distinguindo emergência nacional, apoio turístico/polícia turística, contatos locais e assistência consular. Preservar números, canais, jurisdição, disponibilidade, fontes e data de verificação.
+
+O VisaCard comunica a exigência de entrada por estado explícito (`requirement_state`) e não representa o andamento de solicitação ou emissão individual. O link oficial de procedimento é opcional e não substitui fonte, data ou reconfirmação.
+
+Alertas críticos que alterem uma decisão ou a execução também podem ser contextualizados junto ao trecho afetado, com referência à informação completa. Não presumir ausência de risco ou exigência documental. Não criar headings vazios nem preencher lacunas com conteúdo genérico.
 
 ### 3.10 Fontes e pendências
 
