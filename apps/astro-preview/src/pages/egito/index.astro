@@ -210,15 +210,25 @@ const transportModeLabel = (value?: string) => ({
 
         </Fragment>
         <Fragment slot="route">
-        <section class="trip-route" aria-labelledby="map-title">
-          <div class="catalog-heading"><div><h2 id="map-title">Percurso e mapa</h2><p>{routeMap.description}</p></div></div>
-          <div class="trip-map" id="trip-map" data-map={JSON.stringify(routeMap)} role="region" aria-label="Mapa interativo da rota e das cidades-base">
-            <div class="trip-map__fallback"><p><strong>Sequência geográfica:</strong> {routeMap.sequence.join(" → ")}</p><p>Abu Simbel aparece separadamente como excursão opcional desde Aswan.</p><p>O mapa interativo requer JavaScript e conexão para carregar a cartografia.</p></div>
-          </div>
-        </section>
-        <DayTripOverview items={dayTripOverviewItems} />
+          <section class="trip-route" aria-labelledby="map-title">
+            <div class="catalog-heading"><div><h2 id="map-title">Percurso e mapa</h2><p>{routeMap.description}</p></div></div>
+            <div class="trip-map" id="trip-map" data-map={JSON.stringify(routeMap)} role="region" aria-label="Mapa interativo da rota e das cidades-base">
+              <div class="trip-map__fallback"><p><strong>Sequência geográfica:</strong> {routeMap.sequence.join(" → ")}</p><p>Abu Simbel aparece separadamente como excursão opcional desde Aswan.</p><p>O mapa interativo requer JavaScript e conexão para carregar a cartografia.</p></div>
+            </div>
+          </section>
 
+          <section class="trip-route" aria-labelledby="intercity-title">
+            <div class="trip-route__heading">
+              <div>
+                <p class="section-eyebrow">Deslocamento contínuo</p>
+                <h2 id="intercity-title">Deslocamentos entre agrupamentos</h2>
+                <p>Conexões entre as cidades-base e a etapa logística de retorno, conforme os dados canônicos.</p>
+              </div>
+            </div>
+            <IntercityRoute items={intercityRouteItems} label="Sequência geográfica de cidades-base e deslocamentos no Egito" />
+          </section>
 
+          <DayTripOverview items={dayTripOverviewItems} />
         </Fragment>
         <Fragment slot="groups">
         <section class="trip-route" aria-labelledby="bases-title">
@@ -250,18 +260,6 @@ const transportModeLabel = (value?: string) => ({
 
         </Fragment>
         <Fragment slot="transversal">
-        <section class="trip-route" aria-labelledby="intercity-title">
-          <div class="trip-route__heading">
-            <div>
-              <p class="section-eyebrow">Deslocamento contínuo</p>
-              <h2 id="intercity-title">Deslocamentos entre agrupamentos</h2>
-              <p>Conexões entre as cidades-base e a etapa logística de retorno, conforme os dados canônicos.</p>
-            </div>
-          </div>
-          <IntercityRoute items={intercityRouteItems} label="Sequência geográfica de cidades-base e deslocamentos no Egito" />
-        </section>
-
-
         </Fragment>
         <Fragment slot="execution">
         <section class="trip-route" aria-labelledby="calendar-title">

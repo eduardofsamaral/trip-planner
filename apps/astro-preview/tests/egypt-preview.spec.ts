@@ -85,14 +85,19 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" })).toHaveCount(1);
   const routeTrack = page.getByTestId("intercity-route");
   await expect(routeTrack.locator(".trip-base")).toHaveCount(4);
-  await expect(routeTrack.locator(".trip-transfer")).toHaveCount(3);
+  await expect(routeTrack.locator(".trip-transfer")).toHaveCount(0);
+  await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(3);
   await expect(routeTrack).toHaveAttribute("aria-roledescription", "carrossel");
   const routeLayout = await routeTrack.evaluate((element) => ({
     direction: getComputedStyle(element).flexDirection,
     alignment: getComputedStyle(element).alignItems,
     order: Array.from(element.children).map((item) => item.getAttribute("data-route-item")),
+    nextItemPeeks: (() => { const cards = Array.from(element.children) as HTMLElement[]; const viewport = element.getBoundingClientRect(); const next = cards[1]?.getBoundingClientRect(); return Boolean(next && next.left < viewport.right && next.right > viewport.right); })(),
   }));
-  expect(routeLayout).toEqual({ direction: "row", alignment: "stretch", order: ["base", "transfer", "base", "transfer", "base", "transfer", "connection"] });
+  expect(routeLayout.direction).toBe("row");
+  expect(routeLayout.alignment).toBe("stretch");
+  expect(routeLayout.order).toEqual(["base", "base", "base", "connection"]);
+  expect(routeLayout.nextItemPeeks).toBe(true);
   await expect(page.locator(".food-card")).toHaveCount(1);
   await expect(page.locator(".restaurant-card")).toHaveCount(1);
   await expect(page.locator(".stay-card")).toHaveCount(7);
@@ -155,6 +160,8 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".daily-timeline__entry").first()).not.toHaveCSS("background-color", "rgb(245, 243, 237)");
 
   await expect(page.getByRole("heading", { name: "Deslocamentos entre agrupamentos", exact: true })).toBeVisible();
+  const mapToTransfers = await page.locator(".trip-map").evaluate((map) => map.parentElement?.parentElement?.innerText ?? "");
+  expect(mapToTransfers.indexOf("Percurso e mapa")).toBeLessThan(mapToTransfers.indexOf("Deslocamentos entre agrupamentos"));
   await expect(page.getByRole("heading", { name: "Cidades-base", exact: true })).toBeVisible();
   await expect(page.getByTestId("visa-migration-gap")).toContainText("aguarda a migração dos requisitos documentais");
   const templateOrder = await page.locator("[data-template-section]").evaluateAll((nodes) => nodes.map((node) => node.getAttribute("data-template-section")));
@@ -163,8 +170,8 @@ test("renders canonical Egypt data using the existing site design system", async
     nodes.filter((node) => node.children.length > 0).map((node) => node.getAttribute("data-template-section"))
   );
   expect(renderedSectionOrder.indexOf("route")).toBeLessThan(renderedSectionOrder.indexOf("groups"));
-  expect(renderedSectionOrder.indexOf("groups")).toBeLessThan(renderedSectionOrder.indexOf("transversal"));
-  expect(renderedSectionOrder.indexOf("transversal")).toBeLessThan(renderedSectionOrder.indexOf("execution"));
+  expect(renderedSectionOrder.indexOf("route")).toBeLessThan(renderedSectionOrder.indexOf("groups"));
+  expect(renderedSectionOrder.indexOf("groups")).toBeLessThan(renderedSectionOrder.indexOf("execution"));
   expect(renderedSectionOrder.indexOf("execution")).toBeLessThan(renderedSectionOrder.indexOf("budget"));
   await expect(page.getByRole("heading", { name: "Execução detalhada" })).toBeVisible();
   const executionHeading = page.getByRole("heading", { name: "Execução detalhada" });

@@ -395,27 +395,20 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
       add("editorial-classification-valid", "blocking", `${path}.classification`, "Classificação não pertence ao vocabulário da família editorial.");
     }
 
-    const sections = typeof editorial.sections === "object" && editorial.sections !== null
-      ? editorial.sections as Record<string, unknown> : {};
-    for (const rawReference of subjects) {
-      const reference = asReference(rawReference);
-      const subject = resolveRecord(rawReference);
-      if (!reference || !subject) continue;
-      const conflict = (field: string, canonicalValue: unknown, editorialValue: unknown) => {
-        if (canonicalValue === undefined || editorialValue === undefined) return;
-        const equal = Array.isArray(canonicalValue) || Array.isArray(editorialValue)
-          ? sameStringList(canonicalValue, editorialValue)
-          : sameText(canonicalValue, editorialValue);
-        if (!equal) add("editorial-duplicate-facts", "blocking", `${path}.sections.${field}`, `O campo editorial ${field} diverge do fato canônico em ${reference.type}.`);
-      };
-      if (editorial.type === "FoodEditorial" && reference.type === "FoodExperience") {
-        conflict("ingredients", subject.ingredients, sections.ingredients);
-        conflict("allergens", subject.allergens, sections.allergens);
-        conflict("meal_period", subject.meal_period, sections.meal_period);
-      }
-      if (editorial.type === "RestaurantEditorial" && reference.type === "Restaurant") {
-        conflict("opening_hours", subject.opening_hours_note, sections.opening_hours);
-        conflict("payment_methods", subject.payment_methods, sections.payment_methods);
+    // Area is a domain relationship, not a free-text editorial label.
+    if (editorial.type === "RestaurantEditorial" || editorial.type === "StayEditorial") {
+      const subjectType = editorial.type === "RestaurantEditorial" ? "Restaurant" : "Stay";
+      for (const subjectReference of subjects) {
+        const reference = asReference(subjectReference);
+        const subject = resolveRecord(subjectReference);
+        if (!reference || reference.type !== subjectType || !subject?.area) continue;
+        const areaReference = asReference(subject.area);
+        const area = resolveRecord(subject.area);
+        if (!areaReference || areaReference.type !== "Place" || !area ||
+            !["district", "neighborhood", "locality"].includes(String(area.place_type))) {
+          add("entity-area-place-type", "blocking", `records[${subject.id}].area`,
+            "A área de restaurante/hospedagem deve referenciar um Place do tipo district, neighborhood ou locality.");
+        }
       }
     }
   }

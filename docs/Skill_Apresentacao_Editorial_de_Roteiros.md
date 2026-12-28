@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.12
+**Versão:** 6.13
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -69,15 +69,16 @@ Usar a progressão editorial comum como referência, adaptando-a apenas quando a
 
 1. Abertura: galeria, título, descrição, quatro chips e sinalização compacta de visto quando houver dado estruturado confiável.
 2. Percurso e mapa: visão geográfica panorâmica e sequência dos destinos.
-3. Agrupamentos: cidades-base, circuitos e regiões, na ordem real do percurso.
-4. Decisão sazonal: comparação e justificativa quando houver análise relevante.
-5. Informações transversais: voos, conexões e requisitos que atravessam agrupamentos.
-6. Execução detalhada: calendário e logística operacional integrada.
-7. Orçamento detalhado.
-8. Preparação e informações práticas.
-9. Fontes e pendências.
+3. Deslocamentos entre etapas: ligações entre cidades-base, circuitos e regiões, apresentadas imediatamente após o mapa e antes do detalhamento das etapas.
+4. Etapas da viagem: cidades-base, circuitos itinerantes e regiões, na ordem real do percurso.
+5. Decisão sazonal: comparação e justificativa quando houver análise relevante.
+6. Informações transversais: voos, conexões e requisitos comuns que não estejam contemplados na seção de deslocamentos entre etapas.
+7. Execução detalhada: calendário e logística operacional integrada.
+8. Orçamento detalhado.
+9. Preparação e informações práticas.
+10. Fontes e pendências.
 
-A ordem pode variar quando a rota ou a tarefa do viajante exigir, mas qualquer desvio deve ter justificativa explícita no inventário conteúdo → apresentação e manter a mesma lógica entre roteiros comparáveis. Não deslocar atrações para depois de gastronomia: dentro de cada cidade-base, atrações e experiências vêm antes de gastronomia; hospedagem e transporte local vêm depois, salvo necessidade operacional documentada.
+A seção “Deslocamentos entre etapas” é parte fixa da arquitetura quando houver ligações interurbanas relevantes: vem logo após “Percurso e mapa” e antes de “Etapas da viagem”. Não a relegar a Informações transversais nem a colocá-la dentro de uma etapa local. A seção pode ser omitida apenas quando não houver deslocamento interurbano pertinente. Qualquer outra variação da ordem exige justificativa explícita no inventário conteúdo → apresentação e deve manter a mesma lógica entre roteiros comparáveis. Não deslocar atrações para depois de gastronomia: dentro de cada cidade-base, atrações e experiências vêm antes de gastronomia; hospedagem e transporte local vêm depois, salvo necessidade operacional documentada.
 
 Antes da edição, produzir uma matriz de ordem com: seção, posição atual, posição esperada, ação (manter/mover/condensar/retirar da publicação) e justificativa. A PR deve registrar a ordem final e os desvios aceitos.
 

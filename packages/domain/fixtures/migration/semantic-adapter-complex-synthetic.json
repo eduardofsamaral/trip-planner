@@ -419,11 +419,6 @@
         "context": "Experiência culinária de teste.",
         "specialties": [
           "Prato Gama"
-        ],
-        "opening_hours": "Todos os dias, 12h–22h (fixture)",
-        "payment_methods": [
-          "cash",
-          "card"
         ]
       }
     },
@@ -463,22 +458,7 @@
       ],
       "summary": "",
       "sections": {
-        "context": "Especialidade inventada para fixture.",
-        "ingredients": [
-          "grão sintético",
-          "ervas"
-        ],
-        "allergens": [
-          "gluten"
-        ],
-        "where_to_find": [
-          {
-            "scope": "trip",
-            "type": "Restaurant",
-            "id": "synthetic-rich:restaurant:beta"
-          }
-        ],
-        "meal_period": "dinner"
+        "context": "Especialidade inventada para fixture."
       }
     },
     {
@@ -1645,11 +1625,6 @@
           "scope": "trip",
           "type": "Restaurant",
           "id": "synthetic-rich:restaurant:beta"
-        },
-        {
-          "scope": "trip",
-          "type": "RestaurantEditorial",
-          "id": "synthetic-rich:editorial:restaurant-beta"
         }
       ],
       "field_mappings": [
@@ -1662,20 +1637,6 @@
               "id": "synthetic-rich:restaurant:beta"
             },
             "path": "/opening_hours_note"
-          },
-          "extract": {
-            "kind": "value"
-          }
-        },
-        {
-          "target": {
-            "kind": "record",
-            "reference": {
-              "scope": "trip",
-              "type": "RestaurantEditorial",
-              "id": "synthetic-rich:editorial:restaurant-beta"
-            },
-            "path": "/sections/opening_hours"
           },
           "extract": {
             "kind": "value"
@@ -1697,11 +1658,6 @@
           "scope": "trip",
           "type": "Restaurant",
           "id": "synthetic-rich:restaurant:beta"
-        },
-        {
-          "scope": "trip",
-          "type": "RestaurantEditorial",
-          "id": "synthetic-rich:editorial:restaurant-beta"
         }
       ],
       "field_mappings": [
@@ -1714,20 +1670,6 @@
               "id": "synthetic-rich:restaurant:beta"
             },
             "path": "/payment_methods"
-          },
-          "extract": {
-            "kind": "value"
-          }
-        },
-        {
-          "target": {
-            "kind": "record",
-            "reference": {
-              "scope": "trip",
-              "type": "RestaurantEditorial",
-              "id": "synthetic-rich:editorial:restaurant-beta"
-            },
-            "path": "/sections/payment_methods"
           },
           "extract": {
             "kind": "value"
@@ -1916,11 +1858,6 @@
           "scope": "trip",
           "type": "FoodExperience",
           "id": "synthetic-rich:food:gamma"
-        },
-        {
-          "scope": "trip",
-          "type": "FoodEditorial",
-          "id": "synthetic-rich:editorial:food-gamma"
         }
       ],
       "field_mappings": [
@@ -1933,20 +1870,6 @@
               "id": "synthetic-rich:food:gamma"
             },
             "path": "/ingredients"
-          },
-          "extract": {
-            "kind": "value"
-          }
-        },
-        {
-          "target": {
-            "kind": "record",
-            "reference": {
-              "scope": "trip",
-              "type": "FoodEditorial",
-              "id": "synthetic-rich:editorial:food-gamma"
-            },
-            "path": "/sections/ingredients"
           },
           "extract": {
             "kind": "value"
@@ -1988,11 +1911,6 @@
           "scope": "trip",
           "type": "FoodExperience",
           "id": "synthetic-rich:food:gamma"
-        },
-        {
-          "scope": "trip",
-          "type": "FoodEditorial",
-          "id": "synthetic-rich:editorial:food-gamma"
         }
       ],
       "field_mappings": [
@@ -2005,20 +1923,6 @@
               "id": "synthetic-rich:food:gamma"
             },
             "path": "/allergens"
-          },
-          "extract": {
-            "kind": "value"
-          }
-        },
-        {
-          "target": {
-            "kind": "record",
-            "reference": {
-              "scope": "trip",
-              "type": "FoodEditorial",
-              "id": "synthetic-rich:editorial:food-gamma"
-            },
-            "path": "/sections/allergens"
           },
           "extract": {
             "kind": "value"
@@ -2050,11 +1954,6 @@
           "scope": "trip",
           "type": "FoodExperience",
           "id": "synthetic-rich:food:gamma"
-        },
-        {
-          "scope": "trip",
-          "type": "FoodEditorial",
-          "id": "synthetic-rich:editorial:food-gamma"
         }
       ],
       "field_mappings": [
@@ -2067,20 +1966,6 @@
               "id": "synthetic-rich:food:gamma"
             },
             "path": "/where_to_find"
-          },
-          "extract": {
-            "kind": "value"
-          }
-        },
-        {
-          "target": {
-            "kind": "record",
-            "reference": {
-              "scope": "trip",
-              "type": "FoodEditorial",
-              "id": "synthetic-rich:editorial:food-gamma"
-            },
-            "path": "/sections/where_to_find"
           },
           "extract": {
             "kind": "value"
@@ -2142,11 +2027,6 @@
           "scope": "trip",
           "type": "FoodExperience",
           "id": "synthetic-rich:food:gamma"
-        },
-        {
-          "scope": "trip",
-          "type": "FoodEditorial",
-          "id": "synthetic-rich:editorial:food-gamma"
         }
       ],
       "field_mappings": [
@@ -2159,20 +2039,6 @@
               "id": "synthetic-rich:food:gamma"
             },
             "path": "/meal_period"
-          },
-          "extract": {
-            "kind": "value"
-          }
-        },
-        {
-          "target": {
-            "kind": "record",
-            "reference": {
-              "scope": "trip",
-              "type": "FoodEditorial",
-              "id": "synthetic-rich:editorial:food-gamma"
-            },
-            "path": "/sections/meal_period"
           },
           "extract": {
             "kind": "value"

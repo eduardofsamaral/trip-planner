@@ -214,3 +214,8 @@
 .stay-card__indicator-notes p { margin: 0; }
 
 .stay-card__indicator-notes strong { color: var(--ds-semantic-color-text-primary); }
+
+
+/* O disclosure encosta ao limite inferior do card, sem padding residual do EntityCard. */
+.entity-card.stay-card { padding-bottom: 0; }
+.stay-card .stay-card__more { margin-bottom: 0; }
