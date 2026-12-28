@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 3.2  
+**Versão:** 3.3  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -563,3 +563,10 @@ A regra abrange todos os 16 roteiros existentes e novos roteiros. Conexões téc
 
 
 **Vocabulário de hospedagem:** usar “noite/noites” para quantidades e indicadores (por exemplo, “5 noites em Cairo”); preservar “pernoite” quando designar o ato ou a necessidade de passar a noite em um local (por exemplo, “pernoite em Midelt”, “exige pernoite no deserto” ou “pernoite logístico”). Não substituir termos de domínio como `overnightCount` e `overnightPlace`.
+
+
+### 3.3 — 27/12/2026: área de hospedagem como relação canônica
+
+- Define `Stay.area` como referência tipada a `Place` do tipo `district`, `neighborhood` ou `locality`.
+- Proíbe `area_label` em `StayEditorial.sections`; o rótulo apresentado no card é resolvido a partir da relação canônica.
+- Preserva em `StayEditorial.sections` apenas conteúdo narrativo próprio da ficha de hospedagem.
