@@ -556,15 +556,15 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Apresentação:** cards compactos em grade responsiva; descrição e indicação de uso visíveis, limitações recolhidas em disclosure. Custos mantêm moeda e escopo explícitos.
 - **Propriedade CSS Astro:** `TransportComparison.css` é a única proprietária das classes `.astro-transport-*`. As antigas famílias `.transport-card*`, `.transport-options` e `.transport-option*` são exclusivas do markup Liquid e permanecem em `assets/main.scss`; não devem voltar a `editorial-contracts.css`.
 
-### Sequência de deslocamentos entre cidades-base
+### IntercityRoute — cartões do percurso geográfico
 
-- **Finalidade:** apresentar os trechos planejados na ordem geográfica real, com identificação das bases, noites e informação logística compacta. Não é um comparador de alternativas.
-- **Dados:** compõe `RouteStage`, `TransportLeg`, referências de `VisitGroup` e `Evidence`. A sequência vem de `RouteStage.sequence`; o vínculo com TransportLeg usa referências explícitas de origem/destino.
-- **Informações:** modalidade e operador quando conhecidos; duração com escopo explícito; distância em km com natureza da medida identificada; alerta operacional curto. Todos os fatos são opcionais e dependem de evidência. A duração porta a porta tem prioridade; duração do trecho é secundária e rotulada separadamente.
-- **Composição compartilhada:** quando houver alternativas equivalentes documentadas para um mesmo trecho, delegar sua comparação ao componente Astro `TransportComparison`. Não duplicar sua API, ordenação, tags ou critérios de comparação.
-- **Limites:** não repetir descrição narrativa das cidades, nem apresentar preços detalhados, horários específicos, endereços de hospedagem ou explicações de atrações. Não inferir dados, estado de reserva ou disponibilidade.
-- **Componente de seção:** `IntercityTransportSection` pode organizar a sequência e apresentar cada trecho; ele não substitui nem bifurca `TransportComparison`. A camada de composição fornece dados resolvidos e o componente não consulta Evidence nem calcula durações/distâncias.
-- **Responsividade e acessibilidade:** preservar a ordem em mobile; omitir campos ausentes; títulos e estados textuais acessíveis; ícones decorativos; sem fileiras de chips para cada critério.
+- **Finalidade:** apresentar, em Percurso e mapa após o mapa, a sequência real de cidades-base, circuitos e conexões, com noites, ícones e informação logística resumida entre as bases.
+- **Componente Astro:** `apps/astro-preview/src/components/IntercityRoute/IntercityRoute.astro`, com CSS próprio em `IntercityRoute.css`. Organiza os cartões-base e o deslocamento de chegada (`incomingTransfer)); não é a seção operacional de transportes.
+- **Dados:** RouteStage determina sequência e origem/destino; TransportLeg fornece modalidade e fatos operacionais; VisitGroup fornece identidade da base/noites; Evidence sustenta dados variáveis. A associação usa referências explícitas, nunca a posição coincidente de arrays.
+- **Informações no percurso:** modalidade e operador quando conhecidos; duração porta a porta preferencial e duração do trecho como secundária, ambas com rótulos inequívocos; distância em km com natureza da medida; alerta operacional curto. Campos são opcionais e só aparecem com evidência.
+- **Limites:** não repetir descrição narrativa das cidades, nem apresentar preços detalhados, horários específicos, endereços de hospedagem, explicações de atrações ou instruções extensas. Não inferir dados, estado de reserva ou disponibilidade.
+- **Comparações:** IntercityRoute não compara alternativas. Alternativas, custos e condições detalhadas permanecem em Execução → Transportes e usam TransportComparison (#513), conforme a #516.
+- **Responsabilidade:** a composição resolve referências e evidências; o componente apenas apresenta a sequência, sem consultar fontes nem calcular durações/distâncias. Preservar a ordem e a leitura responsiva/acessível em mobile.
 
 ### VisitCard e comparação de transporte integrada
 
