@@ -28,18 +28,30 @@ const statusLabels = {
   suggestion: "Sugestão",
 };
 ---
+
 {items.length > 0 && (
-  <section class="excursion-overview" aria-labelledby="excursion-overview-title" data-testid="excursion-overview">
+  <section
+    class="excursion-overview"
+    aria-labelledby="excursion-overview-title"
+    data-testid="excursion-overview"
+  >
     <div class="excursion-overview__heading">
       <h3 id="excursion-overview-title">{title}</h3>
       <p>{description}</p>
     </div>
     <div class="excursion-overview__grid">
       {items.map((item) => (
-        <article class:list={["excursion-overview__card", `excursion-overview__card--${item.statusState}`]} data-testid="excursion-overview-card">
+        <article
+          class:list={["excursion-overview__card", `excursion-overview__card--${item.statusState}`]}
+          data-testid="excursion-overview-card"
+        >
           <div class="excursion-overview__topline">
-            <strong class="excursion-overview__route">{item.origin} → {item.destination} → {item.returnTo ?? item.origin}</strong>
-            {item.durationLabel && <span class="excursion-overview__period">{item.durationLabel}</span>}
+            <strong class="excursion-overview__route">
+              {item.origin} → {item.destination} → {item.returnTo ?? item.origin}
+            </strong>
+            {item.durationLabel && (
+              <span class="excursion-overview__period">{item.durationLabel}</span>
+            )}
           </div>
           <h4>{item.destination}</h4>
           {item.summary && <p>{item.summary}</p>}
