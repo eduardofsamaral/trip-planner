@@ -10,66 +10,179 @@ import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverv
 import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
-const { trip, visitGroups, routeStages, dayPlans, editorialItems, editorialPreviewItems, media, coverage, places, budgetItems } = document;
+const {
+  trip,
+  visitGroups,
+  routeStages,
+  dayPlans,
+  editorialItems,
+  editorialPreviewItems,
+  media,
+  coverage,
+  places,
+  budgetItems,
+} = document;
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
-const excursionOverviewItems = dayTrips.map((item) => ({ id: item.id, origin: item.parentGroupTitle ?? "Base de origem", destination: item.title, returnTo: item.parentGroupTitle ?? "Base de origem", durationLabel: item.durationLabel, summary: item.notes, statusState: item.statusState ?? "suggestion", href: `#day-trip-${item.id}` }));
+const excursionOverviewItems = dayTrips.map((item) => ({
+  id: item.id,
+  origin: item.parentGroupTitle ?? "Base de origem",
+  destination: item.title,
+  returnTo: item.parentGroupTitle ?? "Base de origem",
+  durationLabel: item.durationLabel,
+  summary: item.notes,
+  statusState: item.statusState ?? "suggestion",
+  href: `#day-trip-${item.id}`,
+}));
 const excursionCardItems = dayTrips.map((group) => {
   const base = bases.find((candidate) => candidate.id === group.parentGroupId);
   const basePlaceId = base?.places[0]?.id ?? "";
-  const relatedDays = dayPlans.filter((day) => day.base?.id === basePlaceId && day.kind === "excursion");
-  const activityIds = relatedDays.flatMap((day) => day.entries.filter((entry) => entry.kind === "activity" && entry.activityType === "excursion").map((entry) => entry.id));
-  const excursionPlaceIds = relatedDays.flatMap((day) => day.entries.filter((entry) => entry.kind === "excursion").flatMap((entry) => entry.destinations.map((place) => place.id)));
-  const relatedAttractions = attractionItems.filter((item) => (Array.isArray(item.subject_refs) ? item.subject_refs : []).some((ref) =>
-    (ref.type === "Activity" && activityIds.includes(ref.id)) || (ref.type === "Place" && excursionPlaceIds.includes(ref.id))));
-  const placeIds = [...new Set(relatedAttractions.flatMap((item) => (Array.isArray(item.subject_refs) ? item.subject_refs : []).filter((ref) => ref.type === "Place").map((ref) => ref.id)))];
+  const relatedDays = dayPlans.filter(
+    (day) => day.base?.id === basePlaceId && day.kind === "excursion",
+  );
+  const activityIds = relatedDays.flatMap((day) =>
+    day.entries
+      .filter((entry) => entry.kind === "activity" && entry.activityType === "excursion")
+      .map((entry) => entry.id),
+  );
+  const excursionPlaceIds = relatedDays.flatMap((day) =>
+    day.entries
+      .filter((entry) => entry.kind === "excursion")
+      .flatMap((entry) => entry.destinations.map((place) => place.id)),
+  );
+  const relatedAttractions = attractionItems.filter((item) =>
+    (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
+      (ref) =>
+        (ref.type === "Activity" && activityIds.includes(ref.id)) ||
+        (ref.type === "Place" && excursionPlaceIds.includes(ref.id)),
+    ),
+  );
+  const placeIds = [
+    ...new Set(
+      relatedAttractions.flatMap((item) =>
+        (Array.isArray(item.subject_refs) ? item.subject_refs : [])
+          .filter((ref) => ref.type === "Place")
+          .map((ref) => ref.id),
+      ),
+    ),
+  ];
   const destinationIds = placeIds.length ? placeIds : group.places.map((place) => place.id);
-  const destinations = destinationIds.map((id) => {
-    const place = places.find((candidate) => candidate.id === id);
-    const attractions = relatedAttractions.filter((item) => (Array.isArray(item.subject_refs) ? item.subject_refs : []).some((ref) => ref.type === "Place" && ref.id === id));
-    return place ? { id, name: place.name, attractions } : undefined;
-  }).filter((place): place is NonNullable<typeof place> => Boolean(place));
+  const destinations = destinationIds
+    .map((id) => {
+      const place = places.find((candidate) => candidate.id === id);
+      const attractions = relatedAttractions.filter((item) =>
+        (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
+          (ref) => ref.type === "Place" && ref.id === id,
+        ),
+      );
+      return place ? { id, name: place.name, attractions } : undefined;
+    })
+    .filter((place): place is NonNullable<typeof place> => Boolean(place));
   const relatedEntries = relatedDays.flatMap((day) => day.entries);
-  const transportLabel = relatedEntries.map((entry) => entry.kind === "excursion" ? (entry.transportMode ? (({ flight: "Aéreo", bus: "Ônibus", train: "Trem", car: "Carro", ferry: "Balsa", boat: "Barco", walk: "A pé", transfer: "Transfer" } as Record<string, string>)[entry.transportMode] ?? entry.transportMode) : undefined) : entry.kind === "activity" && entry.activityType === "excursion" ? entry.notes : undefined).filter(Boolean).join(" · ");
-  return { id: group.id, title: group.title, origin: base?.title ?? group.parentGroupTitle ?? "Base de origem", originId: basePlaceId,
-    destinations: destinations.length ? destinations : group.places.map((place) => ({ id: place.id, name: place.name, attractions: [] })),
-    durationLabel: group.durationLabel, transportLabel: transportLabel || undefined, summary: group.notes, statusState: group.statusState ?? "suggestion" };
+  const transportLabel = relatedEntries
+    .map((entry) =>
+      entry.kind === "excursion"
+        ? entry.transportMode
+          ? ((
+              {
+                flight: "Aéreo",
+                bus: "Ônibus",
+                train: "Trem",
+                car: "Carro",
+                ferry: "Balsa",
+                boat: "Barco",
+                walk: "A pé",
+                transfer: "Transfer",
+              } as Record<string, string>
+            )[entry.transportMode] ?? entry.transportMode)
+          : undefined
+        : entry.kind === "activity" && entry.activityType === "excursion"
+          ? entry.notes
+          : undefined,
+    )
+    .filter(Boolean)
+    .join(" · ");
+  return {
+    id: group.id,
+    title: group.title,
+    origin: base?.title ?? group.parentGroupTitle ?? "Base de origem",
+    originId: basePlaceId,
+    destinations: destinations.length
+      ? destinations
+      : group.places.map((place) => ({ id: place.id, name: place.name, attractions: [] })),
+    durationLabel: group.durationLabel,
+    transportLabel: transportLabel || undefined,
+    summary: group.notes,
+    statusState: group.statusState ?? "suggestion",
+  };
 });
 const transitConnections = visitGroups.filter((item) => item.groupType === "transit_connection");
 const hero = media.find((item) => item.id === "egypt-2027:media-usage:cover");
-const gallery = media.filter((item) => item.role === "gallery" && (item.position ?? 0) > 1).sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
+const gallery = media
+  .filter((item) => item.role === "gallery" && (item.position ?? 0) > 1)
+  .sort((a, b) => (a.position ?? 0) - (b.position ?? 0));
 const cityEditorialItems = editorialItems.filter((item) => item.type === "CityEditorial");
-const transversalItems = editorialItems.filter((item) => ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)));
+const transversalItems = editorialItems.filter((item) =>
+  ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)),
+);
 const cityBasePanels = bases.map((base) => {
   const basePlaceId = base.places[0]?.id;
-  const city = cityEditorialItems.find((item) =>
-    Array.isArray(item.subject_refs) && item.subject_refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id)
-  ) ?? cityEditorialItems.find((item) =>
-    Array.isArray(item.subject_refs) && item.subject_refs.some((ref) => ref.type === "Place" && ref.id === basePlaceId)
-  ) ?? cityEditorialItems.find((item) => item.title === base.title);
+  const city =
+    cityEditorialItems.find(
+      (item) =>
+        Array.isArray(item.subject_refs) &&
+        item.subject_refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id),
+    ) ??
+    cityEditorialItems.find(
+      (item) =>
+        Array.isArray(item.subject_refs) &&
+        item.subject_refs.some((ref) => ref.type === "Place" && ref.id === basePlaceId),
+    ) ??
+    cityEditorialItems.find((item) => item.title === base.title);
   const attractions = attractionItems.filter((item) => {
     const refs = Array.isArray(item.subject_refs) ? item.subject_refs : [];
     const activityIds = refs.filter((ref) => ref.type === "Activity").map((ref) => ref.id);
-    const dayBaseMatch = dayPlans.some((day) => day.base?.id === basePlaceId && day.entries.some((entry) => activityIds.includes(entry.id)));
+    const dayBaseMatch = dayPlans.some(
+      (day) =>
+        day.base?.id === basePlaceId && day.entries.some((entry) => activityIds.includes(entry.id)),
+    );
     const placeIds = refs.filter((ref) => ref.type === "Place").map((ref) => ref.id);
-    const parentMatch = places.some((place) => placeIds.includes(place.id) && place.parentId === basePlaceId);
-    const excursionMatch = dayTrips.some((group) => group.parentGroupId === base.id && group.places.some((place) => placeIds.includes(place.id)));
-    const excursionActivity = activityIds.some((id) => domainRecords.some((record) => record.type === "Activity" && record.id === id && record.activity_type === "excursion"));
+    const parentMatch = places.some(
+      (place) => placeIds.includes(place.id) && place.parentId === basePlaceId,
+    );
+    const excursionMatch = dayTrips.some(
+      (group) =>
+        group.parentGroupId === base.id &&
+        group.places.some((place) => placeIds.includes(place.id)),
+    );
+    const excursionActivity = activityIds.some((id) =>
+      domainRecords.some(
+        (record) =>
+          record.type === "Activity" && record.id === id && record.activity_type === "excursion",
+      ),
+    );
     return (dayBaseMatch || parentMatch || excursionMatch) && !excursionActivity;
   });
   const refsOf = (candidate: Record<string, any>): Array<{ type: string; id: string }> =>
-    Array.isArray(candidate.subject_refs) ? candidate.subject_refs :
-    Array.isArray(candidate.subjectRefs) ? candidate.subjectRefs : [];
+    Array.isArray(candidate.subject_refs)
+      ? candidate.subject_refs
+      : Array.isArray(candidate.subjectRefs)
+        ? candidate.subjectRefs
+        : [];
   const localDomainItems = transversalItems.filter((item) => {
     const refs = refsOf(item);
     if (refs.some((ref) => ref.type === "Place" && ref.id === basePlaceId)) return true;
     if (item.type === "FoodEditorial") {
       const foodRef = refs.find((ref) => ref.type === "FoodExperience");
       const byReference = foodRef
-        ? domainRecords.find((record) => record.type === "FoodExperience" && record.id === foodRef.id)
+        ? domainRecords.find(
+            (record) => record.type === "FoodExperience" && record.id === foodRef.id,
+          )
         : undefined;
-      const foodByName = domainRecords.filter((record) => record.type === "FoodExperience" && record.name === item.title);
+      const foodByName = domainRecords.filter(
+        (record) => record.type === "FoodExperience" && record.name === item.title,
+      );
       const food = byReference ?? (foodByName.length === 1 ? foodByName[0] : undefined);
       const whereToFind = Array.isArray(food?.where_to_find) ? food.where_to_find : [];
       const restaurantIds = whereToFind
@@ -77,9 +190,11 @@ const cityBasePanels = bases.map((base) => {
         .map((ref: Record<string, unknown>) => String(ref.id));
       return editorialItems.some((candidate) => {
         const candidateRefs = refsOf(candidate);
-        return candidate.type === "RestaurantEditorial" &&
+        return (
+          candidate.type === "RestaurantEditorial" &&
           candidateRefs.some((ref) => restaurantIds.includes(ref.id)) &&
-          candidateRefs.some((ref) => ref.type === "Place" && ref.id === basePlaceId);
+          candidateRefs.some((ref) => ref.type === "Place" && ref.id === basePlaceId)
+        );
       });
     }
     return false;
@@ -115,15 +230,20 @@ const intercityRouteItems: IntercityRouteItem[] = [
       icon: routeIconByCity[base.title] ?? "📍",
     };
     const stage = routeStages[index];
-    return stage ? [card, {
-      kind: "transfer",
-      id: stage.id,
-      title: `${stage.from.name} → ${stage.to.name}`,
-      route: `${stage.from.name} → ${stage.to.name}`,
-      label: "Deslocamento",
-      icon: stage.notes?.toLowerCase().includes("trem") ? "🚆" : "✈️",
-      detail: stage.notes,
-    }] : [card];
+    return stage
+      ? [
+          card,
+          {
+            kind: "transfer",
+            id: stage.id,
+            title: `${stage.from.name} → ${stage.to.name}`,
+            route: `${stage.from.name} → ${stage.to.name}`,
+            label: "Deslocamento",
+            icon: stage.notes?.toLowerCase().includes("trem") ? "🚆" : "✈️",
+            detail: stage.notes,
+          },
+        ]
+      : [card];
   }),
   ...transitConnections.map((connection): IntercityRouteItem => ({
     kind: "connection",
@@ -137,57 +257,100 @@ const intercityRouteItems: IntercityRouteItem[] = [
 const routeMapPoints = routeSequenceGroups.flatMap((group) => {
   const place = places.find((candidate) => candidate.id === group.places[0]?.id);
   if (!place?.coordinates) return [];
-  return [{ name: group.title, lat: place.coordinates.latitude, lon: place.coordinates.longitude, note: group.notes ?? "" }];
+  return [
+    {
+      name: group.title,
+      lat: place.coordinates.latitude,
+      lon: place.coordinates.longitude,
+      note: group.notes ?? "",
+    },
+  ];
 });
 const optionalMapPlace = places.find((place) => place.id === "place:attraction:abu-simbel");
 const routeMap = {
-  description: "Rota principal: Cairo/Gizé → Aswan → Luxor → Cairo. Abu Simbel é uma excursão incluída no roteiro, com retorno à base de Aswan.",
+  description:
+    "Rota principal: Cairo/Gizé → Aswan → Luxor → Cairo. Abu Simbel é uma excursão incluída no roteiro, com retorno à base de Aswan.",
   sequence: routeSequenceGroups.map((group) => group.title),
   route: routeMapPoints.map((point) => [point.lat, point.lon]),
   points: [
     ...routeMapPoints,
-    ...(optionalMapPlace?.coordinates ? [{ name: optionalMapPlace.name, lat: optionalMapPlace.coordinates.latitude, lon: optionalMapPlace.coordinates.longitude, note: "Excursão incluída no roteiro desde Aswan; transporte contratado em separado." }] : [])
-  ]
+    ...(optionalMapPlace?.coordinates
+      ? [
+          {
+            name: optionalMapPlace.name,
+            lat: optionalMapPlace.coordinates.latitude,
+            lon: optionalMapPlace.coordinates.longitude,
+            note: "Excursão incluída no roteiro desde Aswan; transporte contratado em separado.",
+          },
+        ]
+      : []),
+  ],
 };
 const budgetSummary = document.budgetSummary as Record<string, any> | undefined;
 const budgetCategoryTotals = document.budgetCategoryTotals;
 const budget = budgetSummary;
-const budgetPartySize = typeof budgetSummary?.party_size === "number" ? `${budgetSummary.party_size} pessoas` : undefined;
-const plannedStayGroups = visitGroups.filter((group) => ["base", "transit_connection", "independent_overnight"].includes(group.groupType) && (group.overnightCount ?? 0) > 0);
+const budgetPartySize =
+  typeof budgetSummary?.party_size === "number" ? `${budgetSummary.party_size} pessoas` : undefined;
+const plannedStayGroups = visitGroups.filter(
+  (group) =>
+    ["base", "transit_connection", "independent_overnight"].includes(group.groupType) &&
+    (group.overnightCount ?? 0) > 0,
+);
 const totalNights = plannedStayGroups.reduce((sum, group) => sum + (group.overnightCount ?? 0), 0);
 const formatDate = (value?: string) => {
   if (!value) return "Data flexível";
   const [year, month, day] = value.split("-").map(Number);
-  return new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", year: "numeric", timeZone: "UTC" })
-    .format(new Date(Date.UTC(year, month - 1, day)));
+  return new Intl.DateTimeFormat("pt-BR", {
+    day: "2-digit",
+    month: "short",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(Date.UTC(year, month - 1, day)));
 };
 const formatPeriod = (start?: string, end?: string) => {
   if (!start || !end) return "Datas flexíveis";
   const format = (value: string) => {
     const [year, month, day] = value.split("-").map(Number);
     return new Intl.DateTimeFormat("pt-BR", { day: "2-digit", month: "short", timeZone: "UTC" })
-      .format(new Date(Date.UTC(year, month - 1, day))).replace(" de ", " ");
+      .format(new Date(Date.UTC(year, month - 1, day)))
+      .replace(" de ", " ");
   };
   return `Entre ${format(start)} e ${format(end)} ${end.slice(0, 4)}`;
 };
 const formatBudgetRange = (min: unknown, max: unknown) => {
   if (typeof min !== "number" || typeof max !== "number") return "Não consolidado";
-  if (budget?.status !== "complete" || typeof budget.amount_min !== "number" || typeof budget.amount_max !== "number") return "Não consolidado";
+  if (
+    budget?.status !== "complete" ||
+    typeof budget.amount_min !== "number" ||
+    typeof budget.amount_max !== "number"
+  )
+    return "Não consolidado";
   const currency = String(budget?.base_currency ?? "BRL");
   const currencySymbol = new Intl.NumberFormat("pt-BR", { style: "currency", currency })
-    .formatToParts(0).filter((part) => part.type === "currency").map((part) => part.value).join("");
+    .formatToParts(0)
+    .filter((part) => part.type === "currency")
+    .map((part) => part.value)
+    .join("");
   const amount = new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 });
   return `${currencySymbol} ${amount.format(min)}–${amount.format(max)}`;
 };
 const statusLabel = document.status === "partial" ? "Preview parcial" : document.status;
-const transportModeLabel = (value?: string) => ({
-  flight: "Aéreo",
-  bus: "Ônibus",
-  train: "Trem",
-  car: "Carro",
-  ferry: "Barco",
-}[value ?? ""] ?? value ?? "");
----<BaseLayout title="Egito — Preview Astro | Atlas Pessoal de Viagens" description="Preview técnico do roteiro do Egito usando dados canônicos e composição editorial isolada.">
+const transportModeLabel = (value?: string) =>
+  ({
+    flight: "Aéreo",
+    bus: "Ônibus",
+    train: "Trem",
+    car: "Carro",
+    ferry: "Barco",
+  })[value ?? ""] ??
+  value ??
+  "";
+---
+
+<BaseLayout
+  title="Egito — Preview Astro | Atlas Pessoal de Viagens"
+  description="Preview técnico do roteiro do Egito usando dados canônicos e composição editorial isolada."
+>
   <div>
     {document.status === "withheld" ? (
       <main class="trip-page trip-page--egypt withheld">
@@ -198,48 +361,157 @@ const transportModeLabel = (value?: string) => ({
     ) : (
       <TripPageTemplate pageClass="trip-page--egypt" testId="egypt-preview">
         <Fragment slot="opening">
-        <section class="trip-hero" aria-labelledby="trip-title">
-          <div class="trip-hero__copy">
-            <p class="trip-hero__eyebrow">Atlas pessoal de viagens · Norte da África</p>
-            <h1 id="trip-title">{trip.title}</h1>
-            <p class="trip-hero__subtitle">Entre as pirâmides e o Vale do Nilo</p>
-            <p class="trip-hero__summary">Uma rota pelo Cairo, Aswan e Luxor, com o Nilo como eixo e visitas organizadas a partir de bases definidas.</p>
-            <div class="trip-summary-chips" aria-label="Resumo da viagem">
-              <span class="atlas-chip" data-summary-chip="period" role="group" aria-label={formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}><img class="atlas-chip__icon" src="/trip-planner/assets/icons/calendar-check.svg" alt="" aria-hidden="true" /><strong class="atlas-chip__value">{formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}</strong></span>
-              <span class="atlas-chip" data-summary-chip="nights" role="group" aria-label={`${totalNights} noites`}><img class="atlas-chip__icon" src="/trip-planner/assets/icons/moon.svg" alt="" aria-hidden="true" /><strong class="atlas-chip__value">{totalNights} noites</strong></span>
-              <span class="atlas-chip" data-summary-chip="stays" role="group" aria-label={`${plannedStayGroups.length} hospedagens`}><img class="atlas-chip__icon" src="/trip-planner/assets/icons/bed.svg" alt="" aria-hidden="true" /><strong class="atlas-chip__value">{plannedStayGroups.length} hospedagens</strong></span>
-              <span class="atlas-chip" data-summary-chip="budget" role="group" aria-label={budget ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · ${budgetPartySize ?? "grupo"}` : "Orçamento não consolidado"}><img class="atlas-chip__icon" src="/trip-planner/assets/icons/price-tag.svg" alt="" aria-hidden="true" /><strong class="atlas-chip__value">{budget ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · ${budgetPartySize ?? "grupo"}` : "Não consolidado"}</strong></span>
+          <section class="trip-hero" aria-labelledby="trip-title">
+            <div class="trip-hero__copy">
+              <p class="trip-hero__eyebrow">Atlas pessoal de viagens · Norte da África</p>
+              <h1 id="trip-title">{trip.title}</h1>
+              <p class="trip-hero__subtitle">Entre as pirâmides e o Vale do Nilo</p>
+              <p class="trip-hero__summary">
+                Uma rota pelo Cairo, Aswan e Luxor, com o Nilo como eixo e visitas organizadas a
+                partir de bases definidas.
+              </p>
+              <div class="trip-summary-chips" aria-label="Resumo da viagem">
+                <span
+                  class="atlas-chip"
+                  data-summary-chip="period"
+                  role="group"
+                  aria-label={formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}
+                >
+                  <img
+                    class="atlas-chip__icon"
+                    src="/trip-planner/assets/icons/calendar-check.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <strong class="atlas-chip__value">
+                    {formatPeriod(trip.travelWindow?.start, trip.travelWindow?.end)}
+                  </strong>
+                </span>
+                <span
+                  class="atlas-chip"
+                  data-summary-chip="nights"
+                  role="group"
+                  aria-label={`${totalNights} noites`}
+                >
+                  <img
+                    class="atlas-chip__icon"
+                    src="/trip-planner/assets/icons/moon.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <strong class="atlas-chip__value">{totalNights} noites</strong>
+                </span>
+                <span
+                  class="atlas-chip"
+                  data-summary-chip="stays"
+                  role="group"
+                  aria-label={`${plannedStayGroups.length} hospedagens`}
+                >
+                  <img
+                    class="atlas-chip__icon"
+                    src="/trip-planner/assets/icons/bed.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <strong class="atlas-chip__value">{plannedStayGroups.length} hospedagens</strong>
+                </span>
+                <span
+                  class="atlas-chip"
+                  data-summary-chip="budget"
+                  role="group"
+                  aria-label={
+                    budget
+                      ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · ${budgetPartySize ?? "grupo"}`
+                      : "Orçamento não consolidado"
+                  }
+                >
+                  <img
+                    class="atlas-chip__icon"
+                    src="/trip-planner/assets/icons/price-tag.svg"
+                    alt=""
+                    aria-hidden="true"
+                  />
+                  <strong class="atlas-chip__value">
+                    {budget
+                      ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · ${budgetPartySize ?? "grupo"}`
+                      : "Não consolidado"}
+                  </strong>
+                </span>
+              </div>
             </div>
-          </div>
-          {hero && (
-            <div class="trip-gallery" aria-label="Galeria do roteiro">
-              <figure class="trip-gallery__item trip-gallery__item--lead">
-                <img src={hero.uri} alt={hero.alt} loading="eager" fetchpriority="high" />
-                <figcaption><strong>{hero.caption}</strong><small>{hero.credit}{hero.license ? " · " + hero.license : ""}</small></figcaption>
-              </figure>
-              {gallery.map((image) => (
-                <figure class="trip-gallery__item">
-                  <img src={image.uri} alt={image.alt} loading="lazy" />
-                  <figcaption><strong>{image.caption}</strong><small>{image.credit}{image.license ? " · " + image.license : ""}</small></figcaption>
+            {hero && (
+              <div class="trip-gallery" aria-label="Galeria do roteiro">
+                <figure class="trip-gallery__item trip-gallery__item--lead">
+                  <img src={hero.uri} alt={hero.alt} loading="eager" fetchpriority="high" />
+                  <figcaption>
+                    <strong>{hero.caption}</strong>
+                    <small>
+                      {hero.credit}
+                      {hero.license ? " · " + hero.license : ""}
+                    </small>
+                  </figcaption>
                 </figure>
-              ))}
-            </div>
-          )}
-        </section>
+                {gallery.map((image) => (
+                  <figure class="trip-gallery__item">
+                    <img src={image.uri} alt={image.alt} loading="lazy" />
+                    <figcaption>
+                      <strong>{image.caption}</strong>
+                      <small>
+                        {image.credit}
+                        {image.license ? " · " + image.license : ""}
+                      </small>
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            )}
+          </section>
 
-        <aside class="trip-hero__status" aria-labelledby="preview-status-title" data-testid="preview-status">
-          <p class="trip-status-tag" id="preview-status-title">{statusLabel} · Ambiente de validação</p>
-          <p>Este preview é composto pelo Publication Plan estruturado. {coverage.migratedEditorialUnitCount} fichas editoriais migradas são exibidas; {coverage.pendingEditorialUnitCount} unidades declaradas permanecem pendentes. O inventário editorial continua {coverage.inventoryStatus === "complete" ? "completo" : "incompleto"}; conteúdo ainda não mapeado não é tratado como concluído nem publicado.</p>
-          <p class="trip-facts__note">{coverage.publicEditorialUnitCount} unidades editoriais públicas previstas · {coverage.migratedEditorialUnitCount} migradas · {coverage.pendingEditorialUnitCount} pendentes · {coverage.excludedEditorialUnitCount} excluídas com justificativa.</p>
-        </aside>
-
-
+          <aside
+            class="trip-hero__status"
+            aria-labelledby="preview-status-title"
+            data-testid="preview-status"
+          >
+            <p class="trip-status-tag" id="preview-status-title">
+              {statusLabel} · Ambiente de validação
+            </p>
+            <p>
+              Este preview é composto pelo Publication Plan estruturado.{" "}
+              {coverage.migratedEditorialUnitCount} fichas editoriais migradas são exibidas;{" "}
+              {coverage.pendingEditorialUnitCount} unidades declaradas permanecem pendentes. O
+              inventário editorial continua{" "}
+              {coverage.inventoryStatus === "complete" ? "completo" : "incompleto"}; conteúdo ainda
+              não mapeado não é tratado como concluído nem publicado.
+            </p>
+            <p class="trip-facts__note">
+              {coverage.publicEditorialUnitCount} unidades editoriais públicas previstas ·{" "}
+              {coverage.migratedEditorialUnitCount} migradas · {coverage.pendingEditorialUnitCount}{" "}
+              pendentes · {coverage.excludedEditorialUnitCount} excluídas com justificativa.
+            </p>
+          </aside>
         </Fragment>
         <Fragment slot="route">
           <section class="trip-route" aria-labelledby="map-title">
-            <div class="catalog-heading"><div><h2 id="map-title">Percurso e mapa</h2><p>{routeMap.description}</p></div></div>
-            <div class="trip-map" id="trip-map" data-map={JSON.stringify(routeMap)} role="region" aria-label="Mapa interativo da rota e das cidades-base">
-              <div class="trip-map__fallback"><p><strong>Sequência geográfica:</strong> {routeMap.sequence.join(" → ")}</p><p>Abu Simbel aparece separadamente como excursão opcional desde Aswan.</p><p>O mapa interativo requer JavaScript e conexão para carregar a cartografia.</p></div>
+            <div class="catalog-heading">
+              <div>
+                <h2 id="map-title">Percurso e mapa</h2>
+                <p>{routeMap.description}</p>
+              </div>
+            </div>
+            <div
+              class="trip-map"
+              id="trip-map"
+              data-map={JSON.stringify(routeMap)}
+              role="region"
+              aria-label="Mapa interativo da rota e das cidades-base"
+            >
+              <div class="trip-map__fallback">
+                <p>
+                  <strong>Sequência geográfica:</strong> {routeMap.sequence.join(" → ")}
+                </p>
+                <p>Abu Simbel aparece separadamente como excursão opcional desde Aswan.</p>
+                <p>O mapa interativo requer JavaScript e conexão para carregar a cartografia.</p>
+              </div>
             </div>
           </section>
 
@@ -248,74 +520,178 @@ const transportModeLabel = (value?: string) => ({
           <section class="trip-route" aria-labelledby="intercity-title">
             <div class="trip-route__heading">
               <div>
-                
                 <h2 id="intercity-title">Deslocamento entre etapas</h2>
-                <p>Conexões entre as cidades-base e a etapa logística de retorno, conforme os dados canônicos.</p>
+                <p>
+                  Conexões entre as cidades-base e a etapa logística de retorno, conforme os dados
+                  canônicos.
+                </p>
               </div>
             </div>
-            <IntercityRoute items={intercityRouteItems} label="Sequência geográfica de cidades-base e deslocamentos no Egito" />
+            <IntercityRoute
+              items={intercityRouteItems}
+              label="Sequência geográfica de cidades-base e deslocamentos no Egito"
+            />
           </section>
-
         </Fragment>
         <Fragment slot="groups">
-        <section class="trip-route" aria-labelledby="bases-title">
-          <div class="catalog-heading"><div><h2 id="bases-title">Cidades-base</h2><p>Selecione uma cidade-base para consultar seu contexto, atrações e experiências relacionadas.</p></div></div>
-          <div data-tabs="city-navigation">
-            <div class="tabs__list" hidden role="tablist" aria-label="Cidades-base do roteiro">
+          <section class="trip-route" aria-labelledby="bases-title">
+            <div class="catalog-heading">
+              <div>
+                <h2 id="bases-title">Cidades-base</h2>
+                <p>
+                  Selecione uma cidade-base para consultar seu contexto, atrações e experiências
+                  relacionadas.
+                </p>
+              </div>
+            </div>
+            <div data-tabs="city-navigation">
+              <div class="tabs__list" hidden role="tablist" aria-label="Cidades-base do roteiro">
+                {cityBasePanels.map((base, index) => {
+                  const tabId = base.id.split(":").pop();
+                  return (
+                    <button
+                      class="tabs__tab"
+                      id={`city-base-tab-${tabId}`}
+                      type="button"
+                      role="tab"
+                      data-tab-trigger={tabId}
+                      aria-controls={`city-base-panel-${tabId}`}
+                      aria-selected={index === 0 ? "true" : "false"}
+                      tabindex={index === 0 ? 0 : -1}
+                    >
+                      {base.title}
+                    </button>
+                  );
+                })}
+              </div>
               {cityBasePanels.map((base, index) => {
                 const tabId = base.id.split(":").pop();
-                return <button class="tabs__tab" id={`city-base-tab-${tabId}`} type="button" role="tab" data-tab-trigger={tabId} aria-controls={`city-base-panel-${tabId}`} aria-selected={index === 0 ? "true" : "false"} tabindex={index === 0 ? 0 : -1}>{base.title}</button>;
+                return (
+                  <section
+                    class="trip-city-section tabs__panel"
+                    id={`city-base-panel-${tabId}`}
+                    data-tab-panel={tabId}
+                    aria-labelledby={`city-base-tab-${tabId}`}
+                  >
+                    <header class="trip-city-chapter">
+                      <div class="trip-city-chapter__topline">
+                        <p class="trip-city-chapter__eyebrow">
+                          Cidade-base · {String(index + 1).padStart(2, "0")}
+                        </p>
+                        <span class="trip-city-chapter__nights">
+                          {base.overnightCount ?? 0} noites
+                        </span>
+                      </div>
+                      <div class="trip-city-chapter__identity">
+                        <div class="trip-city-chapter__copy">
+                          <h3>{base.title}</h3>
+                          <p>{base.notes}</p>
+                        </div>
+                      </div>
+                    </header>
+                    {base.editorialItems.length > 0 && (
+                      <div data-testid="editorial-content">
+                        <EditorialSections
+                          items={base.editorialItems}
+                          media={media as Array<Record<string, any>>}
+                          budgetItems={budgetItems as Array<Record<string, any>>}
+                          sections={publicationPlan.sections.filter((section) =>
+                            ["city-context", "attractions"].includes(section.id),
+                          )}
+                          domainRecords={domainRecords}
+                          compactCityHeader={true}
+                        />
+                      </div>
+                    )}
+                    {excursionCardItems.some((item) => item.originId === base.places[0]?.id) && (
+                      <ExcursionCards
+                        items={excursionCardItems.filter(
+                          (item) => item.originId === base.places[0]?.id,
+                        )}
+                        media={media as Array<Record<string, any>>}
+                        budgetItems={budgetItems as Array<Record<string, any>>}
+                        sections={publicationPlan.sections.filter(
+                          (section) => section.id === "attractions",
+                        )}
+                        domainRecords={domainRecords}
+                      />
+                    )}
+                    {base.editorialItems.length > 0 && (
+                      <EditorialSections
+                        items={base.editorialItems}
+                        media={media as Array<Record<string, any>>}
+                        budgetItems={budgetItems as Array<Record<string, any>>}
+                        sections={publicationPlan.sections.filter((section) =>
+                          ["gastronomy", "restaurants", "accommodation"].includes(section.id),
+                        )}
+                        domainRecords={domainRecords}
+                        compactCityHeader={true}
+                      />
+                    )}
+                  </section>
+                );
               })}
             </div>
-            {cityBasePanels.map((base, index) => {
-              const tabId = base.id.split(":").pop();
-              return (
-                <section class="trip-city-section tabs__panel" id={`city-base-panel-${tabId}`} data-tab-panel={tabId} aria-labelledby={`city-base-tab-${tabId}`}>
-                  <header class="trip-city-chapter">
-                    <div class="trip-city-chapter__topline"><p class="trip-city-chapter__eyebrow">Cidade-base · {String(index + 1).padStart(2, "0")}</p><span class="trip-city-chapter__nights">{base.overnightCount ?? 0} noites</span></div>
-                    <div class="trip-city-chapter__identity"><div class="trip-city-chapter__copy"><h3>{base.title}</h3><p>{base.notes}</p></div></div>
-                  </header>
-                  {base.editorialItems.length > 0 && <div data-testid="editorial-content"><EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["city-context", "attractions"].includes(section.id))} domainRecords={domainRecords} compactCityHeader={true} /></div>}
-                  {excursionCardItems.some((item) => item.originId === base.places[0]?.id) && <ExcursionCards items={excursionCardItems.filter((item) => item.originId === base.places[0]?.id)} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => section.id === "attractions")} domainRecords={domainRecords} />}
-                  {base.editorialItems.length > 0 && <EditorialSections items={base.editorialItems} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections.filter((section) => ["gastronomy", "restaurants", "accommodation"].includes(section.id))} domainRecords={domainRecords} compactCityHeader={true} />}
-                </section>
-              );
-            })}
-          </div>
-        </section>
-
-
+          </section>
         </Fragment>
-        <Fragment slot="transversal">
-        </Fragment>
+        <Fragment slot="transversal" />
         <Fragment slot="execution">
-        <section class="trip-route" aria-labelledby="calendar-title">
-          <div class="catalog-heading">
-            <div><h2 id="calendar-title">Execução detalhada</h2><p>Calendário da viagem: sequência diária organizada por base, deslocamentos e excursões.</p></div>
-          </div>
-          <DailyTimeline days={dayPlans} formatDate={formatDate} transportModeLabel={transportModeLabel} />
-        </section>
-
-
+          <section class="trip-route" aria-labelledby="calendar-title">
+            <div class="catalog-heading">
+              <div>
+                <h2 id="calendar-title">Execução detalhada</h2>
+                <p>
+                  Calendário da viagem: sequência diária organizada por base, deslocamentos e
+                  excursões.
+                </p>
+              </div>
+            </div>
+            <DailyTimeline
+              days={dayPlans}
+              formatDate={formatDate}
+              transportModeLabel={transportModeLabel}
+            />
+          </section>
         </Fragment>
         <Fragment slot="budget">
-        {budgetSummary && (
-          <TripBudgetSummary summary={budgetSummary as any} categoryTotals={budgetCategoryTotals} />
-        )}
+          {budgetSummary && (
+            <TripBudgetSummary
+              summary={budgetSummary as any}
+              categoryTotals={budgetCategoryTotals}
+            />
+          )}
         </Fragment>
         <Fragment slot="diagnostics">
-          <p class="trip-facts__note" data-testid="visa-migration-gap">A sinalização de visto na abertura aguarda a migração dos requisitos documentais para dados estruturados; a informação legada não é lida pelo renderer Astro.</p>
-        {editorialPreviewItems.length > 0 && (
-          <section class="trip-route editorial-coverage" aria-labelledby="editorial-preview-title" data-testid="editorial-validation-preview">
-            <div class="catalog-heading"><div><h2 id="editorial-preview-title">Fichas em validação — não publicáveis</h2><p>As fichas abaixo são exibidas somente neste ambiente técnico para inspeção. Continuam pendentes no Publication Plan e não integram o conteúdo público.</p></div></div>
-            <EditorialSections items={editorialPreviewItems as Array<Record<string, any>>} media={media as Array<Record<string, any>>} budgetItems={budgetItems as Array<Record<string, any>>} sections={publicationPlan.sections} domainRecords={domainRecords} />
-          </section>
-        )}
-
+          <p class="trip-facts__note" data-testid="visa-migration-gap">
+            A sinalização de visto na abertura aguarda a migração dos requisitos documentais para
+            dados estruturados; a informação legada não é lida pelo renderer Astro.
+          </p>
+          {editorialPreviewItems.length > 0 && (
+            <section
+              class="trip-route editorial-coverage"
+              aria-labelledby="editorial-preview-title"
+              data-testid="editorial-validation-preview"
+            >
+              <div class="catalog-heading">
+                <div>
+                  <h2 id="editorial-preview-title">Fichas em validação — não publicáveis</h2>
+                  <p>
+                    As fichas abaixo são exibidas somente neste ambiente técnico para inspeção.
+                    Continuam pendentes no Publication Plan e não integram o conteúdo público.
+                  </p>
+                </div>
+              </div>
+              <EditorialSections
+                items={editorialPreviewItems as Array<Record<string, any>>}
+                media={media as Array<Record<string, any>>}
+                budgetItems={budgetItems as Array<Record<string, any>>}
+                sections={publicationPlan.sections}
+                domainRecords={domainRecords}
+              />
+            </section>
+          )}
         </Fragment>
       </TripPageTemplate>
     )}
   </div>
 </BaseLayout>
-
-
