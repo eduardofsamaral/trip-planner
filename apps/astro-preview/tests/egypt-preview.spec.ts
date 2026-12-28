@@ -189,7 +189,7 @@ test("renders canonical Egypt data using the existing site design system", async
 
   await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
   const mapToTransfers = await page.locator(".trip-map").evaluate((map) => map.parentElement?.parentElement?.innerText ?? "");
-  expect(mapToTransfers.indexOf("Percurso e mapa")).toBeLessThan(mapToTransfers.indexOf("Deslocamentos entre agrupamentos"));
+  expect(mapToTransfers.indexOf("Percurso e mapa")).toBeLessThan(mapToTransfers.indexOf("Deslocamento entre etapas"));
   await expect(page.getByRole("heading", { name: "Cidades-base", exact: true })).toBeVisible();
   await expect(page.getByTestId("visa-migration-gap")).toContainText("aguarda a migração dos requisitos documentais");
   const templateOrder = await page.locator("[data-template-section]").evaluateAll((nodes) => nodes.map((node) => node.getAttribute("data-template-section")));
