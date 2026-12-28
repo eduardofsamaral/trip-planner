@@ -5,7 +5,7 @@ import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro
 import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
 import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
-import TripGallery from "../../components/TripGallery/TripGallery.astro";
+import TripGallery from "../../components/TripGallery/TripGallery.astro";\nimport DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } =
@@ -351,47 +351,27 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
           </p>
         </div>
       </div>
-      <ol class="trip-timeline" data-testid="day-list">
-        {dayPlans.map((day) => (
-          <li
-            class:list={[
-              "trip-timeline__item",
-              day.kind === "transit" && "trip-timeline__item--circuit",
-            ]}
-            data-testid="day-card"
-          >
-            <span class="trip-timeline__marker" aria-label={"Dia " + day.dayNumber}>
-              {String(day.dayNumber).padStart(2, "0")}
-            </span>
-            <div class="trip-timeline__card">
-              <div class="trip-timeline__header">
-                <div>
-                  <p class="trip-timeline__eyebrow">
-                    {day.kind === "transit"
-                      ? "Deslocamento"
-                      : day.kind === "excursion"
-                        ? "Excursão"
-                        : day.kind === "rest"
-                          ? "Margem / adaptação"
-                          : "Dia em base"}
-                  </p>
-                  <h3>{day.title}</h3>
-                </div>
-              </div>
-              {day.summary && <p>{day.summary}</p>}
-              {day.entries.map((entry) => (
-                <p class="trip-timeline__period">
-                  <strong>{entry.title}</strong>
-                  {entry.notes ? " · " + entry.notes : ""}
-                </p>
-              ))}
-              {day.overnightPlace && (
-                <p class="trip-timeline__period-label">Noite em: {day.overnightPlace.name}</p>
-              )}
-            </div>
-          </li>
-        ))}
-      </ol>
+      <DailyTimeline
+        days={dayPlans.map((day) => ({
+          ...day,
+          entries: day.entries.map((entry) => ({
+            ...entry,
+            transportMode: entry.kind === "excursion" ? entry.transportMode : undefined,
+          })),
+        }))}
+        formatDate={(value) =>
+          value
+            ? new Intl.DateTimeFormat("pt-BR", { dateStyle: "medium", timeZone: "UTC" }).format(
+                new Date(`${value}T12:00:00Z`),
+              )
+            : ""
+        }
+        transportModeLabel={(mode) =>
+          ({ plane: "Aéreo", train: "Trem", bus: "Ônibus", car: "Carro", boat: "Barco", walking: "A pé" })[mode ?? ""] ??
+          mode ??
+          "Não informado"
+        }
+      />
     </section>
 
     {gallery.length > 0 && (
