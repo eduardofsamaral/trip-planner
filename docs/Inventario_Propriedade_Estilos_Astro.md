@@ -278,4 +278,11 @@ Foi criado `tests/test_astro_domain_component_css_ownership.py` com testes `unit
 3. garantir que o estilo legado de ação oficial permaneça em `assets/main.scss` e não seja tratado como markup do componente Astro;
 4. garantir que os wrappers de composição permaneçam no CSS de página e o estilo compartilhado de links oficiais de restaurante permaneça disponível.
 
-**Estado da validação:** alterações implementadas na branch `refactor/issue-496-attraction-city-css`. CI, testes, build e inspeção visual desktop/mobile ainda pendentes nesta atualização; não declarar equivalência visual antes de inspecionar os artefatos da execução.
+**Atualização da validação — 28/12/2026:**
+
+- Suíte Python: `python -m unittest discover -s tests -v` — **164 testes OK, 17 skipped**, incluindo os quatro testes `DomainComponentCssOwnershipTests`; execução #52346649621.
+- Fiscalização de Design Tokens: passou na execução #52346649621.
+- Governança de Skills: **Required Skills evidence passou** na execução #52346700072 após correção do formato da descrição da PR.
+- A primeira execução Astro (#52346649527) não chegou a typecheck/build: falhou no passo de formatação ao tentar enviar um commit automático enquanto a branch recebia outra atualização concorrente. O log registra rejeição non-fast-forward; não é falha de compilação ou de teste.
+- Build Jekyll/Pages: execução #52346649708 em andamento nesta atualização.
+- Validação Astro, Playwright e inspeção visual desktop/mobile ainda pendentes. A execução precisa ser repetida no head estabilizado; não declarar equivalência visual antes de inspecionar os artefatos.
