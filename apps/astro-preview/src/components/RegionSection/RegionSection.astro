@@ -1,5 +1,6 @@
 ---
 import RegionCard from "../RegionCard/RegionCard.astro";
+import SectionHeading from "../SectionHeading/SectionHeading.astro";
 import "./RegionSection.css";
 
 type RegionRole = "primary" | "alternative" | "conditional" | "not_recommended" | "experience";
@@ -50,7 +51,7 @@ const orderedRegions = regions
 
 {orderedRegions.length > 0 && (
   <section class="astro-region-section" aria-label={ariaLabel} data-testid="region-section">
-    <h2>{title}</h2>
+    <SectionHeading title={title} />
     <div class="astro-region-section__grid">
       {orderedRegions.map((region) => (
         <RegionCard {...region} />
