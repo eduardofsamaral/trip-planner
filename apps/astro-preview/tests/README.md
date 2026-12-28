@@ -32,3 +32,8 @@ Ao adicionar uma página Astro, criar casos por domínio desde o início. Não i
 ## Verificação da independência
 
 Durante refatorações estruturais da suíte, introduzir temporariamente falhas controladas em pelo menos dois domínios distintos, executar o Playwright e confirmar que as duas falhas aparecem no mesmo relatório. Remover as falhas artificiais antes de concluir o trabalho.
+
+
+## Fonte normativa
+
+As regras completas e obrigatórias para novos roteiros, migrações, cobertura, isolamento e validação estão em [Skill — Estratégia de Testes E2E de Roteiros](../../../docs/Skill_Estrategia_de_Testes_E2E_de_Roteiros.md). Este README resume apenas a organização operacional da suíte Astro.
