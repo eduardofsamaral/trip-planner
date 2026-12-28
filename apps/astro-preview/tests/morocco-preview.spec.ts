@@ -19,12 +19,21 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   await expect(routeTrack.locator(".trip-base")).toHaveCount(5);
   await expect(routeTrack.locator(".trip-transfer")).toHaveCount(0);
   await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(2);
+  await expect(routeTrack.locator(".trip-base").first().getByTestId("route-transfer-caption")).toHaveCount(0);
+  await expect(routeTrack.locator(".trip-base").nth(1).getByTestId("route-transfer-caption")).toContainText("Marrakech → Alto Atlas e Saara");
+  await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
+  await expect(page.getByText("Deslocamento contínuo", { exact: true })).toHaveCount(0);
+  const routeNext = page.getByRole("button", { name: "Próxima etapa" });
+  await expect(routeNext).toBeVisible();
+  const routeStart = await routeTrack.evaluate((el) => el.scrollLeft);
+  await routeNext.click();
+  await expect.poll(() => routeTrack.evaluate((el) => el.scrollLeft)).toBeGreaterThan(routeStart);
   const routeLayout = await routeTrack.evaluate((element) => {
     const style = getComputedStyle(element);
     const items = Array.from(element.children) as HTMLElement[];
     const viewport = element.getBoundingClientRect();
     const next = items[1]?.getBoundingClientRect();
-    return { direction: style.flexDirection, alignment: style.alignItems, overflow: element.scrollWidth > element.clientWidth, widths: items.map((item) => Math.round(item.getBoundingClientRect().width)), order: items.map((item) => item.getAttribute("data-route-item")), nextItemPeeks: Boolean(next && next.left < viewport.right && next.right > viewport.right), scrollbar: style.scrollbarWidth };
+    return { direction: style.flexDirection, alignment: style.alignItems, overflow: element.scrollWidth > element.clientWidth, widths: items.map((item) => Math.round(item.getBoundingClientRect().width)), order: items.map((item) => item.getAttribute("data-route-item")), nextItemPeeks: items.some((item) => { const rect = item.getBoundingClientRect(); return rect.left < viewport.right && rect.right > viewport.right; }), scrollbar: style.scrollbarWidth };
   });
   expect(routeLayout.direction).toBe("row");
   expect(routeLayout.alignment).toBe("stretch");
@@ -69,6 +78,11 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   expect(foodCarouselLayout.imageFirst).toBe(true);
   expect(foodCarouselLayout.titleAfterImage).toBe(true);
   expect(foodCarouselLayout.nextItemPeeks).toBe(true);
+  const foodNext = page.getByRole("button", { name: "Próximo item" });
+  await expect(foodNext).toBeVisible();
+  const foodStart = await foodCarousel.evaluate((el) => el.scrollLeft);
+  await foodNext.click();
+  await expect.poll(() => foodCarousel.evaluate((el) => el.scrollLeft)).toBeGreaterThan(foodStart);
   await expect(page.getByText("Gastronomia marroquina").first()).toBeVisible();
   await expect(page.getByText("Jemaa el-Fna · Marrakech, Marrocos").first()).toBeVisible();
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
