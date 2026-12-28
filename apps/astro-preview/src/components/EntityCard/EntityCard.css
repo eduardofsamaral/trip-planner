@@ -1,0 +1,23 @@
+.entity-card {
+  min-width: 0;
+  margin: 1rem 0;
+  padding: 0.95rem 1.05rem;
+  overflow: hidden;
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-lg);
+  background: var(--ds-semantic-color-surface-card);
+  box-shadow: none;
+}
+
+@media (max-width: 720px) {
+  .entity-card {
+    padding: 0.9rem;
+    border-radius: var(--ds-semantic-radius-md);
+  }
+}
+
+@media (max-width: 520px) {
+  .entity-card {
+    padding: 0.85rem;
+  }
+}
