@@ -544,3 +544,15 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Adicionado teste estrutural que verifica a ausência dessas famílias no componente/folha global Astro e a preservação em `main.scss`.
 - `Stay.astro` mantém sua apresentação local independente; esta mudança não migra o include `StayCard` nem altera a apresentação de hospedagens.
 - Validação visual e suítes completas aguardam CI.
+
+
+## 9.26 Isolamento dos estilos de orientação prática legada
+
+**Branch:** `refactor/issue-496-practical-guidance-css`.
+
+- A auditoria encontrou `.practical-grid`, `.practical-card*` e `.practical-safety` na folha global Astro, mas os consumidores identificados são o include Liquid `_includes/trip/practical-info-card.html` e o conteúdo legado dos roteiros Egito/Marrocos.
+- As páginas Astro publicadas dos dois roteiros não contêm essas classes nem renderizam o include. Não há implementação Astro de PracticalInfoCard identificada.
+- Removidas as regras de orientação prática da folha global Astro, incluindo breakpoint mobile.
+- Preservadas as regras em `assets/main.scss`, os includes e o conteúdo dos roteiros. Nenhum componente Astro, markup, dado, conteúdo editorial ou token foi alterado.
+- Adicionado teste estrutural para verificar a ausência na folha global e nas páginas Astro, e a preservação do include e dos estilos legados.
+- A migração do domínio de preparação e dos componentes de orientação prática permanece futura; esta alteração apenas evita que o CSS global Astro carregue apresentação exclusiva do legado.
