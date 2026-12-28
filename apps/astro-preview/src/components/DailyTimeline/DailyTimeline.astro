@@ -8,7 +8,7 @@ interface Props {
     localDate?: string;
     summary?: string;
     entries: Array<Record<string, any>>;
-    base?: { name: string };
+    base?: { name: string };\n    overnightPlace?: { name: string };
   }>;
   formatDate: (value?: string) => string;
   transportModeLabel: (value?: string) => string;
@@ -49,7 +49,7 @@ const mobilityIcon = (label: string) =>
         : /aeroporto|hospedagem|transfer|motorista|carro/i.test(label)
           ? "🚐"
           : "🚶";
-const baseLabel = (day: Props["days"][number]) => day.base?.name;
+const baseLabel = (day: Props["days"][number]) => day.overnightPlace?.name ?? day.base?.name;
 ---
 
 <ol class="daily-timeline" data-testid="day-list" aria-label="Calendário diário da viagem">
@@ -78,7 +78,7 @@ const baseLabel = (day: Props["days"][number]) => day.base?.name;
           </div>
           <div class="daily-timeline__meta">
             {baseLabel(day) && (
-              <span class="daily-timeline__overnight" aria-label={`Cidade-base: ${baseLabel(day)}`}>
+              <span class="daily-timeline__overnight" aria-label={`${day.overnightPlace ? "Noite em" : "Cidade-base"}: ${baseLabel(day)}`}>
                 <span aria-hidden="true">☾</span> {baseLabel(day)}
               </span>
             )}
