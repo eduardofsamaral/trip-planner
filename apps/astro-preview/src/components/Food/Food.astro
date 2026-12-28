@@ -1,5 +1,6 @@
 ---
 import "./Food.css";
+import InfoSection from "../InfoSection/InfoSection.astro";
 
 interface Props {
   item: Record<string, any>;
@@ -117,9 +118,7 @@ const imageCredit = [image?.credit, image?.license]
         <div class="food-card__more-content">
           <div class="food-card__details">
             {details.map(([key, value]) => (
-              <section class="info-section food-card__detail">
-                <h6 class="info-section__title">{titleFor(key)}</h6>
-                <div class="info-section__content">
+              <InfoSection title={titleFor(key)} className="food-card__detail">
                   {Array.isArray(value) ? (
                     <ul>
                       {plainLines(value).map((line) => (
@@ -129,8 +128,7 @@ const imageCredit = [image?.credit, image?.license]
                   ) : (
                     plainLines(value).map((line) => <p>{line}</p>)
                   )}
-                </div>
-              </section>
+              </InfoSection>
             ))}
           </div>
         </div>
