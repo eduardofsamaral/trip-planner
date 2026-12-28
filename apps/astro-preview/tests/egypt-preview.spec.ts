@@ -39,8 +39,31 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".emergency-contacts__verification")).toContainText("16/12/2026");
   await expect(page.getByTestId("emergency-contacts").getByText("Reconfirmar disponibilidade e escopo antes do embarque.", { exact: true })).toHaveCount(0);
   await expect(page.getByTestId("emergency-contacts").getByText(/Reconfirme os contatos antes do embarque/)).toHaveCount(1);
-  const emergencyGrid = await page.locator(".emergency-contacts__grid").evaluate((element) => getComputedStyle(element).gridTemplateColumns);
+  const emergencySection = page.getByTestId("emergency-contacts");
+  const emergencyHeading = emergencySection.locator(".emergency-contacts__heading");
+  const emergencyCards = emergencySection.locator(".emergency-contacts__grid");
+  const [sectionBounds, headingBounds, cardsBounds] = await Promise.all([
+    emergencySection.boundingBox(),
+    emergencyHeading.boundingBox(),
+    emergencyCards.boundingBox(),
+  ]);
+  expect(sectionBounds).not.toBeNull();
+  expect(headingBounds).not.toBeNull();
+  expect(cardsBounds).not.toBeNull();
+  expect(Math.abs(headingBounds!.x - sectionBounds!.x)).toBeLessThanOrEqual(1);
+  expect(Math.abs(cardsBounds!.x - sectionBounds!.x)).toBeLessThanOrEqual(1);
+  expect(cardsBounds!.y).toBeGreaterThan(headingBounds!.y + headingBounds!.height);
+  expect(cardsBounds!.width).toBeGreaterThan(sectionBounds!.width * 0.95);
+  const emergencyGrid = await emergencyCards.evaluate((element) => getComputedStyle(element).gridTemplateColumns);
   expect(emergencyGrid.split(" ").length).toBe(4);
+  await expect(page.locator(".emergency-contact-card__icon")).toHaveCount(7);
+  await emergencySection.scrollIntoViewIfNeeded();
+  await expect.poll(async () => {
+    const iconLoadStates = await page.locator(".emergency-contact-card__icon").evaluateAll((icons) =>
+      icons.map((icon) => ({ complete: (icon as HTMLImageElement).complete, width: (icon as HTMLImageElement).naturalWidth })),
+    );
+    return iconLoadStates.length === 7 && iconLoadStates.every((icon) => icon.complete && icon.width > 0);
+  }).toBe(true);
   const cairoBase = page.getByRole("tabpanel", { name: "Cairo/Gizé" });
   await expect(cairoBase.getByTestId("city-context")).toBeVisible();
   await expect(cairoBase.getByTestId("city-attractions")).toBeVisible();

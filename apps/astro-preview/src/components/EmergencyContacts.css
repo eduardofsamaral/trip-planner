@@ -1,18 +1,18 @@
 .emergency-contacts {
-  display: grid;
-  gap: var(--ds-semantic-space-lg);
+  display: block;
+  width: 100%;
   min-width: 0;
 }
 
 .emergency-contacts__heading {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: var(--ds-semantic-space-xl);
+  display: block;
+  width: 100%;
+  margin-bottom: var(--ds-semantic-space-lg);
 }
 
 .emergency-contacts__heading h2 {
   margin: 0 0 var(--ds-semantic-space-xs);
+  font-size: var(--ds-semantic-font-size-heading-section);
 }
 
 .emergency-contacts__heading p {
@@ -22,16 +22,16 @@
 }
 
 .emergency-contacts__verification {
-  flex: 0 1 24rem;
+  margin-top: var(--ds-semantic-space-sm) !important;
   font-size: var(--ds-semantic-font-size-sm);
   line-height: var(--ds-semantic-line-height-compact);
-  text-align: right;
 }
 
 .emergency-contacts__grid {
   display: grid;
+  width: 100%;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  align-items: start;
+  align-items: stretch;
   gap: var(--ds-semantic-space-md);
 }
 
@@ -40,7 +40,7 @@
   align-content: start;
   gap: var(--ds-semantic-space-md);
   min-width: 0;
-  padding: var(--ds-semantic-space-md);
+  padding: var(--ds-semantic-space-lg);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-lg);
   background: var(--ds-semantic-color-surface-card);
@@ -101,15 +101,6 @@
 }
 
 @media (max-width: 800px) {
-  .emergency-contacts__heading {
-    display: grid;
-    gap: var(--ds-semantic-space-sm);
-  }
-
-  .emergency-contacts__verification {
-    text-align: left;
-  }
-
   .emergency-contacts__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
