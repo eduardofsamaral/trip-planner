@@ -28,6 +28,21 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
     const validate = schema("domain/transport-leg");
     expect(validate?.(base)).toBe(true); // Existing records remain valid.
     expect(validate?.({ ...base, duration_minutes: 85 })).toBe(true); // Legacy duration remains readable but its scope is unknown.
+    expect(validate?.({
+      ...base,
+      duration_minutes: 85,
+      duration_scope: "segment",
+      certainty: "estimate",
+      evidence_refs: [{ scope: "trip", type: "Evidence", id: "egypt:evidence:transport" }]
+    })).toBe(true);
+    expect(validate?.({
+      ...base,
+      duration_minutes: 85,
+      duration_scope: "door_to_door",
+      certainty: "estimate",
+      evidence_refs: [{ scope: "trip", type: "Evidence", id: "egypt:evidence:transport" }]
+    })).toBe(true);
+    expect(validate?.({ ...base, duration_minutes: 85, duration_scope: "segment" })).toBe(false);
     const evidenced = {
       ...base,
       operator: "Operadora ilustrativa",
