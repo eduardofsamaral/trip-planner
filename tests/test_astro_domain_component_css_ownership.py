@@ -74,7 +74,7 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
 
     def test_excursion_cards_owns_its_styles_in_an_external_component_sheet(self):
         self.assertIn('import "./ExcursionCards.css";', EXCURSION_CARDS)
-        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\\s*\\.excursion-(?:list|card|place)")
+        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\s*\.excursion-(?:list|card|place)")
         for selector in (
             ".excursion-list {",
             ".excursion-card {",
