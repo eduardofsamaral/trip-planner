@@ -462,14 +462,14 @@ const transportModeLabel = (value?: string) =>
                     {base.editorialItems.some((item) => item.type === "CityEditorial") && (
                       <div data-testid="city-context">
                         <EditorialSections
-                          items={
-                            base.editorialItems.filter((item) => item.type === "CityEditorial")
-                          }
+                          items={base.editorialItems.filter(
+                            (item) => item.type === "CityEditorial",
+                          )}
                           media={media as Array<Record<string, any>>}
                           budgetItems={budgetItems as Array<Record<string, any>>}
-                          sections={
-                            publicationPlan.sections.filter((section) => section.id === "city-context")
-                          }
+                          sections={publicationPlan.sections.filter(
+                            (section) => section.id === "city-context",
+                          )}
                           domainRecords={domainRecords}
                           compactCityHeader={true}
                         />
@@ -478,14 +478,14 @@ const transportModeLabel = (value?: string) =>
                     {base.editorialItems.some((item) => item.type === "AttractionEditorial") && (
                       <div data-testid="city-attractions">
                         <EditorialSections
-                          items={
-                            base.editorialItems.filter((item) => item.type === "AttractionEditorial")
-                          }
+                          items={base.editorialItems.filter(
+                            (item) => item.type === "AttractionEditorial",
+                          )}
                           media={media as Array<Record<string, any>>}
                           budgetItems={budgetItems as Array<Record<string, any>>}
-                          sections={
-                            publicationPlan.sections.filter((section) => section.id === "attractions")
-                          }
+                          sections={publicationPlan.sections.filter(
+                            (section) => section.id === "attractions",
+                          )}
                           domainRecords={domainRecords}
                           compactCityHeader={true}
                         />
@@ -508,14 +508,14 @@ const transportModeLabel = (value?: string) =>
                     {base.editorialItems.some((item) => item.type === "FoodEditorial") && (
                       <div data-testid="city-gastronomy">
                         <EditorialSections
-                          items={
-                            base.editorialItems.filter((item) => item.type === "FoodEditorial")
-                          }
+                          items={base.editorialItems.filter(
+                            (item) => item.type === "FoodEditorial",
+                          )}
                           media={media as Array<Record<string, any>>}
                           budgetItems={budgetItems as Array<Record<string, any>>}
-                          sections={
-                            publicationPlan.sections.filter((section) => section.id === "gastronomy")
-                          }
+                          sections={publicationPlan.sections.filter(
+                            (section) => section.id === "gastronomy",
+                          )}
                           domainRecords={domainRecords}
                           compactCityHeader={true}
                         />
@@ -524,14 +524,14 @@ const transportModeLabel = (value?: string) =>
                     {base.editorialItems.some((item) => item.type === "RestaurantEditorial") && (
                       <div data-testid="city-restaurants">
                         <EditorialSections
-                          items={
-                            base.editorialItems.filter((item) => item.type === "RestaurantEditorial")
-                          }
+                          items={base.editorialItems.filter(
+                            (item) => item.type === "RestaurantEditorial",
+                          )}
                           media={media as Array<Record<string, any>>}
                           budgetItems={budgetItems as Array<Record<string, any>>}
-                          sections={
-                            publicationPlan.sections.filter((section) => section.id === "restaurants")
-                          }
+                          sections={publicationPlan.sections.filter(
+                            (section) => section.id === "restaurants",
+                          )}
                           domainRecords={domainRecords}
                           compactCityHeader={true}
                         />
@@ -540,14 +540,14 @@ const transportModeLabel = (value?: string) =>
                     {base.editorialItems.some((item) => item.type === "StayEditorial") && (
                       <div data-testid="city-accommodation">
                         <EditorialSections
-                          items={
-                            base.editorialItems.filter((item) => item.type === "StayEditorial")
-                          }
+                          items={base.editorialItems.filter(
+                            (item) => item.type === "StayEditorial",
+                          )}
                           media={media as Array<Record<string, any>>}
                           budgetItems={budgetItems as Array<Record<string, any>>}
-                          sections={
-                            publicationPlan.sections.filter((section) => section.id === "accommodation")
-                          }
+                          sections={publicationPlan.sections.filter(
+                            (section) => section.id === "accommodation",
+                          )}
                           domainRecords={domainRecords}
                           compactCityHeader={true}
                         />
