@@ -6,7 +6,7 @@ permalink: /metodo/template-editorial-astro/
 
 # Contrato do Template Editorial Compartilhado — Astro
 
-**Versão:** 1.5  
+**Versão:** 1.6  
 **Status:** normativo para a implementação Astro  
 **Escopo:** todos os roteiros atuais e futuros do Planejador de Viagens.
 
