@@ -51,28 +51,28 @@ records:
     from: *a1
     to: *a2
     overnights: 4
-    notes: Voo doméstico previsto; operação e horários a confirmar.
+    notes: Voo doméstico previsto entre Cairo/Gizé e Aswan; operação, horários e transfer de chegada a confirmar.
   - id: egypt-2027:route-stage:02
     type: RouteStage
     sequence: 2
     from: *a2
     to: *a3
     overnights: 3
-    notes: Trem diurno direto ou transfer rodoviário; alternativas em avaliação, sem modalidade selecionada.
+    notes: Alternativas entre Aswan e Luxor: trem diurno direto ou transfer rodoviário organizado; a opção com paradas pode seguir via Kom Ombo e Edfu. Modalidade ainda não selecionada; comparar duração porta a porta, custo e conforto antes de decidir.
   - id: egypt-2027:route-stage:03
     type: RouteStage
     sequence: 3
     from: *a3
     to: *a4
     overnights: 1
-    notes: Voo doméstico previsto; pernoite logístico antes do retorno internacional.
+    notes: Voo doméstico previsto entre Luxor e Cairo; manter a noite logística em Cairo antes do retorno internacional. Operação e horários a confirmar.
   - id: egypt-2027:day:01
     type: DayPlan
     day_number: 1
     local_date: 2027-02-23
     kind: transit
     title: Recife → Cairo
-    summary: "Saída de Recife (REC), com conexão(ões) internacional(is). Data operacional de referência: 23/02/2027."
+    summary: "Data operacional de referência: 23/02/2027. Conexões e horários dependem do bilhete emitido."
     entries:
       - sequence: 1
         item_ref:
@@ -162,7 +162,7 @@ records:
     overnight_place: *a2
     kind: transit
     title: Cairo → Aswan
-    summary: Voo doméstico, transfer e check-in. Passeio leve somente se o horário de chegada e a disposição permitirem.
+    summary: Chegada à hospedagem e check-in. Passeio leve somente se o horário de chegada e a disposição permitirem.
     entries:
       - sequence: 1
         item_ref:
@@ -224,7 +224,7 @@ records:
     overnight_place: *a3
     kind: transit
     title: Aswan → Luxor
-    summary: Trem diurno direto ou transfer rodoviário organizado. A alternativa opcional de transfer com paradas segue Aswan → Kom Ombo → Edfu → Luxor, com chegada à hospedagem em Luxor; não programar atração com horário rígido na chegada.
+    summary: Chegada à hospedagem em Luxor; não programar atração com horário rígido na chegada.
     entries:
       - sequence: 1
         item_ref:
@@ -270,7 +270,7 @@ records:
     overnight_place: *a4
     kind: transit
     title: Luxor → Cairo
-    summary: Voo doméstico, transfer e noite de proteção antes do voo internacional. Preservar esta margem.
+    summary: Chegada, transfer e check-in na hospedagem em Cairo.
     entries:
       - sequence: 1
         item_ref:
@@ -283,7 +283,7 @@ records:
     local_date: 2027-03-09
     kind: transit
     title: Cairo → Recife
-    summary: Voo internacional de retorno, conforme bilhete e conexões. A data de referência (09/03) pode coincidir com o Eid al-Fitr esperado entre 09 e 11/03; confirmar calendário oficial, operação aeroportuária, transfer e horários com antecedência.
+    summary: A data de referência (09/03) pode coincidir com o Eid al-Fitr esperado entre 09 e 11/03; confirmar calendário oficial, operação aeroportuária, transfer e horários com antecedência.
     entries:
       - sequence: 1
         item_ref:
