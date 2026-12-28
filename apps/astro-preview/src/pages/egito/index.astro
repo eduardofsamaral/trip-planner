@@ -17,7 +17,6 @@ const {
   routeStages,
   dayPlans,
   editorialItems,
-  editorialPreviewItems,
   media,
   places,
   budgetItems,
@@ -551,32 +550,7 @@ const transportModeLabel = (value?: string) =>
         <Fragment slot="preparation">
           <EmergencyContacts contacts={emergencyContacts as Array<Record<string, any>>} />
         </Fragment>
-        <Fragment slot="diagnostics">
-          {editorialPreviewItems.length > 0 && (
-            <section
-              class="trip-route editorial-coverage"
-              aria-labelledby="editorial-preview-title"
-              data-testid="editorial-validation-preview"
-            >
-              <div class="catalog-heading">
-                <div>
-                  <h2 id="editorial-preview-title">Fichas em validação — não publicáveis</h2>
-                  <p>
-                    As fichas abaixo são exibidas somente neste ambiente técnico para inspeção.
-                    Continuam pendentes no Publication Plan e não integram o conteúdo público.
-                  </p>
-                </div>
-              </div>
-              <EditorialSections
-                items={editorialPreviewItems as Array<Record<string, any>>}
-                media={media as Array<Record<string, any>>}
-                budgetItems={budgetItems as Array<Record<string, any>>}
-                sections={publicationPlan.sections}
-                domainRecords={domainRecords}
-              />
-            </section>
-          )}
-        </Fragment>
+
       </TripPageTemplate>
     )}
   </div>
