@@ -11,16 +11,8 @@ import DayTripCards from "../../components/DayTripCards/DayTripCards.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
-const {
-  trip,
-  visitGroups,
-  routeStages,
-  dayPlans,
-  editorialItems,
-  media,
-  places,
-  budgetItems,
-} = document;
+const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places, budgetItems } =
+  document;
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const dayTripOverviewItems = dayTrips.map((item) => ({
@@ -367,9 +359,7 @@ const transportModeLabel = (value?: string) =>
                     alt=""
                     aria-hidden="true"
                   />
-                  <strong class="atlas-chip__value">
-                    {budgetLabel}
-                  </strong>
+                  <strong class="atlas-chip__value">{budgetLabel}</strong>
                 </span>
               </div>
             </div>
