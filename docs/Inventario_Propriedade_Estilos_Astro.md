@@ -519,3 +519,16 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Preservadas as regras equivalentes em `assets/main.scss`. Nenhum dado, markup, conteúdo, token, componente ou CSS local foi alterado.
 - Adicionado teste Playwright estrutural que confirma o consumidor Egito, a ausência dos seletores legados na folha global Astro e sua preservação em `main.scss`.
 - A comparação visual e a suíte completa dependem da CI desta PR.
+
+
+## 9.24 Separação dos contratos de orçamento
+
+**Branch:** `refactor/issue-496-budget-css`.
+
+- A auditoria distinguiu três contratos: `Budget.astro` com `Budget.css` (painel detalhado; sem consumidor de página Astro identificado), `TripBudgetSummary.astro` com `TripBudgetSummary.css` (resumo agregado usado no Egito) e os includes Liquid legados.
+- `TripBudgetSummary` usa a família independente `.trip-budget-summary*`; não depende de `.trip-budget-panel`, `.trip-budget-total`, `.trip-budget-grid` ou `.trip-budget-category*`.
+- A folha global Astro ainda continha estilos antigos e não escopados para `.trip-budget-panel`, `.trip-budget-total`, `.trip-budget-grid` e `.trip-budget-category*`, correspondentes ao painel Liquid. Removidas essas regras, inclusive referências em grupos de seletores e no breakpoint mobile.
+- Preservados os estilos e contratos em `assets/main.scss`. Nenhum token, dado, markup, conteúdo ou CSS local foi alterado.
+- O CSS de Budget Astro continua local e escopado por `.budget`; a implementação ainda não foi integrada a uma página Astro. Não se declara migração de consumidor.
+- Adicionado teste Playwright estrutural que distingue os dois componentes, verifica os imports CSS locais, a ausência das famílias antigas na folha global Astro e sua preservação no SCSS legado.
+- Build, testes e screenshots de regressão dependem da CI da PR.
