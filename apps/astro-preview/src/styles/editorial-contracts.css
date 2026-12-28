@@ -461,12 +461,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
 .experience-card__detail .info-section__title { display: flex; align-items: center; gap: var(--ds-semantic-space-sm); margin: 0 0 var(--ds-semantic-space-sm); padding-bottom: var(--ds-semantic-space-xs); border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); color: var(--ds-semantic-color-text-secondary); font-family: inherit; font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-extrabold); letter-spacing: var(--ds-semantic-letter-spacing-label); line-height: var(--ds-semantic-line-height-compact); text-transform: uppercase; }
 .experience-card__detail p:last-child { margin-bottom: 0; }
 .experience-card--feature { overflow: hidden; }
-@media (max-width: 900px) {
-}
 @media (max-width: 720px) {
   .experience-card__hero { grid-template-columns: 1fr; }
-  .experience-card__stat { padding: var(--ds-semantic-space-md) var(--ds-semantic-space-sm); }
-  .experience-card__stat strong { font-size: var(--ds-semantic-font-size-lg); }
   .experience-card__details { grid-template-columns: 1fr; }
 }
 @media (max-width: 420px) {
@@ -1951,7 +1947,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) { border-radius: var(-
   .stay-card__indicators { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
 }
 @media (max-width: 440px) {
-  .experience-card__stats { grid-template-columns: 1fr; }
   .restaurant-card--compact .restaurant-card__facts { grid-template-columns: 1fr; }
   .stay-card__indicators { grid-template-columns: 1fr; }
 }
