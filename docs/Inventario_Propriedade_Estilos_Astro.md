@@ -455,3 +455,17 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Não foram alterados tokens, pipeline Jekyll, dados ou conteúdo editorial.
 - Teste estrutural atualizado para exigir a importação/uso real do componente e ausência do seletor-base na folha global Astro.
 - Build, formatação, typecheck, suíte Python, fiscalização de tokens, Playwright desktop/mobile, acessibilidade e inspeção visual dependem da CI desta PR; não declarar equivalência visual antes da revisão dos artefatos.
+
+
+## 9.19 Consolidação do contrato RegionCard Astro e remoção de CSS global obsoleto
+
+**Branch:** `refactor/issue-496-region-card-css`.
+
+- Auditoria dos consumidores identificou `RegionSection` como compositor Astro de `RegionCard`, utilizado na página Astro do Egito para as regiões associadas a cada cidade-base.
+- `RegionCard.astro` já importa `RegionCard.css` e utiliza exclusivamente a família `.astro-region-card*`; `RegionSection.astro` já importa `RegionSection.css` e é responsável pelo grid, ordenação e composição.
+- Os seletores antigos `.region-card*` em `styles/editorial-contracts.css` não eram consumidos pelos componentes Astro. Referem-se ao markup Liquid de `_includes/trip/region-card.html`, cujo consumidor atual é o roteiro legado `trips/egito.md`.
+- Removidas somente as regras obsoletas `.region-card*` da folha global Astro `editorial-contracts.css`. Nenhuma regra de apresentação foi movida para RegionCard.css porque o componente já possui folha própria e os seletores removidos pertenciam ao markup Liquid, não ao Astro.
+- Preservados integralmente `assets/main.scss`, o include Liquid, o conteúdo de `trips/egito.md` e `data/trips/egito/editorial-source.md`. Os estilos Jekyll continuam atendendo o consumidor legado.
+- Atualizado o teste estrutural para exigir a propriedade local de RegionCard/RegionSection, ausência dos seletores legados na folha Astro e preservação das regras em `assets/main.scss`.
+- Atualizado o Catálogo de Componentes para distinguir os contratos Astro e Liquid.
+- Build, typecheck, testes Python, Playwright, acessibilidade e inspeção visual dependem da CI desta PR; não declarar validação final antes dos resultados.
