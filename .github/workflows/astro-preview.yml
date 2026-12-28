@@ -2,6 +2,12 @@ name: Astro isolated preview — independent of Jekyll
 
 on:
   workflow_dispatch:
+  push:
+    branches: [chore/prettier-formatting]
+    paths:
+      - "apps/astro-preview/package.json"
+      - "apps/astro-preview/package-lock.json"
+      - ".github/workflows/astro-preview.yml"
   pull_request:
     branches: [main]
     paths:
@@ -40,8 +46,8 @@ jobs:
             packages/domain/package-lock.json
             apps/astro-preview/package-lock.json
 
-      - name: Regenerate and commit Astro lockfile (manual run only)
-        if: github.event_name == 'workflow_dispatch'
+      - name: Regenerate and commit Astro lockfile on branch updates
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         run: |
           npm install --package-lock-only --ignore-scripts --no-audit --no-fund
           if ! git diff --quiet -- package-lock.json; then
