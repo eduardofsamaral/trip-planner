@@ -189,26 +189,41 @@
 
 /* Imagem principal em largura total; regras do figure, imagem e legenda ficam agrupadas. */
 .experience-card--image-first > .experience-card__photo--wide {
-  margin: calc(-1 * clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl)))
-    calc(-1 * clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl))) 0;
+  --experience-card-inline-inset: clamp(
+    var(--ds-semantic-space-lg),
+    2.5vw,
+    var(--ds-semantic-space-xl)
+  );
+  width: calc(
+    100% + var(--experience-card-inline-inset) + var(--experience-card-inline-inset)
+  );
+  max-width: none;
+  margin: 0 0 0 calc(-1 * var(--experience-card-inline-inset));
 
   img {
     display: block;
     width: 100%;
-    height: auto;
-    max-height: none;
-    object-fit: contain;
+    max-width: none;
+    height: clamp(220px, 30vw, 430px);
+    max-height: 430px;
+    object-fit: cover;
     border-radius: inherit;
   }
 
   figcaption {
     margin: 0;
-    padding: var(--ds-semantic-space-sm)
-      clamp(var(--ds-semantic-space-lg), 2.5vw, var(--ds-semantic-space-xl));
+    padding: var(--ds-semantic-space-sm) var(--experience-card-inline-inset);
     color: var(--ds-semantic-color-text-secondary);
     background: var(--ds-semantic-color-surface-neutral);
     font-size: var(--ds-semantic-font-size-sm);
     line-height: var(--ds-semantic-line-height-compact);
+  }
+}
+
+@media (max-width: 720px) {
+  .experience-card--image-first > .experience-card__photo--wide img {
+    height: clamp(180px, 58vw, 300px);
+    max-height: 300px;
   }
 }
 
