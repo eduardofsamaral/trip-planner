@@ -81,7 +81,10 @@ const baseLabel = (day: Props["days"][number]) => day.overnightPlace?.name ?? da
           </div>
           <div class="daily-timeline__meta">
             {baseLabel(day) && (
-              <span class="daily-timeline__overnight" aria-label={`${day.overnightPlace ? "Noite em" : "Cidade-base"}: ${baseLabel(day)}`}>
+              <span
+                class="daily-timeline__overnight"
+                aria-label={`${day.overnightPlace ? "Noite em" : "Cidade-base"}: ${baseLabel(day)}`}
+              >
                 <span aria-hidden="true">☾</span> {baseLabel(day)}
               </span>
             )}
