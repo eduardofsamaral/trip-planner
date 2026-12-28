@@ -114,7 +114,7 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
 
   await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Atrações e experiências" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Atrações e experiências", exact: true }).first()).toBeVisible();
   await expect(page.getByRole("heading", { name: "Gastronomia local" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Orçamento e ingressos estruturados" })).toBeVisible();
 
