@@ -26,9 +26,7 @@ const excursionOverviewItems = dayTrips.map((item) => ({
 const refsOf = (item: Record<string, any>) =>
   Array.isArray(item.subject_refs) ? item.subject_refs : [];
 const placesById = new Map(
-  domainRecords
-    .filter((record) => record.type === "Place")
-    .map((record) => [record.id, record]),
+  domainRecords.filter((record) => record.type === "Place").map((record) => [record.id, record]),
 );
 const placeBelongsToBase = (placeId: string, basePlaceId: string) =>
   placeId === basePlaceId || placesById.get(placeId)?.parent?.id === basePlaceId;
