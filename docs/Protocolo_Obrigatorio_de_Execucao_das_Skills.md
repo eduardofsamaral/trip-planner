@@ -27,9 +27,10 @@ Antes de editar, classificar a tarefa em um ou mais domínios:
 | Atrações, monumentos, museus, parques e experiências | Skill de Atrações + Skill de Planejamento |
 | Pratos, ingredientes, alergênicos e restaurantes | Skill de Gastronomia + Skill de Planejamento |
 | Regiões, bairros, critérios e propriedades de hospedagem | Skill de Hospedagem + Skill de Planejamento |
+| Estratégia de testes E2E de roteiros | [Skill — Estratégia de Testes E2E de Roteiros](Skill_Estrategia_de_Testes_E2E_de_Roteiros.md) + contratos dos domínios afetados + instruções técnicas do repositório |
 | Testes, CI, scripts e governança | Skills e contratos dos domínios afetados + instruções técnicas do repositório |
 
-Uma tarefa pode envolver vários domínios. Não limitar a consulta à Skill mencionada no pedido quando o diff afetar outros contratos.
+Uma tarefa pode envolver vários domínios. Não limitar a consulta à Skill mencionada no pedido quando o diff afetar outros contratos. Toda criação, migração ou refatoração de testes de roteiros deve consultar também a Skill de Estratégia de Testes E2E de Roteiros.
 
 ## 3. Consulta obrigatória à fonte vigente
 
