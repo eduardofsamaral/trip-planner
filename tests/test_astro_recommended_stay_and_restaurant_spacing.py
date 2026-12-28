@@ -51,3 +51,11 @@ def test_stay_disclosure_finishes_at_card_bottom_without_residual_spacing():
 
     assert ".entity-card.stay-card { padding-bottom: 0; }" in stay_css
     assert ".stay-card .stay-card__more { margin-bottom: 0; }" in stay_css
+
+
+
+def test_stay_overview_keeps_spacing_before_details_separator():
+    stay_css = (ROOT / "apps/astro-preview/src/components/Stay/Stay.css").read_text(encoding="utf-8")
+
+    assert ".stay-card__top { margin-bottom: .8rem; }" in stay_css
+    assert ".entity-card.stay-card { padding-bottom: 0; }" in stay_css
