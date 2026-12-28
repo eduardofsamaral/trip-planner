@@ -9,12 +9,11 @@ import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
 import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
-import type { PublicationDocument } from "../../../../packages/domain/src/publication-composition.js";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places, budgetItems } =
   document;
-const tripHeader: PublicationDocument["trip"] = trip;
+const tripHeader = trip as typeof trip & { summary?: string; subtitle?: string };
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
