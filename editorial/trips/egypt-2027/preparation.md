@@ -4,48 +4,65 @@ trip_id: egypt-2027
 records: []
 ---
 
-# Preparação e informações práticas
+## Preparação e informações práticas
 
-## Documentos, vistos e regras de entrada
+Esta página reúne requisitos de entrada, cuidados culturais, segurança, saúde e acessibilidade. Os contatos de emergência estruturados são exibidos logo abaixo e devem ser salvos offline pelos dois viajantes.
 
-Reconfirmar antes da solicitação a modalidade de e-Visa, a tarifa publicada, a validade mínima do passaporte e os documentos de entrada. A emissão do e-Visa não garante admissão no país.
+## Visto e documentos · brasileiros
 
-- Conferir a validade do passaporte conforme o requisito vigente.
-- Solicitar o e-Visa pelo portal oficial e guardar a autorização aprovada, impressa quando exigida.
-- Separar passagem de saída, dados das hospedagens e seguro-viagem.
+- Visto turístico obrigatório para brasileiros, conforme a consulta ao portal oficial em 15/12/2026.
+- Modalidade de referência: e-Visa turístico de entrada única, publicado a US$ 30 por pessoa.
+- Passaporte com validade mínima de seis meses a partir da chegada.
+- Separar passaporte, e-Visa aprovado (imprimir quando exigido), passagem de saída, dados das hospedagens e seguro-viagem.
 - Guardar cópias digitais e impressas dos documentos e contatos de assistência.
-- Reconfirmar regras com autoridades e companhia aérea antes da viagem.
 
-## Cultura, etiqueta e segurança
+A emissão do e-Visa não garante admissão no país. Reconfirmar elegibilidade, tarifa, prazo, documentos e condições de entrada no [portal oficial Egypt e-Visa](https://visa2egypt.gov.eg/) e na [FAQ oficial](https://www.visa2egypt.gov.eg/eVisa/FAQ) antes de solicitar e novamente antes do embarque.
+
+## Calendário, Ramadã e Eid
+
+O Ramadã de 2027 é projetado aproximadamente entre 08/02 e 08/03; o Eid al-Fitr é esperado nos dias seguintes, possivelmente entre 09 e 11/03. As datas dependem da observação lunar e do anúncio oficial egípcio. Como a viagem atravessa o Ramadã e a data prevista do retorno coincide com a janela provável do Eid, confirmar horários de atrações, restaurantes, transportes, bancos, serviços e voos. Manter flexibilidade no dia de retorno e não presumir funcionamento normal.
+
+## Cultura, etiqueta e fotografia
 
 - Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos; levar lenço quando exigido e retirar os calçados quando indicado.
-- Manter discrição em demonstrações públicas de afeto e respeitar horários de oração. Durante o Ramadã, confirmar o funcionamento de atrações, restaurantes e transportes.
-- Pedir autorização antes de fotografar pessoas; combinar preços antes de aceitar serviços e ter notas pequenas para gorjetas (baksheesh).
-- Assédio verbal ou físico pode ocorrer, inclusive contra estrangeiras. Preferir aplicativos ou transfers confiáveis e evitar caminhadas solitárias à noite ou em sítios isolados. Em caso de assédio, procurar funcionários do local ou polícia turística; a responsabilidade é de quem assedia.
-- Desconfiar de guias não solicitados e convites de desconhecidos para locais isolados; esclarecer o preço antes de aceitar qualquer serviço.
-- Separar passaporte e dinheiro reserva, contratar seguro com cobertura médica e evacuação, usar operadores verificáveis e não levar drones sem autorização.
-- Evitar manifestações e áreas sob alertas oficiais. Os avisos consultados em 16/12/2026 recomendavam alto grau de cautela no Egito como um todo e registravam restrições regionais fora do roteiro. Isso não equivale a garantia de segurança. Reconsultar avisos oficiais antes e durante a viagem, especialmente diante de tensões regionais e alterações no espaço aéreo.
+- Manter discrição em demonstrações públicas de afeto e respeitar horários de oração.
+- Pedir autorização antes de fotografar pessoas. A orientação oficial consultada informa exigência de consentimento por escrito para fotografar cidadãos egípcios; evitar fotografar crianças sem autorização adequada.
+- Não utilizar drones sem autorização prévia. Respeitar restrições em sítios arqueológicos, instalações oficiais e áreas sensíveis.
+- Combinar preços antes de aceitar serviços e manter notas pequenas para gorjetas (baksheesh).
 
-## Saúde e acessibilidade
+## Segurança pessoal e contingências
+
+Avisos consultados em 16/12/2026 recomendavam alto grau de cautela no Egito como um todo, com restrições mais severas em áreas específicas fora do roteiro. Cairo/Gizé, Aswan, Luxor e Abu Simbel aparecem entre as áreas consideradas no itinerário, mas isso não constitui garantia de segurança. Tensões regionais podem afetar a aviação e os deslocamentos.
+
+- Evitar manifestações, aglomerações políticas e áreas sob alertas oficiais. Reconsultar avisos antes da partida e durante a viagem.
+- Assédio verbal ou físico pode ocorrer, inclusive contra estrangeiras. Preferir aplicativos ou transfers confiáveis e evitar caminhadas solitárias à noite ou em sítios isolados. Em caso de assédio, procurar funcionários do local ou polícia turística; a responsabilidade é de quem assedia.
+- Desconfiar de guias não solicitados e convites de desconhecidos para locais isolados. Esclarecer preço, serviço e destino antes de aceitar.
+- Manter passaporte e dinheiro reserva protegidos, usar operadores verificáveis e não deslocar-se para regiões com restrições.
+- Confirmar cobertura do seguro e guardar o canal de assistência 24 horas.
+
+## Saúde e prevenção
 
 - Consultar medicina do viajante antes da partida e levar medicamentos regulares na embalagem original, com receita quando aplicável.
-- Preferir água engarrafada lacrada e alimentos bem cozidos; higienizar as mãos. Usar protetor solar, chapéu e calçado confortável.
-- O seguro deve cobrir atendimento, hospitalização, evacuação e repatriação; confirmar exclusões e canal de assistência 24 horas.
-- Sítios arqueológicos podem ter areia, pedra, degraus, rampas íngremes e pouca sombra. Consultar cada atração sobre percurso e barreiras antes de fechar o dia.
+- Preferir água engarrafada lacrada e alimentos bem cozidos; higienizar as mãos.
+- Usar protetor solar, chapéu e calçado confortável; prever pausas e hidratação durante visitas externas.
+- O seguro deve cobrir atendimento médico, hospitalização, evacuação e repatriação; confirmar exclusões, limites e canal de assistência 24 horas.
 
-## Contatos úteis e emergência
+## Acessibilidade e mobilidade
 
-Os contatos locais e consulares estão estruturados em `data/trips/egito/preparation.yaml` como registros `EmergencyContact`, com fontes e data de verificação. Guardar os números offline e nos telefones dos dois viajantes. Em emergência, acionar primeiro o serviço local adequado, depois o seguro e a Embaixada quando houver necessidade consular. Reconfirmar números e canais antes do embarque.
+Sítios arqueológicos podem ter areia, pedra irregular, degraus, rampas íngremes, pouca sombra e instalações limitadas. Confirmar com cada atração e operador o percurso real, barreiras, sanitários, pontos de descanso e possibilidade de apoio antes de fechar o dia.
 
-## Fontes e itens a reconfirmar
+## Contatos de emergência
 
-- [Portal oficial do e-Visa egípcio](https://visa2egypt.gov.eg/) e [FAQ oficial](https://www.visa2egypt.gov.eg/eVisa/FAQ).
-- [Experience Egypt — informações práticas e fotografia](https://www.experienceegypt.eg/en/UsefulInfo) e [FAQ](https://www.experienceegypt.eg/en/home/faq).
-- [FCDO — aviso de viagem ao Egito](https://www.gov.uk/foreign-travel-advice/egypt) e [riscos regionais](https://www.gov.uk/foreign-travel-advice/egypt/regional-risks).
-- [Smartraveller — Egito](https://www.smartraveller.gov.au/destinations/africa/egypt).
-- [Governo dos EUA — aviso de viagem ao Egito](https://travel.state.gov/en/international-travel/travel-advisories/egypt.html).
-- [GOV.UK — serviços de emergência](https://www.gov.uk/foreign-travel-advice/egypt/getting-help).
-- [Embaixada do Brasil no Cairo — e-Consular](https://ec-cairo.itamaraty.gov.br/).
-- [Orientações do Ministério da Justiça sobre o plantão consular](https://www.gov.br/mj/pt-br/assuntos/sua-protecao/trafico-de-pessoas/publicacoes-1/OrientacaoTrabalhoExterior_preview_062.pdf#page=19).
+Os sete contatos oficiais estruturados abaixo foram verificados em 16/12/2026. Salvar os números offline e nos telefones dos dois viajantes. Em emergência, acionar primeiro o serviço local adequado, depois o seguro e a Embaixada quando houver necessidade consular. Reconfirmar números, escopo e disponibilidade antes do embarque; o plantão consular brasileiro não substitui os serviços locais.
 
-Valores e regras consultados em dezembro de 2026 são referências, não garantias para a data futura. Reconfirmar preços, vistos, segurança, horários e contatos antes de reservar.
+## Fontes oficiais e reconfirmação
+
+- [Portal oficial de e-Visa do Egito](https://visa2egypt.gov.eg/) · [FAQ oficial](https://www.visa2egypt.gov.eg/eVisa/FAQ)
+- [Experience Egypt — informações práticas, fotografia e drones](https://www.experienceegypt.eg/en/UsefulInfo) · [FAQ](https://www.experienceegypt.eg/en/home/faq)
+- [Smartraveller — aviso de viagem ao Egito](https://www.smartraveller.gov.au/destinations/africa/egypt)
+- [FCDO — aviso geral](https://www.gov.uk/foreign-travel-advice/egypt) · [riscos regionais](https://www.gov.uk/foreign-travel-advice/egypt/regional-risks) · [serviços de emergência](https://www.gov.uk/foreign-travel-advice/egypt/getting-help)
+- [Governo dos Estados Unidos — aviso de viagem ao Egito](https://travel.state.gov/en/international-travel/travel-advisories/egypt.html)
+- [Embaixada do Brasil no Cairo — e-Consular](https://ec-cairo.itamaraty.gov.br/)
+- [Ministério da Justiça — orientações sobre plantão consular](https://www.gov.br/mj/pt-br/assuntos/sua-protecao/trafico-de-pessoas/publicacoes-1/OrientacaoTrabalhoExterior_preview_062.pdf#page=19)
+
+Regras, alertas, preços, horários e contatos foram consultados em dezembro de 2026 e são referências temporais. Reconfirmar tudo antes de comprar passagens, reservar hospedagem ou iniciar deslocamentos.

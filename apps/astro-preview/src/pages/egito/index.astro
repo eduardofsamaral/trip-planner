@@ -9,6 +9,10 @@ import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.astro";
 import DayTripCards from "../../components/DayTripCards/DayTripCards.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
+import OverviewContent from "../../../../../editorial/trips/egypt-2027/overview.md";
+import TransportContent from "../../../../../editorial/trips/egypt-2027/transport.md";
+import BudgetContent from "../../../../../editorial/trips/egypt-2027/budget.md";
+import PreparationContent from "../../../../../editorial/trips/egypt-2027/preparation.md";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, editorialPreviewItems, media, coverage, places, budgetItems } = document;
@@ -283,6 +287,7 @@ const transportModeLabel = (value?: string) => ({
         )}
         </Fragment>
         <Fragment slot="preparation">
+          <PreparationContent />
           <EmergencyContacts contacts={emergencyContacts as Array<Record<string, any>>} />
         </Fragment>
         <Fragment slot="diagnostics">
