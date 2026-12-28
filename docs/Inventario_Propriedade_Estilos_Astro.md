@@ -189,3 +189,19 @@ A inspeção direta dos componentes, folhas locais e testes existentes refinou a
 Indicator está consolidado e sai da fila de migração. Attraction e City seguem como candidatos, mas não é seguro remover blocos por comparação textual simples: as diferenças de declarações, contexto responsivo e ordem de importação podem alterar o resultado visual. Antes de remover regras, comparar o estilo efetivamente renderizado, transferir apenas responsabilidades comprovadamente equivalentes, atualizar testes de propriedade e validar Egito e Marrocos em desktop e mobile.
 
 Esta auditoria foi estática e remota. Nenhuma regra CSS foi movida/removida e nenhum teste/build foi executado nesta etapa. O próximo lote de código deve ocorrer em ambiente capaz de executar as suítes e capturar a validação visual, sem tocar em `assets/main.scss` ou nos templates Liquid.
+
+
+## 9.8 Fronteira de composição de página versus componente (28/12/2026)
+
+A leitura do markup das páginas Astro mostrou que nem todo seletor relacionado a City deve ser movido para `City.css`:
+
+- `.trip-city-chapter` é markup emitido por `City.astro` e sua apresentação deve ser propriedade local do componente. O componente já importa `City.css`, que implementa a versão mais completa do capítulo, inclusive variante `--circuit` e breakpoint de 520px.
+- `.trip-city-section` e `.trip-city-navigation` são wrappers/áreas de composição das páginas (tabs/painéis), não elementos emitidos pelo componente `City`. Em Egito e Marrocos, os painéis são montados nas próprias páginas Astro; o estilo desses wrappers deve pertencer a um módulo de composição de página/tabs, não ser acoplado artificialmente a `City.css`.
+- `.trip-content > ... > h4` e regras relacionadas à hierarquia de títulos Markdown têm contrato de conteúdo editorial mais amplo. Não devem ser removidas junto com os estilos de capítulo sem identificar todos os nós gerados por Markdown e os testes que verificam H4/H5.
+- `.trip-city-chapter--circuit` é uma variante do mesmo componente City, não uma segunda implementação independente; sua propriedade deve permanecer junto de `City.css` após a consolidação.
+
+**Implicação:** a migração de City deve ser dividida em duas responsabilidades: (1) estilos do markup de City, centralizados em `City.css`; (2) estilos dos wrappers e navegação de abas, mantidos num contrato de composição Astro até existir um módulo explícito de composição/tabs. Não mover wrappers para a folha do componente apenas para reduzir o tamanho do CSS global.
+
+### Limite operacional desta rodada
+
+A integração GitHub disponível nesta execução permite consultar e versionar arquivos, mas não oferece um ambiente local de build/browser para executar as suítes Astro, E2E e capturas de tela. Como o lote de Attraction/City tem risco de regressão visual e a cascata contém blocos divergentes, não foi feita remoção de CSS sem validação. A próxima etapa segura é disponibilizar execução de testes/preview (CI já configurada ou ambiente de desenvolvimento) e então migrar um subconjunto fechado, comparando desktop/mobile. Esta limitação não é evidência de que os testes passam.
