@@ -43,7 +43,6 @@ records:
         - Categoria tarifada, banheiro privativo, climatização e taxas finais não confirmados.
       price_and_conditions: US$ 262 por três noites (05–08/03/2027), dois adultos e um quarto, snapshot Axel de 15/12/2026. Referências anteriores de Booking eram de outro canal e não devem ser somadas ou confundidas.
       suitability: Recomendação preliminar por localização, condicionada à validação dos requisitos eliminatórios e do total final.
-      area_label: Centro da margem leste / Corniche central
     classification: recommended
   - id: egypt-2027:editorial:iberotel-luxor
     type: StayEditorial
@@ -71,7 +70,6 @@ records:
         - Taxas finais e condições completas precisam ser reabertas.
       price_and_conditions: US$ 393 por três noites (05–08/03/2027), dois adultos e um quarto, snapshot de 15/12/2026.
       suitability: Alternativa comparável ao Aracan; não supera automaticamente a vantagem territorial do candidato central.
-      area_label: Corniche do Nilo / margem leste
     classification: alternative
 ---
 
@@ -111,9 +109,6 @@ US$ 262 por três noites (05–08/03/2027), dois adultos e um quarto, snapshot A
 
 Recomendação preliminar por localização, condicionada à validação dos requisitos eliminatórios e do total final.
 
-### Area Label
-
-Centro da margem leste / Corniche central
 
 ## Iberotel Luxor Hotel
 
@@ -145,6 +140,3 @@ US$ 393 por três noites (05–08/03/2027), dois adultos e um quarto, snapshot d
 
 Alternativa comparável ao Aracan; não supera automaticamente a vantagem territorial do candidato central.
 
-### Area Label
-
-Corniche do Nilo / margem leste

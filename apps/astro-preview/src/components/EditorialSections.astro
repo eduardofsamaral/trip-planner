@@ -9,6 +9,7 @@ interface Props {
   items: Array<Record<string, any>>;
   media: Array<Record<string, any>>;
   budgetItems?: Array<Record<string, any>>;
+  stays?: Array<Record<string, any>>;
   compactCityHeader?: boolean;
   sections: Array<{
     id: string;
@@ -29,6 +30,7 @@ const {
   items,
   media,
   budgetItems = [],
+  stays = [],
   sections,
   compactCityHeader = false,
 } = Astro.props;
@@ -293,10 +295,17 @@ const editorialComponents = {
           )}
 
           {orderedEntries.map((item) => {
+            const stayReference = Array.isArray(item.subject_refs)
+              ? item.subject_refs.find((reference: Record<string, any>) => reference.type === "Stay")
+              : undefined;
+            const canonicalStay = stayReference
+              ? stays.find((stay) => stay.id === stayReference.id)
+              : undefined;
             const props = {
               item,
               images: mediaFor(item),
               budgetItems,
+              areaLabel: canonicalStay?.area?.name,
               priority: classification(item.classification),
               summary:
                 typeof item.summary === "string" ? item.summary : "",
