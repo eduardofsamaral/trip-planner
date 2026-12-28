@@ -39,8 +39,10 @@ function fixtureDataset(): DomainDataset {
       { scope: "shared", id: "place:country:test", type: "Place", name: "País" },
       { scope: "shared", id: "place:city:origin", type: "Place", name: "Origem", place_type: "city" },
       { scope: "shared", id: "place:city:destination", type: "Place", name: "Destino", place_type: "city" },
+      { scope: "shared", id: "place:neighborhood:central", type: "Place", name: "Centro histórico", place_type: "neighborhood", parent: { scope: "shared", type: "Place", id: "place:city:destination" } },
     ],
     records: [
+      { scope: "trip", id: "stay:hotel", type: "Stay", name: "Hotel Central", place: { scope: "shared", type: "Place", id: "place:city:destination" }, area: { scope: "shared", type: "Place", id: "place:neighborhood:central" }, stay_type: "hotel" },
       { scope: "trip", id: "group:base", type: "VisitGroup", group_type: "base", title: "Destino", places: [{ scope: "shared", type: "Place", id: "place:city:destination" }], overnight_count: 2 },
       { scope: "trip", id: "route:01", type: "RouteStage", sequence: 1, from: { scope: "shared", type: "Place", id: "place:city:origin" }, to: { scope: "shared", type: "Place", id: "place:city:destination" }, overnights: 2 },
       { scope: "trip", id: "activity:01", type: "Activity", title: "Atividade de chegada", activity_type: "transfer", certainty: "suggestion", notes: "Detalhe de transporte." },
@@ -216,6 +218,21 @@ describe("composePublicationDocument", () => {
       license: "CC BY-SA 4.0",
       source_uri: "https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg",
     }));
+  });
+
+  it("projects Stay.area from its canonical Place reference", () => {
+    const document = composePublicationDocument(fixtureDataset(), plan({ sections: [] }));
+
+    expect(document.stays).toContainEqual({
+      id: "stay:hotel",
+      name: "Hotel Central",
+      area: {
+        id: "place:neighborhood:central",
+        name: "Centro histórico",
+        placeType: "neighborhood",
+        parentId: "place:city:destination",
+      },
+    });
   });
 
   it("withholds a non-public trip and blocks invalid canonical references", () => {
