@@ -132,7 +132,7 @@ Se o dado estiver desatualizado, histórico ou pendente, preservar o estado expl
 
 ## Contrato dos deslocamentos entre cidades-base
 
-Os cartões do percurso identificam a sequência e o ritmo das bases e comunicam, de forma compacta, o esforço logístico dos deslocamentos. Aplicar este contrato a todos os roteiros; a apresentação só é ativada em roteiros migrados, durante sua migração correspondente.
+Os cartões do percurso geográfico em **Percurso e mapa**, imediatamente após o mapa, identificam a sequência e o ritmo das bases e comunicam, de forma compacta, o esforço logístico dos deslocamentos. Este contrato orienta o componente Astro IntercityRoute; não rege a seção operacional Execução → Transportes, que possui contrato e implementação próprios na #516. Aplicar a regra universalmente, mas alterar a apresentação somente em roteiros migrados, durante sua migração correspondente.
 
 - **Bases:** mostrar origem e destino em sequência real, noites de cada base e ícone da base conforme o sistema visual. A descrição narrativa da cidade pertence exclusivamente ao painel da cidade-base; nunca a repetir no cartão do percurso.
 - **Prioridade informativa:** modalidade e operador/serviço identificado; duração; distância; condição operacional relevante. Modalidade e duração são primárias. Distância e alerta são secundários e opcionais.
@@ -142,7 +142,7 @@ Os cartões do percurso identificam a sequência e o ritmo das bases e comunicam
 - **Evidência:** cada métrica, operador ou alerta apresentado deve manter Evidence rastreável, com fonte, data de observação e estado de validade/reconfirmação. A certeza do TransportLeg distingue fato, estimativa, sugestão e confirmação; não confundir sugestão ou recomendação com contratação, reserva ou disponibilidade confirmada.
 - **Omissão:** campos opcionais sem evidência ou sem utilidade são omitidos. Não preencher lacunas para simetria visual, não inferir operadores, durações, distâncias ou alertas e não usar texto genérico como substituto.
 - **Limites editoriais:** não incluir preço detalhado, horário específico de partida, endereço de hospedagem, explicação de atração ou instrução extensa. Esses dados permanecem nos seus contextos operacionais próprios.
-- **Comparação:** uma sequência de deslocamentos planejados não é uma comparação de alternativas. O componente de percurso apresenta os trechos em ordem; quando houver duas ou mais alternativas comparáveis documentadas para um trecho, reutilizar `TransportComparison` para comparar essas opções. Não criar uma segunda API/componente de comparação.
+- **Comparação:** IntercityRoute apresenta a sequência geográfica e uma modalidade de referência por trecho; não incorpora comparação de alternativas. Alternativas, tarifas e critérios comparáveis permanecem em Execução → Transportes (#516), usando `TransportComparison` (#513). Não criar uma segunda API/componente de comparação.
 - **Responsabilidade:** RouteStage determina sequência e relação entre bases; TransportLeg fornece modalidade e fatos operacionais; Evidence sustenta fatos variáveis; composição resolve referências e dados derivados; componente apresenta sem inferir nem recalcular.
 
 A aplicação imediata fica limitada aos roteiros já migrados. Não antecipar a migração nem alterar apresentação de roteiros legados; incorporar a regra durante a migração de cada roteiro.
