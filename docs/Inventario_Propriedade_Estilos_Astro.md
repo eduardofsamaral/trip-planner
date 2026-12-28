@@ -257,7 +257,7 @@ A primeira extração foi delimitada ao shell efetivamente emitido por `src/layo
 A auditoria confirmou que `Attraction.astro` importa `Attraction.css` e emite os elementos `.experience-card*`. A folha local já contém os contratos de card, prioridade, imagem, galeria, indicadores, disclosure e detalhes. Os blocos equivalentes nas folhas globais Astro criavam uma segunda fonte de apresentação e dependência da ordem de importação.
 
 - Removidas as regras específicas `.experience-card*` de `editorial-contracts.css` e `preview-components.css`.
-- A regra de link oficial do card foi transferida para `Attraction.css`, junto de sua propriedade.
+- O estilo `.experience-card__official-action` não é emitido por `Attraction.astro`; por isso, foi removido das folhas Astro, sem recriá-lo no componente. O contrato legado permanece em `assets/main.scss` para o include Liquid.
 - O contrato de link oficial de restaurante foi mantido em `editorial-contracts.css`; não foi absorvido por Attraction.
 - Os contratos Jekyll/Liquid em `assets/main.scss` e includes legados permanecem inalterados.
 
@@ -275,7 +275,7 @@ A auditoria confirmou que `City.astro` importa `City.css` e emite `.trip-city-ch
 Foi criado `tests/test_astro_domain_component_css_ownership.py` com testes `unittest` para:
 1. exigir que Attraction importe sua folha externa e seja o único proprietário dos seletores `.experience-card*`;
 2. exigir que City importe sua folha externa e seja o único proprietário dos seletores `.trip-city-chapter*`;
-3. garantir que os wrappers de composição permaneçam no CSS de página;
-4. garantir que o estilo compartilhado de links oficiais de restaurante permaneça disponível.
+3. garantir que o estilo legado de ação oficial permaneça em `assets/main.scss` e não seja tratado como markup do componente Astro;
+4. garantir que os wrappers de composição permaneçam no CSS de página e o estilo compartilhado de links oficiais de restaurante permaneça disponível.
 
 **Estado da validação:** alterações implementadas na branch `refactor/issue-496-attraction-city-css`. CI, testes, build e inspeção visual desktop/mobile ainda pendentes nesta atualização; não declarar equivalência visual antes de inspecionar os artefatos da execução.
