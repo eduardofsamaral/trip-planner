@@ -1040,18 +1040,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   }
 }
 
-/* Fichas gastronômicas: identidade própria para pratos e estabelecimentos */
-.entity-card {
-  min-width: 0;
-  margin: 1rem 0;
-  padding: 0.95rem 1.05rem;
-  overflow: hidden;
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-lg);
-  background: var(--ds-semantic-color-surface-card);
-  box-shadow: none;
-}
-/* ClassificationBadge: apresentação compacta compartilhada para rótulos de classificação. */
+/* Fichas gastronômicas: identidade própria para pratos e estabelecimentos */ /* ClassificationBadge: apresentação compacta compartilhada para rótulos de classificação. */
 .atlas-classification-badge {
   display: inline-flex;
   flex: 0 1 auto;
@@ -1150,13 +1139,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 }
 
 /* Restaurantes: estrutura e estilos próprios; apenas tokens semânticos são compartilhados. */
-
-@media (max-width: 680px) {
-  .entity-card {
-    padding: 0.9rem;
-    border-radius: var(--ds-semantic-radius-md);
-  }
-}
 
 /* Transporte — resumo compacto e fichas editoriais */
 .transport-summary {
@@ -1801,12 +1783,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 
 /* Accommodation comparison cards — Cycle 3 */
 
-@media (max-width: 36rem) {
-  .entity-card {
-    padding: 0.85rem;
-  }
-}
-
 /* Ciclo 3 — apresentação de regiões e hospedagens */
 .region-card-list {
   display: grid;
@@ -2173,11 +2149,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 .visa-card__fact {
   min-width: 0;
 }
-.visa-card__fact .info-section__content {
-  font-size: 0.86rem;
-  line-height: 1.5;
-}
-.visa-card__source {
+.visa-card__fact .visa-card__source {
   margin: 0.8rem 0 0.35rem;
   font-size: 0.78rem;
 }
@@ -2370,80 +2342,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 /* Hospedagem: fontes junto à identificação e subseções recolhíveis no padrão dos restaurantes. */
 
 /* Variante highlight: ênfase informativa sem semântica de alerta. */
-.info-section--highlight {
-  padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg);
-  border: 0;
-  border-left: 3px solid var(--ds-semantic-color-accent);
-  border-radius: 0 var(--ds-semantic-radius-md) var(--ds-semantic-radius-md) 0;
-  background: var(--ds-semantic-color-surface-soft);
-  font-size: var(--ds-semantic-font-size-md);
-  line-height: var(--ds-semantic-line-height-body);
-}
-.info-section--highlight .info-section__title {
-  margin-bottom: var(--ds-semantic-space-xs);
-  padding-bottom: 0;
-  border-bottom: 0;
-  color: var(--ds-semantic-color-text-secondary);
-}
 
-/* InfoSection: contrato visual compartilhado para subseções informativas. */
-.info-section {
-  min-width: 0;
-  padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg);
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-md);
-  background: var(--ds-semantic-color-surface-soft);
-}
-.info-section__title {
-  display: flex;
-  align-items: center;
-  gap: var(--ds-semantic-space-sm);
-  margin: 0 0 var(--ds-semantic-space-sm);
-  padding-bottom: var(--ds-semantic-space-sm);
-  border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-extrabold);
-  letter-spacing: var(--ds-semantic-letter-spacing-emphasis);
-  line-height: var(--ds-semantic-line-height-compact);
-  text-transform: uppercase;
-}
-.info-section__title img {
-  display: block;
-  flex: 0 0 18px;
-  width: 18px;
-  height: 18px;
-  object-fit: contain;
-  opacity: 0.86;
-}
-.info-section__content {
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-.info-section__content > :first-child {
-  margin-top: 0;
-}
-.info-section__content > :last-child {
-  margin-bottom: 0;
-}
-.info-section--layout-inline .info-section__content {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: var(--ds-semantic-space-xs) var(--ds-semantic-space-xl);
-}
-.info-section--layout-inline .info-section__content > * {
-  min-width: 0;
-  margin-top: 0;
-  margin-bottom: 0;
-}
-@media (max-width: 520px) {
-  .info-section--layout-inline .info-section__content {
-    flex-direction: column;
-    align-items: stretch;
-    gap: var(--ds-semantic-space-xs);
-  }
-}
+/* InfoSection: apresentação migrada para o componente Astro. */
 
 /* Ícones de subseção: regra visual comum, seletores isolados por componente. */
 

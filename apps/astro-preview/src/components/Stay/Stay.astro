@@ -1,5 +1,7 @@
 ---
 import "./Stay.css";
+import EntityCard from "../EntityCard/EntityCard.astro";
+import InfoSection from "../InfoSection/InfoSection.astro";
 
 interface Props {
   item: Record<string, any>;
@@ -21,11 +23,11 @@ const sections = item.sections ?? {};
 const stayPriority = priority ?? classification("recommended");
 ---
 
-<article
-  class="entity-card stay-card"
-  data-classification={item.classification ?? "unclassified"}
-  aria-label={item.title}
-  data-testid="editorial-card-StayEditorial"
+<EntityCard
+  className="stay-card"
+  classification={item.classification ?? "unclassified"}
+  ariaLabel={item.title}
+  testId="editorial-card-StayEditorial"
 >
   <div class="stay-card__top">
     <figure class:list={["stay-card__photo", !images[0] && "stay-card__photo--fallback"]}>
@@ -74,23 +76,20 @@ const stayPriority = priority ?? classification("recommended");
       <div class="stay-card__more-content">
         <div class="stay-card__facts">
           {details.map(([key, value]) => (
-            <section class="info-section stay-card__fact">
-              <h6 class="info-section__title">{titleFor(key)}</h6>
-              <div class="info-section__content">
-                {Array.isArray(value) ? (
-                  <ul>
-                    {plainLines(value).map((line) => (
-                      <li>{line}</li>
-                    ))}
-                  </ul>
-                ) : (
-                  plainLines(value).map((line) => <p>{line}</p>)
-                )}
-              </div>
-            </section>
+            <InfoSection title={titleFor(key)} className="stay-card__fact">
+              {Array.isArray(value) ? (
+                <ul>
+                  {plainLines(value).map((line) => (
+                    <li>{line}</li>
+                  ))}
+                </ul>
+              ) : (
+                plainLines(value).map((line) => <p>{line}</p>)
+              )}
+            </InfoSection>
           ))}
         </div>
       </div>
     </details>
   )}
-</article>
+</EntityCard>
