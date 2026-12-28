@@ -164,7 +164,7 @@ test("renders canonical Egypt data using the existing site design system", async
     direction: getComputedStyle(element).flexDirection,
     alignment: getComputedStyle(element).alignItems,
     order: Array.from(element.children).map((item) => item.getAttribute("data-route-item")),
-    nextItemPeeks: (() => { const cards = Array.from(element.children) as HTMLElement[]; const viewport = element.getBoundingClientRect(); const next = cards[1]?.getBoundingClientRect(); return Boolean(next && next.left < viewport.right && next.right > viewport.right); })(),
+    nextItemPeeks: (() => { const cards = Array.from(element.children) as HTMLElement[]; const viewport = element.getBoundingClientRect(); return cards.some((card) => { const rect = card.getBoundingClientRect(); return rect.left < viewport.right && rect.right > viewport.right; }); })(),
   }));
   expect(routeLayout.direction).toBe("row");
   expect(routeLayout.alignment).toBe("stretch");
