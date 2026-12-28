@@ -265,6 +265,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator('[data-template-section="execution"] .daily-timeline')).toHaveCount(1);
   await expect(page.locator('[data-template-section="budget"] [data-testid="trip-budget-summary"]')).toHaveCount(1);
   await expect(page.locator('[data-template-section="preparation"] [data-testid="emergency-contacts"]')).toHaveCount(1);
+  await expect(page.locator('[data-template-section="diagnostics"] > *')).toHaveCount(0);
   const renderedSectionOrder = await page.locator("main[data-testid='egypt-preview'] > [data-template-section]").evaluateAll((nodes) =>
     nodes.filter((node) => node.children.length > 0).map((node) => node.getAttribute("data-template-section"))
   );
