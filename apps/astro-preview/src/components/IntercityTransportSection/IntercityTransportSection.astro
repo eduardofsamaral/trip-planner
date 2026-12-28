@@ -172,7 +172,7 @@ const cards = stages.map((stage) => ({
                   </dd>
                 </div>
               )}
-              {card.leg?.cost && (
+              {card.leg?.cost?.scope && card.leg.cost && (
                 <div>
                   <dt>Custo</dt>
                   <dd>{formatCost(card.leg.cost)}</dd>
