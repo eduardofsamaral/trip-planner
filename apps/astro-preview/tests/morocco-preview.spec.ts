@@ -20,7 +20,8 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
   await expect(routeTrack.locator(".trip-transfer")).toHaveCount(0);
   await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(2);
   await expect(routeTrack.locator(".trip-base").first().getByTestId("route-transfer-caption")).toHaveCount(0);
-  await expect(routeTrack.locator(".trip-base").nth(1).getByTestId("route-transfer-caption")).toContainText("Marrakech → Alto Atlas e Saara");
+  await expect(routeTrack.locator(".trip-base").nth(3).getByTestId("route-transfer-caption")).toContainText("Fez → Rabat");
+  await expect(routeTrack.locator(".trip-base").nth(3).locator(".trip-base__transfer-icon")).toContainText("🚆");
   await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
   await expect(page.getByText("Deslocamento contínuo", { exact: true })).toHaveCount(0);
   const routeNext = page.getByRole("button", { name: "Próxima etapa" });
