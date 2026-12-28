@@ -27,7 +27,7 @@ VISUAL_PROPERTIES = {
     "border-color", "border-top-color", "border-right-color",
     "border-bottom-color", "border-left-color", "border-width",
     "border-top-width", "border-right-width", "border-bottom-width",
-    "border-left-width", "border-style", "border-radius",
+    "border-left-width", "border-radius",
     "box-shadow", "text-shadow", "font", "font-family", "font-size",
     "font-style", "font-weight", "line-height", "letter-spacing",
     "outline", "outline-color", "outline-width", "outline-offset",
