@@ -63,7 +63,6 @@ records:
         type: Evidence
         id: egypt-2027:evidence:koshary-aboutarek-prices
     sections:
-      area_label: Downtown Cairo · Cairo, Egito
       context: Restaurante especializado em koshari; o site oficial identifica a filial Shamblion/West El Balad.
       specialties:
         - Koshari · especialidade da casa
@@ -100,7 +99,6 @@ records:
         - Impostos, taxas finais e condições da cotação precisam ser reabertos.
       price_and_conditions: US$ 676 por cinco noites, dois adultos e um quarto, snapshot de 15/12/2026; tarifa descrita como reembolsável, mas condições completas não foram preservadas.
       suitability: Candidato de comparação, não seleção final. Só considerar elegível após validar unidade, banheiro privativo, climatização, total final e percurso real.
-      area_label: Tahrir / Downtown
     classification: reference
   - id: egypt-2027:editorial:steigenberger-el-tahrir-final
     type: StayEditorial
@@ -128,7 +126,6 @@ records:
         - Não há confirmação de disponibilidade para a data do bloco.
       price_and_conditions: US$ 162 por uma noite (08–09/03/2027), dois adultos e um quarto, snapshot de 15/12/2026; não há fonte direta da cotação recuperada no inventário.
       suitability: Referência comparativa; escolher somente após comparar acesso ao aeroporto e total final.
-      area_label: Tahrir / Downtown
     classification: reference
 ---
 
