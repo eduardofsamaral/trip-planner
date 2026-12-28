@@ -107,12 +107,21 @@ test("renders canonical Egypt data using the existing site design system", async
     direction: getComputedStyle(element).flexDirection,
     alignment: getComputedStyle(element).alignItems,
     order: Array.from(element.children).map((item) => item.getAttribute("data-route-item")),
-    nextItemPeeks: (() => { const cards = Array.from(element.children) as HTMLElement[]; const viewport = element.getBoundingClientRect(); const next = cards[1]?.getBoundingClientRect(); return Boolean(next && next.left < viewport.right && next.right > viewport.right); })(),
+    cardWidths: Array.from(element.children).map((item) => (item as HTMLElement).getBoundingClientRect().width),
+    partialCardAtEdge: (() => {
+      const cards = Array.from(element.children) as HTMLElement[];
+      const viewport = element.getBoundingClientRect();
+      return cards.some((card) => {
+        const bounds = card.getBoundingClientRect();
+        return bounds.left < viewport.right && bounds.right > viewport.right;
+      });
+    })(),
   }));
   expect(routeLayout.direction).toBe("row");
   expect(routeLayout.alignment).toBe("stretch");
   expect(routeLayout.order).toEqual(["base", "base", "base", "connection"]);
-  expect(routeLayout.nextItemPeeks).toBe(true);
+  expect(routeLayout.cardWidths.every((width) => width <= 460)).toBe(true);
+  expect(routeLayout.partialCardAtEdge).toBe(true);
   await expect(page.locator(".food-card")).toHaveCount(1);
   await expect(page.locator(".restaurant-card")).toHaveCount(1);
   await expect(page.locator(".stay-card")).toHaveCount(7);
