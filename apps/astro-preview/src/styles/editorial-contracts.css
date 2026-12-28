@@ -860,9 +860,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   flex: 0 1 auto;
 }
 
-
-
-
 /* Linha do tempo diária dos roteiros */
 .trip-timeline {
   position: relative;
@@ -2200,7 +2197,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 
 /* Correções responsivas identificadas na revisão visual do roteiro do Egito */
 @media (max-width: 640px) {
-
   .food-card__fact-heading span {
     min-width: 0;
     overflow-wrap: anywhere;
@@ -2214,7 +2210,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   font-size: 0.94rem;
   line-height: 1.5;
 }
-
 
 /* Accommodation comparison cards — Cycle 3 */
 .stay-card {
@@ -4338,5 +4333,3 @@ blockquote {
 .stay-card__indicator-notes strong {
   color: var(--ds-semantic-color-text-primary);
 }
-
-

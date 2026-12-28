@@ -1,4 +1,3 @@
-
 .eyebrow {
   color: var(--ds-semantic-color-accent-strong);
   font-size: var(--ds-semantic-font-size-xs);
@@ -6,8 +5,6 @@
   letter-spacing: var(--ds-semantic-letter-spacing-label);
   text-transform: uppercase;
 }
-
-
 
 /* Astro preview landing page. */
 .landing {
@@ -48,4 +45,3 @@ h1 {
 .link-card small {
   color: var(--ds-semantic-color-text-secondary);
 }
-
