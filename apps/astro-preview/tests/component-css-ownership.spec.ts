@@ -57,7 +57,7 @@ test("legacy stay evidence selectors stay out of Astro global CSS", async () => 
   expect(stayAstro).toContain('import "./Stay.css";');
   expect(stayAstro).not.toMatch(/stay-evidence|stay-territory-sources/);
   expect(stayCss).not.toMatch(/stay-evidence|stay-territory-sources/);
-  expect(globalCss).not.toMatch(/\.stay-evidence(?:__[-\w]+)?\b|\.stay-territory-sources(?:\s|[.{:#[])/);
+  expect(globalCss).not.toMatch(/\.stay-evidence(?:__[\\w-]+)?\\b|\\.stay-territory-sources\\b/);
   expect(legacyCss).toContain(".stay-evidence");
   expect(legacyCss).toContain(".stay-territory-sources");
 });
