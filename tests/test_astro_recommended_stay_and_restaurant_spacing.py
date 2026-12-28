@@ -43,3 +43,11 @@ def test_stays_are_sorted_by_editorial_classification():
     assert '["recommended", "alternative", "less_suitable", "excluded"]' in editorial
     assert "const orderedEntries" in editorial
     assert "orderedEntries.map((item)" in editorial
+
+
+
+def test_stay_disclosure_finishes_at_card_bottom_without_residual_spacing():
+    stay_css = (ROOT / "apps/astro-preview/src/components/Stay/Stay.css").read_text(encoding="utf-8")
+
+    assert ".entity-card.stay-card { padding-bottom: 0; }" in stay_css
+    assert ".stay-card .stay-card__more { margin-bottom: 0; }" in stay_css
