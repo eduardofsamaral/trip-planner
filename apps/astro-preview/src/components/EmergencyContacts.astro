@@ -15,11 +15,14 @@ const channelLabel = (type: string) =>
     website: "Site",
   })[type] ?? "Contato";
 
-const channelText = (type: string, value: string) =>
-  type === "form" ? "Abrir e-Consular" : type === "website" ? "Abrir site" : value;
+const channelText = (type: string, value: string) => {
+  if (type === "form") return "Abrir e-Consular";
+  if (type === "website") return "Abrir site";
+  return value;
+};
 
 const channelHref = (type: string, value: string) => {
-  if (type === "phone") return `tel:${value.replace(/[^+\\d]/g, "")}`;
+  if (type === "phone") return `tel:${value.replace(/[^+\d]/g, "")}`;
   if (type === "email") return `mailto:${value}`;
   return value;
 };
@@ -77,9 +80,7 @@ const formatDate = (date?: string) =>
           <div class="emergency-contact-card__heading">
             <img
               class="emergency-contact-card__icon"
-              src={`${import.meta.env.BASE_URL}assets/icons/${serviceIcon(
-                contact.service_type,
-              )}.svg`}
+              src={`${import.meta.env.BASE_URL}assets/icons/${serviceIcon(contact.service_type)}.svg`}
               alt=""
               aria-hidden="true"
               loading="lazy"
