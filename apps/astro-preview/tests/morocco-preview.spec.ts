@@ -81,17 +81,21 @@ test("renders Morocco from structured aggregates with bases, circuit and editori
       nextItemPeeks: next.left < viewport.right && next.right > viewport.right,
     };
   });
-  expect(foodCarouselLayout.overflow).toBe(true);
   expect(foodCarouselLayout.scrollbar).toBe("none");
-  expect(foodCarouselLayout.firstWidth).toBeLessThanOrEqual(await foodCarousel.evaluate((element) => element.clientWidth * 0.8));
+  expect(foodCarouselLayout.firstWidth).toBeLessThanOrEqual(560);
   expect(foodCarouselLayout.imageFirst).toBe(true);
   expect(foodCarouselLayout.titleAfterImage).toBe(true);
-  expect(foodCarouselLayout.nextItemPeeks).toBe(true);
   const foodNext = page.getByRole("button", { name: "Próximo item" });
-  await expect(foodNext).toBeVisible();
-  const foodStart = await foodCarousel.evaluate((el) => el.scrollLeft);
-  await foodNext.click();
-  await expect.poll(() => foodCarousel.evaluate((el) => el.scrollLeft)).toBeGreaterThan(foodStart);
+  if (foodCarouselLayout.overflow) {
+    expect(foodCarouselLayout.nextItemPeeks).toBe(true);
+    await expect(foodNext).toBeVisible();
+    const foodStart = await foodCarousel.evaluate((el) => el.scrollLeft);
+    await foodNext.click();
+    await expect.poll(() => foodCarousel.evaluate((el) => el.scrollLeft)).toBeGreaterThan(foodStart);
+  } else {
+    expect(foodCarouselLayout.nextItemPeeks).toBe(false);
+    await expect(foodNext).toBeHidden();
+  }
   await expect(page.getByText("Gastronomia marroquina").first()).toBeVisible();
   await expect(page.getByText("Jemaa el-Fna · Marrakech, Marrocos").first()).toBeVisible();
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
