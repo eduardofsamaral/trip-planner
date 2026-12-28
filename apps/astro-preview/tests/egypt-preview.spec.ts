@@ -100,6 +100,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await routeNext.click();
   await expect.poll(() => routeTrack.evaluate((el) => el.scrollLeft)).toBeGreaterThan(routeStart);
   await expect(routeTrack).toHaveAttribute("aria-roledescription", "carrossel");
+  await routeTrack.evaluate((element) => element.scrollTo({ left: 0 }));
   const routeLayout = await routeTrack.evaluate((element) => ({
     direction: getComputedStyle(element).flexDirection,
     alignment: getComputedStyle(element).alignItems,
