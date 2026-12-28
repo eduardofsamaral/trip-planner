@@ -93,7 +93,7 @@ describe("Egypt typed editorial aggregate", () => {
       const { scope: _scope, ...schemaRecord } = record;
       expect(validator!(schemaRecord), JSON.stringify(validator!.errors, null, 2)).toBe(true);
       expect(record.subject_refs).toHaveLength(1);
-      expect(record.options).toHaveLength(3);
+      expect(record.options.length).toBeGreaterThanOrEqual(4);
       for (const option of record.options as Array<Record<string, unknown>>) {
         expect(option.when_to_use).toBeTruthy();
         expect(option.limitations).toBeTruthy();
@@ -104,6 +104,7 @@ describe("Egypt typed editorial aggregate", () => {
         }
       }
     }
+    expect(records.map((record) => record.options.length)).toEqual([5, 5, 4]);
     expect(records.map((record) => (record.subject_refs as Array<{ id: string }>)[0]?.id)).toEqual([
       "egypt-2027:visit-group:cairo-gize",
       "egypt-2027:visit-group:aswan",
