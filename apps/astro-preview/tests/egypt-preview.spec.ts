@@ -32,7 +32,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(gemAdmission).toHaveCount(1);
   await expect(gemAdmission).toContainText("EGP");
   await expect(gemAdmission.locator(".atlas-indicator__label")).toHaveText("Ingresso");
-  await expect(gemAdmission.locator(".atlas-indicator__icon")).toHaveAttribute("src", /ticket\\.svg$/);
+  await expect(gemAdmission.locator(".atlas-indicator__icon")).toHaveAttribute("src", /ticket\.svg$/);
   await expect(gemAttraction.locator('[data-indicator="hours"] .atlas-indicator__value')).not.toContainText("Ministério");
   await expect(gemAttraction.locator('[data-indicator="hours"] .atlas-indicator__note')).not.toContainText("planejar a sequência");
   const abuSimbel = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" }).first();
@@ -40,7 +40,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(abuSimbel.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Última entrada: 16h");
   await expect(abuSimbel.locator('[data-indicator="duration"] .atlas-indicator__value')).toHaveText("1h30–2h");
   await expect(abuSimbel.locator('[data-indicator="admission"] .atlas-indicator__label')).toHaveText("Ingresso");
-  await expect(abuSimbel.locator('[data-indicator="duration"] .atlas-indicator__icon')).toHaveAttribute("src", /timer\\.svg$/);
+  await expect(abuSimbel.locator('[data-indicator="duration"] .atlas-indicator__icon')).toHaveAttribute("src", /timer\.svg$/);
   const saqqara = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Saqqara e Mênfis" }).first();
   await expect(saqqara.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Saqqara · 08h–16h");
   await expect(saqqara.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Ramadan: horário reduzido");
