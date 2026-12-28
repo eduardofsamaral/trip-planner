@@ -269,7 +269,7 @@ describe("Egypt typed editorial aggregate", () => {
     expect(find("egypt-2027:emergency-contact:tourism-hotline")).toMatchObject({ phone: "19654", contact_kind: "official" });
     expect(find("egypt-2027:emergency-contact:brazil-embassy-cairo")?.channels).toContainEqual(expect.objectContaining({ type: "form", value: "https://ec-cairo.itamaraty.gov.br/" }));
     expect(find("egypt-2027:emergency-contact:itamaraty-consular-duty")?.channels).toContainEqual(expect.objectContaining({ type: "phone", value: "+55 61 98260-0610" }));
-    expect(contacts.every((record) => record.availability?.status === "requires_verification")).toBe(true);
+    expect(contacts.every((record) => (record.availability as Record<string, unknown> | undefined)?.status === "requires_verification")).toBe(true);
   });
 
   it("loads the Giza and Sphinx attraction as one editorial fiche over distinct Places and the planned Activity", () => {
