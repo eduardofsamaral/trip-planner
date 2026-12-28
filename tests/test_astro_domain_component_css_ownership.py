@@ -183,6 +183,22 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
                 self.assertIn(selector, EDITORIAL_CSS)
 
 
+    def test_chip_is_an_astro_component_and_owns_its_visual_contract(self):
+        chip = (ASTRO / "components/Chip/Chip.astro").read_text(encoding="utf-8")
+        chip_css = (ASTRO / "components/Chip/Chip.css").read_text(encoding="utf-8")
+        self.assertIn('import "./Chip.css";', chip)
+        for selector in (".atlas-chip {", ".atlas-chip__icon {", ".atlas-chip__label,", ".atlas-chip__value {"):
+            self.assertIn(selector, chip_css)
+        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.atlas-chip(?:[-_:#. >~+\\[]|\\s|\\{)")
+        for path in (
+            ASTRO / "components/Food/Food.astro",
+            ASTRO / "components/Restaurant/Restaurant.astro",
+            ASTRO / "pages/egito/index.astro",
+        ):
+            source = path.read_text(encoding="utf-8")
+            self.assertIn("Chip.astro", source)
+            self.assertIn("<Chip ", source)
+
     def test_info_section_and_entity_card_are_astro_components(self):
         info_section = (ASTRO / "components/InfoSection/InfoSection.astro").read_text(encoding="utf-8")
         info_section_css = (ASTRO / "components/InfoSection/InfoSection.css").read_text(encoding="utf-8")
