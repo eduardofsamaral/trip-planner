@@ -53,8 +53,8 @@
   min-height: 1.5rem;
   margin-top: .05rem;
   color: var(--ds-semantic-color-text-secondary);
-  font-size: 1.15rem;
-  line-height: 1;
+  font-size: var(--ds-semantic-font-size-lg);
+  line-height: var(--ds-semantic-line-height-compact);
   text-align: center;
 }
 
