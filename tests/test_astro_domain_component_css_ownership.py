@@ -183,6 +183,22 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
                 self.assertIn(selector, EDITORIAL_CSS)
 
 
+    def test_region_card_astro_owns_region_presentation_without_legacy_global_rules(self):
+        region_card = (ASTRO / "components/RegionCard/RegionCard.astro").read_text(encoding="utf-8")
+        region_card_css = (ASTRO / "components/RegionCard/RegionCard.css").read_text(encoding="utf-8")
+        region_section = (ASTRO / "components/RegionSection/RegionSection.astro").read_text(encoding="utf-8")
+        region_section_css = (ASTRO / "components/RegionSection/RegionSection.css").read_text(encoding="utf-8")
+
+        self.assertIn('import "./RegionCard.css";', region_card)
+        self.assertIn('import "./RegionSection.css";', region_section)
+        self.assertIn(".astro-region-card {", region_card_css)
+        self.assertIn(".astro-region-card__details {", region_card_css)
+        self.assertIn(".astro-region-section__grid {", region_section_css)
+        self.assertIn("<RegionCard {...region} />", region_section)
+        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.region-card(?:[-_:#. >~+\\[]|\\s|\\{)")
+        self.assertIn(".region-card {", LEGACY_SCSS)
+        self.assertIn(".region-card__details {", LEGACY_SCSS)
+
     def test_chip_is_an_astro_component_and_owns_its_visual_contract(self):
         chip = (ASTRO / "components/Chip/Chip.astro").read_text(encoding="utf-8")
         chip_css = (ASTRO / "components/Chip/Chip.css").read_text(encoding="utf-8")
