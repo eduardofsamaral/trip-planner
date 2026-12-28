@@ -9,8 +9,6 @@ import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.astro";
 import DayTripCards from "../../components/DayTripCards/DayTripCards.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
-import TransportContent from "../../../../../editorial/trips/egypt-2027/transport.md";
-import PreparationContent from "../../../../../editorial/trips/egypt-2027/preparation.md";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const {
@@ -276,6 +274,31 @@ const transportModeLabel = (value?: string) =>
       <TripPageTemplate pageClass="trip-page--egypt" testId="egypt-preview">
         <Fragment slot="opening">
           <section class="trip-hero" aria-labelledby="trip-title">
+            {hero && (
+              <div class="trip-gallery" aria-label="Galeria do roteiro">
+                <figure class="trip-gallery__item trip-gallery__item--lead">
+                  <img src={hero.uri} alt={hero.alt} loading="eager" fetchpriority="high" />
+                  <figcaption>
+                    <strong>{hero.caption}</strong>
+                    <small>
+                      {hero.credit}
+                      {hero.license ? " · " + hero.license : ""}
+                    </small>
+                  </figcaption>
+                </figure>
+                {gallery.map((image) => (
+                  <figure class="trip-gallery__item">
+                    <img src={image.uri} alt={image.alt} loading="lazy" />
+                    <figcaption>
+                      <strong>{image.caption}</strong>
+                      <small>
+                        {image.credit}
+                        {image.license ? " · " + image.license : ""}
+                      </small>
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
             <div class="trip-hero__copy">
               <p class="trip-hero__eyebrow">Atlas pessoal de viagens · Norte da África</p>
               <h1 id="trip-title">{trip.title}</h1>
@@ -352,33 +375,7 @@ const transportModeLabel = (value?: string) =>
                   </strong>
                 </span>
               </div>
-            </div>
-            {hero && (
-              <div class="trip-gallery" aria-label="Galeria do roteiro">
-                <figure class="trip-gallery__item trip-gallery__item--lead">
-                  <img src={hero.uri} alt={hero.alt} loading="eager" fetchpriority="high" />
-                  <figcaption>
-                    <strong>{hero.caption}</strong>
-                    <small>
-                      {hero.credit}
-                      {hero.license ? " · " + hero.license : ""}
-                    </small>
-                  </figcaption>
-                </figure>
-                {gallery.map((image) => (
-                  <figure class="trip-gallery__item">
-                    <img src={image.uri} alt={image.alt} loading="lazy" />
-                    <figcaption>
-                      <strong>{image.caption}</strong>
-                      <small>
-                        {image.credit}
-                        {image.license ? " · " + image.license : ""}
-                      </small>
-                    </figcaption>
-                  </figure>
-                ))}
-              </div>
-            )}
+            </div>            )}
           </section>
         </Fragment>
         <Fragment slot="route">
@@ -423,7 +420,6 @@ const transportModeLabel = (value?: string) =>
           </section>
 
           <DayTripOverview items={dayTripOverviewItems} />
-          <TransportContent />
         </Fragment>
         <Fragment slot="groups">
           <section class="trip-route" aria-labelledby="bases-title">
@@ -552,7 +548,6 @@ const transportModeLabel = (value?: string) =>
           )}
         </Fragment>
         <Fragment slot="preparation">
-          <PreparationContent />
           <EmergencyContacts contacts={emergencyContacts as Array<Record<string, any>>} />
         </Fragment>
         <Fragment slot="diagnostics">
