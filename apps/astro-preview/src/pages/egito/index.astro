@@ -313,10 +313,12 @@ const intercityTransportLegs = domainRecords
       | undefined;
     return {
       id: record.id,
-      mode: record.mode as "flight" | "train" | "bus" | "car" | "ferry" | "boat" | "walk" | "transfer" | "other",
+      mode: record.mode as
+        "flight" | "train" | "bus" | "car" | "ferry" | "boat" | "walk" | "transfer" | "other",
       fromId: from?.id ?? "",
       toId: to?.id ?? "",
-      durationMinutes: typeof record.duration_minutes === "number" ? record.duration_minutes : undefined,
+      durationMinutes:
+        typeof record.duration_minutes === "number" ? record.duration_minutes : undefined,
       durationScope: record.duration_scope as "segment" | "door_to_door" | undefined,
       distanceKm: typeof record.distance_km === "number" ? record.distance_km : undefined,
       operator: typeof record.operator === "string" ? record.operator : undefined,

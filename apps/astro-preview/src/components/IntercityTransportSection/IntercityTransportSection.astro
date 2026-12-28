@@ -2,7 +2,8 @@
 import "./IntercityTransportSection.css";
 
 type Certainty = "fact" | "estimate" | "suggestion" | "confirmed";
-type TransportMode = "flight" | "train" | "bus" | "car" | "ferry" | "boat" | "walk" | "transfer" | "other";
+type TransportMode =
+  "flight" | "train" | "bus" | "car" | "ferry" | "boat" | "walk" | "transfer" | "other";
 
 interface PlaceRef {
   id: string;
@@ -87,13 +88,14 @@ const formatCost = (cost: NonNullable<TransportLeg["cost"]>) => {
     currency: cost.currency,
     maximumFractionDigits: 2,
   }).format(cost.amount);
-  const scope = cost.scope === "per_person"
-    ? "por pessoa"
-    : cost.scope === "per_group"
-      ? "pelo grupo"
-      : cost.scope === "per_vehicle"
-        ? "por veículo"
-        : "";
+  const scope =
+    cost.scope === "per_person"
+      ? "por pessoa"
+      : cost.scope === "per_group"
+        ? "pelo grupo"
+        : cost.scope === "per_vehicle"
+          ? "por veículo"
+          : "";
   return [value, scope].filter(Boolean).join(" · ");
 };
 
@@ -104,10 +106,17 @@ const cards = stages.map((stage) => ({
 ---
 
 {cards.length > 0 && (
-  <section class="intercity-transport" data-testid="intercity-transport" aria-labelledby="intercity-transport-title">
+  <section
+    class="intercity-transport"
+    data-testid="intercity-transport"
+    aria-labelledby="intercity-transport-title"
+  >
     <header class="intercity-transport__heading">
       <h3 id="intercity-transport-title">Transportes</h3>
-      <p>Deslocamentos entre cidades-base, com detalhes operacionais apresentados somente quando disponíveis nos dados do roteiro.</p>
+      <p>
+        Deslocamentos entre cidades-base, com detalhes operacionais apresentados somente quando
+        disponíveis nos dados do roteiro.
+      </p>
     </header>
 
     <section class="intercity-transport__group" aria-labelledby="intercity-transport-stages-title">
@@ -121,31 +130,53 @@ const cards = stages.map((stage) => ({
             data-certainty={card.leg?.certainty}
             data-transport-mode={card.leg?.mode}
           >
-            <h5>{card.from.name} <span aria-hidden="true">→</span> {card.to.name}</h5>
+            <h5>
+              {card.from.name} <span aria-hidden="true">→</span> {card.to.name}
+            </h5>
             {card.leg && (
               <div class="intercity-transport-card__mode">
                 <span aria-hidden="true">{modeIcons[card.leg.mode]}</span>
                 <strong>{modeLabels[card.leg.mode]}</strong>
                 {card.leg.certainty && (
-                  <span class="intercity-transport-card__certainty">{certaintyLabels[card.leg.certainty]}</span>
+                  <span class="intercity-transport-card__certainty">
+                    {certaintyLabels[card.leg.certainty]}
+                  </span>
                 )}
               </div>
             )}
             <dl class="intercity-transport-card__facts">
               {card.leg?.operator && (
-                <div><dt>Operador</dt><dd>{card.leg.operator}</dd></div>
+                <div>
+                  <dt>Operador</dt>
+                  <dd>{card.leg.operator}</dd>
+                </div>
               )}
               {card.leg?.durationMinutes !== undefined && card.leg.durationScope && (
                 <div>
-                  <dt>{card.leg.durationScope === "door_to_door" ? "Duração porta a porta" : "Duração do trecho"}</dt>
+                  <dt>
+                    {card.leg.durationScope === "door_to_door"
+                      ? "Duração porta a porta"
+                      : "Duração do trecho"}
+                  </dt>
                   <dd>{formatDuration(card.leg.durationMinutes)}</dd>
                 </div>
               )}
               {card.leg?.distanceKm !== undefined && (
-                <div><dt>Distância</dt><dd>{new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 }).format(card.leg.distanceKm)} km</dd></div>
+                <div>
+                  <dt>Distância</dt>
+                  <dd>
+                    {new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 }).format(
+                      card.leg.distanceKm,
+                    )}{" "}
+                    km
+                  </dd>
+                </div>
               )}
               {card.leg?.cost && (
-                <div><dt>Custo</dt><dd>{formatCost(card.leg.cost)}</dd></div>
+                <div>
+                  <dt>Custo</dt>
+                  <dd>{formatCost(card.leg.cost)}</dd>
+                </div>
               )}
             </dl>
             {(card.notes || card.leg?.notes) && (
