@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.19
+**Versão:** 6.20
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -1850,3 +1850,18 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 
 
 **Uso de “noite” e “pernoite”:** usar “noite/noites” para quantidades informativas e duração de hospedagem (por exemplo, “5 noites” no cabeçalho da cidade-base). Manter “pernoite” quando a frase tratar da ação ou necessidade de passar a noite em um local, como “pernoite em Midelt”, “exige pernoite no deserto” e “pernoite logístico”. Não fazer substituição global entre os termos nem renomear propriedades estruturadas do domínio (`overnightCount`, `overnightPlace`).
+
+
+### 6.06 — 28/12/2026: cards operacionais de deslocamentos entre cidades-base no Astro
+
+- Na seção de execução, a subseção **“Deslocamentos entre cidades-base”** apresenta uma sequência compacta de cards por RouteStage, em ordem de percurso. Não reutilizar os cartões do mapa/percurso para repetir o mesmo conteúdo operacional.
+- O card combina o RouteStage com o TransportLeg correspondente somente quando as referências de origem e destino coincidirem. RouteStage preserva a sequência e o contexto; TransportLeg fornece a modalidade e os detalhes operacionais estruturados.
+- Modalidade e estado de certeza devem permanecer distintos. certainty aceita fact, estimate, suggestion e confirmed; o rótulo não representa contratação, emissão ou reserva. Uma sugestão de modalidade continua sendo sugestão.
+- operator, distance_km, cost e duração são opcionais. Omitir cada campo quando não houver dado estruturado útil; não preencher lacunas com valores típicos, pesquisas implícitas ou texto genérico.
+- Quando duration_minutes e duration_scope existirem, segment significa duração do trecho/viagem embarcada e door_to_door significa duração porta a porta. Registros legados podem conter duration_minutes sem escopo; nesses casos, omitir a duração do card até que seu escopo seja classificado. Nunca apresentar duração sem escopo nem chamar uma duração parcial de porta a porta.
+- Distância é complementar à duração. Custo exige moeda e escopo (per_person, per_group ou per_vehicle) visíveis. Operador só aparece quando identificado no dado canônico.
+- As notas do RouteStage permanecem como contexto do trecho quando já contêm a informação operacional relevante. Evitar repetir a mesma explicação em notas de TransportLeg, legenda e resumo diário.
+- Alternativas de transporte só devem virar cards comparáveis no TransportComparison quando estiverem estruturadas como opções equivalentes, com estado e dados próprios. Não decompor texto livre de RouteStage.notes em opções nem transformar uma alternativa em modal selecionado. Enquanto a pesquisa estiver em texto narrativo, preservá-la como nota contextual e manter explícita a ausência de decisão.
+- Não inferir estado operacional por palavras livres. Não inferir disponibilidade, frequência, operador, custo, conexão, duração ou reserva a partir do modal ou da rota.
+- O grupo de voos internacionais só é publicado quando houver dados estruturados com origem, destino, segmentos/conexões e alternativas sustentadas. Não criar cards vazios nem reconstruir silenciosamente dados a partir de Markdown que o renderer Astro não consome.
+- Testar a ordem dos trechos, o vínculo RouteStage–TransportLeg, rótulos de certeza, escopo da duração, moeda/escopo do custo, omissão de campos ausentes e ausência de alegações de reserva. Validar desktop, mobile, acessibilidade e ausência de overflow.

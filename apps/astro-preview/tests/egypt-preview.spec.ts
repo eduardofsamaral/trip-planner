@@ -296,6 +296,41 @@ test("renders canonical Egypt data using the existing site design system", async
   await routeNext.click();
   await expect.poll(() => routeTrack.evaluate((el) => el.scrollLeft)).toBeGreaterThan(routeStart);
   await expect(routeTrack).toHaveAttribute("aria-roledescription", "carrossel");
+
+  const intercityTransport = page.getByTestId("intercity-transport");
+  await expect(intercityTransport.getByRole("heading", { name: "Transportes", level: 3 })).toBeVisible();
+  await expect(intercityTransport.getByRole("heading", { name: "Deslocamentos entre cidades-base", level: 4 })).toBeVisible();
+  const intercityCards = intercityTransport.getByTestId("intercity-transport-card");
+  await expect(intercityCards).toHaveCount(3);
+
+  const cairoAswan = intercityCards.nth(0);
+  await expect(cairoAswan).toHaveAttribute("data-certainty", "suggestion");
+  await expect(cairoAswan).toHaveAttribute("data-transport-mode", "flight");
+  await expect(cairoAswan).toContainText("Cairo/Gizé");
+  await expect(cairoAswan).toContainText("Aswan");
+  await expect(cairoAswan).toContainText("Aéreo");
+  await expect(cairoAswan).toContainText("Previsto no planejamento");
+  await expect(cairoAswan).toContainText("transfer de chegada a confirmar");
+  await expect(cairoAswan.locator(".intercity-transport-card__facts dt")).toHaveCount(0);
+
+  const aswanLuxor = intercityCards.nth(1);
+  await expect(aswanLuxor).not.toHaveAttribute("data-transport-mode", /.+/);
+  await expect(aswanLuxor).toContainText("Aswan");
+  await expect(aswanLuxor).toContainText("Luxor");
+  await expect(aswanLuxor).toContainText("Trem diurno direto ou transfer rodoviário organizado");
+  await expect(aswanLuxor).toContainText("Modalidade ainda não selecionada");
+  await expect(aswanLuxor.locator(".intercity-transport-card__facts dt")).toHaveCount(0);
+
+  const luxorCairo = intercityCards.nth(2);
+  await expect(luxorCairo).toHaveAttribute("data-certainty", "suggestion");
+  await expect(luxorCairo).toHaveAttribute("data-transport-mode", "flight");
+  await expect(luxorCairo).toContainText("Luxor");
+  await expect(luxorCairo).toContainText("Cairo");
+  await expect(luxorCairo).toContainText("Aéreo");
+  await expect(luxorCairo).toContainText("Previsto no planejamento");
+  await expect(luxorCairo).toContainText("noite logística em Cairo");
+  await expect(luxorCairo.locator(".intercity-transport-card__facts dt")).toHaveCount(0);
+
   await routeTrack.evaluate((element) => element.scrollTo({ left: 0 }));
   const routeLayout = await routeTrack.evaluate((element) => ({
     direction: getComputedStyle(element).flexDirection,
@@ -501,6 +536,11 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
     getComputedStyle(grid).gridTemplateColumns.split(" ").length,
   );
   expect(localTransportColumns).toBe(1);
+  const intercityTransportColumns = await page.locator(".intercity-transport__grid").evaluate((grid) =>
+    getComputedStyle(grid).gridTemplateColumns.split(" ").length,
+  );
+  expect(intercityTransportColumns).toBe(1);
+  await expect(page.getByTestId("intercity-transport-card")).toHaveCount(3);
   const dimensions = await page.evaluate(() => ({
     viewport: document.documentElement.clientWidth,
     content: document.documentElement.scrollWidth,
