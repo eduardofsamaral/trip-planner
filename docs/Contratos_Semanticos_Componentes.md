@@ -332,7 +332,7 @@ O campo `role` utilizado pelo `trip/city-chapter.html` no cabeçalho de cidade-b
 
 - TransportLeg representa um trecho operacional do roteiro, não uma alternativa de pesquisa nem uma reserva por si só.
 - Campos opcionais de apresentação: operator, distance_km e cost (amount, currency e scope). O renderer omite campos ausentes e não calcula valores derivados.
-- duration_minutes só pode ser informado junto de duration_scope. Valores aceitos: segment (duração do trecho/viagem embarcada) e door_to_door (duração porta a porta). O schema exige os dois campos em conjunto; não publicar duração sem escopo.
+- duration_scope é opcional para preservar registros legados. Valores aceitos: segment (duração do trecho/viagem embarcada) e door_to_door (duração porta a porta). O renderer só publica duration_minutes quando o escopo está presente; sem escopo, omite a duração até classificação. Não apresentar duração sem escopo.
 - certainty mantém os estados fact, estimate, suggestion e confirmed. O estado descreve a certeza do dado, não o ciclo de contratação, emissão ou reserva.
 - cost.scope, quando informado, distingue per_person, per_group e per_vehicle. Moeda e escopo permanecem visíveis; não comparar valores de escopos diferentes como equivalentes.
 - operator e distance_km não são inferidos a partir de nomes de empresas, terminais, rotas ou fontes narrativas. Só preencher quando houver dado estruturado sustentado.
