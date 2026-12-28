@@ -130,3 +130,18 @@ def test_reduced_motion_is_respected_globally():
     assert "@media (prefers-reduced-motion: reduce)" in scss
     assert "transition-duration: .01ms !important" in scss
     assert "animation-duration: .01ms !important" in scss
+
+
+def test_excursion_overview_keeps_dashed_status_and_documented_typographic_exceptions():
+    from pathlib import Path
+
+    component_css = Path(
+        "apps/astro-preview/src/components/ExcursionOverview/ExcursionOverview.css"
+    ).read_text(encoding="utf-8")
+    validator = Path("scripts/validate_design_tokens.py").read_text(encoding="utf-8")
+
+    assert component_css.count("border-style: dashed;") == 2
+    assert "border-color: var(--ds-semantic-color-circuit)" in component_css
+    assert "design-token-exception:" in component_css
+    assert '"border-width", "border-radius"' in validator
+    assert "number not in token_exception_lines" in validator
