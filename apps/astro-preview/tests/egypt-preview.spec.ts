@@ -18,6 +18,13 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByRole("link", { name: "122" })).toHaveAttribute("href", "tel:122");
   await expect(page.getByRole("link", { name: "+55 61 98260-0610" })).toHaveAttribute("href", "tel:+5561982600610");
   await expect(page.getByRole("link", { name: "Abrir e-Consular" })).toHaveAttribute("href", "https://ec-cairo.itamaraty.gov.br/");
+  await expect(page.locator(".emergency-contact-card__icon")).toHaveCount(7);
+  await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\\.svg$/);
+  await expect(page.locator(".emergency-contacts__verification")).toContainText("16/12/2026");
+  await expect(page.getByTestId("emergency-contacts").getByText("Reconfirmar disponibilidade e escopo antes do embarque.", { exact: true })).toHaveCount(0);
+  await expect(page.getByTestId("emergency-contacts").getByText(/Reconfirme os contatos antes do embarque/)).toHaveCount(1);
+  const emergencyGrid = await page.locator(".emergency-contacts__grid").evaluate((element) => getComputedStyle(element).gridTemplateColumns);
+  expect(emergencyGrid.split(" ").length).toBe(4);
   const cairoBase = page.getByRole("tabpanel", { name: "Cairo/Gizé" });
   await expect(cairoBase.getByTestId("city-context")).toBeVisible();
   await expect(cairoBase.getByTestId("city-attractions")).toBeVisible();
