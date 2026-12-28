@@ -143,5 +143,6 @@ def test_excursion_overview_keeps_dashed_status_and_documented_typographic_excep
     assert component_css.count("border-style: dashed;") == 2
     assert "border-color: var(--ds-semantic-color-circuit)" in component_css
     assert "design-token-exception:" in component_css
-    assert '"border-width", "border-radius"' in validator
+    visual_properties = validator.split("VISUAL_PROPERTIES = {", 1)[1].split("}", 1)[0]
+    assert '"border-style"' not in visual_properties
     assert "number not in token_exception_lines" in validator
