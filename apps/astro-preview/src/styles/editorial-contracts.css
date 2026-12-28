@@ -978,8 +978,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   color: var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent));
   text-align: center;
 }
-.transport-summary__status,
-.transport-card__status {
+.transport-summary__status {
   justify-self: end;
   padding: 0.2rem 0.5rem;
   border: 1px solid var(--ds-semantic-color-border-subtle);
@@ -1002,77 +1001,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   font-size: 0.76rem;
   line-height: 1.5;
 }
-.transport-card {
-  margin: 1rem 0;
-  padding: 1rem 1.1rem;
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-lg);
-  background: var(--ds-semantic-color-surface-card);
-}
-.transport-card__heading {
-  display: flex;
-  align-items: center;
-  gap: 0.65rem;
-  margin: 0 0 0.85rem;
-}
-.transport-card__icon {
-  display: grid;
-  flex: 0 0 2.1rem;
-  width: 2.1rem;
-  height: 2.1rem;
-  place-items: center;
-  border-radius: 10px;
-  background: var(--ds-semantic-color-surface-soft, rgba(120, 120, 100, 0.07));
-  font-size: var(--ds-semantic-font-size-lg);
-}
-.transport-card__heading > div {
-  flex: 1;
-  min-width: 0;
-}
-.transport-card__heading h4,
-.transport-card__heading h5 {
-  margin: 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-lg);
-  line-height: var(--ds-semantic-line-height-compact);
-}
-.transport-card__subtitle {
-  display: block;
-  margin-top: 0.12rem;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.74rem;
-}
-.transport-card__status {
-  flex: 0 0 auto;
-}
-.transport-card p,
-.transport-card li {
-  font-size: 0.88rem;
-  line-height: 1.62;
-}
-.transport-card p:last-child,
-.transport-card ul:last-child {
-  margin-bottom: 0;
-}
-.transport-card table {
-  width: 100%;
-  margin: 0.65rem 0 0.9rem;
-  font-size: var(--ds-semantic-font-size-sm);
-}
-.transport-card th,
-.transport-card td {
-  padding: 0.5rem 0.55rem;
-  vertical-align: top;
-}
-.transport-card__note {
-  margin-top: 0.85rem !important;
-  padding: 0.7rem 0.85rem;
-  border-left: 3px solid var(--ds-semantic-color-accent);
-  border-radius: 0 9px 9px 0;
-  background: var(--ds-semantic-color-surface-soft, rgba(120, 120, 100, 0.07));
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.8rem !important;
-}
+
 @media (max-width: 680px) {
   .transport-summary {
     padding: 0.85rem;
@@ -1084,66 +1013,9 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
     grid-column: 2;
     justify-self: start;
   }
-  .transport-card {
-    padding: 0.85rem;
-  }
-  .transport-card__heading {
-    flex-wrap: wrap;
-  }
-  .transport-card__status {
-    margin-left: auto;
-  }
-  .transport-card table {
-    display: block;
-    overflow-x: auto;
-  }
 }
 
-/* Comparação de alternativas de transporte */
-.transport-options {
-  display: grid;
-  gap: 0.55rem;
-  margin: 0.65rem 0 1rem;
-}
-.transport-option {
-  min-width: 0;
-  padding: 0.75rem 0.85rem;
-  border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: 11px;
-  background: #fffefa;
-}
-.transport-option--preferred {
-  border-color: var(--ds-semantic-color-text-success);
-  background: var(--ds-semantic-color-surface-success);
-}
-.transport-option__top {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.35rem 0.75rem;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: 0.88rem;
-}
-.transport-option__duration {
-  margin-top: 0.2rem;
-  color: var(--ds-semantic-color-accent-strong);
-  font-family: var(--ds-semantic-font-family-body);
-  font-size: 1.18rem;
-  font-weight: var(--ds-semantic-font-weight-bold);
-  line-height: var(--ds-semantic-line-height-compact);
-  font-variant-numeric: tabular-nums;
-}
-.transport-option p {
-  margin: 0.18rem 0 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-sm);
-  line-height: 1.5;
-}
 @media (max-width: 680px) {
-  .transport-option {
-    padding: 0.7rem 0.75rem;
-  }
 }
 
 /* Painéis visuais de síntese: bases, voos, circuito, custos e contatos. */

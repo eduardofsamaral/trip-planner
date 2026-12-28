@@ -544,6 +544,7 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **API:** `title`, `titleLevel` (`h3` por padrão; `h4` em subseções de cidade-base), `context`, `options`, `operationStatus` e `ariaLabel`. Cada opção inclui modalidade, estado/recomendação, rótulo, quando usar, descrição, critérios comparáveis opcionais e limitações em disclosure.
 - **Responsabilidades:** apresenta alternativas já ordenadas e não calcula tarifas, não infere disponibilidade nem escolhe serviços. `LocalTransportEditorial` é resolvido por cidade-base antes de chegar ao componente.
 - **Apresentação:** cards compactos em grade responsiva; descrição e indicação de uso visíveis, limitações recolhidas em disclosure. Custos mantêm moeda e escopo explícitos.
+- **Propriedade CSS Astro:** `TransportComparison.css` é a única proprietária das classes `.astro-transport-*`. As antigas famílias `.transport-card*`, `.transport-options` e `.transport-option*` são exclusivas do markup Liquid e permanecem em `assets/main.scss`; não devem voltar a `editorial-contracts.css`.
 
 ### VisitCard e comparação de transporte integrada
 
