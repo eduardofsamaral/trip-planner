@@ -144,8 +144,9 @@ test("renders canonical Egypt data using the existing site design system", async
     "Tahrir Plaza Suites",
     "Grand City Palace Hotel",
     "Aswan Plaza Corniche Hotel",
+    "Obelisk Nile Hotel",
   ]) {
-    await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: candidate })).toHaveCount(1);
+    await expect(page.getByRole("heading", { name: candidate, exact: true })).toHaveCount(1);
   }
   await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Hapi Hotel — Aswan" })).toContainText("Alternativa econômica e central");
   await expect(page.getByTestId("editorial-card-StayEditorial").filter({ hasText: "Basma Hotel Aswan" })).toContainText("Alternativa de conforto e paisagem");
