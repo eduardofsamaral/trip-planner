@@ -280,9 +280,13 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(routeTrack.locator(".trip-transfer")).toHaveCount(0);
   await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(3);
   await expect(routeTrack.locator(".trip-base").first().getByTestId("route-transfer-caption")).toHaveCount(0);
-  await expect(routeTrack.locator(".trip-base").nth(1).getByTestId("route-transfer-caption")).toContainText("Cairo/Gizé → Aswan");
+  const cairoAswanRoute = routeTrack.locator(".trip-base").nth(1).getByTestId("route-transfer-caption");
+  await expect(cairoAswanRoute).toContainText("Cairo/Gizé → Aswan");
+  await expect(cairoAswanRoute).toContainText("operação, horários e transfer de chegada a confirmar");
   await expect(routeTrack.locator(".trip-base").nth(1).locator(".trip-base__transfer-icon")).toContainText("✈️");
-  await expect(routeTrack.locator(".trip-base").nth(2).getByTestId("route-transfer-caption")).toContainText("Aswan → Luxor");
+  const aswanLuxorRoute = routeTrack.locator(".trip-base").nth(2).getByTestId("route-transfer-caption");
+  await expect(aswanLuxorRoute).toContainText("Aswan → Luxor");
+  await expect(aswanLuxorRoute).toContainText("via Kom Ombo e Edfu");
   await expect(routeTrack.locator(".trip-base").nth(2).locator(".trip-base__transfer-icon")).toContainText("🚆");
   await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
   await expect(page.getByText("Deslocamento contínuo", { exact: true })).toHaveCount(0);
