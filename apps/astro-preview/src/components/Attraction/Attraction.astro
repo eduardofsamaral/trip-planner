@@ -69,7 +69,7 @@ const durationNote =
 const summarizeOpeningHours = (value: unknown) => {
   if (typeof value !== "string" || !value.trim()) return undefined;
   const text = value.trim();
-  const saqqara = text.match(/Saqqara:\\s*(\\d{2}h[–-]\\d{2}h)/i);
+  const saqqara = text.match(/Saqqara:\s*(\d{2}h[–-]\d{2}h)/i);
   if (saqqara) {
     return {
       value: `Saqqara · ${saqqara[1]}`,
@@ -78,9 +78,9 @@ const summarizeOpeningHours = (value: unknown) => {
         : "Horário sujeito à temporada",
     };
   }
-  const daily = text.match(/Diariamente a partir das (\\d{2}h)/i);
-  const closing = text.match(/fechamento às (\\d{2}h)/i);
-  const lastEntry = text.match(/última entrada às (\\d{2}h)/i);
+  const daily = text.match(/Diariamente a partir das (\d{2}h)/i);
+  const closing = text.match(/fechamento às (\d{2}h)/i);
+  const lastEntry = text.match(/última entrada às (\d{2}h)/i);
   if (daily && closing) {
     return {
       value: `Diariamente · ${daily[1]}–${closing[1]}`,
@@ -89,7 +89,7 @@ const summarizeOpeningHours = (value: unknown) => {
         : "Confirmar horário de entrada",
     };
   }
-  const range = text.match(/(\\d{2}h[–-]\\d{2}h)/);
+  const range = text.match(/(\d{2}h[–-]\d{2}h)/);
   return range
     ? { value: range[1], note: "Consultar variações sazonais" }
     : { value: "Consultar horário", note: "" };
