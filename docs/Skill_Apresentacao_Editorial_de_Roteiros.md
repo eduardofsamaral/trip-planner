@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.14
+**Versão:** 6.15
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -71,14 +71,14 @@ Usar a progressão editorial comum como referência, adaptando-a apenas quando a
 2. Percurso e mapa: visão geográfica panorâmica e sequência dos destinos.
 3. Deslocamentos entre etapas: ligações entre cidades-base, circuitos e regiões, apresentadas imediatamente após o mapa e antes do detalhamento das etapas.
 4. Etapas da viagem: cidades-base, circuitos itinerantes e regiões, na ordem real do percurso.
-5. Decisão sazonal: comparação e justificativa quando houver análise relevante.
-6. Informações transversais: voos, conexões e requisitos comuns que não estejam contemplados na seção de deslocamentos entre etapas.
-7. Execução detalhada: calendário e logística operacional integrada.
+5. Comparativo sazonal: comparação e justificativa quando houver análise relevante, imediatamente após as etapas e antes da execução.
+6. Informações transversais: voos internacionais, conexões e requisitos comuns que não estejam contemplados nas etapas.
+7. Execução detalhada: roteiro diário seguido da seção operacional de Transportes.
 8. Orçamento detalhado.
-9. Preparação e informações práticas.
+9. Preparação e informações práticas: Visto → Cultura, etiqueta e segurança → Contatos úteis e emergência.
 10. Fontes e pendências.
 
-A seção “Deslocamentos entre etapas” é parte fixa da arquitetura quando houver ligações interurbanas relevantes: vem logo após “Percurso e mapa” e antes de “Etapas da viagem”. Não a relegar a Informações transversais nem a colocá-la dentro de uma etapa local. A seção pode ser omitida apenas quando não houver deslocamento interurbano pertinente. Qualquer outra variação da ordem exige justificativa explícita no inventário conteúdo → apresentação e deve manter a mesma lógica entre roteiros comparáveis. Não deslocar atrações para depois de gastronomia: dentro de cada cidade-base, atrações e experiências vêm antes de gastronomia; hospedagem e transporte local vêm depois, salvo necessidade operacional documentada.
+A seção “Deslocamentos entre etapas” é parte fixa da arquitetura quando houver ligações interurbanas relevantes: vem logo após “Percurso e mapa” e antes de “Etapas da viagem”. Não a relegar a Informações transversais nem a colocá-la dentro de uma etapa local. A seção pode ser omitida apenas quando não houver deslocamento interurbano pertinente. Qualquer outra variação da ordem exige justificativa explícita no inventário conteúdo → apresentação e deve manter a mesma lógica entre roteiros comparáveis. Não deslocar atrações para depois de gastronomia: dentro de cada cidade-base, atrações e experiências vêm antes de gastronomia; bairros e hospedagem vêm depois de restaurantes; transporte local é sempre o último bloco local. O comparativo sazonal vem depois das cidades-base e antes da execução. A execução apresenta o roteiro diário e, em seguida, a seção operacional de Transportes. Em Preparação, a ordem é Visto, Cultura, etiqueta e segurança, e Contatos úteis e emergência por último.
 
 Antes da edição, produzir uma matriz de ordem com: seção, posição atual, posição esperada, ação (manter/mover/condensar/retirar da publicação) e justificativa. A PR deve registrar a ordem final e os desvios aceitos.
 
