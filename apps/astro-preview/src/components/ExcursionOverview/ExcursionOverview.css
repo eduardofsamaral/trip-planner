@@ -20,7 +20,7 @@
 .excursion-overview__heading > p {
   margin: 0;
   color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.72rem; /* design-token-exception: link compacto de ação */
+  font-size: var(--ds-semantic-font-size-sm);
   line-height: var(--ds-semantic-line-height-compact);
 }
 
@@ -57,7 +57,7 @@
 .excursion-overview__route {
   min-width: 0;
   color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.65rem; /* design-token-exception: metadado de período, menor que o rótulo padrão */
+  font-size: var(--ds-semantic-font-size-xs);
   font-weight: 750; /* design-token-exception: peso intermediário preserva a hierarquia original */
   letter-spacing: 0.035em; /* design-token-exception: tracking compacto da rota */
 }
@@ -69,8 +69,8 @@
   border-radius: var(--ds-semantic-radius-pill);
   color: var(--ds-semantic-color-text-primary);
   background: var(--ds-semantic-color-surface-soft);
-  font-size: 0.67rem; /* design-token-exception: status compacto */
-  font-weight: var(--ds-semantic-font-weight-bold);
+  font-size: 0.65rem; /* design-token-exception: metadado de período, menor que o rótulo padrão */
+  font-weight: 750; /* design-token-exception: peso intermediário preserva a hierarquia original */
   white-space: nowrap;
 }
 
@@ -98,8 +98,8 @@
 
 .excursion-overview__status {
   color: var(--ds-semantic-color-accent-strong);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-bold);
+  font-size: 0.67rem; /* design-token-exception: status compacto */
+  font-weight: 750; /* design-token-exception: peso intermediário preserva a hierarquia original */
 }
 
 .excursion-overview__card--optional .excursion-overview__status {
@@ -111,6 +111,6 @@
 }
 
 .excursion-overview__footer a {
-  font-size: var(--ds-semantic-font-size-sm);
+  font-size: 0.72rem; /* design-token-exception: link compacto de ação */
   font-weight: var(--ds-semantic-font-weight-bold);
 }
