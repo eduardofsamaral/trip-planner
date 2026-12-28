@@ -46,7 +46,9 @@
   margin-top: var(--ds-semantic-space-sm);
 }
 
-.budget .trip-budget-currency-totals p { margin: 0; }
+.budget .trip-budget-currency-totals p {
+  margin: 0;
+}
 
 .budget .trip-budget-category {
   display: grid;
@@ -98,5 +100,7 @@
     padding: var(--ds-semantic-space-md);
   }
 
-  .budget .trip-budget-total { grid-column: auto; }
+  .budget .trip-budget-total {
+    grid-column: auto;
+  }
 }

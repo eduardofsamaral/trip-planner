@@ -46,14 +46,12 @@ const groups = [...sections]
 
 const asRecord = (value: unknown): Record<string, any> =>
   typeof value === "object" && value !== null && !Array.isArray(value)
-    ? value as Record<string, any>
+    ? (value as Record<string, any>)
     : {};
 
 const mediaFor = (item: Record<string, any>) =>
   (Array.isArray(item.media_refs) ? item.media_refs : [])
-    .map((reference: Record<string, any>) =>
-      media.find((asset) => asset.id === reference.id),
-    )
+    .map((reference: Record<string, any>) => media.find((asset) => asset.id === reference.id))
     .filter((asset): asset is Record<string, any> => Boolean(asset));
 
 const sectionTitles: Record<string, string> = {
@@ -90,16 +88,14 @@ const sectionTitles: Record<string, string> = {
   price_and_conditions: "Preço e condições",
 };
 
-const titleFor = (key: string) =>
-  sectionTitles[key] ?? key.replaceAll("_", " ");
+const titleFor = (key: string) => sectionTitles[key] ?? key.replaceAll("_", " ");
 
 const plainLines = (value: unknown): string[] => {
   if (typeof value === "string" && value.trim()) return [value];
 
   if (Array.isArray(value)) {
     return value.filter(
-      (entry): entry is string =>
-        typeof entry === "string" && Boolean(entry.trim()),
+      (entry): entry is string => typeof entry === "string" && Boolean(entry.trim()),
     );
   }
 
@@ -107,9 +103,7 @@ const plainLines = (value: unknown): string[] => {
     return Object.entries(value as Record<string, unknown>)
       .filter(
         ([key, entry]) =>
-          !key.endsWith("_refs") &&
-          typeof entry === "string" &&
-          Boolean(entry.trim()),
+          !key.endsWith("_refs") && typeof entry === "string" && Boolean(entry.trim()),
       )
       .map(([key, entry]) => `${titleFor(key)}: ${entry}`);
   }
@@ -119,10 +113,7 @@ const plainLines = (value: unknown): string[] => {
 
 const classification = (value: unknown) => {
   const key = String(value ?? "");
-  const map: Record<
-    string,
-    { label: string; className: string; tone: string }
-  > = {
+  const map: Record<string, { label: string; className: string; tone: string }> = {
     must_see: {
       label: "Imperdível",
       className: "must-see",
@@ -158,25 +149,25 @@ const classification = (value: unknown) => {
   return map[key];
 };
 
-const detailEntries = (
-  sections: Record<string, unknown>,
-  excluded: string[] = [],
-) =>
+const detailEntries = (sections: Record<string, unknown>, excluded: string[] = []) =>
   Object.entries(sections).filter(
-    ([key, value]) =>
-      !excluded.includes(key) && plainLines(value).length > 0,
+    ([key, value]) => !excluded.includes(key) && plainLines(value).length > 0,
   );
 
 const subjectRefsFor = (item: Record<string, any>) =>
-  Array.isArray(item.subject_refs) ? item.subject_refs :
-  Array.isArray(item.subjectRefs) ? item.subjectRefs : [];
+  Array.isArray(item.subject_refs)
+    ? item.subject_refs
+    : Array.isArray(item.subjectRefs)
+      ? item.subjectRefs
+      : [];
 
 const domainRecordFor = (reference: Record<string, any> | undefined) => {
   if (!reference || typeof reference.id !== "string") return undefined;
-  const matches = domainRecords.filter((record) =>
-    record.id === reference.id &&
-    (!reference.type || record.type === reference.type) &&
-    (!reference.scope || !record.scope || record.scope === reference.scope)
+  const matches = domainRecords.filter(
+    (record) =>
+      record.id === reference.id &&
+      (!reference.type || record.type === reference.type) &&
+      (!reference.scope || !record.scope || record.scope === reference.scope),
   );
   if (matches.length === 1) return matches[0];
   const byId = domainRecords.filter((record) => record.id === reference.id);
@@ -184,19 +175,24 @@ const domainRecordFor = (reference: Record<string, any> | undefined) => {
 };
 
 const uniqueDomainRecordByName = (item: Record<string, any>, type: string) => {
-  const matches = domainRecords.filter((record) =>
-    record.type === type && typeof record.name === "string" && record.name === item.title
+  const matches = domainRecords.filter(
+    (record) =>
+      record.type === type && typeof record.name === "string" && record.name === item.title,
   );
   return matches.length === 1 ? matches[0] : undefined;
 };
 
 const foodExperienceFor = (item: Record<string, any>) =>
-  domainRecordFor(subjectRefsFor(item).find((reference: Record<string, any>) => reference.type === "FoodExperience")) ??
-  uniqueDomainRecordByName(item, "FoodExperience");
+  domainRecordFor(
+    subjectRefsFor(item).find(
+      (reference: Record<string, any>) => reference.type === "FoodExperience",
+    ),
+  ) ?? uniqueDomainRecordByName(item, "FoodExperience");
 
 const relatedDomainRecordFor = (item: Record<string, any>, type: string) =>
-  domainRecordFor(subjectRefsFor(item).find((reference: Record<string, any>) => reference.type === type)) ??
-  uniqueDomainRecordByName(item, type);
+  domainRecordFor(
+    subjectRefsFor(item).find((reference: Record<string, any>) => reference.type === type),
+  ) ?? uniqueDomainRecordByName(item, type);
 
 const areaNameFor = (item: Record<string, any>) => {
   const entity = relatedDomainRecordFor(item, "Restaurant");
@@ -210,26 +206,35 @@ const foodCategoryFor = (item: Record<string, any>) =>
 
 const attractionDetailsFor = (item: Record<string, any>): [string, unknown][] => [
   ...detailEntries(asRecord(item.sections)),
-  ...(typeof item.best_visit_window === "string" ? [["best_visit_window", item.best_visit_window] as [string, unknown]] : []),
+  ...(typeof item.best_visit_window === "string"
+    ? [["best_visit_window", item.best_visit_window] as [string, unknown]]
+    : []),
 ];
 
 const restaurantDetailsFor = (item: Record<string, any>): [string, unknown][] => {
   const restaurant = relatedDomainRecordFor(item, "Restaurant");
   const budgetDetails = Array.isArray(item.price_refs)
-    ? item.price_refs.map((reference: Record<string, any>) => {
-        const budget = budgetItems.find((candidate) => candidate.id === reference.id);
-        if (!budget) return undefined;
-        const currency = typeof budget.currency === "string" ? budget.currency : "";
-        const amount = typeof budget.amount_min === "number" && typeof budget.amount_max === "number"
-          ? budget.amount_min === budget.amount_max ? String(budget.amount_min) : `${budget.amount_min}–${budget.amount_max}`
-          : "valor não informado";
-        return `${budget.label}: ${amount} ${currency}${budget.certainty === "estimate" ? " (estimativa)" : ""}`;
-      }).filter((entry): entry is string => Boolean(entry))
+    ? item.price_refs
+        .map((reference: Record<string, any>) => {
+          const budget = budgetItems.find((candidate) => candidate.id === reference.id);
+          if (!budget) return undefined;
+          const currency = typeof budget.currency === "string" ? budget.currency : "";
+          const amount =
+            typeof budget.amount_min === "number" && typeof budget.amount_max === "number"
+              ? budget.amount_min === budget.amount_max
+                ? String(budget.amount_min)
+                : `${budget.amount_min}–${budget.amount_max}`
+              : "valor não informado";
+          return `${budget.label}: ${amount} ${currency}${budget.certainty === "estimate" ? " (estimativa)" : ""}`;
+        })
+        .filter((entry): entry is string => Boolean(entry))
     : [];
-  const domainDetails = ([
-    ["opening_hours_note", restaurant?.opening_hours_note],
-    ["payment_methods", restaurant?.payment_methods],
-  ] as [string, unknown][]).filter(([, value]) => plainLines(value).length > 0);
+  const domainDetails = (
+    [
+      ["opening_hours_note", restaurant?.opening_hours_note],
+      ["payment_methods", restaurant?.payment_methods],
+    ] as [string, unknown][]
+  ).filter(([, value]) => plainLines(value).length > 0);
   return [
     ...detailEntries(asRecord(item.sections)),
     ...domainDetails,
@@ -240,13 +245,19 @@ const restaurantDetailsFor = (item: Record<string, any>): [string, unknown][] =>
 const foodDetailsFor = (item: Record<string, any>): [string, unknown][] => {
   const food = foodExperienceFor(item);
   const restaurantNames = Array.isArray(food?.where_to_find)
-    ? food.where_to_find.map((reference: Record<string, any>) =>
-        domainRecords.find((record) =>
-          record.scope === reference.scope &&
-          record.type === reference.type &&
-          record.id === reference.id
-        )?.name
-      ).filter((name: unknown): name is string => typeof name === "string" && name.trim().length > 0)
+    ? food.where_to_find
+        .map(
+          (reference: Record<string, any>) =>
+            domainRecords.find(
+              (record) =>
+                record.scope === reference.scope &&
+                record.type === reference.type &&
+                record.id === reference.id,
+            )?.name,
+        )
+        .filter(
+          (name: unknown): name is string => typeof name === "string" && name.trim().length > 0,
+        )
     : [];
   const mealPeriodLabels: Record<string, string> = {
     breakfast: "Café da manhã",
@@ -258,7 +269,12 @@ const foodDetailsFor = (item: Record<string, any>): [string, unknown][] => {
   const canonicalDetails: [string, unknown][] = [
     ["ingredients", food?.ingredients],
     ["allergens", food?.allergens],
-    ["meal_period", typeof food?.meal_period === "string" ? mealPeriodLabels[food.meal_period] ?? food.meal_period : undefined],
+    [
+      "meal_period",
+      typeof food?.meal_period === "string"
+        ? (mealPeriodLabels[food.meal_period] ?? food.meal_period)
+        : undefined,
+    ],
     ["where_to_find", restaurantNames],
   ];
   return [
@@ -276,32 +292,32 @@ const editorialComponents = {
 ---
 
 <div class="editorial-sections">
-  {
-    groups.map((group) => {
-      // A section may contain repeated references to the same canonical record.
-      // Resolve each identity once so a repeated unit cannot duplicate an editorial card.
-      const entriesByIdentity = new Map<string, Record<string, any>>();
-      for (const unit of group.units) {
-        const reference = unit.reference;
-        if (!reference) continue;
+  {groups.map((group) => {
+    // A section may contain repeated references to the same canonical record.
+    // Resolve each identity once so a repeated unit cannot duplicate an editorial card.
+    const entriesByIdentity = new Map<string, Record<string, any>>();
+    for (const unit of group.units) {
+      const reference = unit.reference;
+      if (!reference) continue;
 
-        const identity = [reference.scope, reference.type, reference.id].join(":");
-        if (entriesByIdentity.has(identity)) continue;
+      const identity = [reference.scope, reference.type, reference.id].join(":");
+      if (entriesByIdentity.has(identity)) continue;
 
-        const item = items.find(
-          (candidate) =>
-            candidate.scope === reference.scope &&
-            candidate.type === reference.type &&
-            candidate.id === reference.id,
-        );
+      const item = items.find(
+        (candidate) =>
+          candidate.scope === reference.scope &&
+          candidate.type === reference.type &&
+          candidate.id === reference.id,
+      );
 
-        if (item) entriesByIdentity.set(identity, item);
-      }
-      const entries = [...entriesByIdentity.values()];
+      if (item) entriesByIdentity.set(identity, item);
+    }
+    const entries = [...entriesByIdentity.values()];
 
-      if (!entries.length) return null;
+    if (!entries.length) return null;
 
-      const orderedEntries = group.type === "StayEditorial"
+    const orderedEntries =
+      group.type === "StayEditorial"
         ? [...entries].sort((a, b) => {
             const priority = ["recommended", "alternative", "less_suitable", "excluded"];
             const rank = (value: unknown) => {
@@ -312,140 +328,145 @@ const editorialComponents = {
           })
         : entries;
 
-      if (group.type === "CityEditorial") {
-        return entries.map((item) => {
+    if (group.type === "CityEditorial") {
+      return entries.map((item) => {
+        const props = {
+          item,
+          images: mediaFor(item),
+          priority: classification(item.classification),
+          summary: typeof item.summary === "string" ? item.summary : "",
+          details: detailEntries(asRecord(item.sections)),
+          titleFor,
+          plainLines,
+          detailEntries,
+          classification,
+        };
+
+        return <City {...props} title={group.title} compact={compactCityHeader} />;
+      });
+    }
+
+    if (group.type === "FoodEditorial") {
+      return (
+        <section
+          class="trip-route"
+          aria-label={group.title}
+          data-testid="editorial-group-FoodEditorial"
+        >
+          <div class="catalog-heading">
+            <div>
+              <h2>{group.title}</h2>
+            </div>
+          </div>
+          <div
+            class="food-carousel"
+            role="region"
+            aria-label={group.title}
+            aria-roledescription="carrossel"
+            tabindex="0"
+            data-testid="food-carousel"
+          >
+            <div class="food-carousel__track">
+              {entries.map((item) => {
+                const props = {
+                  item,
+                  category: foodCategoryFor(item),
+                  images: mediaFor(item),
+                  priority: classification(item.classification),
+                  summary: typeof item.summary === "string" ? item.summary : "",
+                  details: foodDetailsFor(item),
+                  titleFor,
+                  plainLines,
+                  detailEntries,
+                  classification,
+                };
+
+                return <Food {...props} />;
+              })}
+            </div>
+          </div>
+          <nav
+            class="horizontal-carousel-controls food-carousel__controls"
+            aria-label={`Navegação: ${group.title}`}
+          >
+            <button type="button" data-carousel-prev aria-label="Item anterior" disabled>
+              ‹
+            </button>
+            <button type="button" data-carousel-next aria-label="Próximo item">
+              ›
+            </button>
+          </nav>
+        </section>
+      );
+    }
+
+    return (
+      <section
+        class="trip-route"
+        aria-label={group.title}
+        data-testid={`editorial-group-${group.type}`}
+      >
+        {group.type !== "CityEditorial" && (
+          <div class="catalog-heading">
+            <div>
+              <h2>{group.title}</h2>
+            </div>
+          </div>
+        )}
+
+        {orderedEntries.map((item) => {
           const props = {
             item,
             images: mediaFor(item),
+            areaName: group.type === "RestaurantEditorial" ? areaNameFor(item) : undefined,
+            specialties: relatedDomainRecordFor(item, "Restaurant")?.specialties,
+            budgetItems,
             priority: classification(item.classification),
-            summary:
-              typeof item.summary === "string" ? item.summary : "",
-            details: detailEntries(asRecord(item.sections)),
+            summary: typeof item.summary === "string" ? item.summary : "",
+            details:
+              group.type === "AttractionEditorial"
+                ? attractionDetailsFor(item)
+                : group.type === "RestaurantEditorial"
+                  ? restaurantDetailsFor(item)
+                  : group.type === "StayEditorial"
+                    ? detailEntries(asRecord(item.sections), ["area_label"])
+                    : detailEntries(asRecord(item.sections)),
             titleFor,
             plainLines,
             detailEntries,
             classification,
           };
 
-          return (
-            <City
-              {...props}
-              title={group.title}
-              compact={compactCityHeader}
-            />
-          );
-        });
-      }
+          const Component = editorialComponents[group.type as keyof typeof editorialComponents];
 
-      if (group.type === "FoodEditorial") {
-        return (
-          <section
-            class="trip-route"
-            aria-label={group.title}
-            data-testid="editorial-group-FoodEditorial"
-          >
-            <div class="catalog-heading">
-              <div>
-                <h2>{group.title}</h2>
-              </div>
-            </div>
-            <div
-              class="food-carousel"
-              role="region"
-              aria-label={group.title}
-              aria-roledescription="carrossel"
-              tabindex="0"
-              data-testid="food-carousel"
-            >
-              <div class="food-carousel__track">
-                {entries.map((item) => {
-                  const props = {
-                    item,
-                    category: foodCategoryFor(item),
-                    images: mediaFor(item),
-                    priority: classification(item.classification),
-                    summary:
-                      typeof item.summary === "string" ? item.summary : "",
-                    details: foodDetailsFor(item),
-                    titleFor,
-                    plainLines,
-                    detailEntries,
-                    classification,
-                  };
-
-                  return <Food {...props} />;
-                })}
-              </div>
-            </div>
-            <nav class="horizontal-carousel-controls food-carousel__controls" aria-label={`Navegação: ${group.title}`}>
-              <button type="button" data-carousel-prev aria-label="Item anterior" disabled>‹</button>
-              <button type="button" data-carousel-next aria-label="Próximo item">›</button>
-            </nav>
-          </section>
-        );
-      }
-
-      return (
-        <section
-          class="trip-route"
-          aria-label={group.title}
-          data-testid={`editorial-group-${group.type}`}
-        >
-          {group.type !== "CityEditorial" && (
-            <div class="catalog-heading">
-              <div>
-                <h2>{group.title}</h2>
-              </div>
-            </div>
-          )}
-
-          {orderedEntries.map((item) => {
-            const props = {
-              item,
-              images: mediaFor(item),
-              areaName: group.type === "RestaurantEditorial" ? areaNameFor(item) : undefined,
-              specialties: relatedDomainRecordFor(item, "Restaurant")?.specialties,
-              budgetItems,
-              priority: classification(item.classification),
-              summary:
-                typeof item.summary === "string" ? item.summary : "",
-              details: group.type === "AttractionEditorial" ? attractionDetailsFor(item) : group.type === "RestaurantEditorial" ? restaurantDetailsFor(item) : group.type === "StayEditorial" ? detailEntries(asRecord(item.sections), ["area_label"]) : detailEntries(asRecord(item.sections)),
-              titleFor,
-              plainLines,
-              detailEntries,
-              classification,
-            };
-
-            const Component =
-              editorialComponents[
-                group.type as keyof typeof editorialComponents
-              ];
-
-            return Component ? <Component {...props} /> : null;
-          })}
-        </section>
-      );
-    })
-  }
+          return Component ? <Component {...props} /> : null;
+        })}
+      </section>
+    );
+  })}
 </div>
 
 <script>
   document.querySelectorAll<HTMLElement>('[data-testid="food-carousel"]').forEach((track) => {
     if (track.dataset.controlsReady) return;
-    track.dataset.controlsReady = 'true';
-    const controls = track.parentElement?.querySelector<HTMLElement>('.food-carousel__controls');
-    const previous = controls?.querySelector<HTMLButtonElement>('[data-carousel-prev]');
-    const next = controls?.querySelector<HTMLButtonElement>('[data-carousel-next]');
+    track.dataset.controlsReady = "true";
+    const controls = track.parentElement?.querySelector<HTMLElement>(".food-carousel__controls");
+    const previous = controls?.querySelector<HTMLButtonElement>("[data-carousel-prev]");
+    const next = controls?.querySelector<HTMLButtonElement>("[data-carousel-next]");
     if (!previous || !next) return;
     const update = () => {
       const max = track.scrollWidth - track.clientWidth;
       previous.disabled = track.scrollLeft <= 1;
       next.disabled = track.scrollLeft >= max - 1;
-      controls?.classList.toggle('is-scrollable', max > 1);
+      controls?.classList.toggle("is-scrollable", max > 1);
     };
-    previous.addEventListener('click', () => track.scrollBy({ left: -track.clientWidth * 0.8, behavior: 'smooth' }));
-    next.addEventListener('click', () => track.scrollBy({ left: track.clientWidth * 0.8, behavior: 'smooth' }));
-    track.addEventListener('scroll', update, { passive: true });
+    previous.addEventListener("click", () =>
+      track.scrollBy({ left: -track.clientWidth * 0.8, behavior: "smooth" }),
+    );
+    next.addEventListener("click", () =>
+      track.scrollBy({ left: track.clientWidth * 0.8, behavior: "smooth" }),
+    );
+    track.addEventListener("scroll", update, { passive: true });
     new ResizeObserver(update).observe(track);
     update();
   });

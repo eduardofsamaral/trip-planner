@@ -36,48 +36,87 @@ for (const item of items) {
   pendingTransfer = undefined;
 }
 ---
+
 <div class="intercity-route-carousel" data-carousel="intercity">
-  <div class="trip-bases trip-bases--route" role="region" aria-roledescription="carrossel" aria-label={label} tabindex="0" data-testid="intercity-route">
-  {cards.map((item) => (
-    <article class:list={["trip-base", item.kind === "circuit" && "trip-base--circuit", item.kind === "connection" && "trip-base--connection"]} data-route-item={item.kind} data-route-id={item.id}>
-      <div class="trip-base__topline">
-        <span class="trip-base__nights">{item.meta}</span>
-        {item.icon && <span class="trip-base__icon" role="img" aria-label={item.kind === "circuit" ? "Circuito itinerante" : "Perfil da etapa"}>{item.icon}</span>}
-      </div>
-      <h3>{item.title}</h3>
-      {item.description && <p>{item.description}</p>}
-      {item.incomingTransfer && (
-        <footer class="trip-base__transfer" data-testid="route-transfer-caption">
-          <span class="trip-base__transfer-label">Deslocamento</span>
-          <strong>{item.incomingTransfer.icon && <span class="trip-base__transfer-icon" aria-hidden="true">{item.incomingTransfer.icon}</span>}{item.incomingTransfer.route ?? item.incomingTransfer.title}</strong>
-          {item.incomingTransfer.detail && <span>{item.incomingTransfer.detail}</span>}
-          {item.incomingTransfer.status && <small>{item.incomingTransfer.status}</small>}
-        </footer>
-      )}
-    </article>
-  ))}
+  <div
+    class="trip-bases trip-bases--route"
+    role="region"
+    aria-roledescription="carrossel"
+    aria-label={label}
+    tabindex="0"
+    data-testid="intercity-route"
+  >
+    {cards.map((item) => (
+      <article
+        class:list={[
+          "trip-base",
+          item.kind === "circuit" && "trip-base--circuit",
+          item.kind === "connection" && "trip-base--connection",
+        ]}
+        data-route-item={item.kind}
+        data-route-id={item.id}
+      >
+        <div class="trip-base__topline">
+          <span class="trip-base__nights">{item.meta}</span>
+          {item.icon && (
+            <span
+              class="trip-base__icon"
+              role="img"
+              aria-label={item.kind === "circuit" ? "Circuito itinerante" : "Perfil da etapa"}
+            >
+              {item.icon}
+            </span>
+          )}
+        </div>
+        <h3>{item.title}</h3>
+        {item.description && <p>{item.description}</p>}
+        {item.incomingTransfer && (
+          <footer class="trip-base__transfer" data-testid="route-transfer-caption">
+            <span class="trip-base__transfer-label">Deslocamento</span>
+            <strong>
+              {item.incomingTransfer.icon && (
+                <span class="trip-base__transfer-icon" aria-hidden="true">
+                  {item.incomingTransfer.icon}
+                </span>
+              )}
+              {item.incomingTransfer.route ?? item.incomingTransfer.title}
+            </strong>
+            {item.incomingTransfer.detail && <span>{item.incomingTransfer.detail}</span>}
+            {item.incomingTransfer.status && <small>{item.incomingTransfer.status}</small>}
+          </footer>
+        )}
+      </article>
+    ))}
   </div>
   <nav class="horizontal-carousel-controls" aria-label="Navegação dos deslocamentos">
-    <button type="button" data-carousel-prev aria-label="Etapa anterior" disabled>‹</button>
-    <button type="button" data-carousel-next aria-label="Próxima etapa">›</button>
+    <button type="button" data-carousel-prev aria-label="Etapa anterior" disabled>
+      ‹
+    </button>
+    <button type="button" data-carousel-next aria-label="Próxima etapa">
+      ›
+    </button>
   </nav>
 </div>
 
 <script>
   document.querySelectorAll<HTMLElement>('[data-carousel="intercity"]').forEach((carousel) => {
     const track = carousel.querySelector<HTMLElement>('[data-testid="intercity-route"]');
-    const previous = carousel.querySelector<HTMLButtonElement>('[data-carousel-prev]');
-    const next = carousel.querySelector<HTMLButtonElement>('[data-carousel-next]');
+    const previous = carousel.querySelector<HTMLButtonElement>("[data-carousel-prev]");
+    const next = carousel.querySelector<HTMLButtonElement>("[data-carousel-next]");
     if (!track || !previous || !next) return;
     const update = () => {
       const max = track.scrollWidth - track.clientWidth;
       previous.disabled = track.scrollLeft <= 1;
       next.disabled = track.scrollLeft >= max - 1;
-      carousel.classList.toggle('is-scrollable', max > 1);
+      carousel.classList.toggle("is-scrollable", max > 1);
     };
-    previous.addEventListener('click', () => track.scrollBy({ left: -track.clientWidth * 0.8, behavior: 'smooth' }));
-    next.addEventListener('click', () => track.scrollBy({ left: track.clientWidth * 0.8, behavior: 'smooth' }));
-    track.addEventListener('scroll', update, { passive: true });
+    previous.addEventListener("click", () =>
+      track.scrollBy({ left: -track.clientWidth * 0.8, behavior: "smooth" }),
+    );
+    next.addEventListener("click", () =>
+      track.scrollBy({ left: track.clientWidth * 0.8, behavior: "smooth" }),
+    );
+    track.addEventListener("scroll", update, { passive: true });
     new ResizeObserver(update).observe(track);
     update();
   });

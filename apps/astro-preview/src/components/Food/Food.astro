@@ -12,16 +12,7 @@ interface Props {
   plainLines: (value: unknown) => string[];
 }
 
-const {
-  item,
-  category,
-  images,
-  priority,
-  summary,
-  details,
-  titleFor,
-  plainLines,
-} = Astro.props;
+const { item, category, images, priority, summary, details, titleFor, plainLines } = Astro.props;
 
 const sections = item.sections ?? {};
 const categoryLabels: Record<string, string> = {
@@ -37,14 +28,17 @@ const categoryLabels: Record<string, string> = {
   culinary_experience: "Experiência culinária",
   other: "Gastronomia",
 };
-const categoryLabel = category ? categoryLabels[category] ?? "Gastronomia local" : "Gastronomia local";
+const categoryLabel = category
+  ? (categoryLabels[category] ?? "Gastronomia local")
+  : "Gastronomia local";
 const image = images[0];
 const imageCredit = [image?.credit, image?.license]
-  .filter((value, index, values) =>
-    typeof value === "string" &&
-    value.trim() &&
-    values.indexOf(value) === index &&
-    !(index === 1 && typeof values[0] === "string" && values[0].includes(value)),
+  .filter(
+    (value, index, values) =>
+      typeof value === "string" &&
+      value.trim() &&
+      values.indexOf(value) === index &&
+      !(index === 1 && typeof values[0] === "string" && values[0].includes(value)),
   )
   .join(" · ");
 ---
@@ -55,115 +49,92 @@ const imageCredit = [image?.credit, image?.license]
   data-testid="editorial-card-FoodEditorial"
   data-category={category ?? "missing"}
 >
-  <figure
-    class:list={[
-      "food-card__photo",
-      !images[0] && "food-card__photo--fallback",
-    ]}
-  >
-    {
-      images[0] ? (
-        <img
-          src={images[0].uri}
-          alt={images[0].alt ?? item.title}
-          loading="lazy"
-        />
-      ) : (
-        <img
-          src="/trip-planner/assets/images/food-placeholder.svg"
-          alt=""
-          aria-hidden="true"
-          loading="lazy"
-        />
-      )
-    }
-    {
-      (image?.caption || imageCredit) && (
-        <figcaption data-testid="food-image-attribution">
-          {image.caption}
-          {imageCredit && (
-            <>
-              {image.caption ? " · " : ""}
-              {imageCredit}
-            </>
-          )}
-          {image.source_uri && (
-            <>
-              {" · "}
-              <a href={image.source_uri} target="_blank" rel="noreferrer">
-                Fonte e licença
-              </a>
-            </>
-          )}
-        </figcaption>
-      )
-    }
+  <figure class:list={["food-card__photo", !images[0] && "food-card__photo--fallback"]}>
+    {images[0] ? (
+      <img src={images[0].uri} alt={images[0].alt ?? item.title} loading="lazy" />
+    ) : (
+      <img
+        src="/trip-planner/assets/images/food-placeholder.svg"
+        alt=""
+        aria-hidden="true"
+        loading="lazy"
+      />
+    )}
+    {(image?.caption || imageCredit) && (
+      <figcaption data-testid="food-image-attribution">
+        {image.caption}
+        {imageCredit && (
+          <>
+            {image.caption ? " · " : ""}
+            {imageCredit}
+          </>
+        )}
+        {image.source_uri && (
+          <>
+            {" · "}
+            <a href={image.source_uri} target="_blank" rel="noreferrer">
+              Fonte e licença
+            </a>
+          </>
+        )}
+      </figcaption>
+    )}
   </figure>
 
   <div class="food-card__body">
     <header class="food-card__header">
       <div>
         <h4 class="food-card__title">{item.title}</h4>
-        <p class="food-card__eyebrow">
-          {categoryLabel}
-        </p>
+        <p class="food-card__eyebrow">{categoryLabel}</p>
       </div>
-      {
-        priority && (
-          <span
-            class:list={[
-              "atlas-classification-badge",
-              `atlas-classification-badge--${priority.tone}`,
-              "food-card__badge",
-            ]}
-          >
-            {priority.label}
-          </span>
-        )
-      }
+      {priority && (
+        <span
+          class:list={[
+            "atlas-classification-badge",
+            `atlas-classification-badge--${priority.tone}`,
+            "food-card__badge",
+          ]}
+        >
+          {priority.label}
+        </span>
+      )}
     </header>
 
     {summary && <p class="food-card__lead">{summary}</p>}
 
-    {
-      sections.context && (
-        <div class="food-card__facts">
-          <span class="atlas-chip">
-            <span class="atlas-chip__label">Contexto</span>
-            <strong class="atlas-chip__value">
-              {plainLines(sections.context).join(" ")}
-            </strong>
-          </span>
-        </div>
-      )
-    }
+    {sections.context && (
+      <div class="food-card__facts">
+        <span class="atlas-chip">
+          <span class="atlas-chip__label">Contexto</span>
+          <strong class="atlas-chip__value">{plainLines(sections.context).join(" ")}</strong>
+        </span>
+      </div>
+    )}
 
-    {
-      details.length > 0 && (
-        <details class="food-card__more">
-          <summary>Ingredientes, experiência e onde encontrar</summary>
-          <div class="food-card__more-content">
-            <div class="food-card__details">
-              {details.map(([key, value]) => (
-                <section class="info-section food-card__detail">
-                  <h6 class="info-section__title">{titleFor(key)}</h6>
-                  <div class="info-section__content">
-                    {Array.isArray(value) ? (
-                      <ul>
-                        {plainLines(value).map((line) => (
-                          <li>{line}</li>
-                        ))}
-                      </ul>
-                    ) : (
-                      plainLines(value).map((line) => <p>{line}</p>)
-                    )}
-                  </div>
-                </section>
-              ))}
-            </div>
+    {details.length > 0 && (
+      <details class="food-card__more">
+        <summary>Ingredientes, experiência e onde encontrar</summary>
+        <div class="food-card__more-content">
+          <div class="food-card__details">
+            {details.map(([key, value]) => (
+              <section class="info-section food-card__detail">
+                <h6 class="info-section__title">{titleFor(key)}</h6>
+                <div class="info-section__content">
+                  {Array.isArray(value) ? (
+                    <ul>
+                      {plainLines(value).map((line) => (
+                        <li>{line}</li>
+                      ))}
+                    </ul>
+                  ) : (
+                    plainLines(value).map((line) => <p>{line}</p>)
+                  )}
+                </div>
+              </section>
+            ))}
           </div>
-        </details>
-      )
-    }
+        </div>
+      </details>
+    )}
   </div>
 </article>

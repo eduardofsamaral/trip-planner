@@ -10,8 +10,13 @@
   background: var(--ds-semantic-color-surface-page);
 }
 
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; background: var(--ds-semantic-color-surface-page); }
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  background: var(--ds-semantic-color-surface-page);
+}
 body {
   margin: 0;
   min-width: 320px;
@@ -21,20 +26,45 @@ body {
   font-size: var(--ds-semantic-font-size-body);
   line-height: var(--ds-semantic-line-height-body);
 }
-a { color: var(--ds-semantic-color-accent-strong); text-underline-offset: .2em; text-decoration-thickness: .08em; }
-a:hover { color: var(--ds-semantic-color-accent); }
-a:focus-visible, button:focus-visible {
+a {
+  color: var(--ds-semantic-color-accent-strong);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 0.08em;
+}
+a:hover {
+  color: var(--ds-semantic-color-accent);
+}
+a:focus-visible,
+button:focus-visible {
   outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
   outline-offset: var(--ds-semantic-focus-offset);
 }
-button, input, select, textarea { font: inherit; }
-img { display: block; max-width: 100%; }
-h1, h2, h3, p { margin-top: 0; }
-h1, h2, h3 {
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+h1,
+h2,
+h3 {
   color: var(--ds-semantic-color-text-primary);
   font-family: var(--ds-semantic-font-family-display);
   font-weight: var(--ds-semantic-font-weight-bold);
   letter-spacing: normal;
   line-height: var(--ds-semantic-line-height-tight);
 }
-::selection { color: var(--ds-semantic-color-text-on-accent); background: var(--ds-semantic-color-accent); }
+::selection {
+  color: var(--ds-semantic-color-text-on-accent);
+  background: var(--ds-semantic-color-accent);
+}
