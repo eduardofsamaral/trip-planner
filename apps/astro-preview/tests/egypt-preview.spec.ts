@@ -13,7 +13,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByRole("heading", { name: "Transportes e conexões" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Orçamento e premissas" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Preparação e informações práticas" })).toBeVisible();
-  await expect(page.getByRole("heading", { name: "Contatos de emergência" })).toBeVisible();
+  await expect(page.getByTestId("emergency-contacts").getByRole("heading", { name: "Contatos de emergência" })).toBeVisible();
   await expect(page.getByTestId("visa-migration-gap")).toHaveCount(0);
   await expect(page.locator(".emergency-contact-card")).toHaveCount(7);
   await expect(page.getByRole("link", { name: "122" })).toHaveAttribute("href", "tel:122");
