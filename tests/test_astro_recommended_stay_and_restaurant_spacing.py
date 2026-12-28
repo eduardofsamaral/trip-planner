@@ -1,4 +1,5 @@
 from pathlib import Path
+import re
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,3 +52,14 @@ def test_stay_disclosure_finishes_at_card_bottom_without_residual_spacing():
 
     assert ".entity-card.stay-card { padding-bottom: 0; }" in stay_css
     assert ".stay-card .stay-card__more { margin-bottom: 0; }" in stay_css
+
+
+
+def test_stay_overview_keeps_spacing_before_details_separator():
+    stay_css = (ROOT / "apps/astro-preview/src/components/Stay/Stay.css").read_text(encoding="utf-8")
+
+    overview_rules = re.findall(r"\.stay-card__top\s*\{([^}]*)\}", stay_css)
+
+    assert len(overview_rules) == 2
+    assert "margin-bottom: var(--ds-semantic-space-lg)" in overview_rules[-1]
+    assert ".entity-card.stay-card { padding-bottom: 0; }" in stay_css

@@ -88,7 +88,7 @@
 
 
 /* Hospedagem: composição compacta alinhada ao padrão dos cards de restaurantes. */
-.stay-card__top { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); align-items: start; gap: var(--ds-semantic-space-lg); }
+.stay-card__top { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); align-items: start; gap: var(--ds-semantic-space-lg); margin-bottom: var(--ds-semantic-space-lg); }
 
 .stay-card__photo { width: 100%; max-width: 400px; aspect-ratio: 13 / 8; margin: 0; overflow: hidden; border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-soft); }
 
@@ -216,6 +216,5 @@
 .stay-card__indicator-notes strong { color: var(--ds-semantic-color-text-primary); }
 
 
-/* O disclosure encosta ao limite inferior do card, sem padding residual do EntityCard. */
 .entity-card.stay-card { padding-bottom: 0; }
 .stay-card .stay-card__more { margin-bottom: 0; }
