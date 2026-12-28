@@ -14,7 +14,7 @@
   margin: 0.15rem 0 0;
   color: var(--ds-semantic-color-text-primary);
   font-family: var(--ds-semantic-font-family-display);
-  font-size: 1.25rem;
+  font-size: var(--ds-semantic-font-size-heading-subsection);
 }
 
 .excursion-overview__heading > p {
@@ -57,9 +57,9 @@
 .excursion-overview__route {
   min-width: 0;
   color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.68rem;
-  font-weight: 750;
-  letter-spacing: 0.035em;
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-bold);
+  letter-spacing: var(--ds-semantic-letter-spacing-label);
 }
 
 .excursion-overview__period {
@@ -69,22 +69,22 @@
   border-radius: var(--ds-semantic-radius-pill);
   color: var(--ds-semantic-color-text-primary);
   background: var(--ds-semantic-color-surface-soft);
-  font-size: 0.65rem;
-  font-weight: 750;
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-bold);
   white-space: nowrap;
 }
 
 .excursion-overview__card h4 {
   margin: 0.55rem 0 0.25rem;
   color: var(--ds-semantic-color-text-primary);
-  font-size: 1rem;
+  font-size: var(--ds-semantic-font-size-lg);
 }
 
 .excursion-overview__card > p {
   margin: 0;
   color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.8rem;
-  line-height: 1.5;
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
 }
 
 .excursion-overview__footer {
@@ -98,8 +98,8 @@
 
 .excursion-overview__status {
   color: var(--ds-semantic-color-accent-strong);
-  font-size: 0.67rem;
-  font-weight: 750;
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-bold);
 }
 
 .excursion-overview__card--optional .excursion-overview__status {
@@ -111,6 +111,6 @@
 }
 
 .excursion-overview__footer a {
-  font-size: 0.72rem;
-  font-weight: 700;
+  font-size: var(--ds-semantic-font-size-sm);
+  font-weight: var(--ds-semantic-font-weight-bold);
 }
