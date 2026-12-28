@@ -198,6 +198,22 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         self.assertIn(".region-card {", LEGACY_SCSS)
         self.assertIn(".region-card__details", LEGACY_SCSS)
 
+    def test_daily_timeline_owns_calendar_styles_and_is_shared_by_trip_pages(self):
+        timeline = (ASTRO / "components/DailyTimeline/DailyTimeline.astro").read_text(encoding="utf-8")
+        timeline_css = (ASTRO / "components/DailyTimeline/DailyTimeline.css").read_text(encoding="utf-8")
+        morocco = (ASTRO / "pages/marrocos/index.astro").read_text(encoding="utf-8")
+        egypt = (ASTRO / "pages/egito/index.astro").read_text(encoding="utf-8")
+
+        self.assertIn('import "./DailyTimeline.css";', timeline)
+        self.assertIn('import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";', morocco)
+        self.assertIn('import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";', egypt)
+        self.assertIn("<DailyTimeline", morocco)
+        self.assertIn("<DailyTimeline", egypt)
+        for selector in (".daily-timeline {", ".daily-timeline__item {", ".daily-timeline__card {", ".daily-timeline__logistics {"):
+            self.assertIn(selector, timeline_css)
+        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.trip-timeline(?:[-_:#. >~+\\[]|\\s|\\{)")
+        self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.daily-timeline(?:[-_:#. >~+\\[]|\\s|\\{)")
+
     def test_chip_is_an_astro_component_and_owns_its_visual_contract(self):
         chip = (ASTRO / "components/Chip/Chip.astro").read_text(encoding="utf-8")
         chip_css = (ASTRO / "components/Chip/Chip.css").read_text(encoding="utf-8")

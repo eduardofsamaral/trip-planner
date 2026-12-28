@@ -469,3 +469,16 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Atualizado o teste estrutural para exigir a propriedade local de RegionCard/RegionSection, ausência dos seletores legados na folha Astro e preservação das regras em `assets/main.scss`.
 - Atualizado o Catálogo de Componentes para distinguir os contratos Astro e Liquid.
 - Build, typecheck, testes Python, Playwright, acessibilidade e inspeção visual dependem da CI desta PR; não declarar validação final antes dos resultados.
+
+
+## 9.20 Consolidação de DailyTimeline como componente compartilhado Astro
+
+**Branch:** `refactor/issue-496-daily-timeline-css`.
+
+- Auditoria confirmou que o Egito já consumia `DailyTimeline.astro` com `DailyTimeline.css`, enquanto Marrocos ainda mantinha markup próprio com seletores globais `.trip-timeline*`.
+- Marrocos passou a consumir o componente compartilhado. O adaptador de página preserva os dados de `dayPlans`, entradas, resumos, datas, tipos de dia e pernoites; as funções de data e modalidade de transporte continuam fornecidas pelo consumidor.
+- DailyTimeline passou a suportar explicitamente dias de margem/adaptação e rótulo de pernoite, sem transferir regras de domínio para o componente.
+- Removidas 181 linhas do contrato `.trip-timeline*` de `styles/editorial-contracts.css`; estilos de apresentação do calendário são proprietários de `DailyTimeline.css`.
+- Atualizado teste estrutural para exigir CSS local, uso compartilhado pelas páginas Astro de Egito e Marrocos e ausência das famílias antigas/novas de timeline na folha global.
+- Não foram alterados tokens, `assets/main.scss`, includes Liquid, dados de viagem, modelo DayPlan ou conteúdo editorial.
+- Build, typecheck, suíte Python, Playwright, acessibilidade e inspeção visual comparativa dependem da CI desta PR. A equivalência visual ainda precisa ser confirmada pelos screenshots de Egito e Marrocos em desktop e mobile.
