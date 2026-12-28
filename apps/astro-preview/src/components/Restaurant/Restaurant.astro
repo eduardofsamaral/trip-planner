@@ -2,6 +2,7 @@
 import "./Restaurant.css";
 import EntityCard from "../EntityCard/EntityCard.astro";
 import InfoSection from "../InfoSection/InfoSection.astro";
+import Chip from "../Chip/Chip.astro";
 
 interface Props {
   item: Record<string, any>;
@@ -73,10 +74,7 @@ const {
 
       {specialties.length > 0 && (
         <div class="restaurant-card__facts">
-          <span class="atlas-chip">
-            <span class="atlas-chip__label">Especialidade</span>
-            <strong class="atlas-chip__value">{plainLines(specialties).join(" · ")}</strong>
-          </span>
+          <Chip label="Especialidade" value={plainLines(specialties).join(" · ")} />
         </div>
       )}
     </div>
