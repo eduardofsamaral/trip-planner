@@ -27,3 +27,17 @@ npm test
 ```
 
 O script executa Astro Check, build estático, testes de browser e axe-core. A aplicação carrega os dados canônicos reais, executa o parser/staging e compõe o preview; não importa o corpo legado como template.
+
+## Formatação
+
+O projeto usa Prettier 3 com `prettier-plugin-astro` para manter consistentes os arquivos Astro, CSS, TypeScript, JavaScript e JSON.
+
+Após instalar as dependências normais com `npm ci`, instale as ferramentas de formatação e execute:
+
+```bash
+npm run format:install
+npm run format
+npm run format:check
+```
+
+O workflow de preview executa `format:check` antes do build e dos testes. Arquivos gerados e diretórios de dependências ficam excluídos pelo `.prettierignore`.
