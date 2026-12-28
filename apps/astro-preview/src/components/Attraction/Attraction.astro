@@ -35,67 +35,64 @@ const referencedCosts = Array.isArray(item.cost_refs)
 const duration = item.typical_visit_duration;
 const formatDuration = (value: Record<string, any> | undefined) => {
   if (!value || typeof value.minimum !== "number" || typeof value.maximum !== "number") return "";
-  const unit = value.unit === "minutes" ? "min" : value.unit === "days" ? "dias" : "h";
-  const amount =
-    value.minimum === value.maximum ? String(value.minimum) : `${value.minimum}–${value.maximum}`;
-  const scope =
-    value.scope === "door_to_door"
-      ? "porta a porta"
-      : value.scope === "full_experience"
-        ? "experiência completa"
-        : "no local";
-  return `${amount} ${unit} · ${scope}`;
+  if (value.unit === "days") return value.minimum === 1 && value.maximum === 1 ? "Dia inteiro" : `${value.minimum}–${value.maximum} dias`;
+  const formatHours = (amount: number) => {
+    const hours = Math.floor(amount);
+    const minutes = Math.round((amount - hours) * 60);
+    return hours === 0 ? `${minutes} min` : `${hours}h${minutes ? String(minutes).padStart(2, "0") : ""}`;
+  };
+  if (value.unit === "minutes") return `${value.minimum}–${value.maximum} min`;
+  const minimum = formatHours(value.minimum);
+  const maximum = formatHours(value.maximum);
+  return minimum === maximum ? minimum : `${minimum}–${maximum}`;
 };
-const formatPrice = (budget: Record<string, any>) => {
-  if (typeof budget.amount_min !== "number" || typeof budget.amount_max !== "number")
-    return "Valor não informado";
-  if (typeof budget.currency !== "string" || !budget.currency) return "Valor não informado";
-  const currency = budget.currency;
-  const format = (amount: number) =>
-    new Intl.NumberFormat("pt-BR", {
-      style: "currency",
-      currency,
-      maximumFractionDigits: 0,
-    }).format(amount);
-  const amount =
-    budget.amount_min === budget.amount_max
-      ? format(budget.amount_min)
-      : `${format(budget.amount_min)}–${format(budget.amount_max)}`;
-  const scope =
-    budget.cost_scope === "per_person"
-      ? "por pessoa"
-      : budget.cost_scope === "per_group"
-        ? "por grupo"
-        : "";
-  return scope ? `${amount} · ${scope}` : amount;
+const durationNote = duration?.scope === "on_site"
+  ? "No local"
+  : duration?.scope === "full_experience"
+    ? "Experiência completa"
+    : duration?.scope === "door_to_door" ? "Porta a porta" : "";
+const summarizeOpeningHours = (value: unknown) => {
+  if (typeof value !== "string" || !value.trim()) return undefined;
+  const text = value.trim();
+  const saqqara = text.match(/Saqqara:\s*(\d{2}h[–-]\d{2}h)/i);
+  if (saqqara) return { value: `Saqqara · ${saqqara[1]}`, note: /Ramadan/i.test(text) ? "Ramadan: horário reduzido" : "Horário sujeito à temporada" };
+  const daily = text.match(/Diariamente a partir das (\d{2}h)/i);
+  const closing = text.match(/fechamento às (\d{2}h)/i);
+  const lastEntry = text.match(/última entrada às (\d{2}h)/i);
+  if (daily && closing) return {
+    value: `Diariamente · ${daily[1]}–${closing[1]}`,
+    note: lastEntry ? `Última entrada: ${lastEntry[1]}` : "Confirmar horário de entrada",
+  };
+  const range = text.match(/(\d{2}h[–-]\d{2}h)/);
+  return range ? { value: range[1], note: "Consultar variações sazonais" } : { value: "Consultar horário", note: "" };
 };
+const formatPriceAmount = (budget: Record<string, any>) => {
+  if (typeof budget.amount_min !== "number" || typeof budget.amount_max !== "number" || typeof budget.currency !== "string") return "Consultar valor";
+  const amount = budget.amount_min === budget.amount_max
+    ? String(budget.amount_min)
+    : `${budget.amount_min}–${budget.amount_max}`;
+  return `${budget.currency} ${amount}`;
+};
+const shortTicketType = (label: unknown) => {
+  if (typeof label !== "string") return "";
+  if (/inclusiv/i.test(label)) return "inclusivo";
+  if (/entrada geral/i.test(label)) return "geral";
+  if (/mênfis/i.test(label)) return "Mênfis";
+  return "";
+};
+const hours = summarizeOpeningHours(sections.opening_hours);
+const primaryCost = referencedCosts[0];
+const additionalCosts = referencedCosts.slice(1).map((budget: Record<string, any>) => {
+  const type = shortTicketType(budget.label);
+  return `${type ? `${type}: ` : ""}${formatPriceAmount(budget)}`;
+});
+const costNote = additionalCosts.length
+  ? additionalCosts.join(" · ")
+  : primaryCost?.cost_scope === "per_person" ? "Adulto estrangeiro · por pessoa" : primaryCost?.certainty === "estimate" ? "Estimativa" : "Adulto estrangeiro";
 const indicators = [
-  ...(duration
-    ? [
-        {
-          key: "duration",
-          label: "Duração estimada",
-          value: formatDuration(duration),
-          note: "",
-          icon: "◷",
-        },
-      ]
-    : []),
-  ...(sections.opening_hours
-    ? [{ key: "hours", label: "Horários", value: sections.opening_hours, note: "", icon: "◷" }]
-    : []),
-  ...referencedCosts.map((budget: Record<string, any>) => ({
-    key: budget.id,
-    label: budget.label ?? "Ingresso",
-    value: formatPrice(budget),
-    note:
-      budget.certainty === "estimate"
-        ? "Estimativa"
-        : budget.certainty === "fact"
-          ? "Referência registrada"
-          : "Valor registrado",
-    icon: "¤",
-  })),
+  ...(duration ? [{ key: "duration", label: "Duração estimada", value: formatDuration(duration), note: durationNote, icon: "/trip-planner/assets/icons/timer.svg" }] : []),
+  ...(hours ? [{ key: "hours", label: "Funcionamento", value: hours.value, note: hours.note, icon: "/trip-planner/assets/icons/clock.svg" }] : []),
+  ...(primaryCost ? [{ key: "admission", label: "Ingresso", value: `${formatPriceAmount(primaryCost)}${shortTicketType(primaryCost.label) ? ` · ${shortTicketType(primaryCost.label)}` : ""}`, note: costNote, icon: "/trip-planner/assets/icons/ticket.svg" }] : []),
 ];
 ---
 
