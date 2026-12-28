@@ -109,11 +109,17 @@
   },
   "allOf": [
     {
-      "if": { "required": ["duration_minutes"] },
+      "if": {
+        "properties": { "duration_minutes": { "type": "integer" } },
+        "required": ["duration_minutes"]
+      },
       "then": { "required": ["duration_scope"] }
     },
     {
-      "if": { "required": ["duration_scope"] },
+      "if": {
+        "properties": { "duration_scope": { "enum": ["segment", "door_to_door"] } },
+        "required": ["duration_scope"]
+      },
       "then": { "required": ["duration_minutes"] }
     }
   ]
