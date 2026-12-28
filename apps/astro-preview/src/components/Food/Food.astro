@@ -1,6 +1,7 @@
 ---
 import "./Food.css";
 import InfoSection from "../InfoSection/InfoSection.astro";
+import Chip from "../Chip/Chip.astro";
 
 interface Props {
   item: Record<string, any>;
@@ -105,10 +106,7 @@ const imageCredit = [image?.credit, image?.license]
 
     {sections.context && (
       <div class="food-card__facts">
-        <span class="atlas-chip">
-          <span class="atlas-chip__label">Contexto</span>
-          <strong class="atlas-chip__value">{plainLines(sections.context).join(" ")}</strong>
-        </span>
+        <Chip label="Contexto" value={plainLines(sections.context).join(" ")} />
       </div>
     )}
 

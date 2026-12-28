@@ -1,0 +1,30 @@
+---
+import "./Chip.css";
+
+interface Props {
+  value: string;
+  label?: string;
+  icon?: string;
+  ariaLabel?: string;
+  title?: string;
+  className?: string;
+  testId?: string;
+  summaryKind?: string;
+}
+
+const { value, label, icon, ariaLabel, title, className = "", testId, summaryKind } = Astro.props;
+const accessibleName = ariaLabel ?? [label, value].filter(Boolean).join(": ");
+---
+
+<span
+  class:list={["atlas-chip", className]}
+  role="group"
+  aria-label={accessibleName}
+  title={title ?? (label ? accessibleName : undefined)}
+  data-testid={testId}
+  data-summary-chip={summaryKind}
+>
+  {icon && <img class="atlas-chip__icon" src={icon} alt="" aria-hidden="true" loading="lazy" />}
+  {label && <span class="atlas-chip__label">{label}</span>}
+  <strong class="atlas-chip__value">{value}</strong>
+</span>
