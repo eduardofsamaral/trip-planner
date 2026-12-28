@@ -7,53 +7,95 @@ interface Props {
 
 const { contacts = [] } = Astro.props;
 
-const channelLabel = (type: string) => ({
-  phone: "Telefone",
-  email: "E-mail",
-  form: "Portal e-Consular",
-  website: "Site",
-}[type] ?? "Contato");
+const channelLabel = (type: string) =>
+  ({
+    phone: "Telefone",
+    email: "E-mail",
+    form: "Portal e-Consular",
+    website: "Site",
+  })[type] ?? "Contato";
 
-const channelText = (type: string, value: string) => type === "form" ? "Abrir e-Consular" : type === "website" ? "Abrir site" : value;
+const channelText = (type: string, value: string) =>
+  type === "form"
+    ? "Abrir e-Consular"
+    : type === "website"
+      ? "Abrir site"
+      : value;
 
 const channelHref = (type: string, value: string) => {
-  if (type === "phone") return `tel:${value.replace(/[^+\d]/g, "")}`;
+  if (type === "phone") return `tel:${value.replace(/[^+\\d]/g, "")}`;
   if (type === "email") return `mailto:${value}`;
   return value;
 };
 ---
 
-{contacts.length > 0 && (
-  <section class="trip-route emergency-contacts" aria-labelledby="emergency-contacts-title" data-testid="emergency-contacts">
-    <div class="catalog-heading">
-      <div>
-        <h2 id="emergency-contacts-title">Contatos de emergência</h2>
-        <p>Serviços locais e assistência consular. Os dados foram conferidos em 16/12/2026 e precisam ser reconfirmados antes do embarque.</p>
+{
+  contacts.length > 0 && (
+    <section
+      class="trip-route emergency-contacts"
+      aria-labelledby="emergency-contacts-title"
+      data-testid="emergency-contacts"
+    >
+      <div class="catalog-heading">
+        <div>
+          <h2 id="emergency-contacts-title">Contatos de emergência</h2>
+          <p>
+            Serviços locais e assistência consular. Os dados foram conferidos
+            em 16/12/2026 e precisam ser reconfirmados antes do embarque.
+          </p>
+        </div>
       </div>
-    </div>
-    <div class="emergency-contacts__grid">
-      {contacts.map((contact) => (
-        <article class:list={["emergency-contact-card", { "emergency-contact-card--consular": contact.service_type === "consulate" }]}>
-          <div class="emergency-contact-card__heading">
-            <h3>{contact.name}</h3>
-            <span>{contact.jurisdiction}</span>
-          </div>
-          <div class="emergency-contact-card__channels">
-            {(contact.channels ?? []).map((channel: Record<string, string>) => (
-              <p>
-                <span>{channelLabel(channel.type)}</span>
-                <a href={channelHref(channel.type, channel.value)} target={channel.type === "form" || channel.type === "website" ? "_blank" : undefined} rel={channel.type === "form" || channel.type === "website" ? "noopener noreferrer" : undefined}>
-                  {channelText(channel.type, channel.value)}
-                </a>
+      <div class="emergency-contacts__grid">
+        {contacts.map((contact) => (
+          <article
+            class:list={[
+              "emergency-contact-card",
+              {
+                "emergency-contact-card--consular":
+                  contact.service_type === "consulate",
+              },
+            ]}
+          >
+            <div class="emergency-contact-card__heading">
+              <h3>{contact.name}</h3>
+              <span>{contact.jurisdiction}</span>
+            </div>
+            <div class="emergency-contact-card__channels">
+              {(contact.channels ?? []).map(
+                (channel: Record<string, string>) => (
+                  <p>
+                    <span>{channelLabel(channel.type)}</span>
+                    <a
+                      href={channelHref(channel.type, channel.value)}
+                      target={
+                        channel.type === "form" || channel.type === "website"
+                          ? "_blank"
+                          : undefined
+                      }
+                      rel={
+                        channel.type === "form" || channel.type === "website"
+                          ? "noopener noreferrer"
+                          : undefined
+                      }
+                    >
+                      {channelText(channel.type, channel.value)}
+                    </a>
+                  </p>
+                ),
+              )}
+            </div>
+            {contact.availability?.hours_note && (
+              <p class="emergency-contact-card__note">
+                {contact.availability.hours_note}
               </p>
-            ))}
-          </div>
-          {contact.availability?.hours_note && <p class="emergency-contact-card__note">{contact.availability.hours_note}</p>}
-          <p class="emergency-contact-card__status">Reconfirmar antes da viagem · {contact.verification_date?.split("-").reverse().join("/")}</p>
-        </article>
-      ))}
-    </div>
-  </section>
-)}
-
->
+            )}
+            <p class="emergency-contact-card__status">
+              Reconfirmar antes da viagem ·{" "}
+              {contact.verification_date?.split("-").reverse().join("/")}
+            </p>
+          </article>
+        ))}
+      </div>
+    </section>
+  )
+}
