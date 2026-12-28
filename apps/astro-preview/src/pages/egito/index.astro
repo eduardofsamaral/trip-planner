@@ -268,32 +268,6 @@ const transportModeLabel = (value?: string) =>
       <TripPageTemplate pageClass="trip-page--egypt" testId="egypt-preview">
         <Fragment slot="opening">
           <section class="trip-hero" aria-labelledby="trip-title">
-            {hero && (
-              <div class="trip-gallery" aria-label="Galeria do roteiro">
-                <figure class="trip-gallery__item trip-gallery__item--lead">
-                  <img src={hero.uri} alt={hero.alt} loading="eager" fetchpriority="high" />
-                  <figcaption>
-                    <strong>{hero.caption}</strong>
-                    <small>
-                      {hero.credit}
-                      {hero.license ? " · " + hero.license : ""}
-                    </small>
-                  </figcaption>
-                </figure>
-                {gallery.map((image) => (
-                  <figure class="trip-gallery__item">
-                    <img src={image.uri} alt={image.alt} loading="lazy" />
-                    <figcaption>
-                      <strong>{image.caption}</strong>
-                      <small>
-                        {image.credit}
-                        {image.license ? " · " + image.license : ""}
-                      </small>
-                    </figcaption>
-                  </figure>
-                ))}
-              </div>
-            )}
             <div class="trip-hero__copy">
               <p class="trip-hero__eyebrow">Atlas pessoal de viagens · Norte da África</p>
               <h1 id="trip-title">{trip.title}</h1>
@@ -363,6 +337,32 @@ const transportModeLabel = (value?: string) =>
                 </span>
               </div>
             </div>
+            {hero && (
+              <div class="trip-gallery" aria-label="Galeria do roteiro">
+                <figure class="trip-gallery__item trip-gallery__item--lead">
+                  <img src={hero.uri} alt={hero.alt} loading="eager" fetchpriority="high" />
+                  <figcaption>
+                    <strong>{hero.caption}</strong>
+                    <small>
+                      {hero.credit}
+                      {hero.license ? " · " + hero.license : ""}
+                    </small>
+                  </figcaption>
+                </figure>
+                {gallery.map((image) => (
+                  <figure class="trip-gallery__item">
+                    <img src={image.uri} alt={image.alt} loading="lazy" />
+                    <figcaption>
+                      <strong>{image.caption}</strong>
+                      <small>
+                        {image.credit}
+                        {image.license ? " · " + image.license : ""}
+                      </small>
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            )}
           </section>
         </Fragment>
         <Fragment slot="route">
