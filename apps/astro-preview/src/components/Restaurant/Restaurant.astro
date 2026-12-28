@@ -1,5 +1,7 @@
 ---
 import "./Restaurant.css";
+import EntityCard from "../EntityCard/EntityCard.astro";
+import InfoSection from "../InfoSection/InfoSection.astro";
 
 interface Props {
   item: Record<string, any>;
@@ -26,11 +28,7 @@ const {
 } = Astro.props;
 ---
 
-<article
-  class="entity-card restaurant-card restaurant-card--compact"
-  aria-label={item.title}
-  data-testid="editorial-card-RestaurantEditorial"
->
+<EntityCard className="restaurant-card restaurant-card--compact" ariaLabel={item.title} testId="editorial-card-RestaurantEditorial">
   <div class="restaurant-card__restaurant-overview">
     <figure
       class:list={["restaurant-card__photo", !images[0] && "restaurant-card__photo--fallback"]}
@@ -86,9 +84,7 @@ const {
       <div class="restaurant-card__more-content">
         <div class="restaurant-card__details">
           {details.map(([key, value]) => (
-            <section class="info-section restaurant-card__detail">
-              <h6 class="info-section__title">{titleFor(key)}</h6>
-              <div class="info-section__content">
+            <InfoSection title={titleFor(key)} className="restaurant-card__detail">
                 {Array.isArray(value) ? (
                   <ul>
                     {plainLines(value).map((line) => (
@@ -98,11 +94,10 @@ const {
                 ) : (
                   plainLines(value).map((line) => <p>{line}</p>)
                 )}
-              </div>
-            </section>
+            </InfoSection>
           ))}
         </div>
       </div>
     </details>
   )}
-</article>
+</EntityCard>
