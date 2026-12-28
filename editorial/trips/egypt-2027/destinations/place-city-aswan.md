@@ -196,6 +196,7 @@ records:
         id: egypt-2027:evidence:aswan-plaza-partial-rate
     sections:
       profile: Candidato na Corniche central de Aswan, próximo a mercado e estação.
+      area_label: Corniche El Nile · Aswan, Egito
       location_and_surroundings: Corniche central, Kornish Al Nile; validar percurso real até estação, souk e pickup.
       advantages:
         - Localização central e próxima a serviços cotidianos.

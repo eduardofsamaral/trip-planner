@@ -1,0 +1,120 @@
+---
+interface Props {
+  contacts: Array<Record<string, any>>;
+}
+
+const { contacts = [] } = Astro.props;
+
+const channelLabel = (type: string) => ({
+  phone: "Telefone",
+  email: "E-mail",
+  form: "Canal oficial",
+  website: "Site",
+}[type] ?? "Contato");
+
+const channelHref = (type: string, value: string) => {
+  if (type === "phone") return `tel:${value.replace(/[^+\d]/g, "")}`;
+  if (type === "email") return `mailto:${value}`;
+  return value;
+};
+---
+
+{contacts.length > 0 && (
+  <section class="trip-route emergency-contacts" aria-labelledby="emergency-contacts-title" data-testid="emergency-contacts">
+    <div class="catalog-heading">
+      <div>
+        <h2 id="emergency-contacts-title">Contatos de emergência</h2>
+        <p>Serviços locais e assistência consular. Os dados foram conferidos em 16/12/2026 e precisam ser reconfirmados antes do embarque.</p>
+      </div>
+    </div>
+    <div class="emergency-contacts__grid">
+      {contacts.map((contact) => (
+        <article class:list={["emergency-contact-card", { "emergency-contact-card--consular": contact.service_type === "consulate" }]}>
+          <div class="emergency-contact-card__heading">
+            <h3>{contact.name}</h3>
+            <span>{contact.jurisdiction}</span>
+          </div>
+          <div class="emergency-contact-card__channels">
+            {(contact.channels ?? []).map((channel: Record<string, string>) => (
+              <p>
+                <span>{channelLabel(channel.type)}</span>
+                <a href={channelHref(channel.type, channel.value)} target={channel.type === "form" || channel.type === "website" ? "_blank" : undefined} rel={channel.type === "form" || channel.type === "website" ? "noopener noreferrer" : undefined}>
+                  {channel.value}
+                </a>
+              </p>
+            ))}
+          </div>
+          {contact.availability?.hours_note && <p class="emergency-contact-card__note">{contact.availability.hours_note}</p>}
+          <p class="emergency-contact-card__status">Reconfirmar antes da viagem · {contact.verification_date?.split("-").reverse().join("/")}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+)}
+
+<style>
+  .emergency-contacts__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .emergency-contact-card {
+    min-width: 0;
+    padding: 1rem;
+    border: 1px solid color-mix(in srgb, var(--ds-semantic-color-text-primary) 16%, transparent);
+    border-radius: 0.75rem;
+    background: var(--ds-semantic-color-surface-page);
+  }
+
+  .emergency-contact-card__heading h3 {
+    margin: 0 0 0.35rem;
+    font-size: 1rem;
+  }
+
+  .emergency-contact-card__heading span,
+  .emergency-contact-card__channels span,
+  .emergency-contact-card__note,
+  .emergency-contact-card__status {
+    color: var(--ds-semantic-color-text-secondary);
+    font-size: 0.875rem;
+  }
+
+  .emergency-contact-card__channels {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: 0.9rem;
+  }
+
+  .emergency-contact-card__channels p {
+    display: grid;
+    gap: 0.15rem;
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .emergency-contact-card__channels a {
+    font-weight: 650;
+  }
+
+  .emergency-contact-card__note {
+    margin: 0.9rem 0 0;
+  }
+
+  .emergency-contact-card__status {
+    margin: 0.9rem 0 0;
+    font-weight: 600;
+  }
+
+  @media (max-width: 900px) {
+    .emergency-contacts__grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 600px) {
+    .emergency-contacts__grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

@@ -8,6 +8,7 @@ import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSumm
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import DayTripOverview from "../../components/DayTripOverview/DayTripOverview.astro";
 import DayTripCards from "../../components/DayTripCards/DayTripCards.astro";
+import EmergencyContacts from "../../components/EmergencyContacts.astro";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, editorialPreviewItems, media, coverage, places, budgetItems } = document;
@@ -20,6 +21,7 @@ const gallery = media.filter((item) => item.role === "gallery" && (item.position
 const cityEditorialItems = editorialItems.filter((item) => item.type === "CityEditorial");
 const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
 const transversalItems = editorialItems.filter((item) => ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)));
+const emergencyContacts = domainRecords.filter((record) => record.type === "EmergencyContact");
 const cityBasePanels = bases.map((base) => {
   const basePlaceId = base.places[0]?.id;
   const city = cityEditorialItems.find((item) =>
@@ -279,6 +281,9 @@ const transportModeLabel = (value?: string) => ({
         {budgetSummary && (
           <TripBudgetSummary summary={budgetSummary as any} categoryTotals={budgetCategoryTotals} />
         )}
+        </Fragment>
+        <Fragment slot="preparation">
+          <EmergencyContacts contacts={emergencyContacts as Array<Record<string, any>>} />
         </Fragment>
         <Fragment slot="diagnostics">
           <p class="trip-facts__note" data-testid="visa-migration-gap">A sinalização de visto na abertura aguarda a migração dos requisitos documentais para dados estruturados; a informação legada não é lida pelo renderer Astro.</p>

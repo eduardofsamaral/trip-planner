@@ -162,6 +162,7 @@ records:
         id: egypt-2027:evidence:tahrir-plaza-room-category
     sections:
       profile: Candidato de hospedagem no eixo Tahrir, próximo ao Museu Egípcio.
+      area_label: Tahrir / Downtown
       location_and_surroundings: 19 Meret Basha Street, região de Tahrir/Downtown; validar percursos porta a porta para as atrações e o aeroporto.
       rooms_and_services:
         - O canal de reservas descreve Hathor Deluxe Double (18 m²), Queen (20–22 m²) e King com banheiro privativo e ar-condicionado.
@@ -190,6 +191,7 @@ records:
         id: egypt-2027:evidence:grand-city-palace-room-category
     sections:
       profile: Hotel candidato na região central do Cairo, no entorno de Tahrir.
+      area_label: Abdeen / Downtown
       location_and_surroundings: Al Amir Kedadar, Downtown/entorno de Tahrir; confirmar o endereço e o percurso real até as bases de visita.
       rooms_and_services:
         - Booking.com descreve quartos Deluxe Double ou Twin para dois hóspedes, com banheiro privativo e ar-condicionado.
