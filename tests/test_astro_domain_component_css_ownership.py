@@ -197,7 +197,7 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         ):
             source = path.read_text(encoding="utf-8")
             self.assertIn("Chip.astro", source)
-            self.assertRegex(source, r"<Chip(?:\\s|>)")
+            self.assertRegex(source, r"<Chip(?:\s|>)")
 
     def test_info_section_and_entity_card_are_astro_components(self):
         info_section = (ASTRO / "components/InfoSection/InfoSection.astro").read_text(encoding="utf-8")
