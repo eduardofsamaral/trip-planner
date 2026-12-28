@@ -45,6 +45,9 @@ records:
       - scope: trip
         type: Restaurant
         id: morocco-2027:restaurant:restaurant-argana
+      - scope: shared
+        type: Place
+        id: place:city:marrakech
     media_refs:
       - scope: trip
         type: MediaUsage
