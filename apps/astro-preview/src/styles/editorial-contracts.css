@@ -1136,126 +1136,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   padding: 1.25rem;
   color: var(--ds-semantic-color-text-secondary);
 }
-.trip-bases {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.35rem;
-  margin-top: 0.85rem;
-}
-.trip-base {
-  box-sizing: border-box;
-  width: 100%;
-  max-width: 480px;
-  min-width: 0;
-  padding: 1rem;
-  border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: 13px;
-  background: var(--ds-semantic-color-surface-card);
-}
-.trip-transfer {
-  box-sizing: border-box;
-  display: flex;
-  width: 100%;
-  max-width: 480px;
-  min-width: 0;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.22rem;
-  padding: 0.55rem 0.25rem;
-  color: var(--ds-semantic-color-text-secondary);
-  text-align: center;
-  line-height: 1.35;
-}
-.trip-transfer--pending {
-  color: var(--ds-semantic-color-text-secondary);
-}
-.trip-base--circuit {
-  border: 1px solid var(--ds-semantic-color-circuit);
-  background: var(--ds-semantic-color-surface-soft);
-}
-.trip-base--circuit .trip-base__nights {
-  color: var(--ds-semantic-color-circuit);
-}
-.trip-base__route {
-  display: block;
-  margin-top: 0.65rem;
-  padding-top: 0.55rem;
-  border-top: 1px solid var(--ds-semantic-color-border-subtle);
-  color: var(--ds-semantic-color-circuit);
-  font-size: 0.72rem;
-  font-weight: 700;
-  line-height: 1.45;
-}
-.trip-transfer__icon {
-  font-size: 1.35rem;
-  line-height: 1;
-}
-.trip-transfer__label {
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: 750;
-}
-.trip-transfer__route {
-  font-size: 0.65rem;
-}
-.trip-transfer__status {
-  padding: 0.16rem 0.42rem;
-  border: 1px solid #d8d8cc;
-  border-radius: 999px;
-  background: #f3f1e9;
-  color: #62675d;
-  font-size: 0.61rem;
-  font-weight: 750;
-}
-.trip-transfer__detail {
-  max-width: 20ch;
-  font-size: 0.62rem;
-}
-.trip-base__topline {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  min-height: 2rem;
-}
-.trip-base__nights {
-  color: var(--ds-semantic-color-accent);
-  font-size: 0.73rem;
-  font-weight: 750;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-.trip-base__icon {
-  display: grid;
-  place-items: center;
-  flex: 0 0 2.25rem;
-  width: 2.25rem;
-  height: 2.25rem;
-  border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: 50%;
-  background: #f4f2eb;
-  color: var(--ds-semantic-color-accent);
-  font-size: var(--ds-semantic-font-size-lg);
-  line-height: 1;
-}
-.trip-base h3 {
-  margin: 0.25rem 0 0.35rem;
-  font-family: var(--ds-semantic-font-family-display);
-  font-size: 1.2rem;
-}
-.trip-base p,
-.trip-route__note {
-  margin: 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.82rem;
-  line-height: 1.5;
-}
-.trip-route__note {
-  margin-top: 0.8rem;
-}
 .trip-content > h2:first-child {
   margin-top: 2.5rem;
 }
@@ -1291,17 +1171,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   .trip-facts__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .trip-bases {
-    gap: 0.35rem;
-  }
-  .trip-base,
-  .trip-transfer {
-    width: 100%;
-    max-width: 480px;
-  }
-  .trip-transfer__detail {
-    max-width: 20ch;
-  }
 }
 @media (max-width: 520px) {
   .trip-gallery {
@@ -1327,16 +1196,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   }
   .trip-facts__grid {
     gap: 0.5rem;
-  }
-  .trip-bases {
-    gap: 0.35rem;
-  }
-  .trip-base {
-    padding: var(--ds-semantic-space-md);
-  }
-  .trip-transfer {
-    justify-content: center;
-    padding: 0.5rem 0.75rem;
   }
   .trip-map {
     min-height: 330px;
@@ -2328,10 +2187,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   color: var(--ds-semantic-color-text-secondary);
   font-size: 0.7rem;
   line-height: 1.45;
-}
-.trip-base-card--circuit {
-  border-color: var(--ds-semantic-color-circuit);
-  background: var(--ds-semantic-color-surface-soft);
 }
 .trip-summary-total,
 .trip-summary-callout {
