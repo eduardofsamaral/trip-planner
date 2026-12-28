@@ -573,3 +573,20 @@ A regra abrange todos os 16 roteiros existentes e novos roteiros. Conexões téc
 - Especialidades, horários e meios de pagamento conhecidos pertencem a `Restaurant`; preços observados pertencem a `BudgetItem` e são referenciados por `RestaurantEditorial.price_refs`.
 - Duração e janela de visita pertencem a `AttractionEditorial.typical_visit_duration` e `AttractionEditorial.best_visit_window`; custos são ligados por `cost_refs`. Esses atributos não pertencem a `sections`.
 - `sections` permanece reservado a contexto, experiência, observações, ressalvas, cuidados e adequação narrativa.
+
+
+## Regra universal — excursões, localidades e atrações
+
+As regras deste contrato são obrigatórias para todos os roteiros, independentemente de estarem migrados, em migração ou no modelo documental legado. A migração de cada roteiro é responsável por adequá-lo integralmente às regras vigentes. Não há um padrão legado permanente; também não se antecipam alterações transversais fora do escopo de migração do respectivo roteiro.
+
+- **Excursion** representa a experiência do bate-volta: base de partida, percurso, duração, transporte e características operacionais.
+- **Place** representa cada localidade ou sítio visitado, respeitando a ordem do percurso.
+- **AttractionEditorial** representa cada atração específica dentro de uma localidade.
+- Atrações vinculadas a uma excursão são apresentadas dentro do card da excursão, agrupadas por Place, e não na lista de atrações da cidade-base.
+- Atrações locais da cidade-base permanecem no agrupamento da cidade-base.
+- Cada atração aparece uma única vez. Não duplicar ficha, conteúdo, custos, mídias ou fontes em diferentes contextos.
+- Um bate-volta não é uma AttractionEditorial.
+- Relações entre Excursion, Place e AttractionEditorial devem ser explícitas e tipadas; nunca inferidas por títulos ou texto livre.
+- VisitGroup, quando usado para organização editorial, não duplica os atributos canônicos da Excursion.
+
+Na migração, verificar domínio, relações, atributos estruturados, narrativa editorial, composição pública, proveniência, estados editoriais, testes e apresentação responsiva. Preservar conteúdo e decisões válidas; não criar atrações ou dados para preencher lacunas.
