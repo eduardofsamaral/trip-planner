@@ -31,6 +31,10 @@
       "type": "string",
       "minLength": 1
     },
+    "subtitle": {
+      "type": "string",
+      "minLength": 1
+    },
     "planning_status": {
       "enum": [
         "wishlist",
