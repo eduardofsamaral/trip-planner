@@ -20,7 +20,7 @@ const {
   indicator,
   testId,
 } = Astro.props;
-const accessibleLabel = `${label}: ${value}`;
+const accessibleLabel = `${label}: ${value}${note ? `. ${note}` : ""}`;
 ---
 
 <div
@@ -35,5 +35,5 @@ const accessibleLabel = `${label}: ${value}`;
     <strong class="atlas-indicator__value">{value}</strong>
     {note && <small class="atlas-indicator__note">{note}</small>}
   </div>
-  {icon && <span class="atlas-indicator__icon" aria-hidden="true">{icon}</span>}
+  {icon && <img class="atlas-indicator__icon" src={icon} alt="" aria-hidden="true" loading="lazy" />}
 </div>
