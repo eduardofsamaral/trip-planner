@@ -77,3 +77,21 @@ test("legacy practical guidance selectors stay out of Astro global CSS", async (
   expect(egyptPage).not.toMatch(/practical-grid|practical-card|practical-safety/);
   expect(moroccoPage).not.toMatch(/practical-grid|practical-card|practical-safety/);
 });
+
+test("EmergencyContacts owns its Astro presentation independently of Liquid", async () => {
+  const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const legacyInclude = await readFile("../../_includes/trip/emergency-contact.html", "utf8");
+  const astroComponent = await readFile("src/components/EmergencyContacts.astro", "utf8");
+  const astroCss = await readFile("src/components/EmergencyContacts.css", "utf8");
+  const egyptPage = await readFile("src/pages/egito/index.astro", "utf8");
+
+  expect(astroComponent).toContain('import "./EmergencyContacts.css";');
+  expect(egyptPage).toContain('import EmergencyContacts from "../../components/EmergencyContacts.astro";');
+  expect(egyptPage).toContain("<EmergencyContacts contacts={emergencyContacts");
+  expect(astroCss).toContain(".emergency-contact-card");
+  expect(globalCss).not.toMatch(/\.emergency-contacts(?:__[-\w]+)?\b|\.emergency-contact-card(?:__[-\w]+)?\b/);
+  expect(legacyInclude).toContain('class="emergency-contact');
+  expect(legacyCss).toContain(".emergency-contacts {");
+  expect(legacyCss).toContain(".emergency-contact__note");
+});
