@@ -393,3 +393,13 @@ A migração CSS de Food/Restaurant/Stay ainda não foi aplicada nesta revisão;
 ### Estado
 
 Alterações propostas na PR deste lote, sem merge ou deploy. A migração de `.atlas-chip*`, `.info-section*` e `.entity-card*` permanece fora do escopo: são contratos compartilhados ainda utilizados por outros domínios.
+
+## 9.15 Correção da responsividade da galeria editorial (28/12/2026)
+
+A inspeção visual do preview do Egito mostrou a galeria de abertura empilhada em uma única coluna em viewport desktop. A causa foi a presença de dois overrides finais de `.trip-gallery` sem `@media`: o override de duas colunas e, por último, o de uma coluna. A última declaração prevalecia em todas as larguras, anulando a composição desktop de três colunas definida anteriormente.
+
+**Correção proposta:** manter a composição de três colunas no desktop; aplicar duas colunas e destaque da primeira imagem até 900px; aplicar uma coluna e remover o destaque de largura total até 640px. Não altera markup, imagens, legendas ou conteúdo.
+
+**Regressão coberta:** o Playwright verifica três colunas no viewport desktop de 1440px e uma coluna no viewport mobile de 390px. A faixa intermediária recebe duas colunas por regra explícita.
+
+Esta correção é separada da migração de propriedade CSS Food/Restaurant/Stay da PR #521, já integrada. A falha estava no CSS compartilhado do template e não foi introduzida pelo lote Food/Restaurant/Stay; é uma correção de responsividade da migração anterior do template.
