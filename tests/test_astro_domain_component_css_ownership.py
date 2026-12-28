@@ -8,6 +8,7 @@ EDITORIAL_CSS = (ASTRO / "styles/editorial-contracts.css").read_text(encoding="u
 PREVIEW_CSS = (ASTRO / "styles/preview-components.css").read_text(encoding="utf-8")
 ATTRACTION = (ASTRO / "components/Attraction/Attraction.astro").read_text(encoding="utf-8")
 ATTRACTION_CSS = (ASTRO / "components/Attraction/Attraction.css").read_text(encoding="utf-8")
+LEGACY_SCSS = (ROOT / "assets/main.scss").read_text(encoding="utf-8")
 CITY = (ASTRO / "components/City/City.astro").read_text(encoding="utf-8")
 CITY_CSS = (ASTRO / "components/City/City.css").read_text(encoding="utf-8")
 
@@ -26,7 +27,6 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
             ".experience-card__stats {",
             ".experience-card__disclosure {",
             ".experience-card__detail {",
-            ".experience-card__official-action a {",
         ):
             with self.subTest(selector=selector):
                 self.assertIn(selector, ATTRACTION_CSS)
@@ -41,6 +41,11 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         # These wrappers are emitted by the page templates, not by City.astro.
         self.assertIn(".trip-city-section {", PREVIEW_CSS)
         self.assertIn(".trip-city-navigation {", PREVIEW_CSS)
+
+    def test_legacy_official_action_style_stays_with_the_liquid_renderer(self):
+        self.assertNotIn("experience-card__official-action", ATTRACTION)
+        self.assertNotIn(".experience-card__official-action", ATTRACTION_CSS)
+        self.assertIn(".experience-card__official-action", LEGACY_SCSS)
 
     def test_shared_restaurant_link_contract_is_preserved(self):
         self.assertIn(".restaurant-card__official-links a", EDITORIAL_CSS)
