@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 3.5  
+**Versão:** 3.6  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -72,6 +72,8 @@ A distinção de família é intencional. Fichas editoriais de atrações e gast
 | Texto funcional padrão | `--ds-semantic-font-size-lg` | `1rem` | Valores de destaque funcional, títulos operacionais compactos e texto padrão de componentes. |
 | Corpo de leitura | `--ds-semantic-font-size-body` | `1rem` | Corpo de leitura em introduções, conteúdo gastronômico e conteúdo prático. |
 | Título de capítulo | `--ds-semantic-font-size-heading-chapter` | `clamp(2rem, 3.2vw, 2.35rem)` | Hero da home e capítulo de cidade. |
+| Título do Hero de roteiro | `--ds-component-trip-hero-title-size` | `clamp(2.2rem, 5vw, 4rem)` | Título principal da abertura dos roteiros, com escala fluida própria. |
+| Resumo do Hero de roteiro | `--ds-component-trip-hero-summary-size` | `clamp(1.05rem, 1.6vw, 1.25rem)` | Texto de apresentação da abertura dos roteiros, preservando a leitura em telas amplas e compactas. |
 | Título de seção | `--ds-semantic-font-size-heading-section` | `1.5rem` | Cabeçalho de ExperienceCard, região e perfil de capítulo. |
 | Título de subseção | `--ds-semantic-font-size-heading-subsection` | `1.125rem` | Métrica de etapa e headings locais de quinto nível. |
 | Título de card | `--ds-semantic-font-size-heading-card` | `1.35rem` | Títulos de ExperienceCard, FoodCard, RestaurantCard, RegionCard e capítulo de visita. |
@@ -384,6 +386,7 @@ Os chips de metadados de FoodCard, RestaurantCard e StayCard usam a mesma aprese
 - **3.3 — 26/12/2026:** reconcilia o estado da migração com os Lotes A–E concluídos e esclarece que a Issue #228 não permanece aberta para uma migração geral de referências históricas.
 - **3.4 — 26/12/2026:** documenta a verificação automatizada de contraste calculada a partir dos tokens CSS efetivos, cobrindo texto normal/grande, estados semânticos, componentes informativos e foco.
 - **3.5 — 26/12/2026:** consolida a governança de valores locais, diferencia a arquitetura de temas do estado efetivamente implementado e registra os limites da fiscalização automatizada.
+- **3.6 — 28/12/2026:** adiciona tokens de tipografia exclusivos para o título e o resumo do Hero de roteiro, preservando a escala fluida anterior sem alterar a escala compartilhada de títulos.
 
 
 ## 9. Governança de valores locais e evolução
