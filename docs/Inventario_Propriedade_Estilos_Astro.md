@@ -318,6 +318,7 @@ A leitura do template confirmou que `TripPageTemplate.astro` é importado pelos 
 
 - Atualizado `tests/test_astro_domain_component_css_ownership.py`: o teste de City agora exige os wrappers de página na folha do template; novo teste exige os seletores de composição na folha local e impede que voltem às duas folhas globais.
 - A validação estrutural automatizada, formatação, build Astro, Playwright desktop/mobile, acessibilidade e screenshots ainda não foram executados para este lote. Não declarar paridade visual nem considerar a migração concluída antes dessas evidências.
+- O teste de imagem principal do Egito foi ajustado para rolar a imagem `loading="lazy"` até a viewport antes de verificar `complete` e `naturalWidth`; isso preserva a exigência de carregamento real e evita depender do carregamento antecipado de mídia fora da viewport.
 - A branch `refactor/issue-496-shared-page-css` contém as alterações; não há PR aberta, merge ou deploy para este lote.
 
 ### Exceções temporárias de preservação — TripPageTemplate (PR #506)
