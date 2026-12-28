@@ -5,7 +5,8 @@ import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro
 import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
 import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
-import TripGallery from "../../components/TripGallery/TripGallery.astro";\nimport DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
+import TripGallery from "../../components/TripGallery/TripGallery.astro";
+import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } =
