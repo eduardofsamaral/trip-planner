@@ -8,6 +8,22 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page.locator(".trip-hero__summary")).toHaveText("Das pirâmides de Gizé aos templos do Alto Egito, esta viagem combina arqueologia, história, paisagens do Nilo e cultura núbia");
   await expect(page.locator(".trip-hero__subtitle")).toHaveText("Entre as pirâmides e o Vale do Nilo");
+  const tripHero = page.locator(".trip-hero");
+  const tripHeroTitle = tripHero.locator("h1");
+  const tripHeroSubtitle = tripHero.locator(".trip-hero__subtitle");
+  const tripHeroSummary = tripHero.locator(".trip-hero__summary");
+  const [titleBounds, subtitleBounds, summaryBounds, heroCopyBounds] = await Promise.all([
+    tripHeroTitle.boundingBox(),
+    tripHeroSubtitle.boundingBox(),
+    tripHeroSummary.boundingBox(),
+    tripHero.locator(".trip-hero__copy").boundingBox(),
+  ]);
+  expect(titleBounds).not.toBeNull();
+  expect(subtitleBounds).not.toBeNull();
+  expect(summaryBounds).not.toBeNull();
+  expect(heroCopyBounds).not.toBeNull();
+  expect(subtitleBounds!.y - (titleBounds!.y + titleBounds!.height)).toBeGreaterThanOrEqual(10);
+  expect(summaryBounds!.width).toBeCloseTo(heroCopyBounds!.width, 0);
   await expect(page).toHaveTitle("Egito | Atlas Pessoal de Viagens");
   await expect(page.getByTestId("preview-status")).toHaveCount(0);
   await expect(page.getByRole("heading", { name: "Visão geral" })).toHaveCount(0);

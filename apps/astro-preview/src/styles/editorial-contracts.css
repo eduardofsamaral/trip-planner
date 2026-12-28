@@ -1334,50 +1334,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   color: var(--ds-semantic-color-text-secondary);
   text-decoration: none;
 }
-.trip-hero {
-  display: grid;
-  gap: 1.5rem;
-  margin-bottom: 2.2rem;
-}
-.trip-hero__copy {
-  max-width: 850px;
-}
-.trip-hero__eyebrow {
-  margin: 0 0 0.55rem;
-  color: var(--ds-semantic-color-accent);
-  font-size: 0.76rem;
-  font-weight: 750;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
-}
-.trip-hero h1 {
-  margin: 0 0 0.35rem;
-  font-family: var(--ds-semantic-font-family-display);
-  font-size: clamp(3rem, 6vw, 5.1rem);
-  font-weight: var(--ds-semantic-font-weight-medium);
-  line-height: 1.02;
-  letter-spacing: normal;
-}
-.trip-hero__subtitle {
-  max-width: 68ch;
-  margin: 0 0 1rem;
-  color: #65736f;
-  font-family: var(--ds-semantic-font-family-body);
-  font-size: clamp(1.15rem, 2vw, 1.55rem);
-  font-weight: var(--ds-semantic-font-weight-medium);
-  line-height: 1.4;
-  letter-spacing: normal;
-}
-.trip-hero__summary {
-  max-width: 68ch;
-  margin: 0;
-  color: #52615c;
-  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
-  line-height: 1.65;
-}
-.trip-hero__status {
-  margin: 1rem 0 0;
-}
 .trip-status-tag {
   display: inline-block;
   max-width: 100%;

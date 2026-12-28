@@ -56,30 +56,12 @@
   width: min(100% - 2rem, 1440px);
   margin: var(--ds-semantic-space-2xl) auto;
 }
-.trip-hero {
-  display: grid;
-  gap: var(--ds-semantic-space-lg);
-  margin-bottom: var(--ds-semantic-space-2xl);
-}
-.trip-hero__eyebrow,
 .eyebrow {
   color: var(--ds-semantic-color-accent-strong);
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-bold);
   letter-spacing: var(--ds-semantic-letter-spacing-label);
   text-transform: uppercase;
-}
-.trip-hero h1 {
-  margin-bottom: 0;
-  font-size: clamp(2.2rem, 5vw, 4rem);
-}
-.trip-hero__subtitle {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-}
-.trip-hero__summary {
-  max-width: 76ch;
-  color: var(--ds-semantic-color-text-secondary);
 }
 .trip-gallery {
   display: grid;
