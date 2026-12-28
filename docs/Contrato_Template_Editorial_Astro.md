@@ -6,13 +6,13 @@ permalink: /metodo/template-editorial-astro/
 
 # Contrato do Template Editorial Compartilhado — Astro
 
-**Versão:** 1.3  
+**Versão:** 1.4  
 **Status:** normativo para a implementação Astro  
 **Escopo:** todos os roteiros atuais e futuros do Planejador de Viagens.
 
 ## 1. Objetivo e autoridade
 
-Este documento define a composição de primeiro nível da página de cada roteiro, a ordem interna dos agrupamentos de visita e a fronteira de implementação do template compartilhado em Astro.
+Este documento define a composição de primeiro nível da página de cada roteiro, a ordem interna das etapas de visita e a fronteira de implementação do template compartilhado em Astro.
 
 Ele complementa o [Contrato Editorial dos Roteiros](./Contrato_Editorial_Roteiros.md), a [Skill — Apresentação Editorial de Roteiros](./Skill_Apresentacao_Editorial_de_Roteiros.md), a [Arquitetura de Dados e Migração para Astro](./Arquitetura_Dados_e_Migracao_Astro.md) e a [ADR — Publicação estruturada independente do Markdown](./ADR_Publicacao_Estruturada_Independente_do_Markdown.md).
 
@@ -51,12 +51,27 @@ A situação de visto para brasileiros deve aparecer próxima aos chips como avi
 ### 3.2 Percurso e mapa
 
 Apresentar a visão geográfica panorâmica antes dos detalhes locais:
-- mapa global com os locais e agrupamentos relevantes;
+- mapa global com os locais e etapas relevantes;
 - sequência real do percurso;
 - cidades-base, circuitos itinerantes e agrupamentos regionais identificados como tipos distintos;
 - resumo de conexões e distribuição de noites apenas quando contribuir para compreender a configuração da viagem.
 
 Esta seção responde por onde a viagem passa e como seus destinos se relacionam. Não é o calendário nem a logística operacional detalhada. O mapa e a sequência devem refletir dados estruturados; não inferir coordenadas, ordem ou duração a partir de texto.
+
+### 3.3 Deslocamentos entre etapas
+
+Apresentar, imediatamente após “Percurso e mapa” e antes das etapas detalhadas, os deslocamentos interurbanos que conectam cidades-base, circuitos itinerantes e regiões. A seção integra a leitura geográfica à progressão do percurso e permite compreender como o viajante passa de uma etapa à seguinte antes de abrir seus detalhes.
+
+- Organizar os trechos na ordem real da viagem, identificando origem, destino, modalidade, percurso e estado da informação.
+- Quando um deslocamento fizer parte da experiência de um circuito itinerante, apresentá-lo no contexto do próprio circuito; não duplicá-lo como ligação independente entre etapas.
+- Manter excursões, bate-voltas e transporte urbano junto à cidade-base ou etapa de origem.
+- Preservar alternativas, duração porta a porta, custo, conforto, frequência, risco de conexão, paradas e ressalvas quando forem relevantes para a decisão.
+- Distinguir opções recomendadas, alternativas em avaliação e serviços efetivamente contratados. A apresentação não transforma recomendação em seleção ou reserva.
+- Omitir a seção quando não houver ligações interurbanas relevantes; não criar heading vazio.
+
+### 3.4 Etapas da viagem
+
+Apresentar cidades-base, circuitos itinerantes e regiões em um único conjunto de abas de primeiro nível, na ordem real do percurso, quando houver duas ou mais etapas principais. Com apenas uma etapa, apresentar o conteúdo diretamente, sem tabs artificiais.
 
 Bate-voltas e extensões podem aparecer em síntese panorâmica quando isso ajudar a entender a rota. A ficha completa, logística, duração porta a porta, custos e alternativas permanecem no agrupamento da cidade-base de origem.
 
@@ -103,23 +118,22 @@ A sequência deve preservar a lógica cronológica e a rastreabilidade.
 
 A estrutura reflete a geografia e a lógica de visita reais, identifica localidades, pernoites e origem dos deslocamentos, sem simular uma cidade-base dominante.
 
-### 3.4 Decisão sazonal
+### 3.5 Decisão sazonal
 
 Quando houver análise relevante e suficientemente pesquisada, apresentar período recomendado, justificativa, alternativa principal, vantagens, desvantagens, riscos e dependências. Esta seção vem depois dos agrupamentos: a abertura, o percurso e o conteúdo turístico já terão apresentado o que a viagem oferece.
 
 Se não houver comparação útil ou evidência suficiente, omitir a seção sem placeholder. Não transformar a decisão sazonal em inventário metodológico nem repetir a mesma justificativa em vários pontos.
 
-### 3.5 Informações transversais
+### 3.6 Informações transversais
 
-Reunir informações que atravessam mais de um agrupamento ou afetam a viagem como um todo, conforme aplicável:
+Reunir informações que atravessam mais de uma etapa ou afetam a viagem como um todo, conforme aplicável:
 - voos internacionais de ida e retorno;
-- deslocamentos e transfers entre cidades-base, circuitos ou regiões;
 - requisitos e decisões comuns a mais de uma etapa;
-- comparações consolidadas que realmente envolvam vários agrupamentos.
+- comparações consolidadas que realmente envolvam várias etapas.
 
-Não incluir transporte urbano de uma cidade nem detalhes operacionais internos de um circuito; esses conteúdos pertencem aos agrupamentos. Omitir blocos sem conteúdo relevante.
+Os deslocamentos interurbanos entre etapas pertencem à seção própria imediatamente após o mapa. Não incluir transporte urbano de uma cidade nem detalhes operacionais internos de um circuito; esses conteúdos pertencem à etapa correspondente. Omitir blocos sem conteúdo relevante.
 
-### 3.6 Execução detalhada
+### 3.7 Execução detalhada
 
 Apresentar como realizar a viagem:
 - calendário ou roteiro dia a dia, quando disponível e útil;
@@ -129,7 +143,7 @@ Apresentar como realizar a viagem:
 
 Distinguir esta seção do Percurso e mapa: aqui o foco é calendário e operação, não a visão geográfica panorâmica. O calendário referencia atividades, excursões e trechos; não duplica suas fichas editoriais. Quando um detalhe já estiver em um agrupamento, apresentar síntese e referência.
 
-### 3.7 Orçamento detalhado
+### 3.8 Orçamento detalhado
 
 `TripBudgetSummary` é o componente independente do resumo financeiro da viagem. Recebe o registro agregado e as somatórias por categoria já calculadas pela composição de publicação. Apresenta o total global conforme o estado do resumo e as nove categorias definidas no contrato semântico: voos internacionais, hospedagem, alimentação, transporte interno, excursões, ingressos e atrações, vistos, seguro viagem e outras despesas. As somatórias de categoria são convertidas para a moeda-base somente com taxas datadas e sustentadas por Evidence; os subtotais originais por moeda permanecem disponíveis para auditoria. Itens opcionais não entram nas somatórias do cenário-base. O total global inclui a contingência declarada. A abertura consome o mesmo registro `TripBudgetSummary` pelo indicador financeiro, sem duplicar o painel.
 
@@ -146,13 +160,13 @@ Apresentar custos consolidados depois da configuração da viagem e da execuçã
 
 O chip da abertura é apenas síntese. A seção detalhada não deve repetir um segundo painel resumido antes da decomposição financeira.
 
-### 3.8 Preparação e informações práticas
+### 3.9 Preparação e informações práticas
 
 Reunir documentos, vistos e procedimentos de entrada, seguro, saúde, segurança, cultura, acessibilidade, contatos de emergência, conectividade, pagamentos e contingências, conforme aplicável.
 
 A sinalização compacta de visto na abertura não substitui os detalhes aqui. Alertas críticos que alterem uma decisão ou a execução também podem ser contextualizados junto ao trecho afetado, com referência à informação completa. Não presumir ausência de risco ou exigência documental.
 
-### 3.9 Fontes e pendências
+### 3.10 Fontes e pendências
 
 Permanece ao final. As fontes, proveniência e datas de consulta acompanham as informações correspondentes e podem ser consolidadas aqui quando necessário. Pendências públicas só aparecem quando tiverem consequência prática para o viajante. Inventários de migração, histórico editorial e metadados internos não integram a página pública.
 
@@ -161,7 +175,7 @@ Permanece ao final. As fontes, proveniência e datas de consulta acompanham as i
 - Informação específica de uma cidade-base pertence à sua tab.
 - Informação própria de um circuito pertence à tab do circuito.
 - Bate-volta pertence à cidade-base de origem.
-- Voos internacionais e transfers entre agrupamentos são transversais.
+- Deslocamentos interurbanos entre etapas pertencem à seção própria após o mapa; voos internacionais permanecem em Informações transversais.
 - Mapa e rota apresentam a visão global; não substituem fichas locais.
 - Calendário ordena a execução; não recria as fichas das atividades.
 - Orçamento detalha custos; a abertura apenas resume o total.
@@ -274,5 +288,6 @@ Cada incremento deve ter escopo fechado, critérios observáveis e testes execut
 
 ## Histórico
 
+- **1.4 — 27/12/2026:** posiciona “Deslocamentos entre etapas” imediatamente após “Percurso e mapa”, antes das etapas detalhadas; renomeia a seção de agrupamentos para “Etapas da viagem” e restringe Informações transversais ao conteúdo que não pertence à nova seção.
 - **1.1 — 27/12/2026:** alinha a ordem global à decisão registrada na [issue #441](https://github.com/eduardofsamaral/trip-planner/issues/441) e preserva a ordem interna de cidade-base definida no Contrato Editorial.
 - **1.0 — 27/12/2026:** consolida a ordem global da página, a ordem interna dos agrupamentos e a proibição de reutilização de componentes Liquid na implementação Astro.
