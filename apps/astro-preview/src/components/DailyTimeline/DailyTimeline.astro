@@ -58,7 +58,7 @@ const baseLabel = (day: Props["days"][number]) => day.overnightPlace?.name ?? da
     <li
       class:list={[
         "daily-timeline__item",
-        day.kind === "circuit" && "daily-timeline__item--circuit",
+        (day.kind === "circuit" || day.kind === "transit") && "daily-timeline__item--circuit",
       ]}
       data-testid="day-card"
     >
@@ -73,7 +73,9 @@ const baseLabel = (day: Props["days"][number]) => day.overnightPlace?.name ?? da
                 ? "Deslocamento"
                 : day.kind === "excursion"
                   ? "Excursão"
-                  : "Dia de visita"}
+                  : day.kind === "rest"
+                    ? "Margem / adaptação"
+                    : "Dia em base"}
             </p>
             <h3>{day.title}</h3>
           </div>
