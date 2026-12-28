@@ -1340,7 +1340,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   margin-bottom: 2.2rem;
 }
 .trip-hero__copy {
-  max-width: 850px;
+  width: 100%;
+  max-width: none;
 }
 .trip-hero__eyebrow {
   margin: 0 0 0.55rem;
@@ -1351,7 +1352,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   text-transform: uppercase;
 }
 .trip-hero h1 {
-  margin: 0 0 0.35rem;
+  margin: 0 0 0.8rem;
   font-family: var(--ds-semantic-font-family-display);
   font-size: clamp(3rem, 6vw, 5.1rem);
   font-weight: var(--ds-semantic-font-weight-medium);
@@ -1369,7 +1370,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   letter-spacing: normal;
 }
 .trip-hero__summary {
-  max-width: 68ch;
+  max-width: none;
   margin: 0;
   color: #52615c;
   font-size: clamp(1.05rem, 1.6vw, 1.25rem);
