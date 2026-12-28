@@ -1,0 +1,21 @@
+---
+import "./EntityCard.css";
+
+interface Props {
+  className?: string;
+  ariaLabel?: string;
+  testId?: string;
+  classification?: string;
+}
+
+const { className = "", ariaLabel, testId, classification } = Astro.props;
+---
+
+<article
+  class:list={["entity-card", className]}
+  aria-label={ariaLabel}
+  data-testid={testId}
+  data-classification={classification}
+>
+  <slot />
+</article>
