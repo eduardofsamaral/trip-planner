@@ -7,16 +7,8 @@ import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
-const {
-  trip,
-  visitGroups,
-  routeStages,
-  dayPlans,
-  budgetItems,
-  editorialItems,
-  media,
-  coverage,
-} = document;
+const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } =
+  document;
 const hero = media.find((item) => item.role === "hero");
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const circuit = visitGroups.find((item) => item.groupType === "itinerary_circuit");
