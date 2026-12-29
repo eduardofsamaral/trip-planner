@@ -7,26 +7,29 @@ interface AttractionItem {
   priority?: Record<string, any>;
   summary: string;
   details: [string, unknown][];
-  sources: Array<{ label:string; url:string; status?:string; observedAt?:string }>;
+  sources: Array<{ label: string; url: string; status?: string; observedAt?: string }>;
 }
 interface Props {
   item: {
-    id:string;
-    title:string;
-    notes?:string;
-    durationLabel?:string;
-    overnightCount?:number;
-    attractions:AttractionItem[];
+    id: string;
+    title: string;
+    notes?: string;
+    durationLabel?: string;
+    overnightCount?: number;
+    attractions: AttractionItem[];
   };
-  sequence:number;
-  budgetItems:Record<string,any>[];
+  sequence: number;
+  budgetItems: Record<string, any>[];
 }
 const { item, sequence, budgetItems } = Astro.props as Props;
 ---
+
 <li class="circuit-stop" data-testid="circuit-stop" data-stop-id={item.id}>
   <header class="circuit-stop__header">
     <div class="circuit-stop__identity">
-      <span class="circuit-stop__eyebrow">Parada {String(sequence).padStart(2,"0")} · passagem</span>
+      <span class="circuit-stop__eyebrow">
+        Parada {String(sequence).padStart(2, "0")} · passagem
+      </span>
       <h4>{item.title}</h4>
       {item.notes && <p>{item.notes}</p>}
     </div>
@@ -46,21 +49,25 @@ const { item, sequence, budgetItems } = Astro.props as Props;
         details={attraction.details}
         sources={attraction.sources}
         titleTag="h5"
-        titleFor={(key) => ({
-          observation: "O que observar",
-          experience: "Percurso e experiência",
-          access_and_cost: "Acesso e custo",
-          opening_hours: "Horários",
-          precautions: "Cuidados",
-          itinerary_integration: "Integração ao roteiro",
-          best_visit_window: "Quando visitar",
-        }[key] ?? key.replaceAll("_"," "))}
+        titleFor={(key) =>
+          ({
+            observation: "O que observar",
+            experience: "Percurso e experiência",
+            access_and_cost: "Acesso e custo",
+            opening_hours: "Horários",
+            precautions: "Cuidados",
+            itinerary_integration: "Integração ao roteiro",
+            best_visit_window: "Quando visitar",
+          })[key] ?? key.replaceAll("_", " ")
+        }
         plainLines={(value) => {
           if (typeof value === "string" && value.trim()) return [value];
-          if (Array.isArray(value)) return value.filter((entry) => typeof entry === "string" && entry.trim());
-          if (value && typeof value === "object") return Object.entries(value)
-            .filter(([, entry]) => typeof entry === "string" && entry.trim())
-            .map(([key, entry]) => key.replaceAll("_"," ") + ": " + String(entry));
+          if (Array.isArray(value))
+            return value.filter((entry) => typeof entry === "string" && entry.trim());
+          if (value && typeof value === "object")
+            return Object.entries(value)
+              .filter(([, entry]) => typeof entry === "string" && entry.trim())
+              .map(([key, entry]) => key.replaceAll("_", " ") + ": " + String(entry));
           return [];
         }}
         budgetItems={budgetItems}

@@ -87,7 +87,9 @@ const summarizeOpeningHours = (value: unknown) => {
   if (closing) {
     return {
       value: `Fechamento às ${closing[1]}`,
-      note: lastEntry ? `Última entrada: ${lastEntry[1]}` : "Abertura e última entrada variam; reconfirmar",
+      note: lastEntry
+        ? `Última entrada: ${lastEntry[1]}`
+        : "Abertura e última entrada variam; reconfirmar",
     };
   }
   const range = text.match(/(\d{2}h[–-]\d{2}h)/);
@@ -226,7 +228,9 @@ const indicators = [
   {(details.length > 0 || sources.length > 0) && (
     <details class="experience-card__disclosure">
       <summary class="experience-card__disclosure-summary">
-        {sources.length > 0 ? "Detalhes da visita, contexto e fontes" : "Detalhes da visita e contexto"}
+        {sources.length > 0
+          ? "Detalhes da visita, contexto e fontes"
+          : "Detalhes da visita e contexto"}
       </summary>
       <div class="experience-card__details">
         {details.map(([key, value]) => (
@@ -243,13 +247,21 @@ const indicators = [
           </InfoSection>
         ))}
         {sources.length > 0 && (
-          <InfoSection title="Fontes e reconfirmação" titleTag="h5" className="experience-card__detail">
+          <InfoSection
+            title="Fontes e reconfirmação"
+            titleTag="h5"
+            className="experience-card__detail"
+          >
             <ul class="experience-card__sources">
               {sources.map((source) => (
                 <li>
-                  <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>
+                  <a href={source.url} target="_blank" rel="noopener noreferrer">
+                    {source.label}
+                  </a>
                   {source.observedAt && <span> · consultado em {source.observedAt}</span>}
-                  {source.status === "needs_reconfirmation" && <strong> · reconfirmar antes da viagem</strong>}
+                  {source.status === "needs_reconfirmation" && (
+                    <strong> · reconfirmar antes da viagem</strong>
+                  )}
                 </li>
               ))}
             </ul>

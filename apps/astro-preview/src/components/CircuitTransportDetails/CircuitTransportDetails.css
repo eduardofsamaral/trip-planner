@@ -125,7 +125,8 @@
 .circuit-transport__alert {
   margin: 0;
   padding: var(--ds-semantic-space-md);
-  border-inline-start: var(--ds-semantic-border-width-strong) solid var(--ds-semantic-color-border-strong);
+  border-inline-start: var(--ds-semantic-border-width-strong) solid
+    var(--ds-semantic-color-border-strong);
   border-radius: var(--ds-semantic-radius-sm);
   background: var(--ds-semantic-color-surface-card);
   color: var(--ds-semantic-color-text-primary);

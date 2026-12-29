@@ -860,7 +860,11 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
 const circuitTransportLegRecord = domainRecords.find((record) => {
   const from = record.from as { id?: string } | undefined;
   const to = record.to as { id?: string } | undefined;
-  return record.type === "TransportLeg" && from?.id === "place:city:aswan" && to?.id === "place:city:luxor";
+  return (
+    record.type === "TransportLeg" &&
+    from?.id === "place:city:aswan" &&
+    to?.id === "place:city:luxor"
+  );
 });
 const circuitEvidenceFor = (references: unknown) => {
   if (!Array.isArray(references)) return [];
@@ -903,9 +907,11 @@ const circuitPresentationFor = (circuit: (typeof itineraryCircuits)[number]) => 
     if (!group || group.parentGroupId !== circuit.id) return [];
     const placeIds = group.places.map((place) => place.id);
     const stopAttractions = attractionItems
-      .filter((item) => (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
-        (subject) => subject.type === "Place" && placeIds.includes(subject.id),
-      ))
+      .filter((item) =>
+        (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
+          (subject) => subject.type === "Place" && placeIds.includes(subject.id),
+        ),
+      )
       .map((item) => {
         const references = Array.isArray(item.media_refs) ? item.media_refs : [];
         const images = references
@@ -913,7 +919,9 @@ const circuitPresentationFor = (circuit: (typeof itineraryCircuits)[number]) => 
           .filter((asset): asset is (typeof media)[number] => Boolean(asset));
         const details = [
           ...Object.entries((item.sections ?? {}) as Record<string, unknown>),
-          ...(typeof item.best_visit_window === "string" ? [["best_visit_window", item.best_visit_window] as [string, unknown]] : []),
+          ...(typeof item.best_visit_window === "string"
+            ? [["best_visit_window", item.best_visit_window] as [string, unknown]]
+            : []),
         ];
         return {
           item,
@@ -921,22 +929,28 @@ const circuitPresentationFor = (circuit: (typeof itineraryCircuits)[number]) => 
           priority: attractionPriority(item.classification),
           summary: typeof item.summary === "string" ? item.summary : "",
           details,
-          sources: circuitEvidenceFor(item.evidence_refs).flatMap((evidence) => evidence.sources.map((url) => ({
-            label: url.replace(/^https?:\/\//, "").replace(/\/$/, ""),
-            url,
-            status: evidence.status,
-            observedAt: evidence.observedAt ? evidence.observedAt.slice(0, 10).split("-").reverse().join("/") : undefined,
-          }))),
+          sources: circuitEvidenceFor(item.evidence_refs).flatMap((evidence) =>
+            evidence.sources.map((url) => ({
+              label: url.replace(/^https?:\/\//, "").replace(/\/$/, ""),
+              url,
+              status: evidence.status,
+              observedAt: evidence.observedAt
+                ? evidence.observedAt.slice(0, 10).split("-").reverse().join("/")
+                : undefined,
+            })),
+          ),
         };
       });
-    return [{
-      id: group.id,
-      title: group.title,
-      notes: group.notes,
-      durationLabel: group.durationLabel,
-      overnightCount: group.overnightCount ?? 0,
-      attractions: stopAttractions,
-    }];
+    return [
+      {
+        id: group.id,
+        title: group.title,
+        notes: group.notes,
+        durationLabel: group.durationLabel,
+        overnightCount: group.overnightCount ?? 0,
+        attractions: stopAttractions,
+      },
+    ];
   });
   return {
     origin: stage?.from.name ?? circuit.places[0]?.name ?? "Origem",
