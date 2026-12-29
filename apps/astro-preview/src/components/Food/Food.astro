@@ -16,7 +16,18 @@ interface Props {
   mealPeriod?: string;
 }
 
-const { item, category, images, priority, summary, details, titleFor, plainLines, profile, mealPeriod } = Astro.props;
+const {
+  item,
+  category,
+  images,
+  priority,
+  summary,
+  details,
+  titleFor,
+  plainLines,
+  profile,
+  mealPeriod,
+} = Astro.props;
 
 const sections = item.sections ?? {};
 const categoryLabels: Record<string, string> = {

@@ -1053,7 +1053,6 @@
   outline-offset: var(--ds-semantic-focus-offset);
 }
 
-
 /* Gastronomia: fatos compactos e distintos, com ícones semânticos. */
 .food-carousel .food-card--dish .food-card__facts {
   display: flex;

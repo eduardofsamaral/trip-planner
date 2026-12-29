@@ -219,7 +219,7 @@ const foodProfileFor = (item: Record<string, any>) => {
     culinary_experience: "Experiência culinária",
     other: "Gastronomia",
   };
-  return typeof category === "string" ? labels[category] ?? undefined : undefined;
+  return typeof category === "string" ? (labels[category] ?? undefined) : undefined;
 };
 
 const foodMealPeriodFor = (item: Record<string, any>) => {
@@ -231,7 +231,7 @@ const foodMealPeriodFor = (item: Record<string, any>) => {
     snack: "Lanche",
     any: "Ao longo do dia",
   };
-  return typeof period === "string" ? labels[period] ?? period : undefined;
+  return typeof period === "string" ? (labels[period] ?? period) : undefined;
 };
 
 const attractionDetailsFor = (item: Record<string, any>): [string, unknown][] => [
