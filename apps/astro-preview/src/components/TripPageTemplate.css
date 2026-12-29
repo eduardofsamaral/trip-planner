@@ -431,6 +431,14 @@
   margin-block: var(--ds-semantic-space-lg);
 }
 
+.trip-preparation {
+  margin-block: var(--ds-semantic-space-2xl);
+}
+
+.trip-preparation__heading {
+  margin-bottom: var(--ds-semantic-space-lg);
+}
+
 /* Interactive map dimensions belong to the Astro map component. */
 .trip-map {
   display: block;
