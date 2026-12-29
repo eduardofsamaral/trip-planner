@@ -288,9 +288,9 @@ test("Astro global base rules have one stylesheet owner", async () => {
 
   expect(globalCss).toContain("text-decoration: underline;");
   expect(globalCss).toContain("text-underline-offset: 0.18em;");
-  expect(editorialCss).not.toContain("\\nbody {");
-  expect(editorialCss).not.toContain("\\na {");
-  expect(editorialCss).not.toContain("\\na:hover {");
-  expect(editorialCss).not.toContain("\\nh1,\\n");
+  expect(editorialCss).not.toContain("body {");
+  expect(editorialCss).not.toContain("a {");
+  expect(editorialCss).not.toContain("a:hover {");
+  expect(editorialCss).not.toContain("h1,");
   expect(editorialCss.split("@media (prefers-reduced-motion: reduce)").length - 1).toBe(1);
 });
