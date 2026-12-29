@@ -94,6 +94,15 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("#city-base-panel-aswan").getByTestId("city-local-transport").locator("[data-transport-option]")).toHaveCount(5);
   await expect(page.locator("#city-base-panel-luxor").getByTestId("city-local-transport").locator("[data-transport-option]")).toHaveCount(4);
   const cairoTransport = cairoBase.getByTestId("city-local-transport");
+  const desktopTransportGrid = cairoTransport.locator(".astro-transport-comparison__options");
+  const desktopTransportLayout = await desktopTransportGrid.evaluate((grid) => ({
+    columns: getComputedStyle(grid).gridTemplateColumns.split(" ").length,
+    cardHeights: Array.from(grid.querySelectorAll<HTMLElement>("[data-transport-option]"))
+      .slice(0, 3)
+      .map((card) => card.getBoundingClientRect().height),
+  }));
+  expect(desktopTransportLayout.columns).toBe(3);
+  expect(Math.max(...desktopTransportLayout.cardHeights) - Math.min(...desktopTransportLayout.cardHeights)).toBeGreaterThan(1);
   await expect(cairoTransport.getByRole("heading", { name: "Transporte local", level: 4 })).toBeVisible();
   await expect(cairoTransport.locator("[data-transport-option]").nth(0)).toHaveAttribute("data-transport-status", "preferred");
   await expect(cairoTransport.locator("[data-transport-option]").nth(1)).toHaveAttribute("data-transport-status", "reference");
