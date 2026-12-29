@@ -866,6 +866,16 @@ test("renders the published culture, etiquette and safety records in preparation
   );
   await expect(cultureSafety.locator(".astro-culture-topic__metadata").getByText("28/12/2026")).toHaveCount(3);
   await expect(cultureSafety.locator(".astro-culture-topic__reconfirmation").filter({ hasText: /Reconsultar avisos oficiais imediatamente/ })).toBeVisible();
+  const cultureCard = cultureSafety.locator('[data-culture-topic="culture"]');
+  const etiquetteCard = cultureSafety.locator('[data-culture-topic="etiquette"]');
+  const [cultureBounds, etiquetteBounds] = await Promise.all([cultureCard.boundingBox(), etiquetteCard.boundingBox()]);
+  expect(cultureBounds).not.toBeNull();
+  expect(etiquetteBounds).not.toBeNull();
+  expect(cultureBounds!.height).toBeCloseTo(etiquetteBounds!.height, 0);
+  await expect(sectionHeading.locator("p")).toHaveCSS("max-width", "none");
+  const sourceList = cultureCard.locator(".astro-culture-topic__source-list");
+  await expect(sourceList).toHaveCSS("display", "flex");
+  await expect(sourceList).toHaveCSS("flex-wrap", "wrap");
   const safetyCard = cultureSafety.locator('[data-culture-topic="safety"]');
   await expect(safetyCard.getByRole("heading", { name: "Segurança pessoal e contingências", level: 4 })).toBeVisible();
   expect(await safetyCard.evaluate((node) => getComputedStyle(node).gridColumn)).toBe("1 / -1");
