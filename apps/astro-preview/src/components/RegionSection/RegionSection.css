@@ -34,7 +34,7 @@
 
 .astro-region-section__track {
   display: flex;
-  align-items: flex-start;
+  align-items: stretch;
   gap: var(--ds-semantic-space-md);
   width: max-content;
   min-width: 100%;
@@ -58,11 +58,6 @@
 
 .astro-region-section__viewport--static .astro-region-section__track > .astro-region-card {
   flex-basis: 100%;
-}
-
-.astro-region-section__track > .astro-region-card--primary {
-  border-color: var(--ds-semantic-color-border-strong);
-  background: var(--ds-semantic-color-surface-soft);
 }
 
 .astro-region-section__controls {
