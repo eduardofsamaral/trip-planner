@@ -74,6 +74,16 @@ test("renders canonical Egypt data using the existing site design system", async
     );
     return iconLoadStates.length === 7 && iconLoadStates.every((icon) => icon.complete && icon.width > 0);
   }).toBe(true);
+  const circuitTab = page.getByRole("tab", { name: "Aswan–Luxor via Kom Ombo e Edfu" });
+  await expect(circuitTab).toBeVisible();
+  await circuitTab.click();
+  const circuitPanel = page.getByRole("tabpanel", { name: "Aswan–Luxor via Kom Ombo e Edfu" });
+  await expect(circuitPanel).toBeVisible();
+  await expect(circuitPanel).toContainText("Aswan → Kom Ombo → Edfu → Luxor");
+  await expect(circuitPanel).toContainText("Sem pernoite próprio");
+  await expect(circuitPanel).toContainText("Transfer privado rodoviário");
+  await expect(circuitPanel).toContainText("7–9 h (com visitas)");
+  await page.getByRole("tab", { name: "Cairo/Gizé" }).click();
   const cairoBase = page.getByRole("tabpanel", { name: "Cairo/Gizé" });
   await expect(cairoBase.getByTestId("city-context")).toBeVisible();
   await expect(cairoBase.getByTestId("city-attractions")).toBeVisible();
