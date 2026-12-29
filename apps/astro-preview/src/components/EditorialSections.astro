@@ -3,7 +3,7 @@ import City from "./City/City.astro";
 import Attraction from "./Attraction/Attraction.astro";
 import Food from "./Food/Food.astro";
 import Restaurant from "./Restaurant/Restaurant.astro";
-import Stay from "./Stay/Stay.astro";
+import StaySection from "./StaySection/StaySection.astro";
 
 interface Props {
   items: Array<Record<string, any>>;
@@ -317,7 +317,6 @@ const editorialComponents = {
   AttractionEditorial: Attraction,
   FoodEditorial: Food,
   RestaurantEditorial: Restaurant,
-  StayEditorial: Stay,
 };
 ---
 
@@ -430,6 +429,21 @@ const editorialComponents = {
           </nav>
         </section>
       );
+    }
+
+    if (group.type === "StayEditorial") {
+      const stays = orderedEntries.map((item) => ({
+        item,
+        images: mediaFor(item),
+        priority: classification(item.classification),
+        summary: typeof item.summary === "string" ? item.summary : "",
+        details: detailEntries(asRecord(item.sections), ["area_label"]),
+        titleFor,
+        plainLines,
+        classification,
+      }));
+
+      return <StaySection title={group.title} stays={stays} />;
     }
 
     return (
