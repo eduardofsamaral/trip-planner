@@ -238,7 +238,9 @@ test("renders canonical Egypt data using the existing site design system", async
       imageBottom: imageRect.bottom,
       headerTop: headerRect.top,
       headerMarginTop: Number.parseFloat(headerStyle.marginTop),
-      expectedMarginTop: Number.parseFloat(headerStyle.getPropertyValue("--ds-semantic-space-md")),
+      expectedMarginTop:
+        Number.parseFloat(headerStyle.getPropertyValue("--ds-semantic-space-md")) *
+        Number.parseFloat(getComputedStyle(document.documentElement).fontSize),
       cardPaddingTop: Number.parseFloat(getComputedStyle(card).paddingTop),
       imageTop: imageRect.top,
       cardTop: card.getBoundingClientRect().top,
@@ -612,7 +614,9 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
     return {
       gap: header.getBoundingClientRect().top - image.getBoundingClientRect().bottom,
       marginTop: Number.parseFloat(getComputedStyle(header).marginTop),
-      expectedMarginTop: Number.parseFloat(getComputedStyle(header).getPropertyValue("--ds-semantic-space-md")),
+      expectedMarginTop:
+        Number.parseFloat(getComputedStyle(header).getPropertyValue("--ds-semantic-space-md")) *
+        Number.parseFloat(getComputedStyle(document.documentElement).fontSize),
       paddingTop: Number.parseFloat(cardStyle.paddingTop),
       imageOffsetTop: image.getBoundingClientRect().top - card.getBoundingClientRect().top,
     };
