@@ -15,32 +15,36 @@ interface Props {
   transportModeLabel: (value?: string) => string;
 }
 const { days, formatDate, transportModeLabel } = Astro.props;
-const mobilityLabels = [...new Set(days.flatMap((day) =>
-  day.entries.flatMap((entry) => {
-    if (entry.kind === "transport") {
-      const mode = transportModeLabel(entry.mode);
-      const route =
-        typeof entry.title === "string" && entry.title !== day.title ? ` · ${entry.title}` : "";
-      return [`${mode === "Aéreo" ? "Voo" : "Transporte"} ${mode.toLowerCase()}${route}`];
-    }
-    if (entry.kind === "excursion") {
-      const destinations = Array.isArray(entry.destinations)
-        ? entry.destinations
-            .map((place: Record<string, any>) => place.name)
-            .filter(Boolean)
-            .join(", ")
-        : "";
-      return [
-        `Excursão de ${transportModeLabel(entry.transportMode).toLowerCase()}${destinations ? ` · ${destinations}` : ""}`,
-      ];
-    }
-    if (typeof entry.notes === "string" && entry.notes.startsWith("Modalidade indicada:")) {
-      const label = entry.notes.replace(/^Modalidade indicada:\s*/, "");
-      return [label.charAt(0).toLocaleUpperCase("pt-BR") + label.slice(1)];
-    }
-    return [];
-  }),
-))];
+const mobilityLabels = [
+  ...new Set(
+    days.flatMap((day) =>
+      day.entries.flatMap((entry) => {
+        if (entry.kind === "transport") {
+          const mode = transportModeLabel(entry.mode);
+          const route =
+            typeof entry.title === "string" && entry.title !== day.title ? ` · ${entry.title}` : "";
+          return [`${mode === "Aéreo" ? "Voo" : "Transporte"} ${mode.toLowerCase()}${route}`];
+        }
+        if (entry.kind === "excursion") {
+          const destinations = Array.isArray(entry.destinations)
+            ? entry.destinations
+                .map((place: Record<string, any>) => place.name)
+                .filter(Boolean)
+                .join(", ")
+            : "";
+          return [
+            `Excursão de ${transportModeLabel(entry.transportMode).toLowerCase()}${destinations ? ` · ${destinations}` : ""}`,
+          ];
+        }
+        if (typeof entry.notes === "string" && entry.notes.startsWith("Modalidade indicada:")) {
+          const label = entry.notes.replace(/^Modalidade indicada:\s*/, "");
+          return [label.charAt(0).toLocaleUpperCase("pt-BR") + label.slice(1)];
+        }
+        return [];
+      }),
+    ),
+  ),
+];
 const mobilityIcon = (label: string) =>
   /voo|aéreo/i.test(label)
     ? "✈️"
@@ -58,7 +62,11 @@ const baseLabel = (day: Props["days"][number]) => day.overnightPlace?.name ?? da
 
 <div class="daily-timeline" role="region" aria-label="Calendário diário da viagem">
   {mobilityLabels.length > 0 && (
-    <aside class="daily-timeline__legend" aria-label="Legenda de modalidades de transporte" data-testid="mobility-legend">
+    <aside
+      class="daily-timeline__legend"
+      aria-label="Legenda de modalidades de transporte"
+      data-testid="mobility-legend"
+    >
       <span class="daily-timeline__legend-title">Transporte</span>
       <ul class="daily-timeline__legend-list">
         {mobilityLabels.map((label) => (
