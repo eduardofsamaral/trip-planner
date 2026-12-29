@@ -95,3 +95,23 @@ test("EmergencyContacts owns its Astro presentation independently of Liquid", as
   expect(legacyCss).toContain(".emergency-contacts {");
   expect(legacyCss).toContain(".emergency-contact__note");
 });
+
+test("legacy transport summary, circuit timeline and price card CSS stay out of Astro global CSS", async () => {
+  const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const transportInclude = await readFile("../../_includes/trip/transport-summary.html", "utf8");
+  const circuitInclude = await readFile("../../_includes/trip/circuit-timeline.html", "utf8");
+  const egyptPage = await readFile("src/pages/egito/index.astro", "utf8");
+  const moroccoPage = await readFile("src/pages/marrocos/index.astro", "utf8");
+
+  expect(transportInclude).toContain('class="transport-summary"');
+  expect(circuitInclude).toContain('class="circuit-stages"');
+  expect(globalCss).not.toMatch(/\.transport-summary(?:__[-\w]+)?\b/);
+  expect(globalCss).not.toMatch(/\.circuit-stages\b|\.circuit-stage(?:__[-\w]+)?\b/);
+  expect(globalCss).not.toMatch(/\.trip-price-card(?:__[-\w]+)?\b|\.trip-price-grid\b/);
+  expect(legacyCss).toContain(".transport-summary");
+  expect(legacyCss).toContain(".circuit-stages");
+  expect(legacyCss).toContain(".trip-price-card");
+  expect(egyptPage).not.toMatch(/transport-summary|circuit-stages|trip-price-card/);
+  expect(moroccoPage).not.toMatch(/transport-summary|circuit-stages|trip-price-card/);
+});
