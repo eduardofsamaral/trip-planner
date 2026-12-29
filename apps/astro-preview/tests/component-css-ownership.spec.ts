@@ -231,3 +231,25 @@ test("remaining page-specific and legacy styles stay out of Astro global CSS", a
   expect(legacyCss).toContain(".trip-breadcrumb {");
   expect(legacyCss).toContain(".trip-summary-chips {");
 });
+
+test("Jekyll theme shell and catalog helper styles stay out of Astro global CSS", async () => {
+  const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const legacyHome = await readFile("../../index.md", "utf8");
+  const astroFiles = await collectAstroFiles("src");
+  const astroMarkup = (
+    await Promise.all(astroFiles.map((path) => readFile(path, "utf8")))
+  ).join("\\n");
+  const legacyOnlySelectors =
+    /\\.site-nav\\s+\\.page-link\\b|\\.page-content\\b|\\.catalog-empty(?:\\[hidden\\])?\\b|\\.catalog-note\\b/;
+
+  expect(legacyHome).toContain('class="catalog-empty"');
+  expect(legacyHome).toContain('class="catalog-note"');
+  expect(globalCss).not.toMatch(legacyOnlySelectors);
+  expect(astroMarkup).not.toMatch(legacyOnlySelectors);
+  expect(legacyCss).toContain(".site-nav .page-link");
+  expect(legacyCss).toContain(".page-content {");
+  expect(legacyCss).toContain(".page-content > p > img");
+  expect(legacyCss).toContain(".catalog-empty {");
+  expect(legacyCss).toContain(".catalog-note {");
+});
