@@ -520,3 +520,59 @@ records:
       - https://www.luxoregypthotels.com/blog/luxor-taxi-scams-and-fair-prices/
       - https://comeegypt.org/en/guides/getting-around-luxor-ferry-taxi/
     notes: Faixa de táxi para corridas curtas na margem leste revisada em dezembro de 2026. Fontes divergem sobre a tarifa da balsa (EGP 10–25); confirmar o valor no cais. Valores de motorista variam por rota, espera e número de sítios.
+  - id: egypt-2027:evidence:dendera-admission
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:other:dendera
+    claim: A bilheteria oficial lista ingresso geral de EGP 300 para adulto estrangeiro e EGP 150 para estudante estrangeiro; panorama do teto e catacumbas/serdab aparecem como adicionais de EGP 100 cada; estacionamento para carro/táxi custa EGP 25 por veículo.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://egymonuments.com/book-date/11
+      - https://egymonuments.gov.eg/en/monuments/temple-of-dendera
+    notes: Valores observados no portal oficial em 29/12/2026; sujeitos a alteração antes da viagem. Não constituem cotação para março de 2027. Confirmar a nomenclatura, disponibilidade e preço final dos adicionais no checkout.
+  - id: egypt-2027:evidence:dendera-hours
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:other:dendera
+    claim: O Ministério informa funcionamento diário das 07h às 17h; a bilheteria oficial informa última entrada às 16h.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/en/monuments/temple-of-dendera
+      - https://egymonuments.com/en/locations/details/DandarahTemple
+    notes: Planejar chegada com margem antes da última entrada. Reconfirmar horários e eventuais alterações sazonais ou operacionais na data da visita.
+  - id: egypt-2027:evidence:dendera-transport
+    type: Evidence
+    subject:
+      scope: trip
+      type: VisitGroup
+      id: egypt-2027:visit-group:day-trip-3
+    claim: Fontes de rota e operador local situam Dendera a aproximadamente 60–80 km de Luxor, com deslocamento rodoviário estimado em cerca de 1–1h30 por trecho. A rota ferroviária termina em Qena e exige táxi adicional até o templo; não há trem direto ao complexo.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://www.rome2rio.com/pt/s/Luxor/Templo-de-Dendera
+      - https://nassertransfers.com/private-car-from-luxor/
+      - https://nassertransfers.com/luxor-dendera-transfer-cost/
+    notes: Estimativas secundárias, não horários ou tarifas oficiais. A duração porta a porta de 5–6h é estimativa de planejamento que inclui ida, visita e retorno. Solicitar cotação que explicite espera e volta à mesma hospedagem; verificar horários ferroviários no canal oficial antes de considerar trem + táxi.
+  - id: egypt-2027:evidence:dendera-context
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:other:dendera
+    claim: O Ministério descreve Hathor como uma das principais divindades do Egito antigo, associa seu culto a música, alegria, dança e maternidade e identifica Dendera como seu principal centro de culto; destaca a origem ptolomaica do templo, as seis colunas com capitéis de Hathor e os relevos astronômicos do teto.
+    status: verified
+    certainty: fact
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/en/monuments/temple-of-dendera
+    notes: Contexto histórico e descrição do monumento consultados no portal oficial do Ministério em 29/12/2026.

@@ -189,7 +189,7 @@ test("renders canonical Egypt data using the existing site design system", async
   const pageBackground = await page.locator("body").evaluate((element) => getComputedStyle(element).backgroundColor);
   expect(pageBackground).toBe("rgb(247, 246, 242)");
 
-  await expect(page.locator(".experience-card")).toHaveCount(9);
+  await expect(page.locator(".experience-card")).toHaveCount(10);
   const gemAttraction = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Grande Museu Egípcio" }).first();
   await expect(gemAttraction.locator('[data-indicator="duration"]')).toContainText("Duração estimada");
   await expect(gemAttraction.locator('[data-indicator="hours"]')).toContainText("Horários");
@@ -207,6 +207,26 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(abuSimbel.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Última entrada: 16h");
   await expect(abuSimbel.locator('[data-indicator="duration"] .atlas-indicator__value')).toHaveText("1h30–2h");
   await expect(abuSimbel.locator('[data-indicator="admission"] .atlas-indicator__label')).toHaveText("Ingresso");
+  const luxorExcursionCards = page.locator("#city-base-panel-luxor").getByTestId("excursion-cards");
+  const denderaAttraction = luxorExcursionCards
+    .getByTestId("editorial-card-AttractionEditorial")
+    .filter({ hasText: "Templo de Hathor" });
+  await expect(denderaAttraction).toHaveCount(1);
+  await expect(denderaAttraction.locator(":scope > .experience-card__photo")).toHaveCount(1);
+  await expect(denderaAttraction.locator(".experience-card__gallery > .experience-card__photo")).toHaveCount(2);
+  await expect(page.locator("#city-base-panel-luxor").getByTestId("city-attractions").getByText("Templo de Hathor")).toHaveCount(0);
+  await expect(denderaAttraction.locator('[data-indicator="duration"] .atlas-indicator__value')).toHaveText("1h30–2h");
+  const denderaAdmissionNote = denderaAttraction.locator('[data-indicator="admission"] .atlas-indicator__note');
+  await expect(denderaAdmissionNote).toContainText("Panorama do teto");
+  await expect(denderaAdmissionNote).toContainText("Catacumbas/serdab");
+  await expect(denderaAdmissionNote).toContainText("Estacionamento");
+  await expect(denderaAttraction.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Diariamente · 07h–17h");
+  await expect(denderaAttraction.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Última entrada: 16h");
+  await expect(denderaAttraction.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 300 · geral");
+  const luxorDayTrip = page.locator("#city-base-panel-luxor").getByTestId("excursion-card");
+  await expect(luxorDayTrip).toContainText("5–6 h porta a porta");
+  await expect(luxorDayTrip).toContainText("Carro");
+  await expect(luxorDayTrip).not.toContainText("Bate-volta opcional para o Templo de Hathor");
   await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
   const saqqaraCards = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Saqqara e Mênfis" });
   await expect(saqqaraCards).toHaveCount(1);
@@ -470,7 +490,7 @@ test("renders canonical Egypt data using the existing site design system", async
   const stayAreaTexts = await page.locator(".stay-card__area").allTextContents();
   expect(stayAreaTexts.every((area) => !area.includes("Localização não informada"))).toBe(true);
 
-  await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(9);
+  await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(10);
   await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(6);
   const foodImageAttribution = page.getByTestId("editorial-card-FoodEditorial").first().getByTestId("food-image-attribution");
   await expect(foodImageAttribution).toBeVisible();
@@ -491,6 +511,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByTestId("excursion-overview-card").nth(0)).toContainText("Roteiro principal");
   await expect(page.getByTestId("excursion-overview-card").nth(1)).toContainText("Extensão opcional");
   await expect(page.getByTestId("excursion-overview-card").nth(2)).toContainText("Sugestão");
+  await expect(page.getByTestId("excursion-overview-card").nth(2)).toContainText("Bate-volta opcional para o Templo de Hathor");
   await expect(page.getByTestId("excursion-card")).toHaveCount(3);
   await expect(page.locator("#city-base-panel-cairo-gize").getByTestId("excursion-card")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-aswan").getByTestId("excursion-card")).toHaveCount(1);
@@ -894,4 +915,36 @@ test("adapts culture, etiquette and safety cards to a narrow viewport", async ({
   expect(cardBounds).not.toBeNull();
   expect(cardBounds!.width).toBeLessThanOrEqual(gridBounds!.width + 1);
   expect(await section.evaluate((node) => node.scrollWidth <= node.clientWidth)).toBe(true);
+});
+
+test("shows Dendera as an optional excursion inside Luxor without duplicating its summary", async ({ page }) => {
+  await page.goto("egito/");
+  await page.getByRole("tab", { name: "Luxor" }).click();
+
+  const luxorPanel = page.locator("#city-base-panel-luxor");
+  await expect(luxorPanel).toBeVisible();
+
+  const denderaDayTrip = luxorPanel
+    .getByTestId("excursion-card")
+    .filter({ hasText: "Templo de Hathor" });
+  await expect(denderaDayTrip).toBeVisible();
+  await expect(denderaDayTrip).toContainText("5–6 h porta a porta");
+  await expect(denderaDayTrip).toContainText("Transporte: Carro");
+  await expect(denderaDayTrip.locator(".excursion-card__summary")).toHaveCount(0);
+
+  const denderaAttraction = denderaDayTrip
+    .getByTestId("editorial-card-AttractionEditorial")
+    .filter({ hasText: "Templo de Hathor" });
+  await expect(denderaAttraction).toBeVisible();
+  await expect(denderaAttraction.locator(".experience-card__photo--wide img")).toHaveCount(1);
+  await expect(denderaAttraction.locator(".experience-card__gallery img")).toHaveCount(2);
+  await expect(denderaAttraction.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Diariamente · 07h–17h");
+  await expect(denderaAttraction.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Última entrada: 16h");
+  await expect(denderaAttraction.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 300 · geral");
+  await expect(denderaAttraction.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("Panorama do teto");
+  await expect(denderaAttraction.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("Catacumbas/serdab");
+
+  await expect(page.getByTestId("excursion-overview-card").filter({ hasText: "Dendera" })).toContainText(
+    "Bate-volta opcional para o Templo de Hathor",
+  );
 });
