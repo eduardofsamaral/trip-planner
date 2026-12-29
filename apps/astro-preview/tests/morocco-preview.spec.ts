@@ -14,8 +14,8 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
       await expect(page.getByTestId("morocco-hero-gallery")).toHaveAttribute("data-component", "trip-gallery");
       await expect(page.getByTestId("morocco-gallery")).toHaveAttribute("data-component", "trip-gallery");
-      await expect(page.getByTestId("preview-status")).toContainText("27 fichas editoriais migradas");
-      await expect(page.getByTestId("preview-status")).toContainText("1 unidade permanece pendente");
+      await expect(page.getByTestId("preview-status")).toContainText("28 fichas editoriais migradas");
+      await expect(page.getByTestId("preview-status")).toContainText("0 unidades permanecem pendentes");
       await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("editorial-content")).toBeVisible();
   });
 
@@ -69,7 +69,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator("#city-base-panel-fez").getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("#city-base-panel-rabat").getByTestId("excursion-card")).toHaveCount(0);
       await expect(page.getByTestId("excursion-card").first().getByTestId("excursion-place")).toHaveCount(1);
-      await expect(page.getByTestId("excursion-card").first()).toContainText("Nenhuma ficha de atração migrada está vinculada a esta localidade.");
+      await expect(page.getByTestId("excursion-card").first()).toContainText("Meknes (Volubilis opcional)");
       const meknesLink = page.getByTestId("excursion-overview-card").first().getByRole("link", { name: "Ver detalhes da excursão" });
       const meknesTarget = (await meknesLink.getAttribute("href"))!.slice(1);
       await meknesLink.click();
@@ -81,9 +81,9 @@ test.describe("Morocco Astro preview", () => {
 
   test("attraction inventory remains independent from other editorial domains", async ({ page }) => {
     await openMoroccoPreview(page);
-      await expect(page.locator(".experience-card")).toHaveCount(16);
+      await expect(page.locator(".experience-card")).toHaveCount(17);
 
-      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(16);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(17);
 
       await expect(page.getByRole("heading", { name: "Atrações e experiências", exact: true }).first()).toBeVisible();
   });
@@ -146,7 +146,7 @@ test.describe("Morocco Astro preview", () => {
     await openMoroccoPreview(page);
       await expect(page.locator(".trip-city-chapter")).toHaveCount(4);
       await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(5);
-      await expect(page.getByTestId("pending-migration").locator("li")).toHaveCount(1);
+      await expect(page.getByTestId("pending-migration").locator("li")).toHaveCount(0);
       await expect(page.getByTestId("region-section")).toHaveCount(4);
       await expect(page.getByTestId("region-card")).toHaveCount(4);
 

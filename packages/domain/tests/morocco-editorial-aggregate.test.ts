@@ -48,7 +48,18 @@ describe("Morocco structured publication aggregate", () => {
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.arrival_and_mobility === "string")).toBe(true);
     expect(cityEditorial.every((record) => Array.isArray((record.sections as Record<string, unknown>)?.local_transport) && ((record.sections as Record<string, unknown>).local_transport as unknown[]).length > 0)).toBe(true);
     expect(records.filter((record) => record.type === "Evidence")).toHaveLength(21);
-    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(16);
+    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(17);
+    const meknesEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-meknes-volubilis");
+    expect(meknesEditorial).toMatchObject({
+      title: "Meknes (Volubilis opcional)",
+      classification: "recommended",
+      typical_visit_duration: { minimum: 1, maximum: 1, unit: "days", scope: "full_experience" },
+    });
+    expect(meknesEditorial?.subject_refs).toEqual([
+      { scope: "shared", type: "Place", id: "place:city:meknes" },
+      { scope: "trip", type: "Activity", id: "morocco-2027:activity:day-12" },
+    ]);
+    expect(records.filter((record) => record.type === "Excursion")).toHaveLength(2);
     const attractionEditorials = records.filter((record) => record.type === "AttractionEditorial");
     expect(attractionEditorials.every((record) => typeof record.typical_visit_duration === "object")).toBe(true);
     expect(attractionEditorials.every((record) => !(record.sections as Record<string, unknown>)?.estimated_duration && !(record.sections as Record<string, unknown>)?.when_to_visit)).toBe(true);
@@ -107,7 +118,7 @@ describe("Morocco structured publication aggregate", () => {
     expect(provenance.every((sha) => sha === sourceSha)).toBe(true);
   });
 
-  it("publishes 23 typed fiches, preserves five pending units and composes all 20 days and media", () => {
+  it("publishes all 28 typed fiches without pending public units and composes all 20 days and media", () => {
     const loaded = load();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -119,17 +130,17 @@ describe("Morocco structured publication aggregate", () => {
     expect(parsed.plan).toBeTruthy();
 
     const publication = composePublicationDocument(loaded.dataset!, parsed.plan!);
-    expect(publication.status).toBe("partial");
+    expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
-      inventoryStatus: "incomplete",
+      inventoryStatus: "complete",
       publicEditorialUnitCount: 28,
-      migratedEditorialUnitCount: 27,
-      pendingEditorialUnitCount: 1,
+      migratedEditorialUnitCount: 28,
+      pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 27,
+      editorialRecordCount: 28,
     });
-    expect(publication.editorialItems).toHaveLength(27);
+    expect(publication.editorialItems).toHaveLength(28);
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.dayPlans).toHaveLength(20);
     expect(publication.dayPlans.map((day) => day.dayNumber)).toEqual(Array.from({ length: 20 }, (_, index) => index + 1));

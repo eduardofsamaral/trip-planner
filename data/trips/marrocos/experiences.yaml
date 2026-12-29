@@ -29,6 +29,11 @@ records:
         type: Activity
         id: morocco-2027:activity:day-12
     classification: recommended
+    typical_visit_duration:
+      minimum: 1
+      maximum: 1
+      unit: days
+      scope: full_experience
     best_visit_window: "Reservar um dia inteiro desde Fez; confirmar horários de visita e transporte antes de definir a sequência."
     sections:
       observation: "Meknes é a visita principal e permite conhecer Bab Mansour, Place el-Hedim e o centro histórico. Volubilis é uma extensão separada, não uma parada obrigatória nem uma condição para realizar o bate-volta."
