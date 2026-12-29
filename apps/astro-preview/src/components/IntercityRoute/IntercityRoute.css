@@ -151,7 +151,6 @@
   margin: 0;
 }
 
-
 @media (max-width: 520px) {
   .trip-route-stage {
     padding: var(--ds-semantic-space-md);

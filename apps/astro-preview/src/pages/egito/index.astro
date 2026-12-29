@@ -735,7 +735,12 @@ const intercityRouteLegs = domainRecords
       }
       if (segmentMinutes !== undefined) {
         facts.push({
-          label: mode === "flight" ? "Duração do voo" : mode === "transfer" ? "Tempo de condução" : "Duração do trecho",
+          label:
+            mode === "flight"
+              ? "Duração do voo"
+              : mode === "transfer"
+                ? "Tempo de condução"
+                : "Duração do trecho",
           value: formatRouteDuration(segmentMinutes),
         });
       }
