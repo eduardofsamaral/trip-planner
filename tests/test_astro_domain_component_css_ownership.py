@@ -61,19 +61,23 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         self.assertIn(".experience-card__official-action", LEGACY_SCSS)
 
 
-    def test_intercity_route_owns_route_stage_styles_and_liquid_stays_legacy(self):
+    def test_intercity_route_owns_carousel_styles_and_liquid_stays_legacy(self):
         self.assertIn('import "./IntercityRoute.css";', INTERCITY_ROUTE)
         self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\s*\.(?:trip-bases|trip-base|trip-transfer|trip-route__note)")
         self.assertNotRegex(GLOBAL_CSS, r"(?m)^\s*\.(?:trip-bases|trip-base)")
-        for selector in (
-            ".trip-bases--route {",
-            ".trip-route-stage {",
-            ".trip-route-stage + .trip-route-stage {",
-            ".trip-bases--route .trip-base__icon {",
-            ".trip-route-transfer {",
+        self.assertIn(".trip-bases--route--carousel {", INTERCITY_ROUTE_CSS)
+        self.assertIn(".trip-bases--route .trip-base__breadcrumb {", INTERCITY_ROUTE_CSS)
+        self.assertNotIn("presentation?:", INTERCITY_ROUTE)
+        self.assertNotIn('presentation === "sequence"', INTERCITY_ROUTE)
+        for obsolete in (
+            ".intercity-route-panel",
+            ".trip-route-stage",
+            ".trip-route-transfer",
         ):
-            with self.subTest(selector=selector):
-                self.assertIn(selector, INTERCITY_ROUTE_CSS)
+            with self.subTest(selector=obsolete):
+                self.assertNotIn(obsolete, INTERCITY_ROUTE_CSS)
+                self.assertNotIn(obsolete, INTERCITY_ROUTE)
+        self.assertNotIn(".trip-bases--route .trip-base__icon {", INTERCITY_ROUTE_CSS)
         self.assertIn(".trip-base__route", LEGACY_SCSS)
         self.assertIn(".trip-transfer", LEGACY_SCSS)
 

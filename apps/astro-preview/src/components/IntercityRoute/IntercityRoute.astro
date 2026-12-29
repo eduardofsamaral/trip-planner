@@ -21,6 +21,7 @@ interface RouteItem {
   title: string;
   meta?: string;
   description?: string;
+  breadcrumb?: string;
   icon?: string;
   label?: string;
   route?: string;
@@ -41,13 +42,11 @@ interface DisplayRouteItem extends Omit<RouteItem, "kind"> {
 interface Props {
   items: RouteItem[];
   label?: string;
-  presentation?: "carousel" | "sequence";
 }
 
 const {
   items,
   label = "Sequência geográfica de cidades-base e deslocamentos",
-  presentation = "carousel",
 } = Astro.props;
 const cards: DisplayRouteItem[] = [];
 let pendingTransfer: RouteItem | undefined;
@@ -72,124 +71,6 @@ const transferSubtitle = (transfer?: RouteItem) => {
 };
 ---
 
-{presentation === "sequence" ? (
-  <section class="intercity-route-panel" data-testid="intercity-route-panel">
-    <div
-      class="trip-bases trip-bases--route trip-bases--route--sequence"
-      role="region"
-      aria-label={label}
-      data-testid="intercity-route"
-    >
-      {cards.map((item, index) => {
-        const outgoingTransfer = cards[index + 1]?.incomingTransfer;
-        const duration = transferDuration(outgoingTransfer);
-        return (
-          <div class="trip-route-stage" data-route-stage={item.kind} data-route-id={item.id}>
-            <article
-              class:list={[
-                "trip-base",
-                item.kind === "circuit" && "trip-base--circuit",
-                item.kind === "connection" && "trip-base--connection",
-              ]}
-              data-route-item={item.kind}
-              data-route-id={item.id}
-            >
-              {item.image ? (
-                <figure class="trip-base__media">
-                  <img src={item.image.src} alt={item.image.alt} loading="lazy" />
-                  {item.image.credit && (
-                    <figcaption>
-                      {item.image.sourceUri ? (
-                        <a href={item.image.sourceUri} target="_blank" rel="noreferrer">
-                          {item.image.credit}
-                        </a>
-                      ) : (
-                        item.image.credit
-                      )}
-                    </figcaption>
-                  )}
-                </figure>
-              ) : (
-                <div
-                  class="trip-base__media trip-base__media--fallback"
-                  role="img"
-                  aria-label={`Imagem indisponível para ${item.title}`}
-                >
-                  <span aria-hidden="true">{item.icon ?? "📍"}</span>
-                </div>
-              )}
-              <div class="trip-base__content">
-                <header class="trip-base__heading">
-                  {item.icon && (
-                    <span
-                      class="trip-base__icon"
-                      role="img"
-                      aria-label={
-                        item.kind === "circuit" ? "Circuito itinerante" : "Perfil da etapa"
-                      }
-                    >
-                      {item.icon}
-                    </span>
-                  )}
-                  <h3>{item.title}</h3>
-                  {item.meta && <span class="trip-base__nights">{item.meta}</span>}
-                </header>
-                {item.description && <p>{item.description}</p>}
-              </div>
-            </article>
-            {outgoingTransfer && (
-              <div class="trip-route-transfer" data-testid="route-transfer-caption">
-                <div class="trip-route-transfer__heading">
-                  <div class="trip-route-transfer__identity">
-                    {outgoingTransfer.icon && (
-                      <span class="trip-route-transfer__icon" aria-hidden="true">
-                        {outgoingTransfer.icon}
-                      </span>
-                    )}
-                    <strong>{outgoingTransfer.route ?? outgoingTransfer.title}</strong>
-                  </div>
-                  {duration && (
-                    <strong class="trip-route-transfer__duration">{duration.value}</strong>
-                  )}
-                </div>
-                {transferSubtitle(outgoingTransfer) && (
-                  <p class="trip-route-transfer__subtitle">{transferSubtitle(outgoingTransfer)}</p>
-                )}
-                {outgoingTransfer.facts &&
-                  outgoingTransfer.facts.some(
-                    (fact) => fact.label !== "Modalidade" && fact.label !== duration?.label,
-                  ) && (
-                    <dl class="trip-route-transfer__facts">
-                      {outgoingTransfer.facts
-                        .filter(
-                          (fact) => fact.label !== "Modalidade" && fact.label !== duration?.label,
-                        )
-                        .map((fact) => (
-                          <div>
-                            <dt>{fact.label}</dt>
-                            <dd>{fact.value}</dd>
-                          </div>
-                        ))}
-                    </dl>
-                  )}
-                {outgoingTransfer.evidenceStatus && (
-                  <small class="trip-route-transfer__evidence">
-                    {outgoingTransfer.evidenceStatus}
-                  </small>
-                )}
-                {outgoingTransfer.alert && (
-                  <p class="trip-route-transfer__alert" role="note">
-                    {outgoingTransfer.alert}
-                  </p>
-                )}
-              </div>
-            )}
-          </div>
-        );
-      })}
-    </div>
-  </section>
-) : (
   <div class="intercity-route-carousel" data-carousel="intercity">
     <div
       class="trip-bases trip-bases--route trip-bases--route--carousel"
@@ -235,19 +116,15 @@ const transferSubtitle = (transfer?: RouteItem) => {
           )}
           <div class="trip-base__content">
             <div class="trip-base__topline">
-              <span class="trip-base__nights">{item.meta}</span>
-              {item.icon && (
-                <span
-                  class="trip-base__icon"
-                  role="img"
-                  aria-label={item.kind === "circuit" ? "Circuito itinerante" : "Perfil da etapa"}
-                >
-                  {item.icon}
-                </span>
-              )}
+              {item.meta && <span class="trip-base__nights">{item.meta}</span>}
             </div>
             <h3>{item.title}</h3>
             {item.description && <p>{item.description}</p>}
+            {item.kind === "circuit" && item.breadcrumb && (
+              <p class="trip-base__breadcrumb" aria-label="Percurso do circuito">
+                {item.breadcrumb}
+              </p>
+            )}
             {item.incomingTransfer && (
               <footer class="trip-base__transfer" data-testid="route-transfer-caption">
                 {!item.incomingTransfer.compact && (
@@ -274,17 +151,6 @@ const transferSubtitle = (transfer?: RouteItem) => {
                     ))}
                   </dl>
                 )}
-                {item.incomingTransfer.status && <small>{item.incomingTransfer.status}</small>}
-                {item.incomingTransfer.evidenceStatus && (
-                  <small class="trip-base__transfer-evidence">
-                    {item.incomingTransfer.evidenceStatus}
-                  </small>
-                )}
-                {item.incomingTransfer.alert && (
-                  <p class="trip-base__transfer-alert" role="note">
-                    {item.incomingTransfer.alert}
-                  </p>
-                )}
               </footer>
             )}
           </div>
@@ -300,7 +166,6 @@ const transferSubtitle = (transfer?: RouteItem) => {
       </button>
     </nav>
   </div>
-)}
 
 <script>
   document.querySelectorAll<HTMLElement>('[data-carousel="intercity"]').forEach((carousel) => {

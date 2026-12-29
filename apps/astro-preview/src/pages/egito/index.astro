@@ -651,12 +651,6 @@ const transportModeIcons: Record<string, string> = {
   walk: "🚶",
   transfer: "🚐",
 };
-const transportCertaintyLabels: Record<string, string> = {
-  fact: "Fato",
-  estimate: "Estimativa",
-  suggestion: "Sugestão",
-  confirmed: "Confirmado no planejamento",
-};
 const distanceBasisLabels: Record<string, string> = {
   road: "rodoviária",
   rail: "ferroviária",
@@ -740,7 +734,15 @@ const intercityRouteLegs = domainRecords
         });
       }
       if (segmentMinutes !== undefined) {
-        facts.push({ label: "Duração do trecho", value: formatRouteDuration(segmentMinutes) });
+        facts.push({
+          label:
+            mode === "flight"
+              ? "Duração do voo"
+              : mode === "transfer"
+                ? "Tempo de condução"
+                : "Duração do trecho",
+          value: formatRouteDuration(segmentMinutes),
+        });
       }
       if (
         typeof record.distance_km === "number" &&
@@ -752,9 +754,6 @@ const intercityRouteLegs = domainRecords
         });
       }
     }
-    const evidenceNeedsReconfirmation = evidenceRecords.some(
-      (evidence) => evidence && evidence.status === "needs_reconfirmation",
-    );
     return {
       id: record.id,
       mode,
@@ -762,17 +761,6 @@ const intercityRouteLegs = domainRecords
       fromId: from?.id ?? "",
       toId: to?.id ?? "",
       facts,
-      certaintyLabel: transportCertaintyLabels[String(record.certainty)],
-      operationalAlert:
-        hasPublishableEvidence &&
-        typeof record.operational_alert === "string" &&
-        record.operational_alert.trim()
-          ? record.operational_alert
-          : undefined,
-      evidenceStatus:
-        hasPublishableEvidence && evidenceNeedsReconfirmation
-          ? "Reconfirmar antes da viagem"
-          : undefined,
     };
   });
 const allRouteGroups = [...bases, ...transitConnections];
@@ -830,9 +818,6 @@ type IntercityRouteItem = {
   label?: string;
   detail?: string;
   facts?: Array<{ label: string; value: string }>;
-  status?: string;
-  alert?: string;
-  evidenceStatus?: string;
   incomingTransfer?: IntercityTransfer;
 };
 type IntercityTransfer = {
@@ -842,9 +827,6 @@ type IntercityTransfer = {
   route?: string;
   icon?: string;
   facts?: Array<{ label: string; value: string }>;
-  status?: string;
-  alert?: string;
-  evidenceStatus?: string;
   compact?: boolean;
 };
 const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((group, index) => {
@@ -880,9 +862,6 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
     route,
     ...(leg?.modeIcon ? { icon: leg.modeIcon } : {}),
     ...(leg?.facts.length ? { facts: leg.facts } : {}),
-    ...(leg?.certaintyLabel ? { status: leg.certaintyLabel } : {}),
-    ...(leg?.operationalAlert ? { alert: leg.operationalAlert } : {}),
-    ...(leg?.evidenceStatus ? { evidenceStatus: leg.evidenceStatus } : {}),
     ...(stage.groupId ? { compact: true } : {}),
   };
   if (stage.groupId) {
@@ -895,6 +874,8 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
           id: circuit.id,
           title: route,
           meta: "Circuito itinerante",
+          description: typeof circuit.description === "string" ? circuit.description : undefined,
+          breadcrumb: typeof circuit.routeLabel === "string" ? circuit.routeLabel : undefined,
           icon: "🚐",
           image: routeImageByMediaId("egypt-2027:media-usage:aswan-luxor-circuit"),
           incomingTransfer: transfer,
@@ -1222,7 +1203,6 @@ const transportModeLabel = (value?: string) =>
             <IntercityRoute
               items={intercityRouteItems}
               label="Sequência geográfica de cidades-base e deslocamentos no Egito"
-              presentation="carousel"
             />
           </section>
 

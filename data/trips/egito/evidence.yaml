@@ -488,7 +488,7 @@ records:
 
   - id: egypt-2027:evidence:aswan-luxor-private-transfer
     type: Evidence
-    claim: Há ofertas comerciais de transfer privado de Aswan a Luxor com retirada na hospedagem, transporte de bagagem, paradas em Kom Ombo e Edfu e desembarque em Luxor. Uma oferta informa duração de cerca de 8 horas; a fonte legada do roteiro registra faixa estimada de 7–9 horas incluindo visitas. Os serviços variam quanto a guia egiptólogo e ingressos.
+    claim: A rota rodoviária Aswan → Kom Ombo → Edfu → Luxor tem aproximadamente 225–235 km, cerca de 4 horas de condução e 8–10 horas no total quando inclui as visitas aos dois templos. Ofertas de transfer privado confirmam a possibilidade comercial de retirada em Aswan, paradas nos templos e desembarque em Luxor.
     subject:
       scope: trip
       type: TransportLeg
@@ -497,11 +497,39 @@ records:
     certainty: estimate
     observed_at: 2026-12-29T00:00:00Z
     sources:
+      - https://egypttravel.com/edfu-kom-ombo/getting-there/
+      - https://comeegypt.org/en/guides/luxor-to-aswan-by-road-edfu-kom-ombo/
+      - https://www.earthtrekkers.com/DRIVING-BETWEEN-ASWAN-AND-LUXOR-HOW-TO-VISIT-KOM-OMBO-EDFU-ESNA/
       - https://egyptprivatetrips.com/to_book/aswan-to-luxor-transfer-with-kom-ombo-and-edfu/
-      - https://www.booking.com/attractions/eg/prblkvvzxpi6-private-aswan-to-luxor-tour-with-kom-ombo-and-edfu-temples.html
-      - https://www.haqqitours.com/en/egypt/aswan/attractions/aswan-to-luxor-private-transfers/
-      - https://www.haqqitours.com/en/egypt/aswan/tours/private-edfu-and-kom-ombo-day-trip-with-transfer-to-luxor-from-aswan/
-    notes: A faixa de 7–9 horas é estimativa de transferência com visitas, não tempo de condução pura nem duração porta a porta verificada para endereços específicos. Não há operador escolhido, cotação validada ou contratação. Confirmar veículo, motorista, bagagem, guia, ingressos, permissões/checkpoints, espera em cada templo, alimentação, preço total e cancelamento.
+    notes: Estimativa de planejamento para a rota com duas visitas, derivada dos segmentos rodoviários publicados (Aswan–Kom Ombo ≈47 km/45–60 min; Kom Ombo–Edfu ≈68–70 km/cerca de 1 h; Edfu–Luxor ≈110–120 km/cerca de 2 h). O total de 8–10 h inclui paradas/visitas, mas não é duração porta a porta verificada para endereços específicos. Não há operador escolhido, cotação validada ou contratação. Confirmar veículo, motorista, bagagem, guia, ingressos, permissões/checkpoints, espera, alimentação, preço e cancelamento.
+  - id: egypt-2027:evidence:cairo-aswan-flight
+    type: Evidence
+    claim: Voos diretos Cairo (CAI)–Aswan (ASW) cobrem aproximadamente 698–703 km e têm duração programada em torno de 1 h 25 min a 1 h 30 min.
+    subject:
+      scope: trip
+      type: TransportLeg
+      id: egypt-2027:transport-leg:cairo-aswan
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://www.flightconnections.com/flights-from-cai-to-asw
+      - https://www.flightsfrom.com/CAI-ASW
+    notes: Duração e distância são do segmento aéreo entre aeroportos; não incluem check-in, segurança, espera, retirada de bagagem nem transfers urbanos. Não há voo, companhia ou horário selecionado para 01/03/2027.
+  - id: egypt-2027:evidence:luxor-cairo-flight
+    type: Evidence
+    claim: O segmento aéreo direto Luxor (LXR)–Cairo (CAI) tem aproximadamente 515 km e duração programada de cerca de 1 h 10 min em horários consultados.
+    subject:
+      scope: trip
+      type: TransportLeg
+      id: egypt-2027:transport-leg:luxor-cairo
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://www.flight.info/MS63
+      - https://www.flight.info/NE21
+    notes: Duração e distância são do segmento aéreo entre aeroportos; não incluem check-in, segurança, espera, retirada de bagagem nem transfers urbanos. Os horários variam por companhia e data; não há voo ou horário selecionado para 08/03/2027.
   - id: egypt-2027:evidence:edfu-kom-ombo-visit-hours
     type: Evidence
     claim: O Ministério do Turismo e Antiguidades publica Edfu com funcionamento até 17h e tarifa de adulto estrangeiro de EGP 550; Kom Ombo tem funcionamento publicado até 21h e tarifa de adulto estrangeiro de EGP 450. A última entrada não está indicada de forma uniforme nas páginas consultadas.

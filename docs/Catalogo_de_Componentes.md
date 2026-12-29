@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 4.5  
+**Versão:** 4.8  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -408,7 +408,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Finalidade/contexto:** agrupar orientação prática acionável sobre cultura, segurança, saúde, acessibilidade, leis e contingências.
 - **API:** title e content_html obrigatórios; icon opcional e decorativo. O conteúdo é preparado pelo chamador; o componente controla moldura e hierarquia. O título usa heading H4 no nível de seção em que o componente é inserido.
 - **Composição:** usar em coleção/grade temática; não fragmentar cada parágrafo em card nem usar para conteúdo de alerta.
-- **Acessibilidade/responsividade:** título textual, ordem do DOM preservada, conteúdo visível e grade de uma coluna em telas estreitas.
+- **Acessibilidade/responsividade:** os grupos de deslocamento são apresentados verticalmente, um trecho após o outro, independentemente da largura da tela. Dentro de cada grupo, as alternativas usam carrossel horizontal com cartões de largura controlada, rolagem por gesto/trackpad, foco por teclado, `scroll-snap` e indicação visual de continuidade. A ordem canônica das opções é preservada: a preferencial aparece primeiro e mantém sua superfície diferenciada; as demais seguem como alternativas sem exigir comparação lado a lado. A tabela padrão continua disponível no comparador para o transporte local das cidades-base.
 
 #### EmergencyContact — contato útil ou de emergência
 - **Natureza:** contrato de domínio com duas apresentações independentes durante a migração.
@@ -583,10 +583,12 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 
 - **Circuitos itinerantes:** quando associados a uma RouteStage, são agrupamentos independentes das cidades-base e ocupam uma aba própria no mesmo tablist. A ordem das abas e dos painéis deve derivar da mesma sequência geográfica; o painel do circuito não deve ser renderizado dentro do loop ou da estrutura de uma cidade-base. Kom Ombo e Edfu, neste roteiro, são paradas de visita e não bases/pernoites.
 
+- **Atualização 4.5 — 29/12/2026:** grupos verticais por trecho e carrossel horizontal de opções, mantendo a ordenação canônica e o destaque da opção preferencial.
+
 ### IntercityRoute — cartões do percurso geográfico
 
 - **Finalidade:** apresentar, em Percurso e mapa após o mapa, a sequência real de cidades-base, circuitos e conexões, com noites, ícones e informação logística resumida entre as bases.
-- **Componente Astro:** `apps/astro-preview/src/components/IntercityRoute/IntercityRoute.astro`, com CSS próprio em `IntercityRoute.css`. Suporta carrossel horizontal navegável (`presentation="carousel"`, padrão aprovado para a #546 e usado pelo Egito) e variante vertical contínua (`presentation="sequence"`) somente quando explicitamente escolhida por outro contexto. Cada cartão possui cabeçalho fotográfico 16:5 com alt, crédito e link da fonte quando houver MediaUsage público; sem imagem, usa fallback neutro. Deslocamentos comuns ficam no cartão de destino. Circuitos itinerantes associados a RouteStage são cartões próprios entre as bases e incorporam o TransportLeg correspondente, sem duplicação. Controles do carrossel permanecem acessíveis; não é a seção operacional de transportes.
+- **Componente Astro:** `apps/astro-preview/src/components/IntercityRoute/IntercityRoute.astro`, com CSS próprio em `IntercityRoute.css`. Oferece exclusivamente carrossel horizontal navegável, padrão aprovado para a #546 e usado pelos roteiros Astro. Cada cartão possui cabeçalho fotográfico 16:5 com alt, crédito e link da fonte quando houver MediaUsage público; sem imagem, usa fallback neutro. Deslocamentos comuns ficam no cartão de destino. Circuitos itinerantes associados a RouteStage são cartões próprios entre as bases e incorporam o TransportLeg correspondente, sem duplicação. Controles do carrossel permanecem acessíveis; não é a seção operacional de transportes.
 - **Dados e associação:** RouteStage determina sequência e origem/destino; VisitGroup fornece identidade, noites e ícone; TransportLeg fornece modalidade e fatos operacionais. Associar RouteStage e TransportLeg por correspondência única dos IDs explícitos de origem/destino, nunca por posição de array. Ausência ou ambiguidade mantém a rota e omite os detalhes.
 - **Informações:** modalidade e certeza podem ser exibidas quando estruturadas. Operador, duração porta a porta/trecho, distância com natureza identificada e alerta curto são opcionais e só aparecem com Evidence resolvida e publicável; Evidence em `needs_reconfirmation` exige aviso textual de reconfirmação.
 - **Apresentação e não redundância:** cartões-base mostram nome, noites e ícone, sem parágrafo narrativo; a descrição permanece no painel da cidade. O componente recebe fatos já resolvidos e apenas apresenta o view model. Texto livre de `RouteStage.notes` e `TransportLeg.notes` não é renderizado.
@@ -601,7 +603,9 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **CircuitStop:** identifica a parada, duração estimada e ausência de pernoite; apresenta fichas `AttractionEditorial` com imagens, indicadores, detalhes de visita, custo, cuidados e fontes.
 - **CircuitTransportDetails:** apresenta modalidade, certeza, reserva/contratação, faixa de duração com visitas, retirada, desembarque, bagagem, operador/cotação, alerta operacional e checklist. Fontes e evidências ficam acessíveis em expansão.
 - **Associação de dados:** a ordem vem de `TransportLeg.intermediate_stops.sequence`; cada `visit_group_ref` resolve um `VisitGroup(group_type=passage_stop)` que precisa apontar para o circuito pai. A ficha de atração é resolvida pelo `Place` em `AttractionEditorial.subject_refs`. Não associar por posição de arrays nem inferir parada a partir de texto livre.
-- **Limites:** paradas não criam tabs, cidades-base ou pernoites. Não duplicar mapa/IntercityRoute. Operador, preço, guia e contratação ausentes não são inferidos. Evidências `needs_reconfirmation` mantêm alerta e data de consulta.
+- **Hierarquia de conteúdo:** modalidade, tempo de voo/condução, distância e duração total com paradas são os fatos centrais do cartão. Em circuitos, mostrar também as paradas em ordem.
+- **O que não exibir:** badge “Sugestão”, “Reconfirmar antes da viagem”, alertas de última entrada, checklist de contratação e estado de evidência não pertencem ao resumo geográfico; permanecem nos dados/fichas de execução e preparação.
+- **Limites:** paradas não criam tabs, cidades-base ou pernoites. Não duplicar mapa/IntercityRoute. Operador, preço, guia e contratação ausentes não são inferidos. Métricas ausentes são omitidas, nunca estimadas pelo renderer.
 - **CSS e responsividade:** cada componente mantém folha local. Trilha, paradas e transporte empilham em mobile; painéis externos usam superfície suave e conteúdo interno usa superfície de cartão conforme os tokens.
 
 ### IntercityTransportSection — comparativos de deslocamentos entre cidades-base
@@ -613,8 +617,7 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Duração:** opções usam intervalos estruturados e campos distintos (`segment_duration`, `door_to_door_duration`, `journey_duration`). Nunca derivar uma medida da outra.
 - **Limites:** não estima duração, distância, tarifa ou disponibilidade; não escolhe serviço; não infere reserva ou frequência; não transforma `RouteStage.notes` em alternativas. Grupos são preparados no domínio e comparados com `TransportComparison`.
 - **Estado do piloto Egito:** `transport-options.yaml` fornece grupos de voos internacionais REC–CAI/CAI–REC, Cairo–Aswan, Aswan–Luxor e Luxor–Cairo. As opções não estão reservadas e as amostras precisam de reconfirmação. O cruzeiro Aswan–Luxor é condicional e exige rever noites e orçamento; não equivale a um transfer.
-- **Acessibilidade/responsividade:** os grupos de deslocamento são apresentados verticalmente, um trecho após o outro, independentemente da largura da tela. Dentro de cada grupo, as alternativas usam carrossel horizontal com cartões de largura controlada, rolagem por gesto/trackpad, foco por teclado, `scroll-snap` e indicação visual de continuidade. A ordem canônica das opções é preservada: a preferencial aparece primeiro e mantém sua superfície diferenciada; as demais seguem como alternativas sem exigir comparação lado a lado. A tabela padrão continua disponível no comparador para o transporte local das cidades-base.
-- **Atualização 4.5 — 29/12/2026:** grupos verticais por trecho e carrossel horizontal de opções, mantendo a ordenação canônica e o destaque da opção preferencial.
+- **Acessibilidade/responsividade:** os deslocamentos formam uma linha de três cartões de trecho em telas largas; cada cartão contém alternativas compactas empilhadas. A composição passa a duas colunas em tablet e uma em mobile. A tabela padrão continua disponível no comparador para o transporte local das cidades-base.
 
 ### TransportExecutionSection e TransportOptionGroup — composição transversal
 
@@ -693,3 +696,13 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Semântica:** lista ordenada com rótulo acessível; datas usam `time` e `datetime`; o marcador numérico identifica o dia.
 - **Responsividade:** trilha e cartões possuem regras locais com breakpoints em 720px e 520px.
 - **Limites:** não substitui CircuitStages, que apresenta sequência geográfica de cidades-base e deslocamentos; não altera o modelo de DayPlan nem o conteúdo do calendário.
+
+
+### IntercityRoute — breadcrumb de circuito
+
+No cartão de item `kind="circuit"`, apresentar `VisitGroup.route_label` em uma linha de percurso própria, abaixo da descrição e separada por divisor sutil. O texto mantém a ordem canônica origem → paradas → destino. Omitir quando ausente; não reconstruir nem exibir em cidade-base.
+
+
+### IntercityRoute — apresentação única
+
+O componente oferece somente o carrossel horizontal navegável; não há prop `presentation` nem variante vertical/sequence. O breadcrumb do circuito é apresentado dentro do cartão do circuito, abaixo da descrição.
