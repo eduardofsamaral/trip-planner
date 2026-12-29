@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 4.9  
+**Versão:** 4.10  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -262,7 +262,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **API:** `images` contém objetos com `uri`, `alt`, `caption?`, `credit?` e `license?`; `variant` aceita `opening`, `single` ou `collection`; `label` nomeia o grupo para tecnologias assistivas; `testId` é opcional.
 - **Responsabilidades:** preservar ordem e conteúdo recebidos; omitir itens sem URI; não inventar mídia ou metadados; priorizar apenas a primeira imagem da variante `opening`; não interpretar regras de domínio.
 - **Tokens e estilo:** espaçamento, superfície, tipografia e cores usam tokens quando há equivalência; proporções e geometria pertencem ao CSS local. Exceções históricas são comentadas.
-- **Responsividade/acessibilidade:** três colunas no desktop, duas no tablet e uma no mobile para opening/collection; variante single panorâmica; ordem do DOM preservada e texto alternativo obrigatório.
+- **Responsividade/acessibilidade:** altura máxima de 768 px; três colunas no desktop, duas no tablet e uma no mobile para opening/collection; variante single panorâmica; ordem do DOM preservada e texto alternativo obrigatório.
 - **Relações:** compõe o `TripHero`; não confundir com a galeria interna de imagens de `HighlightCard`.
 
 #### TripFacts — contrato legado, não usado na abertura atual

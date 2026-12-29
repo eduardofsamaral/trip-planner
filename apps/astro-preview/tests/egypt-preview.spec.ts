@@ -354,6 +354,10 @@ test("renders canonical Egypt data using the existing site design system", async
     getComputedStyle(gallery).gridTemplateColumns.split(" ").length,
   );
   expect(desktopGalleryColumns).toBe(3);
+  const desktopGallery = page.locator(".trip-gallery");
+  await expect(desktopGallery).toHaveCSS("max-height", "768px");
+  const desktopGalleryHeight = await desktopGallery.evaluate((gallery) => gallery.getBoundingClientRect().height);
+  expect(desktopGalleryHeight).toBeLessThanOrEqual(768);
   await expect(page.locator(".trip-hero > .trip-hero__copy + .trip-gallery")).toHaveCount(1);
   const templateSectionOrder = await page.locator("main[data-testid='egypt-preview'] > [data-template-section]").evaluateAll((nodes) =>
     nodes.map((node) => node.getAttribute("data-template-section"))
