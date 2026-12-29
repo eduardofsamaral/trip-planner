@@ -238,16 +238,19 @@ test("renders canonical Egypt data using the existing site design system", async
       imageBottom: imageRect.bottom,
       headerTop: headerRect.top,
       headerMarginTop: Number.parseFloat(headerStyle.marginTop),
+      expectedMarginTop:
+        Number.parseFloat(headerStyle.getPropertyValue("--ds-semantic-space-md")) *
+        Number.parseFloat(getComputedStyle(document.documentElement).fontSize),
       cardPaddingTop: Number.parseFloat(getComputedStyle(card).paddingTop),
       imageTop: imageRect.top,
       cardTop: card.getBoundingClientRect().top,
     };
   });
-  expect(imageAndHeaderGeometry.headerMarginTop).toBe(0);
+  expect(imageAndHeaderGeometry.headerMarginTop).toBe(imageAndHeaderGeometry.expectedMarginTop);
   expect(imageAndHeaderGeometry.cardPaddingTop).toBe(0);
   expect(imageAndHeaderGeometry.imageTop - imageAndHeaderGeometry.cardTop).toBeLessThanOrEqual(1);
   expect(imageAndHeaderGeometry.headerTop).toBeGreaterThanOrEqual(imageAndHeaderGeometry.imageBottom);
-  expect(imageAndHeaderGeometry.headerTop - imageAndHeaderGeometry.imageBottom).toBeLessThanOrEqual(1);
+  expect(imageAndHeaderGeometry.headerTop - imageAndHeaderGeometry.imageBottom).toBe(imageAndHeaderGeometry.expectedMarginTop);
   const leadImage = firstAttraction.locator(".experience-card__photo img");
   await expect(leadImage).toBeVisible();
   // A imagem usa loading="lazy"; aproximá-la da viewport antes de exigir o carregamento real.
@@ -611,14 +614,17 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
     return {
       gap: header.getBoundingClientRect().top - image.getBoundingClientRect().bottom,
       marginTop: Number.parseFloat(getComputedStyle(header).marginTop),
+      expectedMarginTop:
+        Number.parseFloat(getComputedStyle(header).getPropertyValue("--ds-semantic-space-md")) *
+        Number.parseFloat(getComputedStyle(document.documentElement).fontSize),
       paddingTop: Number.parseFloat(cardStyle.paddingTop),
       imageOffsetTop: image.getBoundingClientRect().top - card.getBoundingClientRect().top,
     };
   });
-  expect(mobileSpacing.marginTop).toBe(0);
+  expect(mobileSpacing.marginTop).toBe(mobileSpacing.expectedMarginTop);
   expect(mobileSpacing.paddingTop).toBe(0);
   expect(mobileSpacing.imageOffsetTop).toBeLessThanOrEqual(1);
-  expect(mobileSpacing.gap).toBeLessThanOrEqual(1);
+  expect(mobileSpacing.gap).toBe(mobileSpacing.expectedMarginTop);
   const list = mobileAttraction.locator(".experience-card__detail ul").first();
   if (await list.count()) {
     const alignment = await list.evaluate((element) => {
