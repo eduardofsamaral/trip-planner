@@ -132,7 +132,9 @@ const visibleColumns = columns.filter(({ key }) => options.some((option) => Bool
                   option.certainty ||
                   option.evidence?.length) && (
                   <details class="astro-transport-comparison__details">
-                    <summary>{includeAdvancedCriteria ? "Detalhes e evidências" : "Detalhes e cuidados"}</summary>
+                    <summary>
+                      {includeAdvancedCriteria ? "Detalhes e evidências" : "Detalhes e cuidados"}
+                    </summary>
                     {option.description && <p>{option.description}</p>}
                     {option.connections && option.connections.length > 0 && (
                       <p>
