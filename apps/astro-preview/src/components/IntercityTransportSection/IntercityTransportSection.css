@@ -41,8 +41,12 @@
   line-height: var(--ds-semantic-line-height-body);
 }
 @media (max-width: 1100px) {
-  .intercity-transport__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .intercity-transport__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 @media (max-width: 760px) {
-  .intercity-transport__grid { grid-template-columns: minmax(0, 1fr); }
+  .intercity-transport__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

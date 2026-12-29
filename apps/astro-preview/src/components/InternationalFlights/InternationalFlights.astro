@@ -1,166 +1,265 @@
 ---
 import "./InternationalFlights.css";
-type FlightStatus = "preferred" | "reference" | "alternative" | "conditional" | "unconfirmed" | "low_priority" | "not_recommended" | "not_approved";
-type EvidenceSource = { label:string; url:string; status?:string; observedAt?:string };
+type FlightStatus =
+  | "preferred"
+  | "reference"
+  | "alternative"
+  | "conditional"
+  | "unconfirmed"
+  | "low_priority"
+  | "not_recommended"
+  | "not_approved";
+type EvidenceSource = { label: string; url: string; status?: string; observedAt?: string };
 type Option = {
-  id:string;
-  status:FlightStatus;
-  label:string;
-  route?:string[];
-  operator?:string;
-  journeyDuration?:string;
-  cost?:string;
-  costScope?:string;
-  description?:string;
-  connections?:string[];
-  comfort?:string;
-  frequency?:string;
-  connectionRisk?:string;
-  whenToUse?:string;
-  limitations?:string;
-  bookingStatus?:string;
-  certainty?:string;
-  evidence?:EvidenceSource[];
+  id: string;
+  status: FlightStatus;
+  label: string;
+  route?: string[];
+  operator?: string;
+  journeyDuration?: string;
+  cost?: string;
+  costScope?: string;
+  description?: string;
+  connections?: string[];
+  comfort?: string;
+  frequency?: string;
+  connectionRisk?: string;
+  whenToUse?: string;
+  limitations?: string;
+  bookingStatus?: string;
+  certainty?: string;
+  evidence?: EvidenceSource[];
 };
-type SupportItem = {id:string;title?:string;code?:string;description:string;badge?:string};
-type SupportSection = {id:string;title:string;presentation:"cards"|"bullets";items:SupportItem[]};
+type SupportItem = {
+  id: string;
+  title?: string;
+  code?: string;
+  description: string;
+  badge?: string;
+};
+type SupportSection = {
+  id: string;
+  title: string;
+  presentation: "cards" | "bullets";
+  items: SupportItem[];
+};
 type Group = {
-  id:string;
-  direction?:"outbound"|"return";
-  origin:string;
-  originCode?:string;
-  originAirport?:string;
-  destination:string;
-  destinationCode?:string;
-  destinationAirport?:string;
-  options:Option[];
-  notes?:string;
-  supportingSections?:SupportSection[];
+  id: string;
+  direction?: "outbound" | "return";
+  origin: string;
+  originCode?: string;
+  originAirport?: string;
+  destination: string;
+  destinationCode?: string;
+  destinationAirport?: string;
+  options: Option[];
+  notes?: string;
+  supportingSections?: SupportSection[];
 };
-const { groups } = Astro.props as { groups:Group[] };
-const outbound=groups.find((group)=>group.direction==="outbound");
-const returning=groups.find((group)=>group.direction==="return");
-const decisionLabel:Record<FlightStatus,string>={
-  preferred:"Recomendado",
-  reference:"Referência",
-  alternative:"Alternativa",
-  conditional:"Condicional",
-  unconfirmed:"A confirmar",
-  low_priority:"Baixa prioridade",
-  not_recommended:"Não recomendado",
-  not_approved:"Não aprovado",
+const { groups } = Astro.props as { groups: Group[] };
+const outbound = groups.find((group) => group.direction === "outbound");
+const returning = groups.find((group) => group.direction === "return");
+const decisionLabel: Record<FlightStatus, string> = {
+  preferred: "Recomendado",
+  reference: "Referência",
+  alternative: "Alternativa",
+  conditional: "Condicional",
+  unconfirmed: "A confirmar",
+  low_priority: "Baixa prioridade",
+  not_recommended: "Não recomendado",
+  not_approved: "Não aprovado",
 };
 ---
-{(outbound||returning)&&(
-  <section class="international-flights" data-testid="international-flights" aria-labelledby="international-flights-title">
+
+{(outbound || returning) && (
+  <section
+    class="international-flights"
+    data-testid="international-flights"
+    aria-labelledby="international-flights-title"
+  >
     <h4 id="international-flights-title">Voos internacionais</h4>
     <div class="international-flights__grid">
       {[
-        {group:outbound,direction:"IDA"},
-        {group:returning,direction:"VOLTA"},
-      ].filter((entry)=>Boolean(entry.group)).map(({group,direction})=>(
-        <article class="international-flights__leg" data-flight-direction={group!.direction}>
-          <header class="international-flights__leg-header">
-            <span class="international-flights__eyebrow">{direction}</span>
-            <h5>{group!.origin} ({group!.originCode}) <span aria-hidden="true">→</span> {group!.destination} ({group!.destinationCode})</h5>
-            <p class="international-flights__airports">
-              {group!.originAirport} <span aria-hidden="true">→</span> {group!.destinationAirport}
-            </p>
-          </header>
+        { group: outbound, direction: "IDA" },
+        { group: returning, direction: "VOLTA" },
+      ]
+        .filter((entry) => Boolean(entry.group))
+        .map(({ group, direction }) => (
+          <article class="international-flights__leg" data-flight-direction={group!.direction}>
+            <header class="international-flights__leg-header">
+              <span class="international-flights__eyebrow">{direction}</span>
+              <h5>
+                {group!.origin} ({group!.originCode}) <span aria-hidden="true">→</span>{" "}
+                {group!.destination} ({group!.destinationCode})
+              </h5>
+              <p class="international-flights__airports">
+                {group!.originAirport} <span aria-hidden="true">→</span> {group!.destinationAirport}
+              </p>
+            </header>
 
-          {group!.notes&&<p class="international-flights__context">{group!.notes}</p>}
+            {group!.notes && <p class="international-flights__context">{group!.notes}</p>}
 
-          <div class="international-flights__options">
-            {group!.options.map((option)=>(
-              <article
-                class:list={[
-                  "international-flight-option",
-                  option.status==="preferred"&&"international-flight-option--preferred",
-                  option.status==="low_priority"&&"international-flight-option--low-priority",
-                ]}
-                data-flight-option={option.id}
-                data-flight-status={option.status}
-                data-flight-booking-status={option.bookingStatus??"not_provided"}
-              >
-                {option.route&&option.route.length>1&&(
-                  <div class="international-flight-option__route" aria-label={option.route.join(" → ")}>
-                    {option.route.map((airport,index)=>(
-                      <>
-                        <span class="international-flight-option__airport">{airport}</span>
-                        {index < option.route!.length - 1&&<span class="international-flight-option__plane" aria-hidden="true">✈</span>}
-                      </>
-                    ))}
-                    <span class="international-flight-option__route-text">{option.route.join(" → ")}</span>
-                  </div>
-                )}
-                {option.operator&&<p class="international-flight-option__operator">{option.operator}</p>}
-                {option.journeyDuration&&(
-                  <p class="international-flight-option__duration">
-                    <strong>{option.journeyDuration}</strong>
-                    <span>{option.certainty==="Estimativa"?"estimativa de referência":option.certainty??"duração pesquisada"}</span>
-                  </p>
-                )}
-                {option.description&&<p class="international-flight-option__description">{option.description}</p>}
-                {option.cost&&<p class="international-flight-option__cost">{option.cost}{option.costScope? " · "+option.costScope:""}</p>}
-                <div class="international-flight-option__footer">
-                  <span class:list={[
-                    "international-flight-option__badge",
-                    option.status==="preferred"&&"international-flight-option__badge--preferred",
-                    option.status==="low_priority"&&"international-flight-option__badge--low-priority",
-                  ]}>{option.label||decisionLabel[option.status]}</span>
-                  {option.bookingStatus&&<span class="international-flight-option__booking">{option.bookingStatus}</span>}
-                </div>
-                {(option.connections?.length||option.whenToUse||option.comfort||option.frequency||option.connectionRisk||option.limitations||option.evidence?.length)&&(
-                  <details class="international-flight-option__details">
-                    <summary>Detalhes operacionais e fontes</summary>
-                    {option.connections?.length&&<p><strong>Escalas:</strong> {option.connections.join(" · ")}</p>}
-                    {option.whenToUse&&<p><strong>Quando considerar:</strong> {option.whenToUse}</p>}
-                    {option.comfort&&<p><strong>Conforto:</strong> {option.comfort}</p>}
-                    {option.frequency&&<p><strong>Frequência:</strong> {option.frequency}</p>}
-                    {option.connectionRisk&&<p><strong>Conexões e risco:</strong> {option.connectionRisk}</p>}
-                    {option.limitations&&<p><strong>Limitações:</strong> {option.limitations}</p>}
-                    {option.evidence?.length&&(
-                      <ul class="international-flight-option__sources">
-                        {option.evidence.map((source)=>(
-                          <li>
-                            <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a>
-                            {source.observedAt&&<span> · {source.observedAt}</span>}
-                            {source.status==="needs_reconfirmation"&&<strong> · reconfirmar</strong>}
-                          </li>
-                        ))}
-                      </ul>
+            <div class="international-flights__options">
+              {group!.options.map((option) => (
+                <article
+                  class:list={[
+                    "international-flight-option",
+                    option.status === "preferred" && "international-flight-option--preferred",
+                    option.status === "low_priority" && "international-flight-option--low-priority",
+                  ]}
+                  data-flight-option={option.id}
+                  data-flight-status={option.status}
+                  data-flight-booking-status={option.bookingStatus ?? "not_provided"}
+                >
+                  {option.route && option.route.length > 1 && (
+                    <div
+                      class="international-flight-option__route"
+                      aria-label={option.route.join(" → ")}
+                    >
+                      {option.route.map((airport, index) => (
+                        <>
+                          <span class="international-flight-option__airport">{airport}</span>
+                          {index < option.route!.length - 1 && (
+                            <span class="international-flight-option__plane" aria-hidden="true">
+                              ✈
+                            </span>
+                          )}
+                        </>
+                      ))}
+                      <span class="international-flight-option__route-text">
+                        {option.route.join(" → ")}
+                      </span>
+                    </div>
+                  )}
+                  {option.operator && (
+                    <p class="international-flight-option__operator">{option.operator}</p>
+                  )}
+                  {option.journeyDuration && (
+                    <p class="international-flight-option__duration">
+                      <strong>{option.journeyDuration}</strong>
+                      <span>
+                        {option.certainty === "Estimativa"
+                          ? "estimativa de referência"
+                          : (option.certainty ?? "duração pesquisada")}
+                      </span>
+                    </p>
+                  )}
+                  {option.description && (
+                    <p class="international-flight-option__description">{option.description}</p>
+                  )}
+                  {option.cost && (
+                    <p class="international-flight-option__cost">
+                      {option.cost}
+                      {option.costScope ? " · " + option.costScope : ""}
+                    </p>
+                  )}
+                  <div class="international-flight-option__footer">
+                    <span
+                      class:list={[
+                        "international-flight-option__badge",
+                        option.status === "preferred" &&
+                          "international-flight-option__badge--preferred",
+                        option.status === "low_priority" &&
+                          "international-flight-option__badge--low-priority",
+                      ]}
+                    >
+                      {option.label || decisionLabel[option.status]}
+                    </span>
+                    {option.bookingStatus && (
+                      <span class="international-flight-option__booking">
+                        {option.bookingStatus}
+                      </span>
                     )}
-                  </details>
-                )}
-              </article>
-            ))}
-          </div>
+                  </div>
+                  {(option.connections?.length ||
+                    option.whenToUse ||
+                    option.comfort ||
+                    option.frequency ||
+                    option.connectionRisk ||
+                    option.limitations ||
+                    option.evidence?.length) && (
+                    <details class="international-flight-option__details">
+                      <summary>Detalhes operacionais e fontes</summary>
+                      {option.connections?.length && (
+                        <p>
+                          <strong>Escalas:</strong> {option.connections.join(" · ")}
+                        </p>
+                      )}
+                      {option.whenToUse && (
+                        <p>
+                          <strong>Quando considerar:</strong> {option.whenToUse}
+                        </p>
+                      )}
+                      {option.comfort && (
+                        <p>
+                          <strong>Conforto:</strong> {option.comfort}
+                        </p>
+                      )}
+                      {option.frequency && (
+                        <p>
+                          <strong>Frequência:</strong> {option.frequency}
+                        </p>
+                      )}
+                      {option.connectionRisk && (
+                        <p>
+                          <strong>Conexões e risco:</strong> {option.connectionRisk}
+                        </p>
+                      )}
+                      {option.limitations && (
+                        <p>
+                          <strong>Limitações:</strong> {option.limitations}
+                        </p>
+                      )}
+                      {option.evidence?.length && (
+                        <ul class="international-flight-option__sources">
+                          {option.evidence.map((source) => (
+                            <li>
+                              <a href={source.url} target="_blank" rel="noopener noreferrer">
+                                {source.label}
+                              </a>
+                              {source.observedAt && <span> · {source.observedAt}</span>}
+                              {source.status === "needs_reconfirmation" && (
+                                <strong> · reconfirmar</strong>
+                              )}
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </details>
+                  )}
+                </article>
+              ))}
+            </div>
 
-          {group!.supportingSections?.map((section)=>(
-            <section class="international-flights__support" data-flight-support={section.id}>
-              <h6>{section.title}</h6>
-              {section.presentation==="cards"?(
-                <div class="international-flights__airport-grid">
-                  {section.items.map((item)=>(
-                    <article class="international-flights__airport-card">
-                      <div class="international-flights__airport-heading">
-                        <strong>{item.title}</strong>
-                        {item.code&&<span>({item.code})</span>}
-                      </div>
-                      <p>{item.description}</p>
-                      {item.badge&&<span class="international-flights__support-badge">{item.badge}</span>}
-                    </article>
-                  ))}
-                </div>
-              ):(
-                <ul class="international-flights__bullet-list">
-                  {section.items.map((item)=><li>{item.description}</li>)}
-                </ul>
-              )}
-            </section>
-          ))}
-        </article>
-      ))}
+            {group!.supportingSections?.map((section) => (
+              <section class="international-flights__support" data-flight-support={section.id}>
+                <h6>{section.title}</h6>
+                {section.presentation === "cards" ? (
+                  <div class="international-flights__airport-grid">
+                    {section.items.map((item) => (
+                      <article class="international-flights__airport-card">
+                        <div class="international-flights__airport-heading">
+                          <strong>{item.title}</strong>
+                          {item.code && <span>({item.code})</span>}
+                        </div>
+                        <p>{item.description}</p>
+                        {item.badge && (
+                          <span class="international-flights__support-badge">{item.badge}</span>
+                        )}
+                      </article>
+                    ))}
+                  </div>
+                ) : (
+                  <ul class="international-flights__bullet-list">
+                    {section.items.map((item) => (
+                      <li>{item.description}</li>
+                    ))}
+                  </ul>
+                )}
+              </section>
+            ))}
+          </article>
+        ))}
     </div>
   </section>
 )}

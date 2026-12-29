@@ -250,8 +250,12 @@
   line-height: var(--ds-semantic-line-height-body);
 }
 @media (max-width: 900px) {
-  .international-flights__grid { grid-template-columns: minmax(0, 1fr); }
+  .international-flights__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 @media (max-width: 560px) {
-  .international-flights__airport-grid { grid-template-columns: minmax(0, 1fr); }
+  .international-flights__airport-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
