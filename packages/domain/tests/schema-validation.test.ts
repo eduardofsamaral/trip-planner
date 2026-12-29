@@ -156,6 +156,33 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
     expect(validate?.({ ...base, ...evidence, duration_minutes: 240, duration_scope: "unknown" })).toBe(false);
   });
 
+  it("validates optional airport and logistics sections for international transport groups", () => {
+    const validate = schema("domain/transport-option-group");
+    const evidence = [{ scope: "trip", type: "Evidence", id: "egypt:evidence:transport" }];
+    const base = {
+      id: "egypt:transport-option-group:flight",
+      type: "TransportOptionGroup",
+      kind: "international_flight",
+      direction: "outbound",
+      origin: { label: "Recife", code: "REC" },
+      destination: { label: "Cairo", code: "CAI" },
+      comparison_date: "2026-12-29",
+      evidence_refs: evidence,
+      options: [
+        { id: "via-madrid", mode: "flight", status: "preferred", label: "Preferência", certainty: "estimate", booking_status: "not_booked", evidence_refs: evidence },
+        { id: "via-lisbon", mode: "flight", status: "alternative", label: "Alternativa", certainty: "estimate", booking_status: "not_booked", evidence_refs: evidence }
+      ],
+      supporting_sections: [
+        { id: "arrival-airports", title: "Aeroportos", presentation: "cards", items: [{ id: "cai", title: "Cairo International", code: "CAI", description: "Aeroporto de referência.", badge: "Principal" }] },
+        { id: "arrival-logistics", title: "Logística de chegada", presentation: "bullets", items: [{ id: "transfer", description: "Confirmar transfer." }] }
+      ]
+    };
+    expect(validate?.(base)).toBe(true);
+    expect(validate?.({ ...base, supporting_sections: [{ ...base.supporting_sections[0], presentation: "table" }] })).toBe(false);
+    expect(validate?.({ ...base, supporting_sections: [{ ...base.supporting_sections[0], items: [{ id: "cai", title: "Cairo" }] }] })).toBe(false);
+    expect(validate?.({ ...base, supporting_sections: [{ ...base.supporting_sections[0], unexpected: true }] })).toBe(false);
+  });
+
   it("requires typed context, explicit booking state and evidence for transport comparisons", () => {
     const validate = schema("domain/transport-option-group");
     const evidence = [{ scope: "trip", type: "Evidence", id: "egypt:evidence:transport" }];
