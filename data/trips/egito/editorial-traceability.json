@@ -2997,5 +2997,150 @@
       ],
       "status": "migrated"
     }
-  ]
+  ],
+  "publication_reconciliation": {
+    "publication_plan": "data/trips/egito/publication.yaml",
+    "publication_unit_count": 54,
+    "publication_units_by_type": {
+      "CityEditorial": 3,
+      "AttractionEditorial": 13,
+      "FoodEditorial": 6,
+      "RestaurantEditorial": 3,
+      "RegionEditorial": 13,
+      "StayEditorial": 10,
+      "LocalTransportEditorial": 3,
+      "NarrativeBlock": 3
+    },
+    "traceability_record_count": 31,
+    "publication_units_without_field_provenance": [
+      {
+        "id": "egypt-2027:editorial:saqqara-necropolis",
+        "type": "AttractionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:memphis-mit-rahina",
+        "type": "AttractionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:kom-ombo-temple",
+        "type": "AttractionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:edfu-temple",
+        "type": "AttractionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:dendera",
+        "type": "AttractionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:region-cairo-downtown-tahrir",
+        "type": "RegionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:region-cairo-zamalek",
+        "type": "RegionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:region-cairo-garden-city",
+        "type": "RegionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:region-cairo-giza-gem",
+        "type": "RegionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:region-cairo-heliopolis",
+        "type": "RegionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:region-aswan-center-corniche",
+        "type": "RegionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:region-aswan-elephantine",
+        "type": "RegionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:region-aswan-west-bank",
+        "type": "RegionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:region-aswan-south-center",
+        "type": "RegionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:region-luxor-east-bank-center",
+        "type": "RegionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:region-luxor-south-corniche",
+        "type": "RegionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:region-luxor-karnak",
+        "type": "RegionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:region-luxor-west-bank",
+        "type": "RegionEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:local-transport-cairo-gize",
+        "type": "LocalTransportEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:local-transport-aswan",
+        "type": "LocalTransportEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:editorial:local-transport-luxor",
+        "type": "LocalTransportEditorial",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:narrative-block:cultural-context",
+        "type": "NarrativeBlock",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:narrative-block:etiquette-photography",
+        "type": "NarrativeBlock",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      },
+      {
+        "id": "egypt-2027:narrative-block:personal-security",
+        "type": "NarrativeBlock",
+        "reason": "not_present_in_current_editorial_traceability_records"
+      }
+    ],
+    "historical_traceability_records_not_in_publication": [
+      {
+        "id": "egypt-2027:editorial:saqqara-and-memphis",
+        "type": "AttractionEditorial",
+        "reason": "historical_source_granularity_superseded_by_separate_publication_units"
+      }
+    ],
+    "interpretation": "This reconciliation is an explicit coverage register, not a claim that missing records have verified field-level provenance. The 31 records retain their original source ranges; the 24 listed units still require provenance mapping from their current source files/datasets. The historical Saqqara-and-Memphis combined record is retained as migration history and is not a current publication unit."
+  }
 }
