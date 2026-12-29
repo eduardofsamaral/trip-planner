@@ -3,6 +3,7 @@ import "./Restaurant.css";
 import EntityCard from "../EntityCard/EntityCard.astro";
 import InfoSection from "../InfoSection/InfoSection.astro";
 import Chip from "../Chip/Chip.astro";
+import ClassificationBadge from "../ClassificationBadge/ClassificationBadge.astro";
 
 interface Props {
   item: Record<string, any>;
@@ -58,16 +59,7 @@ const {
             <p class="restaurant-card__area">{areaName ?? "Localização não informada"}</p>
           </div>
         </div>
-        {priority && (
-          <span
-            class:list={[
-              "atlas-classification-badge",
-              `atlas-classification-badge--${priority.tone}`,
-            ]}
-          >
-            {priority.label}
-          </span>
-        )}
+        {priority && <ClassificationBadge label={priority.label} tone={priority.tone} />}
       </header>
 
       {summary && <p class="restaurant-card__lead">{summary}</p>}

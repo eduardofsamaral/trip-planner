@@ -1,16 +1,37 @@
 ---
 import "./ClassificationBadge.css";
 
-type Tone = "positive" | "neutral" | "warning" | "info" | "danger";
+type Tone = "positive" | "neutral" | "warning" | "info" | "danger" | "emphasis" | "muted";
 
 interface Props {
   label: string;
-  tone: Tone;
+  tone?: Tone;
+  className?: string;
 }
 
-const { label, tone } = Astro.props;
+const { label, tone, className = "" } = Astro.props;
+const allowedTones: Tone[] = [
+  "positive",
+  "neutral",
+  "warning",
+  "info",
+  "danger",
+  "emphasis",
+  "muted",
+];
+const resolvedTone: Tone = allowedTones.includes(tone ?? "neutral")
+  ? (tone ?? "neutral")
+  : "neutral";
 ---
 
-<span class:list={["astro-classification-badge", `astro-classification-badge--${tone}`]}>
-  {label}
-</span>
+{label?.trim() && (
+  <span
+    class:list={[
+      "astro-classification-badge",
+      `astro-classification-badge--${resolvedTone}`,
+      className,
+    ]}
+  >
+    {label}
+  </span>
+)}

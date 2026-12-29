@@ -2,6 +2,7 @@
 import "./Food.css";
 import InfoSection from "../InfoSection/InfoSection.astro";
 import Chip from "../Chip/Chip.astro";
+import ClassificationBadge from "../ClassificationBadge/ClassificationBadge.astro";
 
 interface Props {
   item: Record<string, any>;
@@ -101,15 +102,11 @@ const imageCredit = [image?.credit, image?.license]
         <p class="food-card__eyebrow">{categoryLabel}</p>
       </div>
       {priority && (
-        <span
-          class:list={[
-            "atlas-classification-badge",
-            `atlas-classification-badge--${priority.tone}`,
-            "food-card__badge",
-          ]}
-        >
-          {priority.label}
-        </span>
+        <ClassificationBadge
+          label={priority.label}
+          tone={priority.tone}
+          className="food-card__badge"
+        />
       )}
     </header>
 
