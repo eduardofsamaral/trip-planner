@@ -414,7 +414,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(routeHeaderImages.nth(3)).toHaveAttribute("alt", /Templo de Luxor/);
   await expect(routeHeaderImages.nth(4)).toHaveAttribute("alt", /Pirâmides de Gizé/);
   await expect(routeTrack.locator(".trip-base__media figcaption a")).toHaveCount(5);
-  await expect(routeHeaderImages.first()).toHaveCSS("aspect-ratio", "3.2 / 1");
+  await expect(routeHeaderImages.first()).toHaveCSS("aspect-ratio", "16 / 5");
   await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(3);
   await expect(routeTrack.locator(".trip-base > p")).toHaveCount(0);
   await expect(routeCarousel.locator(".trip-route-stage")).toHaveCount(0);
@@ -1034,7 +1034,9 @@ test("presents the Aswan–Luxor transfer consistently in circuit and intercity 
   await page.goto("egito/");
 
   const routeTransfer = page.getByTestId("intercity-route").getByTestId("route-transfer-caption").nth(1);
-  await expect(routeTransfer).toContainText("Aswan → Luxor");
+  const circuitCard = routeTransfer.locator("xpath=ancestor::article");
+  await expect(circuitCard).toHaveAttribute("data-route-item", "circuit");
+  await expect(circuitCard.locator("h3")).toHaveText("Aswan → Luxor");
   await expect(routeTransfer).toContainText("Transfer privado rodoviário");
   await expect(routeTransfer).toContainText("Sugestão");
   await expect(routeTransfer).toContainText("7–9 h (com visitas)");
