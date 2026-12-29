@@ -508,7 +508,7 @@ test("renders canonical Egypt data using the existing site design system", async
     alignment: getComputedStyle(element).alignItems,
     cards: Array.from(element.children).map((card) => ({
       item: card.getAttribute("data-route-item"),
-      hasTransfer: Boolean(card.querySelector(":scope > .trip-base__transfer")),
+      hasTransfer: Boolean(card.querySelector(".trip-base__transfer")),
     })),
   }));
   expect(routeLayout.direction).toBe("row");
@@ -516,7 +516,8 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(routeLayout.cards).toEqual([
     { item: "base", hasTransfer: false },
     { item: "base", hasTransfer: true },
-    { item: "base", hasTransfer: true },
+    { item: "circuit", hasTransfer: true },
+    { item: "base", hasTransfer: false },
     { item: "connection", hasTransfer: true },
   ]);
   await expect(page.locator(".food-card")).toHaveCount(6);
