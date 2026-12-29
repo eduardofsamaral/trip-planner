@@ -59,7 +59,7 @@
               },
               "allOf": [{
                 "if": { "properties": { "status": { "enum": ["positive", "warning"] } }, "required": ["status"] },
-                "then": { "required": ["status_label"] }
+                "then": { "properties": { "status_label": {} }, "required": ["status_label"] }
               }]
             }
           }
