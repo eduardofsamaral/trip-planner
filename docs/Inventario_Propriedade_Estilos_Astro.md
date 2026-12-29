@@ -1,7 +1,7 @@
 # Inventário de propriedade dos estilos Astro
 
 > Issue de referência: [#496 — Migrar e consolidar estilos globais nos componentes Astro](https://github.com/eduardofsamaral/trip-planner/issues/496)  
-> Estado deste inventário: migração incremental. Os lotes registrados nas seções 9.10–9.30 foram integrados em `main`, incluindo BaseLayout, componentes de domínio, composição de página, contratos compartilhados, RegionCard, DailyTimeline, EmergencyContacts, VisaCard, TransportComparison, Budget, orientação prática, voos internacionais, auditorias de transporte/circuitos/preços e ClassificationBadge. A seção 9.31 registra a extração da landing integrada na PR #554.
+> Estado deste inventário: migração incremental. Os lotes registrados nas seções 9.10–9.33 foram integrados em `main`, incluindo BaseLayout, componentes de domínio, composição de página, contratos compartilhados, RegionCard, DailyTimeline, EmergencyContacts, VisaCard, TransportComparison, Budget, orientação prática, voos internacionais, auditorias de transporte/circuitos/preços, ClassificationBadge, landing Astro, VisitCard Liquid e estilos exclusivos da homepage/catálogo Jekyll.
 
 ## 1. Escopo e fronteira
 
@@ -55,7 +55,7 @@ Componentes Astro sem folha própria identificada nesta amostra: `EditorialSecti
 | `.financial-indicator*`, `.trip-fact*` | Abertura e síntese da página de roteiro | `components/TripPageTemplate.css` | [x] Apresentação uniforme movida; sem unificar contratos semânticos nem absorver `.atlas-indicator` |
 | `.atlas-chip*`, `.info-section*`, `.entity-card*` | Food, Restaurant, Stay e demais fichas | Módulos compartilhados Astro explícitos | Candidatos a `styles/shared/`; confirmar markup e variações reais antes de extrair |
 | `.excursion-list*`, `.excursion-card*`, `.excursion-place*` | ExcursionCards e composição de roteiro | ExcursionCards | A folha global não deve continuar como proprietária se o componente tem API própria |
-| `.home-hero*`, `.trip-card*`, `.catalog-controls*`, `.status-pill`, estilos de catálogos e outras páginas publicadas | Site Jekyll e/ou páginas não presentes no preview Astro | CSS legado/Jekyll | Não migrar nem apagar nesta issue sem identificar a dependência legada e o momento de corte |
+| `.home-hero*`, `.trip-overview`, `.overview-stat*`, `.atlas-button`, `.atlas-text-link`, `.catalog-*`, `.trip-card*`, `.status-pill`, `.status--*` | Homepage e catálogo Jekyll (`index.md`) | `assets/main.scss` (legado) | [x] Consumidor exclusivo Jekyll confirmado; removidas de `editorial-contracts.css`, preservadas no SCSS legado. `.section-eyebrow` permanece por ter consumidor Astro |
 
 A matriz distingue contratos já migrados de candidatos ainda em diagnóstico. Os itens marcados [x] têm proprietário local confirmado; os demais não autorizam remoção até concluir o inventário de consumidores.
 
@@ -646,3 +646,13 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - O Catálogo registra explicitamente que a implementação VisitCard permanece Liquid e que sua propriedade CSS é `assets/main.scss`; não foi criado componente Astro artificial.
 - Nenhum dado, conteúdo editorial, token, componente Astro ou regra de domínio foi alterado.
 - Esta etapa não migra VisitCard para Astro: apenas impede que o preview Astro carregue estilos exclusivos do renderer legado.
+
+## 9.33 Remoção dos estilos exclusivos da homepage e do catálogo Jekyll
+
+- Auditoria confirmou que `.home-hero*`, `.atlas-button`, `.atlas-text-link`, `.trip-overview`, `.overview-stat*`, `.catalog-*`, `.trip-card*`, `.status-pill` e `.status--*` são emitidos pela homepage Jekyll em `index.md` e não possuem consumidores nas páginas Astro.
+- A landing do preview Astro é uma composição distinta, com classes próprias `.landing`, `.eyebrow` e `.link-card*`, cuja folha local `pages/index.css` foi extraída na PR #554. Não há equivalência de markup entre as duas páginas.
+- Removidas de `editorial-contracts.css` apenas as regras das famílias exclusivas da homepage/catálogo Jekyll, incluindo regras duplicadas, estados hover e breakpoints responsivos.
+- Preservada a regra compartilhada `.section-eyebrow`, que também atende markup de componentes Astro; removida somente sua associação anterior com `.home-hero__eyebrow`.
+- Preservados integralmente `assets/main.scss`, `index.md`, o catálogo Liquid e `assets/js/trip-catalog.js`. Nenhum conteúdo, dado, comportamento de filtro ou regra de domínio foi alterado.
+- Adicionado teste estrutural Playwright que verifica a emissão das classes no índice legado, ausência nas páginas Astro e na folha global Astro, preservação no SCSS e manutenção do contrato compartilhado `.section-eyebrow`.
+- Não houve alteração no Catálogo de Componentes: as famílias removidas são estilos de página Jekyll, não componentes Astro nem novos contratos reutilizáveis.

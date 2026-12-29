@@ -1,7 +1,19 @@
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import { expect, test } from "@playwright/test";
 
 const componentRoot = "src/components/TransportComparison";
+
+async function collectAstroFiles(directory: string): Promise<string[]> {
+  const entries = await readdir(directory, { withFileTypes: true });
+  const nested = await Promise.all(
+    entries.map((entry) => {
+      const path = `${directory}/${entry.name}`;
+      if (entry.isDirectory()) return collectAstroFiles(path);
+      return entry.name.endsWith(".astro") ? [path] : [];
+    }),
+  );
+  return nested.flat();
+}
 
 test("TransportComparison owns its Astro structure and CSS", async () => {
   const astro = await readFile(`${componentRoot}/TransportComparison.astro`, "utf8");
@@ -133,4 +145,29 @@ test("legacy VisitCard and visit chapter styles stay out of Astro global CSS", a
   expect(legacyCss).toContain(".visit-card__summary {");
   expect(egyptPage).not.toMatch(/trip-visit-chapter|visit-card/);
   expect(moroccoPage).not.toMatch(/trip-visit-chapter|visit-card/);
+});
+
+test("Jekyll homepage and catalog styles stay out of Astro global CSS", async () => {
+  const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const legacyHome = await readFile("../../index.md", "utf8");
+  const astroFiles = await collectAstroFiles("src");
+  const astroMarkup = (
+    await Promise.all(astroFiles.map((path) => readFile(path, "utf8")))
+  ).join("\n");
+  const legacySelectors =
+    /\.(?:home-hero(?:[-\w]*)?|atlas-button|atlas-text-link|trip-overview|overview-stat|catalog-(?:controls|field|reset|meta)|trip-card(?:[-\w]*)?|status-pill|status--[\w-]+)\b/;
+
+  expect(legacyHome).toContain('class="home-hero"');
+  expect(legacyHome).toContain('class="trip-overview"');
+  expect(legacyHome).toContain('class="catalog-controls"');
+  expect(legacyHome).toContain('class="trip-card"');
+  expect(globalCss).not.toMatch(legacySelectors);
+  expect(astroMarkup).not.toMatch(legacySelectors);
+  expect(globalCss).toContain(".section-eyebrow {");
+  expect(legacyCss).toContain(".home-hero {");
+  expect(legacyCss).toContain(".trip-overview {");
+  expect(legacyCss).toContain(".catalog-controls {");
+  expect(legacyCss).toContain(".trip-card {");
+  expect(legacyCss).toContain(".status-pill {");
 });
