@@ -164,7 +164,8 @@ test("Jekyll homepage and catalog styles stay out of Astro global CSS", async ()
   expect(legacyHome).toContain('class="trip-card"');
   expect(globalCss).not.toMatch(legacySelectors);
   expect(astroMarkup).not.toMatch(legacySelectors);
-  expect(globalCss).toContain(".section-eyebrow {");
+  expect(globalCss).not.toContain(".section-eyebrow {");
+  expect(legacyCss).toContain(".section-eyebrow {");
   expect(legacyCss).toContain(".home-hero {");
   expect(legacyCss).toContain(".trip-overview {");
   expect(legacyCss).toContain(".catalog-controls {");
