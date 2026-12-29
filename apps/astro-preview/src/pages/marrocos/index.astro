@@ -257,7 +257,7 @@ const transportOptionGroups = domainRecords
         { amount?: number; currency?: string; scope?: string; note?: string } | undefined;
       const evidence = (Array.isArray(option.evidence_refs) ? option.evidence_refs : [])
         .map((reference) => transportEvidenceById.get(String(reference.id)))
-        .filter(Boolean)
+        .filter((item): item is NonNullable<typeof item> => Boolean(item))
         .flatMap((item) =>
           (Array.isArray(item.sources) ? item.sources : []).map((url) => ({
             url: String(url),
@@ -335,20 +335,23 @@ const transportOptionGroups = domainRecords
 const cultureSafetyTopics = domainRecords
   .filter((record) => record.type === "NarrativeBlock")
   .map((record) => ({
-    id: String(record.id).split(":").pop(),
+    id: String(record.id).split(":").pop() ?? String(record.id),
     kind: String(record.kind) as "culture" | "etiquette" | "safety",
     title: String(record.title),
     summary: typeof record.summary === "string" ? record.summary : undefined,
     guidance: Array.isArray(record.guidance) ? record.guidance.map(String) : [],
     safetyLevel:
       record.safety_level === "warning" || record.safety_level === "critical"
-        ? record.safety_level
+        ? (record.safety_level as "warning" | "critical")
         : undefined,
     sources: Array.isArray(record.sources)
       ? record.sources.map((source) => ({ label: String(source.label), url: String(source.url) }))
       : [],
     checkedAt: typeof record.verification_date === "string" ? record.verification_date : undefined,
-    sourceStatus: typeof record.source_status === "string" ? record.source_status : undefined,
+    sourceStatus:
+      typeof record.source_status === "string"
+        ? (record.source_status as "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable")
+        : undefined,
     reconfirmation: typeof record.reconfirmation === "string" ? record.reconfirmation : undefined,
   }));
 ---
