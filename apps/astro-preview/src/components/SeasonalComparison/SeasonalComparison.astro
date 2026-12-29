@@ -77,6 +77,9 @@ const statusTone = (status: string) =>
                           ))}
                         </ul>
                         <p>
+                          {source.certainty
+                            ? `Natureza: ${source.certainty === "fact" ? "fato" : source.certainty === "estimate" ? "estimativa" : source.certainty} · `
+                            : ""}
                           {source.observed_at
                             ? `Consulta: ${source.observed_at.slice(0, 10)} · `
                             : ""}
