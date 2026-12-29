@@ -50,11 +50,13 @@ const mobilityIcon = (label: string) =>
         ? "🚌"
         : /aeroporto|hospedagem|transfer|motorista|carro/i.test(label)
           ? "🚐"
-          : "🚶";
+          : /a pé|walking/i.test(label)
+            ? "🚶"
+            : "↔️";
 const baseLabel = (day: Props["days"][number]) => day.overnightPlace?.name ?? day.base?.name;
 ---
 
-<div class="daily-timeline">
+<div class="daily-timeline" role="region" aria-label="Calendário diário da viagem">
   {mobilityLabels.length > 0 && (
     <aside class="daily-timeline__legend" aria-label="Legenda de modalidades de transporte" data-testid="mobility-legend">
       <span class="daily-timeline__legend-title">Transporte</span>
