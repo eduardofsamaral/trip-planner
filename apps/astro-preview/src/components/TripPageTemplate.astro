@@ -1,5 +1,6 @@
 ---
 import "./TripPageTemplate.css";
+import SectionHeading from "./SectionHeading/SectionHeading.astro";
 
 interface Props {
   pageClass?: string;
@@ -35,11 +36,18 @@ const { pageClass = "", testId = "shared-trip-template" } = Astro.props;
   <div data-template-section="budget">
     <slot name="budget" />
   </div>
-  <div data-template-section="preparation">
+  <section
+    class="trip-preparation"
+    data-template-section="preparation"
+    aria-labelledby="preparation-section-title"
+  >
+    <div class="trip-preparation__heading">
+      <SectionHeading title="Preparação e informações práticas" id="preparation-section-title" />
+    </div>
     <slot name="preparation-visa" />
     <slot name="preparation-culture-safety" />
     <slot name="preparation-contacts" />
-  </div>
+  </section>
   <div data-template-section="sources">
     <slot name="sources" />
   </div>
