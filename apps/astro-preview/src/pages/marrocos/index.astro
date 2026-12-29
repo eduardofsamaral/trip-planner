@@ -229,6 +229,79 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
 const visaRequirement = domainRecords.find((record) => record.type === "VisaRequirement") as
   Record<string, any> | undefined;
 const emergencyContacts = domainRecords.filter((record) => record.type === "EmergencyContact");
+
+const formatTransportDuration = (value: unknown) => {
+  if (!value || typeof value !== "object") return undefined;
+  const range = value as { min_minutes?: number; max_minutes?: number };
+  const format = (minutes: number) => {
+    const hours = Math.floor(minutes / 60);
+    const rest = minutes % 60;
+    return rest ? hours + "h" + String(rest).padStart(2, "0") : hours + "h";
+  };
+  if (typeof range.min_minutes !== "number") return undefined;
+  return typeof range.max_minutes === "number" && range.max_minutes !== range.min_minutes
+    ? format(range.min_minutes) + "–" + format(range.max_minutes)
+    : format(range.min_minutes);
+};
+const transportEvidenceById = new Map(
+  domainRecords.filter((record) => record.type === "Evidence").map((record) => [record.id, record]),
+);
+const transportOptionGroups = domainRecords
+  .filter((record) => record.type === "TransportOptionGroup")
+  .map((record) => {
+    const origin = record.origin as { label?: string; code?: string; airport?: string };
+    const destination = record.destination as { label?: string; code?: string; airport?: string };
+    const options = (Array.isArray(record.options) ? record.options : []).map((raw) => {
+      const option = raw as Record<string, any>;
+      const cost = option.cost as { amount?: number; currency?: string; scope?: string; note?: string } | undefined;
+      const evidence = (Array.isArray(option.evidence_refs) ? option.evidence_refs : [])
+        .map((reference) => transportEvidenceById.get(String(reference.id)))
+        .filter(Boolean)
+        .flatMap((item) =>
+          (Array.isArray(item.sources) ? item.sources : []).map((url) => ({
+            url: String(url),
+            label: String(url),
+            status: String(item.status ?? ""),
+          })),
+        );
+      return {
+        id: String(option.id),
+        mode: String(option.mode),
+        status: String(option.status) as "preferred" | "reference" | "alternative" | "conditional" | "unconfirmed" | "low_priority" | "not_recommended" | "not_approved",
+        label: String(option.label),
+        operator: typeof option.operator === "string" ? option.operator : undefined,
+        journeyDuration: formatTransportDuration(option.journey_duration),
+        cost: cost?.amount !== undefined && cost.currency
+          ? new Intl.NumberFormat("pt-BR", { style: "currency", currency: cost.currency, maximumFractionDigits: 0 }).format(cost.amount)
+          : undefined,
+        costScope: cost?.scope === "per_person" ? "por pessoa" : cost?.scope === "per_group" ? "pelo grupo" : cost?.scope === "per_vehicle" ? "por veículo" : undefined,
+        costNote: cost?.note,
+        comfort: option.comfort,
+        frequency: option.frequency,
+        connectionRisk: option.connection_risk,
+        description: option.description,
+        whenToUse: option.when_to_use,
+        limitations: option.limitations,
+        bookingStatus: option.booking_status === "not_booked" ? "Não reservado" : String(option.booking_status ?? "Não informado"),
+        certainty: option.certainty === "estimate" ? "Estimativa" : option.certainty === "suggestion" ? "Sugestão" : String(option.certainty ?? "Não informado"),
+        evidence,
+      };
+    });
+    return {
+      id: String(record.id),
+      kind: String(record.kind),
+      routeStageId: String((record.route_stage_ref as { id?: string } | undefined)?.id ?? ""),
+      origin: origin?.label ?? "Origem",
+      originCode: origin?.code,
+      originAirport: origin?.airport,
+      destination: destination?.label ?? "Destino",
+      destinationCode: destination?.code,
+      destinationAirport: destination?.airport,
+      options,
+      notes: typeof record.notes === "string" ? record.notes : undefined,
+    };
+  });
+
 const cultureSafetyTopics = domainRecords
   .filter((record) => record.type === "NarrativeBlock")
   .map((record) => ({
@@ -514,7 +587,7 @@ const cultureSafetyTopics = domainRecords
           }
         />
       </section>
-      <TransportExecutionSection stages={routeStages} groups={[]} />
+      <TransportExecutionSection stages={routeStages} groups={transportOptionGroups} outbound={{ from: "Recife (REC)", to: "Marrakech (RAK)" }} return={{ from: "Casablanca (CMN)", to: "Recife (REC)" }} />
     </Fragment>
     <Fragment slot="budget">
       <section class="trip-route" aria-labelledby="budget-title">
