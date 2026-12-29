@@ -233,7 +233,29 @@
 }
 
 .experience-card--image-first > .experience-card__header {
-  margin-top: var(--ds-semantic-space-md);
+  margin-top: 0;
+}
+
+/* Listas editoriais preservam a semântica e compartilham o mesmo eixo textual. */
+.experience-card__detail .info-section__content :is(ul, ol) {
+  box-sizing: border-box;
+  margin: 0 0 var(--ds-semantic-space-md);
+  padding-inline-start: 1.5rem;
+  list-style-position: outside;
+  text-align: start;
+}
+
+.experience-card__detail .info-section__content :is(ul, ol) > li {
+  padding-inline-start: 0.25rem;
+  text-align: start;
+}
+
+.experience-card__detail .info-section__content :is(ul, ol) > li + li {
+  margin-block-start: var(--ds-semantic-space-xs);
+}
+
+.experience-card__detail .info-section__content :is(ul, ol) > li::marker {
+  color: var(--ds-semantic-color-text-secondary);
 }
 
 @media (max-width: 720px) {
