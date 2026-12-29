@@ -115,3 +115,22 @@ test("legacy transport summary, circuit timeline and price card CSS stay out of 
   expect(egyptPage).not.toMatch(/transport-summary|circuit-stages|trip-price-card/);
   expect(moroccoPage).not.toMatch(/transport-summary|circuit-stages|trip-price-card/);
 });
+
+
+test("legacy VisitCard and visit chapter styles stay out of Astro global CSS", async () => {
+  const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const visitInclude = await readFile("../../_includes/trip/visit-card.html", "utf8");
+  const chapterInclude = await readFile("../../_includes/components/chapter-header.html", "utf8");
+  const egyptPage = await readFile("src/pages/egito/index.astro", "utf8");
+  const moroccoPage = await readFile("src/pages/marrocos/index.astro", "utf8");
+
+  expect(visitInclude).toContain('class="visit-card"');
+  expect(chapterInclude).toContain('class="trip-visit-chapter"');
+  expect(globalCss).not.toMatch(/\\.trip-visit-chapter(?:__[\\w-]+)?\\b|\\.visit-card(?:__[\\w-]+)?\\b/);
+  expect(legacyCss).toContain(".trip-visit-chapter {");
+  expect(legacyCss).toContain(".visit-card {");
+  expect(legacyCss).toContain(".visit-card__summary {");
+  expect(egyptPage).not.toMatch(/trip-visit-chapter|visit-card/);
+  expect(moroccoPage).not.toMatch(/trip-visit-chapter|visit-card/);
+});
