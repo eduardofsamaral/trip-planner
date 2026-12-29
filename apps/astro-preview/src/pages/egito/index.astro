@@ -845,8 +845,8 @@ const transportModeLabel = (value?: string) =>
                 </p>
               </div>
             </div>
-            <div data-tabs="city-navigation">
-              <div class="tabs__list" hidden role="tablist" aria-label="Cidades-base do roteiro">
+            <div data-tabs="city-navigation" role="tablist" aria-label="Cidades-base e circuitos do roteiro">
+              <div class="tabs__list" hidden role="presentation">
                 {cityBasePanels.map((base, index) => {
                   const tabId = base.id.split(":").pop();
                   return (
@@ -1021,6 +1021,7 @@ const transportModeLabel = (value?: string) =>
             {itineraryCircuits.map((circuit, index) => (
               <section
                 class="trip-city-section tabs__panel"
+                role="tabpanel"
                 id="city-base-panel-aswan-luxor-circuit"
                 data-tab-panel="aswan-luxor-circuit"
                 aria-labelledby="city-base-tab-aswan-luxor-circuit"
