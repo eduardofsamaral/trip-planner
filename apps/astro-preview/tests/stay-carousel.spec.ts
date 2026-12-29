@@ -23,6 +23,16 @@ test.describe("StaySection carousel", () => {
     expect(dimensions.every((item) => Math.abs(item.width - dimensions[0].width) <= 1)).toBe(true);
     expect(dimensions.every((item) => Math.abs(item.height - dimensions[0].height) <= 1)).toBe(true);
 
+    const contentGaps = await cards.evaluateAll((elements) =>
+      elements.map((element) => {
+        const summary = element.querySelector(".stay-card__fit");
+        const disclosure = element.querySelector(".stay-card__more");
+        if (!summary || !disclosure) return Number.POSITIVE_INFINITY;
+        return disclosure.getBoundingClientRect().top - summary.getBoundingClientRect().bottom;
+      }),
+    );
+    expect(contentGaps.every((gap) => gap < 48)).toBe(true);
+
     const next = section.getByRole("button", { name: "Próxima hospedagem" });
     await expect(next).toBeVisible();
     await expect(next).toBeEnabled();
