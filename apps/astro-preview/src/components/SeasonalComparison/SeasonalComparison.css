@@ -5,16 +5,6 @@
 .seasonal-comparison__header {
   margin-bottom: var(--ds-semantic-space-md);
 }
-.seasonal-comparison__header h2 {
-  margin: 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-}
-.seasonal-comparison__header > p {
-  margin: var(--ds-semantic-space-2xs) 0 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-sm);
-}
 .seasonal-comparison__periods {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

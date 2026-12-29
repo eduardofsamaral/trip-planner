@@ -58,6 +58,17 @@ test("uses the shared section heading and groups all evidence in one disclosure 
   await expect(heading).toHaveClass(/atlas-section-heading/);
   await expect(heading).toContainText("2 pessoas · 16 dias · 13 noites · saída e retorno por Recife (REC)");
 
+  const headingFontSize = await heading.locator("h2").evaluate((element) => {
+    const probe = document.createElement("span");
+    probe.style.fontSize = "var(--ds-semantic-font-size-heading-section)";
+    document.body.append(probe);
+    const expected = getComputedStyle(probe).fontSize;
+    const actual = getComputedStyle(element).fontSize;
+    probe.remove();
+    return { actual, expected };
+  });
+  expect(headingFontSize.actual).toBe(headingFontSize.expected);
+
   const criteria = comparison.locator("[data-criterion-id]");
   const count = await criteria.count();
   for (let index = 0; index < count; index += 1) {
