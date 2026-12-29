@@ -1,0 +1,48 @@
+---
+import "./ItineraryCircuitPresentation.css";
+import EditorialSections from "../EditorialSections.astro";
+interface CircuitPlace { id: string; name: string; }
+interface EditorialItem { type: string; subject_refs?: Array<{ type: string; id: string }>; }
+interface Props {
+  id: string; title: string; durationLabel?: string; places: CircuitPlace[];
+  basePlaceIds: string[]; editorialItems: EditorialItem[];
+  domainRecords: Array<Record<string, any>>; media: Array<Record<string, any>>;
+  budgetItems: Array<Record<string, any>>; sections: Array<Record<string, any>>;
+}
+const { id, title, durationLabel, places, basePlaceIds, editorialItems, domainRecords, media, budgetItems, sections } = Astro.props as Props;
+const baseIds = new Set(basePlaceIds);
+const routeStops = places.filter((place) => !baseIds.has(place.id));
+const editorialForPlace = (placeId: string) => editorialItems.filter((item) =>
+  (item.subject_refs ?? []).some((ref) => ref.type === "Place" && ref.id === placeId));
+---
+<div class="itinerary-circuit-presentation" data-testid="itinerary-circuit-details" data-circuit-id={id}>
+  <section class="itinerary-circuit-presentation__route" aria-label="Sequência do circuito">
+    <div class="itinerary-circuit-presentation__route-heading">
+      <div><p class="itinerary-circuit-presentation__eyebrow">Percurso itinerante</p><h4>{title}</h4></div>
+      {durationLabel && <span>{durationLabel}</span>}
+    </div>
+    <ol class="itinerary-circuit-presentation__route-nodes" data-testid="circuit-route-path">
+      {places.map((place, index) => {
+        const isBase = baseIds.has(place.id);
+        return <li class:list={["itinerary-circuit-presentation__route-node", isBase && "itinerary-circuit-presentation__route-node--base", !isBase && "itinerary-circuit-presentation__route-node--stop"]} data-route-node={place.id} data-route-kind={isBase ? "base" : "stop"}>
+          <span class="itinerary-circuit-presentation__number">{isBase ? (index === 0 ? "A" : "D") : String(index).padStart(2, "0")}</span>
+          <strong>{place.name}</strong><small>{isBase ? "Cidade-base de origem/destino" : "Parada do circuito"}</small>
+        </li>;
+      })}
+    </ol>
+  </section>
+  <section class="itinerary-circuit-presentation__stops" aria-labelledby={`${id}-stops-title`} data-testid="circuit-stops">
+    <header class="itinerary-circuit-presentation__section-heading"><div><p class="itinerary-circuit-presentation__eyebrow">Experiências ao longo do percurso</p><h4 id={`${id}-stops-title`}>Paradas e atrações</h4></div></header>
+    <ol class="itinerary-circuit-presentation__stop-list">
+      {routeStops.map((place, index) => <li class="itinerary-circuit-presentation__stop" data-testid="circuit-stop" data-stop-id={place.id}>
+        <header class="itinerary-circuit-presentation__stop-header"><span class="itinerary-circuit-presentation__stop-eyebrow">Parada {String(index + 1).padStart(2, "0")}</span><h4>{place.name}</h4></header>
+        <div class="itinerary-circuit-presentation__attractions">
+          <EditorialSections items={editorialForPlace(place.id)} domainRecords={domainRecords} media={media} budgetItems={budgetItems} sections={sections} compactCityHeader={true} />
+        </div>
+      </li>)}
+    </ol>
+    <div data-testid="circuit-editorial-content">
+      <EditorialSections items={editorialItems} domainRecords={domainRecords} media={media} budgetItems={budgetItems} sections={sections} compactCityHeader={true} />
+    </div>
+  </section>
+</div>
