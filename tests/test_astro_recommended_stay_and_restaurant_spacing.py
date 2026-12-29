@@ -32,7 +32,8 @@ def test_astro_stay_uses_comparison_card_without_legacy_recommendation_surface()
 def test_stay_details_disclosure_is_anchored_at_the_bottom_of_the_shared_card():
     rule = STAY_CSS.split(".stay-card__more {", 1)[1].split("}", 1)[0]
 
-    assert "margin-top: auto" in rule
+    assert "margin-top: auto" not in rule
+    assert "margin-top: var(--ds-semantic-space-sm)" in rule
     assert "border-top:" in rule
 
 
@@ -48,8 +49,10 @@ def test_stays_are_sorted_by_editorial_classification_before_section_rendering()
 
 def test_stay_cards_use_the_shared_comparison_geometry_and_preserve_domain_details():
     assert ".comparison-card {" in COMPARISON_CSS
-    assert "min-height: 36rem" in COMPARISON_CSS
+    assert "min-height:" not in COMPARISON_CSS
     assert "height: 10rem" in COMPARISON_CSS
+    body_rule = COMPARISON_CSS.split(".comparison-card__body {", 1)[1].split("}", 1)[0]
+    assert "flex: 1" not in body_rule
     assert ".stay-card__photo" in STAY_CSS
     assert ".stay-card__more" in STAY_CSS
     assert "Preço, condições e detalhes da propriedade" in STAY
