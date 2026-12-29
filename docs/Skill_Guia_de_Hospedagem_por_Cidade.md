@@ -387,7 +387,7 @@ Na publicação Astro, `StayCard` é um componente semântico de hospedagem comp
 - Manter no `StayCard` o nome da propriedade, localização, prioridade de pesquisa, resumo de adequação e disclosure de preço, condições e detalhes.
 - Preservar integralmente as distinções entre prioridade, evidência, cotação, elegibilidade, disponibilidade, seleção e reserva. A composição visual não altera nenhum estado ou decisão.
 - O disclosure permanece acessível e mantém todas as informações de preço, unidade, privacidade, condições, fontes e pendências já fornecidas pelo registro.
-- As propriedades de uma mesma cidade-base são apresentadas em carrossel horizontal próprio, com rolagem por gesto/trackpad, teclado, snap previsível e controles acessíveis quando houver mais de um card. Em telas estreitas, manter cartões legíveis e impedir overflow da página.
+- As propriedades de uma mesma cidade-base são apresentadas em carrossel horizontal próprio, com rolagem por gesto/trackpad, teclado, snap previsível e controles acessíveis quando houver conteúdo além da área visível. Em telas estreitas, manter cartões legíveis e impedir overflow da página.
 - A ordem vem da prioridade explícita já definida pelo domínio; o renderer não infere nem modifica classificação. Não criar cards ou dados para preencher a coleção.
 - `ComparisonCard` fornece apenas a estrutura visual e slots. `StayCard` mantém conteúdo, estados e regras semânticas; `StaySection` organiza a coleção. Não reutilizar o componente de região como card de hospedagem.
 
