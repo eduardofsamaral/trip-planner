@@ -64,29 +64,25 @@ const hasProcedure = Boolean(procedureUrl && procedureLabel);
 
 <section
   class="astro-visa-card"
-  aria-label={`Requisitos de entrada para ${destination}`}
+  aria-labelledby="visa-card-title"
   data-testid="visa-card"
   data-visa-requirement={requirementState}
 >
   <header class="astro-visa-card__header">
-    <div>
-      <p class="astro-visa-card__eyebrow">Preparação · Documentos</p>
-      <h2>Visto e entrada — {destination}</h2>
-    </div>
+    <h3 id="visa-card-title">Visto e entrada — {destination}</h3>
     <ClassificationBadge label={presentation.label} tone={presentation.tone} />
   </header>
 
-  {(nationality || eligibility) && (
-    <p class="astro-visa-card__reconfirmation">
-      {nationality && <strong>Nacionalidade considerada: {nationality}. </strong>}
-      {eligibility}
-    </p>
-  )}
-
-  {processingTime && (
-    <p class="astro-visa-card__reconfirmation">
-      <strong>Prazo de processamento:</strong> {processingTime}
-    </p>
+  {(nationality || eligibility || processingTime) && (
+    <div class="astro-visa-card__metadata" data-testid="visa-metadata">
+      {nationality && (
+        <span><strong>Nacionalidade considerada:</strong> {nationality}.</span>
+      )}
+      {eligibility && <span>{eligibility}</span>}
+      {processingTime && (
+        <span><strong>Prazo de processamento:</strong> {processingTime}</span>
+      )}
+    </div>
   )}
 
   {facts.length > 0 && (
