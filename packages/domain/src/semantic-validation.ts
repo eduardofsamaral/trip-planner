@@ -153,8 +153,8 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     }
     const ordered = [...groupStages].sort((a, b) => Number(a.sequence) - Number(b.sequence));
     for (let i = 0; i < ordered.length; i++) {
-      if (Number(ordered[i]!.sequence) !== i + 1)
-        add("circuit-stage-sequence-gap", "blocking", `records[${ordered[i]!.id}].sequence`, "As etapas do circuito devem ter sequência contínua iniciada em 1.");
+      if (i > 0 && Number(ordered[i]!.sequence) !== Number(ordered[i - 1]!.sequence) + 1)
+        add("circuit-stage-sequence-gap", "blocking", `records[${ordered[i]!.id}].sequence`, "As etapas do circuito devem manter sequência contínua e crescente.");
       if (i > 0 && idOf(ordered[i - 1]!.to) !== idOf(ordered[i]!.from))
         add("circuit-stage-discontinuity", "blocking", `records[${ordered[i]!.id}]`, "A etapa não parte do destino da etapa anterior do circuito.");
     }

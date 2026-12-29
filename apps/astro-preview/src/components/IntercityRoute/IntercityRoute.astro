@@ -45,6 +45,7 @@ for (const item of items) {
 }
 const transferDuration = (transfer?: RouteItem) =>
   transfer?.facts?.find((fact) => fact.label === "Duração porta a porta") ??
+  transfer?.facts?.find((fact) => fact.label === "Duração estimada com paradas") ??
   transfer?.facts?.find((fact) => fact.label === "Duração do trecho");
 const transferSubtitle = (transfer?: RouteItem) => {
   const mode = transfer?.facts?.find((fact) => fact.label === "Modalidade")?.value;

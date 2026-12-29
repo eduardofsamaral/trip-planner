@@ -568,6 +568,9 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Apresentação:** tabela comparativa com modalidades simultaneamente visíveis, critérios padronizados e estado/recomendação junto ao nome. Descrição, conexões e limitações ficam em disclosure por modalidade. Em telas estreitas, cada linha se reorganiza em bloco legível sem ocultar opções. Custos mantêm moeda e escopo explícitos; avisos gerais não ocupam o cabeçalho.
 - **Propriedade CSS Astro:** `TransportComparison.css` é a única proprietária das classes `.astro-transport-*`. As antigas famílias `.transport-card*`, `.transport-options` e `.transport-option*` são exclusivas do markup Liquid e permanecem em `assets/main.scss`; não devem voltar a `editorial-contracts.css`.
 
+
+- **Circuitos itinerantes:** quando associados a uma RouteStage, são agrupamentos independentes das cidades-base e ocupam uma aba própria no mesmo tablist. A ordem das abas e dos painéis deve derivar da mesma sequência geográfica; o painel do circuito não deve ser renderizado dentro do loop ou da estrutura de uma cidade-base. Kom Ombo e Edfu, neste roteiro, são paradas de visita e não bases/pernoites.
+
 ### IntercityRoute — cartões do percurso geográfico
 
 - **Finalidade:** apresentar, em Percurso e mapa após o mapa, a sequência real de cidades-base, circuitos e conexões, com noites, ícones e informação logística resumida entre as bases.

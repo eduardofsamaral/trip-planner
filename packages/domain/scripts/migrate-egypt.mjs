@@ -95,10 +95,37 @@ function convert(raw) {
     ['Aswan', 'Luxor', 3, 'Trem diurno direto ou transfer rodoviário; alternativas em avaliação, sem modalidade selecionada.'],
     ['Luxor', 'Cairo', 1, 'Voo doméstico previsto; pernoite logístico antes do retorno internacional.'],
   ];
+  const circuitId = recordId('visit-group', 'aswan-luxor-circuit');
   stages.forEach((stage, index) => add({
     id: recordId('route-stage', String(index + 1).padStart(2, '0')), type: 'RouteStage',
-    sequence: index + 1, from: cities[stage[0]], to: cities[stage[1]], overnights: stage[2], notes: stage[3],
+    sequence: index + 1, from: cities[stage[0]], to: cities[stage[1]],
+    ...(index === 1 ? { group: trip('VisitGroup', circuitId) } : {}),
+    overnights: stage[2],
+    notes: index === 1
+      ? 'Preferência de planejamento: transfer privado rodoviário Aswan → Kom Ombo → Edfu → Luxor, com retirada na hospedagem, bagagem no veículo e desembarque na hospedagem em Luxor. Estimativa de 7–9 horas incluindo visitas; não programar atração com horário rígido na chegada. Sugestão, não contratação; confirmar cotação, guia, ingressos, permissões e horários.'
+      : stage[3],
   }));
+  add({
+    id: circuitId, type: 'VisitGroup', group_type: 'itinerary_circuit',
+    title: 'Aswan–Luxor via Kom Ombo e Edfu',
+    places: [cities.Aswan, cities.Luxor],
+    status_state: 'primary',
+    duration_label: '7–9 h · com visitas',
+    notes: 'Circuito itinerante rodoviário entre as hospedagens de Aswan e Luxor, com paradas para visitar os templos de Kom Ombo e Edfu. As duas localidades são paradas de visita, sem hospedagem ou pernoite.',
+    stage_refs: [trip('RouteStage', recordId('route-stage', '02'))],
+  });
+  add({
+    id: recordId('transport-leg', 'aswan-luxor'), type: 'TransportLeg', mode: 'transfer',
+    from: cities.Aswan, to: cities.Luxor, certainty: 'suggestion',
+    intermediate_stops: [
+      { name: 'Kom Ombo', purpose: 'Visita ao templo duplo de Sobek e Haroeris; Museu do Crocodilo opcional.' },
+      { name: 'Edfu', purpose: 'Visita ao Templo de Hórus.' },
+    ],
+    duration_with_stops_min_minutes: 420,
+    duration_with_stops_max_minutes: 540,
+    operational_alert: 'Confirmar a última entrada e o horário de visita de Edfu antes de definir a saída de Aswan.',
+    notes: 'Transfer privado rodoviário preferido no planejamento, com retirada na hospedagem em Aswan e desembarque na hospedagem em Luxor. Não contratado; guia, ingressos, permissões, preço e condições finais dependem de cotação.',
+  });
 
   const transferByDay = new Map([[7, transfers[0]], [11, transfers[1]], [14, transfers[2]]]);
   for (const day of days) {

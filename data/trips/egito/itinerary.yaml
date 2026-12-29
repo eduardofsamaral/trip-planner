@@ -60,7 +60,7 @@ records:
     title: Aswan → Luxor
     activity_type: transfer
     certainty: suggestion
-    notes: "Modalidade indicada: trem ou transfer."
+    notes: "Deslocamento preferencial: transfer privado rodoviário Aswan → Kom Ombo → Edfu → Luxor, com retirada na hospedagem de Aswan, bagagem no veículo e desembarque na hospedagem em Luxor. Estimativa preliminar de 7–9 horas incluindo as visitas; não programar atração com horário rígido na chegada. Guia, ingressos, permissões, preço, horários e operação dependem de cotação e reconfirmação."
   - id: egypt-2027:activity:day-12
     type: Activity
     title: "Margem leste: Karnak e Templo de Luxor"

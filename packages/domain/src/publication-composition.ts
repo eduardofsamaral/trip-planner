@@ -27,6 +27,7 @@ export interface PublicationVisitGroup {
 export interface PublicationRouteStage {
   id: string;
   sequence: number;
+  groupId?: string;
   from: PublicationPlace;
   to: PublicationPlace;
   overnights?: number;
@@ -355,6 +356,7 @@ export function composePublicationDocument(
     return {
       id: record.id,
       sequence: asNumber(record.sequence) ?? 0,
+      ...(asReference(record.group)?.type === "VisitGroup" ? { groupId: asReference(record.group)!.id } : {}),
       from,
       to,
       ...(asNumber(record.overnights) !== undefined ? { overnights: asNumber(record.overnights) } : {}),

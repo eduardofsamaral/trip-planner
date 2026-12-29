@@ -22,6 +22,7 @@ const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places,
   document;
 const tripHeader = trip as typeof trip & { summary?: string; subtitle?: string };
 const bases = visitGroups.filter((item) => item.groupType === "base");
+const itineraryCircuits = visitGroups.filter((item) => item.groupType === "itinerary_circuit");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
 const excursionOverviewItems = dayTrips.map((item) => ({
@@ -237,6 +238,22 @@ const visaValidityLabel = [visaValidity?.passport_validity, visaValidity?.stay]
 const transversalItems = editorialItems.filter((item) =>
   ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)),
 );
+const orderedNavigationItems = routeStages
+  .flatMap((stage) => {
+    const fromBase = bases.find((base) => base.places.some((place) => place.id === stage.from.id));
+    const toBase = bases.find((base) => base.places.some((place) => place.id === stage.to.id));
+    const group = stage.groupId
+      ? itineraryCircuits.find((item) => item.id === stage.groupId)
+      : undefined;
+    return [
+      ...(fromBase ? [{ kind: "base" as const, id: fromBase.id, title: fromBase.title }] : []),
+      ...(group ? [{ kind: "circuit" as const, id: group.id, title: group.title }] : []),
+      ...(toBase ? [{ kind: "base" as const, id: toBase.id, title: toBase.title }] : []),
+    ];
+  })
+  .filter(
+    (item, index, items) => items.findIndex((candidate) => candidate.id === item.id) === index,
+  );
 const cityBasePanels = bases.map((base) => {
   const basePlaceId = base.places[0]?.id;
   const city =
@@ -522,6 +539,7 @@ const transportOptionGroups = domainRecords
       return {
         id: String(option.id),
         mode: modeLabels[String(option.mode)] ?? String(option.mode),
+        modeCode: typeof option.mode === "string" ? option.mode : undefined,
         status: option.status as
           | "preferred"
           | "reference"
@@ -553,6 +571,7 @@ const transportOptionGroups = domainRecords
         bookingStatus:
           bookingLabels[String(option.booking_status)] ?? "Estado de reserva não informado",
         certainty: certaintyLabels[String(option.certainty)] ?? "Grau não informado",
+        certaintyCode: typeof option.certainty === "string" ? option.certainty : undefined,
         evidence,
       };
     });
@@ -653,7 +672,13 @@ const intercityRouteLegs = domainRecords
     const facts: Array<{ label: string; value: string }> = [];
     const mode = String(record.mode ?? "");
     if (transportModeLabels[mode]) {
-      facts.push({ label: "Modalidade", value: transportModeLabels[mode] });
+      facts.push({
+        label: "Modalidade",
+        value:
+          mode === "transfer" && Array.isArray(record.intermediate_stops)
+            ? "Transfer privado rodoviário"
+            : transportModeLabels[mode],
+      });
     }
     if (hasPublishableEvidence && typeof record.operator === "string" && record.operator.trim()) {
       facts.push({ label: "Operador", value: record.operator });
@@ -671,6 +696,24 @@ const intercityRouteLegs = domainRecords
           : record.duration_scope === "segment" && typeof record.duration_minutes === "number"
             ? record.duration_minutes
             : undefined;
+      if (
+        typeof record.duration_with_stops_min_minutes === "number" &&
+        typeof record.duration_with_stops_max_minutes === "number"
+      ) {
+        facts.push({
+          label: "Duração estimada com paradas",
+          value: `${Math.floor(record.duration_with_stops_min_minutes / 60)}–${Math.floor(record.duration_with_stops_max_minutes / 60)} h (com visitas)`,
+        });
+      }
+      if (Array.isArray(record.intermediate_stops) && record.intermediate_stops.length > 0) {
+        facts.push({
+          label: "Paradas",
+          value: record.intermediate_stops
+            .map((stop: { name?: string }) => stop.name)
+            .filter(Boolean)
+            .join(" · "),
+        });
+      }
       if (doorToDoorMinutes !== undefined) {
         facts.push({
           label: "Duração porta a porta",
@@ -796,6 +839,9 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
     },
   ];
 });
+const circuitTransportLeg = intercityRouteLegs.find(
+  (leg) => leg.fromId === "place:city:aswan" && leg.toId === "place:city:luxor",
+);
 const routeMapPoints = routeSequenceGroups.flatMap((group) => {
   const place = places.find((candidate) => candidate.id === group.places[0]?.id);
   if (!place?.coordinates) return [];
@@ -988,17 +1034,25 @@ const transportModeLabel = (value?: string) =>
           <section class="trip-route" aria-labelledby="bases-title">
             <div class="catalog-heading">
               <div>
-                <h2 id="bases-title">Cidades-base</h2>
+                <h2 id="bases-title">
+                  {itineraryCircuits.length > 0 ? "Cidades-base e circuito" : "Cidades-base"}
+                </h2>
                 <p>
-                  Selecione uma cidade-base para consultar seu contexto, atrações e experiências
-                  relacionadas.
+                  Selecione uma cidade-base ou circuito para consultar as experiências e os
+                  deslocamentos relacionados.
                 </p>
               </div>
             </div>
             <div data-tabs="city-navigation">
-              <div class="tabs__list" hidden role="tablist" aria-label="Cidades-base do roteiro">
-                {cityBasePanels.map((base, index) => {
-                  const tabId = base.id.split(":").pop();
+              <div
+                class="tabs__list"
+                hidden
+                role="tablist"
+                aria-label="Cidades-base e circuitos do roteiro"
+              >
+                {orderedNavigationItems.map((item, index) => {
+                  const tabId =
+                    item.kind === "base" ? item.id.split(":").pop() : "aswan-luxor-circuit";
                   return (
                     <button
                       class="tabs__tab"
@@ -1010,57 +1064,77 @@ const transportModeLabel = (value?: string) =>
                       aria-selected={index === 0 ? "true" : "false"}
                       tabindex={index === 0 ? 0 : -1}
                     >
-                      {base.title}
+                      {item.title}
                     </button>
                   );
                 })}
               </div>
-              {cityBasePanels.map((base, index) => {
-                const tabId = base.id.split(":").pop();
-                return (
-                  <section
-                    class="trip-city-section tabs__panel"
-                    id={`city-base-panel-${tabId}`}
-                    data-tab-panel={tabId}
-                    aria-labelledby={`city-base-tab-${tabId}`}
-                  >
-                    <header class="trip-city-chapter">
-                      <div class="trip-city-chapter__topline">
-                        <p class="trip-city-chapter__eyebrow">
-                          Cidade-base · {String(index + 1).padStart(2, "0")}
-                        </p>
-                        <span class="trip-city-chapter__nights">
-                          {base.overnightCount ?? 0} noites
-                        </span>
-                      </div>
-                      <div class="trip-city-chapter__identity">
-                        <div class="trip-city-chapter__copy">
-                          <h3>{base.title}</h3>
-                          <p>{base.notes}</p>
+              {orderedNavigationItems.map((item, index) => {
+                const tabId =
+                  item.kind === "base" ? item.id.split(":").pop() : "aswan-luxor-circuit";
+                if (item.kind === "base") {
+                  const base = cityBasePanels.find((candidate) => candidate.id === item.id);
+                  if (!base) return null;
+                  return (
+                    <section
+                      class="trip-city-section tabs__panel"
+                      role="tabpanel"
+                      id={`city-base-panel-${tabId}`}
+                      data-tab-panel={tabId}
+                      aria-labelledby={`city-base-tab-${tabId}`}
+                    >
+                      <header class="trip-city-chapter">
+                        <div class="trip-city-chapter__topline">
+                          <p class="trip-city-chapter__eyebrow">
+                            Cidade-base · {String(index + 1).padStart(2, "0")}
+                          </p>
+                          <span class="trip-city-chapter__nights">
+                            {base.overnightCount ?? 0} noites
+                          </span>
                         </div>
-                      </div>
-                    </header>
-                    {base.editorialItems.some((item) => item.type === "CityEditorial") && (
-                      <div data-testid="city-context">
-                        <EditorialSections
-                          items={base.editorialItems.filter(
-                            (item) => item.type === "CityEditorial",
-                          )}
-                          media={media as Array<Record<string, any>>}
-                          budgetItems={budgetItems as Array<Record<string, any>>}
-                          sections={publicationPlan.sections.filter(
-                            (section) => section.id === "city-context",
-                          )}
-                          domainRecords={domainRecords}
-                          compactCityHeader={true}
-                        />
-                      </div>
-                    )}
-                    {base.editorialItems.some((item) => item.type === "AttractionEditorial") && (
-                      <div data-testid="city-attractions">
-                        <EditorialSections
-                          items={base.editorialItems.filter(
-                            (item) => item.type === "AttractionEditorial",
+                        <div class="trip-city-chapter__identity">
+                          <div class="trip-city-chapter__copy">
+                            <h3>{base.title}</h3>
+                            <p>{base.notes}</p>
+                          </div>
+                        </div>
+                      </header>
+                      {base.editorialItems.some((item) => item.type === "CityEditorial") && (
+                        <div data-testid="city-context">
+                          <EditorialSections
+                            items={base.editorialItems.filter(
+                              (item) => item.type === "CityEditorial",
+                            )}
+                            media={media as Array<Record<string, any>>}
+                            budgetItems={budgetItems as Array<Record<string, any>>}
+                            sections={publicationPlan.sections.filter(
+                              (section) => section.id === "city-context",
+                            )}
+                            domainRecords={domainRecords}
+                            compactCityHeader={true}
+                          />
+                        </div>
+                      )}
+                      {base.editorialItems.some((item) => item.type === "AttractionEditorial") && (
+                        <div data-testid="city-attractions">
+                          <EditorialSections
+                            items={base.editorialItems.filter(
+                              (item) => item.type === "AttractionEditorial",
+                            )}
+                            media={media as Array<Record<string, any>>}
+                            budgetItems={budgetItems as Array<Record<string, any>>}
+                            sections={publicationPlan.sections.filter(
+                              (section) => section.id === "attractions",
+                            )}
+                            domainRecords={domainRecords}
+                            compactCityHeader={true}
+                          />
+                        </div>
+                      )}
+                      {excursionCardItems.some((item) => item.originId === base.places[0]?.id) && (
+                        <ExcursionCards
+                          items={excursionCardItems.filter(
+                            (item) => item.originId === base.places[0]?.id,
                           )}
                           media={media as Array<Record<string, any>>}
                           budgetItems={budgetItems as Array<Record<string, any>>}
@@ -1068,87 +1142,124 @@ const transportModeLabel = (value?: string) =>
                             (section) => section.id === "attractions",
                           )}
                           domainRecords={domainRecords}
-                          compactCityHeader={true}
                         />
+                      )}
+                      {base.editorialItems.some((item) => item.type === "FoodEditorial") && (
+                        <div data-testid="city-gastronomy">
+                          <EditorialSections
+                            items={base.editorialItems.filter(
+                              (item) => item.type === "FoodEditorial",
+                            )}
+                            media={media as Array<Record<string, any>>}
+                            budgetItems={budgetItems as Array<Record<string, any>>}
+                            sections={publicationPlan.sections.filter(
+                              (section) => section.id === "gastronomy",
+                            )}
+                            domainRecords={domainRecords}
+                            compactCityHeader={true}
+                          />
+                        </div>
+                      )}
+                      {base.editorialItems.some((item) => item.type === "RestaurantEditorial") && (
+                        <div data-testid="city-restaurants">
+                          <EditorialSections
+                            items={base.editorialItems.filter(
+                              (item) => item.type === "RestaurantEditorial",
+                            )}
+                            media={media as Array<Record<string, any>>}
+                            budgetItems={budgetItems as Array<Record<string, any>>}
+                            sections={publicationPlan.sections.filter(
+                              (section) => section.id === "restaurants",
+                            )}
+                            domainRecords={domainRecords}
+                            compactCityHeader={true}
+                          />
+                        </div>
+                      )}
+                      {base.regions.length > 0 && (
+                        <div data-testid="city-regions">
+                          <RegionSection regions={base.regions} />
+                        </div>
+                      )}
+                      {base.editorialItems.some((item) => item.type === "StayEditorial") && (
+                        <div data-testid="city-accommodation">
+                          <EditorialSections
+                            items={base.editorialItems.filter(
+                              (item) => item.type === "StayEditorial",
+                            )}
+                            media={media as Array<Record<string, any>>}
+                            budgetItems={budgetItems as Array<Record<string, any>>}
+                            sections={publicationPlan.sections.filter(
+                              (section) => section.id === "accommodation",
+                            )}
+                            domainRecords={domainRecords}
+                            compactCityHeader={true}
+                          />
+                        </div>
+                      )}
+                      {base.localTransport.length > 0 && (
+                        <div data-testid="city-local-transport">
+                          <TransportComparison
+                            title="Transporte local"
+                            titleLevel="h4"
+                            context="Modalidades para deslocamentos urbanos e acesso às atrações."
+                            options={base.localTransport}
+                            ariaLabel={`Opções de transporte local em ${base.title}`}
+                          />
+                        </div>
+                      )}
+                    </section>
+                  );
+                }
+                const circuit = itineraryCircuits.find((candidate) => candidate.id === item.id);
+                if (!circuit) return null;
+                return (
+                  <section
+                    class="trip-city-section tabs__panel"
+                    role="tabpanel"
+                    id={`city-base-panel-${tabId}`}
+                    data-tab-panel={tabId}
+                    aria-labelledby={`city-base-tab-${tabId}`}
+                    data-testid="itinerary-circuit-panel"
+                  >
+                    <header class="trip-city-chapter">
+                      <div class="trip-city-chapter__topline">
+                        <p class="trip-city-chapter__eyebrow">
+                          Circuito itinerante · {String(index + 1).padStart(2, "0")}
+                        </p>
+                        <span class="trip-city-chapter__nights">Sem pernoite próprio</span>
                       </div>
-                    )}
-                    {excursionCardItems.some((item) => item.originId === base.places[0]?.id) && (
-                      <ExcursionCards
-                        items={excursionCardItems.filter(
-                          (item) => item.originId === base.places[0]?.id,
-                        )}
-                        media={media as Array<Record<string, any>>}
-                        budgetItems={budgetItems as Array<Record<string, any>>}
-                        sections={publicationPlan.sections.filter(
-                          (section) => section.id === "attractions",
-                        )}
-                        domainRecords={domainRecords}
-                      />
-                    )}
-                    {base.editorialItems.some((item) => item.type === "FoodEditorial") && (
-                      <div data-testid="city-gastronomy">
-                        <EditorialSections
-                          items={base.editorialItems.filter(
-                            (item) => item.type === "FoodEditorial",
-                          )}
-                          media={media as Array<Record<string, any>>}
-                          budgetItems={budgetItems as Array<Record<string, any>>}
-                          sections={publicationPlan.sections.filter(
-                            (section) => section.id === "gastronomy",
-                          )}
-                          domainRecords={domainRecords}
-                          compactCityHeader={true}
-                        />
+                      <div class="trip-city-chapter__identity">
+                        <div class="trip-city-chapter__copy">
+                          <h3>{circuit.title}</h3>
+                          <p>{circuit.notes}</p>
+                        </div>
                       </div>
-                    )}
-                    {base.editorialItems.some((item) => item.type === "RestaurantEditorial") && (
-                      <div data-testid="city-restaurants">
-                        <EditorialSections
-                          items={base.editorialItems.filter(
-                            (item) => item.type === "RestaurantEditorial",
-                          )}
-                          media={media as Array<Record<string, any>>}
-                          budgetItems={budgetItems as Array<Record<string, any>>}
-                          sections={publicationPlan.sections.filter(
-                            (section) => section.id === "restaurants",
-                          )}
-                          domainRecords={domainRecords}
-                          compactCityHeader={true}
-                        />
-                      </div>
-                    )}
-                    {base.regions.length > 0 && (
-                      <div data-testid="city-regions">
-                        <RegionSection regions={base.regions} />
-                      </div>
-                    )}
-                    {base.editorialItems.some((item) => item.type === "StayEditorial") && (
-                      <div data-testid="city-accommodation">
-                        <EditorialSections
-                          items={base.editorialItems.filter(
-                            (item) => item.type === "StayEditorial",
-                          )}
-                          media={media as Array<Record<string, any>>}
-                          budgetItems={budgetItems as Array<Record<string, any>>}
-                          sections={publicationPlan.sections.filter(
-                            (section) => section.id === "accommodation",
-                          )}
-                          domainRecords={domainRecords}
-                          compactCityHeader={true}
-                        />
-                      </div>
-                    )}
-                    {base.localTransport.length > 0 && (
-                      <div data-testid="city-local-transport">
-                        <TransportComparison
-                          title="Transporte local"
-                          titleLevel="h4"
-                          context="Modalidades para deslocamentos urbanos e acesso às atrações."
-                          options={base.localTransport}
-                          ariaLabel={`Opções de transporte local em ${base.title}`}
-                        />
-                      </div>
-                    )}
+                    </header>
+                    <section class="trip-route" aria-label="Etapas e informações do circuito">
+                      <h4>Aswan → Kom Ombo → Edfu → Luxor</h4>
+                      <p>
+                        Transfer privado rodoviário preferido no planejamento, com retirada na
+                        hospedagem em Aswan e desembarque na hospedagem em Luxor. Kom Ombo e Edfu
+                        são paradas de visita, não cidades-base.
+                      </p>
+                      {(circuitTransportLeg?.facts ?? []).length > 0 && (
+                        <dl class="trip-circuit-facts">
+                          {(circuitTransportLeg?.facts ?? []).map((fact) => (
+                            <div>
+                              <dt>{fact.label}</dt>
+                              <dd>{fact.value}</dd>
+                            </div>
+                          ))}
+                        </dl>
+                      )}
+                      {circuitTransportLeg?.operationalAlert && (
+                        <p role="note">{circuitTransportLeg.operationalAlert}</p>
+                      )}
+                      <p>
+                        Modalidade sugerida; operador, cotação e contratação ainda não definidos.
+                      </p>
+                    </section>
                   </section>
                 );
               })}
