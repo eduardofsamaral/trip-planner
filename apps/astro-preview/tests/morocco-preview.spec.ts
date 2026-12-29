@@ -76,11 +76,11 @@ test.describe("Morocco Astro preview", () => {
       await expect(circuitPanel.getByTestId("itinerary-circuit-header")).toBeVisible();
       await expect(circuitPanel.getByTestId("itinerary-circuit-header")).toContainText("5 dias · 4 noites");
       await expect(circuitPanel.getByTestId("itinerary-circuit-header")).toContainText("Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez");
-      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial")).not.toContainText("Palácio Bahia");
-      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial")).not.toContainText("Palácio El Badi");
-      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial")).not.toContainText("Jardim Majorelle");
-      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial")).not.toContainText("Museu Al Batha");
-      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial")).not.toContainText("Bou Inania");
+      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Palácio Bahia" })).toHaveCount(0);
+      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Palácio El Badi" })).toHaveCount(0);
+      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Jardim Majorelle" })).toHaveCount(0);
+      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Museu Al Batha" })).toHaveCount(0);
+      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Bou Inania" })).toHaveCount(0);
       await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial")).toContainText("Dunas de Erg Chebbi");
       await expect(page.locator("#city-base-panel-fez").getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(0);
       await expect(page.getByTestId("excursion-card")).toHaveCount(2);
