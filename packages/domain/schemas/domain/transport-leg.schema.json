@@ -141,6 +141,36 @@
         "straight_line",
         "other"
       ]
+    },
+    "intermediate_stops": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "purpose"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "duration_with_stops_min_minutes": {
+      "type": "integer",
+      "exclusiveMinimum": 0
+    },
+    "duration_with_stops_max_minutes": {
+      "type": "integer",
+      "exclusiveMinimum": 0
     }
   },
   "allOf": [
@@ -194,6 +224,30 @@
             "properties": {
               "duration_scope": {}
             }
+          },
+          {
+            "required": [
+              "duration_with_stops_min_minutes"
+            ],
+            "properties": {
+              "duration_with_stops_min_minutes": {}
+            }
+          },
+          {
+            "required": [
+              "duration_with_stops_max_minutes"
+            ],
+            "properties": {
+              "duration_with_stops_max_minutes": {}
+            }
+          },
+          {
+            "required": [
+              "intermediate_stops"
+            ],
+            "properties": {
+              "intermediate_stops": {}
+            }
           }
         ]
       },
@@ -229,36 +283,36 @@
     {
       "if": {
         "required": [
-          "distance_km"
+          "duration_with_stops_min_minutes"
         ],
         "properties": {
-          "distance_km": {}
+          "duration_with_stops_min_minutes": {}
         }
       },
       "then": {
         "required": [
-          "distance_basis"
+          "duration_with_stops_max_minutes"
         ],
         "properties": {
-          "distance_basis": {}
+          "duration_with_stops_max_minutes": {}
         }
       }
     },
     {
       "if": {
         "required": [
-          "distance_basis"
+          "duration_with_stops_max_minutes"
         ],
         "properties": {
-          "distance_basis": {}
+          "duration_with_stops_max_minutes": {}
         }
       },
       "then": {
         "required": [
-          "distance_km"
+          "duration_with_stops_min_minutes"
         ],
         "properties": {
-          "distance_km": {}
+          "duration_with_stops_min_minutes": {}
         }
       }
     }
