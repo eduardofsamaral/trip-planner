@@ -1,6 +1,5 @@
 :root {
-  
-/* Primitivos: valores-base exclusivos da definição central de tokens. */
+  /* Primitivos: valores-base exclusivos da definição central de tokens. */
 
   --ds-primitive-color-ink: #24312f;
   --ds-primitive-color-muted: #4b5954;
@@ -49,8 +48,7 @@
   --ds-primitive-radius-lg: 18px;
   --ds-primitive-radius-pill: 999px;
 
-  
-/* Papéis semânticos: API consumida pelos componentes. */
+  /* Papéis semânticos: API consumida pelos componentes. */
 
   --ds-semantic-color-text-primary: var(--ds-primitive-color-ink);
   --ds-semantic-color-text-secondary: var(--ds-primitive-color-muted);
@@ -138,8 +136,7 @@
   --ds-semantic-focus-offset: 3px;
   --ds-semantic-motion-fast: 0.18s;
 
-  
-/* Tema Atlas: papéis consumidos por CSS e JavaScript. */
+  /* Tema Atlas: papéis consumidos por CSS e JavaScript. */
 
   --theme-map-route: var(--ds-semantic-color-accent);
   --theme-map-marker: var(--ds-semantic-color-accent-strong);
@@ -220,7 +217,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 .page-content > p > img {
   max-height: 440px;
   object-fit: cover;
-} 
+}
 
 .experience-region {
   margin: var(--ds-semantic-space-2xl) 0 var(--ds-semantic-space-xl);
@@ -399,7 +396,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   .tabs__panel + .tabs__panel {
     break-before: page;
   }
-} 
+}
 
 /* Acessibilidade: sobrescreve cinzas de baixo contraste herdados do tema Minima. */
 
