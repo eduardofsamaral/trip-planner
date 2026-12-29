@@ -1,5 +1,6 @@
 ---
 import ClassificationBadge from "../ClassificationBadge/ClassificationBadge.astro";
+import SectionHeading from "../SectionHeading/SectionHeading.astro";
 import "./SeasonalComparison.css";
 
 interface Props {
@@ -9,6 +10,7 @@ interface Props {
 
 const { comparison, evidence = [] } = Astro.props;
 const periods = Array.isArray(comparison.periods) ? comparison.periods : [];
+const comparisonScope = comparison.comparison_scope ?? {};
 const evidenceById = new Map(evidence.map((item) => [item.id, item]));
 const statusTone = (status: string) =>
   status === "positive" ? "positive" : status === "warning" ? "warning" : "neutral";
@@ -20,13 +22,13 @@ const statusTone = (status: string) =>
     aria-labelledby="seasonal-comparison-title"
     data-testid="seasonal-comparison"
   >
-    <header class="seasonal-comparison__header">
-      <h2 id="seasonal-comparison-title">{comparison.title ?? "Comparativo sazonal"}</h2>
-      <p>
-        {comparison.comparison_scope.party_size} pessoas · {comparison.scope.duration_days} dias ·{" "}
-        {comparison.scope.duration_nights} noites · saída e retorno por {comparison.scope.origin}
-      </p>
-    </header>
+    <div class="seasonal-comparison__header">
+      <SectionHeading
+        title={comparison.title ?? "Comparativo sazonal"}
+        id="seasonal-comparison-title"
+        subtitle={`${comparisonScope.party_size ?? "—"} pessoas · ${comparisonScope.duration_days ?? "—"} dias · ${comparisonScope.duration_nights ?? "—"} noites · saída e retorno por ${comparisonScope.origin ?? "—"}`}
+      />
+    </div>
     <div class="seasonal-comparison__periods">
       {periods.map((period: Record<string, any>) => (
         <article class="seasonal-period" data-period-id={period.id}>
@@ -38,61 +40,68 @@ const statusTone = (status: string) =>
             <p class="seasonal-period__window">{period.window}</p>
           </header>
           <div class="seasonal-period__criteria">
-            {period.criteria.map((criterion: Record<string, any>) => (
-              <section
-                class:list={["seasonal-criterion", `seasonal-criterion--${criterion.status}`]}
-                data-criterion-id={criterion.id}
-              >
-                <div class="seasonal-criterion__heading">
-                  <img
-                    src={`/trip-planner/assets/icons/${criterion.icon}`}
-                    alt=""
-                    aria-hidden="true"
-                    loading="lazy"
-                  />
-                  <h4>{criterion.title}</h4>
-                </div>
-                <p class="seasonal-criterion__summary">{criterion.summary}</p>
-                <p class="seasonal-criterion__basis">{criterion.basis}</p>
-                {criterion.status_label && (
-                  <ClassificationBadge
-                    label={criterion.status_label}
-                    tone={statusTone(criterion.status)}
-                  />
-                )}
-                {Array.isArray(criterion.evidence_refs) &&
-                  criterion.evidence_refs.map((reference: Record<string, any>) => {
-                    const source = evidenceById.get(reference.id);
-                    return source ? (
-                      <details class="seasonal-criterion__evidence">
-                        <summary>Fonte e verificação</summary>
-                        <p>{source.claim}</p>
-                        <ul>
-                          {(source.sources ?? []).map((url: string) => (
-                            <li>
-                              <a href={url} target="_blank" rel="noopener noreferrer">
-                                {new URL(url).hostname}
-                              </a>
-                            </li>
-                          ))}
-                        </ul>
-                        <p>
-                          {source.certainty
-                            ? `Natureza: ${source.certainty === "fact" ? "fato" : source.certainty === "estimate" ? "estimativa" : source.certainty} · `
-                            : ""}
-                          {source.observed_at
-                            ? `Consulta: ${source.observed_at.slice(0, 10)} · `
-                            : ""}
-                          {source.status === "needs_reconfirmation"
-                            ? "Reconfirmar antes da viagem"
-                            : source.status}
-                        </p>
-                        {source.notes && <p>{source.notes}</p>}
-                      </details>
-                    ) : null;
-                  })}
-              </section>
-            ))}
+            {period.criteria.map((criterion: Record<string, any>) => {
+              const criterionEvidence = (criterion.evidence_refs ?? [])
+                .map((reference: Record<string, any>) => evidenceById.get(reference.id))
+                .filter((source: Record<string, any> | undefined) => source);
+              return (
+                <section
+                  class:list={["seasonal-criterion", `seasonal-criterion--${criterion.status}`]}
+                  data-criterion-id={criterion.id}
+                >
+                  <div class="seasonal-criterion__heading">
+                    <img
+                      src={`/trip-planner/assets/icons/${criterion.icon}`}
+                      alt=""
+                      aria-hidden="true"
+                      loading="lazy"
+                    />
+                    <h4>{criterion.title}</h4>
+                  </div>
+                  <p class="seasonal-criterion__summary">{criterion.summary}</p>
+                  <p class="seasonal-criterion__basis">{criterion.basis}</p>
+                  {criterion.status_label && (
+                    <ClassificationBadge
+                      label={criterion.status_label}
+                      tone={statusTone(criterion.status)}
+                    />
+                  )}
+                  {criterionEvidence.length > 0 && (
+                    <details class="seasonal-criterion__evidence">
+                      <summary>Fonte e verificação</summary>
+                      {criterionEvidence.map((source: Record<string, any>) => (
+                        <div class="seasonal-criterion__source">
+                          <p>{source.claim}</p>
+                          {(source.sources ?? []).length > 0 && (
+                            <ul>
+                              {(source.sources ?? []).map((url: string) => (
+                                <li>
+                                  <a href={url} target="_blank" rel="noopener noreferrer">
+                                    {new URL(url).hostname}
+                                  </a>
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                          <p>
+                            {source.certainty
+                              ? `Natureza: ${source.certainty === "fact" ? "fato" : source.certainty === "estimate" ? "estimativa" : source.certainty} · `
+                              : ""}
+                            {source.observed_at
+                              ? `Consulta: ${source.observed_at.slice(0, 10)} · `
+                              : ""}
+                            {source.status === "needs_reconfirmation"
+                              ? "Reconfirmar antes da viagem"
+                              : source.status}
+                          </p>
+                          {source.notes && <p>{source.notes}</p>}
+                        </div>
+                      ))}
+                    </details>
+                  )}
+                </section>
+              );
+            })}
           </div>
         </article>
       ))}

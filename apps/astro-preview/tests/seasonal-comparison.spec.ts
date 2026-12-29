@@ -47,3 +47,28 @@ test("presents seasonal periods in parallel cards with aligned criteria", async 
   const overflow = await comparison.evaluate((element) => element.scrollWidth > element.clientWidth);
   expect(overflow).toBe(false);
 });
+
+test("uses the shared section heading and groups all evidence in one disclosure per criterion", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto("egito/");
+
+  const comparison = page.getByTestId("seasonal-comparison");
+  const heading = comparison.locator(":scope > .seasonal-comparison__header > .atlas-section-heading");
+  await expect(heading.getByRole("heading", { name: "Comparativo sazonal", level: 2 })).toBeVisible();
+  await expect(heading).toHaveClass(/atlas-section-heading/);
+  await expect(heading).toContainText("2 pessoas · 16 dias · 13 noites · saída e retorno por Recife (REC)");
+
+  const criteria = comparison.locator("[data-criterion-id]");
+  const count = await criteria.count();
+  for (let index = 0; index < count; index += 1) {
+    const criterion = criteria.nth(index);
+    await expect(criterion.locator(":scope > details.seasonal-criterion__evidence")).toHaveCount(1);
+    await expect(criterion.locator("details.seasonal-criterion__evidence summary")).toHaveText("Fonte e verificação");
+  }
+
+  const calendarCriterion = comparison.locator('[data-criterion-id="calendar-operations"]').first();
+  const disclosure = calendarCriterion.locator(":scope > details.seasonal-criterion__evidence");
+  await expect(disclosure.locator(".seasonal-criterion__source")).toHaveCount(3);
+  await disclosure.locator("summary").click();
+  await expect(disclosure).toContainText("Natureza: estimativa");
+});
