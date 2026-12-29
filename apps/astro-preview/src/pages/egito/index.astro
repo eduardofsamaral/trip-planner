@@ -850,7 +850,7 @@ const transportModeLabel = (value?: string) =>
               role="tablist"
               aria-label="Cidades-base e circuitos do roteiro"
             >
-              <div class="tabs__list" hidden role="presentation">
+              <div class="tabs__list" hidden role="tablist" aria-label="Cidades-base e circuitos do roteiro">
                 {cityBasePanels.map((base, index) => {
                   const tabId = base.id.split(":").pop();
                   return (
@@ -868,12 +868,27 @@ const transportModeLabel = (value?: string) =>
                     </button>
                   );
                 })}
+                {itineraryCircuits.map((circuit) => (
+                  <button
+                    class="tabs__tab"
+                    id="city-base-tab-aswan-luxor-circuit"
+                    type="button"
+                    role="tab"
+                    data-tab-trigger="aswan-luxor-circuit"
+                    aria-controls="city-base-panel-aswan-luxor-circuit"
+                    aria-selected="false"
+                    tabindex={-1}
+                  >
+                    {circuit.title}
+                  </button>
+                ))}
               </div>
               {cityBasePanels.map((base, index) => {
                 const tabId = base.id.split(":").pop();
                 return (
                   <section
                     class="trip-city-section tabs__panel"
+                    role="tabpanel"
                     id={`city-base-panel-${tabId}`}
                     data-tab-panel={tabId}
                     aria-labelledby={`city-base-tab-${tabId}`}
@@ -1007,20 +1022,6 @@ const transportModeLabel = (value?: string) =>
                   </section>
                 );
               })}
-              {itineraryCircuits.map((circuit) => (
-                <button
-                  class="tabs__tab"
-                  id="city-base-tab-aswan-luxor-circuit"
-                  type="button"
-                  role="tab"
-                  data-tab-trigger="aswan-luxor-circuit"
-                  aria-controls="city-base-panel-aswan-luxor-circuit"
-                  aria-selected="false"
-                  tabindex={-1}
-                >
-                  {circuit.title}
-                </button>
-              ))}
             </div>
             {itineraryCircuits.map((circuit, index) => (
               <section
