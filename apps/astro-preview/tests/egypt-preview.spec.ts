@@ -74,15 +74,6 @@ test("renders canonical Egypt data using the existing site design system", async
     );
     return iconLoadStates.length === 7 && iconLoadStates.every((icon) => icon.complete && icon.width > 0);
   }).toBe(true);
-  const circuitTab = page.getByRole("tab", { name: "Aswan–Luxor via Kom Ombo e Edfu" });
-  await expect(circuitTab).toBeVisible();
-  await circuitTab.click();
-  const circuitPanel = page.getByRole("tabpanel", { name: "Aswan–Luxor via Kom Ombo e Edfu" });
-  await expect(circuitPanel).toBeVisible();
-  await expect(circuitPanel).toContainText("Aswan → Kom Ombo → Edfu → Luxor");
-  await expect(circuitPanel).toContainText("Sem pernoite próprio");
-  await expect(circuitPanel).toContainText("Transfer privado rodoviário");
-  await expect(circuitPanel).toContainText("7–9 h (com visitas)");
   await page.getByRole("tab", { name: "Cairo/Gizé", exact: true }).click();
   const cairoBase = page.getByRole("tabpanel", { name: "Cairo/Gizé" });
   await expect(cairoBase.getByTestId("city-context")).toBeVisible();
@@ -620,6 +611,58 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(bodyText).not.toContain("{% capture");
 
   await page.screenshot({ path: "test-results/egypt-desktop.png", fullPage: true });
+});
+
+
+test("navigates independently between city bases and the Aswan–Luxor itinerary circuit", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto("egito/");
+
+  const tablist = page.getByRole("tablist", { name: "Cidades-base e circuitos do roteiro" });
+  await expect(tablist.getByRole("tab")).toHaveCount(4);
+  await expect(page.locator("[data-tab-panel][role='tabpanel']")).toHaveCount(4);
+
+  const circuitTab = tablist.getByRole("tab", { name: "Aswan–Luxor via Kom Ombo e Edfu", exact: true });
+  await expect(circuitTab).toBeVisible();
+  await circuitTab.click();
+
+  const circuitPanel = page.getByRole("tabpanel", { name: "Aswan–Luxor via Kom Ombo e Edfu", exact: true });
+  await expect(circuitPanel).toBeVisible();
+  await expect(circuitPanel).toContainText("Aswan → Kom Ombo → Edfu → Luxor");
+  await expect(circuitPanel).toContainText("Sem pernoite próprio");
+
+  for (const city of ["Cairo/Gizé", "Aswan", "Luxor"]) {
+    const cityTab = tablist.getByRole("tab", { name: city, exact: true });
+    await cityTab.click();
+    await expect(page.getByRole("tabpanel", { name: city, exact: true })).toBeVisible();
+  }
+
+  await expect(page.locator("#city-base-panel-aswan-luxor-circuit")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-aswan-luxor-circuit .city-editorial-context")).toHaveCount(0);
+});
+
+test("presents the Aswan–Luxor transfer consistently in circuit and intercity transport views", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto("egito/");
+
+  const routeTransfer = page.getByTestId("intercity-route").getByTestId("route-transfer-caption").nth(1);
+  await expect(routeTransfer).toContainText("Aswan → Luxor");
+  await expect(routeTransfer).toContainText("Transfer privado rodoviário");
+  await expect(routeTransfer).toContainText("Sugestão");
+  await expect(routeTransfer).toContainText("7–9 h (com visitas)");
+  await expect(routeTransfer).toContainText("Kom Ombo · Edfu");
+  await expect(routeTransfer).toContainText("Confirmar a última entrada e o horário de visita de Edfu");
+  await expect(routeTransfer).not.toContainText(/a informar|reservado|contratado/i);
+
+  const transportCard = page.getByTestId("intercity-transport").getByTestId("intercity-transport-card").nth(1);
+  await expect(transportCard).toHaveAttribute("data-certainty", "suggestion");
+  await expect(transportCard).toHaveAttribute("data-transport-mode", "transfer");
+  await expect(transportCard).toContainText("Aswan");
+  await expect(transportCard).toContainText("Luxor");
+  await expect(transportCard).toContainText("Kom Ombo");
+  await expect(transportCard).toContainText("Edfu");
+  await expect(transportCard).toContainText("7–9 h");
+  await expect(transportCard).not.toContainText(/reservado|contratado/i);
 });
 
 test("remains usable on a narrow mobile viewport without horizontal overflow", async ({ page }) => {
