@@ -556,7 +556,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
   const mapToTransfers = await page.locator(".trip-map").evaluate((map) => map.parentElement?.parentElement?.innerText ?? "");
   expect(mapToTransfers.indexOf("Percurso e mapa")).toBeLessThan(mapToTransfers.indexOf("Deslocamento entre etapas"));
-  await expect(page.getByRole("heading", { name: "Cidades-base", exact: true })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Cidades-base e circuito", exact: true })).toBeVisible();
   const templateOrder = await page.locator("[data-template-section]").evaluateAll((nodes) => nodes.map((node) => node.getAttribute("data-template-section")));
   expect(templateOrder).toEqual(["opening", "route", "groups", "seasonality", "transversal", "execution", "budget", "preparation", "sources", "diagnostics"]);
   await expect(page.locator('[data-template-section="route"] .trip-map')).toHaveCount(1);
