@@ -240,6 +240,8 @@ test("renders canonical Egypt data using the existing site design system", async
     };
   });
   expect(imageAndHeaderGeometry.headerMarginTop).toBe(0);
+  expect(imageAndHeaderGeometry.cardPaddingTop).toBe(0);
+  expect(imageAndHeaderGeometry.imageTop - imageAndHeaderGeometry.cardTop).toBeLessThanOrEqual(1);
   expect(imageAndHeaderGeometry.headerTop).toBeGreaterThanOrEqual(imageAndHeaderGeometry.imageBottom);
   expect(imageAndHeaderGeometry.headerTop - imageAndHeaderGeometry.imageBottom).toBeLessThanOrEqual(1);
   const leadImage = firstAttraction.locator(".experience-card__photo img");
@@ -601,12 +603,17 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
   const mobileSpacing = await mobileAttraction.evaluate((card) => {
     const image = card.querySelector(":scope > .experience-card__photo")!;
     const header = card.querySelector(":scope > .experience-card__header")!;
+    const cardStyle = getComputedStyle(card);
     return {
       gap: header.getBoundingClientRect().top - image.getBoundingClientRect().bottom,
       marginTop: Number.parseFloat(getComputedStyle(header).marginTop),
+      paddingTop: Number.parseFloat(cardStyle.paddingTop),
+      imageOffsetTop: image.getBoundingClientRect().top - card.getBoundingClientRect().top,
     };
   });
   expect(mobileSpacing.marginTop).toBe(0);
+  expect(mobileSpacing.paddingTop).toBe(0);
+  expect(mobileSpacing.imageOffsetTop).toBeLessThanOrEqual(1);
   expect(mobileSpacing.gap).toBeLessThanOrEqual(1);
   const list = mobileAttraction.locator(".experience-card__detail ul").first();
   if (await list.count()) {
