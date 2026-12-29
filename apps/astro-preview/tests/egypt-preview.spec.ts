@@ -388,7 +388,7 @@ test("renders canonical Egypt data using the existing site design system", async
     { item: "base", hasTransfer: false },
     { item: "base", hasTransfer: true },
     { item: "base", hasTransfer: true },
-    { item: "connection", hasTransfer: false },
+    { item: "connection", hasTransfer: true },
   ]);
   await expect(page.locator(".food-card")).toHaveCount(6);
   await expect(page.locator(".restaurant-card")).toHaveCount(3);
