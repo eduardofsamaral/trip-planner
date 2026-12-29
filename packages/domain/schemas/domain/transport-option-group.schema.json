@@ -306,9 +306,9 @@
               "scope": {
                 "const": "trip"
               }
-            }
-          },
-          "direction": {}
+            },
+            "type": "object"
+          }
         }
       }
     },
@@ -334,9 +334,6 @@
           "required": [
             "route_stage_ref"
           ]
-        },
-        "properties": {
-          "route_stage_ref": {}
         }
       }
     }
