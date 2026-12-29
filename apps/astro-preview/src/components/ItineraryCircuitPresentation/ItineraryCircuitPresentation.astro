@@ -29,6 +29,7 @@ const {
   places,
   basePlaceIds,
   editorialItems,
+  editorialPlaceIdsByStop,
   domainRecords,
   media,
   budgetItems,
@@ -36,10 +37,14 @@ const {
 } = Astro.props as Props;
 const baseIds = new Set(basePlaceIds);
 const routeStops = places.filter((place) => !baseIds.has(place.id));
-const editorialForPlace = (placeId: string) =>
-  editorialItems.filter((item) =>
-    (item.subject_refs ?? []).some((ref) => ref.type === "Place" && ref.id === placeId),
+const editorialForPlace = (placeId: string) => {
+  const associatedPlaceIds = new Set(editorialPlaceIdsByStop[placeId] ?? [placeId]);
+  return editorialItems.filter((item) =>
+    (item.subject_refs ?? []).some(
+      (ref) => ref.type === "Place" && associatedPlaceIds.has(ref.id),
+    ),
   );
+};
 ---
 
 <div
