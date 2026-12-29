@@ -586,11 +586,11 @@ records:
 
   - id: egypt-2027:media-asset:aswan-luxor-circuit
     type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_temple_of_Edfu.jpg?width=1200
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Temple%20of%20Edfu%2C%20Pylon%2C%20Gate%2C%20Egypt.jpg?width=1200
     media_type: image
-    credit: Dmitri tissot
-    license: CC BY-SA 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Egyptian_temple_of_Edfu.jpg
+    credit: Vyacheslav Argenberg
+    license: CC BY 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Temple_of_Edfu,_Pylon,_Gate,_Egypt.jpg
     alt_default: Fachada do Templo de Hórus em Edfu, parada do circuito entre Aswan e Luxor
   - id: egypt-2027:media-usage:aswan-luxor-circuit
     type: MediaUsage
