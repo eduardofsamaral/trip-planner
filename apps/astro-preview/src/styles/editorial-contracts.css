@@ -214,162 +214,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 .page-content > p > img {
   max-height: 440px;
   object-fit: cover;
-}
+}/* Tabela editorial de ingressos e custos */
 
-/* Tabela editorial de ingressos e custos */
-.ticket-reference {
-  margin: 2rem 0;
-  padding: clamp(1rem, 2.4vw, 1.5rem);
-  border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: 18px;
-  background: var(--ds-semantic-color-surface-card);
-  box-shadow: 0 8px 24px rgba(25, 35, 30, 0.045);
-}
-.ticket-reference > h4 {
-  margin: 0 0 0.65rem;
-  font-family: var(--ds-semantic-font-family-display);
-  font-size: clamp(1.45rem, 2.5vw, 1.8rem);
-}
-.ticket-reference__intro {
-  max-width: 90ch;
-  margin: 0 0 1.1rem;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-md);
-  line-height: 1.65;
-}
-.ticket-reference__table-wrap {
-  max-width: 100%;
-  overflow-x: auto;
-  border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: 12px;
-  scrollbar-width: thin;
-}
-.ticket-reference__table-wrap table {
-  width: 100%;
-  min-width: 700px;
-  margin: 0;
-  border-collapse: separate;
-  border-spacing: 0;
-  font-size: 0.88rem;
-  line-height: 1.5;
-}
-.ticket-reference__table-wrap th,
-.ticket-reference__table-wrap td {
-  padding: 0.8rem 0.9rem;
-  border: 0;
-  border-bottom: 1px solid var(--ds-semantic-color-border-subtle);
-  text-align: left;
-  vertical-align: middle;
-}
-.ticket-reference__table-wrap thead th {
-  color: var(--ds-semantic-color-text-primary);
-  background: #efeee8;
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.045em;
-  text-transform: uppercase;
-}
-.ticket-reference__table-wrap tbody tr:nth-child(even) {
-  background: rgba(120, 125, 110, 0.045);
-}
-.ticket-reference__table-wrap tbody tr:last-child td {
-  border-bottom: 0;
-}
-.ticket-reference__table-wrap th:nth-child(2),
-.ticket-reference__table-wrap td:nth-child(2) {
-  width: 175px;
-  text-align: right;
-  font-variant-numeric: tabular-nums;
-}
-.ticket-reference__table-wrap td:nth-child(2) strong {
-  display: block;
-  color: var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent));
-  font-size: var(--ds-semantic-font-size-lg);
-  white-space: nowrap;
-}
-.ticket-status {
-  display: block;
-  width: fit-content;
-  align-items: center;
-  margin-top: 0.28rem;
-  padding: 0.18rem 0.48rem;
-  border: 1px solid transparent;
-  border-radius: 999px;
-  font-size: 0.66rem;
-  font-weight: 750;
-  line-height: 1.35;
-  white-space: nowrap;
-}
-.ticket-status--published {
-  color: #35624e;
-  background: #e8f1eb;
-  border-color: #d0e2d5;
-}
-.ticket-status--pending {
-  color: #805a1b;
-  background: #f6efdc;
-  border-color: #eadcb8;
-}
-.ticket-reference__warning {
-  margin: 1.15rem 0 0;
-  padding: 1rem 1.1rem;
-  border: 1px solid #eadcb8;
-  border-left: 4px solid #b48737;
-  border-radius: 11px;
-  background: #faf5e8;
-  color: #594a2d;
-}
-.ticket-reference__warning p {
-  margin: 0;
-}
-.ticket-reference__warning-title {
-  margin-bottom: 0.45rem !important;
-  color: #76551d;
-  font-weight: 800;
-}
-.ticket-reference__warning-note {
-  margin-top: 0.55rem !important;
-  font-size: 0.82rem;
-  line-height: 1.5;
-}
-.ticket-reference__sources {
-  margin-top: 1rem;
-  padding-top: 0.85rem;
-  border-top: 1px solid var(--ds-semantic-color-border-subtle);
-  font-size: 0.82rem;
-}
-.ticket-reference__sources p {
-  margin: 0 0 0.35rem;
-}
-.ticket-reference__sources ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--ds-semantic-space-xs) var(--ds-semantic-space-xl);
-  margin: 0;
-  padding-left: 1.1rem;
-}
-.ticket-reference__sources a {
-  text-underline-offset: 0.18em;
-}
-@media (max-width: 640px) {
-  .ticket-reference {
-    padding: 0.85rem;
-  }
-  .ticket-reference__table-wrap table {
-    min-width: 660px;
-    font-size: 0.82rem;
-  }
-  .ticket-reference__table-wrap th,
-  .ticket-reference__table-wrap td {
-    padding: 0.68rem 0.7rem;
-  }
-  .ticket-reference__warning {
-    padding: 0.85rem;
-  }
-  .ticket-reference__sources ul {
-    display: block;
-  }
-}
 .experience-region {
   margin: var(--ds-semantic-space-2xl) 0 var(--ds-semantic-space-xl);
   padding: var(--ds-semantic-space-2xs) 0 var(--ds-semantic-space-sm) var(--ds-semantic-space-md);
@@ -411,8 +257,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
     scroll-behavior: auto;
   }
   *,
-  *::before,
-  *::after {
+*::before,
+*::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
   }
@@ -453,114 +299,15 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 
 /* Restaurantes: estrutura e estilos próprios; apenas tokens semânticos são compartilhados. */
 
-/* Painéis visuais de síntese: bases, voos, circuito, custos e contatos. */
-.trip-summary-grid {
+/* Painéis visuais de síntese: bases,
+voos,
+circuito {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 0.7rem;
   margin: 0.85rem 0 1rem;
-}
-.trip-summary-card {
-  min-width: 0;
-  padding: 0.9rem 1rem;
-  border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-lg);
-  background: var(--ds-semantic-color-surface-card);
-}
-.trip-summary-card__number {
-  display: inline-block;
-  color: var(--ds-semantic-color-accent-strong);
-  font-size: 1.8rem;
-  font-weight: var(--ds-semantic-font-weight-extrabold);
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
-}
-.trip-summary-card__unit {
-  margin-left: 0.35rem;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.75rem;
-}
-.trip-summary-card h5 {
-  margin: 0.45rem 0 0.3rem;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: 1rem;
-}
-.trip-summary-card p {
-  margin: 0.25rem 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.82rem;
-  line-height: 1.5;
-}
-.trip-summary-card__meta {
-  display: block;
-  margin-top: 0.55rem;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.7rem;
-  line-height: 1.45;
-}
-.trip-summary-total,
-.trip-summary-callout {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.4rem 0.9rem;
-  margin: 0.8rem 0;
-  padding: 0.85rem 1rem;
-  border-left: 3px solid var(--ds-semantic-color-accent-strong);
-  border-radius: 0 var(--ds-semantic-radius-md) var(--ds-semantic-radius-md) 0;
-  background: var(--ds-semantic-color-surface-soft);
-}
-.trip-summary-total strong,
-.trip-summary-callout strong {
-  color: var(--ds-semantic-color-text-primary);
-}
-.trip-summary-total span,
-.trip-summary-callout span {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.8rem;
-}
-.trip-summary-callout {
-  display: grid;
-  justify-content: stretch;
-}
-.trip-summary-callout--warning {
-  border-left-color: var(--ds-semantic-color-warning, #a56b25);
-}
-.trip-excursion-facts {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
-  gap: 0.5rem;
-  margin: 0.7rem 0;
-}
-.trip-excursion-facts span {
-  padding: 0.55rem;
-  border-radius: var(--ds-semantic-radius-sm);
-  background: var(--ds-semantic-color-surface-soft);
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.75rem;
-}
-.trip-excursion-facts strong {
-  display: block;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: 1rem;
-}
-@media (max-width: 680px) {
-  .flight-comparison,
-  .trip-summary-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-}
-
-/* Correções responsivas identificadas na revisão visual do roteiro do Egito */
-
+}/* Correções responsivas identificadas na revisão visual do roteiro do Egito */
 /* Linha secundária para títulos de seções transversais dos roteiros. */
-.trip-section-subtitle {
-  margin: -0.35rem 0 1.45rem;
-  color: var(--ds-semantic-color-text-secondary, #68736e);
-  font-size: 0.94rem;
-  line-height: 1.5;
-}
 
 /* Accommodation comparison cards — Cycle 3 */
 
@@ -569,9 +316,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 /* Revisão visual de bairros e hospedagem — Egito (dez/2026) */
 
 /* Bairros e hospedagem — leitura em três níveis:
-   comparação essencial visível, contexto opcional recolhível e ressalvas sempre expostas. */
-/* Alert: apresentação compartilhada; severidade e decisão vêm do domínio. */
-.atlas-alert {
+   comparação essencial visível {
   margin: var(--ds-semantic-space-md) 0 0;
   padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral);
@@ -582,54 +327,17 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   font-size: var(--ds-semantic-font-size-sm);
   line-height: var(--ds-semantic-line-height-body);
 }
-.atlas-alert__title {
-  display: block;
-  margin: 0 0 var(--ds-semantic-space-2xs);
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-extrabold);
-}
-.atlas-alert__content {
-  min-width: 0;
-  color: inherit;
-  overflow-wrap: anywhere;
-}
-.atlas-alert__content > :first-child {
-  margin-top: 0;
-}
-.atlas-alert__content > :last-child {
-  margin-bottom: 0;
-}
-.atlas-alert--warning {
-  border-color: var(--ds-semantic-color-border-warning);
-  border-left-color: var(--ds-semantic-color-text-warning-strong);
-  background: var(--ds-semantic-color-surface-warning);
-  color: var(--ds-semantic-color-text-warning);
-}
-.atlas-alert--warning .atlas-alert__title,
-.atlas-alert--critical .atlas-alert__title {
-  color: var(--ds-semantic-color-text-warning-strong);
-}
-.atlas-alert--critical {
-  border-width: var(--ds-semantic-border-width);
-  border-left-width: 4px;
-  border-color: var(--ds-semantic-color-border-danger);
-  border-left-color: var(--ds-semantic-color-text-danger);
-  background: var(--ds-semantic-color-surface-danger);
-  color: var(--ds-semantic-color-text-danger);
-}
-.atlas-alert--critical .atlas-alert__title {
-  color: var(--ds-semantic-color-text-danger);
-}
 
-/* Pratos e bebidas: lista gastronômica compacta, distinta das fichas de restaurantes. */
+/* Pratos e bebidas: lista gastronômica compacta,
+distinta das fichas de restaurantes. */
 
 /* O conteúdo do Egito mantém apenas o tamanho-base de leitura. */
 .trip-page--egypt .trip-content {
   font-size: var(--ds-semantic-font-size-body);
 }
 
-/* Restaurante: fallback discreto, chips compactos e cabeçalho alinhado à hospedagem. */
+/* Restaurante: fallback discreto,
+chips compactos e cabeçalho alinhado à hospedagem. */
 
 /* Hospedagem: composição compacta alinhada ao padrão dos cards de restaurantes. */
 
@@ -639,13 +347,14 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 
 /* InfoSection: apresentação migrada para o componente Astro. */
 
-/* Ícones de subseção: regra visual comum, seletores isolados por componente. */
+/* Ícones de subseção: regra visual comum,
+seletores isolados por componente. */
 
 /* StayCard: painéis práticos alinhados à linguagem das subseções de RestaurantCard. */
 
-/* Tabelas densas: rolagem horizontal localizada, acessível por teclado.
-   A largura mínima do conteúdo permanece na tabela, nunca no painel/documento. */
-.table-scroll {
+/* Tabelas densas: rolagem horizontal localizada,
+acessível por teclado.
+   A largura mínima do conteúdo permanece na tabela {
   display: block;
   width: 100%;
   min-width: 0;
@@ -654,19 +363,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   overflow-y: hidden;
   overscroll-behavior-x: contain;
   -webkit-overflow-scrolling: touch;
-}
-.table-scroll:focus,
-.table-scroll:focus-visible {
-  outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent-strong);
-  outline-offset: var(--ds-semantic-focus-offset);
-}
-.table-scroll > table {
-  width: max-content;
-  min-width: 100%;
-}
-.table-scroll > table {
-  width: max-content;
-  min-width: 100%;
 }
 
 /* Movimento reduzido: mantém estados e conteúdo sem animações não essenciais. */
@@ -754,146 +450,18 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
     display: none !important;
   }
   .tabs__panel,
-  .tabs__panel[hidden] {
+.tabs__panel[hidden] {
     display: block !important;
     break-inside: auto;
   }
   .tabs__panel + .tabs__panel {
     break-before: page;
   }
-}
-/* Visible keyboard focus for horizontally scrollable table regions. */
-.ticket-reference__table-wrap:focus-visible,
-.table-scroll:focus-visible {
-  outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent-strong);
-  outline-offset: var(--ds-semantic-focus-offset);
-}
+}/* Visible keyboard focus for horizontally scrollable table regions. */
 
 /* Acessibilidade: sobrescreve cinzas de baixo contraste herdados do tema Minima. */
 blockquote {
   color: var(--ds-semantic-color-text-secondary);
-}
-
-/* Comparativo sazonal — dois períodos em cards paralelos e critérios alinhados. */
-.seasonal-comparison {
-  margin: var(--ds-semantic-space-lg) 0;
-}
-.seasonal-comparison__grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--ds-semantic-space-md);
-}
-.seasonal-comparison__period {
-  min-width: 0;
-  padding: var(--ds-semantic-space-lg);
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-lg);
-  background: var(--ds-semantic-color-surface-card);
-}
-.seasonal-comparison__header {
-  margin-bottom: var(--ds-semantic-space-md);
-}
-.seasonal-comparison__header h3 {
-  margin: 0 0 var(--ds-semantic-space-xs);
-  color: var(--ds-semantic-color-accent-strong);
-}
-.seasonal-comparison__label {
-  display: inline-flex;
-  margin: 0 0 var(--ds-semantic-space-xs);
-  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
-  border-radius: var(--ds-semantic-radius-pill);
-  color: var(--ds-semantic-color-text-secondary);
-  background: var(--ds-semantic-color-surface-soft);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-semibold);
-}
-.seasonal-comparison__window {
-  margin: 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-sm);
-}
-.seasonal-comparison__items {
-  display: grid;
-  gap: var(--ds-semantic-space-sm);
-}
-.seasonal-comparison__item {
-  min-width: 0;
-  padding: var(--ds-semantic-space-md);
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-md);
-  background: var(--ds-semantic-color-surface-soft);
-}
-.seasonal-comparison__item--winner {
-  border-color: var(--ds-semantic-color-text-success);
-  background: var(--ds-semantic-color-surface-success);
-}
-.seasonal-comparison__item-heading {
-  display: flex;
-  align-items: center;
-  gap: var(--ds-semantic-space-sm);
-}
-.seasonal-comparison__item-heading img {
-  flex: 0 0 auto;
-  width: var(--ds-semantic-space-lg);
-  height: var(--ds-semantic-space-lg);
-}
-.seasonal-comparison__item-heading h4 {
-  margin: 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-sm);
-}
-.seasonal-comparison__item p {
-  margin: var(--ds-semantic-space-xs) 0 0;
-  font-size: var(--ds-semantic-font-size-sm);
-  line-height: var(--ds-semantic-line-height-body);
-}
-.seasonal-comparison__tag {
-  display: inline-flex;
-  align-items: center;
-  width: fit-content;
-  margin-top: var(--ds-semantic-space-sm);
-  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-pill);
-  color: var(--ds-semantic-color-text-secondary);
-  background: var(--ds-semantic-color-surface-card);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-semibold);
-  line-height: var(--ds-semantic-line-height-compact);
-}
-.seasonal-comparison__tag--positive {
-  color: var(--ds-semantic-color-text-success);
-  border-color: var(--ds-semantic-color-text-success);
-  background: var(--ds-semantic-color-surface-success);
-}
-.seasonal-comparison__tag--alternative {
-  color: var(--ds-semantic-color-text-secondary);
-  background: var(--ds-semantic-color-surface-soft);
-}
-.seasonal-comparison__tag--warning {
-  color: var(--ds-semantic-color-text-warning);
-  border-color: var(--ds-semantic-color-text-warning);
-  background: var(--ds-semantic-color-surface-warning);
-}
-.seasonal-comparison__decision {
-  margin-top: var(--ds-semantic-space-md);
-  padding: var(--ds-semantic-space-md);
-  border-left: var(--ds-semantic-border-width) solid var(--ds-semantic-color-accent);
-  border-radius: var(--ds-semantic-radius-md);
-  background: var(--ds-semantic-color-surface-soft);
-}
-.seasonal-comparison__decision p {
-  margin: 0;
-}
-.seasonal-comparison__sources {
-  margin: var(--ds-semantic-space-xs) 0 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-}
-@media (max-width: 680px) {
-  .seasonal-comparison__grid {
-    grid-template-columns: 1fr;
-  }
-}
+}/* Comparativo sazonal — dois períodos em cards paralelos e critérios alinhados. */
 
 /* StayCard: estados de pesquisa independentes e notas dos indicadores. */
