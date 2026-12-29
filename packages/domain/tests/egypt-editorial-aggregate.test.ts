@@ -272,7 +272,7 @@ describe("Egypt typed editorial aggregate", () => {
   it("reports all five PUBLIC blocks as fully structured", () => {
     const traceability = JSON.parse(read("data/trips/egito/editorial-traceability.json")) as {
       source: { sha256: string };
-      records: Array<{ source_block: number; publication: { eligible: boolean } }>;
+      records: Array<{ id: string; type: string; source_block: number; publication: { eligible: boolean } }>;
       coverage: {
         selected_public_blocks: number;
         fully_structured_public_blocks: number[];
