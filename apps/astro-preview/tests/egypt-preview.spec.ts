@@ -103,6 +103,10 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(cairoTransport.getByText(/por pessoa e viagem/)).toBeVisible();
   await expect(cairoTransport.getByText("Quando usar:", { exact: false }).first()).toBeVisible();
   await expect(cairoTransport.getByText("Limitações e cuidados", { exact: true }).first()).toBeVisible();
+  await expect(cairoTransport.locator(".astro-transport-option__metric dt")).toContainText(["Duração", "Custo", "Conforto", "Frequência", "Conexões e risco"]);
+  await expect(cairoTransport.locator(".astro-transport-option__metrics")).toHaveCount(5);
+  await expect(cairoTransport.locator(".astro-transport-option__criteria")).toHaveCount(0);
+  await expect(cairoTransport.locator(".astro-transport-option__when strong").first()).toHaveText("Quando usar:");
   const aswanTransport = page.locator("#city-base-panel-aswan").getByTestId("city-local-transport");
   const luxorTransport = page.locator("#city-base-panel-luxor").getByTestId("city-local-transport");
   await expect(aswanTransport.locator(".astro-transport-comparison__header h4")).toHaveCount(1);
