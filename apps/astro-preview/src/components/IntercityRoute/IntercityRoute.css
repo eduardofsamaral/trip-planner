@@ -260,11 +260,26 @@
   font-size: 0.625rem;
   line-height: 1.3;
 }
-.trip-bases--route--carousel .trip-base__media { position: relative; }
-.trip-bases--route--carousel .trip-base__media figcaption a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
-.trip-bases--route--carousel .trip-base__media--fallback { display: grid; place-items: center; color: var(--ds-semantic-color-text-secondary); font-size: 2rem; }
-.trip-bases--route--carousel .trip-base__content { padding: var(--ds-semantic-space-lg); }
-.trip-bases--route--carousel .trip-base--circuit { border-color: var(--ds-semantic-color-circuit); }
+.trip-bases--route--carousel .trip-base__media {
+  position: relative;
+}
+.trip-bases--route--carousel .trip-base__media figcaption a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.trip-bases--route--carousel .trip-base__media--fallback {
+  display: grid;
+  place-items: center;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: 2rem;
+}
+.trip-bases--route--carousel .trip-base__content {
+  padding: var(--ds-semantic-space-lg);
+}
+.trip-bases--route--carousel .trip-base--circuit {
+  border-color: var(--ds-semantic-color-circuit);
+}
 
 .trip-bases--route--carousel .trip-base__topline {
   display: flex;
