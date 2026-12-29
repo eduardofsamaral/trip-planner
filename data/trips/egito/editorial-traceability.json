@@ -3026,7 +3026,6 @@
         "id": "egypt-2027:editorial:saqqara-necropolis",
         "type": "AttractionEditorial",
         "source_file": "editorial/trips/egypt-2027/destinations/place-attraction-saqqara-necropolis.md",
-        "source_sha": "9441b5e7526bc8d13fb894b03d69109ac320166f29967570a51a84950df560cf",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -3116,13 +3115,13 @@
             "method": "editorial-frontmatter-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "9441b5e7526bc8d13fb894b03d69109ac320166f29967570a51a84950df560cf"
       },
       {
         "id": "egypt-2027:editorial:memphis-mit-rahina",
         "type": "AttractionEditorial",
         "source_file": "editorial/trips/egypt-2027/destinations/place-attraction-memphis-mit-rahina.md",
-        "source_sha": "89cefa5c8dd07bae116f0eefa86c9c0ed559613b72251851bc40d9fd8815af4f",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -3212,13 +3211,13 @@
             "method": "editorial-frontmatter-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "89cefa5c8dd07bae116f0eefa86c9c0ed559613b72251851bc40d9fd8815af4f"
       },
       {
         "id": "egypt-2027:editorial:kom-ombo-temple",
         "type": "AttractionEditorial",
         "source_file": "editorial/trips/egypt-2027/destinations/place-attraction-kom-ombo-temple.md",
-        "source_sha": "40b003a725e815de09a7c05f3729cb140c21528309ea3cb8d4351a0c6a74f252",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -3308,13 +3307,13 @@
             "method": "editorial-frontmatter-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "40b003a725e815de09a7c05f3729cb140c21528309ea3cb8d4351a0c6a74f252"
       },
       {
         "id": "egypt-2027:editorial:edfu-temple",
         "type": "AttractionEditorial",
         "source_file": "editorial/trips/egypt-2027/destinations/place-attraction-edfu-temple.md",
-        "source_sha": "f69a0fb0b3df1d4ddf275be75d5ef9b0ad908aec7a2255c76c5ef3afc2b3e785",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -3404,13 +3403,13 @@
             "method": "editorial-frontmatter-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "f69a0fb0b3df1d4ddf275be75d5ef9b0ad908aec7a2255c76c5ef3afc2b3e785"
       },
       {
         "id": "egypt-2027:editorial:dendera",
         "type": "AttractionEditorial",
         "source_file": "editorial/trips/egypt-2027/destinations/place-attraction-dendera.md",
-        "source_sha": "e3bfa5acc220e6ad53cc4df00db48c1ff192affb9185ae05b89fcd1d8630a082",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -3500,13 +3499,13 @@
             "method": "editorial-frontmatter-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "e3bfa5acc220e6ad53cc4df00db48c1ff192affb9185ae05b89fcd1d8630a082"
       },
       {
         "id": "egypt-2027:editorial:region-cairo-downtown-tahrir",
         "type": "RegionEditorial",
         "source_file": "data/trips/egito/regions.yaml",
-        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -3604,13 +3603,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74"
       },
       {
         "id": "egypt-2027:editorial:region-cairo-zamalek",
         "type": "RegionEditorial",
         "source_file": "data/trips/egito/regions.yaml",
-        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -3700,13 +3699,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74"
       },
       {
         "id": "egypt-2027:editorial:region-cairo-garden-city",
         "type": "RegionEditorial",
         "source_file": "data/trips/egito/regions.yaml",
-        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -3796,13 +3795,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74"
       },
       {
         "id": "egypt-2027:editorial:region-cairo-giza-gem",
         "type": "RegionEditorial",
         "source_file": "data/trips/egito/regions.yaml",
-        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -3892,13 +3891,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74"
       },
       {
         "id": "egypt-2027:editorial:region-cairo-heliopolis",
         "type": "RegionEditorial",
         "source_file": "data/trips/egito/regions.yaml",
-        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -3988,13 +3987,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74"
       },
       {
         "id": "egypt-2027:editorial:region-aswan-center-corniche",
         "type": "RegionEditorial",
         "source_file": "data/trips/egito/regions.yaml",
-        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -4084,13 +4083,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74"
       },
       {
         "id": "egypt-2027:editorial:region-aswan-elephantine",
         "type": "RegionEditorial",
         "source_file": "data/trips/egito/regions.yaml",
-        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -4180,13 +4179,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74"
       },
       {
         "id": "egypt-2027:editorial:region-aswan-west-bank",
         "type": "RegionEditorial",
         "source_file": "data/trips/egito/regions.yaml",
-        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -4276,13 +4275,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74"
       },
       {
         "id": "egypt-2027:editorial:region-aswan-south-center",
         "type": "RegionEditorial",
         "source_file": "data/trips/egito/regions.yaml",
-        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -4372,13 +4371,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74"
       },
       {
         "id": "egypt-2027:editorial:region-luxor-east-bank-center",
         "type": "RegionEditorial",
         "source_file": "data/trips/egito/regions.yaml",
-        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -4468,13 +4467,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74"
       },
       {
         "id": "egypt-2027:editorial:region-luxor-south-corniche",
         "type": "RegionEditorial",
         "source_file": "data/trips/egito/regions.yaml",
-        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -4564,13 +4563,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74"
       },
       {
         "id": "egypt-2027:editorial:region-luxor-karnak",
         "type": "RegionEditorial",
         "source_file": "data/trips/egito/regions.yaml",
-        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -4660,13 +4659,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74"
       },
       {
         "id": "egypt-2027:editorial:region-luxor-west-bank",
         "type": "RegionEditorial",
         "source_file": "data/trips/egito/regions.yaml",
-        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -4756,13 +4755,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74"
       },
       {
         "id": "egypt-2027:editorial:local-transport-cairo-gize",
         "type": "LocalTransportEditorial",
         "source_file": "data/trips/egito/local-transport.yaml",
-        "source_sha": "c1f1b61f2f23b13868ae87fb803febb35261352ae24f0557d7b253cbd5199578",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -4804,13 +4803,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "c1f1b61f2f23b13868ae87fb803febb35261352ae24f0557d7b253cbd5199578"
       },
       {
         "id": "egypt-2027:editorial:local-transport-aswan",
         "type": "LocalTransportEditorial",
         "source_file": "data/trips/egito/local-transport.yaml",
-        "source_sha": "c1f1b61f2f23b13868ae87fb803febb35261352ae24f0557d7b253cbd5199578",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -4852,13 +4851,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "c1f1b61f2f23b13868ae87fb803febb35261352ae24f0557d7b253cbd5199578"
       },
       {
         "id": "egypt-2027:editorial:local-transport-luxor",
         "type": "LocalTransportEditorial",
         "source_file": "data/trips/egito/local-transport.yaml",
-        "source_sha": "c1f1b61f2f23b13868ae87fb803febb35261352ae24f0557d7b253cbd5199578",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -4900,13 +4899,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "c1f1b61f2f23b13868ae87fb803febb35261352ae24f0557d7b253cbd5199578"
       },
       {
         "id": "egypt-2027:narrative-block:cultural-context",
         "type": "NarrativeBlock",
         "source_file": "data/trips/egito/preparation.yaml",
-        "source_sha": "3bd30869f51faff34c418a7d84293d839823a30898aaa02b156d9b7cbf2b7dca",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -4980,13 +4979,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "3bd30869f51faff34c418a7d84293d839823a30898aaa02b156d9b7cbf2b7dca"
       },
       {
         "id": "egypt-2027:narrative-block:etiquette-photography",
         "type": "NarrativeBlock",
         "source_file": "data/trips/egito/preparation.yaml",
-        "source_sha": "3bd30869f51faff34c418a7d84293d839823a30898aaa02b156d9b7cbf2b7dca",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -5060,13 +5059,13 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "3bd30869f51faff34c418a7d84293d839823a30898aaa02b156d9b7cbf2b7dca"
       },
       {
         "id": "egypt-2027:narrative-block:personal-security",
         "type": "NarrativeBlock",
         "source_file": "data/trips/egito/preparation.yaml",
-        "source_sha": "3bd30869f51faff34c418a7d84293d839823a30898aaa02b156d9b7cbf2b7dca",
         "field_provenance": {
           "type": {
             "source_range": {
@@ -5148,7 +5147,8 @@
             "method": "structured-yaml-field",
             "review_state": "mapped"
           }
-        }
+        },
+        "source_blob_sha": "3bd30869f51faff34c418a7d84293d839823a30898aaa02b156d9b7cbf2b7dca"
       }
     ],
     "field_provenance_mapping_status": "complete"
