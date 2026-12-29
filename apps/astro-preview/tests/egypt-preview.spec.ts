@@ -1165,7 +1165,13 @@ test("presents the Aswan–Luxor transfer consistently in circuit and intercity 
   );
   await expect(circuitCard.locator(".trip-base__content > p:not(.trip-base__breadcrumb)")).toHaveCount(0);
   await expect(routeTransfer.locator(".trip-base__transfer-label")).toHaveText("Deslocamento");
-  await expect(routeTransfer.locator(".trip-base__transfer-facts > div")).toHaveCount(3);
+  const transferFacts = routeTransfer.locator(".trip-base__transfer-facts > div");
+  await expect(transferFacts).toHaveCount(5);
+  await expect(routeTransfer).toContainText("Modalidade");
+  await expect(routeTransfer).toContainText("Duração estimada com paradas");
+  await expect(routeTransfer).toContainText("Paradas");
+  await expect(routeTransfer).toContainText("Tempo de condução");
+  await expect(routeTransfer).toContainText("Distância rodoviária");
   await expect(routeTransfer).toContainText("Transfer privado rodoviário");
   await expect(routeTransfer).toContainText("Tempo de condução");
   await expect(routeTransfer).toContainText("4 h");
