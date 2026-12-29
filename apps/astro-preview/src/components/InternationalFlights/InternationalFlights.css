@@ -21,7 +21,7 @@
   padding: var(--ds-semantic-space-md);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-md);
-  background: var(--ds-semantic-color-surface-subtle);
+  background: var(--ds-semantic-color-surface-soft);
 }
 .international-flights__leg-header {
   display: grid;
