@@ -1,5 +1,7 @@
 :root {
-  /* Primitivos: valores-base exclusivos da definição central de tokens. */
+  
+/* Primitivos: valores-base exclusivos da definição central de tokens. */
+
   --ds-primitive-color-ink: #24312f;
   --ds-primitive-color-muted: #4b5954;
   --ds-primitive-color-paper: #f7f6f2;
@@ -47,7 +49,9 @@
   --ds-primitive-radius-lg: 18px;
   --ds-primitive-radius-pill: 999px;
 
-  /* Papéis semânticos: API consumida pelos componentes. */
+  
+/* Papéis semânticos: API consumida pelos componentes. */
+
   --ds-semantic-color-text-primary: var(--ds-primitive-color-ink);
   --ds-semantic-color-text-secondary: var(--ds-primitive-color-muted);
   --ds-semantic-color-text-on-soft: var(--ds-primitive-color-text-on-soft);
@@ -134,7 +138,9 @@
   --ds-semantic-focus-offset: 3px;
   --ds-semantic-motion-fast: 0.18s;
 
-  /* Tema Atlas: papéis consumidos por CSS e JavaScript. */
+  
+/* Tema Atlas: papéis consumidos por CSS e JavaScript. */
+
   --theme-map-route: var(--ds-semantic-color-accent);
   --theme-map-marker: var(--ds-semantic-color-accent-strong);
   --theme-map-marker-fill: var(--ds-semantic-color-accent);
@@ -214,7 +220,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 .page-content > p > img {
   max-height: 440px;
   object-fit: cover;
-} /* Tabela editorial de ingressos e custos */
+} 
 
 .experience-region {
   margin: var(--ds-semantic-space-2xl) 0 var(--ds-semantic-space-xl);
@@ -297,75 +303,10 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   flex: 0 1 auto;
 }
 
-/* Restaurantes: estrutura e estilos próprios; apenas tokens semânticos são compartilhados. */
-
-/* Painéis visuais de síntese: bases,
-voos,
-circuito {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
-  gap: 0.7rem;
-  margin: 0.85rem 0 1rem;
-}/* Correções responsivas identificadas na revisão visual do roteiro do Egito */
-/* Linha secundária para títulos de seções transversais dos roteiros. */
-
-/* Accommodation comparison cards — Cycle 3 */
-
-/* Ciclo 3 — apresentação de regiões e hospedagens */
-
-/* Revisão visual de bairros e hospedagem — Egito (dez/2026) */
-
-/* Bairros e hospedagem — leitura em três níveis:
-   comparação essencial visível {
-  margin: var(--ds-semantic-space-md) 0 0;
-  padding: var(--ds-semantic-space-md) var(--ds-semantic-space-lg);
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral);
-  border-left: 3px solid var(--ds-semantic-color-text-secondary);
-  border-radius: var(--ds-semantic-radius-md);
-  background: var(--ds-semantic-color-surface-neutral);
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-sm);
-  line-height: var(--ds-semantic-line-height-body);
-}
-
-/* Pratos e bebidas: lista gastronômica compacta,
-distinta das fichas de restaurantes. */
-
-/* O conteúdo do Egito mantém apenas o tamanho-base de leitura. */
 .trip-page--egypt .trip-content {
   font-size: var(--ds-semantic-font-size-body);
 }
 
-/* Restaurante: fallback discreto,
-chips compactos e cabeçalho alinhado à hospedagem. */
-
-/* Hospedagem: composição compacta alinhada ao padrão dos cards de restaurantes. */
-
-/* Hospedagem: fontes junto à identificação e subseções recolhíveis no padrão dos restaurantes. */
-
-/* Variante highlight: ênfase informativa sem semântica de alerta. */
-
-/* InfoSection: apresentação migrada para o componente Astro. */
-
-/* Ícones de subseção: regra visual comum,
-seletores isolados por componente. */
-
-/* StayCard: painéis práticos alinhados à linguagem das subseções de RestaurantCard. */
-
-/* Tabelas densas: rolagem horizontal localizada,
-acessível por teclado.
-   A largura mínima do conteúdo permanece na tabela {
-  display: block;
-  width: 100%;
-  min-width: 0;
-  max-width: 100%;
-  overflow-x: auto;
-  overflow-y: hidden;
-  overscroll-behavior-x: contain;
-  -webkit-overflow-scrolling: touch;
-}
-
-/* Movimento reduzido: mantém estados e conteúdo sem animações não essenciais. */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -381,6 +322,7 @@ acessível por teclado.
 }
 
 /* General-purpose tabs primitive. Domain-specific wrappers provide labels and panels. */
+
 .tabs {
   min-width: 0;
 }
@@ -457,11 +399,10 @@ acessível por teclado.
   .tabs__panel + .tabs__panel {
     break-before: page;
   }
-} /* Visible keyboard focus for horizontally scrollable table regions. */
+} 
 
 /* Acessibilidade: sobrescreve cinzas de baixo contraste herdados do tema Minima. */
+
 blockquote {
   color: var(--ds-semantic-color-text-secondary);
-} /* Comparativo sazonal — dois períodos em cards paralelos e critérios alinhados. */
-
-/* StayCard: estados de pesquisa independentes e notas dos indicadores. */
+}
