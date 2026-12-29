@@ -343,7 +343,7 @@ test("renders canonical Egypt data using the existing site design system", async
     await expect(panel.locator(".city-editorial-context")).toHaveCount(1);
     await expect(panel.locator('[data-testid="editorial-group-CityEditorial"] > .catalog-heading h2')).toHaveText("Sobre a cidade");
   }
-  await page.getByRole("tab", { name: "Aswan" }).click();
+  await page.getByRole("tab", { name: "Aswan", exact: true }).click();
   await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
   await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toContainText("Núbia");
   await expect(page.getByTestId("editorial-group-CityEditorial")).toHaveCount(3);
@@ -352,7 +352,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("#city-base-panel-aswan").getByRole("heading", { name: "Sobre a cidade", exact: true })).toHaveCount(1);
   await expect(page.locator("#city-base-panel-aswan .city-editorial-context").locator("p")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-cairo-gize")).toBeHidden();
-  await page.getByRole("tab", { name: "Luxor" }).click();
+  await page.getByRole("tab", { name: "Luxor", exact: true }).click();
   await expect(page.locator("#city-base-panel-luxor")).toBeVisible();
   await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toContainText("antiga Tebas");
   await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toHaveCount(1);
@@ -979,7 +979,7 @@ test("presents the Aswan–Luxor transfer consistently in circuit and intercity 
 
 test("shows Dendera as an optional excursion inside Luxor without duplicating its summary", async ({ page }) => {
   await page.goto("egito/");
-  await page.getByRole("tab", { name: "Luxor" }).click();
+  await page.getByRole("tab", { name: "Luxor", exact: true }).click();
 
   const luxorPanel = page.locator("#city-base-panel-luxor");
   await expect(luxorPanel).toBeVisible();
