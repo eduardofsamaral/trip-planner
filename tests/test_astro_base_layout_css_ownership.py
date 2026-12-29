@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 LAYOUT = (ROOT / "apps/astro-preview/src/layouts/BaseLayout.astro").read_text(encoding="utf-8")
 LAYOUT_CSS = (ROOT / "apps/astro-preview/src/layouts/BaseLayout.css").read_text(encoding="utf-8")
 EDITORIAL_CSS = (ROOT / "apps/astro-preview/src/styles/editorial-contracts.css").read_text(encoding="utf-8")
-PREVIEW_CSS = (ROOT / "apps/astro-preview/src/styles/preview-components.css").read_text(encoding="utf-8")
+GLOBAL_CSS = (ROOT / "apps/astro-preview/src/styles/global.css").read_text(encoding="utf-8")
 
 
 class BaseLayoutCssOwnershipTests(unittest.TestCase):
@@ -47,8 +47,8 @@ class BaseLayoutCssOwnershipTests(unittest.TestCase):
         for selector in shell_selectors:
             with self.subTest(selector=selector, stylesheet="editorial-contracts.css"):
                 self.assertNotIn(selector, EDITORIAL_CSS)
-            with self.subTest(selector=selector, stylesheet="preview-components.css"):
-                self.assertNotIn(selector, PREVIEW_CSS)
+            with self.subTest(selector=selector, stylesheet="global.css"):
+                self.assertNotIn(selector, GLOBAL_CSS)
 
 
 if __name__ == "__main__":
