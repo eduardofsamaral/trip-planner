@@ -165,8 +165,19 @@ const routeIconByCity: Record<string, string> = {
   Rabat: "🏰",
   Casablanca: "🕌",
 };
+const routeImageByGroup: Record<string, string> = {
+  marrakech: "gallery-1",
+  "atlas-sahara": "gallery-3",
+  fez: "gallery-4",
+  rabat: "attraction-torre-hassan-e-mausoleu-de-mohammed-v",
+  casablanca: "gallery-5",
+};
 const intercityRouteItems = routeGroups.flatMap((group) => {
   const isCircuit = group.groupType === "itinerary_circuit";
+  const routeImageKey = routeImageByGroup[group.id.split(":").pop() ?? ""];
+  const routeImage = routeImageKey
+    ? media.find((item) => item.id.endsWith(":" + routeImageKey))
+    : undefined;
   const card = {
     kind: isCircuit ? ("circuit" as const) : ("base" as const),
     id: group.id,
@@ -174,6 +185,14 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
     meta: isCircuit ? "5 dias · 4 noites" : `${group.overnightCount ?? 0} noites`,
     description: group.notes,
     icon: isCircuit ? "🧭" : (routeIconByCity[group.title] ?? "📍"),
+    image: routeImage
+      ? {
+          src: routeImage.uri,
+          alt: routeImage.alt,
+          credit: routeImage.credit,
+          sourceUri: routeImage.sourceUri,
+        }
+      : undefined,
   };
   const transfer = intercityStages.find((stage) => stage.from.name === group.title);
   return transfer
