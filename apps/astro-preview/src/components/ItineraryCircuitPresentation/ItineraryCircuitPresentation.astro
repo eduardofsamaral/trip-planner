@@ -32,6 +32,7 @@ const editorialForPlace = (placeId: string) => editorialItems.filter((item) =>
     </ol>
   </section>
   <section class="itinerary-circuit-presentation__stops" aria-labelledby={`${id}-stops-title`} data-testid="circuit-stops">
+    <div data-testid="circuit-editorial-content">
     <header class="itinerary-circuit-presentation__section-heading"><div><p class="itinerary-circuit-presentation__eyebrow">Experiências ao longo do percurso</p><h4 id={`${id}-stops-title`}>Paradas e atrações</h4></div></header>
     <ol class="itinerary-circuit-presentation__stop-list">
       {routeStops.map((place, index) => <li class="itinerary-circuit-presentation__stop" data-testid="circuit-stop" data-stop-id={place.id}>
