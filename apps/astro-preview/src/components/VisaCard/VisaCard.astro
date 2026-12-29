@@ -8,7 +8,6 @@ interface Props {
   requirementState: RequirementState;
   destination: string;
   nationality?: string;
-  eligibility?: string;
   processingTime?: string;
   modality?: string;
   cost?: string;
@@ -27,7 +26,6 @@ const {
   requirementState,
   destination,
   nationality,
-  eligibility,
   processingTime,
   modality,
   cost,
@@ -73,14 +71,13 @@ const hasProcedure = Boolean(procedureUrl && procedureLabel);
     <ClassificationBadge label={presentation.label} tone={presentation.tone} />
   </header>
 
-  {(nationality || eligibility || processingTime) && (
+  {(nationality || processingTime) && (
     <div class="astro-visa-card__metadata" data-testid="visa-metadata">
       {nationality && (
         <span>
           <strong>Nacionalidade considerada:</strong> {nationality}.
         </span>
       )}
-      {eligibility && <span>{eligibility}</span>}
       {processingTime && (
         <span>
           <strong>Prazo de processamento:</strong> {processingTime}
