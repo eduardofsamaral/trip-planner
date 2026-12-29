@@ -486,6 +486,37 @@ records:
       - https://www.karnak-group.com/en/destinations/luxor/hotels/aracan-eatabe-luxor-hotel
     notes: Síntese editorial territorial; tempos de travessia e acesso dependem do endereço e do transporte escolhido. Não aprova propriedade nem reserva.
 
+  - id: egypt-2027:evidence:aswan-luxor-private-transfer
+    type: Evidence
+    claim: Há ofertas comerciais de transfer privado de Aswan a Luxor com retirada na hospedagem, transporte de bagagem, paradas em Kom Ombo e Edfu e desembarque em Luxor. Uma oferta informa duração de cerca de 8 horas; a fonte legada do roteiro registra faixa estimada de 7–9 horas incluindo visitas. Os serviços variam quanto a guia egiptólogo e ingressos.
+    subject:
+      scope: trip
+      type: TransportLeg
+      id: egypt-2027:transport-leg:aswan-luxor
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://egyptprivatetrips.com/to_book/aswan-to-luxor-transfer-with-kom-ombo-and-edfu/
+      - https://www.booking.com/attractions/eg/prblkvvzxpi6-private-aswan-to-luxor-tour-with-kom-ombo-and-edfu-temples.html
+      - https://www.haqqitours.com/en/egypt/aswan/attractions/aswan-to-luxor-private-transfers/
+      - https://www.haqqitours.com/en/egypt/aswan/tours/private-edfu-and-kom-ombo-day-trip-with-transfer-to-luxor-from-aswan/
+    notes: A faixa de 7–9 horas é estimativa de transferência com visitas, não tempo de condução pura nem duração porta a porta verificada para endereços específicos. Não há operador escolhido, cotação validada ou contratação. Confirmar veículo, motorista, bagagem, guia, ingressos, permissões/checkpoints, espera em cada templo, alimentação, preço total e cancelamento.
+  - id: egypt-2027:evidence:edfu-kom-ombo-visit-hours
+    type: Evidence
+    claim: O Ministério do Turismo e Antiguidades publica Edfu com funcionamento até 17h e tarifa de adulto estrangeiro de EGP 550; Kom Ombo tem funcionamento publicado até 21h e tarifa de adulto estrangeiro de EGP 450. A última entrada não está indicada de forma uniforme nas páginas consultadas.
+    subject:
+      scope: trip
+      type: TransportLeg
+      id: egypt-2027:transport-leg:aswan-luxor
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/en/monuments/temple-of-edfu/
+      - https://egymonuments.gov.eg/en/monuments/kom-ombo-temple/
+      - https://mota.gov.eg/media/3ptichok/ticket-english-1.pdf
+    notes: Tarifas e horários são referências publicadas, não valores garantidos para março de 2027. Edfu fecha antes de Kom Ombo; confirmar calendário, última entrada e bilheteria oficial antes da viagem. Ingressos não foram incluídos no custo do transfer.
   - id: egypt-2027:evidence:local-transport-cairo
     type: Evidence
     claim: Opções de mobilidade urbana no Cairo e Gizé, incluindo faixas de metrô e estimativas de táxi/aplicativo.
