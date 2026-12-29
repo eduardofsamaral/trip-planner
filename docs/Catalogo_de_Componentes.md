@@ -281,6 +281,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 #### TransportSummary
 - **Natureza:** componente visual compartilhado de apresentação do percurso principal.
 - **Estado e referência:** implementado em `_includes/trip/transport-summary.html`; invocado nas páginas de viagem com `{% include trip/transport-summary.html summary=page.transport_summary %}`.
+- **Propriedade CSS:** implementação exclusivamente Liquid; estilos legados em `assets/main.scss`. Não há componente/consumidor Astro correspondente, portanto `.transport-summary*` não pertence a `editorial-contracts.css`.
 - **Finalidade/contexto:** sintetizar o deslocamento internacional de ida, a sequência entre cidades-base e o retorno internacional, no início da seção transversal “Transportes”.
 - **Dados:** objeto `transport_summary` no front matter, com eyebrow, origem e destino de ida, lista ordenada de etapas, origem e destino do retorno e nota opcional. Cada etapa pode informar ícone, rótulo, estado e variante de estado.
 - **Estrutura e hierarquia:** identificação do percurso; trecho de ida; etapas intermunicipais; trecho de retorno; nota contextual opcional. Não cria heading próprio nem substitui os cartões detalhados.
@@ -346,6 +347,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 #### CircuitTimeline — etapas de circuito itinerante
 - **Natureza:** componente visual especializado de sequência logística.
 - **Estado e referência:** implementado em `_includes/trip/circuit-timeline.html`.
+- **Propriedade CSS:** implementação exclusivamente Liquid; estilos legados em `assets/main.scss`. Não há componente/consumidor Astro correspondente, portanto `.circuit-stages` e `.circuit-stage*` não pertencem a `editorial-contracts.css`.
 - **Finalidade/contexto:** apresentar travessias itinerantes de vários dias, com etapas consecutivas, deslocamentos relevantes e pernoites intermediários.
 - **Estrutura e hierarquia:** lista ordenada de etapas; identificação do dia; percurso; duração/indicador de experiência; descrição operacional; pernoite desejado.
 - **Dados/variações:** coleção ordenada `circuit_stages`, com dia, título, métrica, observação da métrica, descrição e pernoite. Não inferir confirmação de operador ou hospedagem.
