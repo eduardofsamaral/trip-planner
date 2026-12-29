@@ -294,3 +294,19 @@ test("Astro global base rules have one stylesheet owner", async () => {
   expect(editorialCss).not.toContain("h1,");
   expect(editorialCss.split("@media (prefers-reduced-motion: reduce)").length - 1).toBe(1);
 });
+
+test("TripPageTemplate excludes legacy content wrapper selectors", async () => {
+  const templateCss = await readFile("src/components/TripPageTemplate.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const astroFiles = await collectAstroFiles("src");
+  const astroMarkup = (
+    await Promise.all(astroFiles.map((path) => readFile(path, "utf8")))
+  ).join("\\n");
+
+  expect(templateCss).not.toContain(".trip-content");
+  expect(templateCss).not.toContain("section-eyebrow");
+  expect(astroMarkup).not.toContain("trip-content");
+  expect(astroMarkup).not.toContain("section-eyebrow");
+  expect(legacyCss).toContain(".trip-content");
+  expect(legacyCss).toContain(".section-eyebrow");
+});
