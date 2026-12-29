@@ -843,6 +843,15 @@ test("renders the published culture, etiquette and safety records in preparation
 
   await expect(cultureSafety).toBeVisible();
   await expect(contacts).toBeVisible();
+  const sectionHeading = cultureSafety.locator(":scope > .atlas-section-heading");
+  await expect(sectionHeading.getByRole("heading", { name: "Cultura, etiqueta e segurança", level: 3 })).toBeVisible();
+  await expect(sectionHeading).toContainText("Orientações práticas e alertas contextualizados");
+  const topicIcons = cultureSafety.locator(".astro-culture-topic__icon");
+  await expect(topicIcons).toHaveCount(3);
+  await expect(topicIcons.nth(0)).toHaveAttribute("aria-hidden", "true");
+  await expect(topicIcons.nth(0).locator("svg")).toBeVisible();
+  await expect(topicIcons.nth(1).locator("svg")).toBeVisible();
+  await expect(topicIcons.nth(2).locator("svg")).toBeVisible();
   const ids = await cultureSafety.locator("[data-topic-id]").evaluateAll((nodes) =>
     nodes.map((node) => node.getAttribute("data-topic-id")),
   );
@@ -854,15 +863,37 @@ test("renders the published culture, etiquette and safety records in preparation
   await expect(cultureSafety.getByText("Cultura e convivência religiosa")).toBeVisible();
   await expect(cultureSafety.getByText(/Fotografia pessoal não comercial/)).toBeVisible();
   await expect(cultureSafety.getByText(/alto grau de cautela/)).toBeVisible();
+  await expect(cultureSafety.locator(".astro-culture-topic__guidance h5")).toHaveCount(3);
+  expect(await cultureSafety.locator(".astro-culture-topic__guidance li").count()).toBeGreaterThan(0);
+  await expect(cultureSafety.locator(".astro-culture-topic__source h5")).toHaveCount(3);
   await expect(cultureSafety.getByRole("link", { name: /Smartraveller — aviso de viagem/ })).toHaveAttribute(
     "href",
     "https://www.smartraveller.gov.au/destinations/africa/egypt",
   );
-  await expect(cultureSafety.getByText("Consultado em 28/12/2026")).toHaveCount(3);
-  await expect(cultureSafety.getByText(/Reconsultar avisos oficiais imediatamente/)).toBeVisible();
+  await expect(cultureSafety.locator(".astro-culture-topic__metadata").getByText("28/12/2026")).toHaveCount(3);
+  await expect(cultureSafety.locator(".astro-culture-topic__reconfirmation").filter({ hasText: /Reconsultar avisos oficiais imediatamente/ })).toBeVisible();
+  const safetyCard = cultureSafety.locator('[data-culture-topic="safety"]');
+  await expect(safetyCard.getByRole("heading", { name: "Segurança pessoal e contingências", level: 4 })).toBeVisible();
+  expect(await safetyCard.evaluate((node) => getComputedStyle(node).gridColumn)).toBe("1 / -1");
   const followsContacts = await cultureSafety.evaluate(
     (node, contact) => Boolean(node.compareDocumentPosition(contact as Node) & Node.DOCUMENT_POSITION_FOLLOWING),
     await contacts.elementHandle(),
   );
   expect(followsContacts).toBe(true);
+});
+
+test("adapts culture, etiquette and safety cards to a narrow viewport", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("egito/");
+  const section = page.getByTestId("culture-safety");
+  const grid = section.locator(".astro-culture-safety__topics");
+  await expect(section).toBeVisible();
+  const columns = await grid.evaluate((node) => getComputedStyle(node).gridTemplateColumns);
+  expect(columns.split(" ").length).toBe(1);
+  const safetyCard = section.locator('[data-culture-topic="safety"]');
+  const [gridBounds, cardBounds] = await Promise.all([grid.boundingBox(), safetyCard.boundingBox()]);
+  expect(gridBounds).not.toBeNull();
+  expect(cardBounds).not.toBeNull();
+  expect(cardBounds!.width).toBeLessThanOrEqual(gridBounds!.width + 1);
+  expect(await section.evaluate((node) => node.scrollWidth <= node.clientWidth)).toBe(true);
 });
