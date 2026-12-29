@@ -1,7 +1,7 @@
 # Inventário de propriedade dos estilos Astro
 
 > Issue de referência: [#496 — Migrar e consolidar estilos globais nos componentes Astro](https://github.com/eduardofsamaral/trip-planner/issues/496)  
-> Estado deste inventário: migração incremental. Os lotes registrados nas seções 9.10–9.34 foram integrados em `main`, incluindo BaseLayout, componentes de domínio, composição de página, contratos compartilhados, RegionCard, DailyTimeline, EmergencyContacts, VisaCard, TransportComparison, Budget, orientação prática, voos internacionais, auditorias de transporte/circuitos/preços, ClassificationBadge, landing Astro, VisitCard Liquid e estilos exclusivos da homepage/catálogo Jekyll.
+> Estado deste inventário: migração incremental. Os lotes registrados nas seções 9.10–9.33 foram integrados em `main`, incluindo BaseLayout, componentes de domínio, composição de página, contratos compartilhados, RegionCard, DailyTimeline, EmergencyContacts, VisaCard, TransportComparison, Budget, orientação prática, voos internacionais, auditorias de transporte/circuitos/preços, ClassificationBadge, landing Astro, VisitCard Liquid e estilos exclusivos da homepage/catálogo Jekyll. A seção 9.34 documenta o lote proposto nesta PR.
 
 ## 1. Escopo e fronteira
 
@@ -15,7 +15,7 @@ A coexistência com Jekyll/Liquid é intencional durante a migração: arquivos 
 |---|---:|---|---|
 | `styles/global.css` | 1.668 caracteres; 11 grupos de seletores | Imports, fonte Manrope, reset/box-sizing, base de html/body, links, foco, controles, imagens, headings e seleção | Permanecer como entrada global mínima; remover imports de estilos de componentes após migração |
 | `styles/design-tokens.generated.css` | Gerada por `scripts/extract-design-tokens.mjs` antes de check/build/dev | Tokens derivados do bloco `:root` de `assets/main.scss`; não é artefato versionado na árvore consultada | Continuar global, com geração determinística; não duplicar tokens em folhas locais |
-| `styles/editorial-contracts.css` | 48.353 caracteres antes do lote VisitCard | Contratos visuais compartilhados, regras editoriais e estilos legados ainda não classificados | Decompor por propriedade; remover somente famílias sem consumidor Astro comprovado |
+| `styles/editorial-contracts.css` | 16.223 caracteres nesta branch, após #557, #559 e o lote 9.34 proposto | Contratos visuais compartilhados, regras editoriais e estilos legados ainda não classificados | Decompor por propriedade; remover somente famílias sem consumidor Astro comprovado |
 | `styles/preview-components.css` | Removida nesta etapa | Estilos específicos da landing (`.landing`, `.eyebrow`, `h1`, `.link-card`) | [x] Transferidos para `pages/index.css`; a folha deixou de ser importada globalmente e foi removida |
 
 Os números de seletores são uma contagem sintática inicial de blocos de regra, não uma contagem de seletores CSS atômicos: grupos separados por vírgula contam como um bloco. Regras aninhadas, `@media`, pseudo-estados e seletores compostos precisam ser preservados na análise de migração.
