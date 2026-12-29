@@ -342,7 +342,10 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(leadImageDimensions.imageHeight).toBeLessThanOrEqual(432);
   await expect(firstAttraction.locator(".experience-card__photo figcaption")).toBeVisible();
   await expect(page.locator("[data-tab-panel]")).toHaveCount(4);
-  await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(4);
+  await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
+  await expect(
+    page.locator(".trip-city-section > [data-testid='itinerary-circuit-header']"),
+  ).toHaveCount(1);
   await expect(page.locator('[data-component="trip-gallery"]')).toHaveCount(1);
   await expect(page.locator(".trip-gallery__item")).toHaveCount(5);
   await expect(page.locator(".trip-gallery__item").first().locator("img")).toHaveAttribute("fetchpriority", "high");
