@@ -281,6 +281,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 #### TransportSummary
 - **Natureza:** componente visual compartilhado de apresentação do percurso principal.
 - **Estado e referência:** implementado em `_includes/trip/transport-summary.html`; invocado nas páginas de viagem com `{% include trip/transport-summary.html summary=page.transport_summary %}`.
+- **Propriedade CSS:** implementação exclusivamente Liquid; estilos legados em `assets/main.scss`. Não há componente/consumidor Astro correspondente, portanto `.transport-summary*` não pertence a `editorial-contracts.css`.
 - **Finalidade/contexto:** sintetizar o deslocamento internacional de ida, a sequência entre cidades-base e o retorno internacional, no início da seção transversal “Transportes”.
 - **Dados:** objeto `transport_summary` no front matter, com eyebrow, origem e destino de ida, lista ordenada de etapas, origem e destino do retorno e nota opcional. Cada etapa pode informar ícone, rótulo, estado e variante de estado.
 - **Estrutura e hierarquia:** identificação do percurso; trecho de ida; etapas intermunicipais; trecho de retorno; nota contextual opcional. Não cria heading próprio nem substitui os cartões detalhados.
@@ -346,6 +347,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 #### CircuitTimeline — etapas de circuito itinerante
 - **Natureza:** componente visual especializado de sequência logística.
 - **Estado e referência:** implementado em `_includes/trip/circuit-timeline.html`.
+- **Propriedade CSS:** implementação exclusivamente Liquid; estilos legados em `assets/main.scss`. Não há componente/consumidor Astro correspondente, portanto `.circuit-stages` e `.circuit-stage*` não pertencem a `editorial-contracts.css`.
 - **Finalidade/contexto:** apresentar travessias itinerantes de vários dias, com etapas consecutivas, deslocamentos relevantes e pernoites intermediários.
 - **Estrutura e hierarquia:** lista ordenada de etapas; identificação do dia; percurso; duração/indicador de experiência; descrição operacional; pernoite desejado.
 - **Dados/variações:** coleção ordenada `circuit_stages`, com dia, título, métrica, observação da métrica, descrição e pernoite. Não inferir confirmação de operador ou hospedagem.
@@ -553,6 +555,16 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Responsabilidades:** apresenta alternativas já ordenadas e não calcula tarifas, não infere disponibilidade nem escolhe serviços. `LocalTransportEditorial` é resolvido por cidade-base antes de chegar ao componente.
 - **Apresentação:** cards compactos em grade responsiva; descrição e indicação de uso visíveis, limitações recolhidas em disclosure. Custos mantêm moeda e escopo explícitos.
 - **Propriedade CSS Astro:** `TransportComparison.css` é a única proprietária das classes `.astro-transport-*`. As antigas famílias `.transport-card*`, `.transport-options` e `.transport-option*` são exclusivas do markup Liquid e permanecem em `assets/main.scss`; não devem voltar a `editorial-contracts.css`.
+
+### IntercityRoute — cartões do percurso geográfico
+
+- **Finalidade:** apresentar, em Percurso e mapa após o mapa, a sequência real de cidades-base, circuitos e conexões, com noites, ícones e informação logística resumida entre as bases.
+- **Componente Astro:** `apps/astro-preview/src/components/IntercityRoute/IntercityRoute.astro`, com CSS próprio em `IntercityRoute.css`. Organiza os cartões-base e o deslocamento de chegada (`incomingTransfer)); não é a seção operacional de transportes.
+- **Dados:** RouteStage determina sequência e origem/destino; TransportLeg fornece modalidade e fatos operacionais; VisitGroup fornece identidade da base/noites; Evidence sustenta dados variáveis. A associação usa referências explícitas, nunca a posição coincidente de arrays.
+- **Informações no percurso:** modalidade e operador quando conhecidos; duração porta a porta preferencial e duração do trecho como secundária, ambas com rótulos inequívocos; distância em km com natureza da medida; alerta operacional curto. Campos são opcionais e só aparecem com evidência.
+- **Limites:** não repetir descrição narrativa das cidades, nem apresentar preços detalhados, horários específicos, endereços de hospedagem, explicações de atrações ou instruções extensas. Não inferir dados, estado de reserva ou disponibilidade.
+- **Comparações:** IntercityRoute não compara alternativas. Alternativas, custos e condições detalhadas permanecem em Execução → Transportes e usam TransportComparison (#513), conforme a #516.
+- **Responsabilidade:** a composição resolve referências e evidências; o componente apenas apresenta a sequência, sem consultar fontes nem calcular durações/distâncias. Preservar a ordem e a leitura responsiva/acessível em mobile.
 
 ### IntercityTransportSection — cards de deslocamentos entre cidades-base
 

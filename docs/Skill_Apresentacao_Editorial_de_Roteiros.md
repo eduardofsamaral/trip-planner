@@ -130,6 +130,24 @@ Se o dado estiver desatualizado, histórico ou pendente, preservar o estado expl
 - A numeração sequencial não deve ser embutida nos headings desta seção, nem depender de uma transformação posterior para desaparecer. A numeração dos dias pertence ao componente Linha do tempo diária, não ao título do componente.
 - Validar em teste estrutural os textos e níveis exatos dos headings nos arquivos-fonte de Egito e Marrocos e no DOM publicado. A comparação deve falhar quando houver prefixo numérico, duração no título, mudança de nível, duplicação ou inversão da ordem canônica.
 
+## Contrato dos deslocamentos entre cidades-base
+
+Os cartões do percurso geográfico em **Percurso e mapa**, imediatamente após o mapa, identificam a sequência e o ritmo das bases e comunicam, de forma compacta, o esforço logístico dos deslocamentos. Este contrato orienta o componente Astro IntercityRoute; não rege a seção operacional Execução → Transportes, que possui contrato e implementação próprios na #516. Aplicar a regra universalmente, mas alterar a apresentação somente em roteiros migrados, durante sua migração correspondente.
+
+- **Bases:** mostrar origem e destino em sequência real, noites de cada base e ícone da base conforme o sistema visual. A descrição narrativa da cidade pertence exclusivamente ao painel da cidade-base; nunca a repetir no cartão do percurso.
+- **Prioridade informativa:** modalidade e operador/serviço identificado; duração; distância; condição operacional relevante. Modalidade e duração são primárias. Distância e alerta são secundários e opcionais.
+- **Duração:** distinguir inequivocamente duração do trecho e duração porta a porta. Preferir porta a porta somente quando o cálculo incluir acesso ao ponto de partida, espera, conexões e deslocamento até a hospedagem. Não chamar de porta a porta um cálculo parcial. Quando ambas estiverem disponíveis, identificá-las separadamente e dar precedência visual à porta a porta; a duração isolada do trecho é secundária.
+- **Distância:** apresentar somente quando houver fonte e critério comparável; sempre em quilômetros e com a natureza da medida identificada quando necessário (rodoviária, ferroviária, aérea, aquática, rota ou linha reta). Nunca comparar bases distintas sem critério equivalente nem usar distância como substituto de duração.
+- **Operador e alertas:** exibir companhia/serviço somente quando identificado. Condições operacionais devem ser curtas, acionáveis e capazes de alterar planejamento ou execução (reserva antecipada, frequência limitada, conexão, transferência entre terminais/estações ou restrição relevante).
+- **Evidência:** cada métrica, operador ou alerta apresentado deve manter Evidence rastreável, com fonte, data de observação e estado de validade/reconfirmação. A certeza do TransportLeg distingue fato, estimativa, sugestão e confirmação; não confundir sugestão ou recomendação com contratação, reserva ou disponibilidade confirmada.
+- **Omissão:** campos opcionais sem evidência ou sem utilidade são omitidos. Não preencher lacunas para simetria visual, não inferir operadores, durações, distâncias ou alertas e não usar texto genérico como substituto.
+- **Limites editoriais:** não incluir preço detalhado, horário específico de partida, endereço de hospedagem, explicação de atração ou instrução extensa. Esses dados permanecem nos seus contextos operacionais próprios.
+- **Comparação:** IntercityRoute apresenta a sequência geográfica e uma modalidade de referência por trecho; não incorpora comparação de alternativas. Alternativas, tarifas e critérios comparáveis permanecem em Execução → Transportes (#516), usando `TransportComparison` (#513). Não criar uma segunda API/componente de comparação.
+- **Responsabilidade:** RouteStage determina sequência e relação entre bases; TransportLeg fornece modalidade e fatos operacionais; Evidence sustenta fatos variáveis; composição resolve referências e dados derivados; componente apresenta sem inferir nem recalcular.
+
+A aplicação imediata fica limitada aos roteiros já migrados. Não antecipar a migração nem alterar apresentação de roteiros legados; incorporar a regra durante a migração de cada roteiro.
+
+
 ### 4. Ordem dos indicadores por domínio
 
 - Fatos gerais da viagem seguem a sequência semântica fixa do include trip/trip-facts.html: duração, hospedagem/noites, cidades-base, período, origem/retorno e orçamento. Os cinco primeiros são TripFact; orçamento é FinancialIndicator. Os componentes são semanticamente distintos, mas visualmente uniformes. Omitir campos sem dado útil sem reordenar os restantes.
@@ -1865,3 +1883,12 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 - Não inferir estado operacional por palavras livres. Não inferir disponibilidade, frequência, operador, custo, conexão, duração ou reserva a partir do modal ou da rota.
 - O grupo de voos internacionais só é publicado quando houver dados estruturados com origem, destino, segmentos/conexões e alternativas sustentadas. Não criar cards vazios nem reconstruir silenciosamente dados a partir de Markdown que o renderer Astro não consome.
 - Testar a ordem dos trechos, o vínculo RouteStage–TransportLeg, rótulos de certeza, escopo da duração, moeda/escopo do custo, omissão de campos ausentes e ausência de alegações de reserva. Validar desktop, mobile, acessibilidade e ausência de overflow.
+
+
+### 6.07 — 28/12/2026: chips semânticos de gastronomia no Astro
+
+- Nos cards de pratos e bebidas, apresentar separadamente o perfil/tipo culinário e o momento de consumo, quando cada informação existir no registro canônico `FoodExperience`.
+- O perfil/tipo usa `utensils.svg`; o momento de consumo usa `meal-time.svg`. Ambos são chips compactos com ícone à esquerda, texto autoexplicativo e ícone decorativo oculto de leitores de tela.
+- Não usar o rótulo genérico “Contexto (Tipo)” nem combinar categoria e período em uma única string. Não inferir momento de consumo quando `meal_period` estiver ausente; omitir o respectivo chip.
+- Categoria e `meal_period` permanecem como fontes de verdade de seus respectivos fatos. A descrição e os detalhes editoriais continuam independentes, sem duplicar esses dados em prosa.
+- Validar separação e omissão dos chips, semântica e carregamento dos ícones, nomes acessíveis, responsividade e ausência de overflow. Preservar os contratos independentes de restaurantes, atrações e hospedagem.

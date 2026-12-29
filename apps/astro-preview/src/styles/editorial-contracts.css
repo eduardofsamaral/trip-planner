@@ -917,117 +917,14 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 
 /* Restaurantes: estrutura e estilos próprios; apenas tokens semânticos são compartilhados. */
 
-/* Transporte — resumo compacto e fichas editoriais */
-.transport-summary {
-  margin: 1rem 0 1.5rem;
-  padding: 1rem 1.1rem;
-  border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: 14px;
-  background: var(--ds-semantic-color-surface-soft, rgba(120, 120, 100, 0.07));
-}
-.transport-summary__eyebrow {
-  margin: 0 0 0.8rem;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-extrabold);
-  letter-spacing: 0.075em;
-  text-transform: uppercase;
-}
-.transport-summary__route {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-  align-items: center;
-  gap: 0.7rem;
-}
-.transport-summary__stop {
-  display: grid;
-  gap: 0.12rem;
-  min-width: 0;
-}
-.transport-summary__stop:last-child {
-  text-align: right;
-}
-.transport-summary__stop strong {
-  color: var(--ds-semantic-color-text-primary);
-  font-size: 0.94rem;
-}
-.transport-summary__stop span {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-}
-.transport-summary__connector {
-  color: var(--ds-semantic-color-accent);
-  font-size: 1.1rem;
-}
-.transport-summary__legs {
-  display: grid;
-  gap: 0.45rem;
-  margin: 0.85rem 0;
-  padding: 0.75rem 0;
-  border-top: 1px solid var(--ds-semantic-color-border-subtle);
-  border-bottom: 1px solid var(--ds-semantic-color-border-subtle);
-}
-.transport-summary__legs > div {
-  display: grid;
-  grid-template-columns: 1.4rem minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: 0.82rem;
-}
-.transport-summary__mode {
-  color: var(--ds-semantic-color-accent-strong, var(--ds-semantic-color-accent));
-  text-align: center;
-}
-.transport-summary__status {
-  justify-self: end;
-  padding: 0.2rem 0.5rem;
-  border: 1px solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-pill);
-  background: var(--ds-semantic-color-surface-card);
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.66rem;
-  font-weight: var(--ds-semantic-font-weight-bold);
-  line-height: var(--ds-semantic-line-height-compact);
-  white-space: nowrap;
-}
-.transport-summary__status--review {
-  border-color: var(--ds-semantic-color-border-strong);
-  background: var(--ds-semantic-color-surface-info);
-  color: var(--ds-semantic-color-text-info);
-}
-.transport-summary__note {
-  margin: 0.75rem 0 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.76rem;
-  line-height: 1.5;
-}
-
-@media (max-width: 680px) {
-  .transport-summary {
-    padding: 0.85rem;
-  }
-  .transport-summary__legs > div {
-    grid-template-columns: 1.25rem minmax(0, 1fr);
-  }
-  .transport-summary__status {
-    grid-column: 2;
-    justify-self: start;
-  }
-}
-
-@media (max-width: 680px) {
-}
-
 /* Painéis visuais de síntese: bases, voos, circuito, custos e contatos. */
-.trip-summary-grid,
-.trip-price-grid {
+.trip-summary-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
   gap: 0.7rem;
   margin: 0.85rem 0 1rem;
 }
-.trip-summary-card,
-.trip-price-card {
+.trip-summary-card {
   min-width: 0;
   padding: 0.9rem 1rem;
   border: 1px solid var(--ds-semantic-color-border-subtle);
@@ -1052,15 +949,13 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   color: var(--ds-semantic-color-text-primary);
   font-size: 1rem;
 }
-.trip-summary-card p,
-.trip-price-card p {
+.trip-summary-card p {
   margin: 0.25rem 0;
   color: var(--ds-semantic-color-text-secondary);
   font-size: 0.82rem;
   line-height: 1.5;
 }
-.trip-summary-card__meta,
-.trip-price-card small {
+.trip-summary-card__meta {
   display: block;
   margin-top: 0.55rem;
   color: var(--ds-semantic-color-text-secondary);
@@ -1096,96 +991,27 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 .trip-summary-callout--warning {
   border-left-color: var(--ds-semantic-color-warning, #a56b25);
 }
-.circuit-stages {
-  position: relative;
+.trip-excursion-facts {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--ds-semantic-space-md);
-  margin: var(--ds-semantic-space-lg) 0;
-  padding: 0 0 0 var(--ds-semantic-space-xl);
-  list-style: none;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.5rem;
+  margin: 0.7rem 0;
 }
-.circuit-stages::before {
-  position: absolute;
-  top: var(--ds-semantic-space-md);
-  bottom: var(--ds-semantic-space-md);
-  left: var(--ds-semantic-space-xs);
-  width: var(--ds-semantic-border-width-accent);
-  border-radius: var(--ds-semantic-radius-pill);
-  background: var(--ds-semantic-color-border-subtle);
-  content: "";
-}
-.circuit-stage {
-  position: relative;
-  min-width: 0;
-  padding: var(--ds-semantic-space-lg);
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-lg);
-  background: var(--ds-semantic-color-surface-card);
-}
-.circuit-stage::before {
-  position: absolute;
-  top: var(--ds-semantic-space-lg);
-  left: calc(-1 * var(--ds-semantic-space-xl) - var(--ds-semantic-space-2xs));
-  width: var(--ds-semantic-space-sm);
-  height: var(--ds-semantic-space-sm);
-  border: var(--ds-semantic-border-width-accent) solid var(--ds-semantic-color-accent-strong);
-  border-radius: var(--ds-semantic-radius-pill);
-  background: var(--ds-semantic-color-surface-page);
-  content: "";
-}
-.circuit-stage__day,
-.trip-price-card__city {
-  color: var(--ds-semantic-color-accent-strong);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-extrabold);
-  letter-spacing: var(--ds-semantic-letter-spacing-emphasis);
-}
-.circuit-stage h5 {
-  margin: var(--ds-semantic-space-xs) 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-lg);
-}
-.circuit-stage__metric {
-  margin: var(--ds-semantic-space-sm) 0;
-  color: var(--ds-semantic-color-accent-strong);
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-  font-weight: var(--ds-semantic-font-weight-bold);
-}
-.circuit-stage__metric small {
-  margin-left: var(--ds-semantic-space-2xs);
+.trip-excursion-facts span {
+  padding: 0.55rem;
+  border-radius: var(--ds-semantic-radius-sm);
+  background: var(--ds-semantic-color-surface-soft);
   color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-medium);
+  font-size: 0.75rem;
 }
-.circuit-stage p {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-sm);
-  line-height: var(--ds-semantic-line-height-compact);
-}
-.circuit-stage__overnight {
+.trip-excursion-facts strong {
   display: block;
-  margin-top: var(--ds-semantic-space-md);
-  padding-top: var(--ds-semantic-space-sm);
-  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-}
-.trip-price-card > strong {
-  display: block;
-  margin: 0.35rem 0 0.1rem;
   color: var(--ds-semantic-color-text-primary);
-  font-size: 1.45rem;
-  font-variant-numeric: tabular-nums;
-}
-.trip-price-card > span:not(.trip-price-card__city) {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.7rem;
+  font-size: 1rem;
 }
 @media (max-width: 680px) {
-  .circuit-stages,
-  .trip-summary-grid,
-  .trip-price-grid {
+  .flight-comparison,
+  .trip-summary-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }
