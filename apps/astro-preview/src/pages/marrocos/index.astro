@@ -253,7 +253,8 @@ const transportOptionGroups = domainRecords
     const destination = record.destination as { label?: string; code?: string; airport?: string };
     const options = (Array.isArray(record.options) ? record.options : []).map((raw) => {
       const option = raw as Record<string, any>;
-      const cost = option.cost as { amount?: number; currency?: string; scope?: string; note?: string } | undefined;
+      const cost = option.cost as
+        { amount?: number; currency?: string; scope?: string; note?: string } | undefined;
       const evidence = (Array.isArray(option.evidence_refs) ? option.evidence_refs : [])
         .map((reference) => transportEvidenceById.get(String(reference.id)))
         .filter(Boolean)
@@ -267,14 +268,34 @@ const transportOptionGroups = domainRecords
       return {
         id: String(option.id),
         mode: String(option.mode),
-        status: String(option.status) as "preferred" | "reference" | "alternative" | "conditional" | "unconfirmed" | "low_priority" | "not_recommended" | "not_approved",
+        status: String(option.status) as
+          | "preferred"
+          | "reference"
+          | "alternative"
+          | "conditional"
+          | "unconfirmed"
+          | "low_priority"
+          | "not_recommended"
+          | "not_approved",
         label: String(option.label),
         operator: typeof option.operator === "string" ? option.operator : undefined,
         journeyDuration: formatTransportDuration(option.journey_duration),
-        cost: cost?.amount !== undefined && cost.currency
-          ? new Intl.NumberFormat("pt-BR", { style: "currency", currency: cost.currency, maximumFractionDigits: 0 }).format(cost.amount)
-          : undefined,
-        costScope: cost?.scope === "per_person" ? "por pessoa" : cost?.scope === "per_group" ? "pelo grupo" : cost?.scope === "per_vehicle" ? "por veículo" : undefined,
+        cost:
+          cost?.amount !== undefined && cost.currency
+            ? new Intl.NumberFormat("pt-BR", {
+                style: "currency",
+                currency: cost.currency,
+                maximumFractionDigits: 0,
+              }).format(cost.amount)
+            : undefined,
+        costScope:
+          cost?.scope === "per_person"
+            ? "por pessoa"
+            : cost?.scope === "per_group"
+              ? "pelo grupo"
+              : cost?.scope === "per_vehicle"
+                ? "por veículo"
+                : undefined,
         costNote: cost?.note,
         comfort: option.comfort,
         frequency: option.frequency,
@@ -282,8 +303,16 @@ const transportOptionGroups = domainRecords
         description: option.description,
         whenToUse: option.when_to_use,
         limitations: option.limitations,
-        bookingStatus: option.booking_status === "not_booked" ? "Não reservado" : String(option.booking_status ?? "Não informado"),
-        certainty: option.certainty === "estimate" ? "Estimativa" : option.certainty === "suggestion" ? "Sugestão" : String(option.certainty ?? "Não informado"),
+        bookingStatus:
+          option.booking_status === "not_booked"
+            ? "Não reservado"
+            : String(option.booking_status ?? "Não informado"),
+        certainty:
+          option.certainty === "estimate"
+            ? "Estimativa"
+            : option.certainty === "suggestion"
+              ? "Sugestão"
+              : String(option.certainty ?? "Não informado"),
         evidence,
       };
     });
@@ -587,7 +616,12 @@ const cultureSafetyTopics = domainRecords
           }
         />
       </section>
-      <TransportExecutionSection stages={routeStages} groups={transportOptionGroups} outbound={{ from: "Recife (REC)", to: "Marrakech (RAK)" }} return={{ from: "Casablanca (CMN)", to: "Recife (REC)" }} />
+      <TransportExecutionSection
+        stages={routeStages}
+        groups={transportOptionGroups}
+        outbound={{ from: "Recife (REC)", to: "Marrakech (RAK)" }}
+        return={{ from: "Casablanca (CMN)", to: "Recife (REC)" }}
+      />
     </Fragment>
     <Fragment slot="budget">
       <section class="trip-route" aria-labelledby="budget-title">
