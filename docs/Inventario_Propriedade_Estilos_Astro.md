@@ -1,7 +1,7 @@
 # Inventário de propriedade dos estilos Astro
 
 > Issue de referência: [#496 — Migrar e consolidar estilos globais nos componentes Astro](https://github.com/eduardofsamaral/trip-planner/issues/496)  
-> Estado deste inventário: migração incremental. BaseLayout foi integrado pela PR #504 e Attraction, City, IntercityRoute e ExcursionCards pela PR #505. O lote de composição de página descrito na seção 9.12 está implementado em branch e aguarda CI e validação visual.
+> Estado deste inventário: migração incremental. Os lotes registrados nas seções 9.10–9.29 foram integrados em `main`, incluindo BaseLayout, componentes de domínio, composição de página, contratos compartilhados, RegionCard, DailyTimeline, EmergencyContacts, VisaCard, TransportComparison, Budget, orientação prática, voos internacionais e auditorias de transporte/circuitos/preços. O lote ClassificationBadge está em branch para validação; consultar a seção 9.30.
 
 ## 1. Escopo e fronteira
 
@@ -607,3 +607,18 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Atualizado o Catálogo para registrar TransportSummary e CircuitTimeline como implementações Liquid, sem compartilhamento com Astro.
 - Nenhum dado, conteúdo editorial, markup, componente Astro, token ou include foi alterado.
 - Build, testes, acessibilidade e screenshots aguardam CI da PR.
+
+
+## 9.30 Extração do ClassificationBadge como componente compartilhado Astro
+
+**Branch:** `refactor/issue-496-classification-badge-astro`.
+
+- Auditoria confirmou consumidores Astro reais em `Food.astro`, `Restaurant.astro` e `Stay.astro`; os três emitiam diretamente a família `.atlas-classification-badge*`.
+- O Catálogo já definia ClassificationBadge como componente visual compartilhado, mas a implementação referenciada era apenas o include Liquid. A camada Astro não tinha componente próprio e mantinha o CSS-base em `editorial-contracts.css`.
+- Criado `components/ClassificationBadge/ClassificationBadge.astro` com folha externa `ClassificationBadge.css`; Food, Restaurant e Stay passaram a consumir o componente, preservando os rótulos, tons e classes contextuais fornecidos pelo domínio.
+- A API Astro recebe `label`, `tone` e `className`; rótulo vazio é omitido e tom ausente/desconhecido retorna a `neutral`. O componente não interpreta classificação nem modifica o texto.
+- Removida de `editorial-contracts.css` somente a família-base `.atlas-classification-badge*`; `assets/main.scss` e o include Liquid foram preservados para os consumidores legados.
+- A regra editorial vigente exige sentence case e preservação do texto fornecido pelo domínio. A transformação automática `text-transform: capitalize` do CSS antigo foi retirada do renderer Astro; o rótulo permanece sob responsabilidade do domínio.
+- Teste estrutural adicionado para verificar importação/uso nos três consumidores, propriedade CSS local, ausência da família na folha global Astro e preservação do contrato Liquid.
+- Nenhum dado, conteúdo editorial, modelo de domínio, token ou arquivo Jekyll/Liquid foi alterado.
+- Formatação, typecheck, build Astro, suíte Python, Playwright, acessibilidade e inspeção visual ainda dependem da CI e da revisão dos screenshots desta PR.
