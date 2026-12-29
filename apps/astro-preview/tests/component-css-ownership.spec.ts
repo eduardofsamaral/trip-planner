@@ -180,6 +180,7 @@ test("legacy editorial contracts stay out of Astro global CSS", async () => {
   const alertInclude = await readFile("../../_includes/components/alert.html", "utf8");
   const seasonalInclude = await readFile("../../_includes/trip/seasonal-comparison.html", "utf8");
   const flightsInclude = await readFile("../../_includes/trip/international-flights.html", "utf8");
+  const tripLayout = await readFile("../../_layouts/trip.html", "utf8");
   const astroFiles = await collectAstroFiles("src");
   const astroMarkup = (
     await Promise.all(astroFiles.map((path) => readFile(path, "utf8")))
@@ -196,7 +197,12 @@ test("legacy editorial contracts stay out of Astro global CSS", async () => {
   expect(flightsInclude).toContain('class="flight-comparison"');
   expect(globalCss).not.toMatch(legacyOnlySelectors);
   expect(astroMarkup).not.toMatch(legacyOnlySelectors);
-  expect(globalCss).toContain(".trip-page--egypt .trip-content");
+  expect(tripLayout).toContain('class="trip-content"');
+  expect(tripLayout).toContain('class="section-eyebrow"');
+  expect(globalCss).not.toContain(".trip-page--egypt .trip-content");
+  expect(globalCss).not.toContain(".section-eyebrow");
+  expect(legacyCss).toContain(".trip-page--egypt .trip-content");
+  expect(legacyCss).toContain(".section-eyebrow");
   expect(globalCss).toContain(".tabs__list");
   expect(globalCss).toContain(".trip-status-tag");
   expect(legacyCss).toContain(".ticket-reference {");
