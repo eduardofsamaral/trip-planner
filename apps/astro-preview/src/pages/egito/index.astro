@@ -51,11 +51,29 @@ const excursionCardItems = dayTrips.map((group) => {
       .filter((entry) => entry.kind === "excursion")
       .flatMap((entry) => entry.destinations.map((place) => place.id)),
   );
+  const groupRecord = domainRecords.find(
+    (record) => record.type === "VisitGroup" && record.id === group.id,
+  );
+  const excursionReference = Array.isArray(groupRecord?.stage_refs)
+    ? groupRecord.stage_refs.find((reference) => reference.type === "Excursion")
+    : undefined;
+  const excursionRecord = excursionReference
+    ? domainRecords.find(
+        (record) => record.type === "Excursion" && record.id === excursionReference.id,
+      )
+    : undefined;
+  const excursionDestinationIds = Array.isArray(excursionRecord?.destinations)
+    ? excursionRecord.destinations.map((place) => place.id)
+    : [];
+  const visitGroupPlaceIds = group.places.map((place) => place.id);
+  const relatedPlaceIds = [
+    ...new Set([...excursionPlaceIds, ...visitGroupPlaceIds, ...excursionDestinationIds]),
+  ];
   const relatedAttractions = attractionItems.filter((item) =>
     (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
       (ref) =>
         (ref.type === "Activity" && activityIds.includes(ref.id)) ||
-        (ref.type === "Place" && excursionPlaceIds.includes(ref.id)),
+        (ref.type === "Place" && relatedPlaceIds.includes(ref.id)),
     ),
   );
   const placeIds = [
@@ -81,27 +99,33 @@ const excursionCardItems = dayTrips.map((group) => {
     })
     .filter((place): place is NonNullable<typeof place> => Boolean(place));
   const relatedEntries = relatedDays.flatMap((day) => day.entries);
-  const transportLabel = relatedEntries
-    .map((entry) =>
+  const transportLabels: Record<string, string> = {
+    flight: "Aéreo",
+    bus: "Ônibus",
+    train: "Trem",
+    car: "Carro",
+    ferry: "Balsa",
+    boat: "Barco",
+    walk: "A pé",
+    transfer: "Transfer",
+    other: "Outro transporte",
+  };
+  const excursionTransportLabel = excursionRecord?.transport_mode
+    ? (transportLabels[String(excursionRecord.transport_mode)] ??
+      String(excursionRecord.transport_mode))
+    : undefined;
+  const transportLabel = [
+    excursionTransportLabel,
+    ...relatedEntries.map((entry) =>
       entry.kind === "excursion"
         ? entry.transportMode
-          ? ((
-              {
-                flight: "Aéreo",
-                bus: "Ônibus",
-                train: "Trem",
-                car: "Carro",
-                ferry: "Balsa",
-                boat: "Barco",
-                walk: "A pé",
-                transfer: "Transfer",
-              } as Record<string, string>
-            )[entry.transportMode] ?? entry.transportMode)
+          ? (transportLabels[entry.transportMode] ?? entry.transportMode)
           : undefined
         : entry.kind === "activity" && entry.activityType === "excursion"
           ? entry.notes
           : undefined,
-    )
+    ),
+  ]
     .filter(Boolean)
     .join(" · ");
   return {
@@ -114,7 +138,7 @@ const excursionCardItems = dayTrips.map((group) => {
       : group.places.map((place) => ({ id: place.id, name: place.name, attractions: [] })),
     durationLabel: group.durationLabel,
     transportLabel: transportLabel || undefined,
-    summary: group.notes,
+    summary: relatedAttractions.length ? undefined : group.notes,
     statusState: group.statusState ?? "suggestion",
   };
 });

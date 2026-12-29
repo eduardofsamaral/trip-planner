@@ -103,6 +103,9 @@ const shortTicketType = (label: unknown) => {
   if (/inclusiv/i.test(label)) return "inclusivo";
   if (/entrada geral/i.test(label)) return "geral";
   if (/mênfis/i.test(label)) return "Mênfis";
+  if (/panorama/i.test(label)) return "Panorama do teto";
+  if (/catacumbas|serdab/i.test(label)) return "Catacumbas/serdab";
+  if (/parking|estacionamento/i.test(label)) return "Estacionamento";
   return "";
 };
 const hours = summarizeOpeningHours(sections.opening_hours);

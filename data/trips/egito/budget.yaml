@@ -73,6 +73,18 @@ records:
       - scope: trip
         type: BudgetItem
         id: egypt-2027:budget:khufu-pyramid-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:dendera-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:dendera-roof-panorama
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:dendera-catacombs-serdab
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:dendera-parking
     missing_categories: []
     exchange_rates:
       - from_currency: EGP
@@ -507,3 +519,75 @@ records:
         type: Evidence
         id: egypt-2027:evidence:koshary-aboutarek-prices
     booking_status: not_booked
+  - id: egypt-2027:budget:dendera-admission
+    type: BudgetItem
+    label: Dendera · entrada geral · adulto estrangeiro · opcional
+    amount_min: 300
+    amount_max: 300
+    currency: EGP
+    cost_scope: per_person
+    quantity: 2
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:other:dendera
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:dendera-admission
+  - id: egypt-2027:budget:dendera-roof-panorama
+    type: BudgetItem
+    label: Dendera · panorama do teto · adicional opcional · adulto estrangeiro
+    amount_min: 100
+    amount_max: 100
+    currency: EGP
+    cost_scope: per_person
+    quantity: 2
+    certainty: fact
+    category: optional_attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:other:dendera
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:dendera-admission
+  - id: egypt-2027:budget:dendera-catacombs-serdab
+    type: BudgetItem
+    label: Dendera · catacumbas/serdab · adicional opcional · adulto estrangeiro
+    amount_min: 100
+    amount_max: 100
+    currency: EGP
+    cost_scope: per_person
+    quantity: 2
+    certainty: fact
+    category: optional_attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:other:dendera
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:dendera-admission
+  - id: egypt-2027:budget:dendera-parking
+    type: BudgetItem
+    label: Dendera · estacionamento carro/táxi · por veículo · opcional
+    amount_min: 25
+    amount_max: 25
+    currency: EGP
+    cost_scope: per_group
+    quantity: 1
+    certainty: fact
+    category: other_expenses
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:other:dendera
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:dendera-admission

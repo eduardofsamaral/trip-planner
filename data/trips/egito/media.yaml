@@ -490,3 +490,73 @@ records:
     alt: Vista urbana do centro do Cairo, com edifícios e ruas de Downtown
     visibility: public
     subject: { scope: trip, type: VisitGroup, id: egypt-2027:visit-group:cairo-gize }
+
+  - id: egypt-2027:media-asset:dendera-exterior
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Dendera_west_exterior_wall.jpg?width=1600
+    media_type: image
+    credit: A. Parrot · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Dendera_west_exterior_wall.jpg
+    alt_default: Relevos e entrada na parede exterior oeste do Templo de Hathor em Dendera
+  - id: egypt-2027:media-usage:dendera-exterior
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: egypt-2027:media-asset:dendera-exterior
+    subject:
+      scope: shared
+      type: Place
+      id: place:other:dendera
+    role: hero
+    position: 0
+    caption: Parede exterior oeste do Templo de Hathor
+    alt: Relevos e entrada na parede exterior oeste do Templo de Hathor em Dendera
+    visibility: public
+  - id: egypt-2027:media-asset:dendera-hypostyle
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Dendera._Hypostyle_hall_of_the_temple_of_Hathor.jpg?width=960
+    media_type: image
+    credit: Hamerani · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Dendera._Hypostyle_hall_of_the_temple_of_Hathor.jpg
+    alt_default: Salão hipostilo do Templo de Hathor em Dendera
+  - id: egypt-2027:media-usage:dendera-hypostyle
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: egypt-2027:media-asset:dendera-hypostyle
+    subject:
+      scope: shared
+      type: Place
+      id: place:other:dendera
+    role: illustration
+    position: 1
+    caption: Salão hipostilo do Templo de Hathor
+    alt: Colunas e relevos no salão hipostilo do Templo de Hathor em Dendera
+    visibility: public
+  - id: egypt-2027:media-asset:dendera-ceiling
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Hathor_ceiling.jpg?width=960
+    media_type: image
+    credit: Mohamed abdelzaher · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Temple_of_Hathor_ceiling.jpg
+    alt_default: Teto astronômico do Templo de Hathor em Dendera
+  - id: egypt-2027:media-usage:dendera-ceiling
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: egypt-2027:media-asset:dendera-ceiling
+    subject:
+      scope: shared
+      type: Place
+      id: place:other:dendera
+    role: illustration
+    position: 2
+    caption: Teto astronômico do Templo de Hathor
+    alt: Detalhes pintados do teto astronômico do Templo de Hathor em Dendera
+    visibility: public
