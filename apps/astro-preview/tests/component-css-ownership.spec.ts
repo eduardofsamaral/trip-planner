@@ -95,3 +95,21 @@ test("EmergencyContacts owns its Astro presentation independently of Liquid", as
   expect(legacyCss).toContain(".emergency-contacts {");
   expect(legacyCss).toContain(".emergency-contact__note");
 });
+
+test("legacy international flight and excursion fact selectors stay out of Astro global CSS", async () => {
+  const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const flightsInclude = await readFile("../../_includes/trip/international-flights.html", "utf8");
+  const egyptPage = await readFile("src/pages/egito/index.astro", "utf8");
+  const moroccoPage = await readFile("src/pages/marrocos/index.astro", "utf8");
+
+  expect(flightsInclude).toContain('class="flight-comparison"');
+  expect(flightsInclude).toContain('class="flight-option');
+  expect(globalCss).not.toMatch(/\.flight-(?:comparison|leg|option)(?:__[-\w]+|--[-\w]+)?\b/);
+  expect(globalCss).not.toMatch(/\.trip-excursion-facts\b/);
+  expect(legacyCss).toContain(".flight-comparison");
+  expect(legacyCss).toContain(".flight-option");
+  expect(legacyCss).toContain(".trip-excursion-facts");
+  expect(egyptPage).not.toMatch(/flight-comparison|flight-option|trip-excursion-facts/);
+  expect(moroccoPage).not.toMatch(/flight-comparison|flight-option|trip-excursion-facts/);
+});
