@@ -52,6 +52,18 @@
   margin: var(--ds-semantic-space-lg) 0 0;
 }
 
+.trip-summary-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ds-semantic-space-sm);
+  margin-top: var(--ds-semantic-space-lg);
+}
+
+.trip-summary-chips .atlas-chip {
+  flex: 0 1 auto;
+}
+
 /* Composição da página do roteiro — contratos dos slots do template. */
 
 .catalog-heading {

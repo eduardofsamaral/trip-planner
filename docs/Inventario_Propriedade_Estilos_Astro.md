@@ -15,7 +15,7 @@ A coexistência com Jekyll/Liquid é intencional durante a migração: arquivos 
 |---|---:|---|---|
 | `styles/global.css` | 1.668 caracteres; 11 grupos de seletores | Imports, fonte Manrope, reset/box-sizing, base de html/body, links, foco, controles, imagens, headings e seleção | Permanecer como entrada global mínima; remover imports de estilos de componentes após migração |
 | `styles/design-tokens.generated.css` | Gerada por `scripts/extract-design-tokens.mjs` antes de check/build/dev | Tokens derivados do bloco `:root` de `assets/main.scss`; não é artefato versionado na árvore consultada | Continuar global, com geração determinística; não duplicar tokens em folhas locais |
-| `styles/editorial-contracts.css` | 13.623 caracteres nesta branch, após a limpeza dos comentários obsoletos do lote 9.34 | Contratos visuais compartilhados, regras editoriais e estilos legados ainda não classificados | Decompor por propriedade; remover somente famílias sem consumidor Astro comprovado |
+| `styles/editorial-contracts.css` | 12.227 caracteres nesta branch, após o lote 9.35 | Contratos visuais compartilhados, regras editoriais e estilos legados ainda não classificados | Decompor por propriedade; remover somente famílias sem consumidor Astro comprovado |
 | `styles/preview-components.css` | Removida nesta etapa | Estilos específicos da landing (`.landing`, `.eyebrow`, `h1`, `.link-card`) | [x] Transferidos para `pages/index.css`; a folha deixou de ser importada globalmente e foi removida |
 
 Os números de seletores são uma contagem sintática inicial de blocos de regra, não uma contagem de seletores CSS atômicos: grupos separados por vírgula contam como um bloco. Regras aninhadas, `@media`, pseudo-estados e seletores compostos precisam ser preservados na análise de migração.
@@ -56,6 +56,10 @@ Componentes Astro sem folha própria identificada nesta amostra: `EditorialSecti
 | `.atlas-chip*`, `.info-section*`, `.entity-card*` | Food, Restaurant, Stay e demais fichas | Módulos compartilhados Astro explícitos | Candidatos a `styles/shared/`; confirmar markup e variações reais antes de extrair |
 | `.excursion-list*`, `.excursion-card*`, `.excursion-place*` | ExcursionCards e composição de roteiro | ExcursionCards | A folha global não deve continuar como proprietária se o componente tem API própria |
 | `.home-hero*`, `.trip-overview`, `.overview-stat*`, `.atlas-button`, `.atlas-text-link`, `.catalog-*`, `.trip-card*`, `.status-pill`, `.status--*` | Homepage e catálogo Jekyll (`index.md`) | `assets/main.scss` (legado) | [x] Consumidor exclusivo Jekyll confirmado; removidas de `editorial-contracts.css`, preservadas no SCSS legado. `.section-eyebrow` permanece por ter consumidor Astro |
+| `.project-navigation` | Navegação documental em `index.md` (Jekyll) | `assets/main.scss` (legado) | [x] Removido da folha global Astro; preservado no SCSS legado |
+| `.trip-breadcrumb` | Navegação estrutural em `_layouts/trip.html` (Jekyll) | `assets/main.scss` (legado) | [x] Removido da folha global Astro; preservado no SCSS legado |
+| `.experience-region` | Nenhum consumidor Astro ou markup Liquid/Markdown identificado na busca | `assets/main.scss` (legado, preservado) | [x] Removido da folha global Astro por ausência de consumidor na camada Astro; não remover do legado nesta etapa |
+| `.trip-summary-chips` | Abertura do roteiro Egito em `pages/egito/index.astro` | `components/TripPageTemplate.css` | [x] Movido da folha global para a folha do template, que envolve o slot `opening-copy`; regra Liquid equivalente preservada no SCSS |
 | `.ticket-reference*`, `.ticket-status*`, `.table-scroll` | Tabelas e referências de ingressos em `trips/egito.md` e `trips/marrocos.md` | `assets/main.scss` (legado) | [x] Removidos da folha global Astro; preservados no SCSS e no conteúdo Jekyll |
 | `.trip-section-subtitle` | Subtítulos editoriais nos roteiros Markdown legados | `assets/main.scss` (legado) | [x] Sem emissão Astro; removido da folha global e preservado no SCSS |
 | `.atlas-alert*` | `_includes/components/alert.html` | `assets/main.scss` (legado) | [x] Include Liquid confirmado; removido apenas da folha global Astro |
@@ -671,5 +675,15 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Corrigido o resíduo responsivo `.flight-comparison` e a família `.trip-excursion-facts` que ainda constavam na folha global, embora a decisão de removê-los já estivesse registrada na seção 9.28. Os demais seletores do breakpoint foram preservados.
 - Preservados `.trip-page--egypt .trip-content`, `.tabs__list` e `.trip-status-tag`, pois a composição Astro Egito/Marrocos ainda utiliza esses contratos.
 - Adicionado teste estrutural Playwright que verifica consumidores legados, ausência das famílias na folha global e no markup Astro, e preservação das regras em `assets/main.scss`.
-- Removidos comentários órfãos e históricos associados às regras excluídas; mantidos somente comentários que identificam estruturas e contratos ainda presentes. A folha foi reduzida para 13.623 caracteres.
+- Removidos comentários órfãos e históricos associados às regras excluídas; mantidos somente comentários que identificam estruturas e contratos ainda presentes. A folha foi reduzida para 12.227 caracteres.
 - Nenhum dado, conteúdo editorial, componente Astro, token, regra de domínio ou comportamento foi alterado. O Catálogo de Componentes não foi alterado porque este lote remove apenas contratos de renderização legada.
+
+
+## 9.35 Remoção de contratos de página residual e propriedade dos chips de abertura
+
+- A busca confirmou `.project-navigation` apenas na homepage documental Jekyll (`index.md`) e `.trip-breadcrumb` no layout Liquid `_layouts/trip.html`; ambos foram removidos de `editorial-contracts.css`, mantendo as regras originais em `assets/main.scss`.
+- `.experience-region` não tem consumidor Astro nem emissão Liquid/Markdown identificada na busca do repositório. Removido somente da folha global Astro; sua regra foi preservada em `assets/main.scss`, sem limpeza destrutiva do legado.
+- `.trip-summary-chips` é emitido na abertura do Egito dentro do slot `opening-copy` de `TripPageTemplate`. Suas regras foram movidas para `TripPageTemplate.css`, proprietário da composição de abertura; a apresentação legada correspondente em `assets/main.scss` foi preservada.
+- `.trip-status-tag` foi mantido porque tem consumidor real no preview Astro de Marrocos e também no layout Liquid.
+- Adicionado teste estrutural para verificar consumidores, propriedade local, ausência na folha global e preservação das regras legadas.
+- Nenhum markup, conteúdo editorial, dado, token ou regra de domínio foi alterado.
