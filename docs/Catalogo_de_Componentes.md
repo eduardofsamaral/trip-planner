@@ -717,3 +717,13 @@ No cartão de item `kind="circuit"`, apresentar `VisitGroup.route_label` em uma 
 ### IntercityRoute — apresentação única
 
 O componente oferece somente o carrossel horizontal navegável; não há prop `presentation` nem variante vertical/sequence. O breadcrumb do circuito é apresentado dentro do cartão do circuito, abaixo da descrição.
+
+### ItineraryCircuitPresentation — conteúdo do circuito itinerante
+
+- **Implementação Astro:** `apps/astro-preview/src/components/ItineraryCircuitPresentation/ItineraryCircuitPresentation.astro`.
+- **Estilos:** `ItineraryCircuitPresentation.css`, importado pelo próprio componente.
+- **Responsabilidade:** apresentar a sequência geográfica e as paradas de um `VisitGroup(group_type=itinerary_circuit)` abaixo do `ItineraryCircuitHeader`. O cabeçalho permanece separado e é o único responsável pela identidade, descrição e percurso resumido do agrupamento.
+- **API:** recebe os Places ordenados do circuito, IDs de Places que pertencem a cidades-base, fichas editoriais já alocadas ao circuito e os registros necessários à renderização de `EditorialSections`.
+- **Alocação:** Places que também pertencem a cidades-base são exibidos apenas como extremos na trilha; os demais são apresentados como paradas. Fichas editoriais são associadas às paradas por `subject_refs` tipado de Place, sem associação por título ou heurística visual.
+- **Limites:** não cria cidade-base, não presume ausência de pernoite, não inventa logística nem renderiza comparativo de transporte sem dados operacionais associados. A sequência apresentada respeita a ordem recebida do modelo canônico.
+- **Responsividade:** trilha e lista de paradas reorganizam-se em coluna em telas estreitas. A folha CSS é local ao componente; não adicionar estilos desta família à página nem ao CSS global.
