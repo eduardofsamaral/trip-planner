@@ -811,7 +811,6 @@ type IntercityRouteItem = {
   id: string;
   title: string;
   meta?: string;
-  description?: string;
   icon?: string;
   image?: ReturnType<typeof routeImageByMediaId>;
   route?: string;
@@ -872,7 +871,6 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
           id: circuit.id,
           title: route,
           meta: "Circuito itinerante",
-          description: typeof circuit.description === "string" ? circuit.description : undefined,
           breadcrumb: typeof circuit.routeLabel === "string" ? circuit.routeLabel : undefined,
           icon: "🚐",
           image: routeImageByMediaId("egypt-2027:media-usage:aswan-luxor-circuit"),
