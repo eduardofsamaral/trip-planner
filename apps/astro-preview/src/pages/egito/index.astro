@@ -511,7 +511,10 @@ const intercityRouteLegs = domainRecords
       if (Array.isArray(record.intermediate_stops) && record.intermediate_stops.length > 0) {
         facts.push({
           label: "Paradas",
-          value: record.intermediate_stops.map((stop: { name?: string }) => stop.name).filter(Boolean).join(" · "),
+          value: record.intermediate_stops
+            .map((stop: { name?: string }) => stop.name)
+            .filter(Boolean)
+            .join(" · "),
         });
       }
       if (doorToDoorMinutes !== undefined) {
