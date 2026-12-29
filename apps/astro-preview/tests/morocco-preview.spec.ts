@@ -147,7 +147,7 @@ test.describe("Morocco Astro preview", () => {
   test("page sections, gallery, pending migration and content hygiene", async ({ page }) => {
     await openMoroccoPreview(page);
       await expect(page.locator(".trip-city-chapter")).toHaveCount(4);
-      await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(5);
+      await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(6);
       await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
       await expect(page.getByTestId("region-section")).toHaveCount(4);
       await expect(page.getByTestId("region-card")).toHaveCount(4);
