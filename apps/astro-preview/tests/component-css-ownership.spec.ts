@@ -274,4 +274,6 @@ test("Astro global tokens have one generated owner", async () => {
   expect(editorialCss).not.toContain("--ds-primitive-color-ink:");
   expect(editorialCss).not.toContain("--ds-semantic-font-size-xs:");
   expect(editorialCss).not.toContain("--theme-map-route:");
+  const tokenDeclarations = new RegExp("^\\\\s*--(?:ds-|theme-map-)[\\\\w-]+\\\\s*:", "m");
+  expect(editorialCss).not.toMatch(tokenDeclarations);
 });
