@@ -342,6 +342,32 @@ describe("Egypt typed editorial aggregate", () => {
     expect(traceability.publication_reconciliation.publication_units_without_field_provenance).toHaveLength(0);
     const mappedProvenance = traceability.publication_reconciliation.publication_units_with_field_provenance;
     expect(mappedProvenance).toHaveLength(24);
+    expect(mappedProvenance.map((record) => record.id).sort()).toEqual([
+      "egypt-2027:editorial:saqqara-necropolis",
+      "egypt-2027:editorial:memphis-mit-rahina",
+      "egypt-2027:editorial:kom-ombo-temple",
+      "egypt-2027:editorial:edfu-temple",
+      "egypt-2027:editorial:dendera",
+      "egypt-2027:editorial:region-cairo-downtown-tahrir",
+      "egypt-2027:editorial:region-cairo-zamalek",
+      "egypt-2027:editorial:region-cairo-garden-city",
+      "egypt-2027:editorial:region-cairo-giza-gem",
+      "egypt-2027:editorial:region-cairo-heliopolis",
+      "egypt-2027:editorial:region-aswan-center-corniche",
+      "egypt-2027:editorial:region-aswan-elephantine",
+      "egypt-2027:editorial:region-aswan-west-bank",
+      "egypt-2027:editorial:region-aswan-south-center",
+      "egypt-2027:editorial:region-luxor-east-bank-center",
+      "egypt-2027:editorial:region-luxor-south-corniche",
+      "egypt-2027:editorial:region-luxor-karnak",
+      "egypt-2027:editorial:region-luxor-west-bank",
+      "egypt-2027:editorial:local-transport-cairo-gize",
+      "egypt-2027:editorial:local-transport-aswan",
+      "egypt-2027:editorial:local-transport-luxor",
+      "egypt-2027:narrative-block:cultural-context",
+      "egypt-2027:narrative-block:etiquette-photography",
+      "egypt-2027:narrative-block:personal-security",
+    ].sort());
     for (const record of mappedProvenance) {
       const sourceContent = read(record.source_file);
       const gitBlobSha = createHash("sha256").update(Buffer.concat([Buffer.from(`blob ${Buffer.byteLength(sourceContent)}\0`), Buffer.from(sourceContent, "utf8")])).digest("hex");
