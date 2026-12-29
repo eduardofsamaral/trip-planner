@@ -56,6 +56,16 @@
   white-space: nowrap;
 }
 
+.trip-bases--route .trip-base__breadcrumb {
+  margin: var(--ds-semantic-space-md) 0 0;
+  padding-top: var(--ds-semantic-space-md);
+  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  color: var(--ds-semantic-color-circuit);
+  font-size: var(--ds-semantic-font-size-md);
+  font-weight: var(--ds-semantic-font-weight-bold);
+  line-height: var(--ds-semantic-line-height-body);
+}
+
 .trip-bases--route .trip-base--circuit {
   border-left: var(--ds-semantic-border-width) solid var(--ds-semantic-color-circuit);
 }

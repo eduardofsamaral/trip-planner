@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.25
+**Versão:** 6.26
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -1911,3 +1911,11 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 - Não usar o rótulo genérico “Contexto (Tipo)” nem combinar categoria e período em uma única string. Não inferir momento de consumo quando `meal_period` estiver ausente; omitir o respectivo chip.
 - Categoria e `meal_period` permanecem como fontes de verdade de seus respectivos fatos. A descrição e os detalhes editoriais continuam independentes, sem duplicar esses dados em prosa.
 - Validar separação e omissão dos chips, semântica e carregamento dos ícones, nomes acessíveis, responsividade e ausência de overflow. Preservar os contratos independentes de restaurantes, atrações e hospedagem.
+
+
+### Breadcrumb de circuito itinerante — IntercityRoute
+
+- O cartão de circuito itinerante apresenta, após a descrição, uma linha própria de percurso (breadcrumb), usando exclusivamente o campo canônico `VisitGroup.route_label`.
+- Separar visualmente o breadcrumb por divisor sutil; usar destaque tipográfico na cor semântica de circuito. Manter a sequência integral de origem, paradas e destino final.
+- Não reconstruir a rota a partir de títulos, paradas ou texto livre. Se `route_label` estiver ausente, omitir o breadcrumb.
+- O breadcrumb pertence apenas ao cartão do circuito; não o repetir em cartões de cidade-base nem confundir com o resumo do trecho de transporte.

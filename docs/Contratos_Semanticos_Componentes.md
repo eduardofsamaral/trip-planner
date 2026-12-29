@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 3.0  
+**Versão:** 3.1  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard possuem contratos semânticos explícitos e integrados ao ClassificationBadge.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -377,3 +377,11 @@ O campo `role` utilizado pelo `trip/city-chapter.html` no cabeçalho de cidade-b
 ## VisaRequirement — dados de domínio para VisaCard
 
 `VisaRequirement` é o registro estruturado que alimenta o `VisaCard`. `requirement_state` descreve exclusivamente a exigência para uma nacionalidade e destino; não representa elegibilidade individual, solicitação, emissão ou admissão fronteiriça. Nacionalidade, destino, finalidade e número de entradas são explícitos. `application` descreve modalidade e canal oficial. Custos registram quantidade, moeda ISO e unidade; prazos são classificados como confirmados, estimados ou não confirmados. Validade do passaporte e permanência são campos distintos, documentos são itens individuais, e `evidence_refs` aponta para fontes datadas. Evidências não vigentes exigem reconfirmação no card. Regras de conexão podem ser registradas por país quando fizerem parte do itinerário e devem ter Evidence própria. Não há valores inferidos para campos ausentes.
+
+
+### IntercityRoute — percurso canônico do circuito
+
+- O view model do item `kind="circuit"` pode transportar `breadcrumb`, mapeado exclusivamente de `VisitGroup.route_label`.
+- O componente renderiza o breadcrumb abaixo da descrição, com divisor visual e destaque semântico de circuito.
+- O campo é opcional. Ausência de `route_label` implica omissão; não derivar a sequência de nomes de paradas, títulos ou notas.
+- A apresentação não altera o contrato dos itens `base` e `connection`.

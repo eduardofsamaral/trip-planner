@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 4.6  
+**Versão:** 4.7  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -694,3 +694,8 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Semântica:** lista ordenada com rótulo acessível; datas usam `time` e `datetime`; o marcador numérico identifica o dia.
 - **Responsividade:** trilha e cartões possuem regras locais com breakpoints em 720px e 520px.
 - **Limites:** não substitui CircuitStages, que apresenta sequência geográfica de cidades-base e deslocamentos; não altera o modelo de DayPlan nem o conteúdo do calendário.
+
+
+### IntercityRoute — breadcrumb de circuito
+
+No cartão de item `kind="circuit"`, apresentar `VisitGroup.route_label` em uma linha de percurso própria, abaixo da descrição e separada por divisor sutil. O texto mantém a ordem canônica origem → paradas → destino. Omitir quando ausente; não reconstruir nem exibir em cidade-base.

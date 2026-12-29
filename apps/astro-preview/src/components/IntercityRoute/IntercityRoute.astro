@@ -21,6 +21,7 @@ interface RouteItem {
   title: string;
   meta?: string;
   description?: string;
+  breadcrumb?: string;
   icon?: string;
   label?: string;
   route?: string;
@@ -124,6 +125,11 @@ const transferSubtitle = (transfer?: RouteItem) => {
                   {item.meta && <span class="trip-base__nights">{item.meta}</span>}
                 </header>
                 {item.description && <p>{item.description}</p>}
+                {item.kind === "circuit" && item.breadcrumb && (
+                  <p class="trip-base__breadcrumb" aria-label="Percurso do circuito">
+                    {item.breadcrumb}
+                  </p>
+                )}
               </div>
             </article>
             {outgoingTransfer && (
