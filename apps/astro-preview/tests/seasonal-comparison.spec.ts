@@ -25,8 +25,8 @@ test("presents seasonal periods in parallel cards with aligned criteria", async 
   );
   expect(desktopColumns.split(" ").length).toBe(2);
   await expect(periods.nth(0).locator('[data-criterion-id="climate"] .astro-classification-badge')).toHaveCount(0);
-  await expect(periods.nth(1).getByText("Menor exposição sazonal")).toBeVisible();
-  await expect(periods.nth(1).getByText("Fora do calendário previsto")).toBeVisible();
+  await expect(periods.nth(1).locator(".astro-classification-badge").filter({ hasText: "Menor exposição sazonal" })).toBeVisible();
+  await expect(periods.nth(1).locator(".astro-classification-badge").filter({ hasText: "Fora do calendário previsto" })).toBeVisible();
   await expect(comparison.getByText(/vencedor geral|período vencedor/i)).toHaveCount(0);
 
   const sectionOrder = await page.locator("[data-template-section]").evaluateAll((nodes) =>
