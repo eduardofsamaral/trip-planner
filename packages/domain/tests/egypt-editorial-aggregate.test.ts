@@ -345,7 +345,7 @@ describe("Egypt typed editorial aggregate", () => {
     for (const record of mappedProvenance) {
       const sourceContent = read(record.source_file);
       expect(record.source_blob_sha).toMatch(/^[0-9a-f]{64}$/);
-      const sourceLineCount = sourceContent.split(/\\r?\\n/).length;
+      const sourceLineCount = sourceContent.split(/\r?\n/).length;
       expect(Object.keys(record.field_provenance).length).toBeGreaterThan(0);
       for (const provenance of Object.values(record.field_provenance)) {
         expect(provenance.review_state).toBe("mapped");
