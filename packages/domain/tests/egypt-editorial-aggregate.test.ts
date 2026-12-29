@@ -136,8 +136,8 @@ describe("Egypt typed editorial aggregate", () => {
       editorialRecordCount: 50,
     });
     expect(publication.editorialItems).toHaveLength(50);
-    expect(publication.editorialItems.every((record) => record.type.endsWith("Editorial"))).toBe(true);
-    expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial", "RegionEditorial", "LocalTransportEditorial"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
+    expect(publication.editorialItems.every((record) => record.type.endsWith("Editorial") || record.type === "NarrativeBlock")).toBe(true);
+    expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial", "RegionEditorial", "LocalTransportEditorial", "NarrativeBlock"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
       CityEditorial: 3,
       AttractionEditorial: 9,
       FoodEditorial: 6,
@@ -145,6 +145,7 @@ describe("Egypt typed editorial aggregate", () => {
       StayEditorial: 10,
       RegionEditorial: 13,
       LocalTransportEditorial: 3,
+      NarrativeBlock: 3,
     });
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.trip.id).toBe("egypt-2027");
