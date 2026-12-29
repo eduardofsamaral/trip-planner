@@ -570,6 +570,7 @@ const transportOptionGroups = domainRecords
         bookingStatus:
           bookingLabels[String(option.booking_status)] ?? "Estado de reserva não informado",
         certainty: certaintyLabels[String(option.certainty)] ?? "Grau não informado",
+        certaintyCode: typeof option.certainty === "string" ? option.certainty : undefined,
         evidence,
       };
     });
