@@ -385,7 +385,7 @@ test("renders canonical Egypt data using the existing site design system", async
 
   const aswanLuxorRoute = routeTransfers.nth(1);
   await expect(aswanLuxorRoute).toContainText("Aswan → Luxor");
-  await expect(aswanLuxorRoute.locator(".trip-base__transfer-icon")).toHaveCount(0);
+  await expect(aswanLuxorRoute.locator(".trip-base__transfer-icon")).toContainText("🚐");
   await expect(aswanLuxorRoute).not.toContainText(/trem|transfer rodoviário|Kom Ombo|Edfu|Modalidade ainda não selecionada/i);
 
   const luxorCairoRoute = routeTransfers.nth(2);
@@ -967,7 +967,7 @@ test("presents the Aswan–Luxor transfer consistently in circuit and intercity 
   await expect(routeTransfer).not.toContainText(/a informar|reservado|contratado/i);
 
   const transportCard = page.getByTestId("intercity-transport").getByTestId("intercity-transport-card").nth(1);
-  await expect(transportCard).toHaveAttribute("data-certainty", "suggestion");
+  await expect(transportCard).toHaveAttribute("data-certainty", "estimate");
   await expect(transportCard).toHaveAttribute("data-transport-mode", "transfer");
   await expect(transportCard).toContainText("Aswan");
   await expect(transportCard).toContainText("Luxor");
