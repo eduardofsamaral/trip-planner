@@ -56,12 +56,7 @@ const visibleTopics = topics.filter((topic) => topic.summary || topic.guidance.l
     aria-labelledby="culture-safety-title"
     data-testid="culture-safety"
   >
-    <SectionHeading
-      title={title}
-      subtitle={description}
-      id="culture-safety-title"
-      level={3}
-    />
+    <SectionHeading title={title} subtitle={description} id="culture-safety-title" level={3} />
     <div class="astro-culture-safety__topics">
       {visibleTopics.map((topic) => (
         <article
@@ -94,17 +89,17 @@ const visibleTopics = topics.filter((topic) => topic.summary || topic.guidance.l
             <div class="astro-culture-topic__guidance">
               <h5>Orientações práticas</h5>
               <ul>
-                {topic.guidance.map((item) => <li>{item}</li>)}
+                {topic.guidance.map((item) => (
+                  <li>{item}</li>
+                ))}
               </ul>
             </div>
           )}
 
-          {(
-            topic.sources?.length ||
+          {(topic.sources?.length ||
             topic.checkedAt ||
             topic.sourceStatus ||
-            topic.reconfirmation
-          ) && (
+            topic.reconfirmation) && (
             <footer class="astro-culture-topic__source">
               <h5>Fontes e atualização</h5>
               {topic.sources && topic.sources.length > 0 && (
