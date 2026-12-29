@@ -46,7 +46,7 @@ test("matches the issue 516 visual pattern for international and intercity trans
   const intercity = page.getByTestId("intercity-transport");
   const routes = intercity.getByTestId("intercity-transport-card");
   await expect(routes).toHaveCount(3);
-  await expect(intercity.locator('[data-presentation="cards"]')).toHaveCount(3);
+  await expect(intercity.locator('[data-presentation="carousel"]')).toHaveCount(3);
   await expect(intercity.locator(".astro-transport-option-card")).toHaveCount(11);
   await expect(intercity.locator(".astro-transport-comparison__table")).toHaveCount(0);
 
@@ -75,20 +75,32 @@ test("matches the issue 516 visual pattern for international and intercity trans
   expect(allIntercityCardsUseCardSurface).toBe(true);
   expect(intercitySurfaces.panel).not.toBe(intercitySurfaces.option);
 
-  const routeColumns = await intercity.locator(".intercity-transport__grid").evaluate(
+  const routeGroups = intercity.locator(".intercity-transport__groups");
+  const routeGroupColumns = await routeGroups.evaluate(
     (element) => getComputedStyle(element).gridTemplateColumns.split(" ").length,
   );
-  expect(routeColumns).toBe(3);
+  expect(routeGroupColumns).toBe(1);
+  const optionRails = intercity.locator(".astro-transport-comparison__cards--carousel");
+  await expect(optionRails).toHaveCount(3);
+  const railBehavior = await optionRails.first().evaluate((element) => ({
+    overflowX: getComputedStyle(element).overflowX,
+    snapType: getComputedStyle(element).scrollSnapType,
+    tabIndex: element.getAttribute("tabindex"),
+  }));
+  expect(railBehavior.overflowX).toBe("auto");
+  expect(railBehavior.snapType).toContain("x");
+  expect(railBehavior.tabIndex).toBe("0");
 
   await page.setViewportSize({ width: 390, height: 844 });
   const mobileFlightColumns = await flights.locator(".international-flights__grid").evaluate(
     (element) => getComputedStyle(element).gridTemplateColumns.split(" ").length,
   );
-  const mobileRouteColumns = await intercity.locator(".intercity-transport__grid").evaluate(
+  const mobileRouteColumns = await routeGroups.evaluate(
     (element) => getComputedStyle(element).gridTemplateColumns.split(" ").length,
   );
   expect(mobileFlightColumns).toBe(1);
   expect(mobileRouteColumns).toBe(1);
   await expect(flights.locator(".international-flight-option").first()).toBeVisible();
   await expect(routes.first().locator(".astro-transport-option-card").first()).toBeVisible();
+  await expect(optionRails.first()).toHaveAttribute("tabindex", "0");
 });
