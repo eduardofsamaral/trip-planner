@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 4.4  
+**Versão:** 4.5  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -604,6 +604,7 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Limites:** não estima duração, distância, tarifa ou disponibilidade; não escolhe serviço; não infere reserva ou frequência; não transforma `RouteStage.notes` em alternativas. Grupos são preparados no domínio e comparados com `TransportComparison`.
 - **Estado do piloto Egito:** `transport-options.yaml` fornece grupos de voos internacionais REC–CAI/CAI–REC, Cairo–Aswan, Aswan–Luxor e Luxor–Cairo. As opções não estão reservadas e as amostras precisam de reconfirmação. O cruzeiro Aswan–Luxor é condicional e exige rever noites e orçamento; não equivale a um transfer.
 - **Acessibilidade/responsividade:** os grupos de deslocamento são apresentados verticalmente, um trecho após o outro, independentemente da largura da tela. Dentro de cada grupo, as alternativas usam carrossel horizontal com cartões de largura controlada, rolagem por gesto/trackpad, foco por teclado, `scroll-snap` e indicação visual de continuidade. A ordem canônica das opções é preservada: a preferencial aparece primeiro e mantém sua superfície diferenciada; as demais seguem como alternativas sem exigir comparação lado a lado. A tabela padrão continua disponível no comparador para o transporte local das cidades-base.
+- **Atualização 4.5 — 29/12/2026:** grupos verticais por trecho e carrossel horizontal de opções, mantendo a ordenação canônica e o destaque da opção preferencial.
 
 ### TransportExecutionSection e TransportOptionGroup — composição transversal
 
