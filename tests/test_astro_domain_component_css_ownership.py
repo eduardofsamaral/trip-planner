@@ -5,7 +5,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 ASTRO = ROOT / "apps/astro-preview/src"
 EDITORIAL_CSS = (ASTRO / "styles/editorial-contracts.css").read_text(encoding="utf-8")
-PREVIEW_CSS = (ASTRO / "styles/preview-components.css").read_text(encoding="utf-8")
+GLOBAL_CSS = (ASTRO / "styles/global.css").read_text(encoding="utf-8")
 ATTRACTION = (ASTRO / "components/Attraction/Attraction.astro").read_text(encoding="utf-8")
 ATTRACTION_CSS = (ASTRO / "components/Attraction/Attraction.css").read_text(encoding="utf-8")
 LEGACY_SCSS = (ROOT / "assets/main.scss").read_text(encoding="utf-8")
@@ -25,7 +25,7 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
     def test_attraction_owns_its_editorial_card_styles(self):
         self.assertIn('import "./Attraction.css";', ATTRACTION)
         self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\s*\.experience-card")
-        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\s*\.experience-card")
+        self.assertNotRegex(GLOBAL_CSS, r"(?m)^\s*\.experience-card")
 
         for selector in (
             ".experience-card {",
@@ -49,7 +49,7 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         self.assertIn(".trip-city-chapter {", CITY_CSS)
         self.assertIn(".trip-city-chapter--circuit", CITY_CSS)
         self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\s*\.trip-city-chapter")
-        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\s*\.trip-city-chapter")
+        self.assertNotRegex(GLOBAL_CSS, r"(?m)^\s*\.trip-city-chapter")
 
         # These wrappers are emitted by the page templates, not by City.astro.
         self.assertIn(".trip-city-section {", TRIP_TEMPLATE_CSS)
@@ -64,7 +64,7 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
     def test_intercity_route_owns_route_stage_styles_and_liquid_stays_legacy(self):
         self.assertIn('import "./IntercityRoute.css";', INTERCITY_ROUTE)
         self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\s*\.(?:trip-bases|trip-base|trip-transfer|trip-route__note)")
-        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\s*\.(?:trip-bases|trip-base)")
+        self.assertNotRegex(GLOBAL_CSS, r"(?m)^\s*\.(?:trip-bases|trip-base)")
         for selector in (
             ".trip-bases--route {",
             ".trip-bases--route > .trip-base {",
@@ -78,7 +78,7 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
 
     def test_excursion_cards_owns_its_styles_in_an_external_component_sheet(self):
         self.assertIn('import "./ExcursionCards.css";', EXCURSION_CARDS)
-        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\s*\.excursion-(?:list|card|place)")
+        self.assertNotRegex(GLOBAL_CSS, r"(?m)^\s*\.excursion-(?:list|card|place)")
         for selector in (
             ".excursion-list {",
             ".excursion-card {",
@@ -131,7 +131,7 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
             with self.subTest(pattern=pattern, stylesheet="editorial-contracts.css"):
                 self.assertNotRegex(EDITORIAL_CSS, pattern)
             with self.subTest(pattern=pattern, stylesheet="preview-components.css"):
-                self.assertNotRegex(PREVIEW_CSS, pattern)
+                self.assertNotRegex(GLOBAL_CSS, pattern)
 
     def test_trip_gallery_owns_its_markup_and_responsive_styles(self):
         self.assertIn('import "./TripGallery.css";', TRIP_GALLERY)
