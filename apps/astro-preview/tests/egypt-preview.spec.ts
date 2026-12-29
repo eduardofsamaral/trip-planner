@@ -363,8 +363,13 @@ test("renders canonical Egypt data using the existing site design system", async
 
   const aswanLuxorRoute = routeTransfers.nth(1);
   await expect(aswanLuxorRoute).toContainText("Aswan → Luxor");
-  await expect(aswanLuxorRoute.locator(".trip-base__transfer-icon")).toHaveCount(0);
-  await expect(aswanLuxorRoute).not.toContainText(/trem|transfer rodoviário|Kom Ombo|Edfu|Modalidade ainda não selecionada/i);
+  await expect(aswanLuxorRoute.locator(".trip-base__transfer-icon")).toContainText("🚐");
+  await expect(aswanLuxorRoute).toContainText("Transfer privado rodoviário");
+  await expect(aswanLuxorRoute).toContainText("Sugestão");
+  await expect(aswanLuxorRoute).toContainText("7–9 h (com visitas)");
+  await expect(aswanLuxorRoute).toContainText("Kom Ombo · Edfu");
+  await expect(aswanLuxorRoute).toContainText("Confirmar a última entrada e o horário de visita de Edfu");
+  await expect(aswanLuxorRoute).not.toContainText(/a informar|reservado|contratado/i);
 
   const luxorCairoRoute = routeTransfers.nth(2);
   await expect(luxorCairoRoute).toContainText("Luxor → Cairo");
@@ -395,12 +400,12 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(cairoAswan.locator(".intercity-transport-card__facts dt")).toHaveCount(0);
 
   const aswanLuxor = intercityCards.nth(1);
-  await expect(aswanLuxor).not.toHaveAttribute("data-transport-mode", /.+/);
+  await expect(aswanLuxor).toHaveAttribute("data-certainty", "suggestion");
+  await expect(aswanLuxor).toHaveAttribute("data-transport-mode", "transfer");
   await expect(aswanLuxor).toContainText("Aswan");
   await expect(aswanLuxor).toContainText("Luxor");
-  await expect(aswanLuxor).toContainText(/trem diurno direto ou transfer rodoviário organizado/i);
-  await expect(aswanLuxor).toContainText("Modalidade ainda não selecionada");
-  await expect(aswanLuxor.locator(".intercity-transport-card__facts dt")).toHaveCount(0);
+  await expect(aswanLuxor).toContainText("Transfer");
+  await expect(aswanLuxor).not.toContainText(/trem diurno direto|Modalidade ainda não selecionada/i);
 
   const luxorCairo = intercityCards.nth(2);
   await expect(luxorCairo).toHaveAttribute("data-certainty", "suggestion");
