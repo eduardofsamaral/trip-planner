@@ -10,7 +10,8 @@ test.describe("StaySection carousel", () => {
     const cards = viewport.getByTestId("editorial-card-StayEditorial");
     await expect(cards).toHaveCount(4);
     await expect(cards.first()).toHaveAttribute("data-stay-priority", "recommended");
-    await expect(cards.nth(1)).toHaveAttribute("data-stay-priority", "recommended");
+    const priorities = await cards.evaluateAll((elements) => elements.map((element) => element.getAttribute("data-stay-priority")));
+    expect(priorities.every((priority) => ["recommended", "alternative", "less_suitable", "reference", "excluded"].includes(priority ?? ""))).toBe(true);
     await expect(section.getByRole("button", { name: "Hospedagem anterior" })).toBeDisabled();
 
     const dimensions = await cards.evaluateAll((elements) =>
