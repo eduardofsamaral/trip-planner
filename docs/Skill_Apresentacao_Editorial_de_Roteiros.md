@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.21
+**Versão:** 6.22
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -136,7 +136,7 @@ Os cartões do percurso geográfico em **Percurso e mapa**, imediatamente após 
 
 - **Composição visual:** no layout em sequência, apresentar as bases e os deslocamentos dentro de um único painel contínuo, em ordem vertical, com divisores entre etapas. Cada base mostra nome, noites e ícone; o deslocamento aparece entre a base de origem e a seguinte. A duração, quando sustentada, recebe destaque à direita da identificação do trecho. A descrição narrativa da cidade pertence exclusivamente ao painel da cidade-base; nunca a repetir no cartão do percurso.
 - **Prioridade informativa:** modalidade e operador/serviço identificado; duração; distância; condição operacional relevante. Modalidade e duração são primárias. Distância e alerta são secundários e opcionais.
-- **Duração:** distinguir inequivocamente duração do trecho e duração porta a porta. Preferir porta a porta somente quando o cálculo incluir acesso ao ponto de partida, espera, conexões e deslocamento até a hospedagem. Não chamar de porta a porta um cálculo parcial. Quando ambas estiverem disponíveis, identificá-las separadamente e dar precedência visual à porta a porta; a duração isolada do trecho é secundária.
+- **Duração:** distinguir inequivocamente duração do trecho, duração porta a porta e duração estimada de um serviço com paradas intermediárias. Para a última, usar faixa mínima/máxima rotulada “com paradas”; não a apresentar como tempo de condução nem como duração porta a porta se os componentes de acesso/espera não estiverem discriminados. Paradas devem ser estruturadas no TransportLeg e sustentadas por Evidence. Distinguir inequivocamente duração do trecho e duração porta a porta. Preferir porta a porta somente quando o cálculo incluir acesso ao ponto de partida, espera, conexões e deslocamento até a hospedagem. Não chamar de porta a porta um cálculo parcial. Quando ambas estiverem disponíveis, identificá-las separadamente e dar precedência visual à porta a porta; a duração isolada do trecho é secundária.
 - **Distância:** apresentar somente quando houver fonte e critério comparável; sempre em quilômetros e com a natureza da medida identificada quando necessário (rodoviária, ferroviária, aérea, aquática, rota ou linha reta). Nunca comparar bases distintas sem critério equivalente nem usar distância como substituto de duração.
 - **Operador e alertas:** exibir companhia/serviço somente quando identificado. Condições operacionais devem ser curtas, acionáveis e capazes de alterar planejamento ou execução (reserva antecipada, frequência limitada, conexão, transferência entre terminais/estações ou restrição relevante).
 - **Evidência:** cada métrica, operador ou alerta apresentado deve manter Evidence rastreável, com fonte, data de observação e estado de validade/reconfirmação. A certeza do TransportLeg distingue fato, estimativa, sugestão e confirmação; não confundir sugestão ou recomendação com contratação, reserva ou disponibilidade confirmada.
