@@ -431,6 +431,12 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("#city-base-panel-luxor .trip-city-chapter__copy > p")).toContainText("Luxor reúne");
 
   const routeTransfers = routeTrack.getByTestId("route-transfer-caption");
+  const routeCards = routeTrack.locator("[data-route-item]");
+  await expect(routeCards.locator(".trip-base__icon")).toHaveCount(0);
+  await expect(routeCards.nth(0).locator(".trip-base__topline .trip-base__nights")).toHaveText("5 noites");
+  await expect(routeCards.nth(1).locator(".trip-base__topline .trip-base__nights")).toHaveText("4 noites");
+  await expect(routeCards.nth(2).locator(".trip-base__topline .trip-base__nights")).toHaveText("Circuito itinerante");
+  await expect(routeCards.nth(3).locator(".trip-base__topline .trip-base__nights")).toHaveText("3 noites");
   const cairoAswanRoute = routeTransfers.nth(0);
   await expect(cairoAswanRoute).toContainText("Cairo/Gizé → Aswan");
   await expect(cairoAswanRoute.locator(".trip-base__transfer-icon")).toContainText("✈️");
@@ -443,7 +449,7 @@ test("renders canonical Egypt data using the existing site design system", async
   const aswanLuxorRoute = routeTransfers.nth(1);
   await expect(aswanLuxorRoute.locator("xpath=ancestor::article")).toHaveAttribute("data-route-item", "circuit");
   await expect(aswanLuxorRoute.locator("xpath=ancestor::article").locator("h3")).toHaveText("Aswan → Luxor");
-  await expect(aswanLuxorRoute.locator("xpath=ancestor::article").locator(".trip-base__icon")).toContainText("🚐");
+
   await expect(aswanLuxorRoute).toContainText("Transfer privado rodoviário");
   await expect(aswanLuxorRoute).toContainText("Tempo de condução");
   await expect(aswanLuxorRoute).toContainText("4 h");

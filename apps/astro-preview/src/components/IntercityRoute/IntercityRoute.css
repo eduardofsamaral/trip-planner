@@ -56,17 +56,6 @@
   white-space: nowrap;
 }
 
-.trip-bases--route .trip-base__icon {
-  display: inline-grid;
-  flex: 0 0 1.75rem;
-  width: 1.75rem;
-  height: 1.75rem;
-  place-items: center;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-md);
-  line-height: var(--ds-semantic-line-height-compact);
-}
-
 .trip-bases--route .trip-base--circuit {
   border-left: var(--ds-semantic-border-width) solid var(--ds-semantic-color-circuit);
 }
@@ -88,7 +77,7 @@
 .trip-route-transfer__heading {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: var(--ds-semantic-space-md);
   min-width: 0;
 }
