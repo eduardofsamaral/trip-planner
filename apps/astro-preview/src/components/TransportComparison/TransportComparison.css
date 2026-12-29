@@ -32,14 +32,16 @@
 
 .astro-transport-comparison__options {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
-  align-items: stretch;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  align-items: start;
   gap: var(--ds-semantic-space-sm);
 }
 
 .astro-transport-option {
   display: flex;
+  display: flex;
   flex-direction: column;
+  align-self: start;
   min-width: 0;
   padding: var(--ds-semantic-space-md);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
@@ -129,7 +131,7 @@
 }
 
 .astro-transport-option__details {
-  margin-top: auto;
+  margin-top: var(--ds-semantic-space-sm);
   padding-top: var(--ds-semantic-space-sm);
 }
 
