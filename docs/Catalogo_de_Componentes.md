@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 4.1  
+**Versão:** 4.2  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -206,7 +206,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Natureza:** componente visual/editorial de preparação, alimentado por registros narrativos tipados.
 - **Implementação Astro:** `apps/astro-preview/src/components/CultureSafety/CultureSafety.astro` com folha própria `CultureSafety.css`.
 - **Finalidade/contexto:** organizar contexto cultural, etiqueta e orientações de segurança sem misturar diferenças culturais com classificação de risco.
-- **Estrutura e hierarquia:** cabeçalho compartilhado `SectionHeading` em nível de subseção; cartões por tema com categoria, título, síntese e orientações práticas em lista; fontes e atualização em bloco próprio, com consulta, situação da fonte e reconfirmação visualmente separadas.
+- **Estrutura e hierarquia:** cabeçalho compartilhado `SectionHeading` em nível de subseção; cada cartão inicia com ícone temático decorativo e rótulo textual de categoria, seguidos por título, síntese e orientações práticas em lista; fontes e atualização em bloco próprio, com consulta, situação da fonte e reconfirmação visualmente separadas.
 - **Destaque:** somente o tema de segurança ocupa a largura integral da grade e recebe borda de atenção; o `ClassificationBadge` comunica a severidade textual sem substituir o conteúdo.
 - **Dados:** `NarrativeBlock` fornece resumo, orientações, severidade quando aplicável, fontes, data de verificação, estado e reconfirmação. O componente não inventa nem reclassifica conteúdo.
 - **Tokens:** família tipográfica, escala, superfície, borda, estados, espaçamento e raio semânticos; geometria da grade permanece local.
