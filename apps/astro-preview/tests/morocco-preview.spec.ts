@@ -65,8 +65,15 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByTestId("excursion-overview-card").first()).toContainText("Dia inteiro");
       await expect(page.getByTestId("excursion-overview-card").first()).toContainText("Roteiro principal");
       await expect(page.getByTestId("excursion-overview-card").nth(1)).toContainText("Extensão opcional");
-      await expect(page.locator("[data-tab-panel]")).toHaveCount(4);
-      await expect(page.locator("[data-tab-trigger]")).toHaveCount(4);
+      await expect(page.locator("[data-tab-panel]")).toHaveCount(5);
+      await expect(page.locator("[data-tab-trigger]")).toHaveCount(5);
+      await expect(page.locator('[data-tab-trigger="atlas-sahara"]')).toContainText("Atlas–Saara");
+      await expect(page.locator("#city-base-panel-atlas-sahara")).toContainText("Circuito itinerante");
+      await page.locator('[data-tab-trigger="atlas-sahara"]').click();
+      await expect(page.locator("#city-base-panel-atlas-sahara")).toBeVisible();
+      await expect(page.locator("#city-base-panel-atlas-sahara").getByTestId("circuit-editorial-content")).toBeVisible();
+      await expect(page.locator("#city-base-panel-atlas-sahara").getByTestId("editorial-card-AttractionEditorial")).toHaveCount(11);
+      await expect(page.locator("#city-base-panel-fez").getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(0);
       await expect(page.getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("#city-base-panel-fez").getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("#city-base-panel-rabat").getByTestId("excursion-card")).toHaveCount(0);
@@ -83,9 +90,7 @@ test.describe("Morocco Astro preview", () => {
 
   test("attraction inventory remains independent from other editorial domains", async ({ page }) => {
     await openMoroccoPreview(page);
-      await expect(page.locator(".experience-card")).toHaveCount(17);
-
-      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(17);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(27);
 
       await expect(page.getByRole("heading", { name: "Atrações e experiências", exact: true }).first()).toBeVisible();
   });
@@ -146,7 +151,8 @@ test.describe("Morocco Astro preview", () => {
 
   test("page sections, gallery, pending migration and content hygiene", async ({ page }) => {
     await openMoroccoPreview(page);
-      await expect(page.locator(".trip-city-chapter")).toHaveCount(4);
+      await expect(page.locator('.trip-city-section:not(#city-base-panel-atlas-sahara) > .trip-city-chapter')).toHaveCount(4);
+      await expect(page.locator("#city-base-panel-atlas-sahara > .trip-city-chapter")).toHaveCount(1);
       await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(5);
       const routeCards = page.locator('[data-testid="intercity-route"] > .trip-base');
       await expect(routeCards).toHaveCount(5);
