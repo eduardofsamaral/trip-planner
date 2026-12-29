@@ -875,7 +875,6 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
     id: stage.id,
     title: route,
     route,
-    label: "Deslocamento",
     ...(leg?.modeIcon ? { icon: leg.modeIcon } : {}),
     ...(leg?.facts.length ? { facts: leg.facts } : {}),
     ...(leg?.certaintyLabel ? { status: leg.certaintyLabel } : {}),
