@@ -12,7 +12,7 @@ interface Props {
   details: [string, unknown][];
   titleFor: (key: string) => string;
   plainLines: (value: unknown) => string[];
-  profile: string;
+  profile?: string;
   mealPeriod?: string;
 }
 
@@ -28,8 +28,6 @@ const {
   profile,
   mealPeriod,
 } = Astro.props;
-
-const sections = item.sections ?? {};
 const categoryLabels: Record<string, string> = {
   dish: "Prato",
   drink: "Bebida",
