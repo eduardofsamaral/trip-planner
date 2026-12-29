@@ -31,7 +31,6 @@
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-bold);
-  letter-spacing: 0.09em;
 }
 .international-flights__leg-header h5 {
   margin: 0;
@@ -79,7 +78,6 @@
 .international-flight-option__airport {
   font-size: var(--ds-semantic-font-size-sm);
   font-weight: var(--ds-semantic-font-weight-bold);
-  letter-spacing: 0.02em;
 }
 .international-flight-option__plane {
   flex: 0 0 auto;
@@ -146,7 +144,7 @@
   width: fit-content;
   padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-full);
+  border-radius: var(--ds-semantic-radius-pill);
   background: var(--ds-semantic-color-surface-subtle);
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs);
