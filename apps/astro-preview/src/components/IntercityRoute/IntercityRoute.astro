@@ -25,9 +25,14 @@ interface DisplayRouteItem extends Omit<RouteItem, "kind"> {
 interface Props {
   items: RouteItem[];
   label?: string;
+  presentation?: "carousel" | "sequence";
 }
 
-const { items, label = "Sequência geográfica de cidades-base e deslocamentos" } = Astro.props;
+const {
+  items,
+  label = "Sequência geográfica de cidades-base e deslocamentos",
+  presentation = "carousel",
+} = Astro.props;
 const cards: DisplayRouteItem[] = [];
 let pendingTransfer: RouteItem | undefined;
 for (const item of items) {
@@ -38,88 +43,182 @@ for (const item of items) {
   cards.push({ ...item, incomingTransfer: pendingTransfer } as DisplayRouteItem);
   pendingTransfer = undefined;
 }
+const transferDuration = (transfer?: RouteItem) =>
+  transfer?.facts?.find((fact) => fact.label === "Duração porta a porta") ??
+  transfer?.facts?.find((fact) => fact.label === "Duração do trecho");
+const transferSubtitle = (transfer?: RouteItem) => {
+  const mode = transfer?.facts?.find((fact) => fact.label === "Modalidade")?.value;
+  return [mode, transfer?.status].filter(Boolean).join(" · ");
+};
 ---
 
-<div class="intercity-route-carousel" data-carousel="intercity">
-  <div
-    class="trip-bases trip-bases--route"
-    role="region"
-    aria-roledescription="carrossel"
-    aria-label={label}
-    tabindex="0"
-    data-testid="intercity-route"
-  >
-    {cards.map((item) => (
-      <article
-        class:list={[
-          "trip-base",
-          item.kind === "circuit" && "trip-base--circuit",
-          item.kind === "connection" && "trip-base--connection",
-        ]}
-        data-route-item={item.kind}
-        data-route-id={item.id}
-      >
-        <div class="trip-base__topline">
-          <span class="trip-base__nights">{item.meta}</span>
-          {item.icon && (
-            <span
-              class="trip-base__icon"
-              role="img"
-              aria-label={item.kind === "circuit" ? "Circuito itinerante" : "Perfil da etapa"}
+{presentation === "sequence" ? (
+  <section class="intercity-route-panel" data-testid="intercity-route-panel">
+    <div
+      class="trip-bases trip-bases--route trip-bases--route--sequence"
+      role="region"
+      aria-label={label}
+      data-testid="intercity-route"
+    >
+      {cards.map((item, index) => {
+        const outgoingTransfer = cards[index + 1]?.incomingTransfer;
+        const duration = transferDuration(outgoingTransfer);
+        return (
+          <div class="trip-route-stage" data-route-stage={item.kind} data-route-id={item.id}>
+            <article
+              class:list={[
+                "trip-base",
+                item.kind === "circuit" && "trip-base--circuit",
+                item.kind === "connection" && "trip-base--connection",
+              ]}
+              data-route-item={item.kind}
+              data-route-id={item.id}
             >
-              {item.icon}
-            </span>
-          )}
-        </div>
-        <h3>{item.title}</h3>
-        {item.description && <p>{item.description}</p>}
-        {item.incomingTransfer && (
-          <footer class="trip-base__transfer" data-testid="route-transfer-caption">
-            <span class="trip-base__transfer-label">Deslocamento</span>
-            <strong>
-              {item.incomingTransfer.icon && (
-                <span class="trip-base__transfer-icon" aria-hidden="true">
-                  {item.incomingTransfer.icon}
-                </span>
-              )}
-              {item.incomingTransfer.route ?? item.incomingTransfer.title}
-            </strong>
-            {item.incomingTransfer.detail && <span>{item.incomingTransfer.detail}</span>}
-            {item.incomingTransfer.facts && item.incomingTransfer.facts.length > 0 && (
-              <dl class="trip-base__transfer-facts">
-                {item.incomingTransfer.facts.map((fact) => (
-                  <div>
-                    <dt>{fact.label}</dt>
-                    <dd>{fact.value}</dd>
+              <header class="trip-base__heading">
+                {item.icon && (
+                  <span
+                    class="trip-base__icon"
+                    role="img"
+                    aria-label={item.kind === "circuit" ? "Circuito itinerante" : "Perfil da etapa"}
+                  >
+                    {item.icon}
+                  </span>
+                )}
+                <h3>{item.title}</h3>
+                {item.meta && <span class="trip-base__nights">{item.meta}</span>}
+              </header>
+              {item.description && <p>{item.description}</p>}
+            </article>
+            {outgoingTransfer && (
+              <div class="trip-route-transfer" data-testid="route-transfer-caption">
+                <div class="trip-route-transfer__heading">
+                  <div class="trip-route-transfer__identity">
+                    {outgoingTransfer.icon && (
+                      <span class="trip-route-transfer__icon" aria-hidden="true">
+                        {outgoingTransfer.icon}
+                      </span>
+                    )}
+                    <strong>{outgoingTransfer.route ?? outgoingTransfer.title}</strong>
                   </div>
-                ))}
-              </dl>
+                  {duration && (
+                    <strong class="trip-route-transfer__duration">{duration.value}</strong>
+                  )}
+                </div>
+                {transferSubtitle(outgoingTransfer) && (
+                  <p class="trip-route-transfer__subtitle">{transferSubtitle(outgoingTransfer)}</p>
+                )}
+                {outgoingTransfer.facts &&
+                  outgoingTransfer.facts.some(
+                    (fact) => fact.label !== "Modalidade" && fact.label !== duration?.label,
+                  ) && (
+                    <dl class="trip-route-transfer__facts">
+                      {outgoingTransfer.facts
+                        .filter(
+                          (fact) => fact.label !== "Modalidade" && fact.label !== duration?.label,
+                        )
+                        .map((fact) => (
+                          <div>
+                            <dt>{fact.label}</dt>
+                            <dd>{fact.value}</dd>
+                          </div>
+                        ))}
+                    </dl>
+                  )}
+                {outgoingTransfer.evidenceStatus && (
+                  <small class="trip-route-transfer__evidence">
+                    {outgoingTransfer.evidenceStatus}
+                  </small>
+                )}
+                {outgoingTransfer.alert && (
+                  <p class="trip-route-transfer__alert" role="note">
+                    {outgoingTransfer.alert}
+                  </p>
+                )}
+              </div>
             )}
-            {item.incomingTransfer.status && <small>{item.incomingTransfer.status}</small>}
-            {item.incomingTransfer.evidenceStatus && (
-              <small class="trip-base__transfer-evidence">
-                {item.incomingTransfer.evidenceStatus}
-              </small>
+          </div>
+        );
+      })}
+    </div>
+  </section>
+) : (
+  <div class="intercity-route-carousel" data-carousel="intercity">
+    <div
+      class="trip-bases trip-bases--route trip-bases--route--carousel"
+      role="region"
+      aria-roledescription="carrossel"
+      aria-label={label}
+      tabindex="0"
+      data-testid="intercity-route"
+    >
+      {cards.map((item) => (
+        <article
+          class:list={[
+            "trip-base",
+            item.kind === "circuit" && "trip-base--circuit",
+            item.kind === "connection" && "trip-base--connection",
+          ]}
+          data-route-item={item.kind}
+          data-route-id={item.id}
+        >
+          <div class="trip-base__topline">
+            <span class="trip-base__nights">{item.meta}</span>
+            {item.icon && (
+              <span class="trip-base__icon" role="img" aria-label="Perfil da etapa">
+                {item.icon}
+              </span>
             )}
-            {item.incomingTransfer.alert && (
-              <p class="trip-base__transfer-alert" role="note">
-                {item.incomingTransfer.alert}
-              </p>
-            )}
-          </footer>
-        )}
-      </article>
-    ))}
+          </div>
+          <h3>{item.title}</h3>
+          {item.description && <p>{item.description}</p>}
+          {item.incomingTransfer && (
+            <footer class="trip-base__transfer" data-testid="route-transfer-caption">
+              <span class="trip-base__transfer-label">Deslocamento</span>
+              <strong>
+                {item.incomingTransfer.icon && (
+                  <span class="trip-base__transfer-icon" aria-hidden="true">
+                    {item.incomingTransfer.icon}
+                  </span>
+                )}
+                {item.incomingTransfer.route ?? item.incomingTransfer.title}
+              </strong>
+              {item.incomingTransfer.detail && <span>{item.incomingTransfer.detail}</span>}
+              {item.incomingTransfer.facts && item.incomingTransfer.facts.length > 0 && (
+                <dl class="trip-base__transfer-facts">
+                  {item.incomingTransfer.facts.map((fact) => (
+                    <div>
+                      <dt>{fact.label}</dt>
+                      <dd>{fact.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
+              {item.incomingTransfer.status && <small>{item.incomingTransfer.status}</small>}
+              {item.incomingTransfer.evidenceStatus && (
+                <small class="trip-base__transfer-evidence">
+                  {item.incomingTransfer.evidenceStatus}
+                </small>
+              )}
+              {item.incomingTransfer.alert && (
+                <p class="trip-base__transfer-alert" role="note">
+                  {item.incomingTransfer.alert}
+                </p>
+              )}
+            </footer>
+          )}
+        </article>
+      ))}
+    </div>
+    <nav class="horizontal-carousel-controls" aria-label="Navegação dos deslocamentos">
+      <button type="button" data-carousel-prev aria-label="Etapa anterior" disabled>
+        ‹
+      </button>
+      <button type="button" data-carousel-next aria-label="Próxima etapa">
+        ›
+      </button>
+    </nav>
   </div>
-  <nav class="horizontal-carousel-controls" aria-label="Navegação dos deslocamentos">
-    <button type="button" data-carousel-prev aria-label="Etapa anterior" disabled>
-      ‹
-    </button>
-    <button type="button" data-carousel-next aria-label="Próxima etapa">
-      ›
-    </button>
-  </nav>
-</div>
+)}
 
 <script>
   document.querySelectorAll<HTMLElement>('[data-carousel="intercity"]').forEach((carousel) => {
