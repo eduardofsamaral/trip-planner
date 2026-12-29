@@ -17,9 +17,10 @@ interface Props {
 const { images, variant = "opening", label = "Galeria de imagens", testId } = Astro.props;
 const visibleImages = images.filter((image) => Boolean(image?.uri));
 const isEditorialOpening = variant === "opening";
+const displayedImages = isEditorialOpening ? visibleImages.slice(0, 5) : visibleImages;
 ---
 
-{visibleImages.length > 0 && (
+{displayedImages.length > 0 && (
   <div
     class:list={["trip-gallery", `trip-gallery--${variant}`]}
     aria-label={label}
@@ -27,7 +28,7 @@ const isEditorialOpening = variant === "opening";
     data-testid={testId}
     data-component="trip-gallery"
   >
-    {visibleImages.map((image, index) => (
+    {displayedImages.map((image, index) => (
       <figure
         class:list={[
           "trip-gallery__item",
