@@ -128,8 +128,8 @@ test.describe("Morocco Astro preview", () => {
       }
       await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first()).toBeVisible();
       await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="drink"]').first()).toBeVisible();
-      await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first().getByText("Prato", { exact: true })).toBeVisible();
-      await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="drink"]').first().getByText("Bebida", { exact: true })).toBeVisible();
+      await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first().locator(".food-card__eyebrow").getByText("Prato", { exact: true })).toBeVisible();
+      await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="drink"]').first().locator(".food-card__eyebrow").getByText("Bebida", { exact: true })).toBeVisible();
       await expect(page.getByText("Jemaa el-Fna").first()).toBeVisible();
 
       await expect(page.getByRole("heading", { name: "Gastronomia local", exact: true }).first()).toBeVisible();
