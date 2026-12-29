@@ -1014,11 +1014,6 @@ const transportModeLabel = (value?: string) =>
               }
               destination="Egito"
               nationality={visaNationality?.label}
-              eligibility={
-                typeof visaRequirement.eligibility === "string"
-                  ? visaRequirement.eligibility
-                  : undefined
-              }
               modality={visaModalityLabel || undefined}
               cost={visaCostLabel}
               processingTime={visaProcessing?.note}
