@@ -283,6 +283,42 @@
     {
       "if": {
         "required": [
+          "distance_km"
+        ],
+        "properties": {
+          "distance_km": {}
+        }
+      },
+      "then": {
+        "required": [
+          "distance_basis"
+        ],
+        "properties": {
+          "distance_basis": {}
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "distance_basis"
+        ],
+        "properties": {
+          "distance_basis": {}
+        }
+      },
+      "then": {
+        "required": [
+          "distance_km"
+        ],
+        "properties": {
+          "distance_km": {}
+        }
+      }
+    },
+    {
+      "if": {
+        "required": [
           "duration_with_stops_min_minutes"
         ],
         "properties": {
