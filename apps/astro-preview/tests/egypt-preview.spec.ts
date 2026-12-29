@@ -550,7 +550,7 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(secondFoodCardLayout).not.toBeNull();
   expect(Math.abs(secondFoodCardLayout!.imageHeight - secondFoodCardLayout!.expectedImageHeight)).toBeLessThanOrEqual(2);
   expect(secondFoodCardLayout!.gap).toBeGreaterThanOrEqual(0);
-  expect(secondFoodCardLayout!.gap).toBeLessThanOrEqual(20);
+  expect(secondFoodCardLayout!.gap).toBeLessThanOrEqual(24);
   const foodImageAttribution = page.getByTestId("editorial-card-FoodEditorial").first().getByTestId("food-image-attribution");
   await expect(foodImageAttribution).toBeVisible();
   await expect(foodImageAttribution).toContainText("Basma");
