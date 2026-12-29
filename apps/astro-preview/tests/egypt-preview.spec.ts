@@ -537,10 +537,11 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
     getComputedStyle(gallery).gridTemplateColumns.split(" ").length,
   );
   expect(mobileGalleryColumns).toBe(1);
-  const regionGridColumns = await page.locator("#city-base-panel-cairo-gize .astro-region-section__grid").evaluate((grid) =>
-    getComputedStyle(grid).gridTemplateColumns.split(" ").length,
-  );
-  expect(regionGridColumns).toBe(1);
+  const regionViewport = page.locator('#city-base-panel-cairo-gize [data-testid="region-carousel"]');
+  const regionCardWidth = await regionViewport.locator(".astro-region-card").first().evaluate((card) => card.getBoundingClientRect().width);
+  const regionViewportWidth = await regionViewport.evaluate((element) => element.clientWidth);
+  expect(regionCardWidth).toBeLessThan(regionViewportWidth);
+  expect(regionCardWidth).toBeGreaterThan(regionViewportWidth * 0.8);
   const localTransportColumns = await page.locator("#city-base-panel-cairo-gize .astro-transport-comparison__options").evaluate((grid) =>
     getComputedStyle(grid).gridTemplateColumns.split(" ").length,
   );

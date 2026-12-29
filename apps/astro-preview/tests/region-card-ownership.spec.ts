@@ -15,8 +15,10 @@ test("New editorial components own their Astro structure and CSS", async () => {
     expect(css).toContain("var(--ds-semantic-");
     if (component === "RegionSection") {
       expect(astro).toContain("orderedRegions.length > 0");
-      expect(css).toContain("@media (max-width: 640px)");
-      expect(css).toContain("grid-template-columns: minmax(0, 1fr)");
+      expect(css).toContain("scroll-snap-type: x mandatory");
+      expect(css).toContain("astro-region-section__viewport--static");
+      expect(astro).toContain("orderedRegions.length > 1");
+      expect(astro).toContain("data-region-next");
     }
     expect(css).not.toMatch(/#[0-9a-f]{3,8}\b|\brgba?\s*\(/i);
   }
