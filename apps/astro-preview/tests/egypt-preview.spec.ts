@@ -625,6 +625,8 @@ test("navigates independently between city bases and the Aswan–Luxor itinerary
   await expect(tablist.getByRole("tab")).toHaveCount(4);
   await expect(page.locator("[data-tab-panel][role='tabpanel']")).toHaveCount(4);
 
+  await expect(tablist.getByRole("tab").allTextContents()).resolves.toEqual(["Cairo/Gizé", "Aswan", "Aswan–Luxor via Kom Ombo e Edfu", "Luxor"]);
+
   const circuitTab = tablist.getByRole("tab", { name: "Aswan–Luxor via Kom Ombo e Edfu", exact: true });
   await expect(circuitTab).toBeVisible();
   await circuitTab.click();
