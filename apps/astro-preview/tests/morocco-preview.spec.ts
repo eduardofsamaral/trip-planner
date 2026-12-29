@@ -73,7 +73,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator("#city-base-panel-atlas-sahara")).toBeVisible();
       await expect(page.locator("#city-base-panel-atlas-sahara").getByTestId("circuit-editorial-content")).toBeVisible();
       await expect(page.locator("#city-base-panel-atlas-sahara").getByTestId("editorial-card-AttractionEditorial")).toHaveCount(11);
-      await expect(page.locator("#city-base-panel-fez").getByTestId("editorial-card-AttractionEditorial")).not.toContainText("Dunas de Erg Chebbi");
+      await expect(page.locator("#city-base-panel-fez").getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(0);
       await expect(page.getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("#city-base-panel-fez").getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("#city-base-panel-rabat").getByTestId("excursion-card")).toHaveCount(0);
