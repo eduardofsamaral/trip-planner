@@ -201,6 +201,8 @@ test("legacy editorial contracts stay out of Astro global CSS", async () => {
   expect(tripLayout).toContain('class="section-eyebrow"');
   expect(globalCss).not.toContain(".trip-page--egypt .trip-content");
   expect(globalCss).not.toContain(".section-eyebrow");
+  expect(astroMarkup).not.toContain("section-eyebrow");
+  expect(astroMarkup).not.toContain("trip-page--egypt .trip-content");
   expect(legacyCss).toContain(".trip-page--egypt .trip-content");
   expect(legacyCss).toContain(".section-eyebrow");
   expect(globalCss).toContain(".tabs__list");
@@ -258,4 +260,18 @@ test("Jekyll theme shell and catalog helper styles stay out of Astro global CSS"
   expect(legacyCss).toContain(".page-content > p > img");
   expect(legacyCss).toContain(".catalog-empty {");
   expect(legacyCss).toContain(".catalog-note {");
+});
+
+test("Astro global tokens have one generated owner", async () => {
+  const globalCss = await readFile("src/styles/global.css", "utf8");
+  const editorialCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+
+  expect(globalCss).toContain('@import "./design-tokens.generated.css";');
+  expect(globalCss).toContain('@import "./editorial-contracts.css";');
+  expect(globalCss.indexOf("design-tokens.generated.css")).toBeLessThan(
+    globalCss.indexOf("editorial-contracts.css"),
+  );
+  expect(editorialCss).not.toContain("--ds-primitive-color-ink:");
+  expect(editorialCss).not.toContain("--ds-semantic-font-size-xs:");
+  expect(editorialCss).not.toContain("--theme-map-route:");
 });
