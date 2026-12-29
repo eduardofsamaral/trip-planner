@@ -5151,6 +5151,12 @@
         "source_blob_sha": "3bd30869f51faff34c418a7d84293d839823a30898aaa02b156d9b7cbf2b7dca"
       }
     ],
-    "field_provenance_mapping_status": "complete"
+    "field_provenance_mapping_status": "complete",
+    "legacy_traceability_record_count": 31,
+    "publication_units_covered_by_legacy_traceability": 30,
+    "publication_units_with_field_provenance_count": 24,
+    "publication_units_covered_total": 54,
+    "historical_traceability_record_count": 1,
+    "publication_coverage_status": "complete"
   }
 }
