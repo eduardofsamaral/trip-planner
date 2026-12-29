@@ -845,7 +845,11 @@ const transportModeLabel = (value?: string) =>
                 </p>
               </div>
             </div>
-            <div data-tabs="city-navigation" role="tablist" aria-label="Cidades-base e circuitos do roteiro">
+            <div
+              data-tabs="city-navigation"
+              role="tablist"
+              aria-label="Cidades-base e circuitos do roteiro"
+            >
               <div class="tabs__list" hidden role="presentation">
                 {cityBasePanels.map((base, index) => {
                   const tabId = base.id.split(":").pop();
