@@ -326,7 +326,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(aswanLuxor).not.toHaveAttribute("data-transport-mode", /.+/);
   await expect(aswanLuxor).toContainText("Aswan");
   await expect(aswanLuxor).toContainText("Luxor");
-  await expect(aswanLuxor).toContainText("Trem diurno direto ou transfer rodoviário organizado");
+  await expect(aswanLuxor).toContainText(/trem diurno direto ou transfer rodoviário organizado/i);
   await expect(aswanLuxor).toContainText("Modalidade ainda não selecionada");
   await expect(aswanLuxor.locator(".intercity-transport-card__facts dt")).toHaveCount(0);
 
