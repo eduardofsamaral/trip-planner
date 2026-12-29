@@ -118,8 +118,8 @@ describe("Egypt committed canonical artifacts", () => {
       booking_status: "not_booked",
       pickup: "Retirada na hospedagem em Aswan.",
       dropoff: "Desembarque na hospedagem em Luxor.",
-      duration_with_stops_min_minutes: 420,
-      duration_with_stops_max_minutes: 540,
+      duration_with_stops_min_minutes: 480,
+      duration_with_stops_max_minutes: 600,
     });
     expect(aswanLuxorLeg?.confirmation_checklist).toHaveLength(4);
     expect(aswanLuxorLeg?.intermediate_stops).toEqual([
