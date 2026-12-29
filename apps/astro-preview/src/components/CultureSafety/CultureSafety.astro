@@ -99,7 +99,12 @@ const visibleTopics = topics.filter((topic) => topic.summary || topic.guidance.l
             </div>
           )}
 
-          {(topic.sources?.length || topic.checkedAt || topic.sourceStatus || topic.reconfirmation) && (
+          {(
+            topic.sources?.length ||
+            topic.checkedAt ||
+            topic.sourceStatus ||
+            topic.reconfirmation
+          ) && (
             <footer class="astro-culture-topic__source">
               <h5>Fontes e atualização</h5>
               {topic.sources && topic.sources.length > 0 && (
