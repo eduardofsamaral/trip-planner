@@ -64,7 +64,7 @@
   place-items: center;
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-md);
-  line-height: 1;
+  line-height: var(--ds-semantic-line-height-compact);
 }
 
 .trip-bases--route .trip-base--circuit {
@@ -110,7 +110,7 @@
   flex: 0 0 auto;
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xl);
-  line-height: 1;
+  line-height: var(--ds-semantic-line-height-compact);
 }
 
 .trip-route-transfer__duration {
