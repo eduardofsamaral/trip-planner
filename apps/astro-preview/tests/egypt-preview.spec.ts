@@ -36,6 +36,8 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(visaCard).toContainText("Brasileira");
   await expect(visaCard).toContainText("US$");
   await expect(visaCard).toContainText("seis meses");
+  await expect(visaCard).toContainText("Consulta: 2026-12-27");
+  await expect(visaCard.getByTestId("visa-source-warning")).toHaveCount(0);
   await expect(visaCard.getByRole("link", { name: "Fonte oficial" })).toHaveAttribute("href", /visa2egypt\.gov\.eg/);
   await expect(visaCard.getByRole("link", { name: "Solicitar e consultar o e-Visa no portal oficial" })).toHaveAttribute("href", "https://visa2egypt.gov.eg/");
   await expect(page.locator(".emergency-contact-card")).toHaveCount(7);

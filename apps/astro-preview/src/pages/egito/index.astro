@@ -145,6 +145,10 @@ const visaCost = visaRequirement?.cost as
 const visaApplication = visaRequirement?.application as
   { url?: string; label?: string; modality?: string } | undefined;
 const visaProcessing = visaRequirement?.processing_time as { note?: string } | undefined;
+const visaSourceStatus = typeof visaEvidence?.status === "string" ? visaEvidence.status : "unavailable";
+const visaPurposeLabel = visaRequirement?.purpose === "tourism" ? "turismo" : typeof visaRequirement?.purpose === "string" ? visaRequirement.purpose : undefined;
+const visaEntryLabel = visaRequirement?.entry_count === "single" ? "entrada única" : visaRequirement?.entry_count === "multiple" ? "múltiplas entradas" : undefined;
+const visaModalityLabel = [visaRequirement?.visa_type === "e_visa" ? "e-Visa" : typeof visaRequirement?.visa_type === "string" ? visaRequirement.visa_type : undefined, visaPurposeLabel, visaEntryLabel, visaApplication?.modality === "online" ? "solicitação online" : undefined].filter(Boolean).join(" · ");
 const visaValidity = visaRequirement?.validity as
   { passport_validity?: string; stay?: string } | undefined;
 const visaDocuments = Array.isArray(visaRequirement?.documents) ? visaRequirement.documents : [];
@@ -969,21 +973,17 @@ const transportModeLabel = (value?: string) =>
                   : undefined
               }
               modality={
-                visaRequirement.visa_type === "e_visa"
-                  ? `e-Visa turístico · entrada única · ${visaApplication?.modality === "online" ? "solicitação online" : ""}`
-                  : undefined
+                visaModalityLabel || undefined
               }
               cost={visaCostLabel}
               processingTime={visaProcessing?.note}
               validity={visaValidityLabel}
               documents={visaDocuments.join("; ")}
+              sourceStatus={visaSourceStatus as "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable"}
               sourceLabel="Portal oficial Egypt e-Visa · FAQ"
               sourceUrl={visaSourceUrl}
-              checkedAt={
-                typeof visaEvidence?.observed_at === "string"
-                  ? visaEvidence.observed_at.slice(0, 10)
-                  : undefined
-              }
+              checkedAt={typeof visaRequirement?.verification_date === "string" ? visaRequirement.verification_date : undefined}
+              sourceStatus={visaSourceStatus as "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable"}
               reconfirmation={
                 typeof visaRequirement.reconfirmation === "string"
                   ? visaRequirement.reconfirmation

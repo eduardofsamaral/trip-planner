@@ -520,6 +520,12 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
   for (const visa of records.filter((record) => record.type === "VisaRequirement")) {
     const path = `records[${visa.id}]`;
     const evidenceRefs = asArray(visa.evidence_refs).map(asReference).filter((value): value is TypedReference => Boolean(value));
+    if (!["required", "exempt", "conditional", "unconfirmed"].includes(String(visa.requirement_state))) {
+      add("visa-requirement-state-invalid", "blocking", `${path}.requirement_state`, "Estado do requisito de visto deve usar um valor canônico.");
+    }
+    if (visa.requirement_state === "exempt" && (visa.visa_type !== "visa_free" || visa.entry_count !== "not_applicable")) {
+      add("visa-exemption-inconsistent", "blocking", path, "Dispensa de visto exige visa_free e entry_count not_applicable.");
+    }
     if (!asReference(visa.destination) || asReference(visa.destination)?.type !== "Place") {
       add("visa-destination-required", "blocking", `${path}.destination`, "Requisito de visto deve apontar para um destino tipado.");
     }

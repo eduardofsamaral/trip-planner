@@ -269,24 +269,6 @@
           }
         }
       }
-    },
-    {
-      "if": {
-        "properties": {
-          "requirement_state": {
-            "const": "required"
-          }
-        },
-        "required": [
-          "requirement_state"
-        ]
-      },
-      "then": {
-        "required": [
-          "application",
-          "evidence_refs"
-        ]
-      }
     }
   ]
 }

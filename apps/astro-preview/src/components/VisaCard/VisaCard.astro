@@ -14,6 +14,7 @@ interface Props {
   cost?: string;
   validity?: string;
   documents?: string;
+  sourceStatus?: "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable";
   sourceLabel?: string;
   sourceUrl?: string;
   checkedAt?: string;
@@ -32,6 +33,7 @@ const {
   cost,
   validity,
   documents,
+  sourceStatus = "unavailable",
   sourceLabel,
   sourceUrl,
   checkedAt,
@@ -107,6 +109,12 @@ const hasProcedure = Boolean(procedureUrl && procedureLabel);
         </a>
       )}
       {checkedAt && <span>Consulta: {checkedAt}</span>}
+    </p>
+  )}
+
+  {sourceStatus !== "current" && (
+    <p class="astro-visa-card__reconfirmation" data-testid="visa-source-warning">
+      A fonte registrada não está marcada como vigente. Reconfirme as condições no canal oficial.
     </p>
   )}
 
