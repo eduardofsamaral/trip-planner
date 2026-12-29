@@ -1,0 +1,60 @@
+---
+import Stay from "../Stay/Stay.astro";
+import SectionHeading from "../SectionHeading/SectionHeading.astro";
+import "./StaySection.css";
+
+interface StayEntry {
+  item: Record<string, any>;
+  images: Record<string, any>[];
+  priority?: Record<string, any>;
+  summary: string;
+  details: [string, unknown][];
+  titleFor: (key: string) => string;
+  plainLines: (value: unknown) => string[];
+  classification: (value: unknown) => any;
+  areaName?: string;
+}
+
+interface Props {
+  title?: string;
+  stays: StayEntry[];
+  ariaLabel?: string;
+}
+
+const {
+  title = "Hospedagem",
+  stays,
+  ariaLabel = "Comparação de hospedagens",
+} = Astro.props;
+---
+
+{stays.length > 0 && (
+  <section class="astro-stay-section" aria-label={ariaLabel} data-testid="stay-section">
+    <SectionHeading title={title} />
+    <div
+      class:list={[
+        "astro-stay-section__viewport",
+        stays.length === 1 && "astro-stay-section__viewport--static",
+      ]}
+      data-testid="stay-carousel"
+      role={stays.length > 1 ? "region" : undefined}
+      aria-roledescription={stays.length > 1 ? "carrossel" : undefined}
+      tabindex={stays.length > 1 ? 0 : undefined}
+    >
+      <div class="astro-stay-section__track" data-testid="stay-carousel-track">
+        {stays.map((stay) => <Stay {...stay} />)}
+      </div>
+    </div>
+    {stays.length > 1 && (
+      <nav class="astro-stay-section__controls" aria-label={`Navegação: ${title}`}>
+        <button type="button" data-stay-prev aria-label="Hospedagem anterior" disabled>
+          ‹
+        </button>
+        <button type="button" data-stay-next aria-label="Próxima hospedagem">
+          ›
+        </button>
+      </nav>
+    )}
+  </section>
+)}
+<script src="./StaySection.ts"></script>
