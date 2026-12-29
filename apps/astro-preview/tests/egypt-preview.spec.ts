@@ -296,7 +296,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".trip-hero__copy .trip-summary-chips [data-summary-chip]")).toHaveCount(4);
   await expect(page.locator(".trip-hero > .trip-hero__copy + .trip-gallery")).toHaveCount(1);
   await expect(page.getByRole("heading", { name: "Transportes e conexões", exact: true })).toHaveCount(0);
-  await expect(page.getByRole("heading", { name: "Preparação e informações práticas", exact: true })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: "Preparação e informações práticas", level: 2, exact: true })).toBeVisible();
   await expect(page.getByRole("heading", { name: "Contatos de emergência", exact: true })).toBeVisible();
   const summaryChips = page.locator(".trip-summary-chips [data-summary-chip]");
   await expect(summaryChips).toHaveCount(4);
@@ -692,6 +692,48 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
   expect(dimensions.content, JSON.stringify({ dimensions, overflowElements })).toBeLessThanOrEqual(dimensions.viewport);
 });
 
+test("presents visa details as a subsection of preparation without metadata panels", async ({ page }) => {
+  for (const viewport of [{ width: 1440, height: 1000 }, { width: 390, height: 844 }]) {
+    await page.setViewportSize(viewport);
+    await page.goto("egito/");
+
+    const preparation = page.locator("[data-template-section='preparation']");
+    const preparationHeading = preparation.getByRole("heading", {
+      name: "Preparação e informações práticas",
+      level: 2,
+    });
+    const visaCard = preparation.getByTestId("visa-card");
+    const visaHeading = visaCard.getByRole("heading", {
+      name: "Visto e entrada — Egito",
+      level: 3,
+    });
+    const contactsHeading = preparation.getByRole("heading", {
+      name: "Contatos de emergência",
+      level: 3,
+    });
+    await expect(preparationHeading).toBeVisible();
+    await expect(visaHeading).toBeVisible();
+    await expect(contactsHeading).toBeVisible();
+
+    const metadata = visaCard.getByTestId("visa-metadata");
+    await expect(metadata).toContainText("Nacionalidade considerada: Brasileira.");
+    await expect(metadata).toContainText("Prazo de processamento:");
+    await expect(metadata).toContainText("elegíveis para solicitação eletrônica de e-Visa");
+
+    const metadataStyle = await metadata.evaluate((element) => {
+      const style = getComputedStyle(element);
+      return {
+        backgroundColor: style.backgroundColor,
+        borderWidth: style.borderWidth,
+        padding: style.padding,
+      };
+    });
+    expect(metadataStyle.backgroundColor).toBe("rgba(0, 0, 0, 0)");
+    expect(metadataStyle.borderWidth).toBe("0px");
+    expect(metadataStyle.padding).toBe("0px");
+  }
+});
+
 test("uses two gallery columns at tablet width", async ({ page }) => {
   await page.setViewportSize({ width: 768, height: 1024 });
   await page.goto("egito/");
@@ -734,9 +776,9 @@ test("uses semantic h2 headings without decorative dividers for editorial sectio
   await page.goto("egito/");
 
   const headings = [
+    page.locator("[data-template-section='preparation'] > .trip-preparation__heading .atlas-section-heading"),
     page.locator("[data-testid='region-section'] .atlas-section-heading").first(),
     page.locator("[data-testid='trip-budget-summary'] .atlas-section-heading"),
-    page.locator("[data-testid='emergency-contacts'] .atlas-section-heading"),
   ];
   const readHeadingStyle = (element: Element) => {
     const title = element.querySelector("h2")!;

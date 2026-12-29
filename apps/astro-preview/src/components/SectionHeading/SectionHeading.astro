@@ -5,12 +5,13 @@ interface Props {
   title: string;
   subtitle?: string;
   id?: string;
+  level?: 2 | 3;
 }
 
-const { title, subtitle, id } = Astro.props;
+const { title, subtitle, id, level = 2 } = Astro.props;
 ---
 
 <header class="atlas-section-heading">
-  <h2 id={id}>{title}</h2>
+  {level === 3 ? <h3 id={id}>{title}</h3> : <h2 id={id}>{title}</h2>}
   {subtitle && <p>{subtitle}</p>}
 </header>
