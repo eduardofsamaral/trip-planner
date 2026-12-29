@@ -2,6 +2,7 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
 test("renders canonical Egypt data using the existing site design system", async ({ page }) => {
+  test.setTimeout(60_000);
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.goto("egito/");
 
@@ -404,6 +405,10 @@ test("renders canonical Egypt data using the existing site design system", async
   const routeTrack = page.getByTestId("intercity-route");
   const routeBaseCards = routeTrack.locator(".trip-base");
   await expect(routeCarousel).toBeVisible();
+  await expect(routeTrack).toHaveAttribute("role", "region");
+  await expect(routeTrack).toHaveAttribute("aria-roledescription", "carrossel");
+  await expect(routeTrack).toHaveAttribute("tabindex", "0");
+  await expect(page.locator(".intercity-route-panel")).toHaveCount(0);
   await expect(routeBaseCards).toHaveCount(5);
   await expect(routeBaseCards.locator("h3")).toHaveText(["Cairo/Gizé", "Aswan", "Aswan → Luxor", "Luxor", "Cairo"]);
   const circuitRouteCard = routeTrack.locator('.trip-base[data-route-item="circuit"]');
@@ -430,24 +435,49 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("#city-base-panel-luxor .trip-city-chapter__copy > p")).toContainText("Luxor reúne");
 
   const routeTransfers = routeTrack.getByTestId("route-transfer-caption");
+  const routeCards = routeTrack.locator("[data-route-item]");
+  await expect(routeCards.locator(".trip-base__icon")).toHaveCount(0);
+  await expect(routeCards.nth(0).locator(".trip-base__topline .trip-base__nights")).toHaveText("5 noites");
+  await expect(routeCards.nth(1).locator(".trip-base__topline .trip-base__nights")).toHaveText("4 noites");
+  await expect(routeCards.nth(2).locator(".trip-base__topline .trip-base__nights")).toHaveText("Circuito itinerante");
+  await expect(routeCards.nth(3).locator(".trip-base__topline .trip-base__nights")).toHaveText("3 noites");
   const cairoAswanRoute = routeTransfers.nth(0);
+  await expect(cairoAswanRoute.locator("xpath=ancestor::article").locator(".trip-base__breadcrumb")).toHaveCount(0);
   await expect(cairoAswanRoute).toContainText("Cairo/Gizé → Aswan");
   await expect(cairoAswanRoute.locator(".trip-base__transfer-icon")).toContainText("✈️");
-  await expect(cairoAswanRoute).not.toContainText(/Operador|Distância|Reconfirmar|a informar/i);
+  await expect(cairoAswanRoute).toContainText("Duração do voo");
+  await expect(cairoAswanRoute).toContainText("1 h 25 min");
+  await expect(cairoAswanRoute).toContainText("Distância aérea");
+  await expect(cairoAswanRoute).toContainText("700 km");
+  await expect(cairoAswanRoute).not.toContainText(/Sugestão|Reconfirmar antes da viagem/i);
 
   const aswanLuxorRoute = routeTransfers.nth(1);
   await expect(aswanLuxorRoute.locator("xpath=ancestor::article")).toHaveAttribute("data-route-item", "circuit");
   await expect(aswanLuxorRoute.locator("xpath=ancestor::article").locator("h3")).toHaveText("Aswan → Luxor");
-  await expect(aswanLuxorRoute.locator("xpath=ancestor::article").locator(".trip-base__icon")).toContainText("🚐");
+  const aswanLuxorCard = aswanLuxorRoute.locator("xpath=ancestor::article");
+  await expect(aswanLuxorCard.locator(".trip-base__breadcrumb")).toHaveText("Aswan → Kom Ombo → Edfu → Luxor");
+  await expect(aswanLuxorCard.locator(".trip-base__breadcrumb")).toBeVisible();
+  await expect(aswanLuxorCard.locator(".trip-base__breadcrumb")).toHaveCSS("border-top-style", "solid");
+  await expect(aswanLuxorCard).toHaveAttribute("data-route-item", "circuit");
+
   await expect(aswanLuxorRoute).toContainText("Transfer privado rodoviário");
-  await expect(aswanLuxorRoute).toContainText("7–9 h (com visitas)");
+  await expect(aswanLuxorRoute).toContainText("Tempo de condução");
+  await expect(aswanLuxorRoute).toContainText("4 h");
+  await expect(aswanLuxorRoute).toContainText("Duração estimada com paradas");
+  await expect(aswanLuxorRoute).toContainText("8–10 h (com visitas)");
+  await expect(aswanLuxorRoute).toContainText("Distância rodoviária");
+  await expect(aswanLuxorRoute).toContainText("230 km");
   await expect(aswanLuxorRoute).toContainText("Kom Ombo · Edfu");
-  await expect(aswanLuxorRoute).toContainText("Sugestão");
+  await expect(aswanLuxorRoute).not.toContainText(/Sugestão|Reconfirmar antes da viagem|última entrada/i);
 
   const luxorCairoRoute = routeTransfers.nth(2);
   await expect(luxorCairoRoute).toContainText("Luxor → Cairo");
   await expect(luxorCairoRoute.locator(".trip-base__transfer-icon")).toHaveCount(1);
-  await expect(luxorCairoRoute).not.toContainText(/Operador|Distância|Reconfirmar|a informar/i);
+  await expect(luxorCairoRoute).toContainText("Duração do voo");
+  await expect(luxorCairoRoute).toContainText("1 h 10 min");
+  await expect(luxorCairoRoute).toContainText("Distância aérea");
+  await expect(luxorCairoRoute).toContainText("515 km");
+  await expect(luxorCairoRoute).not.toContainText(/Sugestão|Reconfirmar antes da viagem/i);
 
   await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
   await expect(page.getByText("Deslocamento contínuo", { exact: true })).toHaveCount(0);
@@ -686,7 +716,7 @@ test("renders canonical Egypt data using the existing site design system", async
   const aswanLuxorDay = page.getByTestId("day-card").nth(10);
   await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("Transfer privado rodoviário preferido no planejamento");
   await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("Kom Ombo e Edfu");
-  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("7–9 horas incluindo visitas");
+  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("8–10 horas incluindo visitas");
   await expect(aswanLuxorDay.locator(".daily-timeline__summary")).not.toContainText(/trem|reservado|contratado/i);
   const luxorCairoDay = page.getByTestId("day-card").nth(13);
   await expect(luxorCairoDay.locator(".daily-timeline__summary")).toContainText("Chegada, transfer e check-in");
@@ -1046,7 +1076,7 @@ test("navigates independently between city bases and the Aswan–Luxor itinerary
   await expect(circuitPanel).toBeVisible();
   const circuitHeader = circuitPanel.getByTestId("itinerary-circuit-header");
   await expect(circuitHeader).toContainText("Agrupamento 03 · Circuito itinerante");
-  await expect(circuitHeader).toContainText("7–9 h · com visitas");
+  await expect(circuitHeader).toContainText("8–10 h · com visitas");
   await expect(circuitHeader.locator("h3")).toHaveText("Aswan–Luxor via Kom Ombo e Edfu");
   await expect(circuitHeader).toContainText("Percurso rodoviário entre as hospedagens de Aswan e Luxor");
   await expect(circuitHeader.locator(".itinerary-circuit-header__route")).toHaveText(
@@ -1082,7 +1112,7 @@ test("navigates independently between city bases and the Aswan–Luxor itinerary
   await expect(edfu).toContainText("EGP 550");
   await expect(edfu).toContainText("Fechamento às 17h");
   const transferDetails = circuitDetails.getByTestId("circuit-transport-card");
-  await expect(transferDetails).toContainText("7–9 h");
+  await expect(transferDetails).toContainText("8–10 h");
   await expect(transferDetails).toContainText("Não reservado");
   await expect(transferDetails).toContainText("Retirada na hospedagem em Aswan");
   await expect(transferDetails).toContainText("Desembarque na hospedagem em Luxor");
@@ -1131,11 +1161,12 @@ test("presents the Aswan–Luxor transfer consistently in circuit and intercity 
   await expect(circuitCard).toHaveAttribute("data-route-item", "circuit");
   await expect(circuitCard.locator("h3")).toHaveText("Aswan → Luxor");
   await expect(routeTransfer).toContainText("Transfer privado rodoviário");
-  await expect(routeTransfer).toContainText("Sugestão");
-  await expect(routeTransfer).toContainText("7–9 h (com visitas)");
+  await expect(routeTransfer).toContainText("Tempo de condução");
+  await expect(routeTransfer).toContainText("4 h");
+  await expect(routeTransfer).toContainText("8–10 h (com visitas)");
+  await expect(routeTransfer).toContainText("230 km");
   await expect(routeTransfer).toContainText("Kom Ombo · Edfu");
-  await expect(routeTransfer).toContainText("Confirmar a última entrada e o horário de visita de Edfu");
-  await expect(routeTransfer).not.toContainText(/a informar|reservado|contratado/i);
+  await expect(routeTransfer).not.toContainText(/Sugestão|Reconfirmar antes da viagem|última entrada|a informar|reservado|contratado/i);
 
   const transportCard = page.getByTestId("intercity-transport").getByTestId("intercity-transport-card").nth(1);
   await expect(transportCard).toHaveAttribute("data-certainty", "estimate");

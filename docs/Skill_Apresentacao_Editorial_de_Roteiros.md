@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.24
+**Versão:** 6.27
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -143,7 +143,7 @@ Se o dado estiver desatualizado, histórico ou pendente, preservar o estado expl
 
 Os cartões do percurso geográfico em **Percurso e mapa**, imediatamente após o mapa, identificam a sequência e o ritmo das bases e comunicam, de forma compacta, o esforço logístico dos deslocamentos. Este contrato orienta o componente Astro IntercityRoute; não rege a seção operacional Execução → Transportes, que possui contrato e implementação próprios na #516. Aplicar a regra universalmente, mas alterar a apresentação somente em roteiros migrados, durante sua migração correspondente.
 
-- **Composição visual:** apresentar a sequência geográfica em cartões horizontais navegáveis por carrossel, com cabeçalho fotográfico uniforme (proporção aproximada 16:5), imagem pública licenciada, texto alternativo e crédito/link da fonte. Cada cartão de cidade-base mostra nome, número de noites e ícone; o deslocamento comum de chegada fica dentro do cartão de destino, com modalidade/serviço e duração sustentada em destaque. Circuitos itinerantes associados a RouteStage recebem cartão próprio entre as cidades-base, com imagem representativa, identificação do circuito, percurso, paradas e fatos logísticos sustentados; não duplicar a mesma travessia na cidade de destino. A ausência de imagem usa fallback visual neutro sem remover o cartão. Os controles do carrossel devem ser acessíveis por teclado e possuir nomes claros; o trilho deve permitir rolagem horizontal por toque, trackpad e teclado. A descrição narrativa da cidade pertence exclusivamente ao painel da cidade-base; nunca a repetir no cartão do percurso. A variante vertical (`presentation="sequence"`) permanece tecnicamente disponível somente para contextos que a adotem explicitamente; não é a apresentação aprovada para a #546 nem para o roteiro do Egito.
+- **Composição visual:** apresentar a sequência geográfica em cartões horizontais navegáveis por carrossel, com cabeçalho fotográfico uniforme (proporção aproximada 16:5), imagem pública licenciada, texto alternativo e crédito/link da fonte. Cada cartão de cidade-base mostra nome, número de noites e ícone; o deslocamento comum de chegada fica dentro do cartão de destino, com modalidade/serviço e duração sustentada em destaque. Circuitos itinerantes associados a RouteStage recebem cartão próprio entre as cidades-base, com imagem representativa, identificação do circuito, percurso, paradas e fatos logísticos sustentados; não duplicar a mesma travessia na cidade de destino. A ausência de imagem usa fallback visual neutro sem remover o cartão. Os controles do carrossel devem ser acessíveis por teclado e possuir nomes claros; o trilho deve permitir rolagem horizontal por toque, trackpad e teclado. A descrição narrativa da cidade pertence exclusivamente ao painel da cidade-base; nunca a repetir no cartão do percurso. A apresentação é exclusivamente o carrossel horizontal; não há variante vertical no componente Astro.
 - **Prioridade informativa:** modalidade e operador/serviço identificado; duração; distância; condição operacional relevante. Modalidade e duração são primárias. Distância e alerta são secundários e opcionais.
 - **Duração:** distinguir inequivocamente duração do trecho, duração porta a porta e duração estimada de um serviço com paradas intermediárias. Para a última, usar faixa mínima/máxima rotulada “com paradas”; não a apresentar como tempo de condução nem como duração porta a porta se os componentes de acesso/espera não estiverem discriminados. Paradas devem ser estruturadas no TransportLeg e sustentadas por Evidence. Distinguir inequivocamente duração do trecho e duração porta a porta. Preferir porta a porta somente quando o cálculo incluir acesso ao ponto de partida, espera, conexões e deslocamento até a hospedagem. Não chamar de porta a porta um cálculo parcial. Quando ambas estiverem disponíveis, identificá-las separadamente e dar precedência visual à porta a porta; a duração isolada do trecho é secundária.
 - **Distância:** apresentar somente quando houver fonte e critério comparável; sempre em quilômetros e com a natureza da medida identificada quando necessário (rodoviária, ferroviária, aérea, aquática, rota ou linha reta). Nunca comparar bases distintas sem critério equivalente nem usar distância como substituto de duração.
@@ -1898,7 +1898,10 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 
 - Na seção de execução, a subseção **“Deslocamentos entre cidades-base”** apresenta uma sequência compacta de cards por RouteStage, em ordem de percurso. Não reutilizar os cartões do mapa/percurso para repetir o mesmo conteúdo operacional.
 - O card combina o RouteStage com o TransportLeg correspondente somente quando as referências de origem e destino coincidirem. RouteStage preserva a sequência e o contexto; TransportLeg fornece a modalidade e os detalhes operacionais estruturados.
-- Modalidade e estado de certeza devem permanecer distintos. certainty aceita fact, estimate, suggestion e confirmed; o rótulo não representa contratação, emissão ou reserva. Uma sugestão de modalidade continua sendo sugestão.
+- O cartão geográfico deve priorizar fatos úteis para compreender o deslocamento: modalidade, duração do trecho (voo/condução), distância e, quando houver, duração total com paradas e nomes das paradas.
+- Duração de voo/condução e duração total com visitas são conceitos distintos e devem ter rótulos próprios; não chamar o tempo de condução de porta a porta.
+- O cartão não exibe rótulos de certainty/booking, alertas de reconfirmação, checklist de contratação, avisos sobre horário de última entrada nem metadados de evidência. Esses dados permanecem nas fichas operacionais/preparação e na seção Execução → Transportes, quando pertinentes.
+- Não inventar valores: publicar apenas fatos sustentados por Evidence válida; omitir cada métrica ausente sem substituir por texto genérico.
 - operator, distance_km, cost e duração são opcionais. Omitir cada campo quando não houver dado estruturado útil; não preencher lacunas com valores típicos, pesquisas implícitas ou texto genérico.
 - Quando duration_minutes e duration_scope existirem, segment significa duração do trecho/viagem embarcada e door_to_door significa duração porta a porta. Registros legados podem conter duration_minutes sem escopo; nesses casos, omitir a duração do card até que seu escopo seja classificado. Nunca apresentar duração sem escopo nem chamar uma duração parcial de porta a porta.
 - Distância é complementar à duração. Custo exige moeda e escopo (per_person, per_group ou per_vehicle) visíveis. Operador só aparece quando identificado no dado canônico.
@@ -1916,3 +1919,16 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 - Não usar o rótulo genérico “Contexto (Tipo)” nem combinar categoria e período em uma única string. Não inferir momento de consumo quando `meal_period` estiver ausente; omitir o respectivo chip.
 - Categoria e `meal_period` permanecem como fontes de verdade de seus respectivos fatos. A descrição e os detalhes editoriais continuam independentes, sem duplicar esses dados em prosa.
 - Validar separação e omissão dos chips, semântica e carregamento dos ícones, nomes acessíveis, responsividade e ausência de overflow. Preservar os contratos independentes de restaurantes, atrações e hospedagem.
+
+
+### Breadcrumb de circuito itinerante — IntercityRoute
+
+- O cartão de circuito itinerante apresenta, após a descrição, uma linha própria de percurso (breadcrumb), usando exclusivamente o campo canônico `VisitGroup.route_label`.
+- Separar visualmente o breadcrumb por divisor sutil; usar destaque tipográfico na cor semântica de circuito. Manter a sequência integral de origem, paradas e destino final.
+- Não reconstruir a rota a partir de títulos, paradas ou texto livre. Se `route_label` estiver ausente, omitir o breadcrumb.
+- O breadcrumb pertence apenas ao cartão do circuito; não o repetir em cartões de cidade-base nem confundir com o resumo do trecho de transporte.
+
+
+### IntercityRoute — apresentação única
+
+A apresentação do IntercityRoute é exclusivamente o carrossel horizontal navegável. Não manter variante vertical/sequence, prop de apresentação ou CSS específico de uma segunda composição. O breadcrumb do circuito permanece dentro do cartão do circuito, abaixo da descrição.

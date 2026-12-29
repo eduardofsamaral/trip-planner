@@ -33,7 +33,7 @@ Os números de seletores são uma contagem sintática inicial de blocos de regra
 | ExcursionCards | `components/ExcursionCards/ExcursionCards.css` | Cards e destinos de excursões | [x] Folha externa criada; contratos globais removidos; tokens semânticos aplicados |
 | Food | `components/Food/Food.css` | Fichas gastronômicas, detalhes e carrossel | Identificar estilos compartilhados de chip/info-section sem duplicá-los |
 | Indicator | `components/Indicator/Indicator.css` | `.atlas-indicator*` | Manter como propriedade do primitivo; conferir estilos residuais e contratos de atração |
-| IntercityRoute | `components/IntercityRoute/IntercityRoute.css` | Painel sequencial no Egito; carrossel preservado para consumidores ainda não migrados | [x] Contrato local; estilos sem consumidor Astro removidos apenas das folhas Astro; Liquid preservado |
+| IntercityRoute | `components/IntercityRoute/IntercityRoute.css` | Carrossel horizontal único para cidades-base, circuitos e conexões | [x] Variante sequence removida do Astro; estilos legados do Liquid preservados |
 | Restaurant | `components/Restaurant/Restaurant.css` | `.restaurant-card*`, detalhes e variantes compactas | Extrair apenas padrões realmente compartilhados com Stay para módulo comum |
 | Stay | `components/Stay/Stay.css` | `.stay-card*`, adequação, indicadores, fontes e detalhes | Extrair apenas padrões realmente compartilhados com Restaurant para módulo comum |
 | TripBudgetSummary | `components/TripBudgetSummary/TripBudgetSummary.css` | Resumo financeiro e categorias agregadas | Manter distinto do componente Budget |

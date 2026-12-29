@@ -1,191 +1,20 @@
-.intercity-route-panel {
-  box-sizing: border-box;
-  width: 100%;
-  min-width: 0;
-  overflow: hidden;
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-md);
-  background: var(--ds-semantic-color-surface-card);
-}
-
 .trip-bases--route {
-  display: flex;
-  flex-direction: column;
   width: 100%;
   min-width: 0;
-}
-
-.trip-route-stage {
-  min-width: 0;
-  padding: var(--ds-semantic-space-lg);
-}
-
-.trip-route-stage + .trip-route-stage {
-  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
 }
 
 .trip-bases--route .trip-base {
   min-width: 0;
 }
 
-.trip-bases--route .trip-base__heading {
-  display: flex;
-  align-items: center;
-  gap: var(--ds-semantic-space-sm);
-  min-width: 0;
-}
-
-.trip-bases--route .trip-base h3 {
-  flex: 1 1 auto;
-  min-width: 0;
-  margin: 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-family: var(--ds-semantic-font-family-display);
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-
-.trip-bases--route .trip-base__nights {
-  flex: 0 0 auto;
-  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
-  border-radius: var(--ds-semantic-radius-pill);
-  background: var(--ds-semantic-color-surface-soft);
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-sm);
-  font-weight: var(--ds-semantic-font-weight-bold);
-  white-space: nowrap;
-}
-
-.trip-bases--route .trip-base__icon {
-  display: inline-grid;
-  flex: 0 0 1.75rem;
-  width: 1.75rem;
-  height: 1.75rem;
-  place-items: center;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-md);
-  line-height: var(--ds-semantic-line-height-compact);
-}
-
-.trip-bases--route .trip-base--circuit {
-  border-left: var(--ds-semantic-border-width) solid var(--ds-semantic-color-circuit);
-}
-
-.trip-bases--route .trip-base--connection {
-  border-left: var(--ds-semantic-border-width) dashed var(--ds-semantic-color-border-subtle);
-}
-
-.trip-route-transfer {
-  display: flex;
-  flex-direction: column;
-  gap: var(--ds-semantic-space-xs);
-  min-width: 0;
-  margin-top: var(--ds-semantic-space-lg);
-  padding-top: var(--ds-semantic-space-lg);
-  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-}
-
-.trip-route-transfer__heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--ds-semantic-space-md);
-  min-width: 0;
-}
-
-.trip-route-transfer__identity {
-  display: flex;
-  align-items: center;
-  gap: var(--ds-semantic-space-sm);
-  min-width: 0;
-}
-
-.trip-route-transfer__identity strong {
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-  line-height: var(--ds-semantic-line-height-tight);
-}
-
-.trip-route-transfer__icon {
-  flex: 0 0 auto;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xl);
-  line-height: var(--ds-semantic-line-height-compact);
-}
-
-.trip-route-transfer__duration {
-  flex: 0 0 auto;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-heading-subsection);
-  font-variant-numeric: tabular-nums;
-  white-space: nowrap;
-}
-
-.trip-route-transfer__subtitle {
-  margin: 0 0 0 calc(1.75rem + var(--ds-semantic-space-sm));
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-md);
-  line-height: var(--ds-semantic-line-height-body);
-}
-
-.trip-route-transfer__facts {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: var(--ds-semantic-space-xs) var(--ds-semantic-space-lg);
-  width: 100%;
+.trip-bases--route .trip-base__breadcrumb {
   margin: var(--ds-semantic-space-md) 0 0;
-  color: var(--ds-semantic-color-text-secondary);
+  padding-top: var(--ds-semantic-space-md);
+  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  color: var(--ds-semantic-color-circuit);
   font-size: var(--ds-semantic-font-size-md);
-}
-
-.trip-route-transfer__facts > div {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--ds-semantic-space-xs);
-  min-width: 0;
-}
-
-.trip-route-transfer__facts dt,
-.trip-route-transfer__facts dd {
-  margin: 0;
-}
-
-.trip-route-transfer__evidence {
-  align-self: flex-start;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-bold);
-}
-
-.trip-route-transfer__alert {
-  margin: var(--ds-semantic-space-xs) 0 0;
-  padding: var(--ds-semantic-space-sm);
-  border-radius: var(--ds-semantic-radius-md);
-  background: var(--ds-semantic-color-surface-soft);
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-sm);
-}
-
-@media (max-width: 520px) {
-  .trip-route-stage {
-    padding: var(--ds-semantic-space-md);
-  }
-
-  .trip-bases--route .trip-base h3,
-  .trip-route-transfer__identity strong,
-  .trip-route-transfer__duration {
-    font-size: var(--ds-semantic-font-size-md);
-  }
-
-  .trip-route-transfer__heading {
-    align-items: flex-start;
-  }
-
-  .trip-route-transfer__facts {
-    flex-direction: column;
-    gap: var(--ds-semantic-space-xs);
-  }
+  line-height: var(--ds-semantic-line-height-body);
 }
 
 /* Preserve the existing horizontal presentation for routes not yet migrated. */
