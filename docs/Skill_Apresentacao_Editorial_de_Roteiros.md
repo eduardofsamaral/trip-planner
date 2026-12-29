@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.28
+**Versão:** 6.29
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -1944,3 +1944,127 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 ### IntercityRoute — apresentação única
 
 A apresentação do IntercityRoute é exclusivamente o carrossel horizontal navegável. Não manter variante vertical/sequence, prop de apresentação ou CSS específico de uma segunda composição. O breadcrumb do circuito permanece dentro do cartão do circuito, abaixo da descrição.
+
+
+## Gate preventivo de qualidade para migrações
+
+Esta seção estabelece controles obrigatórios para novas migrações e revisões de roteiros. Seu objetivo é impedir a repetição de defeitos encontrados na migração de Marrocos: divergência do template, conteúdo mal alocado, mídia ausente, campos incompatíveis com os tipos, testes frágeis e PRs sem evidências suficientes.
+
+### 1. Diagnóstico antes da implementação
+
+Antes de alterar código ou dados:
+
+- Consultar a versão mais recente na `main` dos contratos editoriais, template Astro, modelo de domínio, Skills especializadas e instruções de teste aplicáveis.
+- Inspecionar o `TripPageTemplate`, os componentes compartilhados, seus contratos de props, CSS, consumidores existentes e testes.
+- Consultar o roteiro individual, o Atlas e o inventário/publication plan vigentes quando a migração afetar conteúdo ou agrupamentos.
+- Verificar PRs abertas e trabalho pendente relacionado. Não duplicar uma implementação existente nem iniciar uma branch paralela sem justificar a independência.
+- Registrar a referência exata das fontes consultadas: caminho, versão declarada e SHA completo da `main`.
+
+Não iniciar implementação dependente de uma fonte normativa que não foi consultada.
+
+### 2. Inventário e matriz de paridade
+
+Produzir antes da migração uma matriz rastreável de conteúdo → dado canônico → unidade editorial → slot/componente → teste. Incluir, conforme existirem:
+
+- cidades-base, circuitos itinerantes, agrupamentos regionais, paradas e bate-voltas;
+- atrações, experiências, gastronomia, restaurantes, bairros e hospedagens;
+- galeria, imagens de cards, texto alternativo, crédito, licença e URL de origem;
+- mapa, percurso, etapas, deslocamentos, transporte local e opções intermunicipais;
+- roteiro diário, orçamento, preparação, vistos, segurança, contatos, fontes e ressalvas.
+
+Para cada unidade, registrar destino de publicação, estado (migrada, pendente, interna ou excluída explicitamente) e evidência de paridade. Não considerar uma contagem global suficiente: validar também por tipo, agrupamento e relação.
+
+Preservar dados válidos e proveniência. Não eliminar conteúdo para simplificar a migração ou fazer testes passarem.
+
+### 3. Verificação de contratos e tipos
+
+Antes de referenciar qualquer propriedade:
+
+- Ler o schema/interface/type real que define o objeto consumido.
+- Confirmar nome exato, convenção de nomenclatura, tipo, nulabilidade e semântica do campo.
+- Conferir a forma do dado na origem e no adaptador; não presumir equivalência entre `source_uri` e `sourceUri`, por exemplo.
+- Preferir tipos compartilhados e adaptadores explícitos; evitar casts ou propriedades inventadas para contornar incompatibilidades.
+- Validar referências por identificadores canônicos, não por títulos, texto livre ou heurísticas.
+
+Um campo semelhante no YAML ou em outro tipo não prova que exista no objeto consumido pelo componente.
+
+### 4. Conformidade editorial e componentes
+
+- Aplicar a sequência e os títulos do template compartilhado. Não criar seções específicas de destino quando o conteúdo pertence a slots existentes.
+- Garantir que experiências estejam no agrupamento correto e que circuitos itinerantes mantenham identidade própria, sem semântica indevida de cidade-base.
+- Conferir a posição de atrações, gastronomia, restaurantes, bairros/hospedagem, bate-voltas e transporte local dentro de cada cidade-base.
+- Utilizar componentes compartilhados e seus contratos. Corrigir defeitos sistêmicos na camada compartilhada; não compensar divergências com CSS local, conteúdo duplicado ou ocultação visual.
+- Preservar o comportamento de consumidores existentes ao alterar componentes. Identificar e testar consumidores representativos afetados.
+- Não inventar conteúdo, duração, distância, custo, frequência, disponibilidade, operador ou estado de reserva para preencher lacunas.
+
+### 5. Mídia e apresentação visual
+
+Para cada galeria e cartão com mídia:
+
+- Conferir limites de quantidade definidos pelo contrato, incluindo se a imagem principal integra a contagem.
+- Verificar associação da imagem ao destino/etapa correto e garantir que o componente receba a propriedade de mídia.
+- Preservar URI, alt, crédito, licença e fonte de origem.
+- Testar imagens carregadas, ausência de placeholders inesperados, fallback intencional e links de origem.
+- Verificar dimensões, recortes, ordem, responsividade, overflow e legibilidade em desktop e mobile.
+
+A existência de imagens no catálogo não significa que elas estejam ligadas ao componente. A inspeção deve verificar a saída renderizada.
+
+### 6. Testes derivados dos defeitos e contratos
+
+Cada critério de aceitação deve ter método de verificação identificado. Distribuir os testes na camada apropriada:
+
+- domínio/dados: schemas, relações, inventários, agregados e integridade;
+- componentes: props, estados, mídia, variantes e comportamento compartilhado;
+- E2E: estrutura real renderizada, alocação, navegação e interações;
+- visual/responsivo: screenshots, dimensões, clipping, overflow e viewports;
+- revisão humana: hierarquia, clareza, fidelidade editorial e qualidade visual.
+
+Criar um teste de regressão para cada defeito observado. Verificar não apenas presença, mas quantidade, posição, agrupamento, conteúdo e ausência de duplicação. Evitar asserts frágeis baseados em uma frase concatenada quando o conteúdo está distribuído por cartões ou nós distintos. Não agrupar domínios independentes num único teste monolítico.
+
+Não remover ou enfraquecer expectativas válidas para obter CI verde. Quando um teste divergir dos dados, classificar a causa como defeito de dado, implementação, teste obsoleto ou conflito normativo antes de alterar qualquer lado.
+
+### 7. Governança da PR desde o primeiro commit
+
+O corpo da PR deve estar completo desde a abertura e acompanhar o escopo real dos commits. Incluir as seções exigidas pelo gate de governança:
+
+1. Escopo e impacto, com objetivo e arquivos/domínios afetados.
+2. Skills consultadas, com caminhos, versões e SHA completo da `main`.
+3. Autoridade e conflitos, incluindo matriz de autoridade e resolução.
+4. Critérios de aceitação observáveis derivados das fontes.
+5. Testes adicionados/alterados e testes existentes revisados.
+6. Comandos executados, resultados, validação final e limitações.
+
+Não esperar uma falha de governança para completar essas evidências. Revisar o corpo da PR após cada mudança relevante de escopo.
+
+### 8. Validação integrada antes de declarar concluído
+
+Executar e inspecionar os workflows relevantes para o diff, incluindo governança, typecheck/build, testes de domínio, E2E, acessibilidade, responsividade e publicação quando aplicáveis.
+
+- Ler os logs dos jobs com falha até identificar a causa-raiz; o resumo do workflow não é suficiente.
+- Após cada correção, verificar se ela removeu a causa e se não introduziu regressão em consumidores relacionados.
+- Aguardar a conclusão de todos os checks relevantes no SHA mais recente; não usar resultado de um commit anterior como prova do commit atual.
+- Inspecionar o preview completo em desktop e mobile. Build e testes automatizados não substituem revisão visual.
+- Comparar a matriz de paridade original com a publicação final e conferir imagens, créditos, seções, agrupamentos, relações e dados.
+- Registrar explicitamente o que não foi executado, por quê e quais limitações permanecem.
+
+Não declarar a migração pronta enquanto houver falha, validação pendente ou defeito conhecido não documentado.
+
+### 9. Organização do trabalho e autorização
+
+Agrupar correções relacionadas em PRs coerentes e commits pequenos, mantendo rastreabilidade. Não criar uma sequência de correções pontuais sem primeiro avaliar causa-raiz e impacto compartilhado. Separar tarefas por grupos de responsabilidade quando houver uma auditoria ampla, vinculando-as a uma issue central.
+
+Preservar decisões e conteúdo do roteiro. Não alterar outro roteiro como efeito colateral sem escopo e justificativa explícitos. Não mesclar PRs sem autorização explícita.
+
+### Checklist de saída da migração
+
+- [ ] Fontes normativas e implementação compartilhada consultadas na referência vigente.
+- [ ] Inventário e matriz de paridade completos.
+- [ ] Tipos e campos verificados contra os contratos reais.
+- [ ] Estrutura e alocação editorial conformes ao template.
+- [ ] Mídia, créditos, licenças e limites verificados.
+- [ ] Testes de regressão cobrem todos os defeitos identificados.
+- [ ] Corpo da PR atende ao gate de governança.
+- [ ] Todos os workflows relevantes passaram no SHA mais recente.
+- [ ] Preview revisado em desktop e mobile.
+- [ ] Dados, decisões e conteúdo preservados; pendências explicitadas.
+- [ ] Nenhum defeito conhecido permanece sem registro ou plano de resolução.
