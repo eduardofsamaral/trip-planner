@@ -30,11 +30,15 @@ const seasonalComparison = domainRecords.find((record) => record.type === "Seaso
 const seasonalEvidenceIds = new Set(
   (Array.isArray(seasonalComparison?.periods) ? seasonalComparison.periods : []).flatMap((period) =>
     (Array.isArray(period.criteria) ? period.criteria : []).flatMap((criterion) =>
-      (Array.isArray(criterion.evidence_refs) ? criterion.evidence_refs : []).map((reference) => reference.id),
+      (Array.isArray(criterion.evidence_refs) ? criterion.evidence_refs : []).map(
+        (reference) => reference.id,
+      ),
     ),
   ),
 );
-const seasonalEvidence = domainRecords.filter((record) => record.type === "Evidence" && seasonalEvidenceIds.has(record.id));
+const seasonalEvidence = domainRecords.filter(
+  (record) => record.type === "Evidence" && seasonalEvidenceIds.has(record.id),
+);
 const excursionOverviewItems = dayTrips.map((item) => ({
   id: item.id,
   origin: item.parentGroupTitle ?? "Base de origem",

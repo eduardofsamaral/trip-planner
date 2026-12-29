@@ -10,44 +10,84 @@ interface Props {
 const { comparison, evidence = [] } = Astro.props;
 const periods = Array.isArray(comparison.periods) ? comparison.periods : [];
 const evidenceById = new Map(evidence.map((item) => [item.id, item]));
-const statusTone = (status: string) => status === "positive" ? "positive" : status === "warning" ? "warning" : "neutral";
+const statusTone = (status: string) =>
+  status === "positive" ? "positive" : status === "warning" ? "warning" : "neutral";
 ---
+
 {periods.length === 2 && (
-  <section class="seasonal-comparison" aria-labelledby="seasonal-comparison-title" data-testid="seasonal-comparison">
+  <section
+    class="seasonal-comparison"
+    aria-labelledby="seasonal-comparison-title"
+    data-testid="seasonal-comparison"
+  >
     <header class="seasonal-comparison__header">
       <h2 id="seasonal-comparison-title">{comparison.title ?? "Comparativo sazonal"}</h2>
-      <p>{comparison.scope.party_size} pessoas · {comparison.scope.duration_days} dias · {comparison.scope.duration_nights} noites · saída e retorno por {comparison.scope.origin}</p>
+      <p>
+        {comparison.scope.party_size} pessoas · {comparison.scope.duration_days} dias ·{" "}
+        {comparison.scope.duration_nights} noites · saída e retorno por {comparison.scope.origin}
+      </p>
     </header>
     <div class="seasonal-comparison__periods">
       {periods.map((period: Record<string, any>) => (
         <article class="seasonal-period" data-period-id={period.id}>
           <header class="seasonal-period__header">
-            <p class="seasonal-period__role">{period.role === "primary" ? "Período principal" : "Alternativa"}</p>
+            <p class="seasonal-period__role">
+              {period.role === "primary" ? "Período principal" : "Alternativa"}
+            </p>
             <h3>{period.label}</h3>
             <p class="seasonal-period__window">{period.window}</p>
           </header>
           <div class="seasonal-period__criteria">
             {period.criteria.map((criterion: Record<string, any>) => (
-              <section class:list={["seasonal-criterion", `seasonal-criterion--${criterion.status}`]} data-criterion-id={criterion.id}>
+              <section
+                class:list={["seasonal-criterion", `seasonal-criterion--${criterion.status}`]}
+                data-criterion-id={criterion.id}
+              >
                 <div class="seasonal-criterion__heading">
-                  <img src={`/trip-planner/assets/icons/${criterion.icon}`} alt="" aria-hidden="true" loading="lazy" />
+                  <img
+                    src={`/trip-planner/assets/icons/${criterion.icon}`}
+                    alt=""
+                    aria-hidden="true"
+                    loading="lazy"
+                  />
                   <h4>{criterion.title}</h4>
                 </div>
                 <p class="seasonal-criterion__summary">{criterion.summary}</p>
                 <p class="seasonal-criterion__basis">{criterion.basis}</p>
-                {criterion.status_label && <ClassificationBadge label={criterion.status_label} tone={statusTone(criterion.status)} />}
-                {Array.isArray(criterion.evidence_refs) && criterion.evidence_refs.map((reference: Record<string, any>) => {
-                  const source = evidenceById.get(reference.id);
-                  return source ? (
-                    <details class="seasonal-criterion__evidence">
-                      <summary>Fonte e verificação</summary>
-                      <p>{source.claim}</p>
-                      <ul>{(source.sources ?? []).map((url: string) => <li><a href={url} target="_blank" rel="noopener noreferrer">{new URL(url).hostname}</a></li>)}</ul>
-                      <p>{source.observed_at ? `Consulta: ${source.observed_at.slice(0, 10)} · ` : ""}{source.status === "needs_reconfirmation" ? "Reconfirmar antes da viagem" : source.status}</p>
-                      {source.notes && <p>{source.notes}</p>}
-                    </details>
-                  ) : null;
-                })}
+                {criterion.status_label && (
+                  <ClassificationBadge
+                    label={criterion.status_label}
+                    tone={statusTone(criterion.status)}
+                  />
+                )}
+                {Array.isArray(criterion.evidence_refs) &&
+                  criterion.evidence_refs.map((reference: Record<string, any>) => {
+                    const source = evidenceById.get(reference.id);
+                    return source ? (
+                      <details class="seasonal-criterion__evidence">
+                        <summary>Fonte e verificação</summary>
+                        <p>{source.claim}</p>
+                        <ul>
+                          {(source.sources ?? []).map((url: string) => (
+                            <li>
+                              <a href={url} target="_blank" rel="noopener noreferrer">
+                                {new URL(url).hostname}
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                        <p>
+                          {source.observed_at
+                            ? `Consulta: ${source.observed_at.slice(0, 10)} · `
+                            : ""}
+                          {source.status === "needs_reconfirmation"
+                            ? "Reconfirmar antes da viagem"
+                            : source.status}
+                        </p>
+                        {source.notes && <p>{source.notes}</p>}
+                      </details>
+                    ) : null;
+                  })}
               </section>
             ))}
           </div>
@@ -58,7 +98,11 @@ const statusTone = (status: string) => status === "positive" ? "positive" : stat
       <h3>Decisão preservada</h3>
       <p>{comparison.decision}</p>
       <h4>Limitações da comparação</h4>
-      <ul>{(comparison.limitations ?? []).map((item: string) => <li>{item}</li>)}</ul>
+      <ul>
+        {(comparison.limitations ?? []).map((item: string) => (
+          <li>{item}</li>
+        ))}
+      </ul>
       <p class="seasonal-comparison__reconfirmation">{comparison.reconfirmation}</p>
     </aside>
   </section>
