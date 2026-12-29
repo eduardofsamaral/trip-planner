@@ -597,24 +597,32 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(6);
   const foodCarouselCards = page.locator(".food-carousel__track > .food-card--dish");
   await expect(foodCarouselCards).toHaveCount(6);
-  const secondFoodCardLayout = await foodCarouselCards.nth(1).evaluate((card) => {
+  const foodCardLayouts = await foodCarouselCards.evaluateAll((cards) => cards.map((card) => {
     const figure = card.querySelector<HTMLElement>(":scope > .food-card__photo");
     const image = figure?.querySelector<HTMLImageElement>("img");
     const header = card.querySelector<HTMLElement>(":scope > .food-card__body > .food-card__header");
     if (!figure || !image || !header) return null;
+    const cardRect = card.getBoundingClientRect();
     const imageRect = image.getBoundingClientRect();
     const figureRect = figure.getBoundingClientRect();
     const headerRect = header.getBoundingClientRect();
     return {
+      cardHeight: cardRect.height,
       imageHeight: imageRect.height,
       expectedImageHeight: imageRect.width * 9 / 16,
       gap: headerRect.top - figureRect.bottom,
+      titleHeight: header.querySelector(".food-card__title")?.getBoundingClientRect().height ?? 0,
     };
-  });
-  expect(secondFoodCardLayout).not.toBeNull();
-  expect(Math.abs(secondFoodCardLayout!.imageHeight - secondFoodCardLayout!.expectedImageHeight)).toBeLessThanOrEqual(2);
-  expect(secondFoodCardLayout!.gap).toBeGreaterThanOrEqual(0);
-  expect(secondFoodCardLayout!.gap).toBeLessThanOrEqual(24);
+  }));
+  expect(foodCardLayouts.every((layout) => layout !== null)).toBeTruthy();
+  const layouts = foodCardLayouts.filter((layout): layout is NonNullable<typeof layout> => layout !== null);
+  expect(Math.max(...layouts.map((layout) => layout.cardHeight)) - Math.min(...layouts.map((layout) => layout.cardHeight))).toBeLessThanOrEqual(1);
+  for (const layout of layouts) {
+    expect(Math.abs(layout.imageHeight - layout.expectedImageHeight)).toBeLessThanOrEqual(2);
+    expect(layout.gap).toBeGreaterThanOrEqual(0);
+    expect(layout.gap).toBeLessThanOrEqual(24);
+    expect(layout.titleHeight).toBeLessThanOrEqual(2.75 * 16);
+  }
   const foodImageAttribution = page.getByTestId("editorial-card-FoodEditorial").first().getByTestId("food-image-attribution");
   await expect(foodImageAttribution).toBeVisible();
   await expect(foodImageAttribution).toContainText("Basma");
