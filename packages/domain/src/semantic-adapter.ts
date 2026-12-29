@@ -189,6 +189,7 @@ const schemaByType: Record<string, string> = {
   RouteStage: "route-stage",
   TransitConnection: "transit-connection",
   TransportLeg: "transport-leg",
+  TransportOptionGroup: "transport-option-group",
   VisaRequirement: "visa-requirement",
   NarrativeBlock: "narrative-block",
 };

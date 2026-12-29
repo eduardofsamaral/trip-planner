@@ -203,6 +203,17 @@ Não declarar conformidade além do escopo efetivamente integrado. Cada alteraç
 - **Sequência e associação publicável:** ordenar RouteStage por `sequence` e compor a rota com VisitGroups identificados pelos IDs explícitos de origem/destino. Cada VisitGroup é consumido uma vez, preservando conexões/retornos a localidades já visitadas como etapas distintas. Manter cada RouteStage mesmo quando não houver TransportLeg associado. Associar TransportLeg pela correspondência única dos IDs de origem/destino; ausência ou ambiguidade mantém somente a rota, sem modalidade presumida. Nunca associar por índice ou posição de array.
 - **Composição dos fatos:** modalidade e certainty podem ser exibidos como dados estruturados do trecho. Operador, durações, distância e operational_alert só entram no view model quando todas as referências de Evidence estiverem resolvidas e com status `current` ou `needs_reconfirmation`; este último exige aviso textual de reconfirmação. O componente recebe fatos já resolvidos e não consulta Evidence.
 - **Texto livre:** `RouteStage.notes` e `TransportLeg.notes` não alimentam o cartão geográfico. Alternativas e instruções ficam no contexto operacional; não extrair modalidade ou alerta de palavras-chave.
+### 12.2 TransportOptionGroup — comparações operacionais transversais
+
+- O grupo representa uma ligação entre bases vinculada a `RouteStage` ou um sentido de voo internacional; não substitui `TransportLeg` e não é reserva.
+- `kind=intercity` exige referência explícita a `RouteStage`; `kind=international_flight` exige `direction=outbound|return` e origens/destinos com códigos IATA quando conhecidos.
+- Cada opção declara recomendação (`status`), grau de informação (`certainty`), situação de reserva (`booking_status`) e evidências. Essas dimensões são independentes: `preferred` não significa reservado.
+- `segment_duration`, `door_to_door_duration` e `journey_duration` são medidas diferentes; nunca derivar uma da outra. Intervalos mantêm os limites pesquisados.
+- Custo preserva moeda, escopo (pessoa/grupo/veículo) e nota da amostra quando não houver cotação para a data exata; não apresentar tarifa inicial como disponibilidade garantida.
+- Operador, rota, conexões, conforto, frequência, risco, descrição, quando usar e limitações são campos opcionais. Ausências são omitidas, não substituídas por placeholders.
+- O componente compartilhado `TransportComparison` apresenta as opções. A composição resolve Evidence; itens `needs_reconfirmation` exibem aviso e data de consulta. O renderer não interpreta Markdown nem URLs para inferir dados.
+- Circuitos e experiências que alteram o ritmo/noites da viagem não podem ser confundidos com ligações simples. O transfer Aswan–Luxor com paradas é uma jornada com visitas; cruzeiro de 3 noites exige reestruturação das hospedagens e orçamento.
+
 ## 13. VisitCard e comparação de transporte integrada
 
 - `VisitCard` descreve a visita e mantém duração, modalidade de referência e resumo; origem e destino são comunicados pelo percurso do cabeçalho e não se repetem em indicadores.

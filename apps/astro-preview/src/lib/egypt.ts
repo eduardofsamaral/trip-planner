@@ -34,6 +34,7 @@ export function loadEgyptPreview() {
         readRepositoryFile("data/trips/egito/itinerary.yaml"),
         readRepositoryFile("data/trips/egito/experiences.yaml"),
         readRepositoryFile("data/trips/egito/transport.yaml"),
+        readRepositoryFile("data/trips/egito/transport-options.yaml"),
         readRepositoryFile("data/trips/egito/stays-and-food.yaml"),
         readRepositoryFile("data/trips/egito/regions.yaml"),
         readRepositoryFile("data/trips/egito/local-transport.yaml"),

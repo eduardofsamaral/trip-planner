@@ -1,0 +1,44 @@
+.international-flights {
+  min-width: 0;
+  margin-block: var(--ds-semantic-space-lg);
+}
+.international-flights > h4 {
+  margin: 0 0 var(--ds-semantic-space-md);
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-heading-subsection);
+}
+.international-flights__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ds-semantic-space-md);
+  align-items: stretch;
+}
+.international-flights__leg {
+  min-width: 0;
+  padding: var(--ds-semantic-space-md);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-md);
+  background: var(--ds-semantic-color-surface-card);
+}
+.international-flights__leg .astro-transport-comparison {
+  margin-block: 0;
+}
+.international-flights__leg .astro-transport-comparison__header {
+  margin-bottom: var(--ds-semantic-space-sm);
+}
+.international-flights__notes,
+.international-flights__logistics {
+  margin: var(--ds-semantic-space-sm) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.international-flights__logistics {
+  padding-top: var(--ds-semantic-space-sm);
+  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+}
+@media (max-width: 900px) {
+  .international-flights__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
