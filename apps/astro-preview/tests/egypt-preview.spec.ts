@@ -439,6 +439,23 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(stageBounds).not.toBeNull();
   expect(stageBounds!.width).toBeGreaterThan(0);
   await expect(routeTrack).toHaveCSS("overflow-x", "auto");
+  const routeScrollMetrics = () =>
+    routeTrack.evaluate((element) => ({
+      left: element.scrollLeft,
+      max: element.scrollWidth - element.clientWidth,
+    }));
+  const initialScroll = await routeScrollMetrics();
+  expect(initialScroll.max).toBeGreaterThan(0);
+  const nextRouteButton = routeCarousel.getByRole("button", { name: "Próxima etapa" });
+  const previousRouteButton = routeCarousel.getByRole("button", { name: "Etapa anterior" });
+  await expect(previousRouteButton).toBeDisabled();
+  await expect(nextRouteButton).toBeEnabled();
+  await nextRouteButton.click();
+  await expect.poll(async () => (await routeScrollMetrics()).left).toBeGreaterThan(0);
+  await expect(previousRouteButton).toBeEnabled();
+  await previousRouteButton.click();
+  await expect.poll(async () => (await routeScrollMetrics()).left).toBeLessThanOrEqual(1);
+  await expect(previousRouteButton).toBeDisabled();
 
   const transportExecution = page.getByTestId("transport-execution");
   await expect(transportExecution.getByRole("heading", { name: "Transportes", level: 3 })).toBeVisible();
