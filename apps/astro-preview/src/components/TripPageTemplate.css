@@ -322,7 +322,7 @@
 }
 
 .trip-city-section {
-  margin-block: 0.75rem var(--ds-semantic-space-2xl);
+  margin-block: 0 var(--ds-semantic-space-2xl);
 }
 
 .trip-city-navigation {
