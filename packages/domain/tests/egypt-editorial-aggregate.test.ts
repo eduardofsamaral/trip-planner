@@ -288,6 +288,12 @@ describe("Egypt typed editorial aggregate", () => {
         publication_plan: string;
         publication_unit_count: number;
         traceability_record_count: number;
+        legacy_traceability_record_count: number;
+        publication_units_covered_by_legacy_traceability: number;
+        publication_units_with_field_provenance_count: number;
+        publication_units_covered_total: number;
+        historical_traceability_record_count: number;
+        publication_coverage_status: string;
         publication_units_without_field_provenance: Array<{ id: string; type: string; reason: string }>;
         publication_units_with_field_provenance: Array<{
           id: string;
