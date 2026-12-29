@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.27
+**Versão:** 6.28
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -51,6 +51,18 @@ Na seção Execução → Transportes, apresentar cada ligação entre cidades-b
 Dentro de cada grupo, apresentar as opções em carrossel horizontal. A ordenação canônica já comunica a hierarquia: a opção preferencial vem primeiro e conserva o destaque de superfície; alternativas e condições vêm depois. Não criar controles ou rótulos redundantes de “comparação” para compensar a ordenação. O carrossel deve permitir rolagem por gesto/trackpad e teclado, manter foco visível, usar alinhamento/snap previsível e deixar parte do próximo cartão perceptível quando houver espaço, sem esconder conteúdo essencial. Em mobile, preservar cartões legíveis e rolagem horizontal; não converter a coleção em coluna vertical.
 
 A ordem dos grupos e das opções deve vir dos dados canônicos, nunca ser inferida no renderer. Não alterar recomendações, estados, evidências, custos ou reservas como efeito da mudança de apresentação. A tabela comparativa de transporte local permanece com seu contrato próprio; esta regra aplica-se aos comparativos interurbanos em Execução.
+
+## Cards comparativos de bairros e hospedagem no Astro
+
+Os cards de bairros/regiões e propriedades de hospedagem compartilham a base visual `ComparisonCard`, sem compartilhar semântica de domínio.
+
+- `RegionCard` mantém o papel territorial, a área, o perfil, o acesso, a conveniência e as limitações.
+- `StayCard` mantém a propriedade, a localização, a prioridade de pesquisa, a adequação e os detalhes de preço/condições.
+- A base visual fornece mídia, superfície, dimensões, hierarquia externa e slots. Não interpreta estados, não cria conteúdo e não ordena registros.
+- Cada domínio mantém componente e CSS semânticos próprios. `RegionSection` e `StaySection` controlam suas respectivas coleções.
+- A coleção de hospedagens por cidade-base usa carrossel horizontal com comportamento de navegação equivalente ao de regiões, mantendo controles acessíveis e cartões legíveis em desktop e mobile.
+- A ordenação e os estados permanecem determinados pelos dados canônicos. A mudança de apresentação não autoriza alterar recomendação, cotação, disponibilidade, elegibilidade ou reserva.
+- Validar dimensões compartilhadas, conteúdo integral, disclosure, teclado, acessibilidade e ausência de overflow nos dois domínios.
 
 ## Princípio transversal: apresentação antes de extensão textual
 
