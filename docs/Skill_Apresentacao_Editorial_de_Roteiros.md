@@ -32,6 +32,7 @@ O [Contrato Editorial dos Roteiros](./Contrato_Editorial_Roteiros.md) é a autor
 Antes de publicar, migrar ou revisar um roteiro:
 - classificar unidades editoriais como obrigatórias (função), condicionais, específicas do destino ou internas;
 - distinguir cidade-base, circuito itinerante, agrupamento regional, destino com pernoite independente, bate-volta e parada de passagem;
+- A navegação por abas de agrupamentos deve incluir cidades-base e circuitos itinerantes quando ambos existirem no roteiro. A aba do circuito mantém identidade própria (percurso, etapas, paradas, transporte e duração), não recebe semântica de cidade-base e não cria hospedagem ou pernoite para paradas intermediárias.
 - aplicar os títulos canônicos e a ordem funcional definidos no Contrato; não copiar integralmente a estrutura do Egito ou de Marrocos;
 - localizar conteúdo conforme seu alcance operacional: local, agrupamento ou transversal;
 - manter cada informação em um local primário e permitir apenas sínteses/referências cruzadas com função distinta;
