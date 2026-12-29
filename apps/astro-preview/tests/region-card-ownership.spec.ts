@@ -16,7 +16,9 @@ test("ComparisonCard centralizes the shared visual shell without absorbing domai
   expect(comparison).toContain('<slot name="summary" />');
   expect(comparison).toContain('<slot name="details" />');
   expect(comparisonCss).toContain(".comparison-card {");
-  expect(comparisonCss).toContain("min-height: 36rem");
+  expect(comparisonCss).not.toContain("min-height:");
+  expect(comparisonCss).toContain("height: auto;");
+  expect(comparisonCss.split(".comparison-card__body {", 2)[1]).not.toContain("flex: 1;");
   expect(comparisonCss).toContain("height: 10rem");
   expect(comparisonCss).toContain("var(--ds-semantic-");
   expect(comparisonCss).not.toMatch(/#[0-9a-f]{3,8}\b|\brgba?\s*\(/i);
