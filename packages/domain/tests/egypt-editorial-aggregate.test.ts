@@ -113,7 +113,7 @@ describe("Egypt typed editorial aggregate", () => {
     ]);
   });
 
-  it("publishes all 51 migrated Egypt editorial records, including three NarrativeBlock", () => {
+  it("publishes all 52 migrated Egypt editorial records, including three NarrativeBlock", () => {
     const loaded = loadEgypt();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -128,14 +128,14 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "complete",
-      publicEditorialUnitCount: 51,
-      migratedEditorialUnitCount: 51,
+      publicEditorialUnitCount: 52,
+      migratedEditorialUnitCount: 52,
       pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 51,
+      editorialRecordCount: 52,
     });
-    expect(publication.editorialItems).toHaveLength(51);
+    expect(publication.editorialItems).toHaveLength(52);
     expect(publication.editorialItems.every((record) => record.type.endsWith("Editorial") || record.type === "NarrativeBlock")).toBe(true);
     expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial", "RegionEditorial", "LocalTransportEditorial", "NarrativeBlock"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
       CityEditorial: 3,

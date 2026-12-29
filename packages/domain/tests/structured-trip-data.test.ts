@@ -42,7 +42,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(result.dataset?.manifest.trip_id).toBe("egypt-2027");
     const records = result.dataset?.records ?? [];
     const sharedRecords = result.dataset?.sharedRecords ?? [];
-    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(48);
+    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(49);
     expect(records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(12);
     expect(records.filter((record) => record.type === "TransportLeg")).toHaveLength(2);
