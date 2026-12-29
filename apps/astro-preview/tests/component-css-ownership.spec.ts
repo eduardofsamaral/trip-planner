@@ -221,7 +221,10 @@ test("remaining page-specific and legacy styles stay out of Astro global CSS", a
   expect(tripLayout).toContain('class="trip-breadcrumb"');
   expect(egyptPage).toContain('class="trip-summary-chips"');
   expect(templateCss).toContain(".trip-summary-chips");
-  expect(globalCss).not.toMatch(/\\.(?:experience-region|project-navigation|trip-breadcrumb|trip-summary-chips)\\b/);
+  expect(globalCss).not.toContain(".experience-region");
+  expect(globalCss).not.toContain(".project-navigation");
+  expect(globalCss).not.toContain(".trip-breadcrumb");
+  expect(globalCss).not.toContain(".trip-summary-chips");
   expect(globalCss).toContain(".trip-status-tag");
   expect(legacyCss).toContain(".experience-region {");
   expect(legacyCss).toContain(".project-navigation {");
