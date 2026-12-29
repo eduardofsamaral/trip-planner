@@ -289,6 +289,18 @@ describe("Egypt typed editorial aggregate", () => {
         publication_unit_count: number;
         traceability_record_count: number;
         publication_units_without_field_provenance: Array<{ id: string; type: string; reason: string }>;
+        publication_units_with_field_provenance: Array<{
+          id: string;
+          type: string;
+          source_file: string;
+          source_blob_sha: string;
+          field_provenance: Record<string, {
+            source_range: { start_line: number; end_line: number };
+            method: string;
+            review_state: string;
+          }>;
+        }>;
+        field_provenance_mapping_status: string;
         historical_traceability_records_not_in_publication: Array<{ id: string; type: string; reason: string }>;
       };
     };
@@ -314,18 +326,61 @@ describe("Egypt typed editorial aggregate", () => {
       publication_plan: "data/trips/egito/publication.yaml",
       publication_unit_count: 54,
       traceability_record_count: 31,
-      publication_units_without_field_provenance: expect.arrayContaining([
+      publication_units_without_field_provenance: [],
+      publication_units_with_field_provenance: expect.arrayContaining([
         expect.objectContaining({ id: "egypt-2027:editorial:saqqara-necropolis", type: "AttractionEditorial" }),
         expect.objectContaining({ id: "egypt-2027:editorial:memphis-mit-rahina", type: "AttractionEditorial" }),
         expect.objectContaining({ id: "egypt-2027:editorial:region-cairo-downtown-tahrir", type: "RegionEditorial" }),
         expect.objectContaining({ id: "egypt-2027:editorial:local-transport-cairo-gize", type: "LocalTransportEditorial" }),
         expect.objectContaining({ id: "egypt-2027:narrative-block:cultural-context", type: "NarrativeBlock" }),
       ]),
+      field_provenance_mapping_status: "complete",
       historical_traceability_records_not_in_publication: [
         expect.objectContaining({ id: "egypt-2027:editorial:saqqara-and-memphis", type: "AttractionEditorial" }),
       ],
     });
-    expect(traceability.publication_reconciliation.publication_units_without_field_provenance).toHaveLength(24);
+    expect(traceability.publication_reconciliation.publication_units_without_field_provenance).toHaveLength(0);
+    const mappedProvenance = traceability.publication_reconciliation.publication_units_with_field_provenance;
+    expect(mappedProvenance).toHaveLength(24);
+    expect(mappedProvenance.map((record) => record.id).sort()).toEqual([
+      "egypt-2027:editorial:saqqara-necropolis",
+      "egypt-2027:editorial:memphis-mit-rahina",
+      "egypt-2027:editorial:kom-ombo-temple",
+      "egypt-2027:editorial:edfu-temple",
+      "egypt-2027:editorial:dendera",
+      "egypt-2027:editorial:region-cairo-downtown-tahrir",
+      "egypt-2027:editorial:region-cairo-zamalek",
+      "egypt-2027:editorial:region-cairo-garden-city",
+      "egypt-2027:editorial:region-cairo-giza-gem",
+      "egypt-2027:editorial:region-cairo-heliopolis",
+      "egypt-2027:editorial:region-aswan-center-corniche",
+      "egypt-2027:editorial:region-aswan-elephantine",
+      "egypt-2027:editorial:region-aswan-west-bank",
+      "egypt-2027:editorial:region-aswan-south-center",
+      "egypt-2027:editorial:region-luxor-east-bank-center",
+      "egypt-2027:editorial:region-luxor-south-corniche",
+      "egypt-2027:editorial:region-luxor-karnak",
+      "egypt-2027:editorial:region-luxor-west-bank",
+      "egypt-2027:editorial:local-transport-cairo-gize",
+      "egypt-2027:editorial:local-transport-aswan",
+      "egypt-2027:editorial:local-transport-luxor",
+      "egypt-2027:narrative-block:cultural-context",
+      "egypt-2027:narrative-block:etiquette-photography",
+      "egypt-2027:narrative-block:personal-security",
+    ].sort());
+    for (const record of mappedProvenance) {
+      const sourceContent = read(record.source_file);
+      const gitBlobSha = createHash("sha256").update(Buffer.concat([Buffer.from(`blob ${Buffer.byteLength(sourceContent)}\0`), Buffer.from(sourceContent, "utf8")])).digest("hex");
+      expect(record.source_blob_sha).toBe(gitBlobSha);
+      const sourceLineCount = sourceContent.split(/\r?\n/).length;
+      expect(Object.keys(record.field_provenance).length).toBeGreaterThan(0);
+      for (const provenance of Object.values(record.field_provenance)) {
+        expect(provenance.review_state).toBe("mapped");
+        expect(provenance.source_range.start_line).toBeGreaterThan(0);
+        expect(provenance.source_range.end_line).toBeGreaterThanOrEqual(provenance.source_range.start_line);
+        expect(provenance.source_range.end_line).toBeLessThanOrEqual(sourceLineCount);
+      }
+    }
     expect(traceability.publication_reconciliation.historical_traceability_records_not_in_publication).toHaveLength(1);
     const sourceTraceability = JSON.parse(read("data/trips/egito/traceability.json")) as { pending: string[]; summary: { pending_frontmatter_fields: number } };
     expect(sourceTraceability.pending).toEqual([]);
