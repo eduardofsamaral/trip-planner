@@ -11,7 +11,10 @@ interface RouteItem {
   label?: string;
   route?: string;
   detail?: string;
+  facts?: Array<{ label: string; value: string }>;
   status?: string;
+  alert?: string;
+  evidenceStatus?: string;
 }
 
 interface DisplayRouteItem extends Omit<RouteItem, "kind"> {
@@ -82,7 +85,27 @@ for (const item of items) {
               {item.incomingTransfer.route ?? item.incomingTransfer.title}
             </strong>
             {item.incomingTransfer.detail && <span>{item.incomingTransfer.detail}</span>}
+            {item.incomingTransfer.facts && item.incomingTransfer.facts.length > 0 && (
+              <dl class="trip-base__transfer-facts">
+                {item.incomingTransfer.facts.map((fact) => (
+                  <div>
+                    <dt>{fact.label}</dt>
+                    <dd>{fact.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            )}
             {item.incomingTransfer.status && <small>{item.incomingTransfer.status}</small>}
+            {item.incomingTransfer.evidenceStatus && (
+              <small class="trip-base__transfer-evidence">
+                {item.incomingTransfer.evidenceStatus}
+              </small>
+            )}
+            {item.incomingTransfer.alert && (
+              <p class="trip-base__transfer-alert" role="note">
+                {item.incomingTransfer.alert}
+              </p>
+            )}
           </footer>
         )}
       </article>
