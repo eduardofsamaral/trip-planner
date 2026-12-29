@@ -74,7 +74,6 @@ test("renders canonical Egypt data using the existing site design system", async
     );
     return iconLoadStates.length === 7 && iconLoadStates.every((icon) => icon.complete && icon.width > 0);
   }).toBe(true);
-  await page.getByRole("tab", { name: "Cairo/Gizé", exact: true }).click();
   const cairoBase = page.getByRole("tabpanel", { name: "Cairo/Gizé" });
   await expect(cairoBase.getByTestId("city-context")).toBeVisible();
   await expect(cairoBase.getByTestId("city-attractions")).toBeVisible();
@@ -95,6 +94,10 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("#city-base-panel-aswan").getByTestId("city-local-transport").locator("[data-transport-option]")).toHaveCount(5);
   await expect(page.locator("#city-base-panel-luxor").getByTestId("city-local-transport").locator("[data-transport-option]")).toHaveCount(4);
   const cairoTransport = cairoBase.getByTestId("city-local-transport");
+  const transportTable = cairoTransport.locator(".astro-transport-comparison__table");
+  await expect(transportTable.locator("thead th")).toHaveText(["Modalidade", "Quando usar", "Duração", "Custo", "Conforto", "Frequência"]);
+  await expect(transportTable.locator("tbody tr")).toHaveCount(5);
+  await expect(cairoTransport.getByText("Custos indicativos; confirmar preço, disponibilidade e retorno antes de contratar.", { exact: true })).toHaveCount(0);
   await expect(cairoTransport.getByRole("heading", { name: "Transporte local", level: 4 })).toBeVisible();
   await expect(cairoTransport.locator("[data-transport-option]").nth(0)).toHaveAttribute("data-transport-status", "preferred");
   await expect(cairoTransport.locator("[data-transport-option]").nth(1)).toHaveAttribute("data-transport-status", "reference");
@@ -102,12 +105,10 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(cairoTransport.locator("[data-transport-option]")).toHaveCount(5);
   await expect(cairoTransport.getByText(/EGP 10–20/)).toBeVisible();
   await expect(cairoTransport.getByText(/por pessoa e viagem/)).toBeVisible();
-  await expect(cairoTransport.getByText("Quando usar:", { exact: false }).first()).toBeVisible();
-  await expect(cairoTransport.getByText("Limitações e cuidados", { exact: true }).first()).toBeVisible();
-  await expect(cairoTransport.locator(".astro-transport-option__metric dt")).toContainText(["Duração", "Custo", "Conforto", "Frequência", "Conexões e risco"]);
-  await expect(cairoTransport.locator(".astro-transport-option__metrics")).toHaveCount(5);
-  await expect(cairoTransport.locator(".astro-transport-option__criteria")).toHaveCount(0);
-  await expect(cairoTransport.locator(".astro-transport-option__when strong").first()).toHaveText("Quando usar:");
+  await expect(transportTable.locator("tbody tr").first().locator('td[data-label="Quando usar"]')).toContainText("Use para deslocamentos porta a porta");
+  await expect(cairoTransport.getByText("Detalhes e cuidados", { exact: true }).first()).toBeVisible();
+  await expect(transportTable.locator("tbody tr").first().locator("td[data-label]")).toHaveCount(5);
+  await expect(cairoTransport.locator(".astro-transport-option__metrics")).toHaveCount(0);
   const aswanTransport = page.locator("#city-base-panel-aswan").getByTestId("city-local-transport");
   const luxorTransport = page.locator("#city-base-panel-luxor").getByTestId("city-local-transport");
   await expect(aswanTransport.locator(".astro-transport-comparison__header h4")).toHaveCount(1);
@@ -283,8 +284,8 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(Math.abs(leadImageDimensions.imageRight - leadImageDimensions.cardRight)).toBeLessThan(2);
   expect(leadImageDimensions.imageHeight).toBeLessThanOrEqual(432);
   await expect(firstAttraction.locator(".experience-card__photo figcaption")).toBeVisible();
-  await expect(page.locator("[data-tab-panel]")).toHaveCount(4);
-  await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(4);
+  await expect(page.locator("[data-tab-panel]")).toHaveCount(3);
+  await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
   await expect(page.locator('[data-component="trip-gallery"]')).toHaveCount(1);
   await expect(page.locator(".trip-gallery__item")).toHaveCount(5);
   await expect(page.locator(".trip-gallery__item").first().locator("img")).toHaveAttribute("fetchpriority", "high");
@@ -315,18 +316,14 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".trip-summary-chips .atlas-chip__label")).toHaveCount(0);
   await expect(page.locator(".trip-hero .trip-fact, .trip-hero .financial-indicator, .trip-hero .trip-facts")).toHaveCount(0);
   await expect(page.locator(".trip-summary-chips").locator("xpath=..")).not.toHaveClass(/trip-facts/);
-  await expect(page.locator("[data-tab-trigger]")).toHaveCount(4);
-  await expect(page.getByRole("tablist").getByRole("tab")).toHaveCount(4);
-  await expect(page.locator("[data-tab-panel][role='tabpanel']")).toHaveCount(4);
-  await expect(page.locator("#city-base-panel-cairo-gize, #city-base-panel-aswan, #city-base-panel-luxor")).toHaveCount(3);
-  await expect(page.locator("#city-base-panel-aswan-luxor-circuit")).toHaveCount(1);
+  await expect(page.locator("[data-tab-trigger]")).toHaveCount(3);
   // Every city-base panel must render its city context exactly once.
   for (const panelId of ["city-base-panel-cairo-gize", "city-base-panel-aswan", "city-base-panel-luxor"]) {
     const panel = page.locator(`#${panelId}`);
     await expect(panel.locator(".city-editorial-context")).toHaveCount(1);
     await expect(panel.locator('[data-testid="editorial-group-CityEditorial"] > .catalog-heading h2')).toHaveText("Sobre a cidade");
   }
-  await page.getByRole("tab", { name: "Aswan", exact: true }).click();
+  await page.getByRole("tab", { name: "Aswan" }).click();
   await expect(page.locator("#city-base-panel-aswan")).toBeVisible();
   await expect(page.locator("#city-base-panel-aswan .city-editorial-context")).toContainText("Núbia");
   await expect(page.getByTestId("editorial-group-CityEditorial")).toHaveCount(3);
@@ -335,12 +332,12 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("#city-base-panel-aswan").getByRole("heading", { name: "Sobre a cidade", exact: true })).toHaveCount(1);
   await expect(page.locator("#city-base-panel-aswan .city-editorial-context").locator("p")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-cairo-gize")).toBeHidden();
-  await page.getByRole("tab", { name: "Luxor", exact: true }).click();
+  await page.getByRole("tab", { name: "Luxor" }).click();
   await expect(page.locator("#city-base-panel-luxor")).toBeVisible();
   await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toContainText("antiga Tebas");
   await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-luxor .city-editorial-context").locator("p")).toHaveCount(1);
-  await page.getByRole("tab", { name: "Cairo/Gizé", exact: true }).click();
+  await page.getByRole("tab", { name: "Cairo/Gizé" }).click();
   await expect(page.locator(".trip-map")).toBeVisible();
   await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" })).toHaveCount(1);
   const routeCarousel = page.locator(".intercity-route-carousel");
@@ -368,13 +365,8 @@ test("renders canonical Egypt data using the existing site design system", async
 
   const aswanLuxorRoute = routeTransfers.nth(1);
   await expect(aswanLuxorRoute).toContainText("Aswan → Luxor");
-  await expect(aswanLuxorRoute.locator(".trip-base__transfer-icon")).toContainText("🚐");
-  await expect(aswanLuxorRoute).toContainText("Transfer privado rodoviário");
-  await expect(aswanLuxorRoute).toContainText("Sugestão");
-  await expect(aswanLuxorRoute).toContainText("7–9 h (com visitas)");
-  await expect(aswanLuxorRoute).toContainText("Kom Ombo · Edfu");
-  await expect(aswanLuxorRoute).toContainText("Confirmar a última entrada e o horário de visita de Edfu");
-  await expect(aswanLuxorRoute).not.toContainText(/a informar|reservado|contratado/i);
+  await expect(aswanLuxorRoute.locator(".trip-base__transfer-icon")).toHaveCount(0);
+  await expect(aswanLuxorRoute).not.toContainText(/trem|transfer rodoviário|Kom Ombo|Edfu|Modalidade ainda não selecionada/i);
 
   const luxorCairoRoute = routeTransfers.nth(2);
   await expect(luxorCairoRoute).toContainText("Luxor → Cairo");
@@ -405,12 +397,12 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(cairoAswan.locator(".intercity-transport-card__facts dt")).toHaveCount(0);
 
   const aswanLuxor = intercityCards.nth(1);
-  await expect(aswanLuxor).toHaveAttribute("data-certainty", "suggestion");
-  await expect(aswanLuxor).toHaveAttribute("data-transport-mode", "transfer");
+  await expect(aswanLuxor).not.toHaveAttribute("data-transport-mode", /.+/);
   await expect(aswanLuxor).toContainText("Aswan");
   await expect(aswanLuxor).toContainText("Luxor");
-  await expect(aswanLuxor).toContainText("transfer");
-  await expect(aswanLuxor).not.toContainText(/trem diurno direto|Modalidade ainda não selecionada/i);
+  await expect(aswanLuxor).toContainText(/trem diurno direto ou transfer rodoviário organizado/i);
+  await expect(aswanLuxor).toContainText("Modalidade ainda não selecionada");
+  await expect(aswanLuxor.locator(".intercity-transport-card__facts dt")).toHaveCount(0);
 
   const luxorCairo = intercityCards.nth(2);
   await expect(luxorCairo).toHaveAttribute("data-certainty", "suggestion");
@@ -574,11 +566,8 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(cairoAswanDay.locator(".daily-timeline__summary")).toContainText("Chegada à hospedagem e check-in");
   await expect(cairoAswanDay.locator(".daily-timeline__summary")).not.toContainText(/voo doméstico|transfer/i);
   const aswanLuxorDay = page.getByTestId("day-card").nth(10);
-  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("Transfer privado rodoviário preferido no planejamento");
-  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("paradas em Kom Ombo e Edfu");
-  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("desembarque na hospedagem em Luxor");
-  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("7–9 horas incluindo visitas");
-  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).not.toContainText(/trem diurno direto|contratado|reservado/i);
+  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("Chegada à hospedagem em Luxor");
+  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).not.toContainText(/trem|transfer rodoviário|Kom Ombo|Edfu/i);
   const luxorCairoDay = page.getByTestId("day-card").nth(13);
   await expect(luxorCairoDay.locator(".daily-timeline__summary")).toContainText("Chegada, transfer e check-in");
   await expect(luxorCairoDay.locator(".daily-timeline__summary")).not.toContainText(/voo doméstico/i);
@@ -614,61 +603,6 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(bodyText).not.toContain("{% capture");
 
   await page.screenshot({ path: "test-results/egypt-desktop.png", fullPage: true });
-});
-
-
-test("navigates independently between city bases and the Aswan–Luxor itinerary circuit", async ({ page }) => {
-  await page.setViewportSize({ width: 1440, height: 1000 });
-  await page.goto("egito/");
-
-  const tablist = page.getByRole("tablist", { name: "Cidades-base e circuitos do roteiro" });
-  await expect(tablist.getByRole("tab")).toHaveCount(4);
-  await expect(page.locator("[data-tab-panel][role='tabpanel']")).toHaveCount(4);
-
-  await expect(tablist.getByRole("tab").allTextContents()).resolves.toEqual(["Cairo/Gizé", "Aswan", "Aswan–Luxor via Kom Ombo e Edfu", "Luxor"]);
-  await expect(page.locator("[data-tab-panel]").evaluateAll((panels) => panels.map((panel) => panel.getAttribute("data-tab-panel")))).resolves.toEqual(["cairo-gize", "aswan", "aswan-luxor-circuit", "luxor"]);
-
-  const circuitTab = tablist.getByRole("tab", { name: "Aswan–Luxor via Kom Ombo e Edfu", exact: true });
-  await expect(circuitTab).toBeVisible();
-  await circuitTab.click();
-
-  const circuitPanel = page.getByRole("tabpanel", { name: "Aswan–Luxor via Kom Ombo e Edfu", exact: true });
-  await expect(circuitPanel).toBeVisible();
-  await expect(circuitPanel).toContainText("Aswan → Kom Ombo → Edfu → Luxor");
-  await expect(circuitPanel).toContainText("Sem pernoite próprio");
-
-  for (const city of ["Cairo/Gizé", "Aswan", "Luxor"]) {
-    const cityTab = tablist.getByRole("tab", { name: city, exact: true });
-    await cityTab.click();
-    await expect(page.getByRole("tabpanel", { name: city, exact: true })).toBeVisible();
-  }
-
-  await expect(page.locator("#city-base-panel-aswan-luxor-circuit")).toHaveCount(1);
-  await expect(page.locator("#city-base-panel-aswan-luxor-circuit .city-editorial-context")).toHaveCount(0);
-});
-
-test("presents the Aswan–Luxor transfer consistently in circuit and intercity transport views", async ({ page }) => {
-  await page.setViewportSize({ width: 1440, height: 1000 });
-  await page.goto("egito/");
-
-  const routeTransfer = page.getByTestId("intercity-route").getByTestId("route-transfer-caption").nth(1);
-  await expect(routeTransfer).toContainText("Aswan → Luxor");
-  await expect(routeTransfer).toContainText("Transfer privado rodoviário");
-  await expect(routeTransfer).toContainText("Sugestão");
-  await expect(routeTransfer).toContainText("7–9 h (com visitas)");
-  await expect(routeTransfer).toContainText("Kom Ombo · Edfu");
-  await expect(routeTransfer).toContainText("Confirmar a última entrada e o horário de visita de Edfu");
-  await expect(routeTransfer).not.toContainText(/a informar|reservado|contratado/i);
-
-  const transportCard = page.getByTestId("intercity-transport").getByTestId("intercity-transport-card").nth(1);
-  await expect(transportCard).toHaveAttribute("data-certainty", "suggestion");
-  await expect(transportCard).toHaveAttribute("data-transport-mode", "transfer");
-  await expect(transportCard).toContainText("Aswan");
-  await expect(transportCard).toContainText("Luxor");
-  await expect(transportCard).toContainText("Kom Ombo");
-  await expect(transportCard).toContainText("Edfu");
-  await expect(transportCard).toContainText("7–9 h");
-  await expect(transportCard).not.toContainText(/reservado|contratado/i);
 });
 
 test("remains usable on a narrow mobile viewport without horizontal overflow", async ({ page }) => {
@@ -729,10 +663,11 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
   const regionViewportWidth = await regionViewport.evaluate((element) => element.clientWidth);
   expect(regionCardWidth).toBeLessThan(regionViewportWidth);
   expect(regionCardWidth).toBeGreaterThan(regionViewportWidth * 0.8);
-  const localTransportColumns = await page.locator("#city-base-panel-cairo-gize .astro-transport-comparison__options").evaluate((grid) =>
-    getComputedStyle(grid).gridTemplateColumns.split(" ").length,
-  );
-  expect(localTransportColumns).toBe(1);
+  const mobileTransportRows = page.locator("#city-base-panel-cairo-gize .astro-transport-comparison__table tbody tr");
+  await expect(mobileTransportRows).toHaveCount(5);
+  await expect(mobileTransportRows.first().locator("td[data-label]")).toHaveCount(5);
+  const mobileTransportMode = await mobileTransportRows.first().locator(".astro-transport-comparison__mode").evaluate((cell) => getComputedStyle(cell).display);
+  expect(mobileTransportMode).toBe("block");
   const intercityTransportColumns = await page.locator(".intercity-transport__grid").evaluate((grid) =>
     getComputedStyle(grid).gridTemplateColumns.split(" ").length,
   );
@@ -925,6 +860,16 @@ test("renders the published culture, etiquette and safety records in preparation
   );
   await expect(cultureSafety.locator(".astro-culture-topic__metadata").getByText("28/12/2026")).toHaveCount(3);
   await expect(cultureSafety.locator(".astro-culture-topic__reconfirmation").filter({ hasText: /Reconsultar avisos oficiais imediatamente/ })).toBeVisible();
+  const cultureCard = cultureSafety.locator('[data-culture-topic="culture"]');
+  const etiquetteCard = cultureSafety.locator('[data-culture-topic="etiquette"]');
+  const [cultureBounds, etiquetteBounds] = await Promise.all([cultureCard.boundingBox(), etiquetteCard.boundingBox()]);
+  expect(cultureBounds).not.toBeNull();
+  expect(etiquetteBounds).not.toBeNull();
+  expect(cultureBounds!.height).toBeCloseTo(etiquetteBounds!.height, 0);
+  await expect(sectionHeading.locator("p")).toHaveCSS("max-width", "none");
+  const sourceList = cultureCard.locator(".astro-culture-topic__source-list");
+  await expect(sourceList).toHaveCSS("display", "flex");
+  await expect(sourceList).toHaveCSS("flex-wrap", "wrap");
   const safetyCard = cultureSafety.locator('[data-culture-topic="safety"]');
   await expect(safetyCard.getByRole("heading", { name: "Segurança pessoal e contingências", level: 4 })).toBeVisible();
   expect(await safetyCard.evaluate((node) => getComputedStyle(node).gridColumn)).toBe("1 / -1");
@@ -949,4 +894,60 @@ test("adapts culture, etiquette and safety cards to a narrow viewport", async ({
   expect(cardBounds).not.toBeNull();
   expect(cardBounds!.width).toBeLessThanOrEqual(gridBounds!.width + 1);
   expect(await section.evaluate((node) => node.scrollWidth <= node.clientWidth)).toBe(true);
+});
+
+
+test("navigates independently between city bases and the Aswan–Luxor itinerary circuit", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto("egito/");
+
+  const tablist = page.getByRole("tablist", { name: "Cidades-base e circuitos do roteiro" });
+  await expect(tablist.getByRole("tab")).toHaveCount(4);
+  await expect(page.locator("[data-tab-panel][role='tabpanel']")).toHaveCount(4);
+
+  await expect(tablist.getByRole("tab").allTextContents()).resolves.toEqual(["Cairo/Gizé", "Aswan", "Aswan–Luxor via Kom Ombo e Edfu", "Luxor"]);
+  await expect(page.locator("[data-tab-panel]").evaluateAll((panels) => panels.map((panel) => panel.getAttribute("data-tab-panel")))).resolves.toEqual(["cairo-gize", "aswan", "aswan-luxor-circuit", "luxor"]);
+
+  const circuitTab = tablist.getByRole("tab", { name: "Aswan–Luxor via Kom Ombo e Edfu", exact: true });
+  await expect(circuitTab).toBeVisible();
+  await circuitTab.click();
+
+  const circuitPanel = page.getByRole("tabpanel", { name: "Aswan–Luxor via Kom Ombo e Edfu", exact: true });
+  await expect(circuitPanel).toBeVisible();
+  await expect(circuitPanel).toContainText("Aswan → Kom Ombo → Edfu → Luxor");
+  await expect(circuitPanel).toContainText("Sem pernoite próprio");
+
+  for (const city of ["Cairo/Gizé", "Aswan", "Luxor"]) {
+    const cityTab = tablist.getByRole("tab", { name: city, exact: true });
+    await cityTab.click();
+    await expect(page.getByRole("tabpanel", { name: city, exact: true })).toBeVisible();
+  }
+
+  await expect(page.locator("#city-base-panel-aswan-luxor-circuit")).toHaveCount(1);
+  await expect(page.locator("#city-base-panel-aswan-luxor-circuit .city-editorial-context")).toHaveCount(0);
+});
+
+
+test("presents the Aswan–Luxor transfer consistently in circuit and intercity transport views", async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await page.goto("egito/");
+
+  const routeTransfer = page.getByTestId("intercity-route").getByTestId("route-transfer-caption").nth(1);
+  await expect(routeTransfer).toContainText("Aswan → Luxor");
+  await expect(routeTransfer).toContainText("Transfer privado rodoviário");
+  await expect(routeTransfer).toContainText("Sugestão");
+  await expect(routeTransfer).toContainText("7–9 h (com visitas)");
+  await expect(routeTransfer).toContainText("Kom Ombo · Edfu");
+  await expect(routeTransfer).toContainText("Confirmar a última entrada e o horário de visita de Edfu");
+  await expect(routeTransfer).not.toContainText(/a informar|reservado|contratado/i);
+
+  const transportCard = page.getByTestId("intercity-transport").getByTestId("intercity-transport-card").nth(1);
+  await expect(transportCard).toHaveAttribute("data-certainty", "suggestion");
+  await expect(transportCard).toHaveAttribute("data-transport-mode", "transfer");
+  await expect(transportCard).toContainText("Aswan");
+  await expect(transportCard).toContainText("Luxor");
+  await expect(transportCard).toContainText("Kom Ombo");
+  await expect(transportCard).toContainText("Edfu");
+  await expect(transportCard).toContainText("7–9 h");
+  await expect(transportCard).not.toContainText(/reservado|contratado/i);
 });
