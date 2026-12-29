@@ -52,6 +52,8 @@
 
 .trip-bases--route--carousel > .trip-base {
   box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
   flex: 0 0 min(460px, 88%);
   width: min(460px, 88%);
   min-width: 0;
@@ -93,6 +95,9 @@
   font-size: var(--ds-semantic-font-size-xl);
 }
 .trip-bases--route--carousel .trip-base__content {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
   padding: var(--ds-semantic-space-lg);
 }
 .trip-bases--route--carousel .trip-base--circuit {
@@ -138,7 +143,7 @@
   flex-direction: column;
   align-items: flex-start;
   gap: var(--ds-semantic-space-sm);
-  margin-top: var(--ds-semantic-space-lg);
+  margin-top: auto;
   padding-top: var(--ds-semantic-space-lg);
   border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   color: var(--ds-semantic-color-text-secondary);
