@@ -106,11 +106,11 @@ const transferSubtitle = (transfer?: RouteItem) => {
                   <p class="trip-route-transfer__subtitle">{transferSubtitle(outgoingTransfer)}</p>
                 )}
                 {outgoingTransfer.facts && outgoingTransfer.facts.some(
-                  (fact) => fact.label !== "Modalidade" && fact.label !== "Duração porta a porta" && fact.label !== "Duração do trecho"
+                  (fact) => fact.label !== "Modalidade" && fact.label !== duration?.label
                 ) && (
                   <dl class="trip-route-transfer__facts">
                     {outgoingTransfer.facts
-                      .filter((fact) => fact.label !== "Modalidade" && fact.label !== "Duração porta a porta" && fact.label !== "Duração do trecho")
+                      .filter((fact) => fact.label !== "Modalidade" && fact.label !== duration?.label)
                       .map((fact) => (
                         <div>
                           <dt>{fact.label}</dt>
