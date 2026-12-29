@@ -35,6 +35,18 @@ test.describe("RegionSection carousel", () => {
       );
     };
 
+    const waitForScrollToSettle = async () => {
+      let previousPosition = Number.NaN;
+      let stableSamples = 0;
+      await expect.poll(async () => {
+        const currentPosition = await viewport.evaluate((element) => element.scrollLeft);
+        stableSamples =
+          Math.abs(currentPosition - previousPosition) < 1 ? stableSamples + 1 : 0;
+        previousPosition = currentPosition;
+        return stableSamples;
+      }).toBeGreaterThanOrEqual(2);
+    };
+
     const visited = new Set(await fullyVisibleIndices());
     for (let step = 0; step < 5 && !(await next.isDisabled()); step += 1) {
       const before = await viewport.evaluate((element) => element.scrollLeft);
@@ -55,6 +67,7 @@ test.describe("RegionSection carousel", () => {
       const before = await viewport.evaluate((element) => element.scrollLeft);
       await previous.click();
       await expect.poll(() => viewport.evaluate((element) => element.scrollLeft)).toBeLessThan(before);
+      await waitForScrollToSettle();
     }
     await expect(previous).toBeDisabled();
     expect(await fullyVisibleIndices()).toContain(0);
