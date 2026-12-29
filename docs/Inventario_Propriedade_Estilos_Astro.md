@@ -1,7 +1,7 @@
 # Inventário de propriedade dos estilos Astro
 
 > Issue de referência: [#496 — Migrar e consolidar estilos globais nos componentes Astro](https://github.com/eduardofsamaral/trip-planner/issues/496)  
-> Estado deste inventário: migração incremental. Os lotes registrados nas seções 9.10–9.31 foram integrados em `main`, incluindo BaseLayout, landing, componentes de domínio, composição de página, contratos compartilhados, RegionCard, DailyTimeline, EmergencyContacts, VisaCard, TransportComparison, Budget, orientação prática, voos internacionais, auditorias de transporte/circuitos/preços e ClassificationBadge.
+> Estado deste inventário: migração incremental. Os lotes registrados nas seções 9.10–9.30 foram integrados em `main`, incluindo BaseLayout, componentes de domínio, composição de página, contratos compartilhados, RegionCard, DailyTimeline, EmergencyContacts, VisaCard, TransportComparison, Budget, orientação prática, voos internacionais, auditorias de transporte/circuitos/preços e ClassificationBadge. A seção 9.31 documenta a extração da landing proposta nesta branch.
 
 ## 1. Escopo e fronteira
 
