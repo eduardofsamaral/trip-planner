@@ -43,7 +43,7 @@ interface Props {
   ariaLabel?: string;
   titleLevel?: "h3" | "h4" | "h5" | "h6";
   includeAdvancedCriteria?: boolean;
-  presentation?: "table" | "cards";
+  presentation?: "table" | "cards" | "carousel";
 }
 const {
   title = "Comparativo de transporte",
@@ -108,8 +108,16 @@ const modeIcons: Record<string, string> = {
         {context && <p>{context}</p>}
       </div>
     </header>
-    {presentation === "cards" ? (
-      <div class="astro-transport-comparison__cards" role="list" aria-label={ariaLabel}>
+    {presentation === "cards" || presentation === "carousel" ? (
+      <div
+        class:list={[
+          "astro-transport-comparison__cards",
+          presentation === "carousel" && "astro-transport-comparison__cards--carousel",
+        ]}
+        role="list"
+        aria-label={ariaLabel}
+        tabindex={presentation === "carousel" ? 0 : undefined}
+      >
         {options.map((option) => (
           <article
             class:list={[

@@ -55,7 +55,7 @@ const preferredOption = (group: Group) =>
     aria-labelledby="intercity-transport-title"
   >
     <h4 id="intercity-transport-title">Deslocamentos entre cidades-base</h4>
-    <div class="intercity-transport__grid">
+    <div class="intercity-transport__groups">
       {groups.map((group) => (
         <article
           class="intercity-transport-card"
@@ -68,7 +68,7 @@ const preferredOption = (group: Group) =>
             title={`${group.origin} → ${group.destination}`}
             titleLevel="h5"
             includeAdvancedCriteria={true}
-            presentation="cards"
+            presentation="carousel"
             ariaLabel={`Comparação de transporte: ${group.origin} para ${group.destination}`}
             options={group.options}
           />

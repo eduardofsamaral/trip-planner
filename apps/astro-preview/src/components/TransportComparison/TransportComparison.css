@@ -336,3 +336,34 @@
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
+
+/* Horizontal option rail used by intercity transport comparisons. */
+.astro-transport-comparison__cards--carousel {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--ds-semantic-space-md);
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 0 0 var(--ds-semantic-space-xs);
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
+}
+.astro-transport-comparison__cards--carousel:focus-visible {
+  outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
+  outline-offset: var(--ds-semantic-focus-offset);
+}
+.astro-transport-comparison__cards--carousel > .astro-transport-option-card {
+  flex: 0 0 min(23rem, 82%);
+  scroll-snap-align: start;
+}
+@media (max-width: 760px) {
+  .astro-transport-comparison__cards--carousel {
+    gap: var(--ds-semantic-space-sm);
+    margin-inline: calc(-1 * var(--ds-semantic-space-xs));
+    padding-inline: var(--ds-semantic-space-xs);
+  }
+  .astro-transport-comparison__cards--carousel > .astro-transport-option-card {
+    flex-basis: min(21rem, 88%);
+  }
+}
