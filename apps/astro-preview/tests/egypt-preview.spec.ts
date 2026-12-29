@@ -589,8 +589,10 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(cairoAswanDay.locator(".daily-timeline__summary")).toContainText("Chegada à hospedagem e check-in");
   await expect(cairoAswanDay.locator(".daily-timeline__summary")).not.toContainText(/voo doméstico|transfer/i);
   const aswanLuxorDay = page.getByTestId("day-card").nth(10);
-  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("Chegada à hospedagem em Luxor");
-  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).not.toContainText(/trem|transfer rodoviário|Kom Ombo|Edfu/i);
+  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("Transfer privado rodoviário preferido no planejamento");
+  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("Kom Ombo e Edfu");
+  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).toContainText("7–9 horas incluindo visitas");
+  await expect(aswanLuxorDay.locator(".daily-timeline__summary")).not.toContainText(/trem|reservado|contratado/i);
   const luxorCairoDay = page.getByTestId("day-card").nth(13);
   await expect(luxorCairoDay.locator(".daily-timeline__summary")).toContainText("Chegada, transfer e check-in");
   await expect(luxorCairoDay.locator(".daily-timeline__summary")).not.toContainText(/voo doméstico/i);
