@@ -353,8 +353,8 @@ records:
       - sequence: 1
         item_ref:
           scope: trip
-          type: Activity
-          id: morocco-2027:activity:day-12
+          type: Excursion
+          id: morocco-2027:excursion:meknes
     overnight_place:
       scope: shared
       type: Place
