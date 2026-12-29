@@ -1,7 +1,19 @@
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import { expect, test } from "@playwright/test";
 
 const componentRoot = "src/components/TransportComparison";
+
+async function collectAstroFiles(directory: string): Promise<string[]> {
+  const entries = await readdir(directory, { withFileTypes: true });
+  const nested = await Promise.all(
+    entries.map((entry) => {
+      const path = `${directory}/${entry.name}`;
+      if (entry.isDirectory()) return collectAstroFiles(path);
+      return entry.name.endsWith(".astro") ? [path] : [];
+    }),
+  );
+  return nested.flat();
+}
 
 test("TransportComparison owns its Astro structure and CSS", async () => {
   const astro = await readFile(`${componentRoot}/TransportComparison.astro`, "utf8");
@@ -139,11 +151,7 @@ test("Jekyll homepage and catalog styles stay out of Astro global CSS", async ()
   const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
   const legacyCss = await readFile("../../assets/main.scss", "utf8");
   const legacyHome = await readFile("../../index.md", "utf8");
-  const astroFiles = [
-    "src/pages/index.astro",
-    "src/pages/egito/index.astro",
-    "src/pages/marrocos/index.astro",
-  ];
+  const astroFiles = await collectAstroFiles("src");
   const astroMarkup = (
     await Promise.all(astroFiles.map((path) => readFile(path, "utf8")))
   ).join("\n");
