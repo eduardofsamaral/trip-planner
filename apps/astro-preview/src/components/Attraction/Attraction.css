@@ -540,3 +540,9 @@
     max-width: 100%;
   }
 }
+
+
+/* Cards com imagem protagonista começam no topo; os paddings laterais e inferior permanecem. */
+.experience-card--image-first {
+  padding-block-start: 0;
+}
