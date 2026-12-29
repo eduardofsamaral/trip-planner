@@ -52,7 +52,7 @@ const presentation = rolePresentation[role];
         {image.credit && <figcaption>{image.credit}</figcaption>}
       </figure>
     ) : (
-      <div class="astro-region-card__placeholder" aria-label="Imagem não disponível">
+      <div class="astro-region-card__placeholder" aria-hidden="true">
         <span aria-hidden="true">◇</span>
       </div>
     )}
