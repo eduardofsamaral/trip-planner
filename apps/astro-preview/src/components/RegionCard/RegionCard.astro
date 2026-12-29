@@ -66,8 +66,12 @@ const presentation = rolePresentation[role];
     <h3>{name}</h3>
   </header>
 
-  <p slot="summary" class="astro-region-card__profile">{profile || "\u00a0"}</p>
-  <p slot="summary" class="astro-region-card__summary">{summary || "\u00a0"}</p>
+  <p slot="summary" class="astro-region-card__profile">
+    {profile || "\u00a0"}
+  </p>
+  <p slot="summary" class="astro-region-card__summary">
+    {summary || "\u00a0"}
+  </p>
 
   {(access || convenience || tradeoff) && (
     <dl class="astro-region-card__facts">

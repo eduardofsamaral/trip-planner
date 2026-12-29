@@ -21,11 +21,7 @@ interface Props {
   ariaLabel?: string;
 }
 
-const {
-  title = "Hospedagem",
-  stays,
-  ariaLabel = "Comparação de hospedagens",
-} = Astro.props;
+const { title = "Hospedagem", stays, ariaLabel = "Comparação de hospedagens" } = Astro.props;
 ---
 
 {stays.length > 0 && (
@@ -42,7 +38,9 @@ const {
       tabindex={stays.length > 1 ? 0 : undefined}
     >
       <div class="astro-stay-section__track" data-testid="stay-carousel-track">
-        {stays.map((stay) => <Stay {...stay} />)}
+        {stays.map((stay) => (
+          <Stay {...stay} />
+        ))}
       </div>
     </div>
     {stays.length > 1 && (
