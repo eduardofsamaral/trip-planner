@@ -41,7 +41,7 @@
   padding-right: var(--ds-semantic-space-md);
 }
 
-.astro-region-section__track > .astro-region-card {
+.astro-region-section__track > .comparison-card {
   box-sizing: border-box;
   flex: 0 0 clamp(320px, 42cqi, 420px);
   width: auto;
@@ -56,7 +56,7 @@
   padding-right: 0;
 }
 
-.astro-region-section__viewport--static .astro-region-section__track > .astro-region-card {
+.astro-region-section__viewport--static .astro-region-section__track > .comparison-card {
   flex-basis: 100%;
 }
 
@@ -96,13 +96,13 @@
 }
 
 @media (max-width: 720px) {
-  .astro-region-section__track > .astro-region-card {
+  .astro-region-section__track > .comparison-card {
     flex-basis: min(82cqi, 380px);
   }
 }
 
 @media (max-width: 440px) {
-  .astro-region-section__track > .astro-region-card {
+  .astro-region-section__track > .comparison-card {
     flex-basis: 88cqi;
   }
 }
