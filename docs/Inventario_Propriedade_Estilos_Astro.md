@@ -675,7 +675,7 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Corrigido o resíduo responsivo `.flight-comparison` e a família `.trip-excursion-facts` que ainda constavam na folha global, embora a decisão de removê-los já estivesse registrada na seção 9.28. Os demais seletores do breakpoint foram preservados.
 - Preservados `.trip-page--egypt .trip-content`, `.tabs__list` e `.trip-status-tag`, pois a composição Astro Egito/Marrocos ainda utiliza esses contratos.
 - Adicionado teste estrutural Playwright que verifica consumidores legados, ausência das famílias na folha global e no markup Astro, e preservação das regras em `assets/main.scss`.
-- Removidos comentários órfãos e históricos associados às regras excluídas; mantidos somente comentários que identificam estruturas e contratos ainda presentes. A folha foi reduzida para 13.623 caracteres.
+- Removidos comentários órfãos e históricos associados às regras excluídas; mantidos somente comentários que identificam estruturas e contratos ainda presentes. A folha foi reduzida para 12.227 caracteres.
 - Nenhum dado, conteúdo editorial, componente Astro, token, regra de domínio ou comportamento foi alterado. O Catálogo de Componentes não foi alterado porque este lote remove apenas contratos de renderização legada.
 
 
