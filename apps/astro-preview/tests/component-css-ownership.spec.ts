@@ -171,3 +171,39 @@ test("Jekyll homepage and catalog styles stay out of Astro global CSS", async ()
   expect(legacyCss).toContain(".trip-card {");
   expect(legacyCss).toContain(".status-pill {");
 });
+
+test("legacy editorial contracts stay out of Astro global CSS", async () => {
+  const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const egyptLegacy = await readFile("../../trips/egito.md", "utf8");
+  const moroccoLegacy = await readFile("../../trips/marrocos.md", "utf8");
+  const alertInclude = await readFile("../../_includes/components/alert.html", "utf8");
+  const seasonalInclude = await readFile("../../_includes/trip/seasonal-comparison.html", "utf8");
+  const flightsInclude = await readFile("../../_includes/trip/international-flights.html", "utf8");
+  const astroFiles = await collectAstroFiles("src");
+  const astroMarkup = (
+    await Promise.all(astroFiles.map((path) => readFile(path, "utf8")))
+  ).join("\n");
+  const legacyOnlySelectors =
+    /\.(?:ticket-reference(?:__[\w-]+)?|ticket-status(?:--[\w-]+)?|table-scroll|trip-section-subtitle|atlas-alert(?:__[\w-]+|--[\w-]+)?|seasonal-comparison(?:__[\w-]+|--[\w-]+)?|trip-summary-grid|trip-summary-card(?:__[\w-]+)?|trip-summary-total|trip-summary-callout(?:--[\w-]+)?|trip-excursion-facts(?:__[\w-]+)?|flight-comparison)\b/;
+
+  expect(egyptLegacy).toContain('class="ticket-reference"');
+  expect(egyptLegacy).toContain('class="table-scroll"');
+  expect(egyptLegacy).toContain("trip-section-subtitle");
+  expect(moroccoLegacy).toContain('class="ticket-reference"');
+  expect(alertInclude).toContain('class="atlas-alert atlas-alert--');
+  expect(seasonalInclude).toContain('class="seasonal-comparison"');
+  expect(flightsInclude).toContain('class="flight-comparison"');
+  expect(globalCss).not.toMatch(legacyOnlySelectors);
+  expect(astroMarkup).not.toMatch(legacyOnlySelectors);
+  expect(globalCss).toContain(".trip-page--egypt .trip-content");
+  expect(globalCss).toContain(".tabs__list");
+  expect(globalCss).toContain(".trip-status-tag");
+  expect(legacyCss).toContain(".ticket-reference {");
+  expect(legacyCss).toContain(".table-scroll {");
+  expect(legacyCss).toContain(".trip-section-subtitle {");
+  expect(legacyCss).toContain(".atlas-alert {");
+  expect(legacyCss).toContain(".seasonal-comparison {");
+  expect(legacyCss).toContain(".trip-summary-grid");
+  expect(legacyCss).toContain(".trip-excursion-facts");
+});
