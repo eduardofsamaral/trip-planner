@@ -3012,128 +3012,7 @@
       "NarrativeBlock": 3
     },
     "traceability_record_count": 31,
-    "publication_units_without_field_provenance": [
-      {
-        "id": "egypt-2027:editorial:saqqara-necropolis",
-        "type": "AttractionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:memphis-mit-rahina",
-        "type": "AttractionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:kom-ombo-temple",
-        "type": "AttractionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:edfu-temple",
-        "type": "AttractionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:dendera",
-        "type": "AttractionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:region-cairo-downtown-tahrir",
-        "type": "RegionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:region-cairo-zamalek",
-        "type": "RegionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:region-cairo-garden-city",
-        "type": "RegionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:region-cairo-giza-gem",
-        "type": "RegionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:region-cairo-heliopolis",
-        "type": "RegionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:region-aswan-center-corniche",
-        "type": "RegionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:region-aswan-elephantine",
-        "type": "RegionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:region-aswan-west-bank",
-        "type": "RegionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:region-aswan-south-center",
-        "type": "RegionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:region-luxor-east-bank-center",
-        "type": "RegionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:region-luxor-south-corniche",
-        "type": "RegionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:region-luxor-karnak",
-        "type": "RegionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:region-luxor-west-bank",
-        "type": "RegionEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:local-transport-cairo-gize",
-        "type": "LocalTransportEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:local-transport-aswan",
-        "type": "LocalTransportEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:editorial:local-transport-luxor",
-        "type": "LocalTransportEditorial",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:narrative-block:cultural-context",
-        "type": "NarrativeBlock",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:narrative-block:etiquette-photography",
-        "type": "NarrativeBlock",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      },
-      {
-        "id": "egypt-2027:narrative-block:personal-security",
-        "type": "NarrativeBlock",
-        "reason": "not_present_in_current_editorial_traceability_records"
-      }
-    ],
+    "publication_units_without_field_provenance": [],
     "historical_traceability_records_not_in_publication": [
       {
         "id": "egypt-2027:editorial:saqqara-and-memphis",
@@ -3141,6 +3020,2137 @@
         "reason": "historical_source_granularity_superseded_by_separate_publication_units"
       }
     ],
-    "interpretation": "This reconciliation is an explicit coverage register, not a claim that missing records have verified field-level provenance. The 31 records retain their original source ranges; the 24 listed units still require provenance mapping from their current source files/datasets. The historical Saqqara-and-Memphis combined record is retained as migration history and is not a current publication unit."
+    "interpretation": "The 24 units previously listed as missing now have field-level provenance to their current canonical editorial Markdown or structured YAML source files. Each field entry includes an exact source line range, source file blob SHA, mapping method and mapped review state. The 31 historical records remain unchanged; the historical combined Saqqara-and-Memphis record remains outside the current publication units.",
+    "publication_units_with_field_provenance": [
+      {
+        "id": "egypt-2027:editorial:saqqara-necropolis",
+        "type": "AttractionEditorial",
+        "source_file": "editorial/trips/egypt-2027/destinations/place-attraction-saqqara-necropolis.md",
+        "source_sha": "9441b5e7526bc8d13fb894b03d69109ac320166f29967570a51a84950df560cf",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 10,
+              "end_line": 10
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 11,
+              "end_line": 11
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 12,
+              "end_line": 12
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 13,
+              "end_line": 16
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "media_refs": {
+            "source_range": {
+              "start_line": 17,
+              "end_line": 20
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 21,
+              "end_line": 30
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "typical_visit_duration": {
+            "source_range": {
+              "start_line": 31,
+              "end_line": 35
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "best_visit_window": {
+            "source_range": {
+              "start_line": 36,
+              "end_line": 36
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "cost_refs": {
+            "source_range": {
+              "start_line": 37,
+              "end_line": 46
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "sections": {
+            "source_range": {
+              "start_line": 47,
+              "end_line": 61
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "classification": {
+            "source_range": {
+              "start_line": 62,
+              "end_line": 62
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:memphis-mit-rahina",
+        "type": "AttractionEditorial",
+        "source_file": "editorial/trips/egypt-2027/destinations/place-attraction-memphis-mit-rahina.md",
+        "source_sha": "89cefa5c8dd07bae116f0eefa86c9c0ed559613b72251851bc40d9fd8815af4f",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 10,
+              "end_line": 10
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 11,
+              "end_line": 11
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 12,
+              "end_line": 12
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 13,
+              "end_line": 16
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "media_refs": {
+            "source_range": {
+              "start_line": 17,
+              "end_line": 20
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 21,
+              "end_line": 27
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "typical_visit_duration": {
+            "source_range": {
+              "start_line": 28,
+              "end_line": 32
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "best_visit_window": {
+            "source_range": {
+              "start_line": 33,
+              "end_line": 33
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "cost_refs": {
+            "source_range": {
+              "start_line": 34,
+              "end_line": 40
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "sections": {
+            "source_range": {
+              "start_line": 41,
+              "end_line": 53
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "classification": {
+            "source_range": {
+              "start_line": 54,
+              "end_line": 54
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:kom-ombo-temple",
+        "type": "AttractionEditorial",
+        "source_file": "editorial/trips/egypt-2027/destinations/place-attraction-kom-ombo-temple.md",
+        "source_sha": "40b003a725e815de09a7c05f3729cb140c21528309ea3cb8d4351a0c6a74f252",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 10,
+              "end_line": 10
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 11,
+              "end_line": 11
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 12,
+              "end_line": 12
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 13,
+              "end_line": 16
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "media_refs": {
+            "source_range": {
+              "start_line": 17,
+              "end_line": 20
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 21,
+              "end_line": 27
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "typical_visit_duration": {
+            "source_range": {
+              "start_line": 28,
+              "end_line": 32
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "best_visit_window": {
+            "source_range": {
+              "start_line": 33,
+              "end_line": 33
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "cost_refs": {
+            "source_range": {
+              "start_line": 34,
+              "end_line": 37
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "sections": {
+            "source_range": {
+              "start_line": 38,
+              "end_line": 51
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "classification": {
+            "source_range": {
+              "start_line": 52,
+              "end_line": 52
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:edfu-temple",
+        "type": "AttractionEditorial",
+        "source_file": "editorial/trips/egypt-2027/destinations/place-attraction-edfu-temple.md",
+        "source_sha": "f69a0fb0b3df1d4ddf275be75d5ef9b0ad908aec7a2255c76c5ef3afc2b3e785",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 10,
+              "end_line": 10
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 11,
+              "end_line": 11
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 12,
+              "end_line": 12
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 13,
+              "end_line": 16
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "media_refs": {
+            "source_range": {
+              "start_line": 17,
+              "end_line": 20
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 21,
+              "end_line": 27
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "typical_visit_duration": {
+            "source_range": {
+              "start_line": 28,
+              "end_line": 32
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "best_visit_window": {
+            "source_range": {
+              "start_line": 33,
+              "end_line": 33
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "cost_refs": {
+            "source_range": {
+              "start_line": 34,
+              "end_line": 37
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "sections": {
+            "source_range": {
+              "start_line": 38,
+              "end_line": 51
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "classification": {
+            "source_range": {
+              "start_line": 52,
+              "end_line": 52
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:dendera",
+        "type": "AttractionEditorial",
+        "source_file": "editorial/trips/egypt-2027/destinations/place-attraction-dendera.md",
+        "source_sha": "e3bfa5acc220e6ad53cc4df00db48c1ff192affb9185ae05b89fcd1d8630a082",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 10,
+              "end_line": 10
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 11,
+              "end_line": 11
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 12,
+              "end_line": 12
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 13,
+              "end_line": 16
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "media_refs": {
+            "source_range": {
+              "start_line": 17,
+              "end_line": 26
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 27,
+              "end_line": 39
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "typical_visit_duration": {
+            "source_range": {
+              "start_line": 40,
+              "end_line": 44
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "best_visit_window": {
+            "source_range": {
+              "start_line": 45,
+              "end_line": 45
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "cost_refs": {
+            "source_range": {
+              "start_line": 46,
+              "end_line": 58
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "sections": {
+            "source_range": {
+              "start_line": 59,
+              "end_line": 75
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          },
+          "classification": {
+            "source_range": {
+              "start_line": 76,
+              "end_line": 76
+            },
+            "method": "editorial-frontmatter-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:region-cairo-downtown-tahrir",
+        "type": "RegionEditorial",
+        "source_file": "data/trips/egito/regions.yaml",
+        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 5,
+              "end_line": 5
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 6,
+              "end_line": 6
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 7,
+              "end_line": 10
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "area": {
+            "source_range": {
+              "start_line": 11,
+              "end_line": 11
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "profile": {
+            "source_range": {
+              "start_line": 12,
+              "end_line": 12
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 13,
+              "end_line": 13
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "role": {
+            "source_range": {
+              "start_line": 14,
+              "end_line": 14
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "access": {
+            "source_range": {
+              "start_line": 15,
+              "end_line": 15
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "convenience": {
+            "source_range": {
+              "start_line": 16,
+              "end_line": 16
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "tradeoff": {
+            "source_range": {
+              "start_line": 17,
+              "end_line": 17
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 18,
+              "end_line": 21
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "media_refs": {
+            "source_range": {
+              "start_line": 22,
+              "end_line": 24
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:region-cairo-zamalek",
+        "type": "RegionEditorial",
+        "source_file": "data/trips/egito/regions.yaml",
+        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 27,
+              "end_line": 27
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 28,
+              "end_line": 28
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 29,
+              "end_line": 32
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "area": {
+            "source_range": {
+              "start_line": 33,
+              "end_line": 33
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "profile": {
+            "source_range": {
+              "start_line": 34,
+              "end_line": 34
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 35,
+              "end_line": 35
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "role": {
+            "source_range": {
+              "start_line": 36,
+              "end_line": 36
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "access": {
+            "source_range": {
+              "start_line": 37,
+              "end_line": 37
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "convenience": {
+            "source_range": {
+              "start_line": 38,
+              "end_line": 38
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "tradeoff": {
+            "source_range": {
+              "start_line": 39,
+              "end_line": 39
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 40,
+              "end_line": 42
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:region-cairo-garden-city",
+        "type": "RegionEditorial",
+        "source_file": "data/trips/egito/regions.yaml",
+        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 45,
+              "end_line": 45
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 46,
+              "end_line": 46
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 47,
+              "end_line": 50
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "area": {
+            "source_range": {
+              "start_line": 51,
+              "end_line": 51
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "profile": {
+            "source_range": {
+              "start_line": 52,
+              "end_line": 52
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 53,
+              "end_line": 53
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "role": {
+            "source_range": {
+              "start_line": 54,
+              "end_line": 54
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "access": {
+            "source_range": {
+              "start_line": 55,
+              "end_line": 55
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "convenience": {
+            "source_range": {
+              "start_line": 56,
+              "end_line": 56
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "tradeoff": {
+            "source_range": {
+              "start_line": 57,
+              "end_line": 57
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 58,
+              "end_line": 60
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:region-cairo-giza-gem",
+        "type": "RegionEditorial",
+        "source_file": "data/trips/egito/regions.yaml",
+        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 63,
+              "end_line": 63
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 64,
+              "end_line": 64
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 65,
+              "end_line": 68
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "area": {
+            "source_range": {
+              "start_line": 69,
+              "end_line": 69
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "profile": {
+            "source_range": {
+              "start_line": 70,
+              "end_line": 70
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 71,
+              "end_line": 71
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "role": {
+            "source_range": {
+              "start_line": 72,
+              "end_line": 72
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "access": {
+            "source_range": {
+              "start_line": 73,
+              "end_line": 73
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "convenience": {
+            "source_range": {
+              "start_line": 74,
+              "end_line": 74
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "tradeoff": {
+            "source_range": {
+              "start_line": 75,
+              "end_line": 75
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 76,
+              "end_line": 78
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:region-cairo-heliopolis",
+        "type": "RegionEditorial",
+        "source_file": "data/trips/egito/regions.yaml",
+        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 81,
+              "end_line": 81
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 82,
+              "end_line": 82
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 83,
+              "end_line": 86
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "area": {
+            "source_range": {
+              "start_line": 87,
+              "end_line": 87
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "profile": {
+            "source_range": {
+              "start_line": 88,
+              "end_line": 88
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 89,
+              "end_line": 89
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "role": {
+            "source_range": {
+              "start_line": 90,
+              "end_line": 90
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "access": {
+            "source_range": {
+              "start_line": 91,
+              "end_line": 91
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "convenience": {
+            "source_range": {
+              "start_line": 92,
+              "end_line": 92
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "tradeoff": {
+            "source_range": {
+              "start_line": 93,
+              "end_line": 93
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 94,
+              "end_line": 96
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:region-aswan-center-corniche",
+        "type": "RegionEditorial",
+        "source_file": "data/trips/egito/regions.yaml",
+        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 99,
+              "end_line": 99
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 100,
+              "end_line": 100
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 101,
+              "end_line": 104
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "area": {
+            "source_range": {
+              "start_line": 105,
+              "end_line": 105
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "profile": {
+            "source_range": {
+              "start_line": 106,
+              "end_line": 106
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 107,
+              "end_line": 107
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "role": {
+            "source_range": {
+              "start_line": 108,
+              "end_line": 108
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "access": {
+            "source_range": {
+              "start_line": 109,
+              "end_line": 109
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "convenience": {
+            "source_range": {
+              "start_line": 110,
+              "end_line": 110
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "tradeoff": {
+            "source_range": {
+              "start_line": 111,
+              "end_line": 111
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 112,
+              "end_line": 114
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:region-aswan-elephantine",
+        "type": "RegionEditorial",
+        "source_file": "data/trips/egito/regions.yaml",
+        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 117,
+              "end_line": 117
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 118,
+              "end_line": 118
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 119,
+              "end_line": 122
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "area": {
+            "source_range": {
+              "start_line": 123,
+              "end_line": 123
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "profile": {
+            "source_range": {
+              "start_line": 124,
+              "end_line": 124
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 125,
+              "end_line": 125
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "role": {
+            "source_range": {
+              "start_line": 126,
+              "end_line": 126
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "access": {
+            "source_range": {
+              "start_line": 127,
+              "end_line": 127
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "convenience": {
+            "source_range": {
+              "start_line": 128,
+              "end_line": 128
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "tradeoff": {
+            "source_range": {
+              "start_line": 129,
+              "end_line": 129
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 130,
+              "end_line": 132
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:region-aswan-west-bank",
+        "type": "RegionEditorial",
+        "source_file": "data/trips/egito/regions.yaml",
+        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 135,
+              "end_line": 135
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 136,
+              "end_line": 136
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 137,
+              "end_line": 140
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "area": {
+            "source_range": {
+              "start_line": 141,
+              "end_line": 141
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "profile": {
+            "source_range": {
+              "start_line": 142,
+              "end_line": 142
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 143,
+              "end_line": 143
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "role": {
+            "source_range": {
+              "start_line": 144,
+              "end_line": 144
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "access": {
+            "source_range": {
+              "start_line": 145,
+              "end_line": 145
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "convenience": {
+            "source_range": {
+              "start_line": 146,
+              "end_line": 146
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "tradeoff": {
+            "source_range": {
+              "start_line": 147,
+              "end_line": 147
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 148,
+              "end_line": 150
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:region-aswan-south-center",
+        "type": "RegionEditorial",
+        "source_file": "data/trips/egito/regions.yaml",
+        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 153,
+              "end_line": 153
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 154,
+              "end_line": 154
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 155,
+              "end_line": 158
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "area": {
+            "source_range": {
+              "start_line": 159,
+              "end_line": 159
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "profile": {
+            "source_range": {
+              "start_line": 160,
+              "end_line": 160
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 161,
+              "end_line": 161
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "role": {
+            "source_range": {
+              "start_line": 162,
+              "end_line": 162
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "access": {
+            "source_range": {
+              "start_line": 163,
+              "end_line": 163
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "convenience": {
+            "source_range": {
+              "start_line": 164,
+              "end_line": 164
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "tradeoff": {
+            "source_range": {
+              "start_line": 165,
+              "end_line": 165
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 166,
+              "end_line": 168
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:region-luxor-east-bank-center",
+        "type": "RegionEditorial",
+        "source_file": "data/trips/egito/regions.yaml",
+        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 171,
+              "end_line": 171
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 172,
+              "end_line": 172
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 173,
+              "end_line": 176
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "area": {
+            "source_range": {
+              "start_line": 177,
+              "end_line": 177
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "profile": {
+            "source_range": {
+              "start_line": 178,
+              "end_line": 178
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 179,
+              "end_line": 179
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "role": {
+            "source_range": {
+              "start_line": 180,
+              "end_line": 180
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "access": {
+            "source_range": {
+              "start_line": 181,
+              "end_line": 181
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "convenience": {
+            "source_range": {
+              "start_line": 182,
+              "end_line": 182
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "tradeoff": {
+            "source_range": {
+              "start_line": 183,
+              "end_line": 183
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 184,
+              "end_line": 186
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:region-luxor-south-corniche",
+        "type": "RegionEditorial",
+        "source_file": "data/trips/egito/regions.yaml",
+        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 189,
+              "end_line": 189
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 190,
+              "end_line": 190
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 191,
+              "end_line": 194
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "area": {
+            "source_range": {
+              "start_line": 195,
+              "end_line": 195
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "profile": {
+            "source_range": {
+              "start_line": 196,
+              "end_line": 196
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 197,
+              "end_line": 197
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "role": {
+            "source_range": {
+              "start_line": 198,
+              "end_line": 198
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "access": {
+            "source_range": {
+              "start_line": 199,
+              "end_line": 199
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "convenience": {
+            "source_range": {
+              "start_line": 200,
+              "end_line": 200
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "tradeoff": {
+            "source_range": {
+              "start_line": 201,
+              "end_line": 201
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 202,
+              "end_line": 204
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:region-luxor-karnak",
+        "type": "RegionEditorial",
+        "source_file": "data/trips/egito/regions.yaml",
+        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 207,
+              "end_line": 207
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 208,
+              "end_line": 208
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 209,
+              "end_line": 212
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "area": {
+            "source_range": {
+              "start_line": 213,
+              "end_line": 213
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "profile": {
+            "source_range": {
+              "start_line": 214,
+              "end_line": 214
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 215,
+              "end_line": 215
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "role": {
+            "source_range": {
+              "start_line": 216,
+              "end_line": 216
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "access": {
+            "source_range": {
+              "start_line": 217,
+              "end_line": 217
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "convenience": {
+            "source_range": {
+              "start_line": 218,
+              "end_line": 218
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "tradeoff": {
+            "source_range": {
+              "start_line": 219,
+              "end_line": 219
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 220,
+              "end_line": 222
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:region-luxor-west-bank",
+        "type": "RegionEditorial",
+        "source_file": "data/trips/egito/regions.yaml",
+        "source_sha": "bd4621602d12656334c1190c587b3ee8d6f6a47431d3ae1b7256a6d452cf7b74",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 225,
+              "end_line": 225
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 226,
+              "end_line": 226
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 227,
+              "end_line": 230
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "area": {
+            "source_range": {
+              "start_line": 231,
+              "end_line": 231
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "profile": {
+            "source_range": {
+              "start_line": 232,
+              "end_line": 232
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 233,
+              "end_line": 233
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "role": {
+            "source_range": {
+              "start_line": 234,
+              "end_line": 234
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "access": {
+            "source_range": {
+              "start_line": 235,
+              "end_line": 235
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "convenience": {
+            "source_range": {
+              "start_line": 236,
+              "end_line": 236
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "tradeoff": {
+            "source_range": {
+              "start_line": 237,
+              "end_line": 237
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 238,
+              "end_line": 241
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:local-transport-cairo-gize",
+        "type": "LocalTransportEditorial",
+        "source_file": "data/trips/egito/local-transport.yaml",
+        "source_sha": "c1f1b61f2f23b13868ae87fb803febb35261352ae24f0557d7b253cbd5199578",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 5,
+              "end_line": 5
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 6,
+              "end_line": 6
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 7,
+              "end_line": 10
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "options": {
+            "source_range": {
+              "start_line": 11,
+              "end_line": 89
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 90,
+              "end_line": 92
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:local-transport-aswan",
+        "type": "LocalTransportEditorial",
+        "source_file": "data/trips/egito/local-transport.yaml",
+        "source_sha": "c1f1b61f2f23b13868ae87fb803febb35261352ae24f0557d7b253cbd5199578",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 95,
+              "end_line": 95
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 96,
+              "end_line": 96
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 97,
+              "end_line": 100
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "options": {
+            "source_range": {
+              "start_line": 101,
+              "end_line": 185
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 186,
+              "end_line": 188
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:editorial:local-transport-luxor",
+        "type": "LocalTransportEditorial",
+        "source_file": "data/trips/egito/local-transport.yaml",
+        "source_sha": "c1f1b61f2f23b13868ae87fb803febb35261352ae24f0557d7b253cbd5199578",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 191,
+              "end_line": 191
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 192,
+              "end_line": 192
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "subject_refs": {
+            "source_range": {
+              "start_line": 193,
+              "end_line": 196
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "options": {
+            "source_range": {
+              "start_line": 197,
+              "end_line": 263
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "evidence_refs": {
+            "source_range": {
+              "start_line": 264,
+              "end_line": 267
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:narrative-block:cultural-context",
+        "type": "NarrativeBlock",
+        "source_file": "data/trips/egito/preparation.yaml",
+        "source_sha": "3bd30869f51faff34c418a7d84293d839823a30898aaa02b156d9b7cbf2b7dca",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 182,
+              "end_line": 182
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "kind": {
+            "source_range": {
+              "start_line": 183,
+              "end_line": 183
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 184,
+              "end_line": 184
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 185,
+              "end_line": 185
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "guidance": {
+            "source_range": {
+              "start_line": 186,
+              "end_line": 188
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "sources": {
+            "source_range": {
+              "start_line": 189,
+              "end_line": 193
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "verification_date": {
+            "source_range": {
+              "start_line": 194,
+              "end_line": 194
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "source_status": {
+            "source_range": {
+              "start_line": 195,
+              "end_line": 195
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "reconfirmation": {
+            "source_range": {
+              "start_line": 196,
+              "end_line": 196
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:narrative-block:etiquette-photography",
+        "type": "NarrativeBlock",
+        "source_file": "data/trips/egito/preparation.yaml",
+        "source_sha": "3bd30869f51faff34c418a7d84293d839823a30898aaa02b156d9b7cbf2b7dca",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 198,
+              "end_line": 198
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "kind": {
+            "source_range": {
+              "start_line": 199,
+              "end_line": 199
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 200,
+              "end_line": 200
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 201,
+              "end_line": 201
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "guidance": {
+            "source_range": {
+              "start_line": 202,
+              "end_line": 206
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "sources": {
+            "source_range": {
+              "start_line": 207,
+              "end_line": 213
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "verification_date": {
+            "source_range": {
+              "start_line": 214,
+              "end_line": 214
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "source_status": {
+            "source_range": {
+              "start_line": 215,
+              "end_line": 215
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "reconfirmation": {
+            "source_range": {
+              "start_line": 216,
+              "end_line": 216
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      },
+      {
+        "id": "egypt-2027:narrative-block:personal-security",
+        "type": "NarrativeBlock",
+        "source_file": "data/trips/egito/preparation.yaml",
+        "source_sha": "3bd30869f51faff34c418a7d84293d839823a30898aaa02b156d9b7cbf2b7dca",
+        "field_provenance": {
+          "type": {
+            "source_range": {
+              "start_line": 218,
+              "end_line": 218
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "kind": {
+            "source_range": {
+              "start_line": 219,
+              "end_line": 219
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "title": {
+            "source_range": {
+              "start_line": 220,
+              "end_line": 220
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "summary": {
+            "source_range": {
+              "start_line": 221,
+              "end_line": 221
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "safety_level": {
+            "source_range": {
+              "start_line": 222,
+              "end_line": 222
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "guidance": {
+            "source_range": {
+              "start_line": 223,
+              "end_line": 229
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "sources": {
+            "source_range": {
+              "start_line": 230,
+              "end_line": 236
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "verification_date": {
+            "source_range": {
+              "start_line": 237,
+              "end_line": 237
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "source_status": {
+            "source_range": {
+              "start_line": 238,
+              "end_line": 238
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          },
+          "reconfirmation": {
+            "source_range": {
+              "start_line": 239,
+              "end_line": 239
+            },
+            "method": "structured-yaml-field",
+            "review_state": "mapped"
+          }
+        }
+      }
+    ],
+    "field_provenance_mapping_status": "complete"
   }
 }
