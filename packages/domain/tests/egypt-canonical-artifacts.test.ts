@@ -77,7 +77,7 @@ describe("Egypt committed canonical artifacts", () => {
         readFileSync(repositoryPath("data/shared/experiences.yaml"), "utf8"),
       ],
       aggregateYamls: [
-        "trip.yaml", "itinerary.yaml", "experiences.yaml", "transport.yaml",
+        "trip.yaml", "itinerary.yaml", "experiences.yaml", "transport.yaml", "transport-options.yaml",
         "stays-and-food.yaml", "budget.yaml", "preparation.yaml",
         "evidence.yaml", "decisions.yaml", "media.yaml",
       ].map((name) => readFileSync(canonicalPath(name), "utf8")),
@@ -88,6 +88,23 @@ describe("Egypt committed canonical artifacts", () => {
     expect(loaded.dataset?.manifest.trip_id).toBe("egypt-2027");
     expect(loaded.dataset?.records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
     expect(loaded.dataset?.records.filter((record) => record.type === "TransportLeg")).toHaveLength(3);
+    const transportGroups = loaded.dataset?.records.filter((record) => record.type === "TransportOptionGroup") ?? [];
+    expect(transportGroups.map((record) => record.id)).toEqual(expect.arrayContaining([
+      "egypt-2027:transport-option-group:international-outbound",
+      "egypt-2027:transport-option-group:international-return",
+      "egypt-2027:transport-option-group:cairo-aswan",
+      "egypt-2027:transport-option-group:luxor-cairo",
+      "egypt-2027:transport-option-group:aswan-luxor",
+    ]));
+    expect(transportGroups).toHaveLength(5);
+    for (const group of transportGroups) {
+      for (const option of group.options as Array<Record<string, unknown>>) {
+        expect(option.booking_status).toBe("not_booked");
+        expect(option.evidence_refs).toEqual(expect.arrayContaining([
+          expect.objectContaining({ scope: "trip", type: "Evidence" }),
+        ]));
+      }
+    }
     const budgetItems = loaded.dataset?.records.filter((record) => record.type === "BudgetItem") ?? [];
     const summaries = loaded.dataset?.records.filter((record) => record.type === "TripBudgetSummary") ?? [];
     expect(summaries).toHaveLength(1);

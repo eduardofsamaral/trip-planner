@@ -137,6 +137,7 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
       "domain/day-plan": { id: "egypt:day:one", type: "DayPlan", day_number: 1, entries: [] },
       "domain/activity": { id: "egypt:activity:free", type: "Activity", title: "Tempo livre", activity_type: "free_time" },
       "domain/transport-leg": { id: "egypt:transport-leg:one", type: "TransportLeg", mode: "train", from: { scope: "shared", type: "Place", id: "place:city:cairo" }, to: { scope: "shared", type: "Place", id: "place:city:aswan" }, operator: "Operador de teste", duration_minutes: 240, duration_scope: "segment", distance_km: 850, distance_basis: "rail", certainty: "estimate", evidence_refs: [{ scope: "trip", type: "Evidence", id: "egypt:evidence:one" }], cost: { amount: 120, currency: "EGP", scope: "per_person" } },
+      "domain/transport-option-group": { id: "egypt:transport-option-group:cairo-aswan", type: "TransportOptionGroup", kind: "intercity", route_stage_ref: { scope: "trip", type: "RouteStage", id: "egypt:route-stage:one" }, origin: { label: "Cairo", code: "CAI" }, destination: { label: "Aswan", code: "ASW" }, comparison_date: "2026-12-29", evidence_refs: [{ scope: "trip", type: "Evidence", id: "egypt:evidence:one" }], options: [{ id: "flight", mode: "flight", status: "preferred", label: "Referência", certainty: "estimate", booking_status: "not_booked", segment_duration: { min_minutes: 80, max_minutes: 90 }, evidence_refs: [{ scope: "trip", type: "Evidence", id: "egypt:evidence:one" }] }, { id: "train", mode: "train", status: "alternative", label: "Alternativa", certainty: "estimate", booking_status: "not_booked", evidence_refs: [{ scope: "trip", type: "Evidence", id: "egypt:evidence:one" }] }] },
       "domain/evidence": { id: "egypt:evidence:one", type: "Evidence", claim: "Informação de teste", status: "current", sources: ["https://example.org"] },
       "domain/decision": { id: "egypt:decision:one", type: "Decision", subject: { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:cairo" }, decision: "Base definida", decided_at: "2026-12-26T12:00:00Z" },
       "domain/budget-item": { id: "egypt:budget-item:one", type: "BudgetItem", label: "Ingresso", amount_min: 20, amount_max: 20, currency: "EGP", cost_scope: "per_person", certainty: "estimate" },
@@ -170,6 +171,32 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
     expect(validate?.({ ...base, ...evidence, duration_minutes: 240, duration_scope: "door_to_door" })).toBe(true);
     expect(validate?.({ ...base, ...evidence, duration_minutes: 240, duration_scope: "unknown" })).toBe(false);
   });
+
+  it("requires typed context, explicit booking state and evidence for transport comparisons", () => {
+    const validate = schema("domain/transport-option-group");
+    const evidence = [{ scope: "trip", type: "Evidence", id: "egypt:evidence:transport" }];
+    const base = {
+      id: "egypt:transport-option-group:cairo-aswan",
+      type: "TransportOptionGroup",
+      kind: "intercity",
+      route_stage_ref: { scope: "trip", type: "RouteStage", id: "egypt:route-stage:one" },
+      origin: { label: "Cairo", code: "CAI" },
+      destination: { label: "Aswan", code: "ASW" },
+      comparison_date: "2026-12-29",
+      evidence_refs: evidence,
+      options: [
+        { id: "flight", mode: "flight", status: "preferred", label: "Referência", certainty: "estimate", booking_status: "not_booked", evidence_refs: evidence },
+        { id: "train", mode: "train", status: "alternative", label: "Alternativa", certainty: "estimate", booking_status: "not_booked", evidence_refs: evidence }
+      ]
+    };
+    expect(validate?.(base)).toBe(true);
+    expect(validate?.({ ...base, options: base.options.map((option, index) => index ? option : { ...option, booking_status: undefined }) })).toBe(false);
+    expect(validate?.({ ...base, options: base.options.map((option, index) => index ? option : { ...option, evidence_refs: [] }) })).toBe(false);
+    expect(validate?.({ ...base, route_stage_ref: undefined })).toBe(false);
+    expect(validate?.({ ...base, kind: "international_flight", route_stage_ref: undefined })).toBe(false);
+    expect(validate?.({ ...base, direction: "outbound" })).toBe(false);
+  });
+
   it("requires a safety level only for safety NarrativeBlocks", () => {
     const validate = schema("domain/narrative-block");
     const base = {

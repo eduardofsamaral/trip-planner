@@ -1,0 +1,341 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/transport-option-group.schema.json",
+  "title": "TransportOptionGroup",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "kind",
+    "origin",
+    "destination",
+    "comparison_date",
+    "evidence_refs",
+    "options"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "../common/id.schema.json"
+    },
+    "type": {
+      "const": "TransportOptionGroup"
+    },
+    "kind": {
+      "enum": [
+        "intercity",
+        "international_flight"
+      ]
+    },
+    "direction": {
+      "enum": [
+        "outbound",
+        "return"
+      ]
+    },
+    "route_stage_ref": {
+      "$ref": "../common/reference.schema.json"
+    },
+    "origin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "code": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 4
+        },
+        "airport": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "destination": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "code": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 4
+        },
+        "airport": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "comparison_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidence_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "../common/reference.schema.json"
+      }
+    },
+    "options": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "mode",
+          "status",
+          "label",
+          "certainty",
+          "booking_status",
+          "evidence_refs"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mode": {
+            "enum": [
+              "flight",
+              "train",
+              "bus",
+              "car",
+              "ferry",
+              "boat",
+              "walk",
+              "transfer",
+              "cruise",
+              "other"
+            ]
+          },
+          "status": {
+            "enum": [
+              "preferred",
+              "reference",
+              "alternative",
+              "conditional",
+              "unconfirmed",
+              "low_priority",
+              "not_recommended",
+              "not_approved"
+            ]
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "certainty": {
+            "enum": [
+              "fact",
+              "estimate",
+              "suggestion",
+              "confirmed"
+            ]
+          },
+          "booking_status": {
+            "enum": [
+              "not_booked",
+              "quote_requested",
+              "quote_received",
+              "booked",
+              "ticketed",
+              "cancelled"
+            ]
+          },
+          "operator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "route": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string",
+              "minLength": 2
+            }
+          },
+          "connections": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "segment_duration": {
+            "$ref": "#/$defs/duration"
+          },
+          "door_to_door_duration": {
+            "$ref": "#/$defs/duration"
+          },
+          "journey_duration": {
+            "$ref": "#/$defs/duration"
+          },
+          "cost": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "amount",
+              "currency",
+              "scope"
+            ],
+            "properties": {
+              "amount": {
+                "type": "number",
+                "minimum": 0
+              },
+              "currency": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}$"
+              },
+              "scope": {
+                "enum": [
+                  "per_person",
+                  "per_group",
+                  "per_vehicle"
+                ]
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "comfort": {
+            "type": "string",
+            "minLength": 1
+          },
+          "frequency": {
+            "type": "string",
+            "minLength": 1
+          },
+          "connection_risk": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "when_to_use": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limitations": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence_refs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "../common/reference.schema.json"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "duration": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "min_minutes": {
+          "type": "integer",
+          "exclusiveMinimum": 0
+        },
+        "max_minutes": {
+          "type": "integer",
+          "exclusiveMinimum": 0
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "intercity"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "required": [
+          "route_stage_ref"
+        ],
+        "not": {
+          "properties": {
+            "direction": {}
+          },
+          "required": [
+            "direction"
+          ]
+        },
+        "properties": {
+          "route_stage_ref": {
+            "properties": {
+              "type": {
+                "const": "RouteStage"
+              },
+              "scope": {
+                "const": "trip"
+              }
+            },
+            "type": "object"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "international_flight"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "required": [
+          "direction"
+        ],
+        "not": {
+          "properties": {
+            "route_stage_ref": {}
+          },
+          "required": [
+            "route_stage_ref"
+          ]
+        }
+      }
+    }
+  ]
+}

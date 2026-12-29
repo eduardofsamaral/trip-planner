@@ -280,19 +280,19 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 
 #### InternationalFlights
 - **Natureza:** componente visual compartilhado para comparar voos internacionais de ida e volta.
-- **Estado e referência:** implementado em `_includes/trip/international-flights.html`; invocado com `{% include trip/international-flights.html data=page.international_flights %}`.
+- **Estado e referência:** legado Liquid mantido em `_includes/trip/international-flights.html`; implementação Astro em `apps/astro-preview/src/components/InternationalFlights/InternationalFlights.astro` + CSS local, consumindo `TransportOptionGroup` para ida e retorno.
 - **Finalidade/contexto:** organizar em colunas responsivas as opções de ida e retorno na subseção H4 “Voos internacionais”.
-- **Dados:** objeto `international_flights` no front matter, com introdução opcional, etapas IDA/VOLTA, título de cada trecho e alternativas. Cada alternativa aceita rota por aeroportos, duração aérea publicada, título, descrição, etiqueta e variante visual; rota e duração são opcionais. Também aceita subtítulos, opções de aeroporto, listas de logística e quadro de comparação prática.
+- **Dados:** grupos estruturados com origem/destino, códigos IATA, direção, data de comparação e opções com rota, escalas, operador, duração, custo e escopo, conforto, frequência, risco, estado de reserva e evidências. O Astro reutiliza `TransportComparison` e omite campos sem dados.
 - **Estrutura e hierarquia:** não cria heading da seção; usa H5 para identificar cada sentido e seus subtítulos. Não duplicar cartões de voos inline nos roteiros.
 - **Evidência:** mostrar escalas, tempos e rotas apenas quando pesquisados para aquele roteiro; sem dados, mostrar critérios de emissão, aeroportos a comparar e pontos de atenção sem inferir operação.
-- **Tokens e apresentação:** a implementação atual é um include Liquid e seus estilos permanecem em `assets/main.scss`. Não existe consumidor Astro identificado; não classificar `.flight-comparison`, `.flight-leg` ou `.flight-option` como CSS compartilhado Astro. Uma futura implementação Astro deverá ter componente e folha local próprios, sem reutilizar o build Jekyll.
+- **Tokens e apresentação:** Liquid e `assets/main.scss` permanecem no site legado. A implementação Astro usa `InternationalFlights.css` local e o comparador compartilhado `TransportComparison.css`.
 - **Responsividade/acessibilidade:** duas colunas no desktop e uma no mobile; rótulos textuais identificam ida/volta, preferência e alternativa; sequência das opções é preservada.
 - **Relações:** integra a seção “Transportes”, complementando `TransportSummary` e os cartões de deslocamentos entre cidades-base.
 
 #### TransportSummary
 - **Natureza:** componente visual compartilhado de apresentação do percurso principal.
-- **Estado e referência:** implementado em `_includes/trip/transport-summary.html`; invocado nas páginas de viagem com `{% include trip/transport-summary.html summary=page.transport_summary %}`.
-- **Propriedade CSS:** implementação exclusivamente Liquid; estilos legados em `assets/main.scss`. Não há componente/consumidor Astro correspondente, portanto `.transport-summary*` não pertence a `editorial-contracts.css`.
+- **Estado e referência:** legado Liquid mantido em `_includes/trip/transport-summary.html`; implementação Astro em `apps/astro-preview/src/components/TransportSummary/TransportSummary.astro` + CSS local.
+- **Propriedade CSS:** Astro mantém `TransportSummary.css` local; os estilos Liquid de `assets/main.scss` não são importados pelo preview.
 - **Finalidade/contexto:** sintetizar o deslocamento internacional de ida, a sequência entre cidades-base e o retorno internacional, no início da seção transversal “Transportes”.
 - **Dados:** objeto `transport_summary` no front matter, com eyebrow, origem e destino de ida, lista ordenada de etapas, origem e destino do retorno e nota opcional. Cada etapa pode informar ícone, rótulo, estado e variante de estado.
 - **Estrutura e hierarquia:** identificação do percurso; trecho de ida; etapas intermunicipais; trecho de retorno; nota contextual opcional. Não cria heading próprio nem substitui os cartões detalhados.
@@ -582,16 +582,25 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Comparações:** IntercityRoute não compara alternativas. Alternativas, custos e condições detalhadas permanecem em Execução → Transportes e usam TransportComparison (#513), conforme a #516.
 - **Responsividade/acessibilidade:** preservar a sequência, a navegação horizontal acessível e a leitura dos fatos em telas estreitas; campos ausentes não geram rótulos vazios.
 
-### IntercityTransportSection — cards de deslocamentos entre cidades-base
+### IntercityTransportSection — comparativos de deslocamentos entre cidades-base
 
 - **Implementação Astro:** `apps/astro-preview/src/components/IntercityTransportSection/IntercityTransportSection.astro`.
 - **Estilos:** `IntercityTransportSection.css`, importado pelo próprio componente.
-- **Responsabilidade:** apresentar a sequência operacional de RouteStage em cards compactos na seção Execução → Transportes; associar um TransportLeg somente quando origem e destino coincidirem com o trecho.
-- **Dados apresentados:** modalidade, certeza, operador, duração com escopo explícito, distância, custo com moeda/escopo e nota operacional. Todos os campos operacionais além da rota são opcionais e omitidos quando não existem dados estruturados.
-- **Duração:** duration_minutes só é aceito junto de duration_scope (segment ou door_to_door). Nunca apresentar duração sem escopo.
-- **Limites:** não estima duração, distância ou custo; não escolhe modalidade; não infere reserva, disponibilidade ou frequência; não transforma RouteStage.notes em alternativas estruturadas. Alternativas comparáveis devem usar TransportComparison quando existirem como opções de domínio equivalentes.
-- **Estado do piloto Egito:** os dois TransportLegs atuais são sugestões de voos domésticos sem duração, operador, distância ou custo estruturados. As alternativas Aswan–Luxor permanecem como nota do RouteStage, sem modalidade escolhida. Os cards omitem métricas ausentes; o bloco de voos internacionais não é exibido enquanto não houver dados estruturados para esse grupo.
-- **Acessibilidade/responsividade:** sequência de headings H3/H4/H5, ícones decorativos ocultos, grid responsivo e uma coluna em mobile.
+- **Responsabilidade:** apresentar grupos canônicos `TransportOptionGroup` vinculados a `RouteStage`, com as alternativas relevantes para cada ligação entre bases. A associação usa a referência explícita da etapa, nunca a posição de array.
+- **Dados apresentados:** modalidade/serviço, rótulo/recomendação, operador, rota, duração do trecho, porta a porta e jornada (campos distintos), custo/moeda/escopo, conforto, frequência, conexões/risco, limitações, evidências e estado de reserva.
+- **Duração:** opções usam intervalos estruturados e campos distintos (`segment_duration`, `door_to_door_duration`, `journey_duration`). Nunca derivar uma medida da outra.
+- **Limites:** não estima duração, distância, tarifa ou disponibilidade; não escolhe serviço; não infere reserva ou frequência; não transforma `RouteStage.notes` em alternativas. Grupos são preparados no domínio e comparados com `TransportComparison`.
+- **Estado do piloto Egito:** `transport-options.yaml` fornece grupos de voos internacionais REC–CAI/CAI–REC, Cairo–Aswan, Aswan–Luxor e Luxor–Cairo. As opções não estão reservadas e as amostras precisam de reconfirmação. O cruzeiro Aswan–Luxor é condicional e exige rever noites e orçamento; não equivale a um transfer.
+- **Acessibilidade/responsividade:** headings H3/H4/H5; comparações desktop em tabela e mobile em linhas-cartão, sem ocultar alternativas ou campos preenchidos.
+
+### TransportExecutionSection e TransportOptionGroup — composição transversal
+
+- **Composição:** \`TransportExecutionSection.astro\` controla o H3 “Transportes” e a ordem canônica: resumo do percurso, H4 “Voos internacionais” e H4 “Deslocamentos entre cidades-base”.
+- **Dados:** \`TransportOptionGroup\` agrega alternativas para um sentido de voo internacional ou uma ligação vinculada por \`RouteStage\`. Cada opção distingue recomendação, certeza e estado de reserva, preservando evidências e data de consulta.
+- **Responsabilidades:** \`TransportSummary\` apresenta a sequência Recife–destinos–Recife; \`InternationalFlights\` apresenta ida/retorno e aeroportos; \`IntercityTransportSection\` compara alternativas entre as bases.
+- **Separação de domínios:** \`IntercityRoute\` permanece responsável pelo percurso geográfico e mapa. Não duplicar narrativas das cidades-base. Circuitos com visitas e cruzeiros que exigem mais noites são explicitamente qualificados.
+- **CSS:** \`TransportExecutionSection.css\`, \`TransportSummary.css\` e \`InternationalFlights.css\` são folhas locais. Nenhum componente Astro reutiliza markup ou estilos Liquid.
+
 
 ### VisitCard e comparação de transporte integrada
 
