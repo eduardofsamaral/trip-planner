@@ -1,37 +1,92 @@
 ---
 import "./TransportComparison.css";
-type TransportStatus = "preferred" | "reference" | "alternative" | "conditional" | "unconfirmed" | "not_recommended" | "not_approved";
+type TransportStatus =
+  | "preferred"
+  | "reference"
+  | "alternative"
+  | "conditional"
+  | "unconfirmed"
+  | "not_recommended"
+  | "not_approved";
 type TransportOption = {
-  id: string; mode: string; status: TransportStatus; label: string;
-  duration?: string; comfort?: string; frequency?: string; connectionRisk?: string;
-  description?: string; whenToUse?: string; limitations?: string;
+  id: string;
+  mode: string;
+  status: TransportStatus;
+  label: string;
+  duration?: string;
+  comfort?: string;
+  frequency?: string;
+  connectionRisk?: string;
+  description?: string;
+  whenToUse?: string;
+  limitations?: string;
 } & (
   | { cost?: undefined; currency?: undefined; costScope?: undefined }
   | { cost: string; currency: string; costScope?: string }
 );
-interface Props { title?: string; context?: string; options: TransportOption[]; ariaLabel?: string; titleLevel?: "h3" | "h4" }
-const { title = "Comparativo de transporte", context, options, ariaLabel = "Opções de transporte", titleLevel = "h3" } = Astro.props;
+interface Props {
+  title?: string;
+  context?: string;
+  options: TransportOption[];
+  ariaLabel?: string;
+  titleLevel?: "h3" | "h4";
+}
+const {
+  title = "Comparativo de transporte",
+  context,
+  options,
+  ariaLabel = "Opções de transporte",
+  titleLevel = "h3",
+} = Astro.props;
 const HeadingTag = titleLevel;
-const metricValue = (option: TransportOption, key: "duration" | "cost" | "comfort" | "frequency") => {
-  if (key === "cost") return option.cost ? `${option.cost} ${option.currency}${option.costScope ? ` · ${option.costScope}` : ""}` : undefined;
+const metricValue = (
+  option: TransportOption,
+  key: "duration" | "cost" | "comfort" | "frequency",
+) => {
+  if (key === "cost")
+    return option.cost
+      ? `${option.cost} ${option.currency}${option.costScope ? ` · ${option.costScope}` : ""}`
+      : undefined;
   return option[key];
 };
 ---
+
 {options.length > 0 && (
-  <section class="astro-transport-comparison" aria-label={ariaLabel} data-testid="transport-comparison">
+  <section
+    class="astro-transport-comparison"
+    aria-label={ariaLabel}
+    data-testid="transport-comparison"
+  >
     <header class="astro-transport-comparison__header">
-      <div><HeadingTag>{title}</HeadingTag>{context && <p>{context}</p>}</div>
+      <div>
+        <HeadingTag>{title}</HeadingTag>
+        {context && <p>{context}</p>}
+      </div>
     </header>
-    <div class="astro-transport-comparison__table-wrap" role="region" aria-label={`Tabela: ${ariaLabel}`} tabindex="0">
+    <div
+      class="astro-transport-comparison__table-wrap"
+      role="region"
+      aria-label={`Tabela: ${ariaLabel}`}
+      tabindex="0"
+    >
       <table class="astro-transport-comparison__table">
-        <thead><tr>
-          <th scope="col">Modalidade</th><th scope="col">Quando usar</th><th scope="col">Duração</th>
-          <th scope="col">Custo</th><th scope="col">Conforto</th><th scope="col">Frequência</th>
-        </tr></thead>
+        <thead>
+          <tr>
+            <th scope="col">Modalidade</th>
+            <th scope="col">Quando usar</th>
+            <th scope="col">Duração</th>
+            <th scope="col">Custo</th>
+            <th scope="col">Conforto</th>
+            <th scope="col">Frequência</th>
+          </tr>
+        </thead>
         <tbody>
           {options.map((option) => (
-            <tr data-transport-option={option.id} data-transport-status={option.status}
-              class:list={{ "astro-transport-option--preferred": option.status === "preferred" }}>
+            <tr
+              data-transport-option={option.id}
+              data-transport-status={option.status}
+              class:list={{ "astro-transport-option--preferred": option.status === "preferred" }}
+            >
               <th scope="row" class="astro-transport-comparison__mode" data-label="Modalidade">
                 <div class="astro-transport-comparison__mode-name">{option.mode}</div>
                 <span class="astro-transport-comparison__status">{option.label}</span>
@@ -39,8 +94,16 @@ const metricValue = (option: TransportOption, key: "duration" | "cost" | "comfor
                   <details class="astro-transport-comparison__details">
                     <summary>Detalhes e cuidados</summary>
                     {option.description && <p>{option.description}</p>}
-                    {option.connectionRisk && <p><strong>Conexões e risco:</strong> {option.connectionRisk}</p>}
-                    {option.limitations && <p><strong>Limitações:</strong> {option.limitations}</p>}
+                    {option.connectionRisk && (
+                      <p>
+                        <strong>Conexões e risco:</strong> {option.connectionRisk}
+                      </p>
+                    )}
+                    {option.limitations && (
+                      <p>
+                        <strong>Limitações:</strong> {option.limitations}
+                      </p>
+                    )}
                   </details>
                 )}
               </th>
