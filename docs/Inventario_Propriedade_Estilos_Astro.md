@@ -1,7 +1,7 @@
 # Inventário de propriedade dos estilos Astro
 
 > Issue de referência: [#496 — Migrar e consolidar estilos globais nos componentes Astro](https://github.com/eduardofsamaral/trip-planner/issues/496)  
-> Estado deste inventário: migração incremental. Os lotes registrados nas seções 9.10–9.33 foram integrados em `main`, incluindo BaseLayout, componentes de domínio, composição de página, contratos compartilhados, RegionCard, DailyTimeline, EmergencyContacts, VisaCard, TransportComparison, Budget, orientação prática, voos internacionais, auditorias de transporte/circuitos/preços, ClassificationBadge, landing Astro, VisitCard Liquid e estilos exclusivos da homepage/catálogo Jekyll.
+> Estado deste inventário: migração incremental. Os lotes registrados nas seções 9.10–9.34 foram integrados em `main`, incluindo BaseLayout, componentes de domínio, composição de página, contratos compartilhados, RegionCard, DailyTimeline, EmergencyContacts, VisaCard, TransportComparison, Budget, orientação prática, voos internacionais, auditorias de transporte/circuitos/preços, ClassificationBadge, landing Astro, VisitCard Liquid e estilos exclusivos da homepage/catálogo Jekyll.
 
 ## 1. Escopo e fronteira
 
@@ -56,6 +56,11 @@ Componentes Astro sem folha própria identificada nesta amostra: `EditorialSecti
 | `.atlas-chip*`, `.info-section*`, `.entity-card*` | Food, Restaurant, Stay e demais fichas | Módulos compartilhados Astro explícitos | Candidatos a `styles/shared/`; confirmar markup e variações reais antes de extrair |
 | `.excursion-list*`, `.excursion-card*`, `.excursion-place*` | ExcursionCards e composição de roteiro | ExcursionCards | A folha global não deve continuar como proprietária se o componente tem API própria |
 | `.home-hero*`, `.trip-overview`, `.overview-stat*`, `.atlas-button`, `.atlas-text-link`, `.catalog-*`, `.trip-card*`, `.status-pill`, `.status--*` | Homepage e catálogo Jekyll (`index.md`) | `assets/main.scss` (legado) | [x] Consumidor exclusivo Jekyll confirmado; removidas de `editorial-contracts.css`, preservadas no SCSS legado. `.section-eyebrow` permanece por ter consumidor Astro |
+| `.ticket-reference*`, `.ticket-status*`, `.table-scroll` | Tabelas e referências de ingressos em `trips/egito.md` e `trips/marrocos.md` | `assets/main.scss` (legado) | [x] Removidos da folha global Astro; preservados no SCSS e no conteúdo Jekyll |
+| `.trip-section-subtitle` | Subtítulos editoriais nos roteiros Markdown legados | `assets/main.scss` (legado) | [x] Sem emissão Astro; removido da folha global e preservado no SCSS |
+| `.atlas-alert*` | `_includes/components/alert.html` | `assets/main.scss` (legado) | [x] Include Liquid confirmado; removido apenas da folha global Astro |
+| `.seasonal-comparison*` | `_includes/trip/seasonal-comparison.html` e conteúdo dos roteiros | `assets/main.scss` (legado); Astro usa `.astro-seasonal-comparison*` | [x] Contratos distintos; removido somente o contrato Liquid da folha global |
+| `.trip-summary-grid`, `.trip-summary-card*`, `.trip-summary-total`, `.trip-summary-callout*`, `.trip-excursion-facts*`, `.flight-comparison` | Estilos de síntese/voos legados; sem markup Astro atual identificado | `assets/main.scss` (legado) | [x] Removidos da folha global Astro; estilos legados preservados |
 
 A matriz distingue contratos já migrados de candidatos ainda em diagnóstico. Os itens marcados [x] têm proprietário local confirmado; os demais não autorizam remoção até concluir o inventário de consumidores.
 
@@ -656,3 +661,14 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Preservados integralmente `assets/main.scss`, `index.md`, o catálogo Liquid e `assets/js/trip-catalog.js`. Nenhum conteúdo, dado, comportamento de filtro ou regra de domínio foi alterado.
 - Adicionado teste estrutural Playwright que verifica a emissão das classes no índice legado, ausência nas páginas Astro e na folha global Astro, preservação no SCSS e manutenção do contrato compartilhado `.section-eyebrow`.
 - Não houve alteração no Catálogo de Componentes: as famílias removidas são estilos de página Jekyll, não componentes Astro nem novos contratos reutilizáveis.
+
+## 9.34 Isolamento de contratos editoriais legados e tabelas
+
+- A auditoria confirmou consumidores Liquid/Markdown para `.ticket-reference*`, `.ticket-status*`, `.table-scroll`, `.trip-section-subtitle`, `.atlas-alert*` e `.seasonal-comparison*`; os includes de alerta e comparativo sazonal permanecem como renderers Jekyll.
+- As páginas Astro não emitem essas famílias. O comparativo sazonal Astro usa o contrato independente `.astro-seasonal-comparison*`; a classe não foi confundida com `.seasonal-comparison*` do include Liquid.
+- Removidas de `editorial-contracts.css` as regras exclusivas dessas famílias, incluindo estados de foco e breakpoints das tabelas. Preservados integralmente `assets/main.scss`, os includes e os arquivos Markdown de Egito e Marrocos.
+- Removidos também os resíduos `.trip-summary-grid`, `.trip-summary-card*`, `.trip-summary-total`, `.trip-summary-callout*` e `.trip-excursion-facts*`, sem consumidor Astro identificado; as declarações correspondentes permanecem em `assets/main.scss` para o renderer legado.
+- Corrigido o resíduo responsivo `.flight-comparison` e a família `.trip-excursion-facts` que ainda constavam na folha global, embora a decisão de removê-los já estivesse registrada na seção 9.28. Os demais seletores do breakpoint foram preservados.
+- Preservados `.trip-page--egypt .trip-content`, `.tabs__list` e `.trip-status-tag`, pois a composição Astro Egito/Marrocos ainda utiliza esses contratos.
+- Adicionado teste estrutural Playwright que verifica consumidores legados, ausência das famílias na folha global e no markup Astro, e preservação das regras em `assets/main.scss`.
+- Nenhum dado, conteúdo editorial, componente Astro, token, regra de domínio ou comportamento foi alterado. O Catálogo de Componentes não foi alterado porque este lote remove apenas contratos de renderização legada.
