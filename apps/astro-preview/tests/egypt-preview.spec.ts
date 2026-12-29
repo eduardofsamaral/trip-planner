@@ -213,6 +213,25 @@ test("renders canonical Egypt data using the existing site design system", async
     )
   );
   expect(attractionOrder).toEqual(["image", "heading"]);
+  const imageAndHeaderGeometry = await firstAttraction.evaluate((card) => {
+    const image = card.querySelector(":scope > .experience-card__photo");
+    const header = card.querySelector(":scope > .experience-card__header");
+    if (!image || !header) throw new Error("Attraction image/header missing");
+    const imageRect = image.getBoundingClientRect();
+    const headerRect = header.getBoundingClientRect();
+    const headerStyle = getComputedStyle(header);
+    return {
+      imageBottom: imageRect.bottom,
+      headerTop: headerRect.top,
+      headerMarginTop: Number.parseFloat(headerStyle.marginTop),
+      cardPaddingTop: Number.parseFloat(getComputedStyle(card).paddingTop),
+      imageTop: imageRect.top,
+      cardTop: card.getBoundingClientRect().top,
+    };
+  });
+  expect(imageAndHeaderGeometry.headerMarginTop).toBe(0);
+  expect(imageAndHeaderGeometry.headerTop).toBeGreaterThanOrEqual(imageAndHeaderGeometry.imageBottom);
+  expect(imageAndHeaderGeometry.headerTop - imageAndHeaderGeometry.imageBottom).toBeLessThanOrEqual(1);
   const leadImage = firstAttraction.locator(".experience-card__photo img");
   await expect(leadImage).toBeVisible();
   // A imagem usa loading="lazy"; aproximá-la da viewport antes de exigir o carregamento real.
@@ -567,6 +586,34 @@ test("renders canonical Egypt data using the existing site design system", async
 
 test("remains usable on a narrow mobile viewport without horizontal overflow", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
+  await page.reload();
+  const mobileAttraction = page.getByTestId("editorial-card-AttractionEditorial").first();
+  const mobileSpacing = await mobileAttraction.evaluate((card) => {
+    const image = card.querySelector(":scope > .experience-card__photo")!;
+    const header = card.querySelector(":scope > .experience-card__header")!;
+    return {
+      gap: header.getBoundingClientRect().top - image.getBoundingClientRect().bottom,
+      marginTop: Number.parseFloat(getComputedStyle(header).marginTop),
+    };
+  });
+  expect(mobileSpacing.marginTop).toBe(0);
+  expect(mobileSpacing.gap).toBeLessThanOrEqual(1);
+  const list = mobileAttraction.locator(".experience-card__detail ul").first();
+  if (await list.count()) {
+    const alignment = await list.evaluate((element) => {
+      const first = element.querySelector("li")!;
+      const firstRect = first.getBoundingClientRect();
+      const style = getComputedStyle(element);
+      return {
+        paddingStart: Number.parseFloat(style.paddingInlineStart),
+        marker: style.listStyleType,
+        direction: style.direction,
+        itemLeft: firstRect.left,
+      };
+    });
+    expect(alignment.paddingStart).toBeGreaterThan(0);
+    expect(alignment.marker).not.toBe("none");
+  }
   await page.goto("egito/");
 
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
