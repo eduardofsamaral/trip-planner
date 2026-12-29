@@ -139,7 +139,7 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.editorialItems.every((record) => record.type.endsWith("Editorial") || record.type === "NarrativeBlock")).toBe(true);
     expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial", "RegionEditorial", "LocalTransportEditorial", "NarrativeBlock"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
       CityEditorial: 3,
-      AttractionEditorial: 10,
+      AttractionEditorial: 11,
       FoodEditorial: 6,
       RestaurantEditorial: 3,
       StayEditorial: 10,
