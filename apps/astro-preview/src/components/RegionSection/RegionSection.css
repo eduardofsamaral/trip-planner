@@ -34,7 +34,7 @@
 
 .astro-region-section__track {
   display: flex;
-  align-items: stretch;
+  align-items: flex-start;
   gap: var(--ds-semantic-space-md);
   width: max-content;
   min-width: 100%;
