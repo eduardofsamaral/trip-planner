@@ -228,11 +228,46 @@
   min-width: 0;
   max-width: none;
   align-self: stretch;
-  padding: var(--ds-semantic-space-lg);
+  padding: 0;
+  overflow: hidden;
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-md);
   background: var(--ds-semantic-color-surface-card);
   scroll-snap-align: start;
+}
+.trip-bases--route--carousel .trip-base__media {
+  width: 100%;
+  margin: 0;
+  background: var(--ds-semantic-color-surface-soft);
+}
+.trip-bases--route--carousel .trip-base__media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 5;
+  object-fit: cover;
+}
+.trip-bases--route--carousel .trip-base__media figcaption {
+  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-xs);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+.trip-bases--route--carousel .trip-base__media figcaption a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.trip-bases--route--carousel .trip-base__media--fallback {
+  display: grid;
+  aspect-ratio: 16 / 5;
+  place-items: center;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xl);
+}
+.trip-bases--route--carousel .trip-base__content {
+  padding: var(--ds-semantic-space-lg);
+}
+.trip-bases--route--carousel .trip-base--circuit {
+  border-color: var(--ds-semantic-color-circuit);
 }
 
 .trip-bases--route--carousel .trip-base__topline {

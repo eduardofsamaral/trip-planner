@@ -630,3 +630,19 @@ records:
     caption: Templo de Hórus em Edfu · David Berkowitz, CC BY 2.0
     alt: Fachada monumental e colunas do Templo de Hórus em Edfu
     visibility: public
+
+  - id: egypt-2027:media-usage:aswan-luxor-circuit
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: egypt-2027:media-asset:edfu-temple
+    subject:
+      scope: trip
+      type: VisitGroup
+      id: egypt-2027:visit-group:aswan-luxor-circuit
+    role: hero
+    position: 0
+    caption: Templo de Hórus em Edfu, parada do circuito Aswan–Luxor
+    alt: Fachada monumental e colunas do Templo de Hórus em Edfu, parada do circuito entre Aswan e Luxor
+    visibility: public
