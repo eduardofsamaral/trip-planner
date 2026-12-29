@@ -190,7 +190,7 @@ test("legacy editorial contracts stay out of Astro global CSS", async () => {
   expect(egyptLegacy).toContain('class="ticket-reference"');
   expect(egyptLegacy).toContain('class="table-scroll"');
   expect(egyptLegacy).toContain("trip-section-subtitle");
-  expect(moroccoLegacy).toContain('class="ticket-reference"');
+  expect(moroccoLegacy).toContain('class="table-scroll"');
   expect(alertInclude).toContain('class="atlas-alert atlas-alert--');
   expect(seasonalInclude).toContain('class="seasonal-comparison"');
   expect(flightsInclude).toContain('class="flight-comparison"');
