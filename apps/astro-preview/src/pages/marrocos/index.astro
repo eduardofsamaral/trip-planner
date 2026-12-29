@@ -464,6 +464,7 @@ const cultureSafetyTopics = domainRecords
             {cityBasePanels.map((base, index) => {
               const tabId = base.id.split(":").pop();
               return (
+                <>
                 <button
                   class="tabs__tab"
                   id={`city-base-tab-${tabId}`}
@@ -490,6 +491,7 @@ const cultureSafetyTopics = domainRecords
                     {circuit.title}
                   </button>
                 )}
+                </>
               );
             })}
           </div>
