@@ -100,30 +100,39 @@ const transferSubtitle = (transfer?: RouteItem) => {
                     )}
                     <strong>{outgoingTransfer.route ?? outgoingTransfer.title}</strong>
                   </div>
-                  {duration && <strong class="trip-route-transfer__duration">{duration.value}</strong>}
+                  {duration && (
+                    <strong class="trip-route-transfer__duration">{duration.value}</strong>
+                  )}
                 </div>
                 {transferSubtitle(outgoingTransfer) && (
                   <p class="trip-route-transfer__subtitle">{transferSubtitle(outgoingTransfer)}</p>
                 )}
-                {outgoingTransfer.facts && outgoingTransfer.facts.some(
-                  (fact) => fact.label !== "Modalidade" && fact.label !== duration?.label
-                ) && (
-                  <dl class="trip-route-transfer__facts">
-                    {outgoingTransfer.facts
-                      .filter((fact) => fact.label !== "Modalidade" && fact.label !== duration?.label)
-                      .map((fact) => (
-                        <div>
-                          <dt>{fact.label}</dt>
-                          <dd>{fact.value}</dd>
-                        </div>
-                      ))}
-                  </dl>
-                )}
+                {outgoingTransfer.facts &&
+                  outgoingTransfer.facts.some(
+                    (fact) => fact.label !== "Modalidade" && fact.label !== duration?.label,
+                  ) && (
+                    <dl class="trip-route-transfer__facts">
+                      {outgoingTransfer.facts
+                        .filter(
+                          (fact) => fact.label !== "Modalidade" && fact.label !== duration?.label,
+                        )
+                        .map((fact) => (
+                          <div>
+                            <dt>{fact.label}</dt>
+                            <dd>{fact.value}</dd>
+                          </div>
+                        ))}
+                    </dl>
+                  )}
                 {outgoingTransfer.evidenceStatus && (
-                  <small class="trip-route-transfer__evidence">{outgoingTransfer.evidenceStatus}</small>
+                  <small class="trip-route-transfer__evidence">
+                    {outgoingTransfer.evidenceStatus}
+                  </small>
                 )}
                 {outgoingTransfer.alert && (
-                  <p class="trip-route-transfer__alert" role="note">{outgoingTransfer.alert}</p>
+                  <p class="trip-route-transfer__alert" role="note">
+                    {outgoingTransfer.alert}
+                  </p>
                 )}
               </div>
             )}
@@ -155,7 +164,9 @@ const transferSubtitle = (transfer?: RouteItem) => {
           <div class="trip-base__topline">
             <span class="trip-base__nights">{item.meta}</span>
             {item.icon && (
-              <span class="trip-base__icon" role="img" aria-label="Perfil da etapa">{item.icon}</span>
+              <span class="trip-base__icon" role="img" aria-label="Perfil da etapa">
+                {item.icon}
+              </span>
             )}
           </div>
           <h3>{item.title}</h3>
@@ -165,7 +176,9 @@ const transferSubtitle = (transfer?: RouteItem) => {
               <span class="trip-base__transfer-label">Deslocamento</span>
               <strong>
                 {item.incomingTransfer.icon && (
-                  <span class="trip-base__transfer-icon" aria-hidden="true">{item.incomingTransfer.icon}</span>
+                  <span class="trip-base__transfer-icon" aria-hidden="true">
+                    {item.incomingTransfer.icon}
+                  </span>
                 )}
                 {item.incomingTransfer.route ?? item.incomingTransfer.title}
               </strong>
@@ -173,16 +186,23 @@ const transferSubtitle = (transfer?: RouteItem) => {
               {item.incomingTransfer.facts && item.incomingTransfer.facts.length > 0 && (
                 <dl class="trip-base__transfer-facts">
                   {item.incomingTransfer.facts.map((fact) => (
-                    <div><dt>{fact.label}</dt><dd>{fact.value}</dd></div>
+                    <div>
+                      <dt>{fact.label}</dt>
+                      <dd>{fact.value}</dd>
+                    </div>
                   ))}
                 </dl>
               )}
               {item.incomingTransfer.status && <small>{item.incomingTransfer.status}</small>}
               {item.incomingTransfer.evidenceStatus && (
-                <small class="trip-base__transfer-evidence">{item.incomingTransfer.evidenceStatus}</small>
+                <small class="trip-base__transfer-evidence">
+                  {item.incomingTransfer.evidenceStatus}
+                </small>
               )}
               {item.incomingTransfer.alert && (
-                <p class="trip-base__transfer-alert" role="note">{item.incomingTransfer.alert}</p>
+                <p class="trip-base__transfer-alert" role="note">
+                  {item.incomingTransfer.alert}
+                </p>
               )}
             </footer>
           )}
@@ -190,8 +210,12 @@ const transferSubtitle = (transfer?: RouteItem) => {
       ))}
     </div>
     <nav class="horizontal-carousel-controls" aria-label="Navegação dos deslocamentos">
-      <button type="button" data-carousel-prev aria-label="Etapa anterior" disabled>‹</button>
-      <button type="button" data-carousel-next aria-label="Próxima etapa">›</button>
+      <button type="button" data-carousel-prev aria-label="Etapa anterior" disabled>
+        ‹
+      </button>
+      <button type="button" data-carousel-next aria-label="Próxima etapa">
+        ›
+      </button>
     </nav>
   </div>
 )}
@@ -208,8 +232,12 @@ const transferSubtitle = (transfer?: RouteItem) => {
       next.disabled = track.scrollLeft >= max - 1;
       carousel.classList.toggle("is-scrollable", max > 1);
     };
-    previous.addEventListener("click", () => track.scrollBy({ left: -track.clientWidth * 0.8, behavior: "smooth" }));
-    next.addEventListener("click", () => track.scrollBy({ left: track.clientWidth * 0.8, behavior: "smooth" }));
+    previous.addEventListener("click", () =>
+      track.scrollBy({ left: -track.clientWidth * 0.8, behavior: "smooth" }),
+    );
+    next.addEventListener("click", () =>
+      track.scrollBy({ left: track.clientWidth * 0.8, behavior: "smooth" }),
+    );
     track.addEventListener("scroll", update, { passive: true });
     new ResizeObserver(update).observe(track);
     update();

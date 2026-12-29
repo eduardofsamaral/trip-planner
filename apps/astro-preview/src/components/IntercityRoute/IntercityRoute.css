@@ -188,7 +188,6 @@
   }
 }
 
-
 /* Preserve the existing horizontal presentation for routes not yet migrated. */
 .trip-bases--route--carousel {
   box-sizing: border-box;
