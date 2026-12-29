@@ -1003,7 +1003,7 @@ const transportModeLabel = (value?: string) =>
                   </section>
                 );
               })}
-              {itineraryCircuits.map((circuit, index) => (
+              {itineraryCircuits.map((circuit) => (
                 <button
                   class="tabs__tab"
                   id="city-base-tab-aswan-luxor-circuit"
@@ -1047,9 +1047,9 @@ const transportModeLabel = (value?: string) =>
                     hospedagem em Aswan e desembarque na hospedagem em Luxor. Kom Ombo e Edfu são
                     paradas de visita, não cidades-base.
                   </p>
-                  {circuitTransportLeg?.facts?.length > 0 && (
+                  {(circuitTransportLeg?.facts ?? []).length > 0 && (
                     <dl class="trip-circuit-facts">
-                      {circuitTransportLeg.facts.map((fact) => (
+                      {(circuitTransportLeg?.facts ?? []).map((fact) => (
                         <div>
                           <dt>{fact.label}</dt>
                           <dd>{fact.value}</dd>
