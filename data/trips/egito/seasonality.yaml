@@ -32,7 +32,7 @@ records:
   - id: egypt-2027:seasonal-comparison:main
     type: SeasonalComparison
     title: Comparativo sazonal
-    scope:
+    comparison_scope:
       party_size: 2
       duration_days: 16
       duration_nights: 13
