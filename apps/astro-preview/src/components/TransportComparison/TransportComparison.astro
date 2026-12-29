@@ -1,201 +1,187 @@
 ---
 import "./TransportComparison.css";
 type TransportStatus =
-  | "preferred"
-  | "reference"
-  | "alternative"
-  | "conditional"
-  | "unconfirmed"
-  | "low_priority"
-  | "not_recommended"
-  | "not_approved";
-type EvidenceSource = { label: string; url: string; status?: string; observedAt?: string };
+  | "preferred" | "reference" | "alternative" | "conditional" | "unconfirmed"
+  | "low_priority" | "not_recommended" | "not_approved";
+type EvidenceSource = { label:string; url:string; status?:string; observedAt?:string };
 type TransportOption = {
-  id: string;
-  mode: string;
-  status: TransportStatus;
-  label: string;
-  duration?: string;
-  segmentDuration?: string;
-  doorToDoorDuration?: string;
-  journeyDuration?: string;
-  currency?: string;
-  cost?: string;
-  costScope?: string;
-  costNote?: string;
-  comfort?: string;
-  frequency?: string;
-  connectionRisk?: string;
-  description?: string;
-  whenToUse?: string;
-  limitations?: string;
-  operator?: string;
-  route?: string[];
-  connections?: string[];
-  bookingStatus?: string;
-  certainty?: string;
-  evidence?: EvidenceSource[];
+  id:string; mode:string; status:TransportStatus; label:string;
+  duration?:string; segmentDuration?:string; doorToDoorDuration?:string; journeyDuration?:string;
+  currency?:string; cost?:string; costScope?:string; costNote?:string;
+  comfort?:string; frequency?:string; connectionRisk?:string;
+  description?:string; whenToUse?:string; limitations?:string;
+  operator?:string; route?:string[]; connections?:string[];
+  bookingStatus?:string; certainty?:string; evidence?:EvidenceSource[];
 };
 interface Props {
-  title?: string;
-  context?: string;
-  options: TransportOption[];
-  ariaLabel?: string;
-  titleLevel?: "h3" | "h4" | "h5" | "h6";
-  includeAdvancedCriteria?: boolean;
+  title?:string; context?:string; options:TransportOption[]; ariaLabel?:string;
+  titleLevel?:"h3"|"h4"|"h5"|"h6"; includeAdvancedCriteria?:boolean;
+  presentation?:"table"|"cards";
 }
 const {
-  title = "Comparativo de transporte",
-  context,
-  options,
-  ariaLabel = "Opções de transporte",
-  titleLevel = "h3",
-  includeAdvancedCriteria = false,
-} = Astro.props;
-const HeadingTag = titleLevel;
-const columns = includeAdvancedCriteria
+  title="Comparativo de transporte",context,options,ariaLabel="Opções de transporte",
+  titleLevel="h3",includeAdvancedCriteria=false,presentation="table",
+}=Astro.props;
+const HeadingTag=titleLevel;
+const columns=includeAdvancedCriteria
   ? ([
-      { label: "Quando usar", key: "whenToUse" },
-      { label: "Duração do trecho", key: "segmentDuration" },
-      { label: "Porta a porta", key: "doorToDoorDuration" },
-      { label: "Duração da jornada", key: "journeyDuration" },
-      { label: "Custo", key: "cost" },
-      { label: "Conforto", key: "comfort" },
-      { label: "Frequência", key: "frequency" },
-      { label: "Conexões e risco", key: "connectionRisk" },
+      {label:"Quando usar",key:"whenToUse"},
+      {label:"Duração do trecho",key:"segmentDuration"},
+      {label:"Porta a porta",key:"doorToDoorDuration"},
+      {label:"Duração da jornada",key:"journeyDuration"},
+      {label:"Custo",key:"cost"},
+      {label:"Conforto",key:"comfort"},
+      {label:"Frequência",key:"frequency"},
+      {label:"Conexões e risco",key:"connectionRisk"},
     ] as const)
   : ([
-      { label: "Quando usar", key: "whenToUse" },
-      { label: "Duração", key: "duration" },
-      { label: "Custo", key: "cost" },
-      { label: "Conforto", key: "comfort" },
-      { label: "Frequência", key: "frequency" },
+      {label:"Quando usar",key:"whenToUse"},
+      {label:"Duração",key:"duration"},
+      {label:"Custo",key:"cost"},
+      {label:"Conforto",key:"comfort"},
+      {label:"Frequência",key:"frequency"},
     ] as const);
-const visibleColumns = columns.filter(({ key }) => options.some((option) => Boolean(option[key])));
+const visibleColumns=columns.filter(({key})=>options.some((option)=>Boolean(option[key])));
+const statusLabels:Record<TransportStatus,string>={
+  preferred:"Preferencial",reference:"Referência",alternative:"Alternativa",conditional:"Condicional",
+  unconfirmed:"A confirmar",low_priority:"Baixa prioridade",not_recommended:"Não recomendado",not_approved:"Não aprovado",
+};
+const modeIcons:Record<string,string>={
+  "Aéreo":"✈","Trem":"🚆","Trem diurno":"🚆","Trem noturno (leito)":"🚆",
+  "Ônibus":"🚌","Transfer privado":"🚐","Cruzeiro pelo Nilo":"🚢",
+};
 ---
-
-{options.length > 0 && (
-  <section
-    class="astro-transport-comparison"
-    aria-label={ariaLabel}
-    data-testid="transport-comparison"
-  >
+{options.length>0&&(
+  <section class="astro-transport-comparison" aria-label={ariaLabel} data-testid="transport-comparison" data-presentation={presentation}>
     <header class="astro-transport-comparison__header">
       <div>
         <HeadingTag>{title}</HeadingTag>
-        {context && <p>{context}</p>}
+        {context&&<p>{context}</p>}
       </div>
     </header>
-    <div
-      class="astro-transport-comparison__table-wrap"
-      role="region"
-      aria-label={`Tabela: ${ariaLabel}`}
-      tabindex="0"
-    >
-      <table class="astro-transport-comparison__table">
-        <thead>
-          <tr>
-            <th scope="col">{includeAdvancedCriteria ? "Modalidade e serviço" : "Modalidade"}</th>
-            {visibleColumns.map((column) => (
-              <th scope="col">{column.label}</th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {options.map((option) => (
-            <tr
-              data-transport-option={option.id}
-              data-transport-status={option.status}
-              data-transport-booking-status={option.bookingStatus ?? "not_provided"}
-              class:list={{ "astro-transport-option--preferred": option.status === "preferred" }}
-            >
-              <th
-                scope="row"
-                class="astro-transport-comparison__mode"
-                data-label={includeAdvancedCriteria ? "Modalidade e serviço" : "Modalidade"}
-              >
-                <div class="astro-transport-comparison__mode-name">{option.mode}</div>
-                <span class="astro-transport-comparison__status">{option.label}</span>
-                {option.operator && (
-                  <p class="astro-transport-comparison__operator">{option.operator}</p>
+    {presentation==="cards"?(
+      <div class="astro-transport-comparison__cards" role="list" aria-label={ariaLabel}>
+        {options.map((option)=>(
+          <article
+            class:list={[
+              "astro-transport-option-card",
+              option.status==="preferred"&&"astro-transport-option-card--preferred",
+              option.status==="low_priority"&&"astro-transport-option-card--low-priority",
+            ]}
+            role="listitem"
+            data-testid="transport-option-card"
+            data-transport-option={option.id}
+            data-transport-status={option.status}
+            data-transport-booking-status={option.bookingStatus??"not_provided"}
+          >
+            <div class="astro-transport-option-card__heading">
+              <span class="astro-transport-option-card__icon" aria-hidden="true">{modeIcons[option.mode]??"↔"}</span>
+              <div class="astro-transport-option-card__identity">
+                <strong>{option.mode}</strong>
+                <span>{option.operator??option.label}</span>
+              </div>
+              <span class:list={[
+                "astro-transport-option-card__status",
+                option.status==="preferred"&&"astro-transport-option-card__status--preferred",
+              ]}>{statusLabels[option.status]}</span>
+            </div>
+            {option.route&&option.route.length>1&&<p class="astro-transport-option-card__route">{option.route.join(" → ")}</p>}
+            {(
+              (option.segmentDuration||option.doorToDoorDuration||option.journeyDuration||option.duration||option.cost)
+            )&&(
+              <dl class="astro-transport-option-card__metrics">
+                {option.segmentDuration&&<div><dt>Duração do trecho</dt><dd>{option.segmentDuration}</dd></div>}
+                {option.doorToDoorDuration&&<div><dt>Porta a porta</dt><dd>{option.doorToDoorDuration}</dd></div>}
+                {(option.journeyDuration||option.duration)&&<div><dt>Duração da jornada</dt><dd>{option.journeyDuration??option.duration}</dd></div>}
+                {option.cost&&<div><dt>Custo</dt><dd>{option.cost}{option.currency?" "+option.currency:""}{option.costScope?" · "+option.costScope:""}</dd></div>}
+              </dl>
+            )}
+            {option.description&&<p class="astro-transport-option-card__description">{option.description}</p>}
+            {option.whenToUse&&<p class="astro-transport-option-card__when"><strong>Quando usar:</strong> {option.whenToUse}</p>}
+            {option.costNote&&<p class="astro-transport-option-card__cost-note">{option.costNote}</p>}
+            {option.bookingStatus&&<span class="astro-transport-option-card__booking">{option.bookingStatus}</span>}
+            {(option.comfort||option.frequency||option.connections?.length||option.connectionRisk||option.limitations||option.certainty||option.evidence?.length)&&(
+              <details class="astro-transport-option-card__details">
+                <summary>Detalhes operacionais e evidências</summary>
+                {option.comfort&&<p><strong>Conforto:</strong> {option.comfort}</p>}
+                {option.frequency&&<p><strong>Frequência:</strong> {option.frequency}</p>}
+                {option.connections?.length&&<p><strong>Conexões:</strong> {option.connections.join(" · ")}</p>}
+                {option.connectionRisk&&<p><strong>Conexões e risco:</strong> {option.connectionRisk}</p>}
+                {option.limitations&&<p><strong>Limitações:</strong> {option.limitations}</p>}
+                {option.certainty&&<p><strong>Grau da informação:</strong> {option.certainty}</p>}
+                {option.evidence?.length&&(
+                  <ul class="astro-transport-option-card__sources">
+                    {option.evidence.map((item)=>(
+                      <li>
+                        <a href={item.url} target="_blank" rel="noopener noreferrer">{item.label}</a>
+                        {item.observedAt&&<span> · {item.observedAt}</span>}
+                        {item.status==="needs_reconfirmation"&&<strong> · reconfirmar</strong>}
+                      </li>
+                    ))}
+                  </ul>
                 )}
-                {option.route && option.route.length > 1 && (
-                  <p class="astro-transport-comparison__route">{option.route.join(" → ")}</p>
-                )}
-                {option.bookingStatus && (
-                  <span class="astro-transport-comparison__booking">{option.bookingStatus}</span>
-                )}
-                {(option.description ||
-                  option.connections?.length ||
-                  option.connectionRisk ||
-                  option.limitations ||
-                  option.certainty ||
-                  option.evidence?.length) && (
-                  <details class="astro-transport-comparison__details">
-                    <summary>
-                      {includeAdvancedCriteria ? "Detalhes e evidências" : "Detalhes e cuidados"}
-                    </summary>
-                    {option.description && <p>{option.description}</p>}
-                    {option.connections && option.connections.length > 0 && (
-                      <p>
-                        <strong>Escalas:</strong> {option.connections.join(" · ")}
-                      </p>
-                    )}
-                    {option.connectionRisk && (
-                      <p>
-                        <strong>Risco operacional:</strong> {option.connectionRisk}
-                      </p>
-                    )}
-                    {option.limitations && (
-                      <p>
-                        <strong>Limitações:</strong> {option.limitations}
-                      </p>
-                    )}
-                    {option.certainty && (
-                      <p>
-                        <strong>Grau da informação:</strong> {option.certainty}
-                      </p>
-                    )}
-                    {option.evidence && option.evidence.length > 0 && (
-                      <ul class="astro-transport-comparison__sources">
-                        {option.evidence.map((item) => (
-                          <li>
-                            <a href={item.url} target="_blank" rel="noopener noreferrer">
-                              {item.label}
-                            </a>
-                            {item.observedAt && <span> · consultado em {item.observedAt}</span>}
-                            {item.status === "needs_reconfirmation" && (
-                              <strong> · reconfirmar</strong>
-                            )}
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-                  </details>
-                )}
-              </th>
-              {visibleColumns.map(({ key, label }) => (
-                <td data-label={label}>
-                  {key === "cost"
-                    ? option.cost && (
-                        <>
-                          {option.cost}
-                          {option.currency ? ` ${option.currency}` : ""}
-                          {option.costScope ? ` · ${option.costScope}` : ""}
-                          {option.costNote && (
-                            <small class="astro-transport-comparison__cost-note">
-                              {option.costNote}
-                            </small>
-                          )}
-                        </>
-                      )
-                    : option[key]}
-                </td>
-              ))}
+              </details>
+            )}
+          </article>
+        ))}
+      </div>
+    ):(
+      <div class="astro-transport-comparison__table-wrap" role="region" aria-label={`Tabela: ${ariaLabel}`} tabindex="0">
+        <table class="astro-transport-comparison__table">
+          <thead>
+            <tr>
+              <th scope="col">{includeAdvancedCriteria?"Modalidade e serviço":"Modalidade"}</th>
+              {visibleColumns.map((column)=><th scope="col">{column.label}</th>)}
             </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+          </thead>
+          <tbody>
+            {options.map((option)=>(
+              <tr
+                data-transport-option={option.id}
+                data-transport-status={option.status}
+                data-transport-booking-status={option.bookingStatus??"not_provided"}
+                class:list={{"astro-transport-option--preferred":option.status==="preferred"}}
+              >
+                <th scope="row" class="astro-transport-comparison__mode" data-label={includeAdvancedCriteria?"Modalidade e serviço":"Modalidade"}>
+                  <div class="astro-transport-comparison__mode-name">{option.mode}</div>
+                  <span class="astro-transport-comparison__status">{option.label}</span>
+                  {option.operator&&<p class="astro-transport-comparison__operator">{option.operator}</p>}
+                  {option.route&&option.route.length>1&&<p class="astro-transport-comparison__route">{option.route.join(" → ")}</p>}
+                  {option.bookingStatus&&<span class="astro-transport-comparison__booking">{option.bookingStatus}</span>}
+                  {(option.description||option.connections?.length||option.connectionRisk||option.limitations||option.certainty||option.evidence?.length)&&(
+                    <details class="astro-transport-comparison__details">
+                      <summary>{includeAdvancedCriteria?"Detalhes e evidências":"Detalhes e cuidados"}</summary>
+                      {option.description&&<p>{option.description}</p>}
+                      {option.connections?.length&&<p><strong>Escalas:</strong> {option.connections.join(" · ")}</p>}
+                      {option.connectionRisk&&<p><strong>Risco operacional:</strong> {option.connectionRisk}</p>}
+                      {option.limitations&&<p><strong>Limitações:</strong> {option.limitations}</p>}
+                      {option.certainty&&<p><strong>Grau da informação:</strong> {option.certainty}</p>}
+                      {option.evidence?.length&&(
+                        <ul class="astro-transport-comparison__sources">
+                          {option.evidence.map((item)=>(
+                            <li>
+                              <a href={item.url} target="_blank" rel="noopener noreferrer">{item.label}</a>
+                              {item.observedAt&&<span> · consultado em {item.observedAt}</span>}
+                              {item.status==="needs_reconfirmation"&&<strong> · reconfirmar</strong>}
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </details>
+                  )}
+                </th>
+                {visibleColumns.map(({key,label})=>(
+                  <td data-label={label}>
+                    {key==="cost"
+                      ? option.cost&&<>{option.cost}{option.currency?" "+option.currency:""}{option.costScope?" · "+option.costScope:""}{option.costNote&&<small class="astro-transport-comparison__cost-note">{option.costNote}</small>}</>
+                      : option[key]}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
   </section>
 )}
