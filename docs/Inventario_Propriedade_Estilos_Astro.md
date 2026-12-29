@@ -1,7 +1,7 @@
 # Inventário de propriedade dos estilos Astro
 
 > Issue de referência: [#496 — Migrar e consolidar estilos globais nos componentes Astro](https://github.com/eduardofsamaral/trip-planner/issues/496)  
-> Estado deste inventário: migração incremental. Os lotes registrados nas seções 9.10–9.30 foram integrados em `main`, incluindo BaseLayout, componentes de domínio, composição de página, contratos compartilhados, RegionCard, DailyTimeline, EmergencyContacts, VisaCard, TransportComparison, Budget, orientação prática, voos internacionais, auditorias de transporte/circuitos/preços e ClassificationBadge. A seção 9.31 documenta a extração da landing proposta nesta branch.
+> Estado deste inventário: migração incremental. Os lotes registrados nas seções 9.10–9.30 foram integrados em `main`, incluindo BaseLayout, componentes de domínio, composição de página, contratos compartilhados, RegionCard, DailyTimeline, EmergencyContacts, VisaCard, TransportComparison, Budget, orientação prática, voos internacionais, auditorias de transporte/circuitos/preços e ClassificationBadge. A seção 9.31 registra a extração da landing integrada na PR #554.
 
 ## 1. Escopo e fronteira
 
@@ -15,7 +15,7 @@ A coexistência com Jekyll/Liquid é intencional durante a migração: arquivos 
 |---|---:|---|---|
 | `styles/global.css` | 1.668 caracteres; 11 grupos de seletores | Imports, fonte Manrope, reset/box-sizing, base de html/body, links, foco, controles, imagens, headings e seleção | Permanecer como entrada global mínima; remover imports de estilos de componentes após migração |
 | `styles/design-tokens.generated.css` | Gerada por `scripts/extract-design-tokens.mjs` antes de check/build/dev | Tokens derivados do bloco `:root` de `assets/main.scss`; não é artefato versionado na árvore consultada | Continuar global, com geração determinística; não duplicar tokens em folhas locais |
-| `styles/editorial-contracts.css` | 125.077 caracteres após os lotes BaseLayout, Attraction/City, IntercityRoute/ExcursionCards e composição de página | Contratos visuais compartilhados, regras editoriais e estilos legados ainda não classificados | Decompor por propriedade; shell e composição de página migrados para folhas locais |
+| `styles/editorial-contracts.css` | 48.353 caracteres antes do lote VisitCard | Contratos visuais compartilhados, regras editoriais e estilos legados ainda não classificados | Decompor por propriedade; remover somente famílias sem consumidor Astro comprovado |
 | `styles/preview-components.css` | Removida nesta etapa | Estilos específicos da landing (`.landing`, `.eyebrow`, `h1`, `.link-card`) | [x] Transferidos para `pages/index.css`; a folha deixou de ser importada globalmente e foi removida |
 
 Os números de seletores são uma contagem sintática inicial de blocos de regra, não uma contagem de seletores CSS atômicos: grupos separados por vírgula contam como um bloco. Regras aninhadas, `@media`, pseudo-estados e seletores compostos precisam ser preservados na análise de migração.
@@ -71,7 +71,7 @@ A matriz distingue contratos já migrados de candidatos ainda em diagnóstico. O
 
 ## 6. Plano de migração e validação
 
-1. Fechar a matriz seletor → folha atual → consumidor Astro → consumidor legado → proprietário → destino. Incluir regras dentro de media queries, estados, pseudo-elementos e breakpoints. A família da landing foi concluída na seção 9.31.
+1. Fechar a matriz seletor → folha atual → consumidor Astro → consumidor legado → proprietário → destino. Incluir regras dentro de media queries, estados, pseudo-elementos e breakpoints. A família da landing foi concluída na seção 9.31; VisitCard legado e cabeçalho de visita foram tratados na seção 9.32.
 2. [x] Separar o shell do BaseLayout em folha local; a composição de página e as fichas de domínio continuam pendentes. Cada componente mantém seu CSS local; padrões usados por mais de um componente ficam em módulos compartilhados explícitos.
 3. Migrar em lotes funcionais: (a) shell/landing/template; (b) Attraction/City/IntercityRoute; (c) Food/Restaurant/Stay e primitivos compartilhados; (d) orçamento, linha do tempo, excursões, contatos e mapa.
 4. Para cada lote, comparar DOM e aparência antes/depois em Egito e Marrocos, desktop e mobile, estados abertos/fechados, foco por teclado e ausência de conteúdo opcional.
@@ -634,3 +634,15 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - `global.css` permanece com os estilos transversais e o import de `editorial-contracts.css`; os contratos residuais dessa folha não foram alterados nesta etapa.
 - Atualizados os testes de ownership para não dependerem da folha removida e para fiscalizar a landing como proprietária local. Nenhum arquivo Jekyll/Liquid, `assets/main.scss`, dado, conteúdo editorial ou token foi alterado.
 - Próximo lote desta frente: matriz seletor → consumidores reais Astro/Liquid → proprietário → destino para os contratos remanescentes de `editorial-contracts.css`, sem remoção até comprovar os consumidores.
+
+
+## 9.32 Remoção dos estilos Liquid de VisitCard da folha global Astro
+
+- A auditoria confirmou que `.visit-card*` é emitida pelo include Liquid `_includes/trip/visit-card.html` e `.trip-visit-chapter*` pelo include `_includes/components/chapter-header.html`.
+- A busca de consumidores confirmou que as páginas Astro Egito e Marrocos não emitem essas famílias. As referências em `tools/visual-tests`, `trips/*.md` e testes de DOM pertencem à publicação Jekyll/Liquid, não ao preview Astro.
+- Removido de `apps/astro-preview/src/styles/editorial-contracts.css` somente o bloco `.trip-visit-chapter*`, `.visit-card*` e seu breakpoint mobile contextual. Nenhuma regra de abas, tabelas ou outros contratos foi alterada.
+- Preservados integralmente os estilos correspondentes em `assets/main.scss`, os includes Liquid, o markup e o conteúdo dos roteiros Egito e Marrocos.
+- Adicionado teste Playwright de ownership que verifica os dois includes legados, a ausência dos seletores na folha global Astro e nas páginas Astro, e a preservação dos estilos Jekyll.
+- O Catálogo registra explicitamente que a implementação VisitCard permanece Liquid e que sua propriedade CSS é `assets/main.scss`; não foi criado componente Astro artificial.
+- Nenhum dado, conteúdo editorial, token, componente Astro ou regra de domínio foi alterado.
+- Esta etapa não migra VisitCard para Astro: apenas impede que o preview Astro carregue estilos exclusivos do renderer legado.
