@@ -615,10 +615,10 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 
 - Auditoria confirmou consumidores Astro reais em `Food.astro`, `Restaurant.astro` e `Stay.astro`; os três emitiam diretamente a família `.atlas-classification-badge*`.
 - O Catálogo já definia ClassificationBadge como componente visual compartilhado, mas a implementação referenciada era apenas o include Liquid. A camada Astro não tinha componente próprio e mantinha o CSS-base em `editorial-contracts.css`.
-- Criado `components/ClassificationBadge/ClassificationBadge.astro` com folha externa `ClassificationBadge.css`; Food, Restaurant e Stay passaram a consumir o componente, preservando os rótulos, tons e classes contextuais fornecidos pelo domínio.
-- A API Astro recebe `label`, `tone` e `className`; rótulo vazio é omitido e tom ausente/desconhecido retorna a `neutral`. O componente não interpreta classificação nem modifica o texto.
+- Reutilizado o componente Astro existente `components/ClassificationBadge/ClassificationBadge.astro`, que já era consumido por RegionCard, VisaCard, CultureSafety e SeasonalComparison. Sua API foi ampliada para aceitar `className` contextual e os tons canônicos `emphasis` e `muted`; Food, Restaurant e Stay passaram a consumir o mesmo componente.
+- A API Astro agora recebe `label`, `tone` opcional e `className`; rótulo vazio é omitido e tom ausente/desconhecido retorna a `neutral`. O componente não interpreta classificação nem modifica o texto.
 - Removida de `editorial-contracts.css` somente a família-base `.atlas-classification-badge*`; `assets/main.scss` e o include Liquid foram preservados para os consumidores legados.
 - A regra editorial vigente exige sentence case e preservação do texto fornecido pelo domínio. A transformação automática `text-transform: capitalize` do CSS antigo foi retirada do renderer Astro; o rótulo permanece sob responsabilidade do domínio.
-- Teste estrutural adicionado para verificar importação/uso nos três consumidores, propriedade CSS local, ausência da família na folha global Astro e preservação do contrato Liquid.
+- Teste estrutural adicionado para verificar a importação/uso compartilhado pelos consumidores Astro, propriedade CSS local, ausência da família na folha global Astro e preservação do contrato Liquid.
 - Nenhum dado, conteúdo editorial, modelo de domínio, token ou arquivo Jekyll/Liquid foi alterado.
 - Formatação, typecheck, build Astro, suíte Python, Playwright, acessibilidade e inspeção visual ainda dependem da CI e da revisão dos screenshots desta PR.
