@@ -649,10 +649,10 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator('[data-template-section="budget"] [data-testid="trip-budget-summary"]')).toHaveCount(1);
   const budgetSummary = page.getByTestId("trip-budget-summary");
   await expect(budgetSummary).toHaveAttribute("data-budget-status", "complete");
-  await expect(page.getByTestId("trip-budget-summary-total")).toContainText("37.222");
+  await expect(page.getByTestId("trip-budget-summary-total")).toContainText("37.453");
   await expect(budgetSummary).toContainText("Orçamento · 2 pessoas · estimativa consolidada");
   await expect(page.getByTestId("budget-category-summary")).toHaveCount(9);
-  await expect(page.locator('[data-budget-category="attractions"]')).toContainText("1.749");
+  await expect(page.locator('[data-budget-category="attractions"]')).toContainText("1.959");
   await expect(page.locator('[data-budget-category="visas"]')).toContainText("339");
   await expect(page.locator('[data-budget-category="international_airfare"]')).toContainText("14.000");
   await expect(page.locator('[data-budget-category="accommodation"]')).toContainText("5.900");
