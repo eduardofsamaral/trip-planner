@@ -15,7 +15,7 @@ A coexistência com Jekyll/Liquid é intencional durante a migração: arquivos 
 |---|---:|---|---|
 | `styles/global.css` | 1.668 caracteres; 11 grupos de seletores | Imports, fonte Manrope, reset/box-sizing, base de html/body, links, foco, controles, imagens, headings e seleção | Permanecer como entrada global mínima; remover imports de estilos de componentes após migração |
 | `styles/design-tokens.generated.css` | Gerada por `scripts/extract-design-tokens.mjs` antes de check/build/dev | Tokens derivados do bloco `:root` de `assets/main.scss`; não é artefato versionado na árvore consultada | Continuar global, com geração determinística; não duplicar tokens em folhas locais |
-| `styles/editorial-contracts.css` | 16.223 caracteres nesta branch, após #557, #559 e o lote 9.34 proposto | Contratos visuais compartilhados, regras editoriais e estilos legados ainda não classificados | Decompor por propriedade; remover somente famílias sem consumidor Astro comprovado |
+| `styles/editorial-contracts.css` | 13.623 caracteres nesta branch, após a limpeza dos comentários obsoletos do lote 9.34 | Contratos visuais compartilhados, regras editoriais e estilos legados ainda não classificados | Decompor por propriedade; remover somente famílias sem consumidor Astro comprovado |
 | `styles/preview-components.css` | Removida nesta etapa | Estilos específicos da landing (`.landing`, `.eyebrow`, `h1`, `.link-card`) | [x] Transferidos para `pages/index.css`; a folha deixou de ser importada globalmente e foi removida |
 
 Os números de seletores são uma contagem sintática inicial de blocos de regra, não uma contagem de seletores CSS atômicos: grupos separados por vírgula contam como um bloco. Regras aninhadas, `@media`, pseudo-estados e seletores compostos precisam ser preservados na análise de migração.
@@ -671,4 +671,5 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Corrigido o resíduo responsivo `.flight-comparison` e a família `.trip-excursion-facts` que ainda constavam na folha global, embora a decisão de removê-los já estivesse registrada na seção 9.28. Os demais seletores do breakpoint foram preservados.
 - Preservados `.trip-page--egypt .trip-content`, `.tabs__list` e `.trip-status-tag`, pois a composição Astro Egito/Marrocos ainda utiliza esses contratos.
 - Adicionado teste estrutural Playwright que verifica consumidores legados, ausência das famílias na folha global e no markup Astro, e preservação das regras em `assets/main.scss`.
+- Removidos comentários órfãos e históricos associados às regras excluídas; mantidos somente comentários que identificam estruturas e contratos ainda presentes. A folha foi reduzida para 13.623 caracteres.
 - Nenhum dado, conteúdo editorial, componente Astro, token, regra de domínio ou comportamento foi alterado. O Catálogo de Componentes não foi alterado porque este lote remove apenas contratos de renderização legada.
