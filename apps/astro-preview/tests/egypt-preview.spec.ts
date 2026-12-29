@@ -724,7 +724,7 @@ test("presents visa details as a subsection of preparation without metadata pane
     const metadata = visaCard.getByTestId("visa-metadata");
     await expect(metadata).toContainText("Nacionalidade considerada: Brasileira.");
     await expect(metadata).toContainText("Prazo de processamento:");
-    await expect(metadata).toContainText("elegíveis para solicitação eletrônica de e-Visa");
+    await expect(visaCard).not.toContainText("elegíveis para solicitação eletrônica de e-Visa");
 
     const metadataStyle = await metadata.evaluate((element) => {
       const style = getComputedStyle(element);
