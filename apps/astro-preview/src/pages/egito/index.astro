@@ -453,7 +453,10 @@ const intercityRouteLegs = domainRecords
         record.operational_alert.trim()
           ? record.operational_alert
           : undefined,
-      evidenceStatus: evidenceNeedsReconfirmation ? "Reconfirmar antes da viagem" : undefined,
+      evidenceStatus:
+        hasPublishableEvidence && evidenceNeedsReconfirmation
+          ? "Reconfirmar antes da viagem"
+          : undefined,
     };
   });
 const routeSequenceGroups = [...bases, ...transitConnections];
