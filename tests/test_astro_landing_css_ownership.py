@@ -12,6 +12,7 @@ class AstroLandingCssOwnershipTests(unittest.TestCase):
     def test_landing_page_imports_its_own_stylesheet(self):
         self.assertIn('import "./index.css";', PAGE)
         self.assertNotIn("preview-components.css", GLOBAL_CSS)
+        self.assertFalse((ROOT / "apps/astro-preview/src/styles/preview-components.css").exists())
 
     def test_landing_selectors_are_scoped_to_the_page(self):
         for selector in (
@@ -30,7 +31,7 @@ class AstroLandingCssOwnershipTests(unittest.TestCase):
         for selector in (".landing", ".eyebrow", ".link-card"):
             with self.subTest(selector=selector):
                 self.assertNotIn(selector, GLOBAL_CSS)
-        self.assertNotIn("h1 {", PAGE_CSS)
+        self.assertNotIn("\nh1 {", PAGE_CSS)
 
 
 if __name__ == "__main__":
