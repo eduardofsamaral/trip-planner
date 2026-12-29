@@ -465,32 +465,32 @@ const cultureSafetyTopics = domainRecords
               const tabId = base.id.split(":").pop();
               return (
                 <>
-                <button
-                  class="tabs__tab"
-                  id={`city-base-tab-${tabId}`}
-                  type="button"
-                  role="tab"
-                  data-tab-trigger={tabId}
-                  aria-controls={`city-base-panel-${tabId}`}
-                  aria-selected={index === 0 ? "true" : "false"}
-                  tabindex={index === 0 ? 0 : -1}
-                >
-                  {base.title}
-                </button>
-                {index === 0 && circuit && (
                   <button
                     class="tabs__tab"
-                    id="city-base-tab-atlas-sahara"
+                    id={`city-base-tab-${tabId}`}
                     type="button"
                     role="tab"
-                    data-tab-trigger="atlas-sahara"
-                    aria-controls="city-base-panel-atlas-sahara"
-                    aria-selected="false"
-                    tabindex={-1}
+                    data-tab-trigger={tabId}
+                    aria-controls={`city-base-panel-${tabId}`}
+                    aria-selected={index === 0 ? "true" : "false"}
+                    tabindex={index === 0 ? 0 : -1}
                   >
-                    {circuit.title}
+                    {base.title}
                   </button>
-                )}
+                  {index === 0 && circuit && (
+                    <button
+                      class="tabs__tab"
+                      id="city-base-tab-atlas-sahara"
+                      type="button"
+                      role="tab"
+                      data-tab-trigger="atlas-sahara"
+                      aria-controls="city-base-panel-atlas-sahara"
+                      aria-selected="false"
+                      tabindex={-1}
+                    >
+                      {circuit.title}
+                    </button>
+                  )}
                 </>
               );
             })}
@@ -499,100 +499,32 @@ const cultureSafetyTopics = domainRecords
             const tabId = base.id.split(":").pop();
             return (
               <Fragment>
-              <section
-                class="trip-city-section tabs__panel"
-                id={`city-base-panel-${tabId}`}
-                data-tab-panel={tabId}
-                aria-labelledby={`city-base-tab-${tabId}`}
-              >
-                <header class="trip-city-chapter">
-                  <div class="trip-city-chapter__topline">
-                    <p class="trip-city-chapter__eyebrow">
-                      Cidade-base · {String(index + 1).padStart(2, "0")}
-                    </p>
-                    <span class="trip-city-chapter__nights">{base.overnightCount ?? 0} noites</span>
-                  </div>
-                  <div class="trip-city-chapter__identity">
-                    <div class="trip-city-chapter__copy">
-                      <h3>{base.title}</h3>
-                      <p>{base.notes}</p>
-                    </div>
-                  </div>
-                </header>
-                {base.editorialItems.length > 0 && (
-                  <div data-testid="editorial-content">
-                    <EditorialSections
-                      items={base.editorialItems}
-                      domainRecords={domainRecords}
-                      media={media as Array<Record<string, any>>}
-                      budgetItems={budgetItems as Array<Record<string, any>>}
-                      sections={publicationPlan.sections}
-                      compactCityHeader={true}
-                    />
-                  </div>
-                )}
-                {base.regions.length > 0 && (
-                  <RegionSection
-                    title="Bairros e regiões para hospedagem"
-                    ariaLabel={`Bairros e regiões para hospedagem em ${base.title}`}
-                    regions={base.regions.map((region) => ({
-                      id: region.id,
-                      name: String(region.title),
-                      role: String(region.role) as
-                        | "primary"
-                        | "alternative"
-                        | "conditional"
-                        | "not_recommended"
-                        | "experience",
-                      area: String(region.area),
-                      profile: String(region.profile),
-                      summary: String(region.summary),
-                      access: String(region.access),
-                      convenience: String(region.convenience),
-                      tradeoff: String(region.tradeoff),
-                      ...(typeof region.details === "string" ? { details: region.details } : {}),
-                    }))}
-                  />
-                )}
-                {excursionCardItems.some((item) => item.originId === base.places[0]?.id) && (
-                  <ExcursionCards
-                    items={excursionCardItems.filter(
-                      (item) => item.originId === base.places[0]?.id,
-                    )}
-                    media={media as Array<Record<string, any>>}
-                    budgetItems={budgetItems as Array<Record<string, any>>}
-                    sections={publicationPlan.sections.filter(
-                      (section) => section.id === "attractions",
-                    )}
-                    domainRecords={domainRecords}
-                    title="Bate-voltas e extensões"
-                    label={`Bate-voltas com saída de ${base.title}`}
-                  />
-                )}
-              </section>
-              {index === 0 && circuit && (
                 <section
                   class="trip-city-section tabs__panel"
-                  id="city-base-panel-atlas-sahara"
-                  data-tab-panel="atlas-sahara"
-                  aria-labelledby="city-base-tab-atlas-sahara"
+                  id={`city-base-panel-${tabId}`}
+                  data-tab-panel={tabId}
+                  aria-labelledby={`city-base-tab-${tabId}`}
                 >
                   <header class="trip-city-chapter">
                     <div class="trip-city-chapter__topline">
-                      <p class="trip-city-chapter__eyebrow">Circuito itinerante</p>
-                      <span class="trip-city-chapter__nights">{circuit.durationLabel ?? "Duração a confirmar"}</span>
+                      <p class="trip-city-chapter__eyebrow">
+                        Cidade-base · {String(index + 1).padStart(2, "0")}
+                      </p>
+                      <span class="trip-city-chapter__nights">
+                        {base.overnightCount ?? 0} noites
+                      </span>
                     </div>
                     <div class="trip-city-chapter__identity">
                       <div class="trip-city-chapter__copy">
-                        <h3>{circuit.title}</h3>
-                        <p>{circuit.description ?? circuit.notes}</p>
+                        <h3>{base.title}</h3>
+                        <p>{base.notes}</p>
                       </div>
                     </div>
                   </header>
-                  {circuitEditorialItems.length > 0 && (
-                    <div data-testid="circuit-editorial-content">
+                  {base.editorialItems.length > 0 && (
+                    <div data-testid="editorial-content">
                       <EditorialSections
-                        items={circuitEditorialItems}
+                        items={base.editorialItems}
                         domainRecords={domainRecords}
                         media={media as Array<Record<string, any>>}
                         budgetItems={budgetItems as Array<Record<string, any>>}
@@ -601,8 +533,80 @@ const cultureSafetyTopics = domainRecords
                       />
                     </div>
                   )}
+                  {base.regions.length > 0 && (
+                    <RegionSection
+                      title="Bairros e regiões para hospedagem"
+                      ariaLabel={`Bairros e regiões para hospedagem em ${base.title}`}
+                      regions={base.regions.map((region) => ({
+                        id: region.id,
+                        name: String(region.title),
+                        role: String(region.role) as
+                          | "primary"
+                          | "alternative"
+                          | "conditional"
+                          | "not_recommended"
+                          | "experience",
+                        area: String(region.area),
+                        profile: String(region.profile),
+                        summary: String(region.summary),
+                        access: String(region.access),
+                        convenience: String(region.convenience),
+                        tradeoff: String(region.tradeoff),
+                        ...(typeof region.details === "string" ? { details: region.details } : {}),
+                      }))}
+                    />
+                  )}
+                  {excursionCardItems.some((item) => item.originId === base.places[0]?.id) && (
+                    <ExcursionCards
+                      items={excursionCardItems.filter(
+                        (item) => item.originId === base.places[0]?.id,
+                      )}
+                      media={media as Array<Record<string, any>>}
+                      budgetItems={budgetItems as Array<Record<string, any>>}
+                      sections={publicationPlan.sections.filter(
+                        (section) => section.id === "attractions",
+                      )}
+                      domainRecords={domainRecords}
+                      title="Bate-voltas e extensões"
+                      label={`Bate-voltas com saída de ${base.title}`}
+                    />
+                  )}
                 </section>
-              )}
+                {index === 0 && circuit && (
+                  <section
+                    class="trip-city-section tabs__panel"
+                    id="city-base-panel-atlas-sahara"
+                    data-tab-panel="atlas-sahara"
+                    aria-labelledby="city-base-tab-atlas-sahara"
+                  >
+                    <header class="trip-city-chapter">
+                      <div class="trip-city-chapter__topline">
+                        <p class="trip-city-chapter__eyebrow">Circuito itinerante</p>
+                        <span class="trip-city-chapter__nights">
+                          {circuit.durationLabel ?? "Duração a confirmar"}
+                        </span>
+                      </div>
+                      <div class="trip-city-chapter__identity">
+                        <div class="trip-city-chapter__copy">
+                          <h3>{circuit.title}</h3>
+                          <p>{circuit.description ?? circuit.notes}</p>
+                        </div>
+                      </div>
+                    </header>
+                    {circuitEditorialItems.length > 0 && (
+                      <div data-testid="circuit-editorial-content">
+                        <EditorialSections
+                          items={circuitEditorialItems}
+                          domainRecords={domainRecords}
+                          media={media as Array<Record<string, any>>}
+                          budgetItems={budgetItems as Array<Record<string, any>>}
+                          sections={publicationPlan.sections}
+                          compactCityHeader={true}
+                        />
+                      </div>
+                    )}
+                  </section>
+                )}
               </Fragment>
             );
           })}
