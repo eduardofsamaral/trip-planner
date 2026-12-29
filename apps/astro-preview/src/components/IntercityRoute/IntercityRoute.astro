@@ -234,6 +234,11 @@ const transferSubtitle = (transfer?: RouteItem) => {
             </div>
             <h3>{item.title}</h3>
             {item.description && <p>{item.description}</p>}
+            {item.kind === "circuit" && item.breadcrumb && (
+              <p class="trip-base__breadcrumb" aria-label="Percurso do circuito">
+                {item.breadcrumb}
+              </p>
+            )}
             {item.incomingTransfer && (
               <footer class="trip-base__transfer" data-testid="route-transfer-caption">
                 {!item.incomingTransfer.compact && (

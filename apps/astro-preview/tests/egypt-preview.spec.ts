@@ -454,6 +454,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(aswanLuxorCard.locator(".trip-base__breadcrumb")).toHaveText("Aswan → Kom Ombo → Edfu → Luxor");
   await expect(aswanLuxorCard.locator(".trip-base__breadcrumb")).toBeVisible();
   await expect(aswanLuxorCard.locator(".trip-base__breadcrumb")).toHaveCSS("border-top-style", "solid");
+  await expect(aswanLuxorCard).toHaveAttribute("data-route-item", "circuit");
 
   await expect(aswanLuxorRoute).toContainText("Transfer privado rodoviário");
   await expect(aswanLuxorRoute).toContainText("Tempo de condução");

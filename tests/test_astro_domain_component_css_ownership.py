@@ -69,11 +69,12 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
             ".trip-bases--route {",
             ".trip-route-stage {",
             ".trip-route-stage + .trip-route-stage {",
-            ".trip-bases--route .trip-base__icon {",
-            ".trip-route-transfer {",
+remove obsolete icon selector            ".trip-route-transfer {",
         ):
             with self.subTest(selector=selector):
                 self.assertIn(selector, INTERCITY_ROUTE_CSS)
+        self.assertIn(".trip-bases--route .trip-base__breadcrumb {", INTERCITY_ROUTE_CSS)
+        self.assertNotIn(".trip-bases--route .trip-base__icon {", INTERCITY_ROUTE_CSS)
         self.assertIn(".trip-base__route", LEGACY_SCSS)
         self.assertIn(".trip-transfer", LEGACY_SCSS)
 
