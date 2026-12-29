@@ -912,7 +912,7 @@
 
 .food-carousel__track {
   display: flex;
-  align-items: flex-start;
+  align-items: stretch;
   gap: var(--ds-semantic-space-md);
   width: max-content;
   min-width: 100%;
@@ -920,6 +920,8 @@
 }
 
 .food-carousel__track > .food-card--dish {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
   box-sizing: border-box;
   flex: 0 0 clamp(240px, 78cqi, 560px);
   width: auto;
@@ -929,7 +931,7 @@
   padding: 0;
   overflow: hidden;
   scroll-snap-align: start;
-  align-self: flex-start;
+  align-self: stretch;
 }
 
 .food-carousel .food-card--dish > .food-card__photo {
@@ -963,8 +965,27 @@
 }
 
 .food-carousel .food-card--dish > .food-card__body {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
   padding: var(--ds-semantic-space-md);
+}
+
+.food-carousel .food-card--dish .food-card__header {
+  flex: 0 0 auto;
+  min-height: 2.75rem;
+}
+
+.food-carousel .food-card--dish .food-card__title {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.food-carousel .food-card--dish .food-card__more {
+  margin-top: auto;
 }
 
 .food-carousel .food-card--dish .food-card__header {
