@@ -59,9 +59,7 @@ const {
             <p class="restaurant-card__area">{areaName ?? "Localização não informada"}</p>
           </div>
         </div>
-        {priority && (
-          <ClassificationBadge label={priority.label} tone={priority.tone} />
-        )}
+        {priority && <ClassificationBadge label={priority.label} tone={priority.tone} />}
       </header>
 
       {summary && <p class="restaurant-card__lead">{summary}</p>}
