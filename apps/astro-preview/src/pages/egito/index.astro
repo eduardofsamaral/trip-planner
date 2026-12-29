@@ -304,9 +304,7 @@ const cityBasePanels = bases.map((base) => {
   };
 });
 const transportEvidenceById = new Map(
-  domainRecords
-    .filter((record) => record.type === "Evidence")
-    .map((record) => [record.id, record]),
+  domainRecords.filter((record) => record.type === "Evidence").map((record) => [record.id, record]),
 );
 const transportModeLabels: Record<string, string> = {
   flight: "Aéreo",
@@ -358,16 +356,13 @@ const intercityTransportLegs = domainRecords
     const to = record.to as { id?: string } | undefined;
     const evidenceRefs = Array.isArray(record.evidence_refs) ? record.evidence_refs : [];
     const evidenceRecords = evidenceRefs.map((reference) =>
-      reference?.type === "Evidence"
-        ? transportEvidenceById.get(String(reference.id))
-        : undefined,
+      reference?.type === "Evidence" ? transportEvidenceById.get(String(reference.id)) : undefined,
     );
     const hasPublishableEvidence =
       evidenceRefs.length > 0 &&
       evidenceRecords.every(
         (evidence) =>
-          evidence &&
-          ["current", "needs_reconfirmation"].includes(String(evidence.status)),
+          evidence && ["current", "needs_reconfirmation"].includes(String(evidence.status)),
       );
     const facts: Array<{ label: string; value: string }> = [];
     const mode = String(record.mode ?? "");
@@ -381,15 +376,13 @@ const intercityTransportLegs = domainRecords
       const doorToDoorMinutes =
         typeof record.door_to_door_duration_minutes === "number"
           ? record.door_to_door_duration_minutes
-          : record.duration_scope === "door_to_door" &&
-              typeof record.duration_minutes === "number"
+          : record.duration_scope === "door_to_door" && typeof record.duration_minutes === "number"
             ? record.duration_minutes
             : undefined;
       const segmentMinutes =
         typeof record.segment_duration_minutes === "number"
           ? record.segment_duration_minutes
-          : record.duration_scope === "segment" &&
-              typeof record.duration_minutes === "number"
+          : record.duration_scope === "segment" && typeof record.duration_minutes === "number"
             ? record.duration_minutes
             : undefined;
       if (doorToDoorMinutes !== undefined) {
@@ -457,7 +450,7 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
     meta: isConnection
       ? `${group.overnightCount ?? 0} noite logística`
       : `${group.overnightCount ?? 0} noites`,
-    icon: isConnection ? "✈️" : routeIconByCity[group.title] ?? "📍",
+    icon: isConnection ? "✈️" : (routeIconByCity[group.title] ?? "📍"),
   };
   const nextGroup = routeSequenceGroups[index + 1];
   const fromId = group.places[0]?.id;
