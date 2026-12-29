@@ -504,15 +504,15 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
                   ariaLabel={`Bairros e regiões para hospedagem em ${base.title}`}
                   regions={base.regions.map((region) => ({
                     id: region.id,
-                    name: region.title,
-                    role: region.role,
-                    area: region.area,
-                    profile: region.profile,
-                    summary: region.summary,
-                    access: region.access,
-                    convenience: region.convenience,
-                    tradeoff: region.tradeoff,
-                    details: region.details,
+                    name: String(region.title),
+                    role: String(region.role) as "primary" | "alternative" | "conditional" | "not_recommended" | "experience",
+                    area: String(region.area),
+                    profile: String(region.profile),
+                    summary: String(region.summary),
+                    access: String(region.access),
+                    convenience: String(region.convenience),
+                    tradeoff: String(region.tradeoff),
+                    ...(typeof region.details === "string" ? { details: region.details } : {}),
                   }))}
                 />
               )}
