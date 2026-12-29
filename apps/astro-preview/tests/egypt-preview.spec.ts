@@ -1034,7 +1034,7 @@ test("navigates independently between city bases and the Aswan–Luxor itinerary
   await expect(circuitPanel).toBeVisible();
   const circuitHeader = circuitPanel.getByTestId("itinerary-circuit-header");
   await expect(circuitHeader).toContainText("Agrupamento 03 · Circuito itinerante");
-  await expect(circuitHeader).toContainText("7–9 h · com visitas");
+  await expect(circuitHeader).toContainText("8–10 h · com visitas");
   await expect(circuitHeader.locator("h3")).toHaveText("Aswan–Luxor via Kom Ombo e Edfu");
   await expect(circuitHeader).toContainText("Percurso rodoviário entre as hospedagens de Aswan e Luxor");
   await expect(circuitHeader.locator(".itinerary-circuit-header__route")).toHaveText(
@@ -1070,7 +1070,7 @@ test("navigates independently between city bases and the Aswan–Luxor itinerary
   await expect(edfu).toContainText("EGP 550");
   await expect(edfu).toContainText("Fechamento às 17h");
   const transferDetails = circuitDetails.getByTestId("circuit-transport-card");
-  await expect(transferDetails).toContainText("7–9 h");
+  await expect(transferDetails).toContainText("8–10 h");
   await expect(transferDetails).toContainText("Não reservado");
   await expect(transferDetails).toContainText("Retirada na hospedagem em Aswan");
   await expect(transferDetails).toContainText("Desembarque na hospedagem em Luxor");
