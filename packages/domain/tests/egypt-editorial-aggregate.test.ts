@@ -318,7 +318,7 @@ describe("Egypt typed editorial aggregate", () => {
         expect.objectContaining({ id: "egypt-2027:editorial:saqqara-and-memphis", type: "AttractionEditorial" }),
       ],
     });
-    expect(traceability.publication_reconciliation.publication_units_without_field_provenance).toHaveLength(25);
+    expect(traceability.publication_reconciliation.publication_units_without_field_provenance).toHaveLength(24);
     expect(traceability.publication_reconciliation.historical_traceability_records_not_in_publication).toHaveLength(1);
     const sourceTraceability = JSON.parse(read("data/trips/egito/traceability.json")) as { pending: string[]; summary: { pending_frontmatter_fields: number } };
     expect(sourceTraceability.pending).toEqual([]);
