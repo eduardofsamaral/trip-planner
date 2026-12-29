@@ -1,11 +1,11 @@
 # Inventário de propriedade dos estilos Astro
 
 > Issue de referência: [#496 — Migrar e consolidar estilos globais nos componentes Astro](https://github.com/eduardofsamaral/trip-planner/issues/496)  
-> Estado deste inventário: migração incremental. Os lotes registrados nas seções 9.10–9.29 foram integrados em `main`, incluindo BaseLayout, componentes de domínio, composição de página, contratos compartilhados, RegionCard, DailyTimeline, EmergencyContacts, VisaCard, TransportComparison, Budget, orientação prática, voos internacionais e auditorias de transporte/circuitos/preços. O lote ClassificationBadge está em branch para validação; consultar a seção 9.30.
+> Estado deste inventário: migração incremental. Os lotes registrados nas seções 9.10–9.31 foram integrados em `main`, incluindo BaseLayout, landing, componentes de domínio, composição de página, contratos compartilhados, RegionCard, DailyTimeline, EmergencyContacts, VisaCard, TransportComparison, Budget, orientação prática, voos internacionais, auditorias de transporte/circuitos/preços e ClassificationBadge.
 
 ## 1. Escopo e fronteira
 
-A aplicação Astro está isolada em `apps/astro-preview`. O layout `src/layouts/BaseLayout.astro` importa `src/styles/global.css` e sua folha própria `src/layouts/BaseLayout.css`. A folha global importa os tokens gerados, `editorial-contracts.css` e `preview-components.css`; por isso, todas as páginas Astro ainda recebem as duas folhas globais de apresentação, mesmo quando não usam os componentes correspondentes.
+A aplicação Astro está isolada em `apps/astro-preview`. O layout `src/layouts/BaseLayout.astro` importa `src/styles/global.css` e sua folha própria `src/layouts/BaseLayout.css`. A folha global importa os tokens gerados e `editorial-contracts.css`. A folha `preview-components.css` foi removida após transferir os estilos da landing para `pages/index.css`; a auditoria dos contratos residuais em `editorial-contracts.css` continua pendente.
 
 A coexistência com Jekyll/Liquid é intencional durante a migração: arquivos em `assets/main.scss`, `_sass/` e `_includes/` continuam atendendo o site publicado e não podem ser removidos enquanto houver consumidores legados. **Isso não autoriza dependência do Astro sobre o build Jekyll.** A decisão arquitetural registrada na seção 10 determina que o Astro não consuma nenhum artefato produzido pelo build Jekyll. A extração atual de tokens a partir de `assets/main.scss` é uma dependência transitória a eliminar; a migração para fonte e pipeline próprios do Astro ocorrerá após concluir a migração dos componentes.
 
@@ -16,7 +16,7 @@ A coexistência com Jekyll/Liquid é intencional durante a migração: arquivos 
 | `styles/global.css` | 1.668 caracteres; 11 grupos de seletores | Imports, fonte Manrope, reset/box-sizing, base de html/body, links, foco, controles, imagens, headings e seleção | Permanecer como entrada global mínima; remover imports de estilos de componentes após migração |
 | `styles/design-tokens.generated.css` | Gerada por `scripts/extract-design-tokens.mjs` antes de check/build/dev | Tokens derivados do bloco `:root` de `assets/main.scss`; não é artefato versionado na árvore consultada | Continuar global, com geração determinística; não duplicar tokens em folhas locais |
 | `styles/editorial-contracts.css` | 125.077 caracteres após os lotes BaseLayout, Attraction/City, IntercityRoute/ExcursionCards e composição de página | Contratos visuais compartilhados, regras editoriais e estilos legados ainda não classificados | Decompor por propriedade; shell e composição de página migrados para folhas locais |
-| `styles/preview-components.css` | 1.241 caracteres após a extração dos contratos de página | Landing e estilos ainda sem proprietário Astro local confirmado | Shell e composição dos roteiros removidos; manter apenas estilos globais realmente compartilhados ou da landing enquanto ela não tiver folha própria |
+| `styles/preview-components.css` | Removida nesta etapa | Estilos específicos da landing (`.landing`, `.eyebrow`, `h1`, `.link-card`) | [x] Transferidos para `pages/index.css`; a folha deixou de ser importada globalmente e foi removida |
 
 Os números de seletores são uma contagem sintática inicial de blocos de regra, não uma contagem de seletores CSS atômicos: grupos separados por vírgula contam como um bloco. Regras aninhadas, `@media`, pseudo-estados e seletores compostos precisam ser preservados na análise de migração.
 
@@ -47,7 +47,7 @@ Componentes Astro sem folha própria identificada nesta amostra: `EditorialSecti
 | Grupo de seletores / classes | Consumidor ou contexto Astro identificado | Proprietário proposto | Observação / risco |
 |---|---|---|---|
 | `.site-header`, `.site-title`, `.site-nav__links`, `.site-footer`, `.footer-*`, `.wrapper` | `BaseLayout.astro` | `layouts/BaseLayout.css` | [x] Extraído das duas folhas globais Astro; `.site-nav .page-link` permanece fora porque não é emitido pelo layout Astro |
-| `.landing`, `.link-card`, `.eyebrow` | `pages/index.astro` | Landing Astro | Não é contrato global; pode ser folha da página |
+| `.landing`, `.landing .eyebrow`, `.landing h1`, `.landing .link-card*` | `pages/index.astro` | `pages/index.css` | [x] Folha importada exclusivamente pela página; seletores de título e eyebrow escopados ao landing |
 | `.trip-page`, `.trip-content`, `.trip-gallery*`, `.trip-facts*`, `.trip-route*`, `.trip-map*`, `.trip-city-section`, `.trip-city-navigation`, `.catalog-heading` | `TripPageTemplate.astro` e slots de Egito/Marrocos | `components/TripPageTemplate.css` | [x] Composição migrada; `.trip-page--egypt` permanece como exceção de página e será tratada com o CSS específico do destino |
 | `.experience-card*` | `Attraction.astro` | Attraction | Regras equivalentes já existem em `Attraction.css`; há duplicação/precedência a resolver |
 | `.trip-city-chapter*` | `City.astro` | City | Regras também aparecem em `City.css` e nas folhas globais |
@@ -61,17 +61,17 @@ A matriz distingue contratos já migrados de candidatos ainda em diagnóstico. O
 
 ## 5. Sobreposições e riscos confirmados
 
-1. `global.css` ainda importa duas folhas de apresentação; `editorial-contracts.css` mantém contratos compartilhados ainda não migrados e `preview-components.css` mantém estilos da landing. O shell e a composição dos roteiros já foram retirados dessas folhas.
+1. `global.css` importa `editorial-contracts.css`, que mantém contratos compartilhados ainda não migrados. Os estilos da landing foram extraídos para `pages/index.css`; a folha `preview-components.css` foi removida. O shell e a composição dos roteiros já foram retirados das folhas globais.
 2. Os contratos `.experience-card*`, `.trip-city-chapter*`, `.trip-bases--route*` e `.excursion-card*` já têm proprietários locais; a fiscalização estrutural impede retorno dos seletores removidos às folhas globais.
 3. A composição de página (`.trip-page`, galeria, fatos, percurso, mapa, headings e tabs) agora pertence a `TripPageTemplate.css`; `.trip-page--egypt` permanece como exceção explícita.
 4. `editorial-contracts.css` ainda reúne contratos compartilhados candidatos a extração (`.atlas-chip*`, `.info-section*`, `.entity-card*`) e regras de páginas não migradas.
-5. `preview-components.css` foi reduzida a 1.241 caracteres; ainda contém estilos da landing e eyebrow genérico, que devem ser transferidos quando a página de entrada receber folha própria.
+5. `preview-components.css` foi removida. A landing possui `pages/index.css`, importada somente por `pages/index.astro`; `.landing h1` e `.landing .eyebrow` evitam efeitos globais sobre os títulos e demais conteúdos das páginas de roteiro.
 6. `editorial-contracts.css` ainda é carregada globalmente; os próximos lotes devem extrair contratos compartilhados reais para módulos Astro explícitos e manter a compatibilidade com Liquid.
 7. `design-tokens.generated.css` é gerada em `predev`, `precheck` e `prebuild`; não editar manualmente nem confundir sua ausência no Git com ausência de tokens em runtime.
 
 ## 6. Plano de migração e validação
 
-1. Fechar a matriz seletor → folha atual → consumidor Astro → consumidor legado → proprietário → destino. Incluir regras dentro de media queries, estados, pseudo-elementos e breakpoints.
+1. Fechar a matriz seletor → folha atual → consumidor Astro → consumidor legado → proprietário → destino. Incluir regras dentro de media queries, estados, pseudo-elementos e breakpoints. A família da landing foi concluída na seção 9.31.
 2. [x] Separar o shell do BaseLayout em folha local; a composição de página e as fichas de domínio continuam pendentes. Cada componente mantém seu CSS local; padrões usados por mais de um componente ficam em módulos compartilhados explícitos.
 3. Migrar em lotes funcionais: (a) shell/landing/template; (b) Attraction/City/IntercityRoute; (c) Food/Restaurant/Stay e primitivos compartilhados; (d) orçamento, linha do tempo, excursões, contatos e mapa.
 4. Para cada lote, comparar DOM e aparência antes/depois em Egito e Marrocos, desktop e mobile, estados abertos/fechados, foco por teclado e ausência de conteúdo opcional.
@@ -622,3 +622,15 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Teste estrutural adicionado para verificar a importação/uso compartilhado pelos consumidores Astro, propriedade CSS local, ausência da família na folha global Astro e preservação do contrato Liquid.
 - Nenhum dado, conteúdo editorial, modelo de domínio, token ou arquivo Jekyll/Liquid foi alterado.
 - Formatação, typecheck, build Astro, suíte Python, Playwright, acessibilidade e inspeção visual ainda dependem da CI e da revisão dos screenshots desta PR.
+
+
+## 9.31 Extração dos estilos da landing para folha de página
+
+- Auditoria confirmou que `.landing`, `.eyebrow`, `h1` e `.link-card*` da `preview-components.css` eram consumidos exclusivamente por `src/pages/index.astro`; não eram contratos globais compartilhados.
+- A folha continha duas definições idênticas de `.eyebrow` em sequência, com cores diferentes; a segunda prevalecia. A duplicação foi eliminada na extração.
+- A regra `h1` estava sem escopo e alterava o tamanho/largura de todos os títulos de primeiro nível das páginas Astro. Foi restringida a `.landing h1`, preservando a intenção visual apenas na página de entrada.
+- Criada `src/pages/index.css`, importada diretamente por `index.astro`, com `.landing`, `.landing .eyebrow`, `.landing h1` e `.landing .link-card*`.
+- Removido o import global de `preview-components.css` e excluída a folha após confirmar que nenhum outro componente/página Astro a consumia.
+- `global.css` permanece com os estilos transversais e o import de `editorial-contracts.css`; os contratos residuais dessa folha não foram alterados nesta etapa.
+- Atualizados os testes de ownership para não dependerem da folha removida e para fiscalizar a landing como proprietária local. Nenhum arquivo Jekyll/Liquid, `assets/main.scss`, dado, conteúdo editorial ou token foi alterado.
+- Próximo lote desta frente: matriz seletor → consumidores reais Astro/Liquid → proprietário → destino para os contratos remanescentes de `editorial-contracts.css`, sem remoção até comprovar os consumidores.
