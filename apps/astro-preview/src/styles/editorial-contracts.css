@@ -181,15 +181,6 @@ a:hover {
 img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   border-radius: var(--ds-semantic-radius-md);
 }
-.section-eyebrow {
-  margin: 0 0 0.8rem;
-  color: var(--ds-semantic-color-accent);
-  font-size: 0.76rem;
-  font-weight: 750;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -216,10 +207,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   letter-spacing: 0.015em;
   white-space: normal;
 }
-.trip-page--egypt .trip-content {
-  font-size: var(--ds-semantic-font-size-body);
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
