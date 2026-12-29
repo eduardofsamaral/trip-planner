@@ -569,3 +569,30 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Atualizado o Catálogo para distinguir explicitamente os contratos Astro e Liquid. Adicionado teste estrutural para garantir consumidor, import local e ausência de dependência da folha global/build Jekyll.
 - Não foi extraído um componente filho adicional: os cards são composição interna de um único consumidor; não há segundo uso independente que justifique fragmentação.
 - Nenhum dado, conteúdo editorial, markup, token, include ou CSS foi alterado.
+
+
+## 9.29 Auditoria conjunta — TransportSummary, CircuitTimeline e trip-price-card
+
+**Branch:** `refactor/issue-496-transport-circuit-pricing-audit`.
+
+### TransportSummary
+- Consumidor identificado: include Liquid `_includes/trip/transport-summary.html`, invocado nos roteiros legados Egito e Marrocos.
+- Não há markup/consumidor nas páginas Astro Egito e Marrocos.
+- Removidas da folha global Astro as regras `.transport-summary*` e o breakpoint mobile específico; removido também um bloco `@media` vazio remanescente.
+- Preservados os estilos no `assets/main.scss` e o include Liquid.
+
+### CircuitTimeline
+- Consumidor identificado: include Liquid `_includes/trip/circuit-timeline.html`; não há markup correspondente nas páginas Astro atuais.
+- Removidas da folha global Astro as regras `.circuit-stages` e `.circuit-stage*), inclusive a referência no grupo responsivo. Os seletores de voo/preço que não pertencem a esta família foram tratados separadamente e não foram alterados nesta auditoria.
+- Preservados os estilos em `assets/main.scss` e o include Liquid.
+
+### trip-price-card
+- Nenhum consumidor foi encontrado nas páginas Astro atuais; o teste existente `tests/test_visit_group_tabs.py` também verifica que o markup `trip-price-card` não está presente no roteiro Marrocos.
+- A família estava misturada a grupos de seletores de `trip-summary-card` em `editorial-contracts.css`. Removidas apenas as referências e regras exclusivas de `.trip-price-card*` e `.trip-price-grid`, preservando integralmente `.trip-summary-card*`.
+- Não foi encontrado consumidor ativo Liquid para a família; ainda assim, os estilos existentes em `assets/main.scss` foram preservados nesta etapa para evitar limpeza destrutiva do legado sem uma migração/remoção autorizada.
+
+### Testes e preservação
+- Adicionado teste estrutural Playwright verificando os includes Liquid, ausência das três famílias na folha global Astro e nas páginas Astro atuais, e preservação dos estilos legados em `assets/main.scss`.
+- Atualizado o Catálogo para registrar TransportSummary e CircuitTimeline como implementações Liquid, sem compartilhamento com Astro.
+- Nenhum dado, conteúdo editorial, markup, componente Astro, token ou include foi alterado.
+- Build, testes, acessibilidade e screenshots aguardam CI da PR.
