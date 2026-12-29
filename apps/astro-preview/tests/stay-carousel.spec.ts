@@ -1,0 +1,66 @@
+import { expect, test } from "@playwright/test";
+
+test.describe("StaySection carousel", () => {
+  test("renders stay cards in the same comparison geometry as regions and navigates by complete cards", async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 1000 });
+    await page.goto("egito/");
+
+    const section = page.locator("#city-base-panel-cairo-gize [data-testid='stay-section']");
+    const viewport = section.getByTestId("stay-carousel");
+    const cards = viewport.getByTestId("editorial-card-StayEditorial");
+    await expect(cards).toHaveCount(4);
+    await expect(cards.first()).toHaveAttribute("data-stay-priority", "recommended");
+    await expect(cards.nth(1)).toHaveAttribute("data-stay-priority", "recommended");
+    await expect(section.getByRole("button", { name: "Hospedagem anterior" })).toBeDisabled();
+
+    const dimensions = await cards.evaluateAll((elements) =>
+      elements.map((element) => {
+        const bounds = element.getBoundingClientRect();
+        return { width: bounds.width, height: bounds.height };
+      }),
+    );
+    expect(dimensions.every((item) => Math.abs(item.width - dimensions[0].width) <= 1)).toBe(true);
+    expect(dimensions.every((item) => Math.abs(item.height - dimensions[0].height) <= 1)).toBe(true);
+
+    const next = section.getByRole("button", { name: "Próxima hospedagem" });
+    await expect(next).toBeVisible();
+    await expect(next).toBeEnabled();
+    const viewportBounds = await viewport.boundingBox();
+    expect(viewportBounds).not.toBeNull();
+
+    for (let index = 1; index < 4; index += 1) {
+      const before = await viewport.evaluate((element) => element.scrollLeft);
+      await next.click();
+      await expect.poll(() => viewport.evaluate((element) => element.scrollLeft)).toBeGreaterThan(before);
+      await expect.poll(async () => {
+        const bounds = await cards.nth(index).boundingBox();
+        return bounds !== null &&
+          bounds.x >= viewportBounds!.x - 1 &&
+          bounds.x + bounds.width <= viewportBounds!.x + viewportBounds!.width + 1;
+      }).toBe(true);
+    }
+
+    await expect(next).toBeDisabled();
+    await expect(cards).toHaveCount(4);
+  });
+
+  test("keeps stay cards swipeable on mobile without page overflow", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("egito/");
+
+    const section = page.locator("#city-base-panel-cairo-gize [data-testid='stay-section']");
+    const viewport = section.getByTestId("stay-carousel");
+    const card = viewport.getByTestId("editorial-card-StayEditorial").first();
+    const [cardWidth, viewportWidth] = await Promise.all([
+      card.evaluate((element) => element.getBoundingClientRect().width),
+      viewport.evaluate((element) => element.clientWidth),
+    ]);
+    expect(cardWidth).toBeLessThan(viewportWidth);
+    expect(cardWidth).toBeGreaterThan(viewportWidth * 0.8);
+    const [pageWidth, clientWidth] = await Promise.all([
+      page.evaluate(() => document.documentElement.scrollWidth),
+      page.evaluate(() => document.documentElement.clientWidth),
+    ]);
+    expect(pageWidth).toBeLessThanOrEqual(clientWidth);
+  });
+});
