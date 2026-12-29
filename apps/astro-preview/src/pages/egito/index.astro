@@ -854,10 +854,10 @@ const transportModeLabel = (value?: string) =>
           <section class="trip-route" aria-labelledby="bases-title">
             <div class="catalog-heading">
               <div>
-                <h2 id="bases-title">Cidades-base</h2>
+                <h2 id="bases-title">{itineraryCircuits.length > 0 ? "Cidades-base e circuito" : "Cidades-base"}</h2>
                 <p>
-                  Selecione uma cidade-base para consultar seu contexto, atrações e experiências
-                  relacionadas.
+                  Selecione uma cidade-base ou circuito para consultar as experiências e os deslocamentos
+                  relacionados.
                 </p>
               </div>
             </div>
@@ -887,11 +887,14 @@ const transportModeLabel = (value?: string) =>
                   );
                 })}
               </div>
-              {cityBasePanels.map((base, index) => {
-                const tabId = base.id.split(":").pop();
-                return (
-                  <>
-                    <section
+              {orderedNavigationItems.map((item, index) => {
+                const tabId =
+                  item.kind === "base" ? item.id.split(":").pop() : "aswan-luxor-circuit";
+                if (item.kind === "base") {
+                  const base = cityBasePanels.find((candidate) => candidate.id === item.id);
+                  if (!base) return null;
+                  return (
+<section
                       class="trip-city-section tabs__panel"
                       role="tabpanel"
                       id={`city-base-panel-${tabId}`}
@@ -1019,26 +1022,22 @@ const transportModeLabel = (value?: string) =>
                             titleLevel="h4"
                             context="Modalidades para deslocamentos urbanos e acesso às atrações."
                             options={base.localTransport}
-                            operationStatus="Custos indicativos; confirmar preço, disponibilidade e retorno antes de contratar."
                             ariaLabel={`Opções de transporte local em ${base.title}`}
                           />
                         </div>
                       )}
                     </section>
-                    {itineraryCircuits
-                      .filter((circuit) =>
-                        routeStages.some(
-                          (stage) =>
-                            stage.groupId === circuit.id && stage.from.id === base.places[0]?.id,
-                        ),
-                      )
-                      .map((circuit, index) => (
-                        <section
+                  );
+                }
+                const circuit = itineraryCircuits.find((candidate) => candidate.id === item.id);
+                if (!circuit) return null;
+                return (
+<section
                           class="trip-city-section tabs__panel"
                           role="tabpanel"
-                          id="city-base-panel-aswan-luxor-circuit"
-                          data-tab-panel="aswan-luxor-circuit"
-                          aria-labelledby="city-base-tab-aswan-luxor-circuit"
+                          id={`city-base-panel-${tabId}`}
+                          data-tab-panel={tabId}
+                          aria-labelledby={`city-base-tab-${tabId}`}
                           data-testid="itinerary-circuit-panel"
                         >
                           <header class="trip-city-chapter">
@@ -1081,8 +1080,6 @@ const transportModeLabel = (value?: string) =>
                             </p>
                           </section>
                         </section>
-                      ))}
-                  </>
                 );
               })}
             </div>
