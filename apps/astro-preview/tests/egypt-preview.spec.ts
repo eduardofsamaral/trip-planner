@@ -207,7 +207,7 @@ test("renders canonical Egypt data using the existing site design system", async
   const pageBackground = await page.locator("body").evaluate((element) => getComputedStyle(element).backgroundColor);
   expect(pageBackground).toBe("rgb(247, 246, 242)");
 
-  await expect(page.locator(".experience-card")).toHaveCount(11);
+  await expect(page.locator(".experience-card")).toHaveCount(13);
   const gemAttraction = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Grande Museu Egípcio" }).first();
   await expect(gemAttraction.locator('[data-indicator="duration"]')).toContainText("Duração estimada");
   await expect(gemAttraction.locator('[data-indicator="hours"]')).toContainText("Horários");
@@ -995,12 +995,12 @@ test("navigates independently between city bases and the Aswan–Luxor itinerary
   await expect(routeNodes.nth(3)).toContainText("Luxor");
   const stops = circuitDetails.getByTestId("circuit-stop");
   await expect(stops).toHaveCount(2);
-  const komOmbo = stops.filter({ hasText: "Kom Ombo" });
+  const komOmbo = circuitDetails.locator('[data-stop-id="egypt-2027:visit-group:kom-ombo-passage-stop"]');
   await expect(komOmbo).toContainText("Templo duplo de Sobek e Haroeris");
   await expect(komOmbo).toContainText("45–75 min");
   await expect(komOmbo.locator(".experience-card__photo--wide img")).toHaveCount(1);
   await expect(komOmbo).toContainText("EGP 450");
-  const edfu = stops.filter({ hasText: "Edfu" });
+  const edfu = circuitDetails.locator('[data-stop-id="egypt-2027:visit-group:edfu-passage-stop"]');
   await expect(edfu).toContainText("Templo de Hórus");
   await expect(edfu).toContainText("1–1.5 h");
   await expect(edfu.locator(".experience-card__photo--wide img")).toHaveCount(1);
