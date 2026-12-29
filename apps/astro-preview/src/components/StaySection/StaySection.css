@@ -1,0 +1,108 @@
+.astro-stay-section {
+  min-width: 0;
+  margin-block: var(--ds-semantic-space-xl);
+}
+
+.astro-stay-section > .atlas-section-heading {
+  margin-bottom: var(--ds-semantic-space-md);
+}
+
+.astro-stay-section__viewport {
+  container-type: inline-size;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0 0 var(--ds-semantic-space-xs);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.astro-stay-section__viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.astro-stay-section__viewport--static {
+  overflow: visible;
+  scroll-snap-type: none;
+}
+
+.astro-stay-section__track {
+  display: flex;
+  align-items: stretch;
+  gap: var(--ds-semantic-space-md);
+  width: max-content;
+  min-width: 100%;
+  padding-right: var(--ds-semantic-space-md);
+}
+
+.astro-stay-section__track > .comparison-card {
+  box-sizing: border-box;
+  flex: 0 0 clamp(320px, 42cqi, 420px);
+  width: auto;
+  max-width: none;
+  min-width: 0;
+  margin: 0;
+  scroll-snap-align: start;
+}
+
+.astro-stay-section__viewport--static .astro-stay-section__track {
+  width: 100%;
+  padding-right: 0;
+}
+
+.astro-stay-section__viewport--static .astro-stay-section__track > .comparison-card {
+  flex-basis: 100%;
+}
+
+.astro-stay-section__controls {
+  display: none;
+  justify-content: flex-end;
+  gap: var(--ds-semantic-space-xs);
+  margin-top: var(--ds-semantic-space-sm);
+}
+
+.astro-stay-section__controls.is-scrollable {
+  display: flex;
+}
+
+.astro-stay-section__controls button {
+  display: inline-grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-pill);
+  color: var(--ds-semantic-color-text-primary);
+  background: var(--ds-semantic-color-surface-card);
+  cursor: pointer;
+  font-size: var(--ds-semantic-font-size-lg);
+}
+
+.astro-stay-section__controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.astro-stay-section__controls button:focus-visible,
+.astro-stay-section__viewport:focus-visible {
+  outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
+  outline-offset: var(--ds-semantic-focus-offset);
+}
+
+@media (max-width: 720px) {
+  .astro-stay-section__track > .comparison-card {
+    flex-basis: min(82cqi, 380px);
+  }
+}
+
+@media (max-width: 440px) {
+  .astro-stay-section__track > .comparison-card {
+    flex-basis: 88cqi;
+  }
+}
