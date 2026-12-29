@@ -113,7 +113,7 @@ records:
         type: Evidence
         id: morocco-2027:evidence:emergency-contacts
     verification_date: "2026-12-12"
-    notes: Não escolher silenciosamente um dos números; confirmar com fontes oficiais marroquinas.
+    notes: "Não escolher silenciosamente um dos números; confirmar com fontes oficiais marroquinas."
   - id: morocco-2027:emergency-contact:ambulance-fire
     type: EmergencyContact
     service_type: ambulance
@@ -136,7 +136,7 @@ records:
         type: Evidence
         id: morocco-2027:evidence:emergency-contacts
     verification_date: "2026-12-12"
-    notes: Fontes agrupam ambulância e bombeiros sob os mesmos números; reconfirmar serviços e cobertura.
+    notes: "Fontes agrupam ambulância e bombeiros sob os mesmos números; reconfirmar serviços e cobertura."
   - id: morocco-2027:emergency-contact:gendarmerie
     type: EmergencyContact
     service_type: police
@@ -270,7 +270,7 @@ records:
         type: Evidence
         id: morocco-2027:evidence:emergency-contacts
     verification_date: "2026-12-12"
-    notes: Endereço registrado na fonte legada: 38, rue Mohamed Bahraoui, Souissi, Rabat. Confirmar antes de deslocar-se.
+    notes: "Endereço registrado na fonte legada: 38, rue Mohamed Bahraoui, Souissi, Rabat. Confirmar antes de deslocar-se."
   - id: morocco-2027:emergency-contact:itamaraty-duty
     type: EmergencyContact
     service_type: consulate
