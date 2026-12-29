@@ -484,18 +484,20 @@ const circuitEvidenceFor = (references: unknown): CircuitEvidenceViewModel[] => 
   return references.flatMap((reference) => {
     const ref = reference as { id?: string; type?: string };
     if (ref.type !== "Evidence") return [];
-    const record = domainRecords.find((candidate) =>
-      candidate.type === "Evidence" && candidate.id === ref.id,
+    const record = domainRecords.find(
+      (candidate) => candidate.type === "Evidence" && candidate.id === ref.id,
     );
     if (!record) return [];
-    return [{
-      id: String(record.id),
-      claim: typeof record.claim === "string" ? record.claim : undefined,
-      notes: typeof record.notes === "string" ? record.notes : undefined,
-      status: typeof record.status === "string" ? record.status : undefined,
-      observedAt: typeof record.observed_at === "string" ? record.observed_at : undefined,
-      sources: Array.isArray(record.sources) ? record.sources.map(String) : [],
-    }];
+    return [
+      {
+        id: String(record.id),
+        claim: typeof record.claim === "string" ? record.claim : undefined,
+        notes: typeof record.notes === "string" ? record.notes : undefined,
+        status: typeof record.status === "string" ? record.status : undefined,
+        observedAt: typeof record.observed_at === "string" ? record.observed_at : undefined,
+        sources: Array.isArray(record.sources) ? record.sources.map(String) : [],
+      },
+    ];
   });
 };
 const attractionPriority = (value: unknown) => {
