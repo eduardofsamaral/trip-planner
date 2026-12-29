@@ -2,171 +2,90 @@
   min-width: 0;
   margin-block: var(--ds-semantic-space-md);
 }
-
-.astro-transport-comparison__header {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: var(--ds-semantic-space-md);
-  margin-bottom: var(--ds-semantic-space-md);
-}
-
+.astro-transport-comparison__header { margin-bottom: var(--ds-semantic-space-sm); }
 .astro-transport-comparison__header h3,
 .astro-transport-comparison__header h4 {
-  margin: 0;
-  color: var(--ds-semantic-color-text-primary);
+  margin: 0; color: var(--ds-semantic-color-text-primary);
   font-size: var(--ds-semantic-font-size-heading-card);
 }
-
 .astro-transport-comparison__header p {
   margin: var(--ds-semantic-space-2xs) 0 0;
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-sm);
   line-height: var(--ds-semantic-line-height-body);
 }
-
-.astro-transport-comparison__operation {
-  flex: 0 1 32rem;
-  text-align: right;
-}
-
-.astro-transport-comparison__options {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
-  align-items: start;
-  gap: var(--ds-semantic-space-sm);
-}
-
-.astro-transport-option {
-  display: flex;
-  display: flex;
-  flex-direction: column;
-  align-self: start;
-  min-width: 0;
-  padding: var(--ds-semantic-space-md);
+.astro-transport-comparison__table-wrap {
+  max-width: 100%; overflow-x: auto;
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-md);
   background: var(--ds-semantic-color-surface-card);
 }
-
-.astro-transport-option--preferred {
-  border-color: var(--ds-semantic-color-border-strong);
-  background: var(--ds-semantic-color-surface-success);
+.astro-transport-comparison__table {
+  width: 100%; border-collapse: collapse; color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm); line-height: var(--ds-semantic-line-height-body); text-align: left;
 }
-
-.astro-transport-option__header {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: var(--ds-semantic-space-xs);
-  min-height: 5rem;
-  padding-bottom: var(--ds-semantic-space-sm);
+.astro-transport-comparison__table th,
+.astro-transport-comparison__table td {
+  padding: var(--ds-semantic-space-sm);
   border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  vertical-align: top;
 }
-
-.astro-transport-option__header h4 {
-  margin: 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-md);
-  line-height: var(--ds-semantic-line-height-compact);
+.astro-transport-comparison__table thead th {
+  color: var(--ds-semantic-color-text-secondary); background: var(--ds-semantic-color-surface-subtle);
+  font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-semibold); white-space: nowrap;
 }
-
-.astro-transport-option__status {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-semibold);
-  line-height: var(--ds-semantic-line-height-compact);
-}
-
-.astro-transport-option__description,
-.astro-transport-option__when p,
-.astro-transport-option__details p {
-  margin: var(--ds-semantic-space-sm) 0 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-sm);
-  line-height: var(--ds-semantic-line-height-body);
-  overflow-wrap: anywhere;
-}
-
-.astro-transport-option__when {
-  padding-bottom: var(--ds-semantic-space-sm);
-  border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-}
-
-.astro-transport-option__when strong {
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-xs);
-}
-
-.astro-transport-option__when p {
-  margin-top: var(--ds-semantic-space-2xs);
-}
-
-.astro-transport-option__metrics {
-  display: grid;
-  margin: 0;
-}
-
-.astro-transport-option__metric {
-  display: grid;
-  grid-template-columns: minmax(5.5rem, 0.34fr) minmax(0, 1fr);
-  gap: var(--ds-semantic-space-sm);
-  padding-block: var(--ds-semantic-space-sm);
-  border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-}
-
-.astro-transport-option__metric dt {
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
+.astro-transport-comparison__table tbody tr:last-child > * { border-bottom: 0; }
+.astro-transport-comparison__table tbody tr.astro-transport-option--preferred { background: var(--ds-semantic-color-surface-success); }
+.astro-transport-comparison__mode { min-width: 9rem; font-weight: var(--ds-semantic-font-weight-semibold); }
+.astro-transport-comparison__mode-name { color: var(--ds-semantic-color-text-primary); }
+.astro-transport-comparison__status {
+  display: inline-block; margin-top: var(--ds-semantic-space-2xs);
+  color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-semibold);
 }
-
-.astro-transport-option__metric dd {
-  min-width: 0;
-  margin: 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-sm);
-  line-height: var(--ds-semantic-line-height-body);
-  overflow-wrap: anywhere;
+.astro-transport-comparison__details { margin-top: var(--ds-semantic-space-xs); font-weight: var(--ds-semantic-font-weight-normal); }
+.astro-transport-comparison__details summary {
+  width: fit-content; color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-semibold); cursor: pointer;
 }
-
-.astro-transport-option__details {
-  margin-top: var(--ds-semantic-space-sm);
-  padding-top: var(--ds-semantic-space-sm);
+.astro-transport-comparison__details p {
+  margin: var(--ds-semantic-space-xs) 0 0; color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs); line-height: var(--ds-semantic-line-height-body); overflow-wrap: anywhere;
 }
-
-.astro-transport-option__details summary {
-  width: fit-content;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-sm);
-  font-weight: var(--ds-semantic-font-weight-semibold);
-  cursor: pointer;
-}
-
-.astro-transport-option__details p {
-  margin-top: var(--ds-semantic-space-xs);
-}
-
-.astro-transport-option__details summary:focus-visible {
+.astro-transport-comparison__details strong { color: var(--ds-semantic-color-text-primary); }
+.astro-transport-comparison__details summary:focus-visible,
+.astro-transport-comparison__table-wrap:focus-visible {
   outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
   outline-offset: var(--ds-semantic-focus-offset);
 }
-
-@media (max-width: 640px) {
-  .astro-transport-comparison__header {
-    flex-direction: column;
+@media (max-width: 760px) {
+  .astro-transport-comparison__table-wrap { overflow: visible; border: 0; background: transparent; }
+  .astro-transport-comparison__table,
+  .astro-transport-comparison__table tbody { display: block; width: 100%; }
+  .astro-transport-comparison__table thead {
+    position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden;
+    clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%);
   }
-
-  .astro-transport-comparison__operation {
-    flex-basis: auto;
-    text-align: left;
+  .astro-transport-comparison__table tbody tr {
+    display: grid; grid-template-columns: minmax(0, 1fr); margin-bottom: var(--ds-semantic-space-sm);
+    overflow: hidden; border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+    border-radius: var(--ds-semantic-radius-md); background: var(--ds-semantic-color-surface-card);
   }
-
-  .astro-transport-comparison__options {
-    grid-template-columns: minmax(0, 1fr);
+  .astro-transport-comparison__table tbody tr.astro-transport-option--preferred { background: var(--ds-semantic-color-surface-success); }
+  .astro-transport-comparison__table tbody tr:last-child { margin-bottom: 0; }
+  .astro-transport-comparison__table tbody tr > * {
+    display: grid; grid-template-columns: minmax(6.5rem, 0.38fr) minmax(0, 1fr);
+    gap: var(--ds-semantic-space-sm); padding: var(--ds-semantic-space-sm);
+    border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle); text-align: left;
   }
-
-  .astro-transport-option__header {
-    min-height: 0;
+  .astro-transport-comparison__table tbody tr > *::before {
+    content: attr(data-label); color: var(--ds-semantic-color-text-secondary);
+    font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-semibold);
   }
+  .astro-transport-comparison__table tbody tr > .astro-transport-comparison__mode {
+    display: block; min-width: 0; border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  }
+  .astro-transport-comparison__table tbody tr > .astro-transport-comparison__mode::before { content: none; }
+  .astro-transport-comparison__mode-name { display: inline; }
+  .astro-transport-comparison__status { margin: 0 0 0 var(--ds-semantic-space-xs); }
 }
