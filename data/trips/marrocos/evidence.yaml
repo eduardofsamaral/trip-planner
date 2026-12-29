@@ -298,7 +298,7 @@ records:
       scope: shared
       type: Place
       id: place:country:morocco
-    status: needs_reconfirmation
+    status: current
     certainty: fact
     sources:
       - https://www.gov.uk/foreign-travel-advice/morocco/getting-help
