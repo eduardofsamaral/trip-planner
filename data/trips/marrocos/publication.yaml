@@ -508,6 +508,11 @@
             "scope": "trip",
             "type": "NarrativeBlock",
             "id": "morocco-2027:narrative-block:culture"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "#### Cultura, etiqueta e segurança",
+            "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
           }
         },
         {
@@ -519,6 +524,11 @@
             "scope": "trip",
             "type": "NarrativeBlock",
             "id": "morocco-2027:narrative-block:etiquette"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "#### Cultura, etiqueta e segurança",
+            "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
           }
         },
         {
@@ -530,6 +540,11 @@
             "scope": "trip",
             "type": "NarrativeBlock",
             "id": "morocco-2027:narrative-block:safety"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "#### Cultura, etiqueta e segurança",
+            "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
           }
         }
       ]
