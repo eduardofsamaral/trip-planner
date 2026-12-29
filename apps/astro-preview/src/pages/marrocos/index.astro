@@ -505,7 +505,8 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
                   regions={base.regions.map((region) => ({
                     id: region.id,
                     name: String(region.title),
-                    role: String(region.role) as "primary" | "alternative" | "conditional" | "not_recommended" | "experience",
+                    role: String(region.role) as
+                      "primary" | "alternative" | "conditional" | "not_recommended" | "experience",
                     area: String(region.area),
                     profile: String(region.profile),
                     summary: String(region.summary),
