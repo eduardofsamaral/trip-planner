@@ -147,8 +147,8 @@ test("renders canonical Egypt data using the existing site design system", async
     const eyebrow = content?.querySelector(".astro-region-card__eyebrow");
     return {
       topLevel: Array.from(card.children).map((child) =>
-        child.classList.contains("astro-region-card__media") ? "media" :
-        child.classList.contains("astro-region-card__content") ? "content" : "other"
+        child.classList.contains("comparison-card__media") ? "media" :
+        child.classList.contains("comparison-card__content") ? "content" : "other"
       ),
       contentOrder: content
         ? Array.from(content.children).slice(0, 2).map((child) =>
