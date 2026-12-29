@@ -1,9 +1,11 @@
 ---
 import ClassificationBadge from "../ClassificationBadge/ClassificationBadge.astro";
+import SectionHeading from "../SectionHeading/SectionHeading.astro";
 import "./CultureSafety.css";
 
 type TopicKind = "culture" | "etiquette" | "safety";
 type SafetyLevel = "warning" | "critical";
+type SourceStatus = "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable";
 
 interface Topic {
   id: string;
@@ -14,7 +16,7 @@ interface Topic {
   safetyLevel?: SafetyLevel;
   sources?: Array<{ label: string; url: string }>;
   checkedAt?: string;
-  sourceStatus?: "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable";
+  sourceStatus?: SourceStatus;
   reconfirmation?: string;
 }
 
@@ -36,6 +38,15 @@ const safetyLabels: Record<SafetyLevel, { label: string; tone: "warning" | "dang
   warning: { label: "Atenção", tone: "warning" },
   critical: { label: "Atenção crítica", tone: "danger" },
 };
+
+const sourceStatusLabels: Record<SourceStatus, string> = {
+  current: "Fonte consultada",
+  needs_reconfirmation: "Reconfirmar antes da viagem",
+  expired: "Fonte desatualizada",
+  superseded: "Fonte substituída",
+  unavailable: "Fonte indisponível",
+};
+
 const visibleTopics = topics.filter((topic) => topic.summary || topic.guidance.length > 0);
 ---
 
@@ -45,21 +56,24 @@ const visibleTopics = topics.filter((topic) => topic.summary || topic.guidance.l
     aria-labelledby="culture-safety-title"
     data-testid="culture-safety"
   >
-    <header class="astro-culture-safety__header">
-      <h2 id="culture-safety-title">{title}</h2>
-      {description && <p>{description}</p>}
-    </header>
+    <SectionHeading
+      title={title}
+      subtitle={description}
+      id="culture-safety-title"
+      level={3}
+    />
     <div class="astro-culture-safety__topics">
       {visibleTopics.map((topic) => (
         <article
           class="astro-culture-topic"
           data-culture-topic={topic.kind}
           data-topic-id={topic.id}
+          aria-labelledby={`culture-topic-${topic.id}`}
         >
           <header class="astro-culture-topic__header">
-            <div>
+            <div class="astro-culture-topic__identity">
               <p class="astro-culture-topic__kind">{kindLabels[topic.kind]}</p>
-              <h3>{topic.title}</h3>
+              <h4 id={`culture-topic-${topic.id}`}>{topic.title}</h4>
             </div>
             {topic.kind === "safety" && topic.safetyLevel && (
               <ClassificationBadge
@@ -68,24 +82,58 @@ const visibleTopics = topics.filter((topic) => topic.summary || topic.guidance.l
               />
             )}
           </header>
-          {topic.summary && <p class="astro-culture-topic__summary">{topic.summary}</p>}
-          <div class="astro-culture-topic__guidance">
-            {topic.guidance.map((item) => (
-              <p>{item}</p>
-            ))}
-          </div>
-          {(topic.sources?.length || topic.checkedAt || topic.reconfirmation) && (
+
+          {topic.summary && (
+            <div class="astro-culture-topic__summary">
+              <p class="astro-culture-topic__label">Em resumo</p>
+              <p>{topic.summary}</p>
+            </div>
+          )}
+
+          {topic.guidance.length > 0 && (
+            <div class="astro-culture-topic__guidance">
+              <h5>Orientações práticas</h5>
+              <ul>
+                {topic.guidance.map((item) => <li>{item}</li>)}
+              </ul>
+            </div>
+          )}
+
+          {(topic.sources?.length || topic.checkedAt || topic.sourceStatus || topic.reconfirmation) && (
             <footer class="astro-culture-topic__source">
-              {topic.sources?.map((source) => (
-                <a href={source.url} target="_blank" rel="noopener noreferrer">
-                  {source.label}
-                </a>
-              ))}
-              {topic.checkedAt && <span>Consultado em {topic.checkedAt}</span>}
-              {topic.sourceStatus && topic.sourceStatus !== "current" && (
-                <span>Fonte requer reconfirmação</span>
+              <h5>Fontes e atualização</h5>
+              {topic.sources && topic.sources.length > 0 && (
+                <ul class="astro-culture-topic__source-list">
+                  {topic.sources.map((source) => (
+                    <li>
+                      <a href={source.url} target="_blank" rel="noopener noreferrer">
+                        {source.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
               )}
-              {topic.reconfirmation && <span>{topic.reconfirmation}</span>}
+              {(topic.checkedAt || topic.sourceStatus) && (
+                <dl class="astro-culture-topic__metadata">
+                  {topic.checkedAt && (
+                    <div>
+                      <dt>Consulta</dt>
+                      <dd>{topic.checkedAt}</dd>
+                    </div>
+                  )}
+                  {topic.sourceStatus && (
+                    <div>
+                      <dt>Situação</dt>
+                      <dd>{sourceStatusLabels[topic.sourceStatus]}</dd>
+                    </div>
+                  )}
+                </dl>
+              )}
+              {topic.reconfirmation && (
+                <p class="astro-culture-topic__reconfirmation" role="note">
+                  <strong>Antes da viagem:</strong> {topic.reconfirmation}
+                </p>
+              )}
             </footer>
           )}
         </article>
