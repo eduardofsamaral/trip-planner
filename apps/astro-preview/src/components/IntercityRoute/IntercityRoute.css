@@ -156,14 +156,14 @@
   align-items: center;
   gap: var(--ds-semantic-space-xs);
   color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-heading-section);
+  font-size: var(--ds-semantic-font-size-heading-card);
   font-weight: var(--ds-semantic-font-weight-bold);
   line-height: var(--ds-semantic-line-height-tight);
 }
 
 .trip-bases--route--carousel .trip-base__transfer-icon {
   flex: 0 0 auto;
-  font-size: var(--ds-semantic-font-size-heading-section);
+  font-size: var(--ds-semantic-font-size-heading-card);
 }
 
 .trip-bases--route--carousel .trip-base__transfer-facts {
@@ -191,7 +191,7 @@
 .trip-bases--route--carousel .trip-base__transfer-facts dd {
   margin: 0;
   color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-heading-card);
+  font-size: var(--ds-semantic-font-size-heading-subsection);
   font-weight: var(--ds-semantic-font-weight-bold);
   line-height: var(--ds-semantic-line-height-tight);
 }
