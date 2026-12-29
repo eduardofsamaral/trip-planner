@@ -586,7 +586,7 @@ test("renders canonical Egypt data using the existing site design system", async
 
 test("remains usable on a narrow mobile viewport without horizontal overflow", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.reload();
+  await page.goto("egito/");
   const mobileAttraction = page.getByTestId("editorial-card-AttractionEditorial").first();
   const mobileSpacing = await mobileAttraction.evaluate((card) => {
     const image = card.querySelector(":scope > .experience-card__photo")!;
@@ -602,19 +602,25 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
   if (await list.count()) {
     const alignment = await list.evaluate((element) => {
       const first = element.querySelector("li")!;
+      const second = element.querySelectorAll("li")[1];
       const firstRect = first.getBoundingClientRect();
+      const secondRect = second?.getBoundingClientRect();
       const style = getComputedStyle(element);
+      const itemStyle = getComputedStyle(first);
       return {
         paddingStart: Number.parseFloat(style.paddingInlineStart),
+        itemPaddingStart: Number.parseFloat(itemStyle.paddingInlineStart),
         marker: style.listStyleType,
         direction: style.direction,
-        itemLeft: firstRect.left,
+        firstLeft: firstRect.left,
+        secondLeft: secondRect?.left ?? null,
       };
     });
     expect(alignment.paddingStart).toBeGreaterThan(0);
+    expect(alignment.itemPaddingStart).toBeGreaterThanOrEqual(0);
     expect(alignment.marker).not.toBe("none");
+    if (alignment.secondLeft !== null) expect(Math.abs(alignment.firstLeft - alignment.secondLeft)).toBeLessThanOrEqual(1);
   }
-  await page.goto("egito/");
 
   await expect(page.getByRole("heading", { name: "Egito", level: 1 })).toBeVisible();
   await expect(page.getByTestId("day-card")).toHaveCount(16);
