@@ -48,13 +48,13 @@ test("RegionSection and StaySection keep independent, accessible carousel contra
     ["RegionSection", "region-carousel", "region-card", "data-region-next"],
     ["StaySection", "stay-carousel", "editorial-card-StayEditorial", "data-stay-next"],
   ]) {
-    const root = \`src/components/\${component}\`;
-    const astro = await readFile(\`\${root}/\${component}.astro\`, "utf8");
-    const css = await readFile(\`\${root}/\${component}.css\`, "utf8");
-    const script = await readFile(\`\${root}/\${component}.ts\`, "utf8");
+    const root = `src/components/${component}`;
+    const astro = await readFile(`${root}/${component}.astro`, "utf8");
+    const css = await readFile(`${root}/${component}.css`, "utf8");
+    const script = await readFile(`${root}/${component}.ts`, "utf8");
 
-    expect(astro).toContain(\`import "./\${component}.css";\`);
-    expect(astro).toContain(\`data-testid="\${viewport}"\`);
+    expect(astro).toContain(`import "./${component}.css";`);
+    expect(astro).toContain(`data-testid="${viewport}"`);
     expect(astro).toContain(next);
     expect(astro).toContain("aria-roledescription");
     expect(css).toContain("align-items: stretch");
