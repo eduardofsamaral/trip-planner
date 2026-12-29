@@ -539,6 +539,7 @@ const transportOptionGroups = domainRecords
       return {
         id: String(option.id),
         mode: modeLabels[String(option.mode)] ?? String(option.mode),
+        modeCode: typeof option.mode === "string" ? option.mode : undefined,
         status: option.status as
           | "preferred"
           | "reference"
