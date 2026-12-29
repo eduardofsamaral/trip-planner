@@ -12,7 +12,6 @@ interface RouteTransfer {
   status?: string;
   alert?: string;
   evidenceStatus?: string;
-  compact?: boolean;
 }
 
 interface RouteItem {
@@ -124,19 +123,15 @@ const transferSubtitle = (transfer?: RouteItem) => {
           )}
           {item.incomingTransfer && (
             <footer class="trip-base__transfer" data-testid="route-transfer-caption">
-              {!item.incomingTransfer.compact && (
-                <>
-                  <span class="trip-base__transfer-label">Deslocamento</span>
-                  <strong>
-                    {item.incomingTransfer.icon && (
-                      <span class="trip-base__transfer-icon" aria-hidden="true">
-                        {item.incomingTransfer.icon}
-                      </span>
-                    )}
-                    {item.incomingTransfer.route ?? item.incomingTransfer.title}
-                  </strong>
-                </>
-              )}
+              <span class="trip-base__transfer-label">Deslocamento</span>
+              <strong>
+                {item.incomingTransfer.icon && (
+                  <span class="trip-base__transfer-icon" aria-hidden="true">
+                    {item.incomingTransfer.icon}
+                  </span>
+                )}
+                {item.incomingTransfer.route ?? item.incomingTransfer.title}
+              </strong>
               {item.incomingTransfer.detail && <span>{item.incomingTransfer.detail}</span>}
               {item.incomingTransfer.facts && item.incomingTransfer.facts.length > 0 && (
                 <dl class="trip-base__transfer-facts">
