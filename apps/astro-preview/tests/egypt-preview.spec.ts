@@ -971,6 +971,7 @@ test("presents the Aswan–Luxor transfer consistently in circuit and intercity 
   await expect(transportCard).toContainText("Edfu");
   await expect(transportCard).toContainText("7–9 h");
   await expect(transportCard).not.toContainText(/reservado|contratado/i);
+});
 
 test("shows Dendera as an optional excursion inside Luxor without duplicating its summary", async ({ page }) => {
   await page.goto("egito/");
