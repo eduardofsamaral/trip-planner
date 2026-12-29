@@ -10,12 +10,28 @@ interface Props {
 }
 
 const { label, tone, className = "" } = Astro.props;
-const allowedTones: Tone[] = ["positive", "neutral", "warning", "info", "danger", "emphasis", "muted"];
-const resolvedTone: Tone = allowedTones.includes(tone ?? "neutral") ? (tone ?? "neutral") : "neutral";
+const allowedTones: Tone[] = [
+  "positive",
+  "neutral",
+  "warning",
+  "info",
+  "danger",
+  "emphasis",
+  "muted",
+];
+const resolvedTone: Tone = allowedTones.includes(tone ?? "neutral")
+  ? (tone ?? "neutral")
+  : "neutral";
 ---
 
 {label?.trim() && (
-  <span class:list={["astro-classification-badge", `astro-classification-badge--${resolvedTone}`, className]}>
+  <span
+    class:list={[
+      "astro-classification-badge",
+      `astro-classification-badge--${resolvedTone}`,
+      className,
+    ]}
+  >
     {label}
   </span>
 )}
