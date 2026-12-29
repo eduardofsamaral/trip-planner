@@ -30,7 +30,7 @@ function load(folder: string, tripId: string) {
   return loadTripDataset({
     manifestYaml: read("data/trips/" + folder + "/manifest.yaml"),
     sharedAggregateYamls: shared,
-    aggregateYamls: [...files, ...(existsSync(fileURLToPath(new URL("data/trips/" + folder + "/regions.yaml", root))) ? ["regions.yaml"] : []), ...(existsSync(fileURLToPath(new URL("data/trips/" + folder + "/local-transport.yaml", root))) ? ["local-transport.yaml"] : [])].map((name) => read("data/trips/" + folder + "/" + name)),
+    aggregateYamls: [...files, ...(existsSync(fileURLToPath(new URL("data/trips/" + folder + "/seasonality.yaml", root))) ? ["seasonality.yaml"] : []), ...(existsSync(fileURLToPath(new URL("data/trips/" + folder + "/regions.yaml", root))) ? ["regions.yaml"] : []), ...(existsSync(fileURLToPath(new URL("data/trips/" + folder + "/local-transport.yaml", root))) ? ["local-transport.yaml"] : [])].map((name) => read("data/trips/" + folder + "/" + name)),
     editorialMarkdowns: readMarkdownTree("editorial/trips/" + tripId),
   });
 }
@@ -46,6 +46,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(12);
     expect(records.filter((record) => record.type === "TransportLeg")).toHaveLength(3);
+    expect(records.filter((record) => record.type === "SeasonalComparison")).toHaveLength(1);
     expect(records.find((record) => record.id === "egypt-2027:transport-leg:aswan-luxor")?.mode).toBe("transfer");
     expect(records.filter((record) => record.type === "Excursion")).toHaveLength(3);
     expect(records.filter((record) => record.type === "CityEditorial")).toHaveLength(3);
@@ -64,6 +65,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(records.filter((record) => record.type === "DayPlan")).toHaveLength(20);
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(20);
     expect(records.filter((record) => record.type === "RouteStage")).toHaveLength(6);
+    expect(records.filter((record) => record.type === "SeasonalComparison")).toHaveLength(0);
     expect(records.filter((record) => record.type === "CityEditorial")).toHaveLength(4);
     expect(sharedRecords.filter((record) => record.type === "Place").length).toBeGreaterThan(50);
     const keys = [...sharedRecords, ...records].map((record) => String(record.scope) + ":" + record.type + ":" + record.id);

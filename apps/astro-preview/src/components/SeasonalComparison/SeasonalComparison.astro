@@ -2,98 +2,64 @@
 import ClassificationBadge from "../ClassificationBadge/ClassificationBadge.astro";
 import "./SeasonalComparison.css";
 
-interface Period {
-  id: string;
-  label: string;
-  window?: string;
-}
-
-interface Difference {
-  id: string;
-  title: string;
-  firstValue: string;
-  secondValue: string;
-  impact?: string;
-  preferredPeriodId?: string;
-}
-
 interface Props {
-  periods: [Period, Period];
-  differences: Difference[];
-  title?: string;
-  decision?: string;
-  sources?: Array<{ label: string; url?: string; checkedAt?: string }>;
+  comparison: Record<string, any>;
+  evidence: Array<Record<string, any>>;
 }
 
-const { periods, differences, title = "Comparativo sazonal", decision, sources = [] } = Astro.props;
-
-const [firstPeriod, secondPeriod] = periods;
+const { comparison, evidence = [] } = Astro.props;
+const periods = Array.isArray(comparison.periods) ? comparison.periods : [];
+const evidenceById = new Map(evidence.map((item) => [item.id, item]));
+const statusTone = (status: string) => status === "positive" ? "positive" : status === "warning" ? "warning" : "neutral";
 ---
-
-{differences.length > 0 && (
-  <section class="astro-seasonal-comparison" aria-label={title} data-testid="seasonal-comparison">
-    <header class="astro-seasonal-comparison__header">
-      <h2>{title}</h2>
+{periods.length === 2 && (
+  <section class="seasonal-comparison" aria-labelledby="seasonal-comparison-title" data-testid="seasonal-comparison">
+    <header class="seasonal-comparison__header">
+      <h2 id="seasonal-comparison-title">{comparison.title ?? "Comparativo sazonal"}</h2>
+      <p>{comparison.scope.party_size} pessoas · {comparison.scope.duration_days} dias · {comparison.scope.duration_nights} noites · saída e retorno por {comparison.scope.origin}</p>
     </header>
-
-    <div class="astro-seasonal-comparison__periods">
-      {[firstPeriod, secondPeriod].map((period) => (
-        <div class="astro-seasonal-comparison__period">
-          <h3>{period.label}</h3>
-          {period.window && <p class="astro-seasonal-comparison__window">{period.window}</p>}
-        </div>
-      ))}
-    </div>
-
-    <div class="astro-seasonal-comparison__differences">
-      {differences.map((difference) => (
-        <article class="astro-seasonal-difference" data-difference-id={difference.id}>
-          <h3>{difference.title}</h3>
-          <div class="astro-seasonal-difference__values">
-            <div>
-              <span>{firstPeriod.label}</span>
-              <p>{difference.firstValue}</p>
-              {difference.preferredPeriodId === firstPeriod.id && (
-                <ClassificationBadge label="Mais favorável" tone="positive" />
-              )}
-            </div>
-            <div>
-              <span>{secondPeriod.label}</span>
-              <p>{difference.secondValue}</p>
-              {difference.preferredPeriodId === secondPeriod.id && (
-                <ClassificationBadge label="Mais favorável" tone="positive" />
-              )}
-            </div>
+    <div class="seasonal-comparison__periods">
+      {periods.map((period: Record<string, any>) => (
+        <article class="seasonal-period" data-period-id={period.id}>
+          <header class="seasonal-period__header">
+            <p class="seasonal-period__role">{period.role === "primary" ? "Período principal" : "Alternativa"}</p>
+            <h3>{period.label}</h3>
+            <p class="seasonal-period__window">{period.window}</p>
+          </header>
+          <div class="seasonal-period__criteria">
+            {period.criteria.map((criterion: Record<string, any>) => (
+              <section class:list={["seasonal-criterion", `seasonal-criterion--${criterion.status}`]} data-criterion-id={criterion.id}>
+                <div class="seasonal-criterion__heading">
+                  <img src={`/trip-planner/assets/icons/${criterion.icon}`} alt="" aria-hidden="true" loading="lazy" />
+                  <h4>{criterion.title}</h4>
+                </div>
+                <p class="seasonal-criterion__summary">{criterion.summary}</p>
+                <p class="seasonal-criterion__basis">{criterion.basis}</p>
+                {criterion.status_label && <ClassificationBadge label={criterion.status_label} tone={statusTone(criterion.status)} />}
+                {Array.isArray(criterion.evidence_refs) && criterion.evidence_refs.map((reference: Record<string, any>) => {
+                  const source = evidenceById.get(reference.id);
+                  return source ? (
+                    <details class="seasonal-criterion__evidence">
+                      <summary>Fonte e verificação</summary>
+                      <p>{source.claim}</p>
+                      <ul>{(source.sources ?? []).map((url: string) => <li><a href={url} target="_blank" rel="noopener noreferrer">{new URL(url).hostname}</a></li>)}</ul>
+                      <p>{source.observed_at ? `Consulta: ${source.observed_at.slice(0, 10)} · ` : ""}{source.status === "needs_reconfirmation" ? "Reconfirmar antes da viagem" : source.status}</p>
+                      {source.notes && <p>{source.notes}</p>}
+                    </details>
+                  ) : null;
+                })}
+              </section>
+            ))}
           </div>
-          {difference.impact && (
-            <p class="astro-seasonal-difference__impact">{difference.impact}</p>
-          )}
         </article>
       ))}
     </div>
-
-    {decision && (
-      <aside class="astro-seasonal-comparison__decision">
-        <h3>Impacto na escolha</h3>
-        <p>{decision}</p>
-      </aside>
-    )}
-
-    {sources.length > 0 && (
-      <footer class="astro-seasonal-comparison__sources">
-        {sources.map((source) => (
-          <p>
-            {source.url ? (
-              <a href={source.url} target="_blank" rel="noopener noreferrer">
-                {source.label}
-              </a>
-            ) : (
-              source.label
-            )}
-            {source.checkedAt && <span> · Consulta: {source.checkedAt}</span>}
-          </p>
-        ))}
-      </footer>
-    )}
+    <aside class="seasonal-comparison__decision">
+      <h3>Decisão preservada</h3>
+      <p>{comparison.decision}</p>
+      <h4>Limitações da comparação</h4>
+      <ul>{(comparison.limitations ?? []).map((item: string) => <li>{item}</li>)}</ul>
+      <p class="seasonal-comparison__reconfirmation">{comparison.reconfirmation}</p>
+    </aside>
   </section>
 )}

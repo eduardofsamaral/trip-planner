@@ -10,6 +10,17 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
     expect(createDomainSchemaValidators(schemaDirectoryPath()).size).toBe(validators.size);
   });
 
+  it("validates a two-period SeasonalComparison with evidence-backed criteria", () => {
+    const validate = schema("domain/seasonal-comparison");
+    const evidence = [{ scope: "trip", type: "Evidence", id: "egypt-2027:evidence:climate-normals-1981-2010" }];
+    const criterion = { id: "climate", title: "Conforto térmico", icon: "sunrise.svg", summary: "Normais históricas por cidade.", basis: "WMO/EMA 1981–2010", status: "neutral", evidence_refs: evidence };
+    const base = { id: "egypt-2027:seasonal-comparison:main", type: "SeasonalComparison", title: "Comparativo sazonal", scope: { party_size: 2, duration_days: 16, duration_nights: 13, currency: "BRL", origin: "Recife (REC)" }, periods: [{ id: "primary", role: "primary", label: "Fevereiro–março/2027", window: "23 fev.–10 mar. 2027", start_date: "2027-02-23", end_date: "2027-03-10", criteria: [criterion] }, { id: "alternative", role: "alternative", label: "Novembro/2027", window: "01–16 nov. 2027", start_date: "2027-11-01", end_date: "2027-11-16", criteria: [criterion] }], decision: "Manter a janela principal já aprovada.", limitations: ["Não há orçamento alternativo comparável."], reconfirmation: "Reconfirmar antes da viagem." };
+    expect(validate?.(base)).toBe(true);
+    expect(validate?.({ ...base, periods: [base.periods[0]] })).toBe(false);
+    expect(validate?.({ ...base, unexpected: true })).toBe(false);
+    expect(validate?.({ ...base, periods: base.periods.map((period, index) => index ? period : { ...period, criteria: [{ ...criterion, status: "positive" }] }) })).toBe(false);
+  });
+
   it("validates namespaced IDs and typed references", () => {
     expect(schema("common/id")?.("place:city:cairo")).toBe(true);
     expect(schema("common/id")?.("Cairo")).toBe(false);
