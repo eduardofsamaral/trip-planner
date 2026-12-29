@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 4.4  
+**Versão:** 4.5  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -319,6 +319,16 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Tokens:** tipografia de seção, texto, espaçamento e superfície.
 - **Responsividade/acessibilidade:** heading com nível fornecido de forma coerente; não omitir nome/noites em telas estreitas.
 - **Relações:** contextualiza conteúdo local; não substitui `TripBase`.
+
+#### ItineraryCircuitHeader — cabeçalho do circuito itinerante (Astro)
+
+- **Estado e referência:** componente Astro em `apps/astro-preview/src/components/ItineraryCircuitHeader/`; independente de includes Liquid e do CSS legado.
+- **Finalidade/contexto:** abrir exclusivamente um painel `VisitGroup(group_type=itinerary_circuit)`, com identidade visual própria e distinta da cidade-base e dos bate-voltas.
+- **Estrutura e hierarquia:** eyebrow ordinal “Agrupamento NN · Circuito itinerante”, metadado de duração (dias/noites ou horas, conforme `duration_label`), título H3 na mesma escala `heading-chapter` da cidade-base, descrição e percurso em cápsula quando presentes.
+- **Semântica visual:** fundo `--ds-semantic-color-circuit`, texto `--ds-semantic-color-text-on-circuit` e superfícies de sobreposição semânticas. A cor do circuito é exclusiva, distinta do verde da cidade-base; dimensões e hierarquia tipográfica preservam paridade.
+- **Dados:** consome `VisitGroup.description`, `duration_label`, `overnight_count` e `route_label`. `notes` permanece contexto de planejamento/operação e nunca é fallback da descrição. Campos opcionais ausentes são omitidos.
+- **Responsividade/acessibilidade:** metadados, título, descrição e percurso quebram em largura estreita sem overflow; H3 e nome do grupo permanecem identificáveis sem depender da cor.
+- **Relações:** não renderiza etapas, atrações ou logística; esses conteúdos pertencem ao painel do circuito. Não substitui a sequência geográfica nem o mapa.
 
 #### VisitGroupChapter
 - **Estado e referência:** padrão de composição implementado por `_includes/trip/visit-group-chapter.html`, reutilizando `chapter-header.html` e `city-chapter.html`.

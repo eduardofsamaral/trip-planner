@@ -88,6 +88,15 @@ describe("Egypt committed canonical artifacts", () => {
     expect(loaded.dataset?.manifest.trip_id).toBe("egypt-2027");
     expect(loaded.dataset?.records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
     expect(loaded.dataset?.records.filter((record) => record.type === "TransportLeg")).toHaveLength(3);
+    const aswanLuxorCircuit = loaded.dataset?.records.find((record) =>
+      record.type === "VisitGroup" && record.id === "egypt-2027:visit-group:aswan-luxor-circuit",
+    );
+    expect(aswanLuxorCircuit).toMatchObject({
+      description: "Percurso rodoviário entre as hospedagens de Aswan e Luxor, com paradas para visitar os templos de Kom Ombo e Edfu.",
+      route_label: "Aswan → Kom Ombo → Edfu → Luxor",
+      duration_label: "7–9 h · com visitas",
+    });
+    expect(aswanLuxorCircuit).not.toHaveProperty("overnight_count");
     const passageStops = loaded.dataset?.records.filter((record) =>
       record.type === "VisitGroup" && record.group_type === "passage_stop",
     ) ?? [];

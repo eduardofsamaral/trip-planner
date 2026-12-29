@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.23
+**Versão:** 6.24
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -558,7 +558,7 @@ Cidade-base e circuito itinerante compartilham a mesma identidade de capítulo: 
 **Paridade visual obrigatória:** o cabeçalho do circuito usa a mesma escala tipográfica do título da cidade-base (token `heading-chapter`), o mesmo nível hierárquico, e dimensões/padding equivalentes. Não reduzir o título do circuito à escala de card ou subtítulo. A distinção entre tipos de visita deve ser cromática e semântica: cidade-base mantém a identidade verde; circuito itinerante recebe cor exclusiva própria, diferente também da identidade dos bate-voltas. A cor deve ter contraste suficiente para texto, metadados e rota, com tokens semânticos — nunca valores locais espalhados pelo componente. A estrutura e a informação continuam específicas de cada tipo.
 
 - **Cidade-base:** o cabeçalho identifica a cidade, número de noites, função como base e chegada quando relevante. O perfil/iconografia continua associado à função da cidade no roteiro.
-- **Circuito itinerante:** o cabeçalho identifica o nome do percurso, duração em dias e/ou noites, função na rota e síntese da sequência ou dos extremos do trajeto. Não exibir “cidade-base”, nem exigir ícone de perfil urbano.
+- **Circuito itinerante:** o cabeçalho identifica o nome do percurso, duração em dias e/ou noites (ou horas, quando for circuito de um dia), função na rota e síntese da sequência ou dos extremos do trajeto. Não exibir “cidade-base”, nem exigir ícone de perfil urbano. No Astro, consumir `VisitGroup.description`, `duration_label` e `route_label`; `notes` permanece operacional e não substitui a descrição pública.
 - Não converter duração do circuito em noites de cidade-base. Distinguir noites no circuito, noites em bases e duração porta a porta da viagem.
 - A apresentação compartilhada não significa conteúdo idêntico: cada painel seleciona apenas subseções adequadas à sua natureza e à maturidade da pesquisa.
 

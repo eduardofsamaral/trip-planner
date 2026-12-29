@@ -17,6 +17,7 @@ import TripGallery from "../../components/TripGallery/TripGallery.astro";
 import Chip from "../../components/Chip/Chip.astro";
 import TransportExecutionSection from "../../components/TransportExecutionSection/TransportExecutionSection.astro";
 import ItineraryCircuitPanel from "../../components/ItineraryCircuitPanel/ItineraryCircuitPanel.astro";
+import ItineraryCircuitHeader from "../../components/ItineraryCircuitHeader/ItineraryCircuitHeader.astro";
 import SeasonalComparison from "../../components/SeasonalComparison/SeasonalComparison.astro";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
@@ -1419,20 +1420,15 @@ const transportModeLabel = (value?: string) =>
                     aria-labelledby={`city-base-tab-${tabId}`}
                     data-testid="itinerary-circuit-panel"
                   >
-                    <header class="trip-city-chapter">
-                      <div class="trip-city-chapter__topline">
-                        <p class="trip-city-chapter__eyebrow">
-                          Circuito itinerante · {String(index + 1).padStart(2, "0")}
-                        </p>
-                        <span class="trip-city-chapter__nights">Sem pernoite próprio</span>
-                      </div>
-                      <div class="trip-city-chapter__identity">
-                        <div class="trip-city-chapter__copy">
-                          <h3>{circuit.title}</h3>
-                          <p>{circuit.notes}</p>
-                        </div>
-                      </div>
-                    </header>
+                    <ItineraryCircuitHeader
+                      id={circuit.id}
+                      sequence={index + 1}
+                      title={circuit.title}
+                      durationLabel={circuit.durationLabel}
+                      overnightCount={circuit.overnightCount}
+                      description={circuit.description}
+                      routeLabel={circuit.routeLabel}
+                    />
                     <ItineraryCircuitPanel
                       circuit={circuit}
                       {...circuitPresentationFor(circuit)}

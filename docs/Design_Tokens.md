@@ -6,7 +6,7 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 3.6  
+**Versão:** 3.7  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
@@ -140,6 +140,8 @@ O teste `tests/test_design_token_typography.py` verifica a presença e o consumo
 |---|---|
 | `--ds-semantic-color-surface-soft` | Superfície suave neutra |
 | `--ds-semantic-color-text-on-soft` | Texto legível sobre superfície suave |
+| `--ds-semantic-color-circuit` | Fundo roxo próprio dos cabeçalhos de circuito itinerante |
+| `--ds-semantic-color-text-on-circuit` | Texto sobre o fundo de circuito itinerante |
 | `--ds-semantic-color-border-strong` | Borda de estado informativo/destaque |
 | `--ds-semantic-color-border-neutral` | Borda de estado neutro |
 | `--ds-semantic-color-surface-neutral` / `--ds-semantic-color-text-neutral` | Estado neutro |
@@ -210,7 +212,7 @@ Usar o breakpoint mais próximo da necessidade real do componente. Não criar me
 
 O teste `tests/test_design_token_contrast.py` lê as custom properties de `:root` em `assets/main.scss`, resolve cadeias `var(--...)` entre tokens semânticos e primitivos e calcula a luminância relativa e a razão de contraste pela fórmula WCAG 2.x para sRGB. Não usa razões previamente registradas nem valores de cor duplicados no teste. Uma mudança em qualquer cor envolvida altera o resultado calculado e pode reprovar a verificação.
 
-A matriz cobre pares realmente usados por texto principal e auxiliar, links, chips, indicadores, classificações, prioridades e estados semânticos. Texto normal exige 4,5:1; texto grande exige 3:1. Indicadores de foco são verificados contra superfícies comuns com o critério não textual de 3:1. Bordas decorativas não são tratadas automaticamente como controles. Papéis `text-on-accent` e `text-on-circuit` sem consumidor identificado não entram na matriz até que exista uso real e seu fundo correspondente seja confirmado.
+A matriz cobre pares realmente usados por texto principal e auxiliar, links, chips, indicadores, classificações, prioridades e estados semânticos. Texto normal exige 4,5:1; texto grande exige 3:1. Indicadores de foco são verificados contra superfícies comuns com o critério não textual de 3:1. Bordas decorativas não são tratadas automaticamente como controles. O par `text-on-circuit` sobre `color-circuit` é consumido pelo cabeçalho Astro `ItineraryCircuitHeader` e integra a matriz de texto normal (4,5:1); o mesmo par também sustenta o título de capítulo. Papéis sem consumidor identificado continuam fora da matriz até que exista uso real e seu fundo correspondente seja confirmado.
 
 O parser falha explicitamente diante de token ausente, referência circular, cor não suportada ou transparência sem composição conhecida; não ignora silenciosamente pares sem cálculo confiável.
 
@@ -387,6 +389,7 @@ Os chips de metadados de FoodCard, RestaurantCard e StayCard usam a mesma aprese
 - **3.4 — 26/12/2026:** documenta a verificação automatizada de contraste calculada a partir dos tokens CSS efetivos, cobrindo texto normal/grande, estados semânticos, componentes informativos e foco.
 - **3.5 — 26/12/2026:** consolida a governança de valores locais, diferencia a arquitetura de temas do estado efetivamente implementado e registra os limites da fiscalização automatizada.
 - **3.6 — 28/12/2026:** adiciona tokens de tipografia exclusivos para o título e o resumo do Hero de roteiro, preservando a escala fluida anterior sem alterar a escala compartilhada de títulos.
+- **3.7 — 29/12/2026:** registra o consumo do par de contraste do cabeçalho de circuito itinerante na matriz WCAG, preservando a paleta semântica já existente.
 
 
 ## 9. Governança de valores locais e evolução

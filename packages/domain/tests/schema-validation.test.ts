@@ -168,7 +168,7 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
       "domain/place": { id: "place:city:cairo", type: "Place", name: "Cairo", place_type: "city" },
       "domain/editorial-city": { id: "egypt:editorial:cairo", type: "CityEditorial", title: "Cairo", subject_refs: [{ scope: "shared", type: "Place", id: "place:city:cairo" }], about: "Cairo é a capital do Egito." },
       "domain/narrative-block": { id: "egypt:narrative-block:culture", type: "NarrativeBlock", kind: "culture", title: "Cultura", summary: "Contexto cultural.", guidance: ["Respeitar costumes locais."], sources: [{ label: "Fonte oficial", url: "https://example.org" }], verification_date: "2026-12-28", source_status: "current", reconfirmation: "Reconfirmar antes da visita." },
-      "domain/visit-group": { id: "egypt:visit-group:cairo", type: "VisitGroup", group_type: "base", title: "Cairo", places: [{ scope: "shared", type: "Place", id: "place:city:cairo" }] },
+      "domain/visit-group": { id: "egypt:visit-group:circuit", type: "VisitGroup", group_type: "itinerary_circuit", title: "Cairo–Aswan", description: "Travessia pelo vale do Nilo.", route_label: "Cairo → Aswan", duration_label: "4 dias · 3 noites", places: [{ scope: "shared", type: "Place", id: "place:city:cairo" }, { scope: "shared", type: "Place", id: "place:city:aswan" }] },
       "domain/route-stage": { id: "egypt:route-stage:one", type: "RouteStage", sequence: 1, from: { scope: "shared", type: "Place", id: "place:city:cairo" }, to: { scope: "shared", type: "Place", id: "place:city:aswan" } },
       "domain/day-plan": { id: "egypt:day:one", type: "DayPlan", day_number: 1, entries: [] },
       "domain/activity": { id: "egypt:activity:free", type: "Activity", title: "Tempo livre", activity_type: "free_time" },
