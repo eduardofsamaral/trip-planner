@@ -40,9 +40,7 @@ const routeStops = places.filter((place) => !baseIds.has(place.id));
 const editorialForPlace = (placeId: string) => {
   const associatedPlaceIds = new Set(editorialPlaceIdsByStop[placeId] ?? [placeId]);
   return editorialItems.filter((item) =>
-    (item.subject_refs ?? []).some(
-      (ref) => ref.type === "Place" && associatedPlaceIds.has(ref.id),
-    ),
+    (item.subject_refs ?? []).some((ref) => ref.type === "Place" && associatedPlaceIds.has(ref.id)),
   );
 };
 ---
