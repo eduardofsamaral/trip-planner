@@ -23,10 +23,7 @@ records:
         id: egypt-2027:budget:cairo-citadel-admission
       - scope: trip
         type: BudgetItem
-        id: egypt-2027:budget:saqqara-general-admission
-      - scope: trip
-        type: BudgetItem
-        id: egypt-2027:budget:saqqara-inclusive-admission
+        id: egypt-2027:budget:saqqara-combined-admission
       - scope: trip
         type: BudgetItem
         id: egypt-2027:budget:memphis-admission
@@ -76,6 +73,9 @@ records:
       - scope: trip
         type: BudgetItem
         id: egypt-2027:budget:khufu-pyramid-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:memphis-parking
       - scope: trip
         type: BudgetItem
         id: egypt-2027:budget:dendera-admission
