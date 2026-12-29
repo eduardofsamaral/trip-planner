@@ -233,7 +233,7 @@
 }
 
 .experience-card--image-first > .experience-card__header {
-  margin-top: 0;
+  margin-top: var(--ds-semantic-space-md);
 }
 
 /* Listas editoriais preservam a semântica e compartilham o mesmo eixo textual. */
