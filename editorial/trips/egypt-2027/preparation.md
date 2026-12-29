@@ -1,13 +1,7 @@
 ---
 schema_version: 0.1.0
 trip_id: egypt-2027
-records:
-  - id: egypt-2027:narrative-block:cultural-context
-    type: NarrativeBlock
-  - id: egypt-2027:narrative-block:etiquette-photography
-    type: NarrativeBlock
-  - id: egypt-2027:narrative-block:personal-security
-    type: NarrativeBlock
+records: []
 ---
 
 ## Preparação e informações práticas
