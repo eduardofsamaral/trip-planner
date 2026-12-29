@@ -140,7 +140,7 @@ test("renders canonical Egypt data using the existing site design system", async
           )
         : [],
       areaInsideEyebrow: Boolean(eyebrow?.querySelector(".astro-region-card__area")),
-      badgeInsideEyebrow: Boolean(eyebrow?.querySelector(".classification-badge")),
+      badgeInsideEyebrow: Boolean(eyebrow?.querySelector(".astro-classification-badge")),
     };
   });
   expect(downtownStructure).toEqual({
