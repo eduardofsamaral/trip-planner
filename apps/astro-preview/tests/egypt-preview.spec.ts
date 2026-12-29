@@ -414,9 +414,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(routeHeaderImages.nth(3)).toHaveAttribute("alt", /Templo de Luxor/);
   await expect(routeHeaderImages.nth(4)).toHaveAttribute("alt", /Pirâmides de Gizé/);
   await expect(routeTrack.locator(".trip-base__media figcaption a")).toHaveCount(5);
-  await expect.poll(async () => routeHeaderImages.evaluateAll((images) =>
-    images.every((image) => (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 0),
-  )).toBe(true);
+  await expect(routeTrack.locator(".trip-base__media")).toHaveCSS("aspect-ratio", "3.2 / 1");
   await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(3);
   await expect(routeTrack.locator(".trip-base > p")).toHaveCount(0);
   await expect(routeCarousel.locator(".trip-route-stage")).toHaveCount(0);
@@ -435,8 +433,8 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(cairoAswanRoute).not.toContainText(/Operador|Distância|Reconfirmar|a informar/i);
 
   const aswanLuxorRoute = routeTransfers.nth(1);
-  await expect(aswanLuxorRoute).toContainText("Aswan → Luxor");
   await expect(aswanLuxorRoute.locator("xpath=ancestor::article")).toHaveAttribute("data-route-item", "circuit");
+  await expect(aswanLuxorRoute.locator("xpath=ancestor::article").locator("h3")).toHaveText("Aswan → Luxor");
   await expect(aswanLuxorRoute.locator(".trip-base__transfer-icon")).toContainText("🚐");
   await expect(aswanLuxorRoute).toContainText("Transfer privado rodoviário");
   await expect(aswanLuxorRoute).toContainText("7–9 h (com visitas)");

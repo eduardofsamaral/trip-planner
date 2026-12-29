@@ -784,14 +784,12 @@ const routeSequenceGroups =
 const routeIconByCity: Record<string, string> = { "Cairo/Gizé": "🏛️", Aswan: "⛵", Luxor: "🏛️" };
 const routeImageByMediaId = (id: string) => {
   const usage = media.find((item) => item.id === id);
-  return usage
-    ? {
-        src: usage.uri,
-        alt: usage.alt,
-        credit: [usage.credit, usage.license].filter(Boolean).join(" · "),
-        sourceUri: usage.source_uri,
-      }
-    : undefined;
+  return usage ? {
+    src: usage.uri,
+    alt: usage.alt,
+    credit: [usage.credit, usage.license].filter(Boolean).join(" · "),
+    sourceUri: usage.source_uri,
+  } : undefined;
 };
 const routeImagesByCity: Record<string, string> = {
   "Cairo/Gizé": "egypt-2027:media-usage:cover",
@@ -814,7 +812,19 @@ type IntercityRouteItem = {
   status?: string;
   alert?: string;
   evidenceStatus?: string;
-  incomingTransfer?: Omit<IntercityRouteItem, "incomingTransfer">;
+  incomingTransfer?: IntercityTransfer;
+};
+type IntercityTransfer = {
+  kind: "transfer";
+  id: string;
+  title: string;
+  route?: string;
+  icon?: string;
+  facts?: Array<{ label: string; value: string }>;
+  status?: string;
+  alert?: string;
+  evidenceStatus?: string;
+  compact?: boolean;
 };
 const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((group, index) => {
   const isConnection = group.groupType === "transit_connection";
@@ -822,9 +832,7 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
     kind: isConnection ? "connection" : "base",
     id: group.id,
     title: group.title,
-    meta: isConnection
-      ? `${group.overnightCount ?? 0} noite logística`
-      : `${group.overnightCount ?? 0} noites`,
+    meta: isConnection ? `${group.overnightCount ?? 0} noite logística` : `${group.overnightCount ?? 0} noites`,
     icon: isConnection ? "✈️" : (routeIconByCity[group.title] ?? "📍"),
     image: routeImageByMediaId(routeImagesByCity[group.title] ?? ""),
   };
@@ -832,44 +840,29 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
   const fromId = group.places[0]?.id;
   const toId = nextGroup?.places[0]?.id;
   if (!nextGroup || !fromId || !toId) return [card];
-  const matchingStages = routeStages.filter(
-    (stage) => stage.from.id === fromId && stage.to.id === toId,
-  );
+  const matchingStages = routeStages.filter((stage) => stage.from.id === fromId && stage.to.id === toId);
   if (matchingStages.length !== 1) return [card];
   const stage = matchingStages[0];
-  const matchingLegs = intercityRouteLegs.filter(
-    (leg) => leg.fromId === stage.from.id && leg.toId === stage.to.id,
-  );
+  const matchingLegs = intercityRouteLegs.filter((leg) => leg.fromId === stage.from.id && leg.toId === stage.to.id);
   const leg = matchingLegs.length === 1 ? matchingLegs[0] : undefined;
   const route = `${stage.from.name} → ${stage.to.name}`;
-  const transfer: Omit<IntercityRouteItem, "incomingTransfer"> = {
-    kind: "transfer",
-    id: stage.id,
-    title: route,
-    route,
-    label: "Deslocamento",
+  const transfer: IntercityTransfer = {
+    kind: "transfer", id: stage.id, title: route, route, label: "Deslocamento",
     ...(leg?.modeIcon ? { icon: leg.modeIcon } : {}),
     ...(leg?.facts.length ? { facts: leg.facts } : {}),
     ...(leg?.certaintyLabel ? { status: leg.certaintyLabel } : {}),
     ...(leg?.operationalAlert ? { alert: leg.operationalAlert } : {}),
     ...(leg?.evidenceStatus ? { evidenceStatus: leg.evidenceStatus } : {}),
+    ...(stage.groupId ? { compact: true } : {}),
   };
   if (stage.groupId) {
     const circuit = itineraryCircuits.find((item) => item.id === stage.groupId);
-    if (circuit)
-      return [
-        card,
-        {
-          kind: "circuit",
-          id: circuit.id,
-          title: route,
-          meta: "Circuito itinerante",
-          description: circuit.title,
-          icon: "🚐",
-          image: routeImageByMediaId("egypt-2027:media-usage:aswan-luxor-circuit"),
-          incomingTransfer: transfer,
-        },
-      ];
+    if (circuit) return [card, {
+      kind: "circuit", id: circuit.id, title: route, meta: "Circuito itinerante",
+      icon: "🚐",
+      image: routeImageByMediaId("egypt-2027:media-usage:aswan-luxor-circuit"),
+      incomingTransfer: transfer,
+    }];
   }
   return [card, transfer];
 });
