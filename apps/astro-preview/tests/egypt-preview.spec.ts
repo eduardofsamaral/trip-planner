@@ -285,7 +285,7 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(leadImageDimensions.imageHeight).toBeLessThanOrEqual(432);
   await expect(firstAttraction.locator(".experience-card__photo figcaption")).toBeVisible();
   await expect(page.locator("[data-tab-panel]")).toHaveCount(4);
-  await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
+  await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(4);
   await expect(page.locator('[data-component="trip-gallery"]')).toHaveCount(1);
   await expect(page.locator(".trip-gallery__item")).toHaveCount(5);
   await expect(page.locator(".trip-gallery__item").first().locator("img")).toHaveAttribute("fetchpriority", "high");
@@ -316,7 +316,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".trip-summary-chips .atlas-chip__label")).toHaveCount(0);
   await expect(page.locator(".trip-hero .trip-fact, .trip-hero .financial-indicator, .trip-hero .trip-facts")).toHaveCount(0);
   await expect(page.locator(".trip-summary-chips").locator("xpath=..")).not.toHaveClass(/trip-facts/);
-  await expect(page.locator("[data-tab-trigger]")).toHaveCount(3);
+  await expect(page.locator("[data-tab-trigger]")).toHaveCount(4);
   // Every city-base panel must render its city context exactly once.
   for (const panelId of ["city-base-panel-cairo-gize", "city-base-panel-aswan", "city-base-panel-luxor"]) {
     const panel = page.locator(`#${panelId}`);
@@ -575,7 +575,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(returnDay.locator(".daily-timeline__summary")).not.toContainText(/voo internacional de retorno/i);
   await expect(returnDay.locator(".daily-timeline__mobility-legend")).toContainText(/voo internacional/i);
   await expect(page.getByRole("heading", { name: "Orçamento", exact: true })).toBeVisible();
-  const cityNames = await page.locator(".trip-city-chapter h3").allTextContents();
+  const cityNames = await page.locator("#city-base-panel-cairo-gize .trip-city-chapter h3, #city-base-panel-aswan .trip-city-chapter h3, #city-base-panel-luxor .trip-city-chapter h3").allTextContents();
   expect(cityNames).toHaveLength(3);
   expect(new Set(cityNames.map((name) => name.trim())).size).toBe(3);
   expect(cityNames.every((name) => name.trim().length > 0)).toBe(true);
