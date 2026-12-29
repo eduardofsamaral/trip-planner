@@ -368,17 +368,56 @@ describe("Egypt typed editorial aggregate", () => {
       "egypt-2027:narrative-block:etiquette-photography",
       "egypt-2027:narrative-block:personal-security",
     ].sort());
+    const publicationReferenceRecords = publicationRefs.map((match) => ({
+      type: match[1].trim().replace(/^["']|["']$/g, ""),
+      id: match[2].trim().replace(/^["']|["']$/g, ""),
+    }));
+    const publicationReferenceIds = publicationReferenceRecords.map((record) => record.id);
+    const legacyTraceabilityIds = traceability.records.map((record) => record.id);
+    const mappedProvenanceIds = mappedProvenance.map((record) => record.id);
+    const historicalIds = traceability.publication_reconciliation.historical_traceability_records_not_in_publication.map((record) => record.id);
+    expect(traceability.publication_reconciliation).toMatchObject({
+      legacy_traceability_record_count: 31,
+      publication_units_covered_by_legacy_traceability: 30,
+      publication_units_with_field_provenance_count: 24,
+      publication_units_covered_total: 54,
+      historical_traceability_record_count: 1,
+      publication_coverage_status: "complete",
+    });
+    expect(new Set([...legacyTraceabilityIds, ...mappedProvenanceIds]).size).toBe(55);
+    expect(publicationReferenceIds).toHaveLength(54);
+    expect(publicationReferenceIds.every((id) => legacyTraceabilityIds.includes(id) || mappedProvenanceIds.includes(id))).toBe(true);
+    expect(publicationReferenceIds.filter((id) => legacyTraceabilityIds.includes(id))).toHaveLength(30);
+    expect(publicationReferenceIds.filter((id) => mappedProvenanceIds.includes(id))).toHaveLength(24);
+    expect(mappedProvenanceIds.every((id) => publicationReferenceIds.includes(id))).toBe(true);
+    expect(legacyTraceabilityIds.filter((id) => !publicationReferenceIds.includes(id))).toEqual(["egypt-2027:editorial:saqqara-and-memphis"]);
+    expect(historicalIds).toEqual(["egypt-2027:editorial:saqqara-and-memphis"]);
+    const publicationTypeById = new Map(publicationReferenceRecords.map((record) => [record.id, record.type]));
+    for (const record of traceability.records) {
+      if (publicationTypeById.has(record.id)) expect(publicationTypeById.get(record.id)).toBe(record.type);
+    }
+    for (const record of mappedProvenance) expect(publicationTypeById.get(record.id)).toBe(record.type);
     for (const record of mappedProvenance) {
       const sourceContent = read(record.source_file);
       const gitBlobSha = createHash("sha256").update(Buffer.concat([Buffer.from(`blob ${Buffer.byteLength(sourceContent)}\0`), Buffer.from(sourceContent, "utf8")])).digest("hex");
       expect(record.source_blob_sha).toBe(gitBlobSha);
       const sourceLineCount = sourceContent.split(/\r?\n/).length;
       expect(Object.keys(record.field_provenance).length).toBeGreaterThan(0);
-      for (const provenance of Object.values(record.field_provenance)) {
+      for (const [fieldPath, provenance] of Object.entries(record.field_provenance)) {
         expect(provenance.review_state).toBe("mapped");
         expect(provenance.source_range.start_line).toBeGreaterThan(0);
         expect(provenance.source_range.end_line).toBeGreaterThanOrEqual(provenance.source_range.start_line);
         expect(provenance.source_range.end_line).toBeLessThanOrEqual(sourceLineCount);
+        if (provenance.method === "structured-yaml-field") {
+          const fieldName = fieldPath.split(".").at(-1)?.replace(/\[\d+\]$/, "");
+          const mappedLines = sourceContent.split(/\r?\n/).slice(
+            provenance.source_range.start_line - 1,
+            provenance.source_range.end_line,
+          ).join("\n");
+          expect(mappedLines, record.id + ":" + fieldPath).toMatch(
+            new RegExp("^\\s*" + fieldName + ":", "m"),
+          );
+        }
       }
     }
     expect(traceability.publication_reconciliation.historical_traceability_records_not_in_publication).toHaveLength(1);
