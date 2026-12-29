@@ -99,7 +99,7 @@
   border-color: var(--ds-semantic-color-circuit);
 }
 
-.trip-bases--route--carousel .trip-base__heading {
+.trip-bases--route--carousel .trip-base__topline {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
