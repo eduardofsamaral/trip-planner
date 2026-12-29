@@ -12,9 +12,11 @@ interface Props {
   details: [string, unknown][];
   titleFor: (key: string) => string;
   plainLines: (value: unknown) => string[];
+  profile: string;
+  mealPeriod?: string;
 }
 
-const { item, category, images, priority, summary, details, titleFor, plainLines } = Astro.props;
+const { item, category, images, priority, summary, details, titleFor, plainLines, profile, mealPeriod } = Astro.props;
 
 const sections = item.sections ?? {};
 const categoryLabels: Record<string, string> = {
@@ -104,9 +106,24 @@ const imageCredit = [image?.credit, image?.license]
 
     {summary && <p class="food-card__lead">{summary}</p>}
 
-    {sections.context && (
-      <div class="food-card__facts">
-        <Chip label="Contexto" value={plainLines(sections.context).join(" ")} />
+    {(profile || mealPeriod) && (
+      <div class="food-card__facts" data-testid="food-facts">
+        {profile && (
+          <Chip
+            value={profile}
+            icon="/trip-planner/assets/icons/utensils.svg"
+            ariaLabel={`Perfil culinário: ${profile}`}
+            testId="food-profile-chip"
+          />
+        )}
+        {mealPeriod && (
+          <Chip
+            value={mealPeriod}
+            icon="/trip-planner/assets/icons/meal-time.svg"
+            ariaLabel={`Momento de consumo: ${mealPeriod}`}
+            testId="food-meal-period-chip"
+          />
+        )}
       </div>
     )}
 
