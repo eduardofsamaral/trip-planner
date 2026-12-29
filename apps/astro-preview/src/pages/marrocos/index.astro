@@ -92,16 +92,12 @@ const cityBasePanels = bases.map((base) => {
 });
 const basePlaceIds = new Set(bases.flatMap((base) => base.places.map((place) => place.id)));
 const circuitStopPlaceIds = new Set(
-  (circuit?.places ?? [])
-    .filter((place) => !basePlaceIds.has(place.id))
-    .map((place) => place.id),
+  (circuit?.places ?? []).filter((place) => !basePlaceIds.has(place.id)).map((place) => place.id),
 );
 const circuitEditorialItems = editorialItems.filter(
   (item) =>
     item.type === "AttractionEditorial" &&
-    refsOf(item).some(
-      (ref) => ref.type === "Place" && circuitStopPlaceIds.has(ref.id),
-    ),
+    refsOf(item).some((ref) => ref.type === "Place" && circuitStopPlaceIds.has(ref.id)),
 );
 const excursionCardItems = dayTrips.map((group) => {
   const base = bases.find((candidate) => candidate.id === group.parentGroupId);
@@ -595,7 +591,11 @@ const cultureSafetyTopics = domainRecords
                       description={circuit.description}
                       routeLabel={circuit.routeLabel}
                     />
-                    <div class="itinerary-circuit" data-testid="itinerary-circuit-details" data-circuit-id={circuit.id}>
+                    <div
+                      class="itinerary-circuit"
+                      data-testid="itinerary-circuit-details"
+                      data-circuit-id={circuit.id}
+                    >
                       <section class="circuit-route-path" aria-label="Sequência do circuito">
                         <div class="circuit-route-path__heading">
                           <div>
@@ -615,43 +615,69 @@ const cultureSafetyTopics = domainRecords
                               data-route-node={place.id}
                               data-route-kind={basePlaceIds.has(place.id) ? "base" : "stop"}
                             >
-                              <span class="circuit-route-path__number">{basePlaceIds.has(place.id) ? (index === 0 ? "A" : "D") : String(index).padStart(2, "0")}</span>
+                              <span class="circuit-route-path__number">
+                                {basePlaceIds.has(place.id)
+                                  ? index === 0
+                                    ? "A"
+                                    : "D"
+                                  : String(index).padStart(2, "0")}
+                              </span>
                               <strong>{place.name}</strong>
-                              <small>{basePlaceIds.has(place.id) ? "Cidade-base de origem/destino" : "Parada do circuito"}</small>
+                              <small>
+                                {basePlaceIds.has(place.id)
+                                  ? "Cidade-base de origem/destino"
+                                  : "Parada do circuito"}
+                              </small>
                             </li>
                           ))}
                         </ol>
                       </section>
-                      <section class="itinerary-circuit__stops" aria-labelledby="circuit-stops-title" data-testid="circuit-stops">
+                      <section
+                        class="itinerary-circuit__stops"
+                        aria-labelledby="circuit-stops-title"
+                        data-testid="circuit-stops"
+                      >
                         <header>
                           <div>
-                            <p class="itinerary-circuit__eyebrow">Experiências ao longo do percurso</p>
+                            <p class="itinerary-circuit__eyebrow">
+                              Experiências ao longo do percurso
+                            </p>
                             <h4 id="circuit-stops-title">Paradas e atrações</h4>
                           </div>
                         </header>
                         <ol class="itinerary-circuit__stop-list">
-                          {circuit.places.filter((place) => !basePlaceIds.has(place.id)).map((place, index) => (
-                            <li class="circuit-stop" data-testid="circuit-stop" data-stop-id={place.id}>
-                              <header class="circuit-stop__header">
-                                <div class="circuit-stop__identity">
-                                  <span class="circuit-stop__eyebrow">Parada {String(index + 1).padStart(2, "0")}</span>
-                                  <h4>{place.name}</h4>
+                          {circuit.places
+                            .filter((place) => !basePlaceIds.has(place.id))
+                            .map((place, index) => (
+                              <li
+                                class="circuit-stop"
+                                data-testid="circuit-stop"
+                                data-stop-id={place.id}
+                              >
+                                <header class="circuit-stop__header">
+                                  <div class="circuit-stop__identity">
+                                    <span class="circuit-stop__eyebrow">
+                                      Parada {String(index + 1).padStart(2, "0")}
+                                    </span>
+                                    <h4>{place.name}</h4>
+                                  </div>
+                                </header>
+                                <div class="circuit-stop__attractions">
+                                  <EditorialSections
+                                    items={circuitEditorialItems.filter((item) =>
+                                      refsOf(item).some(
+                                        (ref) => ref.type === "Place" && ref.id === place.id,
+                                      ),
+                                    )}
+                                    domainRecords={domainRecords}
+                                    media={media as Array<Record<string, any>>}
+                                    budgetItems={budgetItems as Array<Record<string, any>>}
+                                    sections={publicationPlan.sections}
+                                    compactCityHeader={true}
+                                  />
                                 </div>
-                              </header>
-                              <div class="circuit-stop__attractions">
-                                <EditorialSections
-                                  items={circuitEditorialItems.filter((item) =>
-                                    refsOf(item).some((ref) => ref.type === "Place" && ref.id === place.id)
-                                  )}
-                                  domainRecords={domainRecords}
-                                  media={media as Array<Record<string, any>>}
-                                  budgetItems={budgetItems as Array<Record<string, any>>}
-                                  sections={publicationPlan.sections}
-                                  compactCityHeader={true}
-                                />
-                              </div>
-                            </li>
-                          ))}
+                              </li>
+                            ))}
                         </ol>
                       </section>
                     </div>
