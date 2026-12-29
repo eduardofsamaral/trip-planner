@@ -78,7 +78,6 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 #### StayCard — hospedagem
 - **Natureza:** componente de domínio.
 - **Estado e referência:** implementação própria em `_includes/trip/stay-card.html`.
-- **Separação Astro/Liquid:** `Stay.astro`/`Stay.css` é a implementação Astro; `stay-evidence` e `stay-territory-sources` são detalhes editoriais do inventário legado em `trips/egito.md`, não classes do componente Astro. Seus estilos permanecem em `assets/main.scss` e não devem ser reintroduzidos em `editorial-contracts.css`.
 - **Finalidade/contexto:** apresentar e comparar opções de hospedagem.
 - **Estrutura e hierarquia:** imagem/fallback; nome e área; canais oficiais; classificação de pesquisa; avaliação e adequação; chips de preço/localização/acomodação; fatos e condições; detalhes complementares.
 - **Dados e variações:** propriedade, área, fontes, links, avaliação, quantidade/data de avaliações, adequação, prioridade, estados independentes de evidência/cotação/elegibilidade, notas de pesquisa e notas explicativas de preço/localização/acomodação, exibidas fora dos Chips, além de preço, localização, quarto, condições, privacidade e detalhes. A API semântica é definida em `docs/Contratos_Semanticos_Componentes.md`; campos posicionais ou status genérico não são válidos.
@@ -382,7 +381,6 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 #### PracticalInfoCard — orientação prática por tema
 - **Natureza:** componente de domínio reutilizável.
 - **Estado e referência:** implementado em _includes/trip/practical-info-card.html; classe-base .practical-card.
-- **Separação Astro/Liquid:** atualmente é um include Liquid, sem implementação/consumidor Astro correspondente. `.practical-grid`, `.practical-card` e `.practical-safety` permanecem em `assets/main.scss`; não pertencem à folha global Astro.
 - **Finalidade/contexto:** agrupar orientação prática acionável sobre cultura, segurança, saúde, acessibilidade, leis e contingências.
 - **API:** title e content_html obrigatórios; icon opcional e decorativo. O conteúdo é preparado pelo chamador; o componente controla moldura e hierarquia. O título usa heading H4 no nível de seção em que o componente é inserido.
 - **Composição:** usar em coleção/grade temática; não fragmentar cada parágrafo em card nem usar para conteúdo de alerta.
@@ -565,6 +563,17 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Limites:** não repetir descrição narrativa das cidades, nem apresentar preços detalhados, horários específicos, endereços de hospedagem, explicações de atrações ou instruções extensas. Não inferir dados, estado de reserva ou disponibilidade.
 - **Comparações:** IntercityRoute não compara alternativas. Alternativas, custos e condições detalhadas permanecem em Execução → Transportes e usam TransportComparison (#513), conforme a #516.
 - **Responsabilidade:** a composição resolve referências e evidências; o componente apenas apresenta a sequência, sem consultar fontes nem calcular durações/distâncias. Preservar a ordem e a leitura responsiva/acessível em mobile.
+
+### IntercityTransportSection — cards de deslocamentos entre cidades-base
+
+- **Implementação Astro:** `apps/astro-preview/src/components/IntercityTransportSection/IntercityTransportSection.astro`.
+- **Estilos:** `IntercityTransportSection.css`, importado pelo próprio componente.
+- **Responsabilidade:** apresentar a sequência operacional de RouteStage em cards compactos na seção Execução → Transportes; associar um TransportLeg somente quando origem e destino coincidirem com o trecho.
+- **Dados apresentados:** modalidade, certeza, operador, duração com escopo explícito, distância, custo com moeda/escopo e nota operacional. Todos os campos operacionais além da rota são opcionais e omitidos quando não existem dados estruturados.
+- **Duração:** duration_minutes só é aceito junto de duration_scope (segment ou door_to_door). Nunca apresentar duração sem escopo.
+- **Limites:** não estima duração, distância ou custo; não escolhe modalidade; não infere reserva, disponibilidade ou frequência; não transforma RouteStage.notes em alternativas estruturadas. Alternativas comparáveis devem usar TransportComparison quando existirem como opções de domínio equivalentes.
+- **Estado do piloto Egito:** os dois TransportLegs atuais são sugestões de voos domésticos sem duração, operador, distância ou custo estruturados. As alternativas Aswan–Luxor permanecem como nota do RouteStage, sem modalidade escolhida. Os cards omitem métricas ausentes; o bloco de voos internacionais não é exibido enquanto não houver dados estruturados para esse grupo.
+- **Acessibilidade/responsividade:** sequência de headings H3/H4/H5, ícones decorativos ocultos, grid responsivo e uma coluna em mobile.
 
 ### VisitCard e comparação de transporte integrada
 
