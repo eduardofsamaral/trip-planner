@@ -49,7 +49,7 @@ records:
           - id: climate
             title: Conforto térmico
             icon: sunrise.svg
-            summary: Cairo: 20/10 °C em fevereiro e 23/12 °C em março; Luxor: 25/8 °C e 30/12 °C; Aswan: 25/11 °C e 29/15 °C (máxima/mínima média).
+            summary: "Cairo: 20/10 °C em fevereiro e 23/12 °C em março; Luxor: 25/8 °C e 30/12 °C; Aswan: 25/11 °C e 29/15 °C (máxima/mínima média)."
             basis: Normais climatológicas WMO/EMA de 1981–2010; médias históricas, não previsão.
             status: neutral
             evidence_refs:
@@ -84,7 +84,7 @@ records:
           - id: climate
             title: Conforto térmico
             icon: sunrise.svg
-            summary: Cairo: 25/15 °C; Luxor: 29/12 °C; Aswan: 29/16 °C (máxima/mínima média).
+            summary: "Cairo: 25/15 °C; Luxor: 29/12 °C; Aswan: 29/16 °C (máxima/mínima média)."
             basis: Normais climatológicas WMO/EMA de 1981–2010; médias históricas, não previsão.
             status: neutral
             evidence_refs:
