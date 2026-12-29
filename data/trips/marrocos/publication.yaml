@@ -3,7 +3,7 @@
   "trip_id": "morocco-2027",
   "scope": "editorial",
   "inventory_status": "complete",
-  "inventory_note": "As 28 fichas editoriais públicas previstas estão migradas com referências tipadas e proveniência: quatro CityEditorial, 17 AttractionEditorial, duas FoodEditorial, uma RestaurantEditorial e quatro RegionEditorial. Transporte, preparação, voos, valores variáveis, operadores e contatos sujeitos a atualização continuam identificados como dados operacionais a reconfirmar; a conclusão do inventário editorial não equivale a reserva ou confirmação operacional.",
+  "inventory_note": "As 28 fichas editoriais públicas previstas estão migradas com referências tipadas e proveniência. Foram também estruturados três blocos públicos de preparação (cultura, etiqueta e segurança), além de visto, contatos de emergência e comparações de transporte. Dados operacionais, horários, valores variáveis, operadores e contatos sujeitos a atualização continuam identificados como referências a reconfirmar; a conclusão do inventário editorial não equivale a reserva ou confirmação operacional.",
   "sections": [
     {
       "id": "city-context",
@@ -489,6 +489,47 @@
             "scope": "trip",
             "type": "RegionEditorial",
             "id": "morocco-2027:editorial:region-casablanca"
+          }
+        }
+      ]
+    },
+    {
+      "id": "preparation",
+      "title": "Preparação, cultura e segurança",
+      "sequence": 6,
+      "content_type": "NarrativeBlock",
+      "units": [
+        {
+          "id": "culture",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "NarrativeBlock",
+            "id": "morocco-2027:narrative-block:culture"
+          }
+        },
+        {
+          "id": "etiquette",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "NarrativeBlock",
+            "id": "morocco-2027:narrative-block:etiquette"
+          }
+        },
+        {
+          "id": "safety",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "NarrativeBlock",
+            "id": "morocco-2027:narrative-block:safety"
           }
         }
       ]
