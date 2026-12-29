@@ -1,4 +1,5 @@
 ---
+import ComparisonCard from "../ComparisonCard/ComparisonCard.astro";
 import ClassificationBadge from "../ClassificationBadge/ClassificationBadge.astro";
 import "./RegionCard.css";
 
@@ -39,66 +40,62 @@ const rolePresentation: Record<
 const presentation = rolePresentation[role];
 ---
 
-<article
-  class="astro-region-card"
-  data-testid="region-card"
-  data-region-id={id}
-  data-region-role={role}
+<ComparisonCard
+  className="astro-region-card"
+  ariaLabel={name}
+  testId="region-card"
+  dataAttributes={{ "data-region-id": id, "data-region-role": role }}
 >
-  <div class="astro-region-card__media">
+  <figure slot="media" class="astro-region-card__figure">
     {image ? (
-      <figure class="astro-region-card__figure">
-        <img src={image.src} alt={image.alt} loading="lazy" />
-        {image.credit && <figcaption>{image.credit}</figcaption>}
-      </figure>
+      <img src={image.src} alt={image.alt} loading="lazy" />
     ) : (
       <div class="astro-region-card__placeholder" aria-hidden="true">
         <span aria-hidden="true">◇</span>
       </div>
     )}
+    {image?.credit && <figcaption>{image.credit}</figcaption>}
+  </figure>
+
+  <div slot="eyebrow" class="astro-region-card__eyebrow">
+    <p class="astro-region-card__area">{area || "Área não especificada"}</p>
+    {presentation && <ClassificationBadge label={presentation.label} tone={presentation.tone} />}
   </div>
 
-  <div class="astro-region-card__content">
-    <div class="astro-region-card__eyebrow">
-      <p class="astro-region-card__area">{area || "Área não especificada"}</p>
-      {presentation && <ClassificationBadge label={presentation.label} tone={presentation.tone} />}
-    </div>
+  <header slot="heading" class="astro-region-card__header">
+    <h3>{name}</h3>
+  </header>
 
-    <header class="astro-region-card__header">
-      <h3>{name}</h3>
-    </header>
+  <p slot="summary" class="astro-region-card__profile">{profile || "\u00a0"}</p>
+  <p slot="summary" class="astro-region-card__summary">{summary || "\u00a0"}</p>
 
-    <p class="astro-region-card__profile">{profile || "\u00a0"}</p>
-    <p class="astro-region-card__summary">{summary || "\u00a0"}</p>
+  {(access || convenience || tradeoff) && (
+    <dl class="astro-region-card__facts">
+      {access && (
+        <div class="astro-region-card__fact">
+          <dt>Acesso</dt>
+          <dd>{access}</dd>
+        </div>
+      )}
+      {convenience && (
+        <div class="astro-region-card__fact">
+          <dt>Conveniência</dt>
+          <dd>{convenience}</dd>
+        </div>
+      )}
+      {tradeoff && (
+        <div class="astro-region-card__fact astro-region-card__fact--tradeoff">
+          <dt>Limitação</dt>
+          <dd>{tradeoff}</dd>
+        </div>
+      )}
+    </dl>
+  )}
 
-    {(access || convenience || tradeoff) && (
-      <dl class="astro-region-card__facts">
-        {access && (
-          <div class="astro-region-card__fact">
-            <dt>Acesso</dt>
-            <dd>{access}</dd>
-          </div>
-        )}
-        {convenience && (
-          <div class="astro-region-card__fact">
-            <dt>Conveniência</dt>
-            <dd>{convenience}</dd>
-          </div>
-        )}
-        {tradeoff && (
-          <div class="astro-region-card__fact astro-region-card__fact--tradeoff">
-            <dt>Limitação</dt>
-            <dd>{tradeoff}</dd>
-          </div>
-        )}
-      </dl>
-    )}
-
-    {details && (
-      <details class="astro-region-card__details">
-        <summary>Mais detalhes da região</summary>
-        <p>{details}</p>
-      </details>
-    )}
-  </div>
-</article>
+  {details && (
+    <details class="astro-region-card__details">
+      <summary>Mais detalhes da região</summary>
+      <p>{details}</p>
+    </details>
+  )}
+</ComparisonCard>
