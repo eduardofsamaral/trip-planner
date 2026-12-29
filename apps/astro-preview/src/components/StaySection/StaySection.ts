@@ -24,10 +24,14 @@ document.querySelectorAll<HTMLElement>('[data-testid="stay-carousel"]').forEach(
   const cardEnd = (card: HTMLElement) => cardStart(card) + card.getBoundingClientRect().width;
 
   const update = () => {
-    const max = viewport.scrollWidth - viewport.clientWidth;
-    previous.disabled = viewport.scrollLeft <= 1;
-    next.disabled = viewport.scrollLeft >= max - 1;
-    controls?.classList.toggle("is-scrollable", max > 1);
+    const current = viewport.scrollLeft;
+    const visibleEnd = current + viewport.clientWidth;
+    const hasPrevious = cards.some((card) => cardStart(card) < current - 1);
+    const hasNext = cards.some((card) => cardEnd(card) > visibleEnd + 1);
+
+    previous.disabled = !hasPrevious;
+    next.disabled = !hasNext;
+    controls?.classList.toggle("is-scrollable", hasPrevious || hasNext);
   };
 
   previous.addEventListener("click", () => {
