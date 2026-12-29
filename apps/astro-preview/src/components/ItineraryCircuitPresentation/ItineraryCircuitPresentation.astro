@@ -2,8 +2,13 @@
 import "./ItineraryCircuitPresentation.css";
 import EditorialSections from "../EditorialSections.astro";
 
-interface CircuitPlace { id: string; name: string; }
-interface EditorialItem { subject_refs?: Array<{ type: string; id: string }>; }
+interface CircuitPlace {
+  id: string;
+  name: string;
+}
+interface EditorialItem {
+  subject_refs?: Array<{ type: string; id: string }>;
+}
 interface Props {
   id: string;
   title: string;
@@ -16,13 +21,31 @@ interface Props {
   budgetItems: Array<Record<string, any>>;
   sections: Array<Record<string, any>>;
 }
-const { id, title, durationLabel, places, basePlaceIds, editorialItems, domainRecords, media, budgetItems, sections } = Astro.props as Props;
+const {
+  id,
+  title,
+  durationLabel,
+  places,
+  basePlaceIds,
+  editorialItems,
+  domainRecords,
+  media,
+  budgetItems,
+  sections,
+} = Astro.props as Props;
 const baseIds = new Set(basePlaceIds);
 const routeStops = places.filter((place) => !baseIds.has(place.id));
-const editorialForPlace = (placeId: string) => editorialItems.filter((item) =>
-  (item.subject_refs ?? []).some((ref) => ref.type === "Place" && ref.id === placeId));
+const editorialForPlace = (placeId: string) =>
+  editorialItems.filter((item) =>
+    (item.subject_refs ?? []).some((ref) => ref.type === "Place" && ref.id === placeId),
+  );
 ---
-<div class="itinerary-circuit-presentation" data-testid="itinerary-circuit-details" data-circuit-id={id}>
+
+<div
+  class="itinerary-circuit-presentation"
+  data-testid="itinerary-circuit-details"
+  data-circuit-id={id}
+>
   <section class="itinerary-circuit-presentation__route" aria-label="Sequência do circuito">
     <div class="itinerary-circuit-presentation__route-heading">
       <div>
