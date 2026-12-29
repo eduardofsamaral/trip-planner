@@ -47,6 +47,12 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(12);
     expect(records.filter((record) => record.type === "TransportLeg")).toHaveLength(3);
     expect(records.filter((record) => record.type === "SeasonalComparison")).toHaveLength(1);
+    const comparison = records.find((record) => record.type === "SeasonalComparison")!;
+    const periods = comparison.periods as Array<{ criteria: Array<{ id: string }> }>;
+    expect(periods).toHaveLength(2);
+    expect(periods[0]!.criteria.map((criterion) => criterion.id)).toEqual(
+      periods[1]!.criteria.map((criterion) => criterion.id),
+    );
     expect(records.find((record) => record.id === "egypt-2027:transport-leg:aswan-luxor")?.mode).toBe("transfer");
     expect(records.filter((record) => record.type === "Excursion")).toHaveLength(3);
     expect(records.filter((record) => record.type === "CityEditorial")).toHaveLength(3);
