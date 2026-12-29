@@ -1,17 +1,31 @@
 .astro-classification-badge {
   display: inline-flex;
+  flex: 0 1 auto;
   align-items: center;
   justify-content: center;
+  min-width: 0;
   max-width: 100%;
   padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-neutral);
   border-radius: var(--ds-semantic-radius-pill);
-  color: var(--ds-semantic-color-text-secondary);
-  background: var(--ds-semantic-color-surface-soft);
+  color: var(--ds-semantic-color-text-neutral);
+  background: var(--ds-semantic-color-surface-neutral);
+  font-family: var(--ds-semantic-font-family-body);
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-semibold);
+  letter-spacing: normal;
   line-height: var(--ds-semantic-line-height-compact);
+  text-align: center;
+  text-transform: none;
+  white-space: normal;
   overflow-wrap: anywhere;
+  flex-wrap: wrap;
+}
+
+.astro-classification-badge--neutral {
+  border-color: var(--ds-semantic-color-border-neutral);
+  color: var(--ds-semantic-color-text-neutral);
+  background: var(--ds-semantic-color-surface-neutral);
 }
 
 .astro-classification-badge--positive {
@@ -22,18 +36,30 @@
 
 .astro-classification-badge--warning {
   border-color: var(--ds-semantic-color-border-warning);
-  color: var(--ds-semantic-color-text-warning-strong);
+  color: var(--ds-semantic-color-text-warning);
   background: var(--ds-semantic-color-surface-warning);
 }
 
 .astro-classification-badge--info {
-  border-color: var(--ds-semantic-color-border-strong);
-  color: var(--ds-semantic-color-accent-strong);
-  background: var(--ds-semantic-color-surface-soft);
+  border-color: var(--ds-semantic-color-border-info);
+  color: var(--ds-semantic-color-text-info);
+  background: var(--ds-semantic-color-surface-info);
 }
 
 .astro-classification-badge--danger {
   border-color: var(--ds-semantic-color-border-danger);
   color: var(--ds-semantic-color-text-danger);
   background: var(--ds-semantic-color-surface-danger);
+}
+
+.astro-classification-badge--emphasis {
+  border-color: var(--ds-semantic-color-border-priority-must-see);
+  color: var(--ds-semantic-color-text-priority-must-see);
+  background: var(--ds-semantic-color-surface-priority-must-see);
+}
+
+.astro-classification-badge--muted {
+  border-color: var(--ds-semantic-color-border-subtle);
+  color: var(--ds-semantic-color-text-secondary);
+  background: var(--ds-semantic-color-surface-soft);
 }
