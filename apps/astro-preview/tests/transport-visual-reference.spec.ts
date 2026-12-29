@@ -13,6 +13,31 @@ test("matches the issue 516 visual pattern for international and intercity trans
   await expect(flights.locator(".astro-transport-comparison__table")).toHaveCount(0);
   await expect(flights.locator(".international-flight-option--preferred")).toHaveCount(2);
 
+  const flightSurfaces = await flights.locator(".international-flights__leg").first().evaluate((panel) => {
+    const option = panel.querySelector(".international-flight-option") as HTMLElement;
+    const resolveToken = (name: string) => {
+      const probe = document.createElement("span");
+      probe.style.backgroundColor = `var(${name})`;
+      panel.append(probe);
+      const color = getComputedStyle(probe).backgroundColor;
+      probe.remove();
+      return color;
+    };
+    return {
+      panel: getComputedStyle(panel).backgroundColor,
+      option: getComputedStyle(option).backgroundColor,
+      soft: resolveToken("--ds-semantic-color-surface-soft"),
+      card: resolveToken("--ds-semantic-color-surface-card"),
+    };
+  });
+  expect(flightSurfaces.panel).toBe(flightSurfaces.soft);
+  expect(flightSurfaces.option).toBe(flightSurfaces.card);
+  const allFlightCardsUseCardSurface = await flights.locator(".international-flight-option").evaluateAll(
+    (cards) => cards.every((card) => getComputedStyle(card).backgroundColor === getComputedStyle(cards[0]).backgroundColor),
+  );
+  expect(allFlightCardsUseCardSurface).toBe(true);
+  expect(flightSurfaces.panel).not.toBe(flightSurfaces.option);
+
   const flightColumns = await flights.locator(".international-flights__grid").evaluate(
     (element) => getComputedStyle(element).gridTemplateColumns.split(" ").length,
   );
@@ -24,6 +49,31 @@ test("matches the issue 516 visual pattern for international and intercity trans
   await expect(intercity.locator('[data-presentation="cards"]')).toHaveCount(3);
   await expect(intercity.locator(".astro-transport-option-card")).toHaveCount(11);
   await expect(intercity.locator(".astro-transport-comparison__table")).toHaveCount(0);
+
+  const intercitySurfaces = await routes.first().evaluate((panel) => {
+    const option = panel.querySelector(".astro-transport-option-card") as HTMLElement;
+    const resolveToken = (name: string) => {
+      const probe = document.createElement("span");
+      probe.style.backgroundColor = `var(${name})`;
+      panel.append(probe);
+      const color = getComputedStyle(probe).backgroundColor;
+      probe.remove();
+      return color;
+    };
+    return {
+      panel: getComputedStyle(panel).backgroundColor,
+      option: getComputedStyle(option).backgroundColor,
+      soft: resolveToken("--ds-semantic-color-surface-soft"),
+      card: resolveToken("--ds-semantic-color-surface-card"),
+    };
+  });
+  expect(intercitySurfaces.panel).toBe(intercitySurfaces.soft);
+  expect(intercitySurfaces.option).toBe(intercitySurfaces.card);
+  const allIntercityCardsUseCardSurface = await intercity.locator(".astro-transport-option-card").evaluateAll(
+    (cards) => cards.every((card) => getComputedStyle(card).backgroundColor === getComputedStyle(cards[0]).backgroundColor),
+  );
+  expect(allIntercityCardsUseCardSurface).toBe(true);
+  expect(intercitySurfaces.panel).not.toBe(intercitySurfaces.option);
 
   const routeColumns = await intercity.locator(".intercity-transport__grid").evaluate(
     (element) => getComputedStyle(element).gridTemplateColumns.split(" ").length,

@@ -18,7 +18,7 @@
   padding: var(--ds-semantic-space-md);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-md);
-  background: var(--ds-semantic-color-surface-subtle);
+  background: var(--ds-semantic-color-surface-soft);
 }
 .intercity-transport-card .astro-transport-comparison {
   margin-block: 0;

@@ -42,7 +42,7 @@
 }
 .astro-transport-comparison__table thead th {
   color: var(--ds-semantic-color-text-secondary);
-  background: var(--ds-semantic-color-surface-subtle);
+  background: var(--ds-semantic-color-surface-soft);
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-semibold);
   white-space: nowrap;
@@ -208,10 +208,10 @@
 }
 .astro-transport-option-card--preferred {
   border-color: var(--ds-semantic-color-border-strong);
-  background: var(--ds-semantic-color-surface-success);
+  background: var(--ds-semantic-color-surface-card);
 }
 .astro-transport-option-card--low-priority {
-  background: var(--ds-semantic-color-surface-subtle);
+  background: var(--ds-semantic-color-surface-card);
 }
 .astro-transport-option-card__heading {
   display: grid;
@@ -225,7 +225,7 @@
   width: 2rem;
   height: 2rem;
   border-radius: var(--ds-semantic-radius-md);
-  background: var(--ds-semantic-color-surface-subtle);
+  background: var(--ds-semantic-color-surface-soft);
   font-size: var(--ds-semantic-font-size-lg);
 }
 .astro-transport-option-card__identity {
@@ -248,7 +248,7 @@
   padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-pill);
-  background: var(--ds-semantic-color-surface-subtle);
+  background: var(--ds-semantic-color-surface-soft);
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-semibold);
@@ -275,7 +275,7 @@
   min-width: 0;
   padding: var(--ds-semantic-space-sm);
   border-radius: var(--ds-semantic-radius-sm);
-  background: var(--ds-semantic-color-surface-subtle);
+  background: var(--ds-semantic-color-surface-soft);
 }
 .astro-transport-option-card__metrics dt {
   color: var(--ds-semantic-color-text-secondary);
