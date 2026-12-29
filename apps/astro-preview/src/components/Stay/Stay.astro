@@ -2,6 +2,7 @@
 import "./Stay.css";
 import EntityCard from "../EntityCard/EntityCard.astro";
 import InfoSection from "../InfoSection/InfoSection.astro";
+import ClassificationBadge from "../ClassificationBadge/ClassificationBadge.astro";
 
 interface Props {
   item: Record<string, any>;
@@ -54,14 +55,7 @@ const stayPriority = priority ?? classification("recommended");
 
         <div class="stay-card__labels">
           {stayPriority && (
-            <span
-              class:list={[
-                "atlas-classification-badge",
-                `atlas-classification-badge--${stayPriority.tone}`,
-              ]}
-            >
-              {stayPriority.label}
-            </span>
+            <ClassificationBadge label={stayPriority.label} tone={stayPriority.tone} />
           )}
         </div>
       </header>
