@@ -52,41 +52,47 @@ const presentation = rolePresentation[role];
     </figure>
   )}
 
-  {area && <p class="astro-region-card__area">{area}</p>}
+  <div class="astro-region-card__content">
+    <div class="astro-region-card__eyebrow">
+      {area && <p class="astro-region-card__area">{area}</p>}
+      {presentation && <ClassificationBadge label={presentation.label} tone={presentation.tone} />}
+    </div>
 
-  <header class="astro-region-card__header">
-    <h3>{name}</h3>
-    {presentation && <ClassificationBadge label={presentation.label} tone={presentation.tone} />}
-  </header>
+    <header class="astro-region-card__header">
+      <h3>{name}</h3>
+    </header>
 
-  {profile && <p class="astro-region-card__profile">{profile}</p>}
-  {summary && <p class="astro-region-card__summary">{summary}</p>}
+    {profile && <p class="astro-region-card__profile">{profile}</p>}
+    {summary && <p class="astro-region-card__summary">{summary}</p>}
 
-  <dl class="astro-region-card__facts">
-    {access && (
-      <div class="astro-region-card__fact">
-        <dt>Acesso</dt>
-        <dd>{access}</dd>
-      </div>
+    {(access || convenience || tradeoff) && (
+      <dl class="astro-region-card__facts">
+        {access && (
+          <div class="astro-region-card__fact">
+            <dt>Acesso</dt>
+            <dd>{access}</dd>
+          </div>
+        )}
+        {convenience && (
+          <div class="astro-region-card__fact">
+            <dt>Conveniência</dt>
+            <dd>{convenience}</dd>
+          </div>
+        )}
+        {tradeoff && (
+          <div class="astro-region-card__fact astro-region-card__fact--tradeoff">
+            <dt>Limitação</dt>
+            <dd>{tradeoff}</dd>
+          </div>
+        )}
+      </dl>
     )}
-    {convenience && (
-      <div class="astro-region-card__fact">
-        <dt>Conveniência</dt>
-        <dd>{convenience}</dd>
-      </div>
-    )}
-    {tradeoff && (
-      <div class="astro-region-card__fact astro-region-card__fact--tradeoff">
-        <dt>Limitação</dt>
-        <dd>{tradeoff}</dd>
-      </div>
-    )}
-  </dl>
 
-  {details && (
-    <details class="astro-region-card__details">
-      <summary>Mais detalhes da região</summary>
-      <p>{details}</p>
-    </details>
-  )}
+    {details && (
+      <details class="astro-region-card__details">
+        <summary>Mais detalhes da região</summary>
+        <p>{details}</p>
+      </details>
+    )}
+  </div>
 </article>
