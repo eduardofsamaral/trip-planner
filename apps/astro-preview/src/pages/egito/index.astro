@@ -827,7 +827,6 @@ type IntercityTransfer = {
   route?: string;
   icon?: string;
   facts?: Array<{ label: string; value: string }>;
-  compact?: boolean;
 };
 const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((group, index) => {
   const isConnection = group.groupType === "transit_connection";
@@ -862,7 +861,6 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
     route,
     ...(leg?.modeIcon ? { icon: leg.modeIcon } : {}),
     ...(leg?.facts.length ? { facts: leg.facts } : {}),
-    ...(stage.groupId ? { compact: true } : {}),
   };
   if (stage.groupId) {
     const circuit = itineraryCircuits.find((item) => item.id === stage.groupId);
