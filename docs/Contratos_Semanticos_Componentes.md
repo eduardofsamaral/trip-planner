@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 2.7  
+**Versão:** 2.8  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard possuem contratos semânticos explícitos e integrados ao ClassificationBadge.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -192,6 +192,10 @@ Não declarar conformidade além do escopo efetivamente integrado. Cada alteraç
 
 - **Identidade e sequência:** `RouteStage` determina a ordem geográfica e as referências de origem/destino; `TransportLeg` descreve o deslocamento associado. A associação é feita pelas referências explícitas, nunca pela posição coincidente de arrays.
 - **Campos opcionais de apresentação:** `operator`, `segment_duration_minutes`, `door_to_door_duration_minutes`, `duration_with_stops_min_minutes`, `duration_with_stops_max_minutes`, `intermediate_stops`, `distance_km` e `operational_alert`. A ausência de qualquer campo é válida e não gera placeholder.
+- **Paradas de passagem:** cada item de `intermediate_stops` pode declarar `sequence` e `visit_group_ref` para ligar uma parada a um `VisitGroup(group_type=passage_stop)`. A referência deve resolver um único Place e o grupo deve apontar para o circuito pai; não criar cidade-base ou pernoite implícito.
+- **Operação de transfer:** `pickup`, `dropoff`, `luggage_policy` e `confirmation_checklist` são campos opcionais estruturados. Eles descrevem o serviço planejado e o que falta confirmar; não inferir preço, operador, guia, permissões ou disponibilidade.
+- **Reserva/contratação:** `booking_status` distingue `not_booked`, `quote_requested`, `quote_received`, `contracted`, `ticketed` e `cancelled`. É independente de `certainty`: uma preferência ou estimativa não equivale a contratação.
+
 - **Duração com paradas:** `duration_with_stops_min_minutes` e `duration_with_stops_max_minutes` formam uma faixa estimada de serviço que inclui as paradas estruturadas em `intermediate_stops`. Exibir como “Duração estimada com paradas”; não chamar de condução pura nem de porta a porta quando o escopo completo não estiver comprovado. Ambos os limites exigem `certainty` e `evidence_refs`.
 - **Duração:** `segment_duration_minutes` representa somente o tempo embarcado/no veículo; `door_to_door_duration_minutes` representa o percurso completo entre hospedagens, incluindo acesso, espera, conexões e chegada. Se ambas existirem, apresentar porta a porta como principal e o trecho isolado como secundário, com rótulos distintos. Nunca derivar porta a porta de duração parcial.
 - **Compatibilidade:** `duration_minutes` e `duration_scope` são campos legados/transicionais. Quando `duration_scope` estiver ausente, não apresentar a duração no card; quando presente, mapear explicitamente para trecho ou porta a porta. Não remover nem invalidar registros legados nesta evolução.

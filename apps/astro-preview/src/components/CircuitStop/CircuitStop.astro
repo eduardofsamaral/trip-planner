@@ -1,0 +1,77 @@
+---
+import Attraction from "../Attraction/Attraction.astro";
+import "./CircuitStop.css";
+interface AttractionItem {
+  item: Record<string, any>;
+  images: Record<string, any>[];
+  priority?: Record<string, any>;
+  summary: string;
+  details: [string, unknown][];
+  sources: Array<{ label: string; url: string; status?: string; observedAt?: string }>;
+}
+interface Props {
+  item: {
+    id: string;
+    title: string;
+    notes?: string;
+    durationLabel?: string;
+    overnightCount?: number;
+    attractions: AttractionItem[];
+  };
+  sequence: number;
+  budgetItems: Record<string, any>[];
+}
+const { item, sequence, budgetItems } = Astro.props as Props;
+---
+
+<li class="circuit-stop" data-testid="circuit-stop" data-stop-id={item.id}>
+  <header class="circuit-stop__header">
+    <div class="circuit-stop__identity">
+      <span class="circuit-stop__eyebrow">
+        Parada {String(sequence).padStart(2, "0")} · passagem
+      </span>
+      <h4>{item.title}</h4>
+      {item.notes && <p>{item.notes}</p>}
+    </div>
+    <div class="circuit-stop__meta">
+      {item.durationLabel && <span class="circuit-stop__duration">{item.durationLabel}</span>}
+      <span class="circuit-stop__overnight">Sem pernoite</span>
+    </div>
+  </header>
+
+  <div class="circuit-stop__attractions">
+    {item.attractions.map((attraction) => (
+      <Attraction
+        item={attraction.item}
+        images={attraction.images}
+        priority={attraction.priority}
+        summary={attraction.summary}
+        details={attraction.details}
+        sources={attraction.sources}
+        titleTag="h5"
+        titleFor={(key) =>
+          ({
+            observation: "O que observar",
+            experience: "Percurso e experiência",
+            access_and_cost: "Acesso e custo",
+            opening_hours: "Horários",
+            precautions: "Cuidados",
+            itinerary_integration: "Integração ao roteiro",
+            best_visit_window: "Quando visitar",
+          })[key] ?? key.replaceAll("_", " ")
+        }
+        plainLines={(value) => {
+          if (typeof value === "string" && value.trim()) return [value];
+          if (Array.isArray(value))
+            return value.filter((entry) => typeof entry === "string" && entry.trim());
+          if (value && typeof value === "object")
+            return Object.entries(value)
+              .filter(([, entry]) => typeof entry === "string" && entry.trim())
+              .map(([key, entry]) => key.replaceAll("_", " ") + ": " + String(entry));
+          return [];
+        }}
+        budgetItems={budgetItems}
+      />
+    ))}
+  </div>
+</li>

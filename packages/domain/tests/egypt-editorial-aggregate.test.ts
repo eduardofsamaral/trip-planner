@@ -113,7 +113,7 @@ describe("Egypt typed editorial aggregate", () => {
     ]);
   });
 
-  it("publishes all 52 migrated Egypt editorial records, including three NarrativeBlock", () => {
+  it("publishes all 54 Egypt editorial records, including two circuit attraction fiches and three NarrativeBlock", () => {
     const loaded = loadEgypt();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -128,18 +128,18 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "complete",
-      publicEditorialUnitCount: 52,
-      migratedEditorialUnitCount: 52,
+      publicEditorialUnitCount: 54,
+      migratedEditorialUnitCount: 54,
       pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 52,
+      editorialRecordCount: 54,
     });
-    expect(publication.editorialItems).toHaveLength(52);
+    expect(publication.editorialItems).toHaveLength(54);
     expect(publication.editorialItems.every((record) => record.type.endsWith("Editorial") || record.type === "NarrativeBlock")).toBe(true);
     expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial", "RegionEditorial", "LocalTransportEditorial", "NarrativeBlock"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
       CityEditorial: 3,
-      AttractionEditorial: 11,
+      AttractionEditorial: 13,
       FoodEditorial: 6,
       RestaurantEditorial: 3,
       StayEditorial: 10,
@@ -574,11 +574,52 @@ describe("Egypt typed editorial aggregate", () => {
       ["egypt-2027:editorial:karnak", "must_see"],
       ["egypt-2027:editorial:luxor-temple", "must_see"],
       ["egypt-2027:editorial:valley-of-the-kings-and-hatshepsut", "must_see"],
+      ["egypt-2027:editorial:kom-ombo-temple", "must_see"],
+      ["egypt-2027:editorial:edfu-temple", "must_see"],
     ] as const;
     for (const [id, classification] of expected) {
       expect(find(id), id).toMatchObject({ type: "AttractionEditorial", classification });
     }
-    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(11);
+    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(13);
+
+    expect(find("egypt-2027:editorial:kom-ombo-temple")).toMatchObject({
+      type: "AttractionEditorial",
+      title: "Templo duplo de Sobek e Haroeris",
+      classification: "must_see",
+      subject_refs: [{ scope: "shared", type: "Place", id: "place:attraction:kom-ombo-temple" }],
+      typical_visit_duration: { minimum: 45, maximum: 75, unit: "minutes", scope: "on_site" },
+      cost_refs: [{ scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:kom-ombo-admission" }],
+    });
+    expect(find("egypt-2027:media-usage:kom-ombo-temple")).toMatchObject({
+      type: "MediaUsage", role: "hero", visibility: "public",
+      subject: { scope: "shared", type: "Place", id: "place:attraction:kom-ombo-temple" },
+    });
+    expect(find("egypt-2027:media-asset:kom-ombo-temple")).toMatchObject({
+      type: "MediaAsset", license: "CC BY-SA 2.0", credit: "Carole Raddato · CC BY-SA 2.0",
+    });
+    expect(find("egypt-2027:budget:kom-ombo-admission")).toMatchObject({
+      type: "BudgetItem", amount_min: 450, amount_max: 450, currency: "EGP", quantity: 2,
+      booking_status: "not_booked",
+    });
+    expect(find("egypt-2027:editorial:edfu-temple")).toMatchObject({
+      type: "AttractionEditorial",
+      title: "Templo de Hórus",
+      classification: "must_see",
+      subject_refs: [{ scope: "shared", type: "Place", id: "place:attraction:edfu-temple" }],
+      typical_visit_duration: { minimum: 1, maximum: 1.5, unit: "hours", scope: "on_site" },
+      cost_refs: [{ scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:edfu-admission" }],
+    });
+    expect(find("egypt-2027:media-usage:edfu-temple")).toMatchObject({
+      type: "MediaUsage", role: "hero", visibility: "public",
+      subject: { scope: "shared", type: "Place", id: "place:attraction:edfu-temple" },
+    });
+    expect(find("egypt-2027:media-asset:edfu-temple")).toMatchObject({
+      type: "MediaAsset", license: "CC BY 2.0", credit: "David Berkowitz · CC BY 2.0",
+    });
+    expect(find("egypt-2027:budget:edfu-admission")).toMatchObject({
+      type: "BudgetItem", amount_min: 550, amount_max: 550, currency: "EGP", quantity: 2,
+      booking_status: "not_booked",
+    });
 
     for (const id of [
       "place:attraction:cairo-citadel",
@@ -588,6 +629,8 @@ describe("Egypt typed editorial aggregate", () => {
       "place:attraction:luxor-temple",
       "place:attraction:valley-of-the-kings",
       "place:attraction:hatshepsut-temple",
+      "place:attraction:kom-ombo-temple",
+      "place:attraction:edfu-temple",
     ]) {
       expect(findShared(id), id).toMatchObject({ type: "Place", place_type: "attraction", country_code: "EG" });
     }

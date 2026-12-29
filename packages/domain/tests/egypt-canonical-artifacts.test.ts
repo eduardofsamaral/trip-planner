@@ -88,6 +88,49 @@ describe("Egypt committed canonical artifacts", () => {
     expect(loaded.dataset?.manifest.trip_id).toBe("egypt-2027");
     expect(loaded.dataset?.records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
     expect(loaded.dataset?.records.filter((record) => record.type === "TransportLeg")).toHaveLength(3);
+    const passageStops = loaded.dataset?.records.filter((record) =>
+      record.type === "VisitGroup" && record.group_type === "passage_stop",
+    ) ?? [];
+    expect(passageStops.map((record) => record.id)).toEqual([
+      "egypt-2027:visit-group:kom-ombo-passage-stop",
+      "egypt-2027:visit-group:edfu-passage-stop",
+    ]);
+    for (const stop of passageStops) {
+      expect(stop.overnight_count).toBe(0);
+      expect((stop.parent_group as { id:string }).id).toBe("egypt-2027:visit-group:aswan-luxor-circuit");
+      expect(stop.stage_refs).toEqual(expect.arrayContaining([
+        expect.objectContaining({ type:"RouteStage", id:"egypt-2027:route-stage:02" }),
+      ]));
+    }
+    const aswanLuxorLeg = loaded.dataset?.records.find((record) =>
+      record.type === "TransportLeg" && record.id === "egypt-2027:transport-leg:aswan-luxor",
+    );
+    expect(aswanLuxorLeg).toMatchObject({
+      booking_status: "not_booked",
+      pickup: "Retirada na hospedagem em Aswan.",
+      dropoff: "Desembarque na hospedagem em Luxor.",
+      duration_with_stops_min_minutes: 420,
+      duration_with_stops_max_minutes: 540,
+    });
+    expect(aswanLuxorLeg?.confirmation_checklist).toHaveLength(4);
+    expect(aswanLuxorLeg?.intermediate_stops).toEqual([
+      expect.objectContaining({
+        name:"Kom Ombo",
+        sequence:1,
+        visit_group_ref:expect.objectContaining({type:"VisitGroup",id:"egypt-2027:visit-group:kom-ombo-passage-stop"}),
+      }),
+      expect.objectContaining({
+        name:"Edfu",
+        sequence:2,
+        visit_group_ref:expect.objectContaining({type:"VisitGroup",id:"egypt-2027:visit-group:edfu-passage-stop"}),
+      }),
+    ]);
+    const circuitAttractions = loaded.dataset?.records.filter((record) =>
+      record.type === "AttractionEditorial" &&
+      ["egypt-2027:editorial:kom-ombo-temple","egypt-2027:editorial:edfu-temple"].includes(record.id),
+    ) ?? [];
+    expect(circuitAttractions).toHaveLength(2);
+    expect(circuitAttractions.every((record) => Array.isArray(record.media_refs) && record.media_refs.length === 1)).toBe(true);
     const transportGroups = loaded.dataset?.records.filter((record) => record.type === "TransportOptionGroup") ?? [];
     expect(transportGroups.map((record) => record.id)).toEqual(expect.arrayContaining([
       "egypt-2027:transport-option-group:international-outbound",
@@ -119,16 +162,20 @@ describe("Egypt committed canonical artifacts", () => {
     expect(summaries).toHaveLength(1);
     const summary = summaries[0]!;
     expect(summary.status).toBe("complete");
-    expect(summary.amount_min).toBe(37222);
-    expect(summary.amount_max).toBe(53832);
+    expect(summary.amount_min).toBe(37453);
+    expect(summary.amount_max).toBe(54063);
     expect(summary.party_size).toBe(2);
     const publishedBudgetIds = [
       ...((summary.included_item_refs as Array<{ id: string }>).map((reference) => reference.id)),
       ...((summary.optional_item_refs as Array<{ id: string }>).map((reference) => reference.id)),
     ];
-    expect(publishedBudgetIds).toHaveLength(26);
-    expect(new Set(publishedBudgetIds).size).toBe(26);
-    expect(budgetItems.filter((record) => publishedBudgetIds.includes(record.id))).toHaveLength(26);
+    expect(publishedBudgetIds).toHaveLength(28);
+    expect(new Set(publishedBudgetIds).size).toBe(28);
+    expect(budgetItems.filter((record) => publishedBudgetIds.includes(record.id))).toHaveLength(28);
+    expect(publishedBudgetIds).toEqual(expect.arrayContaining([
+      "egypt-2027:budget:kom-ombo-admission",
+      "egypt-2027:budget:edfu-admission",
+    ]));
     expect(budgetItems.some((record) => record.category === "trip_total")).toBe(false);
     const includedItems = budgetItems.filter((record) =>
       (summary.included_item_refs as Array<{ id: string }>).some((reference) => reference.id === record.id),

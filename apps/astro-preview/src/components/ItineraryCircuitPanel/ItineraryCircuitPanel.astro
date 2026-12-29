@@ -1,0 +1,111 @@
+---
+import CircuitStop from "../CircuitStop/CircuitStop.astro";
+import CircuitTransportDetails from "../CircuitTransportDetails/CircuitTransportDetails.astro";
+import "./ItineraryCircuitPanel.css";
+type CircuitEvidence = {
+  id: string;
+  claim?: string;
+  notes?: string;
+  status?: string;
+  observedAt?: string;
+  sources: string[];
+};
+type CircuitAttraction = {
+  item: Record<string, any>;
+  images: Record<string, any>[];
+  priority?: Record<string, any>;
+  summary: string;
+  details: [string, unknown][];
+  sources: Array<{ label: string; url: string; status?: string; observedAt?: string }>;
+};
+type CircuitStop = {
+  id: string;
+  title: string;
+  notes?: string;
+  durationLabel?: string;
+  overnightCount?: number;
+  attractions: CircuitAttraction[];
+};
+interface Props {
+  circuit: { id: string };
+  origin: string;
+  destination: string;
+  stops: CircuitStop[];
+  transportLeg: Record<string, any>;
+  transportEvidence: CircuitEvidence[];
+  budgetItems: Record<string, any>[];
+}
+const { circuit, origin, destination, stops, transportLeg, transportEvidence, budgetItems } =
+  Astro.props as Props;
+const routeNodes = [
+  { id: "origin", label: origin, kind: "base", meta: "Hospedagem e retirada" },
+  ...stops.map((stop) => ({
+    id: stop.id,
+    label: stop.title,
+    kind: "stop",
+    meta: stop.durationLabel ?? "Parada de visita",
+  })),
+  { id: "destination", label: destination, kind: "base", meta: "Hospedagem e chegada" },
+];
+---
+
+<section
+  class="itinerary-circuit"
+  data-testid="itinerary-circuit-details"
+  data-circuit-id={circuit.id}
+>
+  <section class="circuit-route-path" aria-label="Sequência do circuito">
+    <div class="circuit-route-path__heading">
+      <div>
+        <p class="circuit-route-path__eyebrow">Percurso do dia</p>
+        <h4>
+          {origin} → {destination}
+        </h4>
+      </div>
+      <span>{stops.length} paradas de visita · sem pernoites intermediários</span>
+    </div>
+    <ol class="circuit-route-path__nodes" data-testid="circuit-route-path">
+      {routeNodes.map((node, index) => (
+        <li
+          class:list={[
+            "circuit-route-path__node",
+            node.kind === "base" && "circuit-route-path__node--base",
+            node.kind === "stop" && "circuit-route-path__node--stop",
+          ]}
+          data-route-node={node.id}
+          data-route-kind={node.kind}
+        >
+          <span class="circuit-route-path__number">
+            {node.kind === "base" ? (index === 0 ? "A" : "L") : String(index).padStart(2, "0")}
+          </span>
+          <strong>{node.label}</strong>
+          <small>{node.meta}</small>
+        </li>
+      ))}
+    </ol>
+  </section>
+
+  <section
+    class="itinerary-circuit__stops"
+    aria-labelledby="circuit-stops-title"
+    data-testid="circuit-stops"
+  >
+    <header>
+      <div>
+        <p class="itinerary-circuit__eyebrow">Experiências ao longo do percurso</p>
+        <h4 id="circuit-stops-title">Paradas e atrações</h4>
+      </div>
+      <p>
+        As visitas acontecem durante o deslocamento; Kom Ombo e Edfu não são cidades-base e não
+        acrescentam noites.
+      </p>
+    </header>
+    <ol class="itinerary-circuit__stop-list">
+      {stops.map((stop, index) => (
+        <CircuitStop item={stop} sequence={index + 1} budgetItems={budgetItems} />
+      ))}
+    </ol>
+  </section>
+
+  <CircuitTransportDetails leg={transportLeg} evidence={transportEvidence} />
+</section>

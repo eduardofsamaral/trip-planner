@@ -8,8 +8,8 @@ records:
     duration_nights: 13
     base_currency: BRL
     status: complete
-    amount_min: 37222
-    amount_max: 53832
+    amount_min: 37453
+    amount_max: 54063
     contingency_percent: 10
     included_item_refs:
       - scope: trip
@@ -69,6 +69,12 @@ records:
       - scope: trip
         type: BudgetItem
         id: egypt-2027:budget:abu-simbel-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:kom-ombo-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:edfu-admission
     optional_item_refs:
       - scope: trip
         type: BudgetItem
@@ -637,3 +643,42 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:saqqara-admission
+
+  - id: egypt-2027:budget:kom-ombo-admission
+    type: BudgetItem
+    label: Templo de Kom Ombo · adulto estrangeiro
+    amount_min: 450
+    amount_max: 450
+    currency: EGP
+    cost_scope: per_person
+    quantity: 2
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:kom-ombo-temple
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:edfu-kom-ombo-visit-hours
+    booking_status: not_booked
+  - id: egypt-2027:budget:edfu-admission
+    type: BudgetItem
+    label: Templo de Hórus em Edfu · adulto estrangeiro
+    amount_min: 550
+    amount_max: 550
+    currency: EGP
+    cost_scope: per_person
+    quantity: 2
+    certainty: fact
+    category: attraction_admission
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:edfu-temple
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:edfu-kom-ombo-visit-hours
+    booking_status: not_booked

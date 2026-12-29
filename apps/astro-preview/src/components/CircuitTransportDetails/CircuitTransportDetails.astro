@@ -1,0 +1,141 @@
+---
+import "./CircuitTransportDetails.css";
+type Evidence = {
+  id: string;
+  claim?: string;
+  notes?: string;
+  status?: string;
+  observedAt?: string;
+  sources: string[];
+};
+interface Props {
+  leg: Record<string, any>;
+  evidence: Evidence[];
+}
+const { leg, evidence } = Astro.props as Props;
+const modeLabels: Record<string, string> = {
+  transfer: "Transfer privado rodoviário",
+  car: "Carro",
+  bus: "Ônibus",
+  train: "Trem",
+  flight: "Aéreo",
+};
+const bookingLabels: Record<string, string> = {
+  not_booked: "Não reservado",
+  quote_requested: "Cotação solicitada",
+  quote_received: "Cotação recebida",
+  contracted: "Contratado",
+  ticketed: "Bilhete emitido",
+  cancelled: "Cancelado",
+};
+const certaintyLabels: Record<string, string> = {
+  fact: "Informação factual",
+  estimate: "Estimativa",
+  suggestion: "Preferência de planejamento",
+  confirmed: "Confirmado no planejamento",
+};
+const duration =
+  typeof leg.duration_with_stops_min_minutes === "number" &&
+  typeof leg.duration_with_stops_max_minutes === "number"
+    ? `${Math.floor(leg.duration_with_stops_min_minutes / 60)}–${Math.floor(leg.duration_with_stops_max_minutes / 60)} h`
+    : undefined;
+const publishedDate = (value: unknown) =>
+  typeof value === "string" && value.length >= 10
+    ? value.slice(0, 10).split("-").reverse().join("/")
+    : undefined;
+---
+
+<section class="circuit-transport" data-testid="circuit-transport-card">
+  <header class="circuit-transport__header">
+    <div class="circuit-transport__title">
+      <span class="circuit-transport__icon" aria-hidden="true">
+        🚐
+      </span>
+      <div>
+        <p class="circuit-transport__eyebrow">Deslocamento entre hospedagens</p>
+        <h4>{modeLabels[String(leg.mode)] ?? "Transporte rodoviário"}</h4>
+      </div>
+    </div>
+    <div class="circuit-transport__status">
+      {leg.certainty && (
+        <span class="circuit-transport__certainty">
+          {certaintyLabels[String(leg.certainty)] ?? "Planejamento"}
+        </span>
+      )}
+      <span class="circuit-transport__booking">
+        {bookingLabels[String(leg.booking_status)] ?? "Estado de contratação não informado"}
+      </span>
+    </div>
+  </header>
+
+  <div class="circuit-transport__overview">
+    <div class="circuit-transport__duration">
+      <strong>{duration ?? "A confirmar"}</strong>
+      <span>Duração estimada do dia, incluindo as visitas</span>
+    </div>
+    <div class="circuit-transport__facts">
+      <div>
+        <span>Retirada</span>
+        <strong>{leg.pickup ?? "A combinar"}</strong>
+      </div>
+      <div>
+        <span>Desembarque</span>
+        <strong>{leg.dropoff ?? "A combinar"}</strong>
+      </div>
+      <div>
+        <span>Bagagem</span>
+        <strong>{leg.luggage_policy ?? "Condição a confirmar"}</strong>
+      </div>
+      <div>
+        <span>Operador e valor</span>
+        <strong>{leg.operator ?? "Ainda não definidos · solicitar cotação"}</strong>
+      </div>
+    </div>
+  </div>
+
+  {leg.operational_alert && (
+    <p class="circuit-transport__alert" role="note">
+      {leg.operational_alert}
+    </p>
+  )}
+
+  {leg.confirmation_checklist?.length > 0 && (
+    <details class="circuit-transport__checklist">
+      <summary>
+        Antes de contratar · {leg.confirmation_checklist.length} pontos para confirmar
+      </summary>
+      <ul>
+        {leg.confirmation_checklist.map((item: string) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    </details>
+  )}
+
+  {evidence.length > 0 && (
+    <details class="circuit-transport__sources">
+      <summary>Base da estimativa e fontes</summary>
+      {evidence.map((item) => (
+        <article class="circuit-transport__evidence">
+          {item.claim && <p>{item.claim}</p>}
+          {item.notes && <p>{item.notes}</p>}
+          <ul>
+            {item.sources.map((url: string) => (
+              <li>
+                <a href={url} target="_blank" rel="noopener noreferrer">
+                  {url.replace(/^https?:\/\//, "").replace(/\/$/, "")}
+                </a>
+              </li>
+            ))}
+          </ul>
+          <span>
+            {item.status === "needs_reconfirmation"
+              ? "Reconfirmar antes da viagem"
+              : "Fonte consultada"}
+            {item.observedAt ? ` · consultado em ${publishedDate(item.observedAt)}` : ""}
+          </span>
+        </article>
+      ))}
+    </details>
+  )}
+</section>
