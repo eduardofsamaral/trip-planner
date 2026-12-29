@@ -52,10 +52,59 @@ const orderedRegions = regions
 {orderedRegions.length > 0 && (
   <section class="astro-region-section" aria-label={ariaLabel} data-testid="region-section">
     <SectionHeading title={title} />
-    <div class="astro-region-section__grid">
-      {orderedRegions.map((region) => (
-        <RegionCard {...region} />
-      ))}
+    <div
+      class:list={[
+        "astro-region-section__viewport",
+        orderedRegions.length === 1 && "astro-region-section__viewport--static",
+      ]}
+      data-testid="region-carousel"
+      role={orderedRegions.length > 1 ? "region" : undefined}
+      aria-roledescription={orderedRegions.length > 1 ? "carrossel" : undefined}
+      tabindex={orderedRegions.length > 1 ? 0 : undefined}
+    >
+      <div class="astro-region-section__track" data-testid="region-carousel-track">
+        {orderedRegions.map((region) => (
+          <RegionCard {...region} />
+        ))}
+      </div>
     </div>
+    {orderedRegions.length > 1 && (
+      <nav class="astro-region-section__controls" aria-label={`Navegação: ${title}`}>
+        <button type="button" data-region-prev aria-label="Região anterior" disabled>
+          ‹
+        </button>
+        <button type="button" data-region-next aria-label="Próxima região">
+          ›
+        </button>
+      </nav>
+    )}
   </section>
 )}
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-testid="region-carousel"]').forEach((viewport) => {
+    if (viewport.dataset.controlsReady || viewport.classList.contains("astro-region-section__viewport--static")) return;
+    viewport.dataset.controlsReady = "true";
+    const controls = viewport.parentElement?.querySelector<HTMLElement>(".astro-region-section__controls");
+    const previous = controls?.querySelector<HTMLButtonElement>("[data-region-prev]");
+    const next = controls?.querySelector<HTMLButtonElement>("[data-region-next]");
+    if (!previous || !next) return;
+
+    const update = () => {
+      const max = viewport.scrollWidth - viewport.clientWidth;
+      previous.disabled = viewport.scrollLeft <= 1;
+      next.disabled = viewport.scrollLeft >= max - 1;
+      controls.classList.toggle("is-scrollable", max > 1);
+    };
+
+    previous.addEventListener("click", () =>
+      viewport.scrollBy({ left: -viewport.clientWidth * 0.85, behavior: "smooth" }),
+    );
+    next.addEventListener("click", () =>
+      viewport.scrollBy({ left: viewport.clientWidth * 0.85, behavior: "smooth" }),
+    );
+    viewport.addEventListener("scroll", update, { passive: true });
+    new ResizeObserver(update).observe(viewport);
+    update();
+  });
+</script>
