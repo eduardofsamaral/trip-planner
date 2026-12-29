@@ -117,6 +117,7 @@ def test_normal_text_pairs_meet_wcag_aa_from_effective_css_tokens():
         ("Secondary text in chips", "--ds-semantic-color-text-secondary", "--ds-semantic-color-surface-card"),
         ("Secondary text on soft surface", "--ds-semantic-color-text-secondary", "--ds-semantic-color-surface-soft"),
         ("Secondary text on sand surface", "--ds-semantic-color-text-secondary", "--ds-semantic-color-surface-sand"),
+        ("Circuit chapter text and title", "--ds-semantic-color-text-on-circuit", "--ds-semantic-color-circuit"),
         ("Neutral status and classification", "--ds-semantic-color-text-neutral", "--ds-semantic-color-surface-neutral"),
         ("Informational status and recommended chip", "--ds-semantic-color-text-info", "--ds-semantic-color-surface-info"),
         ("Success status", "--ds-semantic-color-text-success", "--ds-semantic-color-surface-success"),
@@ -159,6 +160,7 @@ def test_contrast_pairs_resolve_through_semantic_tokens_to_primitive_values():
     required = (
         "--ds-semantic-color-text-primary",
         "--ds-semantic-color-text-secondary",
+        "--ds-semantic-color-text-on-circuit",
         "--ds-semantic-color-text-neutral",
         "--ds-semantic-color-text-info",
         "--ds-semantic-color-text-success",
@@ -169,6 +171,7 @@ def test_contrast_pairs_resolve_through_semantic_tokens_to_primitive_values():
         "--ds-semantic-color-text-priority-must-see",
         "--ds-semantic-color-accent",
         "--ds-semantic-color-accent-strong",
+        "--ds-semantic-color-circuit",
         "--ds-semantic-color-surface-page",
         "--ds-semantic-color-surface-card",
         "--ds-semantic-color-surface-soft",

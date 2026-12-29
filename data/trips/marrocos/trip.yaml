@@ -45,6 +45,8 @@ records:
     type: VisitGroup
     group_type: itinerary_circuit
     title: Atlas–Saara
+    description: "Uma jornada por paisagens em transformação: passagens do Alto Atlas, kasbahs de terra, vales e gargantas do sul, oásis e dunas do Saara, seguindo pelo Médio Atlas até Fez."
+    route_label: Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez
     places:
       - scope: shared
         type: Place
@@ -77,6 +79,7 @@ records:
         type: Place
         id: place:city:fez
     overnight_count: 4
+    duration_label: 5 dias · 4 noites
     notes: Travessia itinerante de cinco dias e quatro noites entre Marrakech e Fez. A noite do primeiro dia permanece na região de Dades/Ouarzazate, ainda sem propriedade identificada; duas noites são previstas em Merzouga e uma em Midelt. Operador, padrão do acampamento, transporte de bagagem e horários permanecem pendentes.
     stage_refs:
       - scope: trip

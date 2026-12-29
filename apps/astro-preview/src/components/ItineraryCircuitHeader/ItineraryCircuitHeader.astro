@@ -1,0 +1,42 @@
+---
+import "./ItineraryCircuitHeader.css";
+
+interface Props {
+  id: string;
+  sequence: number;
+  title: string;
+  durationLabel?: string;
+  overnightCount?: number;
+  description?: string;
+  routeLabel?: string;
+}
+const { id, sequence, title, durationLabel, overnightCount, description, routeLabel } =
+  Astro.props as Props;
+const eyebrow = `Agrupamento ${String(sequence).padStart(2, "0")} · Circuito itinerante`;
+---
+
+<header
+  class="itinerary-circuit-header"
+  aria-labelledby={`${id}-title`}
+  data-testid="itinerary-circuit-header"
+  data-group-id={id}
+>
+  <div class="itinerary-circuit-header__topline">
+    <p class="itinerary-circuit-header__eyebrow">{eyebrow}</p>
+    <div class="itinerary-circuit-header__badges">
+      {durationLabel && <span class="itinerary-circuit-header__duration">{durationLabel}</span>}
+      {overnightCount === 0 && (
+        <span class="itinerary-circuit-header__overnight">Sem pernoite próprio</span>
+      )}
+    </div>
+  </div>
+  <div class="itinerary-circuit-header__copy">
+    <h3 id={`${id}-title`}>{title}</h3>
+    {description && <p>{description}</p>}
+  </div>
+  {routeLabel && (
+    <p class="itinerary-circuit-header__route" aria-label={`Percurso: ${routeLabel}`}>
+      {routeLabel}
+    </p>
+  )}
+</header>

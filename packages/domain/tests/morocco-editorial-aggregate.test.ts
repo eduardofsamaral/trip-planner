@@ -130,6 +130,14 @@ describe("Morocco structured publication aggregate", () => {
     const groups = loaded.dataset!.records.filter((record) => record.type === "VisitGroup");
     const circuit = groups.find((record) => record.group_type === "itinerary_circuit");
     expect(circuit?.stage_refs).toHaveLength(4);
+    const circuitView = publication.visitGroups.find((group) => group.id === "morocco-2027:visit-group:atlas-sahara");
+    expect(circuitView).toMatchObject({
+      title: "Atlas–Saara",
+      overnightCount: 4,
+      durationLabel: "5 dias · 4 noites",
+      description: "Uma jornada por paisagens em transformação: passagens do Alto Atlas, kasbahs de terra, vales e gargantas do sul, oásis e dunas do Saara, seguindo pelo Médio Atlas até Fez.",
+      routeLabel: "Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez",
+    });
     expect(publication.media).toHaveLength(25);
     expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total"))).toBe(true);
   });

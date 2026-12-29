@@ -1016,7 +1016,23 @@ test("navigates independently between city bases and the Aswan–Luxor itinerary
 
   const circuitPanel = page.getByRole("tabpanel", { name: "Aswan–Luxor via Kom Ombo e Edfu", exact: true });
   await expect(circuitPanel).toBeVisible();
-  await expect(circuitPanel).toContainText("Sem pernoite próprio");
+  const circuitHeader = circuitPanel.getByTestId("itinerary-circuit-header");
+  await expect(circuitHeader).toContainText("Agrupamento 03 · Circuito itinerante");
+  await expect(circuitHeader).toContainText("7–9 h · com visitas");
+  await expect(circuitHeader.locator("h3")).toHaveText("Aswan–Luxor via Kom Ombo e Edfu");
+  await expect(circuitHeader).toContainText("Percurso rodoviário entre as hospedagens de Aswan e Luxor");
+  await expect(circuitHeader.locator(".itinerary-circuit-header__route")).toHaveText(
+    "Aswan → Kom Ombo → Edfu → Luxor",
+  );
+  await expect(circuitHeader).toHaveCSS("background-color", "rgb(81, 65, 106)");
+  await expect(circuitPanel.locator(".trip-city-chapter")).toHaveCount(0);
+  const baseTitleSize = await page
+    .locator("#city-base-panel-aswan .trip-city-chapter h3")
+    .evaluate((element) => getComputedStyle(element).fontSize);
+  const circuitTitleSize = await circuitHeader
+    .locator("h3")
+    .evaluate((element) => getComputedStyle(element).fontSize);
+  expect(circuitTitleSize).toBe(baseTitleSize);
   const circuitDetails = circuitPanel.getByTestId("itinerary-circuit-details");
   const routeNodes = circuitDetails.getByTestId("circuit-route-path").locator("[data-route-node]");
   await expect(routeNodes).toHaveCount(4);
@@ -1061,6 +1077,11 @@ test("navigates independently between city bases and the Aswan–Luxor itinerary
   await expect(stops.nth(0)).toBeVisible();
   await expect(stops.nth(1)).toBeVisible();
   await expect(transferDetails).toBeVisible();
+  await expect(circuitHeader).toBeVisible();
+  const headerOverflows = await circuitHeader.evaluate(
+    (element) => element.scrollWidth > element.clientWidth,
+  );
+  expect(headerOverflows).toBe(false);
 
   for (const city of ["Cairo/Gizé", "Aswan", "Luxor"]) {
     const cityTab = tablist.getByRole("tab", { name: city, exact: true });

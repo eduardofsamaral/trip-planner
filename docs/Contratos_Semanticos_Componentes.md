@@ -6,7 +6,7 @@ permalink: /metodo/contratos-semanticos-componentes/
 
 # Contratos Semânticos dos Componentes de Domínio
 
-**Versão:** 2.8  
+**Versão:** 2.9  
 **Estado:** APIs semânticas de RestaurantCard, StayCard, ExperienceCard, VisitCard e FoodCard implementadas e integradas na `main` (PRs #325, #327, #328, #330 e #331). RegionCard e VisaCard possuem contratos semânticos explícitos e integrados ao ClassificationBadge.
 
 Este documento define as APIs semânticas dos componentes de domínio. A presença de um campo aqui não significa que o renderer já o consuma.
@@ -27,6 +27,7 @@ Este documento define as APIs semânticas dos componentes de domínio. A presen�
 - Usar _state para estados categóricos; _note para observações explicativas curtas; nomes no plural para coleções; e _url para endereços web.
 - O chamador fornece dados e conteúdo. O componente de domínio controla títulos canônicos, ordem, hierarquia, apresentação, ícones e omissão de campos opcionais.
 - Componentes visuais não interpretam semântica de domínio.
+- **VisitGroup de circuito:** `description` é a síntese editorial pública; `duration_label` é o rótulo explícito de duração (dias/noites ou horas); `route_label` é a sequência curta e curada a exibir no cabeçalho. `notes` preserva contexto de planejamento/operação e não serve como fallback de descrição. Não derivar dias de noites nem reconstruir o percurso a partir de texto livre.
 - Campos opcionais vazios são omitidos. Nenhum dado fornecido pode desaparecer silenciosamente.
 - Campos semanticamente distintos não podem ser fundidos nem usados como fallback uns dos outros sem regra explícita.
 - Evidência, cotação, elegibilidade, prioridade editorial, disponibilidade e alerta são dimensões independentes.
