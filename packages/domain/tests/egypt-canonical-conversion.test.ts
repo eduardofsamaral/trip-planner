@@ -44,7 +44,7 @@ describe("Egypt canonical source conversion", () => {
     expect(sharedRecords.find((record) => record.id === "place:attraction:abu-simbel")?.coordinates)
       .toEqual({ latitude: 22.3372, longitude: 31.6258 });
     expect(loaded.dataset?.records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
-    expect(loaded.dataset?.records.filter((record) => record.type === "TransportLeg")).toHaveLength(2);
+    expect(loaded.dataset?.records.filter((record) => record.type === "TransportLeg")).toHaveLength(3);
     expect(loaded.dataset?.records.filter((record) => record.type === "BudgetItem")).toHaveLength(1);
 
     const outputDir = mkdtempSync(join(tmpdir(), "egypt-canonical-"));

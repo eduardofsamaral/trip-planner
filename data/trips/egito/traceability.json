@@ -10,7 +10,7 @@
     "publication_markers": 12,
     "links_and_media_references": 197,
     "shared_records": 16,
-    "trip_records": 55,
+    "trip_records": 57,
     "records_by_type": {
       "Activity": 13,
       "BudgetItem": 1,
@@ -19,8 +19,8 @@
       "MediaAsset": 6,
       "MediaUsage": 6,
       "RouteStage": 3,
-      "TransportLeg": 2,
-      "VisitGroup": 7
+      "TransportLeg": 3,
+      "VisitGroup": 8
     },
     "pending_frontmatter_fields": 0,
     "migrated_editorial_documents": 4,

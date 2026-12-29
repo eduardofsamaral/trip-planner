@@ -87,7 +87,7 @@ describe("Egypt committed canonical artifacts", () => {
     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
     expect(loaded.dataset?.manifest.trip_id).toBe("egypt-2027");
     expect(loaded.dataset?.records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
-    expect(loaded.dataset?.records.filter((record) => record.type === "TransportLeg")).toHaveLength(2);
+    expect(loaded.dataset?.records.filter((record) => record.type === "TransportLeg")).toHaveLength(3);
     const transportGroups = loaded.dataset?.records.filter((record) => record.type === "TransportOptionGroup") ?? [];
     expect(transportGroups.map((record) => record.id)).toEqual(expect.arrayContaining([
       "egypt-2027:transport-option-group:international-outbound",

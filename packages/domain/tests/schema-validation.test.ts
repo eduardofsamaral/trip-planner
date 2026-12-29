@@ -63,6 +63,22 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
     expect(validate?.({ ...evidenced, duration_scope: "segment", duration_minutes: undefined })).toBe(false);
     expect(validate?.({ ...evidenced, operational_alert: "x".repeat(181) })).toBe(false);
     expect(validate?.({ ...evidenced, duration_scope: "unknown" })).toBe(false);
+    const transferWithStops = {
+      ...base,
+      mode: "transfer",
+      certainty: "suggestion",
+      intermediate_stops: [
+        { name: "Kom Ombo", purpose: "Visita ao templo." },
+        { name: "Edfu", purpose: "Visita ao Templo de Hórus." }
+      ],
+      duration_with_stops_min_minutes: 420,
+      duration_with_stops_max_minutes: 540,
+      evidence_refs: [{ scope: "trip", type: "Evidence", id: "egypt:evidence:transfer" }]
+    };
+    expect(validate?.(transferWithStops)).toBe(true);
+    expect(validate?.({ ...transferWithStops, evidence_refs: undefined })).toBe(false);
+    expect(validate?.({ ...transferWithStops, duration_with_stops_max_minutes: undefined })).toBe(false);
+    expect(validate?.({ ...transferWithStops, intermediate_stops: [{ name: "Edfu" }] })).toBe(false);
   });
 
   it("validates distinct global shared and trip-scoped envelopes", () => {
