@@ -81,7 +81,6 @@
   }
 }
 
-
 /* Listas editoriais mantêm o mesmo eixo textual em todas as fichas de domínio. */
 .info-section__content :is(ul, ol) {
   box-sizing: border-box;
