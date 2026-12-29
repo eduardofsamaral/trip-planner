@@ -12,8 +12,13 @@ document.querySelectorAll<HTMLElement>('[data-testid="region-carousel"]').forEac
   );
   const previous = controls?.querySelector<HTMLButtonElement>("[data-region-prev]");
   const next = controls?.querySelector<HTMLButtonElement>("[data-region-next]");
+  const track = viewport.querySelector<HTMLElement>("[data-testid='region-carousel-track']");
 
-  if (!previous || !next) return;
+  if (!previous || !next || !track) return;
+
+  const cards = Array.from(track.querySelectorAll<HTMLElement>("[data-testid='region-card']"));
+  const cardStart = (card: HTMLElement) =>
+    card.getBoundingClientRect().left - viewport.getBoundingClientRect().left + viewport.scrollLeft;
 
   const update = () => {
     const max = viewport.scrollWidth - viewport.clientWidth;
@@ -23,11 +28,15 @@ document.querySelectorAll<HTMLElement>('[data-testid="region-carousel"]').forEac
   };
 
   previous.addEventListener("click", () => {
-    viewport.scrollBy({ left: -viewport.clientWidth * 0.85, behavior: "smooth" });
+    const current = viewport.scrollLeft;
+    const target = [...cards].reverse().find((card) => cardStart(card) < current - 1);
+    if (target) viewport.scrollTo({ left: cardStart(target), behavior: "smooth" });
   });
 
   next.addEventListener("click", () => {
-    viewport.scrollBy({ left: viewport.clientWidth * 0.85, behavior: "smooth" });
+    const current = viewport.scrollLeft;
+    const target = cards.find((card) => cardStart(card) > current + 1);
+    if (target) viewport.scrollTo({ left: cardStart(target), behavior: "smooth" });
   });
 
   viewport.addEventListener("scroll", update, { passive: true });
