@@ -288,7 +288,7 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
 
         source = (ASTRO / "components/Restaurant/Restaurant.astro").read_text(encoding="utf-8")
         self.assertIn('import EntityCard from "../EntityCard/EntityCard.astro";', source)
-        self.assertIn("<EntityCard\\n", source)
+        self.assertIn("<EntityCard\n", source)
         stay = (ASTRO / "components/Stay/Stay.astro").read_text(encoding="utf-8")
         self.assertIn('import ComparisonCard from "../ComparisonCard/ComparisonCard.astro";', stay)
         self.assertIn("<ComparisonCard", stay)
