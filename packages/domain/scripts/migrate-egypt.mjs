@@ -124,10 +124,6 @@ function convert(raw) {
     duration_with_stops_min_minutes: 420,
     duration_with_stops_max_minutes: 540,
     operational_alert: 'Confirmar a última entrada e o horário de visita de Edfu antes de definir a saída de Aswan.',
-    evidence_refs: [
-      trip('Evidence', recordId('evidence', 'aswan-luxor-private-transfer')),
-      trip('Evidence', recordId('evidence', 'edfu-kom-ombo-visit-hours')),
-    ],
     notes: 'Transfer privado rodoviário preferido no planejamento, com retirada na hospedagem em Aswan e desembarque na hospedagem em Luxor. Não contratado; guia, ingressos, permissões, preço e condições finais dependem de cotação.',
   });
 
