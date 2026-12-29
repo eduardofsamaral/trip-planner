@@ -60,7 +60,7 @@ Os cards de bairros/regiões e propriedades de hospedagem compartilham a base vi
 - `StayCard` mantém a propriedade, a localização, a prioridade de pesquisa, a adequação e os detalhes de preço/condições.
 - A base visual fornece mídia, superfície, dimensões, hierarquia externa e slots. Não interpreta estados, não cria conteúdo e não ordena registros.
 - Cada domínio mantém componente e CSS semânticos próprios. `RegionSection` e `StaySection` controlam suas respectivas coleções.
-- A coleção de hospedagens por cidade-base usa carrossel horizontal com comportamento de navegação equivalente ao de regiões, mantendo controles acessíveis e cartões legíveis em desktop e mobile.
+- A coleção de hospedagens por cidade-base usa carrossel horizontal com comportamento de navegação equivalente ao de regiões, mantendo controles acessíveis quando houver conteúdo fora da área visível e cartões legíveis em desktop e mobile.
 - A ordenação e os estados permanecem determinados pelos dados canônicos. A mudança de apresentação não autoriza alterar recomendação, cotação, disponibilidade, elegibilidade ou reserva.
 - Validar dimensões compartilhadas, conteúdo integral, disclosure, teclado, acessibilidade e ausência de overflow nos dois domínios.
 
