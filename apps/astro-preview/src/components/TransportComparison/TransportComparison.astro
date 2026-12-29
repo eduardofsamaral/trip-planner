@@ -108,7 +108,7 @@ const modeIcons: Record<string, string> = {
         {context && <p>{context}</p>}
       </div>
     </header>
-    {presentation === "cards" ? (
+    {presentation === "cards" || presentation === "carousel" ? (
       <div class:list={["astro-transport-comparison__cards", presentation === "carousel" && "astro-transport-comparison__cards--carousel"]} role="list" aria-label={ariaLabel} tabindex={presentation === "carousel" ? 0 : undefined}>
         {options.map((option) => (
           <article
