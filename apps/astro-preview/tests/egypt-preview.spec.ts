@@ -83,7 +83,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(circuitPanel).toContainText("Sem pernoite próprio");
   await expect(circuitPanel).toContainText("Transfer privado rodoviário");
   await expect(circuitPanel).toContainText("7–9 h (com visitas)");
-  await page.getByRole("tab", { name: "Cairo/Gizé" }).click();
+  await page.getByRole("tab", { name: "Cairo/Gizé", exact: true }).click();
   const cairoBase = page.getByRole("tabpanel", { name: "Cairo/Gizé" });
   await expect(cairoBase.getByTestId("city-context")).toBeVisible();
   await expect(cairoBase.getByTestId("city-attractions")).toBeVisible();
@@ -344,12 +344,12 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator("#city-base-panel-aswan").getByRole("heading", { name: "Sobre a cidade", exact: true })).toHaveCount(1);
   await expect(page.locator("#city-base-panel-aswan .city-editorial-context").locator("p")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-cairo-gize")).toBeHidden();
-  await page.getByRole("tab", { name: "Luxor" }).click();
+  await page.getByRole("tab", { name: "Luxor", exact: true }).click();
   await expect(page.locator("#city-base-panel-luxor")).toBeVisible();
   await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toContainText("antiga Tebas");
   await expect(page.locator("#city-base-panel-luxor .city-editorial-context")).toHaveCount(1);
   await expect(page.locator("#city-base-panel-luxor .city-editorial-context").locator("p")).toHaveCount(1);
-  await page.getByRole("tab", { name: "Cairo/Gizé" }).click();
+  await page.getByRole("tab", { name: "Cairo/Gizé", exact: true }).click();
   await expect(page.locator(".trip-map")).toBeVisible();
   await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" })).toHaveCount(1);
   const routeCarousel = page.locator(".intercity-route-carousel");
