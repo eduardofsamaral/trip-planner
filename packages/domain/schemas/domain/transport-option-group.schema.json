@@ -290,6 +290,9 @@
           "route_stage_ref"
         ],
         "not": {
+          "properties": {
+            "direction": {}
+          },
           "required": [
             "direction"
           ]
@@ -325,6 +328,9 @@
           "direction"
         ],
         "not": {
+          "properties": {
+            "route_stage_ref": {}
+          },
           "required": [
             "route_stage_ref"
           ]
