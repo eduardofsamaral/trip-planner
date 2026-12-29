@@ -300,50 +300,50 @@ test("renders canonical Egypt data using the existing site design system", async
   await page.getByRole("tab", { name: "Cairo/Gizé" }).click();
   await expect(page.locator(".trip-map")).toBeVisible();
   await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" })).toHaveCount(1);
+  const routePanel = page.getByTestId("intercity-route-panel");
   const routeTrack = page.getByTestId("intercity-route");
   const routeBaseCards = routeTrack.locator(".trip-base");
+  await expect(routePanel).toBeVisible();
   await expect(routeBaseCards).toHaveCount(4);
   await expect(routeBaseCards.locator("h3")).toHaveText(["Cairo/Gizé", "Aswan", "Luxor", "Cairo"]);
-  await expect(routeTrack.locator(".trip-transfer")).toHaveCount(0);
   await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(3);
   await expect(routeTrack.locator(".trip-base > p")).toHaveCount(0);
-  await expect(routeBaseCards.first().getByTestId("route-transfer-caption")).toHaveCount(0);
+  await expect(routePanel.locator(".trip-route-stage")).toHaveCount(4);
+  await expect(routePanel.locator(".horizontal-carousel-controls")).toHaveCount(0);
 
   // City narrative remains in each base panel, never in the geographic route cards.
   await expect(page.locator("#city-base-panel-cairo-gize .trip-city-chapter__copy > p")).toContainText("Entre as pirâmides de Gizé");
   await expect(page.locator("#city-base-panel-aswan .trip-city-chapter__copy > p")).toContainText("Às margens do Nilo");
   await expect(page.locator("#city-base-panel-luxor .trip-city-chapter__copy > p")).toContainText("Luxor reúne");
 
-  const cairoAswanRoute = routeBaseCards.nth(1).getByTestId("route-transfer-caption");
+  const routeTransfers = routeTrack.getByTestId("route-transfer-caption");
+  const cairoAswanRoute = routeTransfers.nth(0);
   await expect(cairoAswanRoute).toContainText("Cairo/Gizé → Aswan");
-  await expect(cairoAswanRoute.locator(".trip-base__transfer-facts dt")).toHaveText(["Modalidade"]);
-  await expect(cairoAswanRoute).toContainText("Aéreo");
-  await expect(cairoAswanRoute).toContainText("Sugestão");
+  await expect(cairoAswanRoute.locator(".trip-route-transfer__subtitle")).toHaveText("Aéreo · Sugestão");
+  await expect(cairoAswanRoute.locator(".trip-route-transfer__duration")).toHaveCount(0);
   await expect(cairoAswanRoute).not.toContainText("operação, horários e transfer de chegada a confirmar");
-  await expect(cairoAswanRoute.locator(".trip-base__transfer-icon")).toContainText("✈️");
-  await expect(cairoAswanRoute).not.toContainText(/Operador|Duração|Distância|Reconfirmar/);
+  await expect(cairoAswanRoute.locator(".trip-route-transfer__icon")).toContainText("✈️");
+  await expect(cairoAswanRoute).not.toContainText(/Operador|Distância|Reconfirmar|a informar/i);
 
-  const aswanLuxorRoute = routeBaseCards.nth(2).getByTestId("route-transfer-caption");
+  const aswanLuxorRoute = routeTransfers.nth(1);
   await expect(aswanLuxorRoute).toContainText("Aswan → Luxor");
-  await expect(aswanLuxorRoute.locator(".trip-base__transfer-facts")).toHaveCount(0);
-  await expect(aswanLuxorRoute.locator(".trip-base__transfer-icon")).toHaveCount(0);
+  await expect(aswanLuxorRoute.locator(".trip-route-transfer__subtitle")).toHaveCount(0);
+  await expect(aswanLuxorRoute.locator(".trip-route-transfer__duration")).toHaveCount(0);
+  await expect(aswanLuxorRoute.locator(".trip-route-transfer__icon")).toHaveCount(0);
   await expect(aswanLuxorRoute).not.toContainText(/trem|transfer rodoviário|Kom Ombo|Edfu|Modalidade ainda não selecionada/i);
 
-  const luxorCairoRoute = routeBaseCards.nth(3).getByTestId("route-transfer-caption");
+  const luxorCairoRoute = routeTransfers.nth(2);
   await expect(luxorCairoRoute).toContainText("Luxor → Cairo");
-  await expect(luxorCairoRoute).toContainText("Aéreo");
-  await expect(luxorCairoRoute).toContainText("Sugestão");
-  await expect(luxorCairoRoute.locator(".trip-base__transfer-facts dt")).toHaveText(["Modalidade"]);
-  await expect(luxorCairoRoute).not.toContainText(/Operador|Duração|Distância|Reconfirmar/);
+  await expect(luxorCairoRoute.locator(".trip-route-transfer__subtitle")).toHaveText("Aéreo · Sugestão");
+  await expect(luxorCairoRoute.locator(".trip-route-transfer__duration")).toHaveCount(0);
+  await expect(luxorCairoRoute).not.toContainText(/Operador|Distância|Reconfirmar|a informar/i);
 
   await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
   await expect(page.getByText("Deslocamento contínuo", { exact: true })).toHaveCount(0);
-  const routeNext = page.getByRole("button", { name: "Próxima etapa" });
-  await expect(routeNext).toBeVisible();
-  const routeStart = await routeTrack.evaluate((el) => el.scrollLeft);
-  await routeNext.click();
-  await expect.poll(() => routeTrack.evaluate((el) => el.scrollLeft)).toBeGreaterThan(routeStart);
-  await expect(routeTrack).toHaveAttribute("aria-roledescription", "carrossel");
+  const stageBounds = await routePanel.boundingBox();
+  expect(stageBounds).not.toBeNull();
+  expect(stageBounds!.width).toBeGreaterThan(0);
+  await expect(routePanel).toHaveCSS("overflow", "hidden");
 
   const intercityTransport = page.getByTestId("intercity-transport");
   await expect(intercityTransport.getByRole("heading", { name: "Transportes", level: 3 })).toBeVisible();
