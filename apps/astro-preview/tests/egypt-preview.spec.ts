@@ -535,18 +535,20 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(foodCarouselCards).toHaveCount(6);
   const secondFoodCardLayout = await foodCarouselCards.nth(1).evaluate((card) => {
     const figure = card.querySelector<HTMLElement>(":scope > .food-card__photo");
+    const image = figure?.querySelector<HTMLImageElement>("img");
     const header = card.querySelector<HTMLElement>(":scope > .food-card__body > .food-card__header");
-    if (!figure || !header) return null;
+    if (!figure || !image || !header) return null;
+    const imageRect = image.getBoundingClientRect();
     const figureRect = figure.getBoundingClientRect();
     const headerRect = header.getBoundingClientRect();
     return {
-      figureHeight: figureRect.height,
-      expectedFigureHeight: figureRect.width * 9 / 16,
+      imageHeight: imageRect.height,
+      expectedImageHeight: imageRect.width * 9 / 16,
       gap: headerRect.top - figureRect.bottom,
     };
   });
   expect(secondFoodCardLayout).not.toBeNull();
-  expect(Math.abs(secondFoodCardLayout!.figureHeight - secondFoodCardLayout!.expectedFigureHeight)).toBeLessThanOrEqual(2);
+  expect(Math.abs(secondFoodCardLayout!.imageHeight - secondFoodCardLayout!.expectedImageHeight)).toBeLessThanOrEqual(2);
   expect(secondFoodCardLayout!.gap).toBeGreaterThanOrEqual(0);
   expect(secondFoodCardLayout!.gap).toBeLessThanOrEqual(20);
   const foodImageAttribution = page.getByTestId("editorial-card-FoodEditorial").first().getByTestId("food-image-attribution");
