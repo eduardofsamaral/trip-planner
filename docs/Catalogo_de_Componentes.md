@@ -155,10 +155,10 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 
 #### ClassificationBadge — rótulo de classificação
 
-- **Estado e referência:** implementado em `_includes/components/classification-badge.html`.
+- **Estado e referência:** implementado no Astro em `components/ClassificationBadge/ClassificationBadge.astro` e no renderer legado em `_includes/components/classification-badge.html`; os dois mantêm a mesma API semântica.
 - **Responsabilidade:** apresentar um rótulo curto cuja classificação já foi resolvida pelo componente de domínio. Não interpreta estados de domínio, não gera recomendações, não acrescenta complementos e não escolhe a semântica do texto.
-- **API:** `label` obrigatório; `tone` opcional (`neutral`, `positive`, `info`, `warning`, `emphasis`, `muted`); `class` opcional apenas para composição/alinhamento no contexto consumidor. Rótulo vazio é omitido; tom ausente ou inválido retorna a `neutral`.
-- **Apresentação:** cápsula compacta, tipografia e espaçamento controlados por tokens, texto em caixa alta, quebra de linha permitida e variantes cromáticas acessíveis. A cor não substitui o rótulo.
+- **API:** `label` obrigatório; `tone` opcional (`neutral`, `positive`, `info`, `warning`, `emphasis`, `muted`); classe contextual opcional (`class` no Liquid, `className` no Astro). Rótulo vazio é omitido; tom ausente ou inválido retorna a `neutral`.
+- **Apresentação:** cápsula compacta, tipografia e espaçamento controlados por tokens, sentence case preservado sem transformação automática, quebra de linha permitida e variantes cromáticas acessíveis. A cor não substitui o rótulo.
 - **Responsabilidades do domínio:** cada componente mapeia seus próprios estados para um rótulo e um tom visual. A superfície do card é independente da variante do ClassificationBadge.
 - **Limites:** não usar para metadados (Chip), informação estruturada (Indicator) ou condições/risco (Alert). Não passar texto explicativo ou complemento funcional; esses dados permanecem no conteúdo do card.
 - **Validação:** cobrir label vazio, cada tom, fallback neutro, texto longo, responsividade e uso exclusivo de tokens.
