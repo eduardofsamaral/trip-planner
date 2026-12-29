@@ -57,8 +57,27 @@ records:
     sequence: 2
     from: *a2
     to: *a3
+    group:
+      scope: trip
+      type: VisitGroup
+      id: egypt-2027:visit-group:aswan-luxor-circuit
     overnights: 3
     notes: "Preferência de planejamento: transfer privado rodoviário Aswan → Kom Ombo → Edfu → Luxor, com retirada na hospedagem, bagagem no veículo e desembarque na hospedagem em Luxor. Estimativa de 7–9 horas incluindo visitas; não programar atração com horário rígido na chegada. Sugestão, não contratação; confirmar cotação, guia, ingressos, permissões e horários."
+  - id: egypt-2027:visit-group:aswan-luxor-circuit
+    type: VisitGroup
+    group_type: itinerary_circuit
+    title: Aswan–Luxor via Kom Ombo e Edfu
+    places:
+      - *a2
+      - *a3
+    overnight_count: 0
+    status_state: primary
+    duration_label: 7–9 h · com visitas
+    notes: Circuito itinerante rodoviário entre as hospedagens de Aswan e Luxor, com paradas para visitar os templos de Kom Ombo e Edfu. As duas localidades são paradas de visita, sem hospedagem ou pernoite.
+    stage_refs:
+      - scope: trip
+        type: RouteStage
+        id: egypt-2027:route-stage:02
   - id: egypt-2027:route-stage:03
     type: RouteStage
     sequence: 3
