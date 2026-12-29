@@ -306,3 +306,30 @@ records:
       - https://www.smartraveller.gov.au/destinations/africa/morocco
       - https://www.gov.br/mre/pt-br/embaixada-rabat
     notes: Não resolver a divergência por suposição. Confirmar números, discagem a partir de celular e disponibilidade local antes do embarque.
+
+  - id: morocco-2027:evidence:transport-fez-rabat
+    type: Evidence
+    claim: ONCF é a referência ferroviária para Fez–Rabat; CTM é alternativa rodoviária a comparar. Duração e tarifa publicadas são referências e precisam de reconfirmação.
+    subject:
+      scope: trip
+      type: RouteStage
+      id: morocco-2027:route-stage:fez-rabat
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.oncf-voyages.ma/
+      - https://ctm.ma/
+    notes: Duração de referência do trem de aproximadamente 2h59 e tarifa observada de 125 MAD normal ou desde 49 MAD antecipada; não são horários nem preços garantidos.
+  - id: morocco-2027:evidence:transport-rabat-casablanca
+    type: Evidence
+    claim: ONCF é a referência ferroviária para Rabat–Casablanca; CTM é alternativa rodoviária a comparar. Duração e tarifa publicadas são referências e precisam de reconfirmação.
+    subject:
+      scope: trip
+      type: RouteStage
+      id: morocco-2027:route-stage:rabat-casablanca
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.oncf-voyages.ma/
+      - https://ctm.ma/
+    notes: Duração de referência do trem de aproximadamente 1h06; ônibus tem referência secundária de 1h–1h20 e desde 35 MAD, sujeito a confirmação.
