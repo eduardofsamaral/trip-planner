@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.24
+**Versão:** 6.25
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -1890,7 +1890,10 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 
 - Na seção de execução, a subseção **“Deslocamentos entre cidades-base”** apresenta uma sequência compacta de cards por RouteStage, em ordem de percurso. Não reutilizar os cartões do mapa/percurso para repetir o mesmo conteúdo operacional.
 - O card combina o RouteStage com o TransportLeg correspondente somente quando as referências de origem e destino coincidirem. RouteStage preserva a sequência e o contexto; TransportLeg fornece a modalidade e os detalhes operacionais estruturados.
-- Modalidade e estado de certeza devem permanecer distintos. certainty aceita fact, estimate, suggestion e confirmed; o rótulo não representa contratação, emissão ou reserva. Uma sugestão de modalidade continua sendo sugestão.
+- O cartão geográfico deve priorizar fatos úteis para compreender o deslocamento: modalidade, duração do trecho (voo/condução), distância e, quando houver, duração total com paradas e nomes das paradas.
+- Duração de voo/condução e duração total com visitas são conceitos distintos e devem ter rótulos próprios; não chamar o tempo de condução de porta a porta.
+- O cartão não exibe rótulos de certainty/booking, alertas de reconfirmação, checklist de contratação, avisos sobre horário de última entrada nem metadados de evidência. Esses dados permanecem nas fichas operacionais/preparação e na seção Execução → Transportes, quando pertinentes.
+- Não inventar valores: publicar apenas fatos sustentados por Evidence válida; omitir cada métrica ausente sem substituir por texto genérico.
 - operator, distance_km, cost e duração são opcionais. Omitir cada campo quando não houver dado estruturado útil; não preencher lacunas com valores típicos, pesquisas implícitas ou texto genérico.
 - Quando duration_minutes e duration_scope existirem, segment significa duração do trecho/viagem embarcada e door_to_door significa duração porta a porta. Registros legados podem conter duration_minutes sem escopo; nesses casos, omitir a duração do card até que seu escopo seja classificado. Nunca apresentar duração sem escopo nem chamar uma duração parcial de porta a porta.
 - Distância é complementar à duração. Custo exige moeda e escopo (per_person, per_group ou per_vehicle) visíveis. Operador só aparece quando identificado no dado canônico.

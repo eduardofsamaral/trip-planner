@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 4.5  
+**Versão:** 4.6  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -601,7 +601,9 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **CircuitStop:** identifica a parada, duração estimada e ausência de pernoite; apresenta fichas `AttractionEditorial` com imagens, indicadores, detalhes de visita, custo, cuidados e fontes.
 - **CircuitTransportDetails:** apresenta modalidade, certeza, reserva/contratação, faixa de duração com visitas, retirada, desembarque, bagagem, operador/cotação, alerta operacional e checklist. Fontes e evidências ficam acessíveis em expansão.
 - **Associação de dados:** a ordem vem de `TransportLeg.intermediate_stops.sequence`; cada `visit_group_ref` resolve um `VisitGroup(group_type=passage_stop)` que precisa apontar para o circuito pai. A ficha de atração é resolvida pelo `Place` em `AttractionEditorial.subject_refs`. Não associar por posição de arrays nem inferir parada a partir de texto livre.
-- **Limites:** paradas não criam tabs, cidades-base ou pernoites. Não duplicar mapa/IntercityRoute. Operador, preço, guia e contratação ausentes não são inferidos. Evidências `needs_reconfirmation` mantêm alerta e data de consulta.
+- **Hierarquia de conteúdo:** modalidade, tempo de voo/condução, distância e duração total com paradas são os fatos centrais do cartão. Em circuitos, mostrar também as paradas em ordem.
+- **O que não exibir:** badge “Sugestão”, “Reconfirmar antes da viagem”, alertas de última entrada, checklist de contratação e estado de evidência não pertencem ao resumo geográfico; permanecem nos dados/fichas de execução e preparação.
+- **Limites:** paradas não criam tabs, cidades-base ou pernoites. Não duplicar mapa/IntercityRoute. Operador, preço, guia e contratação ausentes não são inferidos. Métricas ausentes são omitidas, nunca estimadas pelo renderer.
 - **CSS e responsividade:** cada componente mantém folha local. Trilha, paradas e transporte empilham em mobile; painéis externos usam superfície suave e conteúdo interno usa superfície de cartão conforme os tokens.
 
 ### IntercityTransportSection — comparativos de deslocamentos entre cidades-base
