@@ -15,6 +15,8 @@ interface RouteItem {
   status?: string;
   alert?: string;
   evidenceStatus?: string;
+  image?: { src: string; alt: string; credit?: string; sourceUri?: string };
+  incomingTransfer?: RouteItem;
 }
 
 interface DisplayRouteItem extends Omit<RouteItem, "kind"> {
@@ -40,7 +42,7 @@ for (const item of items) {
     pendingTransfer = item;
     continue;
   }
-  cards.push({ ...item, incomingTransfer: pendingTransfer } as DisplayRouteItem);
+  cards.push({ ...item, incomingTransfer: item.incomingTransfer ?? pendingTransfer } as DisplayRouteItem);
   pendingTransfer = undefined;
 }
 const transferDuration = (transfer?: RouteItem) =>
@@ -75,20 +77,32 @@ const transferSubtitle = (transfer?: RouteItem) => {
               data-route-item={item.kind}
               data-route-id={item.id}
             >
-              <header class="trip-base__heading">
-                {item.icon && (
-                  <span
-                    class="trip-base__icon"
-                    role="img"
-                    aria-label={item.kind === "circuit" ? "Circuito itinerante" : "Perfil da etapa"}
-                  >
-                    {item.icon}
-                  </span>
-                )}
-                <h3>{item.title}</h3>
-                {item.meta && <span class="trip-base__nights">{item.meta}</span>}
-              </header>
-              {item.description && <p>{item.description}</p>}
+              {item.image ? (
+                <figure class="trip-base__media">
+                  <img src={item.image.src} alt={item.image.alt} loading="lazy" />
+                  {item.image.credit && (
+                    <figcaption>
+                      {item.image.sourceUri ? <a href={item.image.sourceUri} target="_blank" rel="noreferrer">{item.image.credit}</a> : item.image.credit}
+                    </figcaption>
+                  )}
+                </figure>
+              ) : (
+                <div class="trip-base__media trip-base__media--fallback" role="img" aria-label={`Imagem indisponível para ${item.title}`}>
+                  <span aria-hidden="true">{item.icon ?? "📍"}</span>
+                </div>
+              )}
+              <div class="trip-base__content">
+                <header class="trip-base__heading">
+                  {item.icon && (
+                    <span class="trip-base__icon" role="img" aria-label={item.kind === "circuit" ? "Circuito itinerante" : "Perfil da etapa"}>
+                      {item.icon}
+                    </span>
+                  )}
+                  <h3>{item.title}</h3>
+                  {item.meta && <span class="trip-base__nights">{item.meta}</span>}
+                </header>
+                {item.description && <p>{item.description}</p>}
+              </div>
             </article>
             {outgoingTransfer && (
               <div class="trip-route-transfer" data-testid="route-transfer-caption">
@@ -162,16 +176,31 @@ const transferSubtitle = (transfer?: RouteItem) => {
           data-route-item={item.kind}
           data-route-id={item.id}
         >
-          <div class="trip-base__topline">
-            <span class="trip-base__nights">{item.meta}</span>
-            {item.icon && (
-              <span class="trip-base__icon" role="img" aria-label="Perfil da etapa">
-                {item.icon}
-              </span>
-            )}
-          </div>
-          <h3>{item.title}</h3>
-          {item.description && <p>{item.description}</p>}
+          {item.image ? (
+                <figure class="trip-base__media">
+                  <img src={item.image.src} alt={item.image.alt} loading="lazy" />
+                  {item.image.credit && (
+                    <figcaption>
+                      {item.image.sourceUri ? <a href={item.image.sourceUri} target="_blank" rel="noreferrer">{item.image.credit}</a> : item.image.credit}
+                    </figcaption>
+                  )}
+                </figure>
+              ) : (
+                <div class="trip-base__media trip-base__media--fallback" role="img" aria-label={`Imagem indisponível para ${item.title}`}>
+                  <span aria-hidden="true">{item.icon ?? "📍"}</span>
+                </div>
+              )}
+          <div class="trip-base__content">
+            <div class="trip-base__topline">
+              <span class="trip-base__nights">{item.meta}</span>
+              {item.icon && (
+                <span class="trip-base__icon" role="img" aria-label={item.kind === "circuit" ? "Circuito itinerante" : "Perfil da etapa"}>
+                  {item.icon}
+                </span>
+              )}
+            </div>
+            <h3>{item.title}</h3>
+            {item.description && <p>{item.description}</p>}
           {item.incomingTransfer && (
             <footer class="trip-base__transfer" data-testid="route-transfer-caption">
               <span class="trip-base__transfer-label">Deslocamento</span>
@@ -207,6 +236,7 @@ const transferSubtitle = (transfer?: RouteItem) => {
               )}
             </footer>
           )}
+          </div>
         </article>
       ))}
     </div>
