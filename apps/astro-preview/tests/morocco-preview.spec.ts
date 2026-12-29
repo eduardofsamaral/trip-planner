@@ -174,7 +174,6 @@ test.describe("Morocco Astro preview", () => {
         viewport: document.documentElement.clientWidth,
         content: document.documentElement.scrollWidth,
       }));
-      await page.screenshot({ path: "test-results/morocco-mobile.png", fullPage: true });
       expect(dimensions.content).toBeLessThanOrEqual(dimensions.viewport);
   });
 

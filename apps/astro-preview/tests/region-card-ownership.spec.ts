@@ -22,7 +22,9 @@ test("New editorial components own their Astro structure and CSS", async () => {
       expect(css).toContain("height: 100%");
       expect(css).toContain("astro-region-card__summary");
       expect(css).toContain("border-top:");
-      expect(css).toContain("min-height: 4.5rem");
+      expect(css).toContain("min-height: 0");
+      expect(css).not.toContain(".astro-region-card--primary");
+      expect(astro).not.toContain("astro-region-card--primary");
     }
     expect(css).toContain("var(--ds-semantic-");
     if (component === "RegionSection") {

@@ -10,11 +10,6 @@
   background: var(--ds-semantic-color-surface-card);
 }
 
-.astro-region-card--primary {
-  border-color: var(--ds-semantic-color-border-strong);
-  box-shadow: inset 0 0 0 1px var(--ds-semantic-color-border-strong);
-}
-
 .astro-region-card__media {
   flex: 0 0 10rem;
   height: 10rem;
@@ -92,7 +87,7 @@
 }
 
 .astro-region-card__header {
-  min-height: 4.5rem;
+  min-height: 0;
 }
 
 .astro-region-card__header h3 {
@@ -103,16 +98,16 @@
 }
 
 .astro-region-card__profile {
-  min-height: 2.5rem;
-  margin: var(--ds-semantic-space-xs) 0 0;
+  min-height: 0;
+  margin: var(--ds-semantic-space-2xs) 0 0;
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-semibold);
 }
 
 .astro-region-card__summary {
-  min-height: 4.5rem;
-  margin: var(--ds-semantic-space-sm) 0 0;
+  min-height: 0;
+  margin: var(--ds-semantic-space-xs) 0 0;
   color: var(--ds-semantic-color-text-primary);
   font-size: var(--ds-semantic-font-size-sm);
   line-height: var(--ds-semantic-line-height-body);
@@ -189,10 +184,6 @@
 
   .astro-region-card__eyebrow {
     flex-direction: column;
-    min-height: 4rem;
-  }
-
-  .astro-region-card__header {
     min-height: 4rem;
   }
 
