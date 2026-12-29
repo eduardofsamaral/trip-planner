@@ -44,6 +44,16 @@ test.describe("StaySection carousel", () => {
 
     expect(await lastCardIsFullyVisible()).toBe(true);
     await expect(next).toBeDisabled();
+
+    const previous = section.getByRole("button", { name: "Hospedagem anterior" });
+    await expect(previous).toBeEnabled();
+    for (let step = 0; step < 4 && !(await previous.isDisabled()); step += 1) {
+      const before = await viewport.evaluate((element) => element.scrollLeft);
+      await previous.click();
+      await expect.poll(() => viewport.evaluate((element) => element.scrollLeft)).toBeLessThan(before);
+    }
+    await expect(previous).toBeDisabled();
+    await expect(cards.first()).toBeVisible();
     await expect(cards).toHaveCount(4);
   });
 
