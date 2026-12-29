@@ -303,6 +303,38 @@ const cityBasePanels = bases.map((base) => {
     dayTrips: dayTrips.filter((group) => group.parentGroupId === base.id),
   };
 });
+const intercityTransportLegs = domainRecords
+  .filter((record) => record.type === "TransportLeg")
+  .map((record) => {
+    const from = record.from as { id?: string } | undefined;
+    const to = record.to as { id?: string } | undefined;
+    const cost = record.cost as
+      | { amount: number; currency: string; scope?: "per_person" | "per_group" | "per_vehicle" }
+      | undefined;
+    return {
+      id: record.id,
+      mode: record.mode as
+        | "flight"
+        | "train"
+        | "bus"
+        | "car"
+        | "ferry"
+        | "boat"
+        | "walk"
+        | "transfer"
+        | "other",
+      fromId: from?.id ?? "",
+      toId: to?.id ?? "",
+      durationMinutes:
+        typeof record.duration_minutes === "number" ? record.duration_minutes : undefined,
+      durationScope: record.duration_scope as "segment" | "door_to_door" | undefined,
+      distanceKm: typeof record.distance_km === "number" ? record.distance_km : undefined,
+      operator: typeof record.operator === "string" ? record.operator : undefined,
+      certainty: record.certainty as "fact" | "estimate" | "suggestion" | "confirmed" | undefined,
+      notes: typeof record.notes === "string" ? record.notes : undefined,
+      cost,
+    };
+  });
 const transportEvidenceById = new Map(
   domainRecords.filter((record) => record.type === "Evidence").map((record) => [record.id, record]),
 );
@@ -349,7 +381,7 @@ const formatRouteDuration = (minutes: number) => {
   if (remainingMinutes === 0) return `${hours} h`;
   return `${hours} h ${remainingMinutes} min`;
 };
-const intercityTransportLegs = domainRecords
+const intercityRouteLegs = domainRecords
   .filter((record) => record.type === "TransportLeg")
   .map((record) => {
     const from = record.from as { id?: string } | undefined;
@@ -462,7 +494,7 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
   );
   if (matchingStages.length !== 1) return [card];
   const stage = matchingStages[0];
-  const matchingLegs = intercityTransportLegs.filter(
+  const matchingLegs = intercityRouteLegs.filter(
     (leg) => leg.fromId === stage.from.id && leg.toId === stage.to.id,
   );
   const leg = matchingLegs.length === 1 ? matchingLegs[0] : undefined;
