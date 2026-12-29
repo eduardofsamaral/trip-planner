@@ -4,12 +4,12 @@
   "title": "SeasonalComparison",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "type", "title", "scope", "periods", "decision", "limitations", "reconfirmation"],
+  "required": ["id", "type", "title", "comparison_scope", "periods", "decision", "limitations", "reconfirmation"],
   "properties": {
     "id": { "$ref": "../common/id.schema.json" },
     "type": { "const": "SeasonalComparison" },
     "title": { "type": "string", "minLength": 1 },
-    "scope": {
+    "comparison_scope": {
       "type": "object",
       "additionalProperties": false,
       "required": ["party_size", "duration_days", "duration_nights", "currency", "origin"],
