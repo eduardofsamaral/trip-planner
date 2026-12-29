@@ -214,7 +214,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
 .page-content > p > img {
   max-height: 440px;
   object-fit: cover;
-}/* Tabela editorial de ingressos e custos */
+} /* Tabela editorial de ingressos e custos */
 
 .experience-region {
   margin: var(--ds-semantic-space-2xl) 0 var(--ds-semantic-space-xl);
@@ -257,8 +257,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
     scroll-behavior: auto;
   }
   *,
-*::before,
-*::after {
+  *::before,
+  *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
   }
@@ -450,18 +450,18 @@ acessível por teclado.
     display: none !important;
   }
   .tabs__panel,
-.tabs__panel[hidden] {
+  .tabs__panel[hidden] {
     display: block !important;
     break-inside: auto;
   }
   .tabs__panel + .tabs__panel {
     break-before: page;
   }
-}/* Visible keyboard focus for horizontally scrollable table regions. */
+} /* Visible keyboard focus for horizontally scrollable table regions. */
 
 /* Acessibilidade: sobrescreve cinzas de baixo contraste herdados do tema Minima. */
 blockquote {
   color: var(--ds-semantic-color-text-secondary);
-}/* Comparativo sazonal — dois períodos em cards paralelos e critérios alinhados. */
+} /* Comparativo sazonal — dois períodos em cards paralelos e critérios alinhados. */
 
 /* StayCard: estados de pesquisa independentes e notas dos indicadores. */
