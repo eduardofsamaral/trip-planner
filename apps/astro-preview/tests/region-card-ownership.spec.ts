@@ -19,13 +19,14 @@ test("New editorial components own their Astro structure and CSS", async () => {
       expect(astro).toContain("astro-region-card__placeholder");
       expect(css).toContain("height: 10rem");
       expect(css).toContain("min-height: 36rem");
-      expect(css).toContain("align-items: stretch");
+      expect(css).toContain("height: 100%");
       expect(css).toContain("astro-region-card__summary");
       expect(css).toContain("border-top:");
       expect(css).toContain("min-height: 4.5rem");
     }
     expect(css).toContain("var(--ds-semantic-");
     if (component === "RegionSection") {
+      expect(css).toContain("align-items: stretch");
       expect(astro).toContain("orderedRegions.length > 0");
       expect(css).toContain("scroll-snap-type: x mandatory");
       expect(css).toContain("astro-region-section__viewport--static");
