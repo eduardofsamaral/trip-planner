@@ -603,6 +603,29 @@ describe("Egypt typed editorial aggregate", () => {
     expect(find("egypt-2027:editorial:memphis-mit-rahina")?.subject_refs).toEqual([
       { scope: "shared", type: "Place", id: "place:attraction:memphis-mit-rahina" },
     ]);
+    expect(find("egypt-2027:editorial:saqqara-necropolis")?.cost_refs).toEqual(expect.arrayContaining([
+      { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:saqqara-general-admission" },
+      { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:saqqara-inclusive-admission" },
+      { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:saqqara-parking" },
+    ]));
+    expect(find("egypt-2027:editorial:memphis-mit-rahina")?.cost_refs).toEqual(expect.arrayContaining([
+      { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:memphis-admission" },
+      { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:memphis-parking" },
+    ]));
+    expect(find("egypt-2027:media-usage:saqqara")).toMatchObject({
+      type: "MediaUsage", role: "hero", visibility: "public",
+      subject: { scope: "shared", type: "Place", id: "place:attraction:saqqara-necropolis" },
+    });
+    expect(find("egypt-2027:media-usage:memphis")).toMatchObject({
+      type: "MediaUsage", role: "hero", visibility: "public",
+      subject: { scope: "shared", type: "Place", id: "place:attraction:memphis-mit-rahina" },
+    });
+    const dayFive = find("egypt-2027:day:05");
+    expect(dayFive?.entries).toEqual([{
+      sequence: 1,
+      item_ref: { scope: "trip", type: "Excursion", id: "egypt-2027:excursion:saqqara-memphis" },
+    }]);
+    expect(find("egypt-2027:activity:day-05")).toBeUndefined();
     expect(find("egypt-2027:excursion:saqqara-memphis")).toMatchObject({
       type: "Excursion",
       departure_base: { scope: "shared", type: "Place", id: "place:city:cairo-giza" },
