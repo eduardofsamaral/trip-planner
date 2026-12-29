@@ -446,6 +446,417 @@ const cityBasePanels = bases.map((base) => {
     dayTrips: dayTrips.filter((group) => group.parentGroupId === base.id),
   };
 });
+const intercityTransportLegs = domainRecords
+  .filter((record) => record.type === "TransportLeg")
+  .map((record) => {
+    const from = record.from as { id?: string } | undefined;
+    const to = record.to as { id?: string } | undefined;
+    const cost = record.cost as
+      | { amount: number; currency: string; scope?: "per_person" | "per_group" | "per_vehicle" }
+      | undefined;
+    return {
+      id: record.id,
+      mode: record.mode as
+        "flight" | "train" | "bus" | "car" | "ferry" | "boat" | "walk" | "transfer" | "other",
+      fromId: from?.id ?? "",
+      toId: to?.id ?? "",
+      durationMinutes:
+        typeof record.duration_minutes === "number" ? record.duration_minutes : undefined,
+      durationScope: record.duration_scope as "segment" | "door_to_door" | undefined,
+      distanceKm: typeof record.distance_km === "number" ? record.distance_km : undefined,
+      operator: typeof record.operator === "string" ? record.operator : undefined,
+      certainty: record.certainty as "fact" | "estimate" | "suggestion" | "confirmed" | undefined,
+      notes: typeof record.notes === "string" ? record.notes : undefined,
+      cost,
+    };
+  });
+const transportEvidenceById = new Map(
+  domainRecords.filter((record) => record.type === "Evidence").map((record) => [record.id, record]),
+);
+
+const formatTransportDuration = (value: unknown) => {
+  if (!value || typeof value !== "object") return undefined;
+  const range = value as { min_minutes?: number; max_minutes?: number };
+  const format = (minutes: number) => {
+    const hours = Math.floor(minutes / 60);
+    const rest = minutes % 60;
+    return rest ? hours + "h" + String(rest).padStart(2, "0") : hours + "h";
+  };
+  if (typeof range.min_minutes !== "number") return undefined;
+  return typeof range.max_minutes === "number" && range.max_minutes !== range.min_minutes
+    ? format(range.min_minutes) + "–" + format(range.max_minutes)
+    : format(range.min_minutes);
+};
+const formatTransportCost = (value: unknown) => {
+  if (!value || typeof value !== "object") return undefined;
+  const cost = value as { amount?: number; currency?: string; scope?: string; note?: string };
+  if (typeof cost.amount !== "number" || typeof cost.currency !== "string") return undefined;
+  const scopes: Record<string, string> = {
+    per_person: "por pessoa",
+    per_group: "pelo grupo",
+    per_vehicle: "por veículo",
+  };
+  return {
+    amount: new Intl.NumberFormat("pt-BR", {
+      style: "currency",
+      currency: cost.currency,
+      maximumFractionDigits: 0,
+    }).format(cost.amount),
+    scope: typeof cost.scope === "string" ? scopes[cost.scope] : undefined,
+    note: typeof cost.note === "string" ? cost.note : undefined,
+  };
+};
+const transportOptionGroups = domainRecords
+  .filter((record) => record.type === "TransportOptionGroup")
+  .map((record) => {
+    const origin = record.origin as { label?: string; code?: string; airport?: string } | undefined;
+    const destination = record.destination as
+      { label?: string; code?: string; airport?: string } | undefined;
+    const options = (Array.isArray(record.options) ? record.options : []).map((raw) => {
+      const option = raw as Record<string, unknown>;
+      const cost = formatTransportCost(option.cost);
+      const modeLabels: Record<string, string> = {
+        flight: "Aéreo",
+        train: String(option.id).includes("sleeper")
+          ? "Trem noturno (leito)"
+          : String(option.id).includes("day")
+            ? "Trem diurno"
+            : "Trem",
+        bus: "Ônibus",
+        transfer: "Transfer privado",
+        cruise: "Cruzeiro pelo Nilo",
+      };
+      const bookingLabels: Record<string, string> = {
+        not_booked: "Não reservado",
+        quote_requested: "Cotação solicitada",
+        quote_received: "Cotação recebida",
+        booked: "Reservado",
+        ticketed: "Bilhete emitido",
+        cancelled: "Cancelado",
+      };
+      const certaintyLabels: Record<string, string> = {
+        fact: "Informação factual",
+        estimate: "Estimativa",
+        suggestion: "Sugestão",
+        confirmed: "Informação confirmada",
+      };
+      const evidence = (Array.isArray(option.evidence_refs) ? option.evidence_refs : [])
+        .map((reference) => transportEvidenceById.get(String((reference as { id?: string }).id)))
+        .filter((item): item is NonNullable<typeof item> => Boolean(item))
+        .flatMap((item) =>
+          (Array.isArray(item.sources) ? item.sources : []).map((source) => ({
+            url: String(source),
+            label: String(source),
+            status: String(item.status ?? ""),
+            observedAt:
+              typeof item.observed_at === "string"
+                ? item.observed_at.slice(0, 10).split("-").reverse().join("/")
+                : undefined,
+          })),
+        );
+      return {
+        id: String(option.id),
+        mode: modeLabels[String(option.mode)] ?? String(option.mode),
+        modeCode: typeof option.mode === "string" ? option.mode : undefined,
+        status: option.status as
+          | "preferred"
+          | "reference"
+          | "alternative"
+          | "conditional"
+          | "unconfirmed"
+          | "low_priority"
+          | "not_recommended"
+          | "not_approved",
+        label: String(option.label),
+        operator: typeof option.operator === "string" ? option.operator : undefined,
+        route: Array.isArray(option.route) ? option.route.map(String) : undefined,
+        connections: Array.isArray(option.connections) ? option.connections.map(String) : undefined,
+        duration: formatTransportDuration(option.journey_duration),
+        segmentDuration: formatTransportDuration(option.segment_duration),
+        doorToDoorDuration: formatTransportDuration(option.door_to_door_duration),
+        journeyDuration: formatTransportDuration(option.journey_duration),
+        cost: cost?.amount,
+        currency: undefined,
+        costScope: cost?.scope,
+        costNote: cost?.note,
+        comfort: typeof option.comfort === "string" ? option.comfort : undefined,
+        frequency: typeof option.frequency === "string" ? option.frequency : undefined,
+        connectionRisk:
+          typeof option.connection_risk === "string" ? option.connection_risk : undefined,
+        description: typeof option.description === "string" ? option.description : undefined,
+        whenToUse: typeof option.when_to_use === "string" ? option.when_to_use : undefined,
+        limitations: typeof option.limitations === "string" ? option.limitations : undefined,
+        bookingStatus:
+          bookingLabels[String(option.booking_status)] ?? "Estado de reserva não informado",
+        certainty: certaintyLabels[String(option.certainty)] ?? "Grau não informado",
+        certaintyCode: typeof option.certainty === "string" ? option.certainty : undefined,
+        evidence,
+      };
+    });
+    return {
+      id: String(record.id),
+      kind: String(record.kind),
+      direction: typeof record.direction === "string" ? record.direction : undefined,
+      routeStageId: String((record.route_stage_ref as { id?: string } | undefined)?.id ?? ""),
+      origin: origin?.label ?? "Origem",
+      originCode: origin?.code,
+      originAirport: origin?.airport,
+      destination: destination?.label ?? "Destino",
+      destinationCode: destination?.code,
+      destinationAirport: destination?.airport,
+      notes: typeof record.notes === "string" ? record.notes : undefined,
+      supportingSections: Array.isArray(record.supporting_sections)
+        ? record.supporting_sections.map((section) => {
+            const item = section as Record<string, unknown>;
+            return {
+              id: String(item.id),
+              title: String(item.title),
+              presentation: item.presentation === "cards" ? "cards" : "bullets",
+              items: (Array.isArray(item.items) ? item.items : []).map((rawItem) => {
+                const support = rawItem as Record<string, unknown>;
+                return {
+                  id: String(support.id),
+                  title: typeof support.title === "string" ? support.title : undefined,
+                  code: typeof support.code === "string" ? support.code : undefined,
+                  description: String(support.description),
+                  badge: typeof support.badge === "string" ? support.badge : undefined,
+                };
+              }),
+            };
+          })
+        : [],
+      options,
+    };
+  });
+
+const transportModeLabels: Record<string, string> = {
+  flight: "Aéreo",
+  train: "Trem",
+  bus: "Ônibus",
+  car: "Carro",
+  ferry: "Balsa",
+  boat: "Barco",
+  walk: "A pé",
+  transfer: "Transfer",
+  other: "Outro modal",
+};
+const transportModeIcons: Record<string, string> = {
+  flight: "✈️",
+  train: "🚆",
+  bus: "🚌",
+  car: "🚗",
+  ferry: "⛴️",
+  boat: "🚤",
+  walk: "🚶",
+  transfer: "🚐",
+};
+const transportCertaintyLabels: Record<string, string> = {
+  fact: "Fato",
+  estimate: "Estimativa",
+  suggestion: "Sugestão",
+  confirmed: "Confirmado no planejamento",
+};
+const distanceBasisLabels: Record<string, string> = {
+  road: "rodoviária",
+  rail: "ferroviária",
+  air: "aérea",
+  water: "aquática",
+  route: "de rota",
+  straight_line: "em linha reta",
+  other: "outra medida",
+};
+const formatRouteDuration = (minutes: number) => {
+  const hours = Math.floor(minutes / 60);
+  const remainingMinutes = minutes % 60;
+  if (hours === 0) return `${remainingMinutes} min`;
+  if (remainingMinutes === 0) return `${hours} h`;
+  return `${hours} h ${remainingMinutes} min`;
+};
+const intercityRouteLegs = domainRecords
+  .filter((record) => record.type === "TransportLeg")
+  .map((record) => {
+    const from = record.from as { id?: string } | undefined;
+    const to = record.to as { id?: string } | undefined;
+    const evidenceRefs = Array.isArray(record.evidence_refs) ? record.evidence_refs : [];
+    const evidenceRecords = evidenceRefs.map((reference) =>
+      reference?.type === "Evidence" ? transportEvidenceById.get(String(reference.id)) : undefined,
+    );
+    const hasPublishableEvidence =
+      evidenceRefs.length > 0 &&
+      evidenceRecords.every(
+        (evidence) =>
+          evidence && ["current", "needs_reconfirmation"].includes(String(evidence.status)),
+      );
+    const facts: Array<{ label: string; value: string }> = [];
+    const mode = String(record.mode ?? "");
+    if (transportModeLabels[mode]) {
+      facts.push({
+        label: "Modalidade",
+        value:
+          mode === "transfer" && Array.isArray(record.intermediate_stops)
+            ? "Transfer privado rodoviário"
+            : transportModeLabels[mode],
+      });
+    }
+    if (hasPublishableEvidence && typeof record.operator === "string" && record.operator.trim()) {
+      facts.push({ label: "Operador", value: record.operator });
+    }
+    if (hasPublishableEvidence) {
+      const doorToDoorMinutes =
+        typeof record.door_to_door_duration_minutes === "number"
+          ? record.door_to_door_duration_minutes
+          : record.duration_scope === "door_to_door" && typeof record.duration_minutes === "number"
+            ? record.duration_minutes
+            : undefined;
+      const segmentMinutes =
+        typeof record.segment_duration_minutes === "number"
+          ? record.segment_duration_minutes
+          : record.duration_scope === "segment" && typeof record.duration_minutes === "number"
+            ? record.duration_minutes
+            : undefined;
+      if (
+        typeof record.duration_with_stops_min_minutes === "number" &&
+        typeof record.duration_with_stops_max_minutes === "number"
+      ) {
+        facts.push({
+          label: "Duração estimada com paradas",
+          value: `${Math.floor(record.duration_with_stops_min_minutes / 60)}–${Math.floor(record.duration_with_stops_max_minutes / 60)} h (com visitas)`,
+        });
+      }
+      if (Array.isArray(record.intermediate_stops) && record.intermediate_stops.length > 0) {
+        facts.push({
+          label: "Paradas",
+          value: record.intermediate_stops
+            .map((stop: { name?: string }) => stop.name)
+            .filter(Boolean)
+            .join(" · "),
+        });
+      }
+      if (doorToDoorMinutes !== undefined) {
+        facts.push({
+          label: "Duração porta a porta",
+          value: formatRouteDuration(doorToDoorMinutes),
+        });
+      }
+      if (segmentMinutes !== undefined) {
+        facts.push({ label: "Duração do trecho", value: formatRouteDuration(segmentMinutes) });
+      }
+      if (
+        typeof record.distance_km === "number" &&
+        distanceBasisLabels[String(record.distance_basis)]
+      ) {
+        facts.push({
+          label: `Distância ${distanceBasisLabels[String(record.distance_basis)]}`,
+          value: `${new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 }).format(record.distance_km)} km`,
+        });
+      }
+    }
+    const evidenceNeedsReconfirmation = evidenceRecords.some(
+      (evidence) => evidence && evidence.status === "needs_reconfirmation",
+    );
+    return {
+      id: record.id,
+      mode,
+      modeIcon: transportModeIcons[mode],
+      fromId: from?.id ?? "",
+      toId: to?.id ?? "",
+      facts,
+      certaintyLabel: transportCertaintyLabels[String(record.certainty)],
+      operationalAlert:
+        hasPublishableEvidence &&
+        typeof record.operational_alert === "string" &&
+        record.operational_alert.trim()
+          ? record.operational_alert
+          : undefined,
+      evidenceStatus:
+        hasPublishableEvidence && evidenceNeedsReconfirmation
+          ? "Reconfirmar antes da viagem"
+          : undefined,
+    };
+  });
+const allRouteGroups = [...bases, ...transitConnections];
+const routeGroupsFromStages: typeof allRouteGroups = [];
+const usedRouteGroupIds = new Set<string>();
+for (const stage of [...routeStages].sort((a, b) => a.sequence - b.sequence)) {
+  const previousGroup = routeGroupsFromStages.at(-1);
+  const fromGroup =
+    previousGroup?.places[0]?.id === stage.from.id
+      ? previousGroup
+      : allRouteGroups.find(
+          (group) => !usedRouteGroupIds.has(group.id) && group.places[0]?.id === stage.from.id,
+        );
+  if (fromGroup && !usedRouteGroupIds.has(fromGroup.id)) {
+    routeGroupsFromStages.push(fromGroup);
+    usedRouteGroupIds.add(fromGroup.id);
+  }
+  const toGroup = allRouteGroups.find(
+    (group) => !usedRouteGroupIds.has(group.id) && group.places[0]?.id === stage.to.id,
+  );
+  if (toGroup) {
+    routeGroupsFromStages.push(toGroup);
+    usedRouteGroupIds.add(toGroup.id);
+  }
+}
+const routeSequenceGroups =
+  routeGroupsFromStages.length === allRouteGroups.length ? routeGroupsFromStages : allRouteGroups;
+const routeIconByCity: Record<string, string> = { "Cairo/Gizé": "🏛️", Aswan: "⛵", Luxor: "🏛️" };
+type IntercityRouteItem = {
+  kind: "base" | "transfer" | "connection";
+  id: string;
+  title: string;
+  meta?: string;
+  description?: string;
+  icon?: string;
+  route?: string;
+  label?: string;
+  detail?: string;
+  facts?: Array<{ label: string; value: string }>;
+  status?: string;
+  alert?: string;
+  evidenceStatus?: string;
+};
+const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((group, index) => {
+  const isConnection = group.groupType === "transit_connection";
+  const card: IntercityRouteItem = {
+    kind: isConnection ? "connection" : "base",
+    id: group.id,
+    title: group.title,
+    meta: isConnection
+      ? `${group.overnightCount ?? 0} noite logística`
+      : `${group.overnightCount ?? 0} noites`,
+    icon: isConnection ? "✈️" : (routeIconByCity[group.title] ?? "📍"),
+  };
+  const nextGroup = routeSequenceGroups[index + 1];
+  const fromId = group.places[0]?.id;
+  const toId = nextGroup?.places[0]?.id;
+  if (!nextGroup || !fromId || !toId) return [card];
+
+  const matchingStages = routeStages.filter(
+    (stage) => stage.from.id === fromId && stage.to.id === toId,
+  );
+  if (matchingStages.length !== 1) return [card];
+  const stage = matchingStages[0];
+  const matchingLegs = intercityRouteLegs.filter(
+    (leg) => leg.fromId === stage.from.id && leg.toId === stage.to.id,
+  );
+  const leg = matchingLegs.length === 1 ? matchingLegs[0] : undefined;
+  const route = `${stage.from.name} → ${stage.to.name}`;
+  return [
+    card,
+    {
+      kind: "transfer",
+      id: stage.id,
+      title: route,
+      route,
+      label: "Deslocamento",
+      ...(leg?.modeIcon ? { icon: leg.modeIcon } : {}),
+      ...(leg?.facts.length ? { facts: leg.facts } : {}),
+      ...(leg?.certaintyLabel ? { status: leg.certaintyLabel } : {}),
+      ...(leg?.operationalAlert ? { alert: leg.operationalAlert } : {}),
+      ...(leg?.evidenceStatus ? { evidenceStatus: leg.evidenceStatus } : {}),
+    },
+  ];
+});
 const circuitTransportLegRecord = domainRecords.find((record) => {
   const from = record.from as { id?: string } | undefined;
   const to = record.to as { id?: string } | undefined;
