@@ -922,6 +922,8 @@
 .food-carousel__track > .food-card--dish {
   display: grid;
   grid-template-rows: auto minmax(0, 1fr);
+  height: 38rem;
+  min-height: 0;
   box-sizing: border-box;
   flex: 0 0 clamp(240px, 78cqi, 560px);
   width: auto;
@@ -964,10 +966,11 @@
   line-height: var(--ds-semantic-line-height-compact);
 }
 
-.food-carousel .food-card--dish > .food-card__body {
+ .food-carousel .food-card--dish > .food-card__body {
   display: flex;
   flex-direction: column;
   min-width: 0;
+  min-height: 0;
   padding: var(--ds-semantic-space-md);
 }
 
@@ -1044,6 +1047,7 @@
   .food-carousel__track > .food-card--dish {
     flex-basis: min(84vw, 360px);
     width: min(84vw, 360px);
+    height: 36rem;
   }
 }
 
