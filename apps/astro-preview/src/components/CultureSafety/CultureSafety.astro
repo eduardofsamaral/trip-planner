@@ -1,9 +1,11 @@
 ---
 import ClassificationBadge from "../ClassificationBadge/ClassificationBadge.astro";
+import SectionHeading from "../SectionHeading/SectionHeading.astro";
 import "./CultureSafety.css";
 
 type TopicKind = "culture" | "etiquette" | "safety";
 type SafetyLevel = "warning" | "critical";
+type SourceStatus = "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable";
 
 interface Topic {
   id: string;
@@ -14,7 +16,7 @@ interface Topic {
   safetyLevel?: SafetyLevel;
   sources?: Array<{ label: string; url: string }>;
   checkedAt?: string;
-  sourceStatus?: "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable";
+  sourceStatus?: SourceStatus;
   reconfirmation?: string;
 }
 
@@ -36,6 +38,15 @@ const safetyLabels: Record<SafetyLevel, { label: string; tone: "warning" | "dang
   warning: { label: "Atenção", tone: "warning" },
   critical: { label: "Atenção crítica", tone: "danger" },
 };
+
+const sourceStatusLabels: Record<SourceStatus, string> = {
+  current: "Fonte consultada",
+  needs_reconfirmation: "Reconfirmar antes da viagem",
+  expired: "Fonte desatualizada",
+  superseded: "Fonte substituída",
+  unavailable: "Fonte indisponível",
+};
+
 const visibleTopics = topics.filter((topic) => topic.summary || topic.guidance.length > 0);
 ---
 
@@ -45,21 +56,42 @@ const visibleTopics = topics.filter((topic) => topic.summary || topic.guidance.l
     aria-labelledby="culture-safety-title"
     data-testid="culture-safety"
   >
-    <header class="astro-culture-safety__header">
-      <h2 id="culture-safety-title">{title}</h2>
-      {description && <p>{description}</p>}
-    </header>
+    <SectionHeading title={title} subtitle={description} id="culture-safety-title" level={3} />
     <div class="astro-culture-safety__topics">
       {visibleTopics.map((topic) => (
         <article
           class="astro-culture-topic"
           data-culture-topic={topic.kind}
           data-topic-id={topic.id}
+          aria-labelledby={`culture-topic-${topic.id}`}
         >
           <header class="astro-culture-topic__header">
-            <div>
-              <p class="astro-culture-topic__kind">{kindLabels[topic.kind]}</p>
-              <h3>{topic.title}</h3>
+            <div class="astro-culture-topic__identity">
+              <div class="astro-culture-topic__title-row">
+                <span class="astro-culture-topic__icon" aria-hidden="true">
+                  {topic.kind === "culture" && (
+                    <svg viewBox="0 0 24 24" focusable="false">
+                      <path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M8 10v11M16 10v11M20 10v11" />
+                    </svg>
+                  )}
+                  {topic.kind === "etiquette" && (
+                    <svg viewBox="0 0 24 24" focusable="false">
+                      <path d="M14 4h-4l-1 3H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-4l-1-3Z" />
+                      <circle cx="12" cy="13" r="3.5" />
+                    </svg>
+                  )}
+                  {topic.kind === "safety" && (
+                    <svg viewBox="0 0 24 24" focusable="false">
+                      <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" />
+                      <path d="M12 8v4m0 4h.01" />
+                    </svg>
+                  )}
+                </span>
+                <div class="astro-culture-topic__title-copy">
+                  <p class="astro-culture-topic__kind">{kindLabels[topic.kind]}</p>
+                  <h4 id={`culture-topic-${topic.id}`}>{topic.title}</h4>
+                </div>
+              </div>
             </div>
             {topic.kind === "safety" && topic.safetyLevel && (
               <ClassificationBadge
@@ -68,24 +100,63 @@ const visibleTopics = topics.filter((topic) => topic.summary || topic.guidance.l
               />
             )}
           </header>
-          {topic.summary && <p class="astro-culture-topic__summary">{topic.summary}</p>}
-          <div class="astro-culture-topic__guidance">
-            {topic.guidance.map((item) => (
-              <p>{item}</p>
-            ))}
-          </div>
-          {(topic.sources?.length || topic.checkedAt || topic.reconfirmation) && (
+
+          {topic.summary && (
+            <div class="astro-culture-topic__summary">
+              <p class="astro-culture-topic__label">Em resumo</p>
+              <p>{topic.summary}</p>
+            </div>
+          )}
+
+          {topic.guidance.length > 0 && (
+            <div class="astro-culture-topic__guidance">
+              <h5>Orientações práticas</h5>
+              <ul>
+                {topic.guidance.map((item) => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {(topic.sources?.length ||
+            topic.checkedAt ||
+            topic.sourceStatus ||
+            topic.reconfirmation) && (
             <footer class="astro-culture-topic__source">
-              {topic.sources?.map((source) => (
-                <a href={source.url} target="_blank" rel="noopener noreferrer">
-                  {source.label}
-                </a>
-              ))}
-              {topic.checkedAt && <span>Consultado em {topic.checkedAt}</span>}
-              {topic.sourceStatus && topic.sourceStatus !== "current" && (
-                <span>Fonte requer reconfirmação</span>
+              <h5>Fontes e atualização</h5>
+              {topic.sources && topic.sources.length > 0 && (
+                <ul class="astro-culture-topic__source-list">
+                  {topic.sources.map((source) => (
+                    <li>
+                      <a href={source.url} target="_blank" rel="noopener noreferrer">
+                        {source.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
               )}
-              {topic.reconfirmation && <span>{topic.reconfirmation}</span>}
+              {(topic.checkedAt || topic.sourceStatus) && (
+                <dl class="astro-culture-topic__metadata">
+                  {topic.checkedAt && (
+                    <div>
+                      <dt>Consulta</dt>
+                      <dd>{topic.checkedAt}</dd>
+                    </div>
+                  )}
+                  {topic.sourceStatus && (
+                    <div>
+                      <dt>Situação</dt>
+                      <dd>{sourceStatusLabels[topic.sourceStatus]}</dd>
+                    </div>
+                  )}
+                </dl>
+              )}
+              {topic.reconfirmation && (
+                <p class="astro-culture-topic__reconfirmation" role="note">
+                  <strong>Antes da viagem:</strong> {topic.reconfirmation}
+                </p>
+              )}
             </footer>
           )}
         </article>
