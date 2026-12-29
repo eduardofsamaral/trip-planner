@@ -267,7 +267,8 @@ const transportOptionGroups = domainRecords
         );
       return {
         id: String(option.id),
-        mode: String(option.mode),
+        mode: ({ train: "Trem", bus: "Ônibus" } as Record<string, string>)[String(option.mode)] ?? String(option.mode),
+        modeCode: String(option.mode),
         status: String(option.status) as
           | "preferred"
           | "reference"
