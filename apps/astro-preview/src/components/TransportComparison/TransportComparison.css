@@ -8,10 +8,11 @@
   align-items: flex-start;
   justify-content: space-between;
   gap: var(--ds-semantic-space-md);
-  margin-bottom: var(--ds-semantic-space-sm);
+  margin-bottom: var(--ds-semantic-space-md);
 }
 
-.astro-transport-comparison__header h3 {
+.astro-transport-comparison__header h3,
+.astro-transport-comparison__header h4 {
   margin: 0;
   color: var(--ds-semantic-color-text-primary);
   font-size: var(--ds-semantic-font-size-heading-card);
@@ -25,19 +26,20 @@
 }
 
 .astro-transport-comparison__operation {
-  flex: 0 1 auto;
-  max-width: 32rem;
+  flex: 0 1 32rem;
   text-align: right;
 }
 
 .astro-transport-comparison__options {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
   align-items: stretch;
   gap: var(--ds-semantic-space-sm);
 }
 
 .astro-transport-option {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
   padding: var(--ds-semantic-space-md);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
@@ -52,13 +54,15 @@
 
 .astro-transport-option__header {
   display: flex;
+  flex-direction: column;
   align-items: flex-start;
-  justify-content: space-between;
-  gap: var(--ds-semantic-space-sm);
+  gap: var(--ds-semantic-space-xs);
+  min-height: 5rem;
+  padding-bottom: var(--ds-semantic-space-sm);
+  border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
 }
 
 .astro-transport-option__header h4 {
-  min-width: 0;
   margin: 0;
   color: var(--ds-semantic-color-text-primary);
   font-size: var(--ds-semantic-font-size-md);
@@ -66,16 +70,15 @@
 }
 
 .astro-transport-option__status {
-  flex: 0 0 auto;
-  max-width: 48%;
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-semibold);
-  text-align: right;
+  line-height: var(--ds-semantic-line-height-compact);
 }
 
 .astro-transport-option__description,
-.astro-transport-option__criteria {
+.astro-transport-option__when p,
+.astro-transport-option__details p {
   margin: var(--ds-semantic-space-sm) 0 0;
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-sm);
@@ -83,8 +86,68 @@
   overflow-wrap: anywhere;
 }
 
-.astro-transport-option__criteria {
+.astro-transport-option__when {
+  padding-bottom: var(--ds-semantic-space-sm);
+  border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+}
+
+.astro-transport-option__when strong {
   color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+
+.astro-transport-option__when p {
+  margin-top: var(--ds-semantic-space-2xs);
+}
+
+.astro-transport-option__metrics {
+  display: grid;
+  margin: 0;
+}
+
+.astro-transport-option__metric {
+  display: grid;
+  grid-template-columns: minmax(5.5rem, 0.34fr) minmax(0, 1fr);
+  gap: var(--ds-semantic-space-sm);
+  padding-block: var(--ds-semantic-space-sm);
+  border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+}
+
+.astro-transport-option__metric dt {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+}
+
+.astro-transport-option__metric dd {
+  min-width: 0;
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+  overflow-wrap: anywhere;
+}
+
+.astro-transport-option__details {
+  margin-top: auto;
+  padding-top: var(--ds-semantic-space-sm);
+}
+
+.astro-transport-option__details summary {
+  width: fit-content;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  cursor: pointer;
+}
+
+.astro-transport-option__details p {
+  margin-top: var(--ds-semantic-space-xs);
+}
+
+.astro-transport-option__details summary:focus-visible {
+  outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
+  outline-offset: var(--ds-semantic-focus-offset);
 }
 
 @media (max-width: 640px) {
@@ -93,41 +156,15 @@
   }
 
   .astro-transport-comparison__operation {
-    max-width: none;
+    flex-basis: auto;
     text-align: left;
   }
 
   .astro-transport-comparison__options {
     grid-template-columns: minmax(0, 1fr);
   }
-}
 
-.astro-transport-comparison__header h4 {
-  margin: 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-heading-card);
-}
-
-.astro-transport-option__when,
-.astro-transport-option__details {
-  margin: var(--ds-semantic-space-sm) 0 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-sm);
-  line-height: var(--ds-semantic-line-height-body);
-}
-
-.astro-transport-option__when strong {
-  color: var(--ds-semantic-color-text-primary);
-}
-
-.astro-transport-option__details summary {
-  width: fit-content;
-  color: var(--ds-semantic-color-text-primary);
-  font-weight: var(--ds-semantic-font-weight-semibold);
-  cursor: pointer;
-}
-
-.astro-transport-option__details p {
-  margin: var(--ds-semantic-space-xs) 0 0;
-  overflow-wrap: anywhere;
+  .astro-transport-option__header {
+    min-height: 0;
+  }
 }
