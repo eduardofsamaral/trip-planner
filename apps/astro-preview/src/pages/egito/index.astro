@@ -16,6 +16,7 @@ import VisaCard from "../../components/VisaCard/VisaCard.astro";
 import TripGallery from "../../components/TripGallery/TripGallery.astro";
 import Chip from "../../components/Chip/Chip.astro";
 import TransportExecutionSection from "../../components/TransportExecutionSection/TransportExecutionSection.astro";
+import SeasonalComparison from "../../components/SeasonalComparison/SeasonalComparison.astro";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places, budgetItems } =
@@ -25,6 +26,21 @@ const bases = visitGroups.filter((item) => item.groupType === "base");
 const itineraryCircuits = visitGroups.filter((item) => item.groupType === "itinerary_circuit");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
+const seasonalComparison = domainRecords.find((record) => record.type === "SeasonalComparison");
+const seasonalEvidenceIds = new Set(
+  (Array.isArray(seasonalComparison?.periods) ? seasonalComparison.periods : []).flatMap(
+    (period: Record<string, any>) =>
+      (Array.isArray(period.criteria) ? period.criteria : []).flatMap(
+        (criterion: Record<string, any>) =>
+          (Array.isArray(criterion.evidence_refs) ? criterion.evidence_refs : []).map(
+            (reference: Record<string, any>) => reference.id,
+          ),
+      ),
+  ),
+);
+const seasonalEvidence = domainRecords.filter(
+  (record) => record.type === "Evidence" && seasonalEvidenceIds.has(record.id),
+);
 const excursionOverviewItems = dayTrips.map((item) => ({
   id: item.id,
   origin: item.parentGroupTitle ?? "Base de origem",
@@ -1265,6 +1281,11 @@ const transportModeLabel = (value?: string) =>
               })}
             </div>
           </section>
+        </Fragment>
+        <Fragment slot="seasonality">
+          {seasonalComparison && (
+            <SeasonalComparison comparison={seasonalComparison} evidence={seasonalEvidence} />
+          )}
         </Fragment>
         <Fragment slot="execution">
           <section class="trip-route" aria-labelledby="calendar-title">

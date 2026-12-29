@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/seasonal-comparison.schema.json",
+  "title": "SeasonalComparison",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "title", "comparison_scope", "periods", "decision", "limitations", "reconfirmation"],
+  "properties": {
+    "id": { "$ref": "../common/id.schema.json" },
+    "type": { "const": "SeasonalComparison" },
+    "title": { "type": "string", "minLength": 1 },
+    "comparison_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["party_size", "duration_days", "duration_nights", "currency", "origin"],
+      "properties": {
+        "party_size": { "type": "integer", "minimum": 1 },
+        "duration_days": { "type": "integer", "minimum": 1, "maximum": 30 },
+        "duration_nights": { "type": "integer", "minimum": 0 },
+        "currency": { "type": "string", "minLength": 3, "maxLength": 3 },
+        "origin": { "type": "string", "minLength": 1 }
+      }
+    },
+    "periods": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "role", "label", "window", "start_date", "end_date", "criteria"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "role": { "enum": ["primary", "alternative"] },
+          "label": { "type": "string", "minLength": 1 },
+          "window": { "type": "string", "minLength": 1 },
+          "start_date": { "type": "string", "format": "date" },
+          "end_date": { "type": "string", "format": "date" },
+          "criteria": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "title", "icon", "summary", "basis", "status", "evidence_refs"],
+              "properties": {
+                "id": { "type": "string", "minLength": 1 },
+                "title": { "type": "string", "minLength": 1 },
+                "icon": { "type": "string", "minLength": 1 },
+                "summary": { "type": "string", "minLength": 1 },
+                "basis": { "type": "string", "minLength": 1 },
+                "status": { "enum": ["positive", "warning", "neutral"] },
+                "status_label": { "type": "string", "minLength": 1 },
+                "evidence_refs": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": { "$ref": "../common/reference.schema.json" }
+                }
+              },
+              "allOf": [{
+                "if": { "properties": { "status": { "enum": ["positive", "warning"] } }, "required": ["status"] },
+                "then": { "properties": { "status_label": {} }, "required": ["status_label"] }
+              }]
+            }
+          }
+        }
+      }
+    },
+    "decision": { "type": "string", "minLength": 1 },
+    "limitations": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+    "reconfirmation": { "type": "string", "minLength": 1 }
+  }
+}

@@ -1,0 +1,116 @@
+schema_version: 0.1.0
+trip_id: egypt-2027
+records:
+  - id: egypt-2027:evidence:climate-normals-1981-2010
+    type: Evidence
+    claim: Normais climatológicas históricas para Cairo, Luxor e Aswan, calculadas com dados WMO 1981–2010 fornecidos pela Egyptian Meteorological Authority; fevereiro, março e novembro apresentam médias mensais distintas de máximas e mínimas por cidade.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://egypttravel.com/weather/
+    notes: Valores são médias climatológicas históricas, não previsão para as datas da viagem. Reconfirmar a previsão local próximo ao embarque.
+  - id: egypt-2027:evidence:khamsin-seasonality
+    type: Evidence
+    claim: Fontes climáticas institucionais descrevem o Khamsin como vento quente e seco mais comum entre março e maio, especialmente em abril, podendo ocorrer também em março ou maio.
+    status: needs_reconfirmation
+    certainty: fact
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://unfccc.int/sites/default/files/resource/Egypt%20NC4.pdf#page=25
+      - https://climateknowledgeportal.worldbank.org/sites/default/files/2021-04/15723-WB_Egypt%20Country%20Profile-WEB-2_0.pdf#page=8
+    notes: Evidência de janela sazonal, não previsão meteorológica para dias específicos. Novembro fica fora da janela típica, mas não representa risco zero.
+  - id: egypt-2027:evidence:ramadan-calendar-2027
+    type: Evidence
+    claim: O calendário astronômico oficial do NRIAG prevê início do Ramadan de 1448 em 8 de fevereiro de 2027 e início de Shawwal/Eid al-Fitr em 9 de março de 2027.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://www.nriag.sci.eg/wp-content/uploads/2026/11/arabic2026-Final-WEB.pdf
+    notes: Previsão astronômica, sujeita à confirmação religiosa por observação lunar e anúncio oficial. Reconfirmar calendário e horários operacionais.
+  - id: egypt-2027:seasonal-comparison:main
+    type: SeasonalComparison
+    title: Comparativo sazonal
+    comparison_scope:
+      party_size: 2
+      duration_days: 16
+      duration_nights: 13
+      currency: BRL
+      origin: Recife (REC)
+    periods:
+      - id: primary
+        role: primary
+        label: Fevereiro–março/2027
+        window: 23 fev.–10 mar. 2027 · 16 dias porta a porta
+        start_date: 2027-02-23
+        end_date: 2027-03-10
+        criteria:
+          - id: climate
+            title: Conforto térmico
+            icon: sunrise.svg
+            summary: "Cairo: 20/10 °C em fevereiro e 23/12 °C em março; Luxor: 25/8 °C e 30/12 °C; Aswan: 25/11 °C e 29/15 °C (máxima/mínima média)."
+            basis: Normais climatológicas WMO/EMA de 1981–2010; médias históricas, não previsão.
+            status: neutral
+            evidence_refs:
+              - { scope: trip, type: Evidence, id: egypt-2027:evidence:climate-normals-1981-2010 }
+          - id: khamsin
+            title: Vento e poeira (Khamsin)
+            icon: shield-alert.svg
+            summary: A viagem alcança o início da janela sazonal do Khamsin em março; episódios podem ocorrer, embora sejam mais comuns em abril.
+            basis: UNFCCC e World Bank · janela sazonal típica março–maio.
+            status: warning
+            status_label: Maior exposição sazonal
+            evidence_refs:
+              - { scope: trip, type: Evidence, id: egypt-2027:evidence:khamsin-seasonality }
+          - id: calendar-operations
+            title: Calendário e funcionamento
+            icon: calendar-check.svg
+            summary: O período coincide com Ramadan previsto para 8 fev.–8 mar. e Eid previsto para 9 mar.; Saqqara e Memphis publicam horários/última entrada reduzidos durante Ramadan.
+            basis: NRIAG · previsão astronômica; horários de bilheterias oficiais.
+            status: warning
+            status_label: Reconfirmar calendário e horários
+            evidence_refs:
+              - { scope: trip, type: Evidence, id: egypt-2027:evidence:ramadan-calendar-2027 }
+              - { scope: trip, type: Evidence, id: egypt-2027:evidence:saqqara-hours }
+              - { scope: trip, type: Evidence, id: egypt-2027:evidence:memphis-admission-hours }
+      - id: alternative
+        role: alternative
+        label: Novembro/2027
+        window: 01–16 nov. 2027 · 16 dias porta a porta
+        start_date: 2027-11-01
+        end_date: 2027-11-16
+        criteria:
+          - id: climate
+            title: Conforto térmico
+            icon: sunrise.svg
+            summary: "Cairo: 25/15 °C; Luxor: 29/12 °C; Aswan: 29/16 °C (máxima/mínima média)."
+            basis: Normais climatológicas WMO/EMA de 1981–2010; médias históricas, não previsão.
+            status: neutral
+            evidence_refs:
+              - { scope: trip, type: Evidence, id: egypt-2027:evidence:climate-normals-1981-2010 }
+          - id: khamsin
+            title: Vento e poeira (Khamsin)
+            icon: shield-alert.svg
+            summary: Novembro fica fora da janela típica março–maio e apresenta menor exposição sazonal; isso não elimina eventos atípicos.
+            basis: UNFCCC e World Bank · janela sazonal típica março–maio.
+            status: positive
+            status_label: Menor exposição sazonal
+            evidence_refs:
+              - { scope: trip, type: Evidence, id: egypt-2027:evidence:khamsin-seasonality }
+          - id: calendar-operations
+            title: Calendário e funcionamento
+            icon: calendar-check.svg
+            summary: A janela de novembro não coincide com o Ramadan e o Eid previstos para fevereiro–março de 2027; ainda é necessário conferir horários e feriados locais.
+            basis: NRIAG · calendário astronômico de 1448 AH.
+            status: positive
+            status_label: Fora do calendário previsto
+            evidence_refs:
+              - { scope: trip, type: Evidence, id: egypt-2027:evidence:ramadan-calendar-2027 }
+    decision: Manter 23 fev.–10 mar. 2027 como período principal, conforme decisão já aprovada. Novembro permanece alternativa comparativa; as vantagens sazonais pontuais não constituem motivo suficiente para substituir a decisão existente.
+    limitations:
+      - Não há estimativa de orçamento de novembro recalculada com as premissas atuais; preços não são comparáveis.
+      - Não há evidência comparável suficiente para declarar vantagem de lotação, disponibilidade ou duração da luz do dia.
+      - A adequação geral das experiências não apresenta diferença demonstrada que justifique uma recomendação global.
+      - As médias térmicas são históricas; não representam previsão meteorológica para as datas.
+    reconfirmation: Reconfirmar calendário religioso, horários dos sítios, previsão de vento/poeira e condições operacionais antes de comprar ou contratar serviços.
