@@ -131,6 +131,35 @@
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-bold);
 }
+.trip-bases--route .trip-base__transfer-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-semantic-space-xs) var(--ds-semantic-space-md);
+  width: 100%;
+  margin: var(--ds-semantic-space-xs) 0 0;
+}
+.trip-bases--route .trip-base__transfer-facts > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-semantic-space-2xs);
+  min-width: 0;
+}
+.trip-bases--route .trip-base__transfer-facts dt {
+  color: var(--ds-semantic-color-text-secondary);
+  font-weight: var(--ds-semantic-font-weight-bold);
+}
+.trip-bases--route .trip-base__transfer-facts dd {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+}
+.trip-bases--route .trip-base__transfer-alert {
+  width: 100%;
+  margin: var(--ds-semantic-space-xs) 0 0;
+  padding: var(--ds-semantic-space-sm);
+  border-radius: var(--ds-semantic-radius-md);
+  background: var(--ds-semantic-color-surface-soft);
+  color: var(--ds-semantic-color-text-primary);
+}
 .horizontal-carousel-controls {
   display: none;
   justify-content: flex-end;

@@ -559,12 +559,13 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 ### IntercityRoute — cartões do percurso geográfico
 
 - **Finalidade:** apresentar, em Percurso e mapa após o mapa, a sequência real de cidades-base, circuitos e conexões, com noites, ícones e informação logística resumida entre as bases.
-- **Componente Astro:** `apps/astro-preview/src/components/IntercityRoute/IntercityRoute.astro`, com CSS próprio em `IntercityRoute.css`. Organiza os cartões-base e o deslocamento de chegada (`incomingTransfer)); não é a seção operacional de transportes.
-- **Dados:** RouteStage determina sequência e origem/destino; TransportLeg fornece modalidade e fatos operacionais; VisitGroup fornece identidade da base/noites; Evidence sustenta dados variáveis. A associação usa referências explícitas, nunca a posição coincidente de arrays.
-- **Informações no percurso:** modalidade e operador quando conhecidos; duração porta a porta preferencial e duração do trecho como secundária, ambas com rótulos inequívocos; distância em km com natureza da medida; alerta operacional curto. Campos são opcionais e só aparecem com evidência.
-- **Limites:** não repetir descrição narrativa das cidades, nem apresentar preços detalhados, horários específicos, endereços de hospedagem, explicações de atrações ou instruções extensas. Não inferir dados, estado de reserva ou disponibilidade.
+- **Componente Astro:** `apps/astro-preview/src/components/IntercityRoute/IntercityRoute.astro`, com CSS próprio em `IntercityRoute.css`. Organiza os cartões-base e o deslocamento de chegada (`incomingTransfer`); não é a seção operacional de transportes.
+- **Dados e associação:** RouteStage determina sequência e origem/destino; VisitGroup fornece identidade, noites e ícone; TransportLeg fornece modalidade e fatos operacionais. Associar RouteStage e TransportLeg por correspondência única dos IDs explícitos de origem/destino, nunca por posição de array. Ausência ou ambiguidade mantém a rota e omite os detalhes.
+- **Informações:** modalidade e certeza podem ser exibidas quando estruturadas. Operador, duração porta a porta/trecho, distância com natureza identificada e alerta curto são opcionais e só aparecem com Evidence resolvida e publicável; Evidence em `needs_reconfirmation` exige aviso textual de reconfirmação.
+- **Apresentação e não redundância:** cartões-base mostram nome, noites e ícone, sem parágrafo narrativo; a descrição permanece no painel da cidade. O componente recebe fatos já resolvidos e apenas apresenta o view model. Texto livre de `RouteStage.notes` e `TransportLeg.notes` não é renderizado.
+- **Limites:** não apresentar preços detalhados, horários específicos, endereços de hospedagem, explicações de atrações ou instruções extensas. Não inferir dados, estado de reserva ou disponibilidade.
 - **Comparações:** IntercityRoute não compara alternativas. Alternativas, custos e condições detalhadas permanecem em Execução → Transportes e usam TransportComparison (#513), conforme a #516.
-- **Responsabilidade:** a composição resolve referências e evidências; o componente apenas apresenta a sequência, sem consultar fontes nem calcular durações/distâncias. Preservar a ordem e a leitura responsiva/acessível em mobile.
+- **Responsividade/acessibilidade:** preservar a sequência, a navegação horizontal acessível e a leitura dos fatos em telas estreitas; campos ausentes não geram rótulos vazios.
 
 ### IntercityTransportSection — cards de deslocamentos entre cidades-base
 

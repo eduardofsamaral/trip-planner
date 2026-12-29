@@ -327,7 +327,155 @@ const intercityTransportLegs = domainRecords
       cost,
     };
   });
-const routeSequenceGroups = [...bases, ...transitConnections];
+const transportEvidenceById = new Map(
+  domainRecords.filter((record) => record.type === "Evidence").map((record) => [record.id, record]),
+);
+const transportModeLabels: Record<string, string> = {
+  flight: "Aéreo",
+  train: "Trem",
+  bus: "Ônibus",
+  car: "Carro",
+  ferry: "Balsa",
+  boat: "Barco",
+  walk: "A pé",
+  transfer: "Transfer",
+  other: "Outro modal",
+};
+const transportModeIcons: Record<string, string> = {
+  flight: "✈️",
+  train: "🚆",
+  bus: "🚌",
+  car: "🚗",
+  ferry: "⛴️",
+  boat: "🚤",
+  walk: "🚶",
+  transfer: "🚐",
+};
+const transportCertaintyLabels: Record<string, string> = {
+  fact: "Fato",
+  estimate: "Estimativa",
+  suggestion: "Sugestão",
+  confirmed: "Confirmado no planejamento",
+};
+const distanceBasisLabels: Record<string, string> = {
+  road: "rodoviária",
+  rail: "ferroviária",
+  air: "aérea",
+  water: "aquática",
+  route: "de rota",
+  straight_line: "em linha reta",
+  other: "outra medida",
+};
+const formatRouteDuration = (minutes: number) => {
+  const hours = Math.floor(minutes / 60);
+  const remainingMinutes = minutes % 60;
+  if (hours === 0) return `${remainingMinutes} min`;
+  if (remainingMinutes === 0) return `${hours} h`;
+  return `${hours} h ${remainingMinutes} min`;
+};
+const intercityRouteLegs = domainRecords
+  .filter((record) => record.type === "TransportLeg")
+  .map((record) => {
+    const from = record.from as { id?: string } | undefined;
+    const to = record.to as { id?: string } | undefined;
+    const evidenceRefs = Array.isArray(record.evidence_refs) ? record.evidence_refs : [];
+    const evidenceRecords = evidenceRefs.map((reference) =>
+      reference?.type === "Evidence" ? transportEvidenceById.get(String(reference.id)) : undefined,
+    );
+    const hasPublishableEvidence =
+      evidenceRefs.length > 0 &&
+      evidenceRecords.every(
+        (evidence) =>
+          evidence && ["current", "needs_reconfirmation"].includes(String(evidence.status)),
+      );
+    const facts: Array<{ label: string; value: string }> = [];
+    const mode = String(record.mode ?? "");
+    if (transportModeLabels[mode]) {
+      facts.push({ label: "Modalidade", value: transportModeLabels[mode] });
+    }
+    if (hasPublishableEvidence && typeof record.operator === "string" && record.operator.trim()) {
+      facts.push({ label: "Operador", value: record.operator });
+    }
+    if (hasPublishableEvidence) {
+      const doorToDoorMinutes =
+        typeof record.door_to_door_duration_minutes === "number"
+          ? record.door_to_door_duration_minutes
+          : record.duration_scope === "door_to_door" && typeof record.duration_minutes === "number"
+            ? record.duration_minutes
+            : undefined;
+      const segmentMinutes =
+        typeof record.segment_duration_minutes === "number"
+          ? record.segment_duration_minutes
+          : record.duration_scope === "segment" && typeof record.duration_minutes === "number"
+            ? record.duration_minutes
+            : undefined;
+      if (doorToDoorMinutes !== undefined) {
+        facts.push({
+          label: "Duração porta a porta",
+          value: formatRouteDuration(doorToDoorMinutes),
+        });
+      }
+      if (segmentMinutes !== undefined) {
+        facts.push({ label: "Duração do trecho", value: formatRouteDuration(segmentMinutes) });
+      }
+      if (
+        typeof record.distance_km === "number" &&
+        distanceBasisLabels[String(record.distance_basis)]
+      ) {
+        facts.push({
+          label: `Distância ${distanceBasisLabels[String(record.distance_basis)]}`,
+          value: `${new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 1 }).format(record.distance_km)} km`,
+        });
+      }
+    }
+    const evidenceNeedsReconfirmation = evidenceRecords.some(
+      (evidence) => evidence && evidence.status === "needs_reconfirmation",
+    );
+    return {
+      id: record.id,
+      mode,
+      modeIcon: transportModeIcons[mode],
+      fromId: from?.id ?? "",
+      toId: to?.id ?? "",
+      facts,
+      certaintyLabel: transportCertaintyLabels[String(record.certainty)],
+      operationalAlert:
+        hasPublishableEvidence &&
+        typeof record.operational_alert === "string" &&
+        record.operational_alert.trim()
+          ? record.operational_alert
+          : undefined,
+      evidenceStatus:
+        hasPublishableEvidence && evidenceNeedsReconfirmation
+          ? "Reconfirmar antes da viagem"
+          : undefined,
+    };
+  });
+const allRouteGroups = [...bases, ...transitConnections];
+const routeGroupsFromStages: typeof allRouteGroups = [];
+const usedRouteGroupIds = new Set<string>();
+for (const stage of [...routeStages].sort((a, b) => a.sequence - b.sequence)) {
+  const previousGroup = routeGroupsFromStages.at(-1);
+  const fromGroup =
+    previousGroup?.places[0]?.id === stage.from.id
+      ? previousGroup
+      : allRouteGroups.find(
+          (group) => !usedRouteGroupIds.has(group.id) && group.places[0]?.id === stage.from.id,
+        );
+  if (fromGroup && !usedRouteGroupIds.has(fromGroup.id)) {
+    routeGroupsFromStages.push(fromGroup);
+    usedRouteGroupIds.add(fromGroup.id);
+  }
+  const toGroup = allRouteGroups.find(
+    (group) => !usedRouteGroupIds.has(group.id) && group.places[0]?.id === stage.to.id,
+  );
+  if (toGroup) {
+    routeGroupsFromStages.push(toGroup);
+    usedRouteGroupIds.add(toGroup.id);
+  }
+}
+const routeSequenceGroups =
+  routeGroupsFromStages.length === allRouteGroups.length ? routeGroupsFromStages : allRouteGroups;
 const routeIconByCity: Record<string, string> = { "Cairo/Gizé": "🏛️", Aswan: "⛵", Luxor: "🏛️" };
 type IntercityRouteItem = {
   kind: "base" | "transfer" | "connection";
@@ -339,42 +487,53 @@ type IntercityRouteItem = {
   route?: string;
   label?: string;
   detail?: string;
+  facts?: Array<{ label: string; value: string }>;
+  status?: string;
+  alert?: string;
+  evidenceStatus?: string;
 };
-const intercityRouteItems: IntercityRouteItem[] = [
-  ...bases.flatMap((base, index): IntercityRouteItem[] => {
-    const card: IntercityRouteItem = {
-      kind: "base",
-      id: base.id,
-      title: base.title,
-      meta: `${base.overnightCount ?? 0} noites`,
-      description: base.notes,
-      icon: routeIconByCity[base.title] ?? "📍",
-    };
-    const stage = routeStages[index];
-    return stage
-      ? [
-          card,
-          {
-            kind: "transfer",
-            id: stage.id,
-            title: `${stage.from.name} → ${stage.to.name}`,
-            route: `${stage.from.name} → ${stage.to.name}`,
-            label: "Deslocamento",
-            icon: stage.notes?.toLowerCase().includes("trem") ? "🚆" : "✈️",
-            detail: stage.notes,
-          },
-        ]
-      : [card];
-  }),
-  ...transitConnections.map((connection): IntercityRouteItem => ({
-    kind: "connection",
-    id: connection.id,
-    title: connection.title,
-    meta: `${connection.overnightCount ?? 0} noite logística`,
-    description: connection.notes,
-    icon: "✈️",
-  })),
-];
+const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((group, index) => {
+  const isConnection = group.groupType === "transit_connection";
+  const card: IntercityRouteItem = {
+    kind: isConnection ? "connection" : "base",
+    id: group.id,
+    title: group.title,
+    meta: isConnection
+      ? `${group.overnightCount ?? 0} noite logística`
+      : `${group.overnightCount ?? 0} noites`,
+    icon: isConnection ? "✈️" : (routeIconByCity[group.title] ?? "📍"),
+  };
+  const nextGroup = routeSequenceGroups[index + 1];
+  const fromId = group.places[0]?.id;
+  const toId = nextGroup?.places[0]?.id;
+  if (!nextGroup || !fromId || !toId) return [card];
+
+  const matchingStages = routeStages.filter(
+    (stage) => stage.from.id === fromId && stage.to.id === toId,
+  );
+  if (matchingStages.length !== 1) return [card];
+  const stage = matchingStages[0];
+  const matchingLegs = intercityRouteLegs.filter(
+    (leg) => leg.fromId === stage.from.id && leg.toId === stage.to.id,
+  );
+  const leg = matchingLegs.length === 1 ? matchingLegs[0] : undefined;
+  const route = `${stage.from.name} → ${stage.to.name}`;
+  return [
+    card,
+    {
+      kind: "transfer",
+      id: stage.id,
+      title: route,
+      route,
+      label: "Deslocamento",
+      ...(leg?.modeIcon ? { icon: leg.modeIcon } : {}),
+      ...(leg?.facts.length ? { facts: leg.facts } : {}),
+      ...(leg?.certaintyLabel ? { status: leg.certaintyLabel } : {}),
+      ...(leg?.operationalAlert ? { alert: leg.operationalAlert } : {}),
+      ...(leg?.evidenceStatus ? { evidenceStatus: leg.evidenceStatus } : {}),
+    },
+  ];
+});
 const routeMapPoints = routeSequenceGroups.flatMap((group) => {
   const place = places.find((candidate) => candidate.id === group.places[0]?.id);
   if (!place?.coordinates) return [];
