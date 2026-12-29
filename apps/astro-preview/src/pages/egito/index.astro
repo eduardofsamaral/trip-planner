@@ -143,16 +143,12 @@ const cultureSafetyTopics = editorialItems
           url: String(source.url),
         }))
       : [],
-    checkedAt: typeof record.verification_date === "string"
-      ? record.verification_date.split("-").reverse().join("/")
-      : undefined,
+    checkedAt:
+      typeof record.verification_date === "string"
+        ? record.verification_date.split("-").reverse().join("/")
+        : undefined,
     sourceStatus: record.source_status as
-      | "current"
-      | "needs_reconfirmation"
-      | "expired"
-      | "superseded"
-      | "unavailable"
-      | undefined,
+      "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable" | undefined,
     reconfirmation: typeof record.reconfirmation === "string" ? record.reconfirmation : undefined,
   }));
 const visaRequirement = domainRecords.find(
