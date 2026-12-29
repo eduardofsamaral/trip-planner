@@ -734,10 +734,15 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
   await expect(mobileTransportRows.first().locator("td[data-label]")).toHaveCount(5);
   const mobileTransportMode = await mobileTransportRows.first().locator(".astro-transport-comparison__mode").evaluate((cell) => getComputedStyle(cell).display);
   expect(mobileTransportMode).toBe("block");
-  const intercityTransportColumns = await page.locator(".intercity-transport__grid").evaluate((grid) =>
-    getComputedStyle(grid).gridTemplateColumns.split(" ").length,
+  const intercityTransportColumns = await page.locator(".intercity-transport__groups").evaluate((groups) =>
+    getComputedStyle(groups).gridTemplateColumns.split(" ").length,
   );
   expect(intercityTransportColumns).toBe(1);
+  const intercityOptionRails = page.locator(".intercity-transport__groups .astro-transport-comparison__cards--carousel");
+  await expect(intercityOptionRails).toHaveCount(3);
+  for (const rail of await intercityOptionRails.all()) {
+    await expect(rail).toHaveAttribute("tabindex", "0");
+  }
   await expect(page.getByTestId("intercity-transport-card")).toHaveCount(3);
   await expect(page.getByTestId("international-flights")).toBeVisible();
   const summaryColumns = await page.locator(".transport-summary__steps").evaluate((list) => getComputedStyle(list).gridTemplateColumns.split(" ").length);
