@@ -67,7 +67,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(result.dataset?.manifest.trip_id).toBe("morocco-2027");
     const records = result.dataset?.records ?? [];
     const sharedRecords = result.dataset?.sharedRecords ?? [];
-    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(23);
+    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(27);
     expect(records.filter((record) => record.type === "DayPlan")).toHaveLength(20);
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(20);
     expect(records.filter((record) => record.type === "RouteStage")).toHaveLength(6);
@@ -96,7 +96,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(parsed.issues).toEqual([]);
     const publication = composePublicationDocument(result.dataset!, parsed.plan!);
     expect(publication.status).toBe("partial");
-    expect(publication.editorialItems).toHaveLength(23);
+    expect(publication.editorialItems).toHaveLength(27);
   });
   it("keeps ten responsibility files per trip and global catalogs separate", () => {
     for (const folder of ["egito", "marrocos"]) {
