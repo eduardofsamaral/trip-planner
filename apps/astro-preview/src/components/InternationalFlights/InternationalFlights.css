@@ -62,7 +62,7 @@
 }
 .international-flight-option--preferred {
   border-color: var(--ds-semantic-color-border-strong);
-  background: var(--ds-semantic-color-surface-success);
+  background: var(--ds-semantic-color-surface-card);
 }
 .international-flight-option--low-priority {
   background: var(--ds-semantic-color-surface-card);

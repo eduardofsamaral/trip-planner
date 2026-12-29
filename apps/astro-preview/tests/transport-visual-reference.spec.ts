@@ -32,6 +32,10 @@ test("matches the issue 516 visual pattern for international and intercity trans
   });
   expect(flightSurfaces.panel).toBe(flightSurfaces.soft);
   expect(flightSurfaces.option).toBe(flightSurfaces.card);
+  const allFlightCardsUseCardSurface = await flights.locator(".international-flight-option").evaluateAll(
+    (cards) => cards.every((card) => getComputedStyle(card).backgroundColor === getComputedStyle(cards[0]).backgroundColor),
+  );
+  expect(allFlightCardsUseCardSurface).toBe(true);
   expect(flightSurfaces.panel).not.toBe(flightSurfaces.option);
 
   const flightColumns = await flights.locator(".international-flights__grid").evaluate(
@@ -65,6 +69,10 @@ test("matches the issue 516 visual pattern for international and intercity trans
   });
   expect(intercitySurfaces.panel).toBe(intercitySurfaces.soft);
   expect(intercitySurfaces.option).toBe(intercitySurfaces.card);
+  const allIntercityCardsUseCardSurface = await intercity.locator(".astro-transport-option-card").evaluateAll(
+    (cards) => cards.every((card) => getComputedStyle(card).backgroundColor === getComputedStyle(cards[0]).backgroundColor),
+  );
+  expect(allIntercityCardsUseCardSurface).toBe(true);
   expect(intercitySurfaces.panel).not.toBe(intercitySurfaces.option);
 
   const routeColumns = await intercity.locator(".intercity-transport__grid").evaluate(
