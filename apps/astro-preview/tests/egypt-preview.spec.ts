@@ -1179,6 +1179,27 @@ test("presents the Aswan–Luxor transfer consistently in circuit and intercity 
   await expect(transferFacts.nth(1).locator("dd")).toHaveText("8–10 h (com visitas)");
   await expect(transferFacts.nth(2).locator("dt")).toHaveText("Distância rodoviária");
   await expect(transferFacts.nth(2).locator("dd")).toHaveText("230 km");
+
+  const assertThreeColumnFactLayout = async () => {
+    const layout = await routeTransfer.locator(".trip-base__transfer-facts").evaluate((grid) => {
+      const columns = getComputedStyle(grid).gridTemplateColumns.split(" ").length;
+      const firstLabel = grid.querySelector("dt")!.getBoundingClientRect();
+      const firstValue = grid.querySelector("dd")!.getBoundingClientRect();
+      return {
+        columns,
+        labelBottom: firstLabel.bottom,
+        valueTop: firstValue.top,
+      };
+    });
+    expect(layout.columns).toBe(3);
+    expect(layout.valueTop).toBeGreaterThanOrEqual(layout.labelBottom);
+  };
+
+  await assertThreeColumnFactLayout();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await assertThreeColumnFactLayout();
+  await page.setViewportSize({ width: 1440, height: 1000 });
+
   await expect(routeTransfer).not.toContainText("Paradas");
   await expect(routeTransfer).not.toContainText("Tempo de condução");
   await expect(routeTransfer).not.toContainText("4 h");
