@@ -921,8 +921,7 @@
 
 .food-carousel__track > .food-card--dish {
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr);
-  height: 38rem;
+  grid-template-rows: max-content minmax(0, 1fr);
   min-height: 0;
   box-sizing: border-box;
   flex: 0 0 clamp(240px, 78cqi, 560px);
@@ -1047,7 +1046,6 @@
   .food-carousel__track > .food-card--dish {
     flex-basis: min(84vw, 360px);
     width: min(84vw, 360px);
-    height: 36rem;
   }
 }
 
