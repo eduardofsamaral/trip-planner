@@ -62,7 +62,7 @@ records:
       type: VisitGroup
       id: egypt-2027:visit-group:aswan-luxor-circuit
     overnights: 3
-    notes: "Preferência de planejamento: transfer privado rodoviário Aswan → Kom Ombo → Edfu → Luxor, com retirada na hospedagem, bagagem no veículo e desembarque na hospedagem em Luxor. Estimativa de 7–9 horas incluindo visitas; não programar atração com horário rígido na chegada. Sugestão, não contratação; confirmar cotação, guia, ingressos, permissões e horários."
+    notes: "Preferência de planejamento: transfer privado rodoviário Aswan → Kom Ombo → Edfu → Luxor, com retirada na hospedagem, bagagem no veículo e desembarque na hospedagem em Luxor. Distância rodoviária aproximada de 230 km; cerca de 4 h de condução e 8–10 h no total com as visitas; não programar atração com horário rígido na chegada. Sugestão, não contratação; confirmar cotação, guia, ingressos, permissões e horários."
   - id: egypt-2027:visit-group:aswan-luxor-circuit
     type: VisitGroup
     group_type: itinerary_circuit
@@ -73,7 +73,7 @@ records:
       - *a2
       - *a3
     status_state: primary
-    duration_label: 7–9 h · com visitas
+    duration_label: 8–10 h · com visitas
     notes: Circuito itinerante rodoviário entre as hospedagens de Aswan e Luxor, com paradas para visitar os templos de Kom Ombo e Edfu. As duas localidades são paradas de visita, sem hospedagem ou pernoite.
     stage_refs:
       - scope: trip
@@ -244,7 +244,7 @@ records:
     overnight_place: *a3
     kind: transit
     title: Aswan → Luxor
-    summary: "Transfer privado rodoviário preferido no planejamento, com retirada na hospedagem em Aswan e paradas em Kom Ombo e Edfu antes do desembarque na hospedagem em Luxor. Estimativa preliminar de 7–9 horas incluindo visitas. Não programar atração com horário rígido na chegada; confirmar serviço, guia, ingressos, permissões, horários e cotação antes da viagem."
+    summary: "Transfer privado rodoviário preferido no planejamento, com retirada na hospedagem em Aswan e paradas em Kom Ombo e Edfu antes do desembarque na hospedagem em Luxor. Estimativa de 8–10 horas incluindo visitas; cerca de 4 horas de condução e 230 km por estrada. Não programar atração com horário rígido na chegada; confirmar serviço, guia, ingressos, permissões, horários e cotação antes da viagem."
     entries:
       - sequence: 1
         item_ref:
