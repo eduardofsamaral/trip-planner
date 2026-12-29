@@ -337,7 +337,6 @@
   text-underline-offset: 0.15em;
 }
 
-
 /* Horizontal option rail used by intercity transport comparisons. */
 .astro-transport-comparison__cards--carousel {
   display: flex;
