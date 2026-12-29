@@ -3,7 +3,7 @@ trip_id: egypt-2027
 records:
   - id: egypt-2027:evidence:egypt-international-flight-comparison-dec-2026
     type: Evidence
-    claim: Comparação de malha REC–CAI e CAI–REC: ausência de voo direto Recife–Cairo; rota de uma escala via Madri e alternativas com duas escalas. Durações preservadas como amostras de datas próximas, não como horários ou disponibilidade para 23/02/2027 e 09/03/2027.
+    claim: "Comparação de malha REC–CAI e CAI–REC: ausência de voo direto Recife–Cairo; rota de uma escala via Madri e alternativas com duas escalas. Durações preservadas como amostras de datas próximas, não como horários ou disponibilidade para 23/02/2027 e 09/03/2027."
     status: needs_reconfirmation
     certainty: estimate
     observed_at: 2026-12-29T00:00:00Z
@@ -26,7 +26,7 @@ records:
     notes: Frequência, duração, classe, tarifa e disponibilidade variam por trem e data. A ENR informa restrição de compra online para estrangeiros; confirmar agente autorizado e operação.
   - id: egypt-2027:evidence:egypt-luxor-cairo-ground-options-dec-2026
     type: Evidence
-    claim: Comparação de transporte Luxor–Cairo: a SuperJet publica quatro partidas diárias, viagem direta de aproximadamente 9h10–9h40 e tarifa inicial de US$ 8; serviços ferroviários consultados variam de 8h50 a 13h15, e o trem noturno em torno de 9h25–9h30. Voo direto tem cerca de 1h10 no ar e estimativa porta a porta de 4–5h.
+    claim: "Comparação de transporte Luxor–Cairo: a SuperJet publica quatro partidas diárias, viagem direta de aproximadamente 9h10–9h40 e tarifa inicial de US$ 8; serviços ferroviários consultados variam de 8h50 a 13h15, e o trem noturno em torno de 9h25–9h30. Voo direto tem cerca de 1h10 no ar e estimativa porta a porta de 4–5h."
     status: needs_reconfirmation
     certainty: estimate
     observed_at: 2026-12-29T00:00:00Z
@@ -57,7 +57,7 @@ records:
     notes: Valor publicado é de pacote de cruzeiro, não transporte simples, e pode incluir serviços não comparáveis a trem/transfer. Reconfirmar datas, categoria, inclusões, taxas e disponibilidade para fevereiro/março de 2027.
   - id: egypt-2027:evidence:egypt-aswan-luxor-options-dec-2026
     type: Evidence
-    claim: Comparação de alternativas Aswan–Luxor: trem diurno direto de aproximadamente 3–4 horas; transfer privado com paradas em Kom Ombo e Edfu de aproximadamente 7–9 horas incluindo visitas; cruzeiro pelo Nilo normalmente substitui o deslocamento simples por experiência de 3 noites/4 dias.
+    claim: "Comparação de alternativas Aswan–Luxor: trem diurno direto de aproximadamente 3–4 horas; transfer privado com paradas em Kom Ombo e Edfu de aproximadamente 7–9 horas incluindo visitas; cruzeiro pelo Nilo normalmente substitui o deslocamento simples por experiência de 3 noites/4 dias."
     status: needs_reconfirmation
     certainty: estimate
     observed_at: 2026-12-29T00:00:00Z
