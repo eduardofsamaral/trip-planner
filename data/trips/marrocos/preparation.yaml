@@ -1,3 +1,292 @@
 schema_version: 0.1.0
 trip_id: morocco-2027
-records: []
+records:
+  - id: morocco-2027:visa-requirement:entry
+    type: VisaRequirement
+    destination:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+    nationality:
+      country_code: BR
+      label: Brasileira
+    requirement_state: exempt
+    visa_type: visa_free
+    purpose: tourism
+    entry_count: not_applicable
+    eligibility: Brasileiros estão dispensados de visto para turismo de curta duração, conforme fontes oficiais consultadas. A permanência máxima e as condições documentais devem ser confirmadas antes da viagem.
+    application:
+      modality: not_applicable
+      url: https://www.visitmorocco.com/pt/formalidades
+      label: Consultar formalidades oficiais de entrada no Marrocos
+    validity:
+      maximum_stay: Até 90 dias, conforme referência oficial consultada; reconfirmar antes da partida.
+      passport_validity: Conferir validade exigida nas formalidades oficiais vigentes; manter margem prudencial de seis meses.
+    documents:
+      - Passaporte válido conforme as regras vigentes na data da viagem
+      - Comprovante de saída do país e dados da hospedagem, se solicitados pela autoridade de fronteira
+      - Seguro-viagem e cópias digitais dos documentos
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:visa-brazil-tourism
+    verification_date: "2026-12-18"
+    reconfirmation: Reconfirmar dispensa, permanência máxima, validade do passaporte e documentos no portal oficial e nas orientações do governo brasileiro antes de emitir os voos e novamente antes do embarque. A dispensa de visto não garante admissão na fronteira.
+  - id: morocco-2027:narrative-block:culture
+    type: NarrativeBlock
+    kind: culture
+    title: Cultura e convivência
+    summary: As medinas e os espaços religiosos pedem atenção aos costumes locais e às orientações específicas de cada atração. A experiência varia entre cidades, bairros e períodos religiosos.
+    guidance:
+      - Em medinas e locais religiosos, prefira roupas leves e discretas que cubram ombros e joelhos; respeite as instruções de entrada e as áreas restritas de cada local.
+      - Durante o Ramadã, confirme horários de restaurantes, atrações e transportes; não presuma funcionamento habitual.
+      - Demonstrações públicas de afeto devem ser discretas e convém respeitar os costumes locais.
+    sources:
+      - label: Visit Morocco — portal oficial de turismo
+        url: https://www.visitmorocco.com/en
+      - label: GOV.UK — Morocco travel advice
+        url: https://www.gov.uk/foreign-travel-advice/morocco
+    verification_date: "2026-12-12"
+    source_status: needs_reconfirmation
+    reconfirmation: Reconfirmar orientações culturais, regras de acesso e horários próximos da viagem e diretamente com cada atração.
+  - id: morocco-2027:narrative-block:etiquette
+    type: NarrativeBlock
+    kind: etiquette
+    title: Fotografia, negociação e serviços
+    summary: Em áreas turísticas, combinar previamente preços e serviços e pedir autorização antes de fotografar pessoas ajuda a evitar conflitos e cobranças inesperadas.
+    guidance:
+      - Peça autorização antes de fotografar pessoas e combine previamente o valor de fotos de artistas ou vendedores.
+      - Nos souks, negocie com cordialidade e confirme o preço antes de aceitar um serviço ou compra.
+      - Desconfie de ofertas espontâneas de guias; se desejar orientação, procure a hospedagem ou um guia credenciado.
+      - Combine o preço do táxi antes de entrar ou confirme o taxímetro; prefira veículos identificados.
+      - Não transporte nem utilize drones sem confirmar as autorizações exigidas.
+    sources:
+      - label: GOV.UK — Morocco travel advice
+        url: https://www.gov.uk/foreign-travel-advice/morocco
+      - label: France Diplomatie — Maroc, conseils aux voyageurs
+        url: https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-securite
+    verification_date: "2026-12-12"
+    source_status: needs_reconfirmation
+    reconfirmation: Confirmar regras de fotografia, drones e acesso com autoridades e atrações antes da visita.
+  - id: morocco-2027:narrative-block:safety
+    type: NarrativeBlock
+    kind: safety
+    title: Segurança pessoal e deslocamentos
+    summary: Os avisos consultados destacam furtos em áreas turísticas, assédio, golpes com falsos guias, riscos rodoviários, manifestações e ameaça terrorista. O percurso-base não inclui as áreas de maior restrição citadas nas orientações consultadas; não acrescentar desvios sem nova avaliação.
+    safety_level: warning
+    guidance:
+      - Use bolsa fechada junto ao corpo, evite ruas vazias à noite e mantenha atenção em áreas muito movimentadas.
+      - Em caso de abordagem insistente ou assédio, entre em um estabelecimento movimentado e peça ajuda; a responsabilidade é de quem pratica o assédio.
+      - Evite manifestações e aglomerações políticas; acompanhe avisos oficiais antes e durante a viagem.
+      - Não acrescente desvios ao Saara Ocidental, áreas de fronteira ou regiões sob alerta sem reavaliar formalmente a segurança e as condições de acesso.
+      - Em estradas e no circuito Atlas–Saara, confirme operador, veículo, pausas, condições da rota, seguro e plano de contingência; evite condução noturna e jornadas excessivas.
+      - Mantenha cópias dos documentos, itinerário e contatos do seguro acessíveis offline.
+    sources:
+      - label: Smartraveller — Morocco travel advice and safety
+        url: https://www.smartraveller.gov.au/destinations/africa/morocco
+      - label: GOV.UK — Morocco travel advice
+        url: https://www.gov.uk/foreign-travel-advice/morocco
+      - label: France Diplomatie — Maroc, sécurité
+        url: https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-securite
+    verification_date: "2026-12-12"
+    source_status: needs_reconfirmation
+    reconfirmation: Reconsultar avisos oficiais imediatamente antes da partida e durante a viagem. As classificações, áreas abrangidas e condições de acesso podem mudar.
+  - id: morocco-2027:emergency-contact:police
+    type: EmergencyContact
+    service_type: police
+    name: Polícia nacional — números divergentes entre fontes
+    contact_kind: official
+    phone: "190"
+    channels:
+      - type: phone
+        value: "190"
+        purpose: Número publicado por GOV.UK e Smartraveller
+      - type: phone
+        value: "19"
+        purpose: Número publicado por France Diplomatie
+    jurisdiction: Marrocos · emergências policiais nas cidades
+    availability:
+      status: requires_verification
+      hours_note: Divergência entre 190 e 19; confirmar discagem de celular e cobertura antes da viagem.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:emergency-contacts
+    verification_date: "2026-12-12"
+    notes: Não escolher silenciosamente um dos números; confirmar com fontes oficiais marroquinas.
+  - id: morocco-2027:emergency-contact:ambulance-fire
+    type: EmergencyContact
+    service_type: ambulance
+    name: Ambulância e bombeiros — números divergentes entre fontes
+    contact_kind: official
+    phone: "150"
+    channels:
+      - type: phone
+        value: "150"
+        purpose: Número publicado por GOV.UK e Smartraveller
+      - type: phone
+        value: "15"
+        purpose: Número publicado por France Diplomatie
+    jurisdiction: Marrocos · emergências médicas e incêndios
+    availability:
+      status: requires_verification
+      hours_note: Divergência entre 150 e 15; confirmar discagem de celular e cobertura antes da viagem.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:emergency-contacts
+    verification_date: "2026-12-12"
+    notes: Fontes agrupam ambulância e bombeiros sob os mesmos números; reconfirmar serviços e cobertura.
+  - id: morocco-2027:emergency-contact:gendarmerie
+    type: EmergencyContact
+    service_type: police
+    name: Gendarmerie Royale
+    contact_kind: official
+    phone: "177"
+    channels:
+      - type: phone
+        value: "177"
+        purpose: Emergências em estradas e áreas fora dos centros urbanos
+    jurisdiction: Marrocos · estradas e áreas rurais
+    availability:
+      status: requires_verification
+      hours_note: Reconfirmar disponibilidade e escopo antes da viagem.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:emergency-contacts
+    verification_date: "2026-12-12"
+  - id: morocco-2027:emergency-contact:marrakech-tourist-police
+    type: EmergencyContact
+    service_type: police
+    name: Polícia turística · Marrakech
+    contact_kind: official
+    phone: "+212 524 38 46 01"
+    channels:
+      - type: phone
+        value: "+212 524 38 46 01"
+        purpose: Contato local publicado por France Diplomatie
+    jurisdiction: Marrakech
+    locality_refs:
+      - scope: shared
+        type: Place
+        id: place:city:marrakech
+    availability:
+      status: requires_verification
+      hours_note: Alternativa publicada: +212 524 88 86 80; reconfirmar ambos.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:emergency-contacts
+    verification_date: "2026-12-12"
+  - id: morocco-2027:emergency-contact:fez-tourist-police
+    type: EmergencyContact
+    service_type: police
+    name: Brigada turística · Fez
+    contact_kind: official
+    phone: "+212 535 62 48 43"
+    channels:
+      - type: phone
+        value: "+212 535 62 48 43"
+        purpose: Contato local publicado por France Diplomatie
+    jurisdiction: Fez
+    locality_refs:
+      - scope: shared
+        type: Place
+        id: place:city:fez
+    availability:
+      status: requires_verification
+      hours_note: Reconfirmar número e disponibilidade antes da viagem.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:emergency-contacts
+    verification_date: "2026-12-12"
+  - id: morocco-2027:emergency-contact:rabat-police
+    type: EmergencyContact
+    service_type: police
+    name: Polícia central · Rabat
+    contact_kind: official
+    phone: "+212 537 72 02 31"
+    channels:
+      - type: phone
+        value: "+212 537 72 02 31"
+        purpose: Contato local publicado por France Diplomatie
+    jurisdiction: Rabat
+    locality_refs:
+      - scope: shared
+        type: Place
+        id: place:city:rabat
+    availability:
+      status: requires_verification
+      hours_note: Alternativa publicada: +212 537 72 02 32; reconfirmar ambos.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:emergency-contacts
+    verification_date: "2026-12-12"
+  - id: morocco-2027:emergency-contact:casablanca-police
+    type: EmergencyContact
+    service_type: police
+    name: Polícia central · Casablanca
+    contact_kind: official
+    phone: "+212 522 98 98 65"
+    channels:
+      - type: phone
+        value: "+212 522 98 98 65"
+        purpose: Contato local publicado por France Diplomatie
+    jurisdiction: Casablanca
+    locality_refs:
+      - scope: shared
+        type: Place
+        id: place:city:casablanca
+    availability:
+      status: requires_verification
+      hours_note: Reconfirmar número e disponibilidade antes da viagem.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:emergency-contacts
+    verification_date: "2026-12-12"
+  - id: morocco-2027:emergency-contact:brazil-embassy
+    type: EmergencyContact
+    service_type: consulate
+    name: Embaixada do Brasil em Rabat · Setor Consular
+    contact_kind: official
+    phone: "+212 537 57 27 32"
+    channels:
+      - type: phone
+        value: "+212 537 57 27 32"
+        purpose: Setor Consular
+      - type: email
+        value: consular.rabat@itamaraty.gov.br
+        purpose: Atendimento consular
+    jurisdiction: Marrocos · assistência consular brasileira em Rabat
+    availability:
+      status: requires_verification
+      hours_note: Central +212 537 57 27 30 · plantão +212 661 16 81 81 somente para emergências consulares graves e imediatas. Reconfirmar endereço e contatos.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:emergency-contacts
+    verification_date: "2026-12-12"
+    notes: Endereço registrado na fonte legada: 38, rue Mohamed Bahraoui, Souissi, Rabat. Confirmar antes de deslocar-se.
+  - id: morocco-2027:emergency-contact:itamaraty-duty
+    type: EmergencyContact
+    service_type: consulate
+    name: Plantão Consular do Itamaraty · Brasil
+    contact_kind: official
+    phone: "+55 61 98260-0610"
+    channels:
+      - type: phone
+        value: "+55 61 98260-0610"
+        purpose: Emergências consulares graves e imediatas fora do horário comercial
+    jurisdiction: Brasil · assistência consular a brasileiros no exterior
+    availability:
+      status: requires_verification
+      hours_note: Não substitui polícia, ambulância ou bombeiros no Marrocos; reconfirmar escopo e disponibilidade.
+    source_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:emergency-contacts
+    verification_date: "2026-12-12"
