@@ -64,11 +64,11 @@ records:
     certainty: suggestion
   - id: morocco-2027:excursion:volubilis
     type: Excursion
-    title: "Extensão opcional a Volubilis desde Meknes"
+    title: "Extensão opcional a Volubilis no bate-volta desde Fez"
     departure_base:
       scope: shared
       type: Place
-      id: place:city:meknes
+      id: place:city:fez
     destinations:
       - scope: shared
         type: Place
