@@ -107,7 +107,7 @@ records:
     jurisdiction: Marrocos · emergências policiais nas cidades
     availability:
       status: requires_verification
-      hours_note: Divergência entre 190 e 19; confirmar discagem de celular e cobertura antes da viagem.
+      hours_note: "Divergência entre 190 e 19; confirmar discagem de celular e cobertura antes da viagem."
     source_refs:
       - scope: trip
         type: Evidence
@@ -130,7 +130,7 @@ records:
     jurisdiction: Marrocos · emergências médicas e incêndios
     availability:
       status: requires_verification
-      hours_note: Divergência entre 150 e 15; confirmar discagem de celular e cobertura antes da viagem.
+      hours_note: "Divergência entre 150 e 15; confirmar discagem de celular e cobertura antes da viagem."
     source_refs:
       - scope: trip
         type: Evidence
@@ -150,7 +150,7 @@ records:
     jurisdiction: Marrocos · estradas e áreas rurais
     availability:
       status: requires_verification
-      hours_note: Reconfirmar disponibilidade e escopo antes da viagem.
+      hours_note: "Reconfirmar disponibilidade e escopo antes da viagem."
     source_refs:
       - scope: trip
         type: Evidence
@@ -173,7 +173,7 @@ records:
         id: place:city:marrakech
     availability:
       status: requires_verification
-      hours_note: Alternativa publicada: +212 524 88 86 80; reconfirmar ambos.
+      hours_note: "Alternativa publicada: +212 524 88 86 80; reconfirmar ambos."
     source_refs:
       - scope: trip
         type: Evidence
@@ -196,7 +196,7 @@ records:
         id: place:city:fez
     availability:
       status: requires_verification
-      hours_note: Reconfirmar número e disponibilidade antes da viagem.
+      hours_note: "Reconfirmar número e disponibilidade antes da viagem."
     source_refs:
       - scope: trip
         type: Evidence
@@ -219,7 +219,7 @@ records:
         id: place:city:rabat
     availability:
       status: requires_verification
-      hours_note: Alternativa publicada: +212 537 72 02 32; reconfirmar ambos.
+      hours_note: "Alternativa publicada: +212 537 72 02 32; reconfirmar ambos."
     source_refs:
       - scope: trip
         type: Evidence
@@ -242,7 +242,7 @@ records:
         id: place:city:casablanca
     availability:
       status: requires_verification
-      hours_note: Reconfirmar número e disponibilidade antes da viagem.
+      hours_note: "Reconfirmar número e disponibilidade antes da viagem."
     source_refs:
       - scope: trip
         type: Evidence
@@ -264,7 +264,7 @@ records:
     jurisdiction: Marrocos · assistência consular brasileira em Rabat
     availability:
       status: requires_verification
-      hours_note: Central +212 537 57 27 30 · plantão +212 661 16 81 81 somente para emergências consulares graves e imediatas. Reconfirmar endereço e contatos.
+      hours_note: "Central +212 537 57 27 30 · plantão +212 661 16 81 81 somente para emergências consulares graves e imediatas. Reconfirmar endereço e contatos."
     source_refs:
       - scope: trip
         type: Evidence
@@ -284,7 +284,7 @@ records:
     jurisdiction: Brasil · assistência consular a brasileiros no exterior
     availability:
       status: requires_verification
-      hours_note: Não substitui polícia, ambulância ou bombeiros no Marrocos; reconfirmar escopo e disponibilidade.
+      hours_note: "Não substitui polícia, ambulância ou bombeiros no Marrocos; reconfirmar escopo e disponibilidade."
     source_refs:
       - scope: trip
         type: Evidence
