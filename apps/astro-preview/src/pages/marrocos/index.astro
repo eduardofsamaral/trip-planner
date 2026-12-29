@@ -498,6 +498,7 @@ const cultureSafetyTopics = domainRecords
           {cityBasePanels.map((base, index) => {
             const tabId = base.id.split(":").pop();
             return (
+              <Fragment>
               <section
                 class="trip-city-section tabs__panel"
                 id={`city-base-panel-${tabId}`}
@@ -602,6 +603,7 @@ const cultureSafetyTopics = domainRecords
                   )}
                 </section>
               )}
+              </Fragment>
             );
           })}
         </div>
