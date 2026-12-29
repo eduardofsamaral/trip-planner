@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.23
+**Versão:** 6.24
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -43,6 +43,14 @@ Antes de publicar, migrar ou revisar um roteiro:
 A arquitetura de primeiro nível está definida no Contrato do Template Editorial Compartilhado — Astro e registrada na issue #441. Os contratos internos de cidade-base, circuito e agrupamento regional continuam definidos na seção 3.5 do Contrato Editorial. Em divergência entre exemplo histórico desta Skill e regra normativa dos contratos, prevalece a fonte responsável por cada camada. Toda exceção estrutural deve ser justificada no inventário conteúdo → apresentação e validada antes da migração.
 
 Os testes devem derivar do Contrato e cobrir fixtures sintéticas de diferentes tipos de agrupamento, conteúdo condicional ausente, pesquisa incompleta e comparações transversais. Não considerar suficiente validar apenas os headings atuais de Egito e Marrocos. Conferir também DOM publicado, semântica, componentes, tokens, acessibilidade e responsividade.
+
+## Comparativos de deslocamentos entre cidades-base
+
+Na seção Execução → Transportes, apresentar cada ligação entre cidades-base em um grupo vertical independente, na sequência geográfica do roteiro. Não distribuir os trechos lado a lado em colunas: a leitura deve avançar cidade após cidade, mantendo o contexto do trecho visível e evitando comprimir títulos e justificativas.
+
+Dentro de cada grupo, apresentar as opções em carrossel horizontal. A ordenação canônica já comunica a hierarquia: a opção preferencial vem primeiro e conserva o destaque de superfície; alternativas e condições vêm depois. Não criar controles ou rótulos redundantes de “comparação” para compensar a ordenação. O carrossel deve permitir rolagem por gesto/trackpad e teclado, manter foco visível, usar alinhamento/snap previsível e deixar parte do próximo cartão perceptível quando houver espaço, sem esconder conteúdo essencial. Em mobile, preservar cartões legíveis e rolagem horizontal; não converter a coleção em coluna vertical.
+
+A ordem dos grupos e das opções deve vir dos dados canônicos, nunca ser inferida no renderer. Não alterar recomendações, estados, evidências, custos ou reservas como efeito da mudança de apresentação. A tabela comparativa de transporte local permanece com seu contrato próprio; esta regra aplica-se aos comparativos interurbanos em Execução.
 
 ## Princípio transversal: apresentação antes de extensão textual
 
