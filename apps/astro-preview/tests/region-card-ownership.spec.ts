@@ -12,6 +12,14 @@ test("New editorial components own their Astro structure and CSS", async () => {
     expect(astro).not.toMatch(/\sstyle\s*=/i);
     expect(css).toContain(`astro-${component.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`).replace(/^-/, "")}`);
     expect(astro).not.toMatch(/global\\.css|editorial-contracts\\.css|preview-components\\.css|main\\.scss/i);
+    if (component === "RegionCard") {
+      expect(astro).toContain("astro-region-card__content");
+      expect(astro).toContain("astro-region-card__eyebrow");
+      expect(css).toContain("aspect-ratio: 16 / 5");
+      expect(css).toContain("align-items: flex-start");
+      expect(css).toContain("astro-region-card__summary");
+      expect(css).toContain("border-top:");
+    }
     expect(css).toContain("var(--ds-semantic-");
     if (component === "RegionSection") {
       expect(astro).toContain("orderedRegions.length > 0");
