@@ -616,6 +616,10 @@ test("renders canonical Egypt data using the existing site design system", async
   }));
   expect(foodCardLayouts.every((layout) => layout !== null)).toBeTruthy();
   const layouts = foodCardLayouts.filter((layout): layout is NonNullable<typeof layout> => layout !== null);
+  console.log("Food carousel card geometry", await foodCarouselCards.evaluateAll((cards) => cards.map((card) => {
+    const style = getComputedStyle(card);
+    return { title: card.querySelector(".food-card__title")?.textContent, rect: card.getBoundingClientRect().toJSON(), cssHeight: style.height, minHeight: style.minHeight, display: style.display, gridRows: style.gridTemplateRows, parent: getComputedStyle(card.parentElement!).alignItems };
+  })));
   expect(Math.max(...layouts.map((layout) => layout.cardHeight)) - Math.min(...layouts.map((layout) => layout.cardHeight))).toBeLessThanOrEqual(1);
   for (const layout of layouts) {
     expect(Math.abs(layout.imageHeight - layout.expectedImageHeight)).toBeLessThanOrEqual(2);
