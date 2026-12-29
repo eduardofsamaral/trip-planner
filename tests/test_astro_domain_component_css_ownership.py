@@ -5,7 +5,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 ASTRO = ROOT / "apps/astro-preview/src"
 EDITORIAL_CSS = (ASTRO / "styles/editorial-contracts.css").read_text(encoding="utf-8")
-PREVIEW_CSS = (ASTRO / "styles/preview-components.css").read_text(encoding="utf-8")
+GLOBAL_CSS = (ASTRO / "styles/global.css").read_text(encoding="utf-8")
 ATTRACTION = (ASTRO / "components/Attraction/Attraction.astro").read_text(encoding="utf-8")
 ATTRACTION_CSS = (ASTRO / "components/Attraction/Attraction.css").read_text(encoding="utf-8")
 LEGACY_SCSS = (ROOT / "assets/main.scss").read_text(encoding="utf-8")
@@ -25,7 +25,7 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
     def test_attraction_owns_its_editorial_card_styles(self):
         self.assertIn('import "./Attraction.css";', ATTRACTION)
         self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\s*\.experience-card")
-        self.assertNotRegex(PREVIEW_CSS, r"(?m)^\s*\.experience-card")
+        self.assertNotRegex(GLOBAL_CSS, r"(?m)^\s*\.experience-card")
 
         for selector in (
             ".experience-card {",
