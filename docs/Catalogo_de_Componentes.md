@@ -274,7 +274,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Dados:** objeto `international_flights` no front matter, com introdução opcional, etapas IDA/VOLTA, título de cada trecho e alternativas. Cada alternativa aceita rota por aeroportos, duração aérea publicada, título, descrição, etiqueta e variante visual; rota e duração são opcionais. Também aceita subtítulos, opções de aeroporto, listas de logística e quadro de comparação prática.
 - **Estrutura e hierarquia:** não cria heading da seção; usa H5 para identificar cada sentido e seus subtítulos. Não duplicar cartões de voos inline nos roteiros.
 - **Evidência:** mostrar escalas, tempos e rotas apenas quando pesquisados para aquele roteiro; sem dados, mostrar critérios de emissão, aeroportos a comparar e pontos de atenção sem inferir operação.
-- **Tokens e apresentação:** utiliza os estilos compartilhados `.flight-comparison`, `.flight-leg` e `.flight-option`, que consomem tokens do Design System. Variantes indicam preferência preliminar ou condição, nunca reserva.
+- **Tokens e apresentação:** a implementação atual é um include Liquid e seus estilos permanecem em `assets/main.scss`. Não existe consumidor Astro identificado; não classificar `.flight-comparison`, `.flight-leg` ou `.flight-option` como CSS compartilhado Astro. Uma futura implementação Astro deverá ter componente e folha local próprios, sem reutilizar o build Jekyll.
 - **Responsividade/acessibilidade:** duas colunas no desktop e uma no mobile; rótulos textuais identificam ida/volta, preferência e alternativa; sequência das opções é preservada.
 - **Relações:** integra a seção “Transportes”, complementando `TransportSummary` e os cartões de deslocamentos entre cidades-base.
 
