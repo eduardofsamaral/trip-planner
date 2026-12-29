@@ -42,6 +42,7 @@ export function loadEgyptPreview() {
         readRepositoryFile("data/trips/egito/preparation.yaml"),
         readRepositoryFile("data/trips/egito/evidence.yaml"),
         readRepositoryFile("data/trips/egito/decisions.yaml"),
+        readRepositoryFile("data/trips/egito/seasonality.yaml"),
         readRepositoryFile("data/trips/egito/media.yaml"),
       ],
       editorialMarkdowns: readEditorialTree(resolve(repositoryRoot, "editorial/trips/egypt-2027")),

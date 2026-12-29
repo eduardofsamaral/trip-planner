@@ -192,6 +192,7 @@ const schemaByType: Record<string, string> = {
   TransportOptionGroup: "transport-option-group",
   VisaRequirement: "visa-requirement",
   NarrativeBlock: "narrative-block",
+  SeasonalComparison: "seasonal-comparison",
 };
 
 function selectorKey(selector: SourceSelector): string {

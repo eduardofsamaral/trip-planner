@@ -1,130 +1,162 @@
 .astro-seasonal-comparison {
-  min-width: 0;
   margin-block: var(--ds-semantic-space-xl);
+  min-width: 0;
 }
-
-.astro-seasonal-comparison__header h2 {
-  margin: 0 0 var(--ds-semantic-space-md);
+.seasonal-comparison__header {
+  margin-bottom: var(--ds-semantic-space-md);
+}
+.seasonal-comparison__header h2 {
+  margin: 0;
   color: var(--ds-semantic-color-text-primary);
   font-size: var(--ds-semantic-font-size-heading-subsection);
 }
-
-.astro-seasonal-comparison__periods {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--ds-semantic-space-md);
-  margin-bottom: var(--ds-semantic-space-md);
-}
-
-.astro-seasonal-comparison__period {
-  min-width: 0;
-  padding: var(--ds-semantic-space-md);
-  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-radius: var(--ds-semantic-radius-md);
-  background: var(--ds-semantic-color-surface-soft);
-}
-
-.astro-seasonal-comparison__period h3 {
-  margin: 0;
-  color: var(--ds-semantic-color-accent-strong);
-  font-size: var(--ds-semantic-font-size-heading-card);
-}
-
-.astro-seasonal-comparison__window {
+.seasonal-comparison__header > p {
   margin: var(--ds-semantic-space-2xs) 0 0;
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-sm);
 }
-
-.astro-seasonal-comparison__differences {
+.seasonal-comparison__periods {
   display: grid;
-  gap: var(--ds-semantic-space-sm);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: var(--ds-semantic-space-md);
 }
-
-.astro-seasonal-difference {
+.seasonal-period {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
   padding: var(--ds-semantic-space-md);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-md);
   background: var(--ds-semantic-color-surface-card);
 }
-
-.astro-seasonal-difference > h3 {
-  margin: 0 0 var(--ds-semantic-space-sm);
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-md);
+.seasonal-period__header {
+  padding-bottom: var(--ds-semantic-space-sm);
+  border-bottom: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
 }
-
-.astro-seasonal-difference__values {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--ds-semantic-space-md);
-}
-
-.astro-seasonal-difference__values > div {
-  min-width: 0;
-}
-
-.astro-seasonal-difference__values span {
+.seasonal-period__role {
+  margin: 0 0 var(--ds-semantic-space-2xs);
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs);
   font-weight: var(--ds-semantic-font-weight-semibold);
 }
-
-.astro-seasonal-difference__values p {
-  margin: var(--ds-semantic-space-2xs) 0 var(--ds-semantic-space-xs);
+.seasonal-period__header h3 {
+  margin: 0;
+  color: var(--ds-semantic-color-accent-strong);
+  font-size: var(--ds-semantic-font-size-heading-card);
+}
+.seasonal-period__window {
+  margin: var(--ds-semantic-space-2xs) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+}
+.seasonal-period__criteria {
+  display: grid;
+  align-content: start;
+  gap: var(--ds-semantic-space-sm);
+  padding-top: var(--ds-semantic-space-sm);
+}
+.seasonal-criterion {
+  min-width: 0;
+  padding: var(--ds-semantic-space-sm);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-sm);
+  background: var(--ds-semantic-color-surface-soft);
+}
+.seasonal-criterion--positive {
+  border-color: var(--ds-semantic-color-border-strong);
+  background: var(--ds-semantic-color-surface-success);
+}
+.seasonal-criterion--warning {
+  border-color: var(--ds-semantic-color-border-warning);
+  background: var(--ds-semantic-color-surface-warning);
+}
+.seasonal-criterion__heading {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-semantic-space-xs);
+}
+.seasonal-criterion__heading img {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex: 0 0 1.5rem;
+}
+.seasonal-criterion__heading h4 {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-md);
+}
+.seasonal-criterion__summary {
+  margin: var(--ds-semantic-space-xs) 0 0;
   color: var(--ds-semantic-color-text-primary);
   font-size: var(--ds-semantic-font-size-sm);
   line-height: var(--ds-semantic-line-height-body);
+}
+.seasonal-criterion__basis {
+  margin: var(--ds-semantic-space-2xs) 0 var(--ds-semantic-space-xs);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+.seasonal-criterion__evidence {
+  margin-top: var(--ds-semantic-space-xs);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+.seasonal-criterion__evidence summary {
+  cursor: pointer;
+  color: var(--ds-semantic-color-accent-strong);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+}
+.seasonal-criterion__evidence p {
+  margin: var(--ds-semantic-space-xs) 0;
   overflow-wrap: anywhere;
 }
-
-.astro-seasonal-difference__impact {
-  margin: var(--ds-semantic-space-sm) 0 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-sm);
-  line-height: var(--ds-semantic-line-height-body);
+.seasonal-criterion__evidence ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-semantic-space-sm);
+  margin: 0;
+  padding-left: 1rem;
 }
-
-.astro-seasonal-comparison__decision {
+.seasonal-criterion__evidence a {
+  color: var(--ds-semantic-color-accent-strong);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.seasonal-comparison__decision {
   margin-top: var(--ds-semantic-space-md);
   padding: var(--ds-semantic-space-md);
   border-left: 3px solid var(--ds-semantic-color-accent);
   border-radius: var(--ds-semantic-radius-md);
   background: var(--ds-semantic-color-surface-soft);
 }
-
-.astro-seasonal-comparison__decision h3 {
-  margin: 0 0 var(--ds-semantic-space-2xs);
+.seasonal-comparison__decision h3,
+.seasonal-comparison__decision h4 {
+  margin: 0 0 var(--ds-semantic-space-xs);
   color: var(--ds-semantic-color-text-primary);
   font-size: var(--ds-semantic-font-size-sm);
 }
-
-.astro-seasonal-comparison__decision p {
-  margin: 0;
+.seasonal-comparison__decision h4 {
+  margin-top: var(--ds-semantic-space-sm);
+}
+.seasonal-comparison__decision p,
+.seasonal-comparison__decision li {
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
 }
-
-.astro-seasonal-comparison__sources {
-  margin-top: var(--ds-semantic-space-md);
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
+.seasonal-comparison__decision p {
+  margin: 0;
 }
-
-.astro-seasonal-comparison__sources p {
-  margin: var(--ds-semantic-space-2xs) 0 0;
+.seasonal-comparison__decision ul {
+  margin: 0;
+  padding-left: 1.25rem;
 }
-
-.astro-seasonal-comparison__sources a {
-  color: var(--ds-semantic-color-accent-strong);
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
+.seasonal-comparison__reconfirmation {
+  margin-top: var(--ds-semantic-space-sm) !important;
 }
-
-@media (max-width: 680px) {
-  .astro-seasonal-comparison__periods,
-  .astro-seasonal-difference__values {
+@media (max-width: 760px) {
+  .seasonal-comparison__periods {
     grid-template-columns: minmax(0, 1fr);
   }
 }
