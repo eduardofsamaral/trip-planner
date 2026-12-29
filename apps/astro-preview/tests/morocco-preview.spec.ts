@@ -16,7 +16,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator('[data-template-section="route"]')).toBeVisible();
       await expect(page.locator('[data-template-section="groups"]')).toBeVisible();
       await expect(page.locator('[data-template-section="budget"]')).toBeVisible();
-      await expect(page.getByTestId("migration-coverage")).toContainText("28 fichas editoriais previstas");
+      await expect(page.getByTestId("migration-coverage")).toContainText("31 unidades públicas previstas");
       await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
       await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("editorial-content")).toBeVisible();
   });
