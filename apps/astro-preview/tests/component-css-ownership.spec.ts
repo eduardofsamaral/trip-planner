@@ -301,7 +301,7 @@ test("TripPageTemplate excludes legacy content wrapper selectors", async () => {
   const astroFiles = await collectAstroFiles("src");
   const astroMarkup = (
     await Promise.all(astroFiles.map((path) => readFile(path, "utf8")))
-  ).join("\\n");
+  ).join("\n");
 
   expect(templateCss).not.toContain(".trip-content");
   expect(templateCss).not.toContain("section-eyebrow");
