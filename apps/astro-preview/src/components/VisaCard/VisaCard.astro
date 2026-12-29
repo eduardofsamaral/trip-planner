@@ -76,11 +76,15 @@ const hasProcedure = Boolean(procedureUrl && procedureLabel);
   {(nationality || eligibility || processingTime) && (
     <div class="astro-visa-card__metadata" data-testid="visa-metadata">
       {nationality && (
-        <span><strong>Nacionalidade considerada:</strong> {nationality}.</span>
+        <span>
+          <strong>Nacionalidade considerada:</strong> {nationality}.
+        </span>
       )}
       {eligibility && <span>{eligibility}</span>}
       {processingTime && (
-        <span><strong>Prazo de processamento:</strong> {processingTime}</span>
+        <span>
+          <strong>Prazo de processamento:</strong> {processingTime}
+        </span>
       )}
     </div>
   )}
