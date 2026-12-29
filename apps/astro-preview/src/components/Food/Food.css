@@ -912,7 +912,7 @@
 
 .food-carousel__track {
   display: flex;
-  align-items: stretch;
+  align-items: flex-start;
   gap: var(--ds-semantic-space-md);
   width: max-content;
   min-width: 100%;
@@ -929,6 +929,7 @@
   padding: 0;
   overflow: hidden;
   scroll-snap-align: start;
+  align-self: flex-start;
 }
 
 .food-carousel .food-card--dish > .food-card__photo {
