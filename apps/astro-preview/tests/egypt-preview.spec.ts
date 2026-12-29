@@ -461,13 +461,13 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(aswanLuxorCard).toHaveAttribute("data-route-item", "circuit");
 
   await expect(aswanLuxorRoute).toContainText("Transfer privado rodoviário");
-  await expect(aswanLuxorRoute).toContainText("Tempo de condução");
-  await expect(aswanLuxorRoute).toContainText("4 h");
-  await expect(aswanLuxorRoute).toContainText("Duração estimada com paradas");
+  await expect(aswanLuxorRoute).toContainText("Duração do percurso");
   await expect(aswanLuxorRoute).toContainText("8–10 h (com visitas)");
   await expect(aswanLuxorRoute).toContainText("Distância rodoviária");
   await expect(aswanLuxorRoute).toContainText("230 km");
-  await expect(aswanLuxorRoute).toContainText("Kom Ombo · Edfu");
+  await expect(aswanLuxorRoute).not.toContainText("Tempo de condução");
+  await expect(aswanLuxorRoute).not.toContainText("4 h");
+  await expect(aswanLuxorRoute).not.toContainText("Kom Ombo · Edfu");
   await expect(aswanLuxorRoute).not.toContainText(/Sugestão|Reconfirmar antes da viagem|última entrada/i);
 
   const luxorCairoRoute = routeTransfers.nth(2);
