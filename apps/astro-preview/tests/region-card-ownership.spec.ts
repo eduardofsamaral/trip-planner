@@ -15,10 +15,14 @@ test("New editorial components own their Astro structure and CSS", async () => {
     if (component === "RegionCard") {
       expect(astro).toContain("astro-region-card__content");
       expect(astro).toContain("astro-region-card__eyebrow");
-      expect(css).toContain("aspect-ratio: 16 / 5");
-      expect(css).toContain("align-items: flex-start");
+      expect(astro).toContain("astro-region-card__media");
+      expect(astro).toContain("astro-region-card__placeholder");
+      expect(css).toContain("height: 10rem");
+      expect(css).toContain("min-height: 36rem");
+      expect(css).toContain("align-items: stretch");
       expect(css).toContain("astro-region-card__summary");
       expect(css).toContain("border-top:");
+      expect(css).toContain("min-height: 4.5rem");
     }
     expect(css).toContain("var(--ds-semantic-");
     if (component === "RegionSection") {
