@@ -28,6 +28,9 @@ test("presents seasonal periods in parallel cards with aligned criteria", async 
   await expect(periods.nth(1).locator(".astro-classification-badge").filter({ hasText: "Menor exposição sazonal" })).toBeVisible();
   await expect(periods.nth(1).locator(".astro-classification-badge").filter({ hasText: "Fora do calendário previsto" })).toBeVisible();
   await expect(comparison.getByText(/vencedor geral|período vencedor/i)).toHaveCount(0);
+  const ramadanEvidence = periods.nth(0).locator('[data-criterion-id="calendar-operations"] .seasonal-criterion__evidence').first();
+  await ramadanEvidence.locator("summary").click();
+  await expect(ramadanEvidence).toContainText("Natureza: estimativa");
 
   const sectionOrder = await page.locator("[data-template-section]").evaluateAll((nodes) =>
     nodes.map((node) => node.getAttribute("data-template-section")),
