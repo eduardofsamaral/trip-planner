@@ -414,7 +414,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(routeHeaderImages.nth(3)).toHaveAttribute("alt", /Templo de Luxor/);
   await expect(routeHeaderImages.nth(4)).toHaveAttribute("alt", /Pirâmides de Gizé/);
   await expect(routeTrack.locator(".trip-base__media figcaption a")).toHaveCount(5);
-  await expect(routeTrack.locator(".trip-base__media")).toHaveCSS("aspect-ratio", "3.2 / 1");
+  await expect(routeHeaderImages.first()).toHaveCSS("aspect-ratio", "3.2 / 1");
   await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(3);
   await expect(routeTrack.locator(".trip-base > p")).toHaveCount(0);
   await expect(routeCarousel.locator(".trip-route-stage")).toHaveCount(0);
