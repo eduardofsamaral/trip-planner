@@ -11,11 +11,13 @@ test.describe("Morocco Astro preview", () => {
     await openMoroccoPreview(page);
       await expect(page).toHaveTitle(/Marrocos — Preview Astro/);
       await expect(page.getByRole("heading", { name: "Marrocos", level: 1 })).toBeVisible();
-      await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
-      await expect(page.getByTestId("morocco-hero-gallery")).toHaveAttribute("data-component", "trip-gallery");
-      await expect(page.getByTestId("morocco-gallery")).toHaveAttribute("data-component", "trip-gallery");
-      await expect(page.getByTestId("preview-status")).toContainText("28 fichas editoriais migradas");
-      await expect(page.getByTestId("preview-status")).toContainText("0 unidades permanecem pendentes");
+      await expect(page.getByTestId("morocco-preview")).toHaveAttribute("data-testid", "morocco-preview");
+      await expect(page.locator('[data-template-section="opening"]')).toBeVisible();
+      await expect(page.locator('[data-template-section="route"]')).toBeVisible();
+      await expect(page.locator('[data-template-section="groups"]')).toBeVisible();
+      await expect(page.locator('[data-template-section="budget"]')).toBeVisible();
+      await expect(page.getByTestId("migration-coverage")).toContainText("28 fichas editoriais previstas");
+      await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
       await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("editorial-content")).toBeVisible();
   });
 
@@ -146,7 +148,7 @@ test.describe("Morocco Astro preview", () => {
     await openMoroccoPreview(page);
       await expect(page.locator(".trip-city-chapter")).toHaveCount(4);
       await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(5);
-      await expect(page.getByTestId("pending-migration").locator("li")).toHaveCount(0);
+      await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
       await expect(page.getByTestId("region-section")).toHaveCount(4);
       await expect(page.getByTestId("region-card")).toHaveCount(4);
 
