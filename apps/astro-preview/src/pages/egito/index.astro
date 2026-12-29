@@ -460,8 +460,7 @@ for (const stage of [...routeStages].sort((a, b) => a.sequence - b.sequence)) {
     previousGroup?.places[0]?.id === stage.from.id
       ? previousGroup
       : allRouteGroups.find(
-          (group) =>
-            !usedRouteGroupIds.has(group.id) && group.places[0]?.id === stage.from.id,
+          (group) => !usedRouteGroupIds.has(group.id) && group.places[0]?.id === stage.from.id,
         );
   if (fromGroup && !usedRouteGroupIds.has(fromGroup.id)) {
     routeGroupsFromStages.push(fromGroup);
@@ -476,9 +475,7 @@ for (const stage of [...routeStages].sort((a, b) => a.sequence - b.sequence)) {
   }
 }
 const routeSequenceGroups =
-  routeGroupsFromStages.length === allRouteGroups.length
-    ? routeGroupsFromStages
-    : allRouteGroups;
+  routeGroupsFromStages.length === allRouteGroups.length ? routeGroupsFromStages : allRouteGroups;
 const routeIconByCity: Record<string, string> = { "Cairo/Gizé": "🏛️", Aswan: "⛵", Luxor: "🏛️" };
 type IntercityRouteItem = {
   kind: "base" | "transfer" | "connection";
