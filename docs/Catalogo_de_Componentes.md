@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 4.3  
+**Versão:** 4.4  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -576,7 +576,7 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 ### IntercityRoute — cartões do percurso geográfico
 
 - **Finalidade:** apresentar, em Percurso e mapa após o mapa, a sequência real de cidades-base, circuitos e conexões, com noites, ícones e informação logística resumida entre as bases.
-- **Componente Astro:** `apps/astro-preview/src/components/IntercityRoute/IntercityRoute.astro`, com CSS próprio em `IntercityRoute.css`. Suporta carrossel horizontal navegável (`presentation="carousel"`, padrão aprovado para a #546 e usado pelo Egito) e variante vertical contínua (`presentation="sequence"`) somente quando explicitamente escolhida por outro contexto. O carrossel mantém cartões-base em linha, com o deslocamento associado ao cartão de destino e controles acessíveis; não é a seção operacional de transportes.
+- **Componente Astro:** `apps/astro-preview/src/components/IntercityRoute/IntercityRoute.astro`, com CSS próprio em `IntercityRoute.css`. Suporta carrossel horizontal navegável (`presentation="carousel"`, padrão aprovado para a #546 e usado pelo Egito) e variante vertical contínua (`presentation="sequence"`) somente quando explicitamente escolhida por outro contexto. Cada cartão possui cabeçalho fotográfico 16:5 com alt, crédito e link da fonte quando houver MediaUsage público; sem imagem, usa fallback neutro. Deslocamentos comuns ficam no cartão de destino. Circuitos itinerantes associados a RouteStage são cartões próprios entre as bases e incorporam o TransportLeg correspondente, sem duplicação. Controles do carrossel permanecem acessíveis; não é a seção operacional de transportes.
 - **Dados e associação:** RouteStage determina sequência e origem/destino; VisitGroup fornece identidade, noites e ícone; TransportLeg fornece modalidade e fatos operacionais. Associar RouteStage e TransportLeg por correspondência única dos IDs explícitos de origem/destino, nunca por posição de array. Ausência ou ambiguidade mantém a rota e omite os detalhes.
 - **Informações:** modalidade e certeza podem ser exibidas quando estruturadas. Operador, duração porta a porta/trecho, distância com natureza identificada e alerta curto são opcionais e só aparecem com Evidence resolvida e publicável; Evidence em `needs_reconfirmation` exige aviso textual de reconfirmação.
 - **Apresentação e não redundância:** cartões-base mostram nome, noites e ícone, sem parágrafo narrativo; a descrição permanece no painel da cidade. O componente recebe fatos já resolvidos e apenas apresenta o view model. Texto livre de `RouteStage.notes` e `TransportLeg.notes` não é renderizado.
