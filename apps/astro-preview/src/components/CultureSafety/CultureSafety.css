@@ -7,10 +7,14 @@
   margin-bottom: var(--ds-semantic-space-lg);
 }
 
+.astro-culture-safety > .atlas-section-heading p {
+  max-width: none;
+}
+
 .astro-culture-safety__topics {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: start;
+  align-items: stretch;
   gap: var(--ds-semantic-space-md);
 }
 
@@ -131,9 +135,10 @@
 }
 
 .astro-culture-topic__source-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: var(--ds-semantic-space-xs) var(--ds-semantic-space-md);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--ds-semantic-space-xs) var(--ds-semantic-space-lg);
   margin: 0;
   padding: 0;
   list-style: none;
