@@ -176,6 +176,24 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(firstFoodCard.getByTestId("food-profile-chip").locator("img")).toHaveAttribute("src", "/trip-planner/assets/icons/utensils.svg");
   await expect(firstFoodCard.getByTestId("food-meal-period-chip").locator("img")).toHaveAttribute("src", "/trip-planner/assets/icons/meal-time.svg");
   await expect(firstFoodCard.locator(".food-card__facts")).not.toContainText("Contexto");
+  const foodDetailsDisclosure = firstFoodCard.locator(".food-card__more");
+  await foodDetailsDisclosure.evaluate((element) => { (element as HTMLDetailsElement).open = true; });
+  const foodDetailLayout = await firstFoodCard.locator(".food-card__details").evaluate((element) => {
+    const list = element.querySelector<HTMLElement>(".food-card__detail ul, .food-card__detail ol");
+    const item = list?.querySelector<HTMLElement>("li + li");
+    return {
+      rowGap: getComputedStyle(element).rowGap,
+      listPadding: list ? getComputedStyle(list).paddingInlineStart : null,
+      itemPadding: item ? getComputedStyle(item).paddingInlineStart : null,
+      itemSpacing: item ? getComputedStyle(item).marginBlockStart : null,
+      listAlignment: list ? getComputedStyle(list).textAlign : null,
+    };
+  });
+  expect(parseFloat(foodDetailLayout.rowGap)).toBeGreaterThanOrEqual(16);
+  expect(foodDetailLayout.listPadding).toBe("24px");
+  expect(foodDetailLayout.itemPadding).toBe("4px");
+  expect(foodDetailLayout.itemSpacing).toBe("5.6px");
+  expect(foodDetailLayout.listAlignment).toBe("start");
   await expect(page.getByText("Tahrir / Downtown").first()).toBeVisible();
   await expect(page.getByText("Downtown Cairo").first()).toBeVisible();
   await expect(page.getByText("Corniche El Nile · Aswan, Egito").first()).toHaveCount(1);
@@ -525,6 +543,10 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(foodImageAttribution.getByRole("link", { name: "Fonte e licença" })).toBeVisible();
   await expect(foodImageAttribution.getByRole("link", { name: "Fonte e licença" })).toHaveAttribute("href", /commons\.wikimedia\.org\/wiki\/File:/);
   await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(3);
+  const firstRestaurantCard = page.getByTestId("editorial-card-RestaurantEditorial").first();
+  await firstRestaurantCard.locator(".restaurant-card__more").evaluate((element) => { (element as HTMLDetailsElement).open = true; });
+  const restaurantDetailGap = await firstRestaurantCard.locator(".restaurant-card__details").evaluate((element) => getComputedStyle(element).rowGap);
+  expect(parseFloat(restaurantDetailGap)).toBeGreaterThanOrEqual(16);
   await expect(page.getByTestId("editorial-card-StayEditorial")).toHaveCount(10);
   await expect(page.getByTestId("excursion-overview")).toBeVisible();
   await expect(page.getByTestId("excursion-overview-card")).toHaveCount(3);

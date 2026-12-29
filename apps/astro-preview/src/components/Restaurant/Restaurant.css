@@ -129,7 +129,7 @@
 .restaurant-card--compact .restaurant-card__details {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.7rem;
+  gap: var(--ds-semantic-space-lg);
   margin: 0.25rem 0 0.5rem;
 }
 .restaurant-card--compact .restaurant-card__detail {
@@ -152,11 +152,7 @@
 .restaurant-card--compact .restaurant-card__detail .info-section__content p:last-child {
   margin-bottom: 0;
 }
-.restaurant-card--compact .restaurant-card__detail .info-section__content ul,
-.restaurant-card--compact .restaurant-card__detail .info-section__content ol {
-  margin: 0.45rem 0;
-  padding-left: 1.25rem;
-}
+
 .restaurant-card--compact .restaurant-card__detail a,
 .restaurant-card--compact .restaurant-card__contact a,
 .restaurant-card--compact .restaurant-card__sources a {
@@ -578,7 +574,7 @@
 .restaurant-card--compact .restaurant-card__details {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.7rem;
+  gap: var(--ds-semantic-space-lg);
   margin: 0.25rem 0 0.5rem;
 }
 
@@ -605,12 +601,6 @@
 
 .restaurant-card--compact .restaurant-card__detail .info-section__content p:last-child {
   margin-bottom: 0;
-}
-
-.restaurant-card--compact .restaurant-card__detail .info-section__content ul,
-.restaurant-card--compact .restaurant-card__detail .info-section__content ol {
-  margin: 0.45rem 0;
-  padding-left: 1.25rem;
 }
 
 .restaurant-card--compact .restaurant-card__detail a,

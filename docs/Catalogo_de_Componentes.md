@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 4.2  
+**Versão:** 4.3  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -455,6 +455,8 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 
 ## Histórico
 
+- **4.3 — 29/12/2026:** centraliza o alinhamento de listas em InfoSection e uniformiza o intervalo entre subseções editoriais de Attraction, Food e Restaurant.
+
 - **3.3 — 21/12/2026:** documenta a API semântica do FoodCard, sua coleção de metadados e alinha a ficha do Chip ao contrato definitivo de ícone e texto principal.
 
 - **3.2 — 21/12/2026:** documenta a API semântica de VisitCard e sua coleção estruturada de alternativas de transporte.
@@ -624,8 +626,10 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Estilos:** `InfoSection.css`, importado pelo próprio componente.
 - **API:** `title` obrigatório; `titleTag` (`p`, `h2`–`h6`, padrão `h6`); `layout` (`stack` ou `inline`); `variant` (`default` ou `highlight`); `className` para composição contextual.
 - **Slot:** conteúdo da subseção preparado pelo componente de domínio chamador.
+- **Apresentação compartilhada:** listas ordenadas e não ordenadas usam o mesmo recuo de início, alinhamento textual e espaçamento entre itens em Attraction, Food, Restaurant e Stay. O estilo pertence a `InfoSection.css`, evitando regras divergentes nos componentes consumidores.
+- **Ritmo entre subseções:** os grids de detalhes de Attraction, Food e Restaurant usam o token semântico `--ds-semantic-space-lg` como intervalo entre painéis.
 - **Consumidores migrados:** Attraction, Food, Restaurant e Stay.
-- **Limites:** não define ordem editorial, conteúdo ou semântica de domínio; não substitui Indicator, Chip ou Alert. Estilos contextuais específicos permanecem no componente consumidor.
+- **Limites:** não define ordem editorial, conteúdo ou semântica de domínio; não substitui Indicator, Chip ou Alert. Ajustes de composição permanecem no componente consumidor.
 
 ### EntityCard
 
