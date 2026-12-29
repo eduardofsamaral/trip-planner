@@ -54,6 +54,14 @@ describe("Morocco structured publication aggregate", () => {
     expect(attractionEditorials.every((record) => !(record.sections as Record<string, unknown>)?.estimated_duration && !(record.sections as Record<string, unknown>)?.when_to_visit)).toBe(true);
     expect(records.filter((record) => record.type === "FoodEditorial")).toHaveLength(2);
     expect(records.filter((record) => record.type === "RestaurantEditorial")).toHaveLength(1);
+    expect(records.filter((record) => record.type === "RegionEditorial")).toHaveLength(4);
+    const regionEditorials = records.filter((record) => record.type === "RegionEditorial");
+    expect(regionEditorials.map((record) => record.title)).toEqual([
+      "Medina · acesso prático por portão",
+      "Fez el-Bali · proximidade de portão e táxi",
+      "Centro de Rabat · estação e patrimônio",
+      "Área central · Casa Voyageurs e Mesquita Hassan II",
+    ]);
     const foodRecords = records.filter((record) => record.type === "FoodEditorial");
     const foodExperiences = records.filter((record) => record.type === "FoodExperience");
     expect(foodExperiences.find((record) => record.id.endsWith(":tajine"))?.category).toBe("dish");
@@ -115,13 +123,13 @@ describe("Morocco structured publication aggregate", () => {
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "incomplete",
       publicEditorialUnitCount: 28,
-      migratedEditorialUnitCount: 23,
-      pendingEditorialUnitCount: 5,
+      migratedEditorialUnitCount: 27,
+      pendingEditorialUnitCount: 1,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 23,
+      editorialRecordCount: 27,
     });
-    expect(publication.editorialItems).toHaveLength(23);
+    expect(publication.editorialItems).toHaveLength(27);
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.dayPlans).toHaveLength(20);
     expect(publication.dayPlans.map((day) => day.dayNumber)).toEqual(Array.from({ length: 20 }, (_, index) => index + 1));

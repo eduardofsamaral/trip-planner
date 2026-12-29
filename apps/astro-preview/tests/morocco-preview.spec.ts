@@ -14,8 +14,8 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
       await expect(page.getByTestId("morocco-hero-gallery")).toHaveAttribute("data-component", "trip-gallery");
       await expect(page.getByTestId("morocco-gallery")).toHaveAttribute("data-component", "trip-gallery");
-      await expect(page.getByTestId("preview-status")).toContainText("23 fichas editoriais migradas");
-      await expect(page.getByTestId("preview-status")).toContainText("5 unidades permanecem pendentes");
+      await expect(page.getByTestId("preview-status")).toContainText("27 fichas editoriais migradas");
+      await expect(page.getByTestId("preview-status")).toContainText("1 unidade permanece pendente");
       await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("editorial-content")).toBeVisible();
   });
 
@@ -146,7 +146,9 @@ test.describe("Morocco Astro preview", () => {
     await openMoroccoPreview(page);
       await expect(page.locator(".trip-city-chapter")).toHaveCount(4);
       await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(5);
-      await expect(page.getByTestId("pending-migration").locator("li")).toHaveCount(5);
+      await expect(page.getByTestId("pending-migration").locator("li")).toHaveCount(1);
+      await expect(page.getByTestId("region-section")).toHaveCount(4);
+      await expect(page.getByTestId("region-card")).toHaveCount(4);
 
       await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
       await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
