@@ -23,7 +23,7 @@ test("ComparisonCard centralizes the shared visual shell without absorbing domai
 
   for (const [astro, css, domainClass] of [
     [region, regionCss, "astro-region-card"],
-    [stay, stayCss, "astro-stay-card"],
+    [stay, stayCss, "stay-card__photo"],
   ]) {
     expect(astro).toContain('import ComparisonCard from "../ComparisonCard/ComparisonCard.astro";');
     expect(astro).toContain("<ComparisonCard");
