@@ -227,8 +227,7 @@ const pendingLabels: Record<string, string> = {
 const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " ");
 
 const visaRequirement = domainRecords.find((record) => record.type === "VisaRequirement") as
-  | Record<string, any>
-  | undefined;
+  Record<string, any> | undefined;
 const emergencyContacts = domainRecords.filter((record) => record.type === "EmergencyContact");
 const cultureSafetyTopics = domainRecords
   .filter((record) => record.type === "NarrativeBlock")
@@ -249,7 +248,6 @@ const cultureSafetyTopics = domainRecords
     sourceStatus: typeof record.source_status === "string" ? record.source_status : undefined,
     reconfirmation: typeof record.reconfirmation === "string" ? record.reconfirmation : undefined,
   }));
-
 ---
 
 <BaseLayout
@@ -552,17 +550,34 @@ const cultureSafetyTopics = domainRecords
     <Fragment slot="preparation-visa">
       {visaRequirement && (
         <VisaCard
-          requirementState={String(visaRequirement.requirement_state) as "required" | "exempt" | "conditional" | "unconfirmed"}
+          requirementState={
+            String(visaRequirement.requirement_state) as
+              "required" | "exempt" | "conditional" | "unconfirmed"
+          }
           destination="Marrocos"
-          nationality={String((visaRequirement.nationality as Record<string, unknown>)?.label ?? "Brasileira")}
-          validity={String((visaRequirement.validity as Record<string, unknown>)?.maximum_stay ?? "")}
-          documents={Array.isArray(visaRequirement.documents) ? visaRequirement.documents.map(String).join("; ") : undefined}
+          nationality={String(
+            (visaRequirement.nationality as Record<string, unknown>)?.label ?? "Brasileira",
+          )}
+          validity={String(
+            (visaRequirement.validity as Record<string, unknown>)?.maximum_stay ?? "",
+          )}
+          documents={
+            Array.isArray(visaRequirement.documents)
+              ? visaRequirement.documents.map(String).join("; ")
+              : undefined
+          }
           sourceStatus="needs_reconfirmation"
           sourceLabel="Visit Morocco — formalidades"
-          sourceUrl={String((visaRequirement.application as Record<string, unknown>)?.url ?? "https://www.visitmorocco.com/pt/formalidades")}
+          sourceUrl={String(
+            (visaRequirement.application as Record<string, unknown>)?.url ??
+              "https://www.visitmorocco.com/pt/formalidades",
+          )}
           checkedAt={String(visaRequirement.verification_date ?? "")}
           reconfirmation={String(visaRequirement.reconfirmation ?? "")}
-          procedureUrl={String((visaRequirement.application as Record<string, unknown>)?.url ?? "https://www.visitmorocco.com/pt/formalidades")}
+          procedureUrl={String(
+            (visaRequirement.application as Record<string, unknown>)?.url ??
+              "https://www.visitmorocco.com/pt/formalidades",
+          )}
           procedureLabel="Consultar formalidades oficiais de entrada"
         />
       )}
@@ -587,16 +602,63 @@ const cultureSafetyTopics = domainRecords
         <div class="catalog-heading">
           <div>
             <h2 id="morocco-sources-title">Fontes e reconfirmação</h2>
-            <p>Referências oficiais e operacionais usadas no planejamento; consultar novamente antes de contratar ou viajar.</p>
+            <p>
+              Referências oficiais e operacionais usadas no planejamento; consultar novamente antes
+              de contratar ou viajar.
+            </p>
           </div>
         </div>
         <ul>
-          <li><a href="https://www.visitmorocco.com/pt/formalidades" target="_blank" rel="noopener noreferrer">Visit Morocco — formalidades de entrada</a></li>
-          <li><a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">ONCF — horários e bilhetes ferroviários</a></li>
-          <li><a href="https://www.gov.uk/foreign-travel-advice/morocco" target="_blank" rel="noopener noreferrer">GOV.UK — aviso de viagem ao Marrocos</a></li>
-          <li><a href="https://www.smartraveller.gov.au/destinations/africa/morocco" target="_blank" rel="noopener noreferrer">Smartraveller — Morocco travel advice</a></li>
-          <li><a href="https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles" target="_blank" rel="noopener noreferrer">France Diplomatie — contatos úteis</a></li>
-          <li><a href="https://www.gov.br/mre/pt-br/embaixada-rabat" target="_blank" rel="noopener noreferrer">Embaixada do Brasil em Rabat</a></li>
+          <li>
+            <a
+              href="https://www.visitmorocco.com/pt/formalidades"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit Morocco — formalidades de entrada
+            </a>
+          </li>
+          <li>
+            <a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">
+              ONCF — horários e bilhetes ferroviários
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.gov.uk/foreign-travel-advice/morocco"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GOV.UK — aviso de viagem ao Marrocos
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.smartraveller.gov.au/destinations/africa/morocco"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Smartraveller — Morocco travel advice
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              France Diplomatie — contatos úteis
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.gov.br/mre/pt-br/embaixada-rabat"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Embaixada do Brasil em Rabat
+            </a>
+          </li>
         </ul>
       </section>
     </Fragment>
