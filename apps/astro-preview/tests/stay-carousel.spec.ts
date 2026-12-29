@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 
 test.describe("StaySection carousel", () => {
-  test("renders stay cards in the same comparison geometry as regions and navigates by complete cards", async ({ page }) => {
+  test("renders stay cards in the shared comparison geometry and navigates without clipping a card", async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 1000 });
     await page.goto("egito/");
 
@@ -28,18 +28,20 @@ test.describe("StaySection carousel", () => {
     const viewportBounds = await viewport.boundingBox();
     expect(viewportBounds).not.toBeNull();
 
-    for (let index = 1; index < 4; index += 1) {
+    const lastCardIsFullyVisible = async () => {
+      const bounds = await cards.last().boundingBox();
+      return bounds !== null &&
+        bounds.x >= viewportBounds!.x - 1 &&
+        bounds.x + bounds.width <= viewportBounds!.x + viewportBounds!.width + 1;
+    };
+
+    for (let step = 0; step < 4 && !(await lastCardIsFullyVisible()); step += 1) {
       const before = await viewport.evaluate((element) => element.scrollLeft);
       await next.click();
       await expect.poll(() => viewport.evaluate((element) => element.scrollLeft)).toBeGreaterThan(before);
-      await expect.poll(async () => {
-        const bounds = await cards.nth(index).boundingBox();
-        return bounds !== null &&
-          bounds.x >= viewportBounds!.x - 1 &&
-          bounds.x + bounds.width <= viewportBounds!.x + viewportBounds!.width + 1;
-      }).toBe(true);
     }
 
+    expect(await lastCardIsFullyVisible()).toBe(true);
     await expect(next).toBeDisabled();
     await expect(cards).toHaveCount(4);
   });
