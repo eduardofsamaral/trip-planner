@@ -287,6 +287,7 @@ test("renders canonical Egypt data using the existing site design system", async
   const routeTrack = page.getByTestId("intercity-route");
   const routeBaseCards = routeTrack.locator(".trip-base");
   await expect(routeBaseCards).toHaveCount(4);
+  await expect(routeBaseCards.locator("h3")).toHaveText(["Cairo/Gizé", "Aswan", "Luxor", "Cairo"]);
   await expect(routeTrack.locator(".trip-transfer")).toHaveCount(0);
   await expect(routeTrack.getByTestId("route-transfer-caption")).toHaveCount(3);
   await expect(routeTrack.locator(".trip-base > p")).toHaveCount(0);
