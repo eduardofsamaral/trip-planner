@@ -6,16 +6,16 @@ permalink: /metodo/design-tokens/
 
 # Design Tokens — Sistema Visual do Site
 
-**Versão:** 3.7  
+**Versão:** 3.8  
 **Fonte de implementação:** `assets/main.scss`, bloco `:root`. A nomenclatura vigente usa camadas `--ds-primitive-*`, `--ds-semantic-*` e papéis de tema `--theme-*`.  
 **Escopo:** tokens semânticos para a interface publicada. Não define a estrutura HTML nem o layout de componentes.
 
 ## 1. Princípios
 
 - Tokens representam intenção visual e são compartilhados entre componentes independentes.
-- Componentes mantêm HTML, classes estruturais, condicionais Liquid e regras de layout próprios.
+- Componentes de domínio mantêm conteúdo, estados e regras próprios. Quando houver uma estrutura visual realmente comum, podem compor um componente visual compartilhado com slots explícitos; isso não transfere semântica de domínio.
 - Antes de criar um valor novo, verificar se um token existente atende ao mesmo propósito.
-- Não reutilizar classes de um componente em outro para obter semelhança visual.
+- Não reutilizar classes estruturais de componentes independentes apenas para obter semelhança visual; compartilhar estrutura somente por meio de um componente visual explícito e documentado.
 - Não substituir valores distintos por um token genérico quando isso reduzir contraste, hierarquia ou significado.
 - Breakpoints ficam documentados nesta página e aplicados diretamente em media queries; custom properties não são válidas como valores de breakpoint em `@media`.
 
@@ -202,11 +202,12 @@ Usar o breakpoint mais próximo da necessidade real do componente. Não criar me
 
 ## 6. Propriedade dos componentes
 
-- Cada componente possui seu próprio HTML, classes estruturais, condicionais Liquid e regras de layout.
-- Componentes podem consumir os mesmos tokens e convenções de interação.
-- Não compartilhar classes estruturais, seletores de descendência ou árvores DOM apenas porque os componentes têm aparência semelhante.
-- Se duas bases visuais precisarem ser idênticas, declarar os estilos em cada componente e compartilhar apenas os valores via tokens.
-- Alterar o layout de um componente não pode modificar outro componente incidentalmente.
+- Componentes de domínio mantêm markup semântico, dados, estados, condicionais e regras próprias.
+- Componentes visuais podem ser compartilhados quando representam uma estrutura comum estável e têm uma API explícita de composição (por exemplo, slots), sem condicionais para distinguir domínios.
+- O componente visual compartilhado é proprietário de sua própria árvore estrutural e CSS; os componentes de domínio fornecem os slots e estilos semânticos complementares.
+- Não compartilhar classes estruturais, seletores de descendência ou árvores DOM diretamente entre componentes independentes apenas porque parecem semelhantes.
+- Quando a duplicação for apenas de valores visuais, compartilhar tokens; quando também houver estrutura comum real, avaliar um componente visual neutro e documentá-lo no Catálogo.
+- Alterar o layout da base compartilhada exige validar todos os consumidores reais e não pode modificar regras de domínio incidentalmente.
 
 ### Verificação automatizada de contraste
 
