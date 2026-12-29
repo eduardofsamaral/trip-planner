@@ -405,6 +405,10 @@ test("renders canonical Egypt data using the existing site design system", async
   const routeTrack = page.getByTestId("intercity-route");
   const routeBaseCards = routeTrack.locator(".trip-base");
   await expect(routeCarousel).toBeVisible();
+  await expect(routeTrack).toHaveAttribute("role", "region");
+  await expect(routeTrack).toHaveAttribute("aria-roledescription", "carrossel");
+  await expect(routeTrack).toHaveAttribute("tabindex", "0");
+  await expect(page.locator(".intercity-route-panel")).toHaveCount(0);
   await expect(routeBaseCards).toHaveCount(5);
   await expect(routeBaseCards.locator("h3")).toHaveText(["Cairo/Gizé", "Aswan", "Aswan → Luxor", "Luxor", "Cairo"]);
   const circuitRouteCard = routeTrack.locator('.trip-base[data-route-item="circuit"]');
