@@ -9,7 +9,7 @@
 }
 .intercity-transport__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--ds-semantic-space-md);
   align-items: stretch;
 }
@@ -18,13 +18,19 @@
   padding: var(--ds-semantic-space-md);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-md);
-  background: var(--ds-semantic-color-surface-card);
+  background: var(--ds-semantic-color-surface-subtle);
 }
 .intercity-transport-card .astro-transport-comparison {
   margin-block: 0;
 }
 .intercity-transport-card .astro-transport-comparison__header {
   margin-bottom: var(--ds-semantic-space-sm);
+}
+.intercity-transport-card .astro-transport-comparison__header h5 {
+  font-size: var(--ds-semantic-font-size-heading-card);
+}
+.intercity-transport-card .astro-transport-comparison__cards {
+  gap: var(--ds-semantic-space-sm);
 }
 .intercity-transport-card__notes {
   margin: var(--ds-semantic-space-sm) 0 0;
@@ -33,4 +39,14 @@
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-sm);
   line-height: var(--ds-semantic-line-height-body);
+}
+@media (max-width: 1100px) {
+  .intercity-transport__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 760px) {
+  .intercity-transport__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

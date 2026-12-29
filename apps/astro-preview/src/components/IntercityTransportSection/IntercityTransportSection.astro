@@ -62,6 +62,7 @@ const { groups } = Astro.props as { groups: Group[] };
             title={`${group.origin} → ${group.destination}`}
             titleLevel="h5"
             includeAdvancedCriteria={true}
+            presentation="cards"
             ariaLabel={`Comparação de transporte: ${group.origin} para ${group.destination}`}
             options={group.options}
           />

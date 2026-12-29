@@ -11,34 +11,249 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--ds-semantic-space-md);
-  align-items: stretch;
+  align-items: start;
 }
 .international-flights__leg {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-semantic-space-md);
+  min-width: 0;
+  padding: var(--ds-semantic-space-md);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-md);
+  background: var(--ds-semantic-color-surface-subtle);
+}
+.international-flights__leg-header {
+  display: grid;
+  gap: var(--ds-semantic-space-xs);
+}
+.international-flights__eyebrow {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-bold);
+}
+.international-flights__leg-header h5 {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-heading-card);
+  line-height: var(--ds-semantic-line-height-heading);
+}
+.international-flights__airports,
+.international-flights__context {
+  margin: 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.international-flights__options {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--ds-semantic-space-sm);
+}
+.international-flight-option {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ds-semantic-space-sm);
   min-width: 0;
   padding: var(--ds-semantic-space-md);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-md);
   background: var(--ds-semantic-color-surface-card);
 }
-.international-flights__leg .astro-transport-comparison {
-  margin-block: 0;
+.international-flight-option--preferred {
+  border-color: var(--ds-semantic-color-border-strong);
+  background: var(--ds-semantic-color-surface-success);
 }
-.international-flights__leg .astro-transport-comparison__header {
-  margin-bottom: var(--ds-semantic-space-sm);
+.international-flight-option--low-priority {
+  background: var(--ds-semantic-color-surface-card);
 }
-.international-flights__notes,
-.international-flights__logistics {
-  margin: var(--ds-semantic-space-sm) 0 0;
+.international-flight-option__route {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ds-semantic-space-xs);
+  min-width: 0;
+  color: var(--ds-semantic-color-text-primary);
+}
+.international-flight-option__airport {
+  font-size: var(--ds-semantic-font-size-sm);
+  font-weight: var(--ds-semantic-font-weight-bold);
+}
+.international-flight-option__plane {
+  flex: 0 0 auto;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+}
+.international-flight-option__route-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+.international-flight-option__operator {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.international-flight-option__duration {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--ds-semantic-space-xs);
+  margin: 0;
+}
+.international-flight-option__duration strong {
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-heading-card);
+  line-height: var(--ds-semantic-line-height-heading);
+}
+.international-flight-option__duration span {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+.international-flight-option__description {
+  margin: 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.international-flight-option__cost {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+}
+.international-flight-option__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ds-semantic-space-xs);
+  margin-top: auto;
+}
+.international-flight-option__badge,
+.international-flight-option__booking,
+.international-flights__support-badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-pill);
+  background: var(--ds-semantic-color-surface-subtle);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  line-height: var(--ds-semantic-line-height-compact);
+}
+.international-flight-option__badge--preferred {
+  border-color: var(--ds-semantic-color-border-strong);
+  background: var(--ds-semantic-color-surface-card);
+  color: var(--ds-semantic-color-text-primary);
+}
+.international-flight-option__booking {
+  font-weight: var(--ds-semantic-font-weight-normal);
+}
+.international-flight-option__details {
+  padding-top: var(--ds-semantic-space-xs);
+  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+}
+.international-flight-option__details summary {
+  width: fit-content;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  cursor: pointer;
+}
+.international-flight-option__details summary:focus-visible {
+  outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
+  outline-offset: var(--ds-semantic-focus-offset);
+}
+.international-flight-option__details p {
+  margin: var(--ds-semantic-space-xs) 0 0;
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs);
   line-height: var(--ds-semantic-line-height-body);
 }
-.international-flights__logistics {
-  padding-top: var(--ds-semantic-space-sm);
-  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+.international-flight-option__details strong {
+  color: var(--ds-semantic-color-text-primary);
+}
+.international-flight-option__sources {
+  margin: var(--ds-semantic-space-xs) 0 0;
+  padding-inline-start: var(--ds-semantic-space-md);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+.international-flight-option__sources a {
+  color: var(--ds-semantic-color-text-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+.international-flights__support {
+  display: grid;
+  gap: var(--ds-semantic-space-sm);
+  margin-top: var(--ds-semantic-space-xs);
+}
+.international-flights__support h6 {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.international-flights__airport-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ds-semantic-space-sm);
+}
+.international-flights__airport-card {
+  display: grid;
+  align-content: start;
+  gap: var(--ds-semantic-space-xs);
+  min-width: 0;
+  padding: var(--ds-semantic-space-sm);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-md);
+  background: var(--ds-semantic-color-surface-card);
+}
+.international-flights__airport-heading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-semantic-space-2xs);
+  align-items: baseline;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+}
+.international-flights__airport-heading span {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+.international-flights__airport-card p {
+  margin: 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.international-flights__bullet-list {
+  display: grid;
+  gap: var(--ds-semantic-space-xs);
+  margin: 0;
+  padding-inline-start: var(--ds-semantic-space-lg);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
 }
 @media (max-width: 900px) {
   .international-flights__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .international-flights__airport-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }

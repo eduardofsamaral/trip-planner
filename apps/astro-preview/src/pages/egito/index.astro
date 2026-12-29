@@ -568,6 +568,26 @@ const transportOptionGroups = domainRecords
       destinationCode: destination?.code,
       destinationAirport: destination?.airport,
       notes: typeof record.notes === "string" ? record.notes : undefined,
+      supportingSections: Array.isArray(record.supporting_sections)
+        ? record.supporting_sections.map((section) => {
+            const item = section as Record<string, unknown>;
+            return {
+              id: String(item.id),
+              title: String(item.title),
+              presentation: item.presentation === "cards" ? "cards" : "bullets",
+              items: (Array.isArray(item.items) ? item.items : []).map((rawItem) => {
+                const support = rawItem as Record<string, unknown>;
+                return {
+                  id: String(support.id),
+                  title: typeof support.title === "string" ? support.title : undefined,
+                  code: typeof support.code === "string" ? support.code : undefined,
+                  description: String(support.description),
+                  badge: typeof support.badge === "string" ? support.badge : undefined,
+                };
+              }),
+            };
+          })
+        : [],
       options,
     };
   });

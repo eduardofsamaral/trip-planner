@@ -80,6 +80,31 @@ records:
       - { scope: trip, type: Evidence, id: egypt-2027:evidence:rec-cai-flight-network-dec-2026 }
       - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-international-flight-comparison-dec-2026 }
     notes: Amostras de datas próximas; não são horários, tarifas ou disponibilidade confirmados para 23/02/2027.
+    supporting_sections:
+      - id: arrival-airports
+        title: Aeroporto de chegada — comparar antes de emitir
+        presentation: cards
+        items:
+          - id: cairo-international
+            title: Cairo International
+            code: CAI
+            badge: Principal
+            description: Aeroporto de referência para a rota internacional e para a conexão doméstica posterior. Avaliar horário de chegada, preço e traslado até a hospedagem em Cairo/Gizé.
+          - id: sphinx-international
+            title: Sphinx International
+            code: SPX
+            badge: Sem rota comparável
+            description: Não foi identificada rota internacional REC–SPX comparável na pesquisa. Manter como alternativa somente se surgir voo conveniente e se a localização da hospedagem e o acesso a Gizé forem favoráveis.
+      - id: arrival-logistics
+        title: Logística de chegada
+        presentation: bullets
+        items:
+          - id: protected-ticket
+            description: Preferir emissão única REC–CAI, conexão protegida em Madri e bagagem etiquetada até o destino final. Confirmar operador de cada segmento e tempo mínimo de conexão.
+          - id: transit-rules
+            description: Reconfirmar requisitos de trânsito e entrada para cada país de escala antes da emissão. Evitar conexões em países que exijam visto não disponível para os viajantes.
+          - id: cairo-transfer
+            description: Combinar transfer identificado e confirmar ponto de encontro, valor, pagamento e tempo real até a hospedagem; o trânsito pode alongar o trajeto entre CAI, Gizé e o centro do Cairo.
     options:
       - id: rec-mad-cai
         mode: flight
@@ -128,6 +153,17 @@ records:
     evidence_refs:
       - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-international-flight-comparison-dec-2026 }
     notes: Amostras de datas próximas; não são horários, tarifas ou disponibilidade confirmados para 09/03/2027.
+    supporting_sections:
+      - id: return-buffer
+        title: Margem antes do retorno
+        presentation: bullets
+        items:
+          - id: final-cairo-night
+            description: Manter a última noite em Cairo. O deslocamento Luxor → Cairo deve ocorrer com antecedência; não depender de conexão internacional no mesmo dia após um trecho longo ou excursão.
+          - id: door-to-door-margin
+            description: Comparar duração porta a porta, espera em cada escala, terminais, bagagem, custo final e horário de chegada a Recife — não apenas o tempo de voo.
+          - id: connection-protection
+            description: Exigir bilhete único e conexão protegida. Não aceitar self-transfer ou bilhetes separados sem margem e proteção adequadas.
     options:
       - id: cai-mad-rec
         mode: flight

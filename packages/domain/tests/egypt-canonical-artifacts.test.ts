@@ -97,6 +97,15 @@ describe("Egypt committed canonical artifacts", () => {
       "egypt-2027:transport-option-group:aswan-luxor",
     ]));
     expect(transportGroups).toHaveLength(5);
+    const outboundFlights = transportGroups.find((record) => record.id === "egypt-2027:transport-option-group:international-outbound");
+    const returnFlights = transportGroups.find((record) => record.id === "egypt-2027:transport-option-group:international-return");
+    expect(outboundFlights?.supporting_sections).toEqual(expect.arrayContaining([
+      expect.objectContaining({ id: "arrival-airports", presentation: "cards" }),
+      expect.objectContaining({ id: "arrival-logistics", presentation: "bullets" }),
+    ]));
+    expect(returnFlights?.supporting_sections).toEqual(expect.arrayContaining([
+      expect.objectContaining({ id: "return-buffer", presentation: "bullets" }),
+    ]));
     for (const group of transportGroups) {
       for (const option of group.options as Array<Record<string, unknown>>) {
         expect(option.booking_status).toBe("not_booked");

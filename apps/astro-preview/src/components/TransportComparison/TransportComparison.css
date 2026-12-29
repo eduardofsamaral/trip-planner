@@ -190,3 +190,149 @@
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
+
+.astro-transport-comparison__cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--ds-semantic-space-sm);
+}
+.astro-transport-option-card {
+  display: grid;
+  align-content: start;
+  gap: var(--ds-semantic-space-sm);
+  min-width: 0;
+  padding: var(--ds-semantic-space-md);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-md);
+  background: var(--ds-semantic-color-surface-card);
+}
+.astro-transport-option-card--preferred {
+  border-color: var(--ds-semantic-color-border-strong);
+  background: var(--ds-semantic-color-surface-success);
+}
+.astro-transport-option-card--low-priority {
+  background: var(--ds-semantic-color-surface-subtle);
+}
+.astro-transport-option-card__heading {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: var(--ds-semantic-space-sm);
+  align-items: start;
+}
+.astro-transport-option-card__icon {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--ds-semantic-radius-md);
+  background: var(--ds-semantic-color-surface-subtle);
+  font-size: var(--ds-semantic-font-size-lg);
+}
+.astro-transport-option-card__identity {
+  display: grid;
+  gap: var(--ds-semantic-space-2xs);
+  min-width: 0;
+}
+.astro-transport-option-card__identity strong {
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+}
+.astro-transport-option-card__identity span {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.astro-transport-option-card__status {
+  display: inline-flex;
+  width: fit-content;
+  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-pill);
+  background: var(--ds-semantic-color-surface-subtle);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  line-height: var(--ds-semantic-line-height-compact);
+  white-space: nowrap;
+}
+.astro-transport-option-card__status--preferred {
+  color: var(--ds-semantic-color-text-primary);
+  background: var(--ds-semantic-color-surface-card);
+}
+.astro-transport-option-card__route {
+  margin: 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.astro-transport-option-card__metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ds-semantic-space-xs);
+  margin: 0;
+}
+.astro-transport-option-card__metrics > div {
+  min-width: 0;
+  padding: var(--ds-semantic-space-sm);
+  border-radius: var(--ds-semantic-radius-sm);
+  background: var(--ds-semantic-color-surface-subtle);
+}
+.astro-transport-option-card__metrics dt {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+.astro-transport-option-card__metrics dd {
+  margin: var(--ds-semantic-space-2xs) 0 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+  font-weight: var(--ds-semantic-font-weight-bold);
+  line-height: var(--ds-semantic-line-height-body);
+  overflow-wrap: anywhere;
+}
+.astro-transport-option-card__description,
+.astro-transport-option-card__when,
+.astro-transport-option-card__cost-note {
+  margin: 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.astro-transport-option-card__when strong {
+  color: var(--ds-semantic-color-text-primary);
+}
+.astro-transport-option-card__booking {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+}
+.astro-transport-option-card__details {
+  padding-top: var(--ds-semantic-space-xs);
+  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+}
+.astro-transport-option-card__details summary {
+  width: fit-content;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+  cursor: pointer;
+}
+.astro-transport-option-card__details summary:focus-visible {
+  outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
+  outline-offset: var(--ds-semantic-focus-offset);
+}
+.astro-transport-option-card__details p {
+  margin: var(--ds-semantic-space-xs) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.astro-transport-option-card__sources {
+  margin: var(--ds-semantic-space-xs) 0 0;
+  padding-inline-start: var(--ds-semantic-space-md);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+.astro-transport-option-card__sources a {
+  color: var(--ds-semantic-color-text-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
