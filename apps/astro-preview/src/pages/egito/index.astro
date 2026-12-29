@@ -890,6 +890,7 @@ const transportModeLabel = (value?: string) =>
               {cityBasePanels.map((base, index) => {
                 const tabId = base.id.split(":").pop();
                 return (
+                  <>
                   <section
                     class="trip-city-section tabs__panel"
                     role="tabpanel"
@@ -1024,9 +1025,7 @@ const transportModeLabel = (value?: string) =>
                       </div>
                     )}
                   </section>
-                );
-              })}
-              {itineraryCircuits.map((circuit, index) => (
+                  {itineraryCircuits.filter((circuit) => routeStages.some((stage) => stage.groupId === circuit.id && stage.from.id === base.places[0]?.id)).map((circuit, index) => (
                 <section
                   class="trip-city-section tabs__panel"
                   role="tabpanel"
@@ -1064,6 +1063,10 @@ const transportModeLabel = (value?: string) =>
                             <dd>{fact.value}</dd>
                           </div>
                         ))}
+
+                  </>
+                );
+              })}
                       </dl>
                     )}
                     {circuitTransportLeg?.operationalAlert && (
