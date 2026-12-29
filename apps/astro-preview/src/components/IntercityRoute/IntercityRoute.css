@@ -196,12 +196,6 @@
   line-height: var(--ds-semantic-line-height-tight);
 }
 
-@media (max-width: 30rem) {
-  .trip-bases--route--carousel .trip-base__transfer-facts {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
 .trip-bases--route--carousel .trip-base__transfer small {
   padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
