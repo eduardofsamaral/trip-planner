@@ -38,109 +38,91 @@ for (const item of items) {
   cards.push({ ...item, incomingTransfer: pendingTransfer } as DisplayRouteItem);
   pendingTransfer = undefined;
 }
+const transferDuration = (transfer?: RouteItem) =>
+  transfer?.facts?.find((fact) => fact.label === "Duração porta a porta") ??
+  transfer?.facts?.find((fact) => fact.label === "Duração do trecho");
+const transferSubtitle = (transfer?: RouteItem) => {
+  const mode = transfer?.facts?.find((fact) => fact.label === "Modalidade")?.value;
+  return [mode, transfer?.status].filter(Boolean).join(" · ");
+};
 ---
 
-<div class="intercity-route-carousel" data-carousel="intercity">
+<section class="intercity-route-panel" data-testid="intercity-route-panel">
   <div
     class="trip-bases trip-bases--route"
     role="region"
-    aria-roledescription="carrossel"
     aria-label={label}
-    tabindex="0"
     data-testid="intercity-route"
   >
-    {cards.map((item) => (
-      <article
-        class:list={[
-          "trip-base",
-          item.kind === "circuit" && "trip-base--circuit",
-          item.kind === "connection" && "trip-base--connection",
-        ]}
-        data-route-item={item.kind}
-        data-route-id={item.id}
-      >
-        <div class="trip-base__topline">
-          <span class="trip-base__nights">{item.meta}</span>
-          {item.icon && (
-            <span
-              class="trip-base__icon"
-              role="img"
-              aria-label={item.kind === "circuit" ? "Circuito itinerante" : "Perfil da etapa"}
-            >
-              {item.icon}
-            </span>
-          )}
-        </div>
-        <h3>{item.title}</h3>
-        {item.description && <p>{item.description}</p>}
-        {item.incomingTransfer && (
-          <footer class="trip-base__transfer" data-testid="route-transfer-caption">
-            <span class="trip-base__transfer-label">Deslocamento</span>
-            <strong>
-              {item.incomingTransfer.icon && (
-                <span class="trip-base__transfer-icon" aria-hidden="true">
-                  {item.incomingTransfer.icon}
+    {cards.map((item, index) => {
+      const outgoingTransfer = cards[index + 1]?.incomingTransfer;
+      const duration = transferDuration(outgoingTransfer);
+      return (
+        <div class="trip-route-stage" data-route-stage={item.kind} data-route-id={item.id}>
+          <article
+            class:list={[
+              "trip-base",
+              item.kind === "circuit" && "trip-base--circuit",
+              item.kind === "connection" && "trip-base--connection",
+            ]}
+            data-route-item={item.kind}
+            data-route-id={item.id}
+          >
+            <header class="trip-base__heading">
+              <h3>{item.title}</h3>
+              {item.meta && <span class="trip-base__nights">{item.meta}</span>}
+              {item.icon && (
+                <span
+                  class="trip-base__icon"
+                  role="img"
+                  aria-label={item.kind === "circuit" ? "Circuito itinerante" : "Perfil da etapa"}
+                >
+                  {item.icon}
                 </span>
               )}
-              {item.incomingTransfer.route ?? item.incomingTransfer.title}
-            </strong>
-            {item.incomingTransfer.detail && <span>{item.incomingTransfer.detail}</span>}
-            {item.incomingTransfer.facts && item.incomingTransfer.facts.length > 0 && (
-              <dl class="trip-base__transfer-facts">
-                {item.incomingTransfer.facts.map((fact) => (
-                  <div>
-                    <dt>{fact.label}</dt>
-                    <dd>{fact.value}</dd>
-                  </div>
-                ))}
-              </dl>
-            )}
-            {item.incomingTransfer.status && <small>{item.incomingTransfer.status}</small>}
-            {item.incomingTransfer.evidenceStatus && (
-              <small class="trip-base__transfer-evidence">
-                {item.incomingTransfer.evidenceStatus}
-              </small>
-            )}
-            {item.incomingTransfer.alert && (
-              <p class="trip-base__transfer-alert" role="note">
-                {item.incomingTransfer.alert}
-              </p>
-            )}
-          </footer>
-        )}
-      </article>
-    ))}
+            </header>
+            {item.description && <p>{item.description}</p>}
+          </article>
+          {outgoingTransfer && (
+            <div class="trip-route-transfer" data-testid="route-transfer-caption">
+              <div class="trip-route-transfer__heading">
+                <div class="trip-route-transfer__identity">
+                  {outgoingTransfer.icon && (
+                    <span class="trip-route-transfer__icon" aria-hidden="true">
+                      {outgoingTransfer.icon}
+                    </span>
+                  )}
+                  <strong>{outgoingTransfer.route ?? outgoingTransfer.title}</strong>
+                </div>
+                {duration && <strong class="trip-route-transfer__duration">{duration.value}</strong>}
+              </div>
+              {transferSubtitle(outgoingTransfer) && (
+                <p class="trip-route-transfer__subtitle">{transferSubtitle(outgoingTransfer)}</p>
+              )}
+              {outgoingTransfer.facts && outgoingTransfer.facts.some(
+                (fact) => fact.label !== "Modalidade" && fact.label !== "Duração porta a porta" && fact.label !== "Duração do trecho"
+              ) && (
+                <dl class="trip-route-transfer__facts">
+                  {outgoingTransfer.facts
+                    .filter((fact) => fact.label !== "Modalidade" && fact.label !== "Duração porta a porta" && fact.label !== "Duração do trecho")
+                    .map((fact) => (
+                      <div>
+                        <dt>{fact.label}</dt>
+                        <dd>{fact.value}</dd>
+                      </div>
+                    ))}
+                </dl>
+              )}
+              {outgoingTransfer.evidenceStatus && (
+                <small class="trip-route-transfer__evidence">{outgoingTransfer.evidenceStatus}</small>
+              )}
+              {outgoingTransfer.alert && (
+                <p class="trip-route-transfer__alert" role="note">{outgoingTransfer.alert}</p>
+              )}
+            </div>
+          )}
+        </div>
+      );
+    })}
   </div>
-  <nav class="horizontal-carousel-controls" aria-label="Navegação dos deslocamentos">
-    <button type="button" data-carousel-prev aria-label="Etapa anterior" disabled>
-      ‹
-    </button>
-    <button type="button" data-carousel-next aria-label="Próxima etapa">
-      ›
-    </button>
-  </nav>
-</div>
-
-<script>
-  document.querySelectorAll<HTMLElement>('[data-carousel="intercity"]').forEach((carousel) => {
-    const track = carousel.querySelector<HTMLElement>('[data-testid="intercity-route"]');
-    const previous = carousel.querySelector<HTMLButtonElement>("[data-carousel-prev]");
-    const next = carousel.querySelector<HTMLButtonElement>("[data-carousel-next]");
-    if (!track || !previous || !next) return;
-    const update = () => {
-      const max = track.scrollWidth - track.clientWidth;
-      previous.disabled = track.scrollLeft <= 1;
-      next.disabled = track.scrollLeft >= max - 1;
-      carousel.classList.toggle("is-scrollable", max > 1);
-    };
-    previous.addEventListener("click", () =>
-      track.scrollBy({ left: -track.clientWidth * 0.8, behavior: "smooth" }),
-    );
-    next.addEventListener("click", () =>
-      track.scrollBy({ left: track.clientWidth * 0.8, behavior: "smooth" }),
-    );
-    track.addEventListener("scroll", update, { passive: true });
-    new ResizeObserver(update).observe(track);
-    update();
-  });
-</script>
+</section>
