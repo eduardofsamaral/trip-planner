@@ -7,6 +7,7 @@ import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 import TripGallery from "../../components/TripGallery/TripGallery.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
+import RegionSection from "../../components/RegionSection/RegionSection.astro";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } =
@@ -48,8 +49,18 @@ const cityBasePanels = bases.map((base) => {
             (ref.type === "Place" && ref.id === basePlaceId),
         ),
     ) ?? editorialItems.find((item) => item.type === "CityEditorial" && item.title === base.title);
+  const regions = editorialItems.filter(
+    (item) =>
+      item.type === "RegionEditorial" &&
+      refsOf(item).some((ref) => ref.type === "VisitGroup" && ref.id === base.id),
+  );
   const localItems = editorialItems.filter((item) => {
-    if (item === city || item.type === "CityEditorial" || item.type === "FoodEditorial")
+    if (
+      item === city ||
+      item.type === "CityEditorial" ||
+      item.type === "FoodEditorial" ||
+      item.type === "RegionEditorial"
+    )
       return false;
     const refs = refsOf(item);
     const placeRefs = refs.filter((ref) => ref.type === "Place");
@@ -70,7 +81,7 @@ const cityBasePanels = bases.map((base) => {
     }
     return true;
   });
-  return { ...base, editorialItems: [...(city ? [city] : []), ...localItems] };
+  return { ...base, editorialItems: [...(city ? [city] : []), ...localItems], regions };
 });
 const circuitEditorialItems = editorialItems.filter(
   (item) =>
@@ -486,6 +497,24 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
                     compactCityHeader={true}
                   />
                 </div>
+              )}
+              {base.regions.length > 0 && (
+                <RegionSection
+                  title="Bairros e regiões para hospedagem"
+                  ariaLabel={`Bairros e regiões para hospedagem em ${base.title}`}
+                  regions={base.regions.map((region) => ({
+                    id: region.id,
+                    name: region.title,
+                    role: region.role,
+                    area: region.area,
+                    profile: region.profile,
+                    summary: region.summary,
+                    access: region.access,
+                    convenience: region.convenience,
+                    tradeoff: region.tradeoff,
+                    details: region.details,
+                  }))}
+                />
               )}
               {excursionCardItems.some((item) => item.originId === base.places[0]?.id) && (
                 <ExcursionCards
