@@ -560,3 +560,26 @@ records:
     caption: Teto astronômico do Templo de Hathor
     alt: Detalhes pintados do teto astronômico do Templo de Hathor em Dendera
     visibility: public
+  - id: egypt-2027:media-asset:memphis
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Memphis%20open%20air%20museum-Ramses%20II.png?width=960
+    media_type: image
+    credit: 陳寅恪 · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Memphis_open_air_museum-Ramses_II.png
+    alt_default: Colossal estátua de Ramsés II no museu a céu aberto de Mênfis, em Mit Rahina
+  - id: egypt-2027:media-usage:memphis
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: egypt-2027:media-asset:memphis
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:memphis-mit-rahina
+    role: hero
+    position: 0
+    caption: Estátua colossal de Ramsés II no museu a céu aberto de Mênfis
+    alt: Estátua colossal de Ramsés II no museu a céu aberto de Mênfis, em Mit Rahina
+    visibility: public

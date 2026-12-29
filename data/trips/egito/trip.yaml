@@ -137,8 +137,8 @@ records:
       - sequence: 1
         item_ref:
           scope: trip
-          type: Activity
-          id: egypt-2027:activity:day-05
+          type: Excursion
+          id: egypt-2027:excursion:saqqara-memphis
   - id: egypt-2027:day:06
     type: DayPlan
     day_number: 6
@@ -314,10 +314,14 @@ records:
     places:
       - scope: shared
         type: Place
-        id: place:other:saqqara-e-menfis
+        id: place:attraction:saqqara-necropolis
     status_state: primary
     duration_label: Dia inteiro
-    notes: Circuito arqueológico ao sul da capital, com retorno à mesma hospedagem.
+    notes: Circuito arqueológico desde Cairo/Gizé, com sequência Saqqara → Mênfis (Mit Rahina) e retorno à mesma hospedagem. Os sítios mantêm fichas, ingressos e evidências independentes. Dahshur não está incluída.
+    stage_refs:
+      - scope: trip
+        type: Excursion
+        id: egypt-2027:excursion:saqqara-memphis
     parent_group:
       scope: trip
       type: VisitGroup
@@ -371,5 +375,22 @@ records:
     transport_mode: car
     travel_hours_each_way: 1.5
     effective_visit_hours: 2
+    overnight_count: 0
+    certainty: suggestion
+  - id: egypt-2027:excursion:saqqara-memphis
+    type: Excursion
+    title: Saqqara e Mênfis desde Cairo/Gizé
+    departure_base:
+      scope: shared
+      type: Place
+      id: place:city:cairo-giza
+    destinations:
+      - scope: shared
+        type: Place
+        id: place:attraction:saqqara-necropolis
+      - scope: shared
+        type: Place
+        id: place:attraction:memphis-mit-rahina
+    transport_mode: car
     overnight_count: 0
     certainty: suggestion
