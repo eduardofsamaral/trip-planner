@@ -6,7 +6,7 @@ permalink: /metodo/hospedagem/
 
 # Skill — Guia de Hospedagem por Cidade
 
-**Versão:** 3.8  
+**Versão:** 3.9  
 **Finalidade:** pesquisar, comparar e recomendar bairros, regiões e estabelecimentos de hospedagem, considerando localização, conforto, segurança, logística, preço total, condições e disponibilidade verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma viagem. Não pressupõe roteiro, reserva ou preferência por uma plataforma específica.
@@ -378,6 +378,20 @@ Regras:
 8. Quando houver tarifas observadas para blocos separados (por exemplo, estadia inicial e noite final), identificar cada período, número de noites e valor separadamente. Não somar os blocos nem sugerir estadia contínua; declarar que são cotações independentes e validar a unidade de cada uma.
 9. Se a síntese visual destacar apenas parte do inventário, declarar o critério de inclusão e explicar por que os demais imóveis permanecem somente como comparadores ou evidências de tabela.
 10. Em tabelas de evidências, reduzir repetições por meio de uma nota comum para pendências compartilhadas; manter em cada linha os dados específicos, o link direto e a principal validação pendente.
+
+## 9.2 Apresentação dos cards de hospedagem no Astro
+
+Na publicação Astro, `StayCard` é um componente semântico de hospedagem composto pela base visual `ComparisonCard`, compartilhada com `RegionCard`. A base visual não substitui nem absorve o contrato de hospedagem.
+
+- Reutilizar a mesma moldura, área de mídia, hierarquia externa, largura, altura de referência, superfície, borda e espaçamento dos cards de bairros.
+- Manter no `StayCard` o nome da propriedade, localização, prioridade de pesquisa, resumo de adequação e disclosure de preço, condições e detalhes.
+- Preservar integralmente as distinções entre prioridade, evidência, cotação, elegibilidade, disponibilidade, seleção e reserva. A composição visual não altera nenhum estado ou decisão.
+- O disclosure permanece acessível e mantém todas as informações de preço, unidade, privacidade, condições, fontes e pendências já fornecidas pelo registro.
+- As propriedades de uma mesma cidade-base são apresentadas em carrossel horizontal próprio, com rolagem por gesto/trackpad, teclado, snap previsível e controles acessíveis quando houver conteúdo além da área visível. Em telas estreitas, manter cartões legíveis e impedir overflow da página.
+- A ordem vem da prioridade explícita já definida pelo domínio; o renderer não infere nem modifica classificação. Não criar cards ou dados para preencher a coleção.
+- `ComparisonCard` fornece apenas a estrutura visual e slots. `StayCard` mantém conteúdo, estados e regras semânticas; `StaySection` organiza a coleção. Não reutilizar o componente de região como card de hospedagem.
+
+A implementação Astro vigente fica em `apps/astro-preview/src/components/Stay`, `StaySection` e `ComparisonCard`. As instruções de `trip/stay-card.html` continuam aplicáveis exclusivamente ao renderer Liquid legado até seu corte autorizado.
 
 ## 10. Shortlist e recomendação final
 

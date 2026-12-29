@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 3.4  
+**Versão:** 3.5  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -106,6 +106,17 @@ Não criar token para valor isolado que represente geometria estrutural, como la
 ### 3.5 Componentes e padrões
 
 Componentes devem consumir tokens semânticos e, quando justificado, tokens próprios. A estrutura, os dados e as regras de domínio continuam independentes quando sua função for diferente.
+
+### 3.6 Componentes visuais compartilhados e componentes de domínio
+
+Quando dois ou mais domínios precisarem da mesma estrutura visual, extrair somente a moldura e os slots estáveis para um componente visual neutro. O componente de domínio continua responsável por interpretar seus dados, mapear estados, fornecer rótulos, ordenar opções e compor conteúdo específico.
+
+- A abstração visual pode compartilhar superfície, mídia, hierarquia externa, espaçamento e pontos de composição; não deve receber condicionais para distinguir domínios.
+- Componentes semânticos mantêm APIs e folhas CSS próprias, usando slots para projetar conteúdo já resolvido.
+- Coleções e carrosséis permanecem responsabilidades dos componentes de seção; não pertencem à moldura individual.
+- Não confundir componentes visuais compartilhados com componentes de domínio já existentes, como `EntityCard`. Uma nova abstração deve resolver duplicação estrutural concreta sem substituir contratos específicos.
+- Alterações na base visual exigem validar todos os consumidores reais, a geometria comum, a semântica de cada domínio, os estados, o disclosure e a responsividade.
+- Usar tokens semânticos existentes. Não criar tokens para dimensões estruturais particulares da mídia ou do card.
 
 ## 4. Nomenclatura e organização
 

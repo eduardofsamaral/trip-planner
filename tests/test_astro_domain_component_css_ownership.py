@@ -194,7 +194,10 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
 
         self.assertIn('import "./RegionCard.css";', region_card)
         self.assertIn('import "./RegionSection.css";', region_section)
-        self.assertIn(".astro-region-card {", region_card_css)
+        self.assertIn('import ComparisonCard from "../ComparisonCard/ComparisonCard.astro";', region_card)
+        self.assertIn("<ComparisonCard", region_card)
+        comparison_css = (ASTRO / "components/ComparisonCard/ComparisonCard.css").read_text(encoding="utf-8")
+        self.assertIn(".comparison-card {", comparison_css)
         self.assertIn(".astro-region-card__details {", region_card_css)
         self.assertIn(".astro-region-card__figure img,", region_card_css)
         self.assertIn(".astro-region-card__figure figcaption {", region_card_css)
@@ -283,10 +286,12 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
             self.assertIn('import InfoSection from "../InfoSection/InfoSection.astro";', source)
             self.assertIn("<InfoSection ", source)
 
-        for component in ("Restaurant", "Stay"):
-            source = (ASTRO / f"components/{component}/{component}.astro").read_text(encoding="utf-8")
-            self.assertIn('import EntityCard from "../EntityCard/EntityCard.astro";', source)
-            self.assertIn("<EntityCard\n", source)
+        source = (ASTRO / "components/Restaurant/Restaurant.astro").read_text(encoding="utf-8")
+        self.assertIn('import EntityCard from "../EntityCard/EntityCard.astro";', source)
+        self.assertIn("<EntityCard\n", source)
+        stay = (ASTRO / "components/Stay/Stay.astro").read_text(encoding="utf-8")
+        self.assertIn('import ComparisonCard from "../ComparisonCard/ComparisonCard.astro";', stay)
+        self.assertIn("<ComparisonCard", stay)
 
         self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\s*\.info-section(?:[-_\s:.#>]|$)")
         self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\s*\.entity-card(?:[-_\s:.#>]|$)")

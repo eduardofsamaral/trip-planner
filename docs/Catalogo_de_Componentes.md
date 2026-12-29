@@ -6,7 +6,7 @@ permalink: /metodo/catalogo-de-componentes/
 
 # Catálogo de Componentes do Planejador de Viagens
 
-**Versão:** 4.8  
+**Versão:** 4.9  
 **Projeto:** Planejador de Viagens  
 **Documento relacionado:** [Skill — Sistema de Design](./Skill_Sistema_de_Design.md)
 
@@ -84,12 +84,12 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Tokens:** tokens semânticos de tipografia, superfície, borda, raio, espaçamento, `Chip`, alerta, mídia e foco.
 - **Estados/interação:** prioridade de pesquisa não é reserva; condições e restrições permanecem visíveis; detalhes secundários podem ser expansíveis.
 - **Responsividade/acessibilidade:** manter nome, condições e informações comparativas legíveis; fallback com proporção equivalente à imagem.
-- **Relações:** compõe `EntityCard`, `EntityHeader` e `InfoSection`, além de `Chip` quando pertinente. Comparação, preço, acomodação, privacidade e condições permanecem específicos da hospedagem.
+- **Relações:** no Astro, compõe `ComparisonCard` e `InfoSection`; no renderer Liquid legado, preserva `EntityCard` e os padrões existentes. Comparação, preço, acomodação, privacidade e condições permanecem específicos da hospedagem.
 - **Migração concluída:** os metadados compactos são compostos por `Chip` (`_includes/components/chip.html`); `StayCard` não usa mais uma variante de `Indicator`.
 
 #### EntityCard — moldura visual externa
 - **Natureza:** componente visual.
-- **Estado e referência:** implementado como classe compartilhada `.entity-card` em `_includes/trip/restaurant-card.html` e `_includes/trip/stay-card.html`, com estilos em `assets/main.scss`.
+- **Estado e referência:** preservado como moldura visual do renderer Liquid em `_includes/trip/restaurant-card.html` e `_includes/trip/stay-card.html`, com estilos em `assets/main.scss`; no Astro, Restaurant mantém `EntityCard`, enquanto Stay usa `ComparisonCard`.
 - **Finalidade/contexto:** fornecer a moldura externa comum dos cards de entidades, sem conhecer o tipo de entidade.
 - **Estrutura e hierarquia:** superfície, borda, raio, padding e composição externa. Não define cabeçalho, subseções, campos, estados de pesquisa ou conteúdo.
 - **Relações:** pode envolver componentes de domínio distintos, como `RestaurantCard` e `StayCard`, sem os unificar.
@@ -174,8 +174,19 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Responsividade/acessibilidade:** quebrar o texto principal em múltiplas linhas sem truncar informação; o ícone é decorativo e não substitui o texto acessível.
 - **Relações:** usado por `CardListItem`, `RestaurantCard` e `StayCard`; nunca substituir `Indicator`. Explicações, ressalvas e dados complementares permanecem nos campos próprios dos componentes de domínio.
 
+#### ComparisonCard — base visual de cards comparativos
+- **Natureza:** componente visual compartilhado.
+- **Implementação Astro:** `apps/astro-preview/src/components/ComparisonCard/ComparisonCard.astro` com CSS próprio em `ComparisonCard.css`.
+- **Finalidade/contexto:** fornecer a estrutura visual comum a cards comparativos de entidades territoriais e propriedades de hospedagem, sem interpretar dados ou estados desses domínios.
+- **Estrutura:** superfície, borda, raio, dimensão mínima, área de mídia, área de conteúdo e slots semânticos para identificação, título, resumo, conteúdo e detalhes.
+- **API:** `className`, `ariaLabel`, `testId` e `dataAttributes`; os slots recebem markup já resolvido pelo componente de domínio.
+- **Responsabilidades:** não cria rótulos, não ordena opções, não calcula prioridade, não interpreta disponibilidade e não conhece campos de região ou hospedagem. Não controla o carrossel da coleção.
+- **Tokens:** superfície, borda, raio, tipografia e espaçamento semânticos existentes. Dimensões e proporções estruturais permanecem no CSS do componente, sem criar tokens isolados.
+- **Responsividade/acessibilidade:** mídia e conteúdo preservam proporção e leitura; o componente de domínio fornece texto alternativo, semântica e controles próprios.
+- **Relações:** composto por `RegionCard` e `StayCard`; cada domínio mantém sua própria API, CSS complementar e componente de coleção.
+
 #### RegionCard — comparação de regiões
-- **Estado e referência:** legado preservado em `_includes/trip/region-card.html` e `assets/main.scss`; componente Astro implementado em `apps/astro-preview/src/components/RegionCard/RegionCard.astro` com CSS próprio em `RegionCard.css`. O contrato Astro usa a família `.astro-region-card*`; não compartilha os seletores Liquid `.region-card*`.
+- **Estado e referência:** legado preservado em `_includes/trip/region-card.html` e `assets/main.scss`; componente de domínio Astro implementado em `RegionCard.astro` e composto por `ComparisonCard`; os estilos específicos permanecem em `RegionCard.css`, sem compartilhar seletores Liquid `.region-card*`.
 - **Finalidade/contexto:** comparar regiões ou bairros como possíveis bases ou locais de visita.
 - **Estrutura e hierarquia:** identidade e papel da região; imagem opcional; fatos de acesso/posição, conveniência e limitações; detalhes complementares.
 - **Dados e variações:** `RegionEditorial` fornece título/nome, área, perfil, resumo, papel, acesso, conveniência, limitações, detalhes e referências tipadas de mídia/evidência. A imagem é opcional e nunca é inventada para preencher o card.

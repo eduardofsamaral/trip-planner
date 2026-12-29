@@ -1,0 +1,46 @@
+.comparison-card {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 36rem;
+  min-width: 0;
+  overflow: hidden;
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-lg);
+  background: var(--ds-semantic-color-surface-card);
+}
+
+.comparison-card__media {
+  flex: 0 0 10rem;
+  height: 10rem;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--ds-semantic-color-surface-soft);
+}
+
+.comparison-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  padding: var(--ds-semantic-space-md);
+}
+
+.comparison-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+@media (max-width: 520px) {
+  .comparison-card {
+    min-height: 34rem;
+  }
+
+  .comparison-card__media {
+    flex-basis: 8rem;
+    height: 8rem;
+  }
+}
