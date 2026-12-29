@@ -238,6 +238,11 @@ test("renders canonical Egypt data using the existing site design system", async
     .filter({ hasText: "Mênfis (Mit Rahina)" });
   await expect(saqqaraCard).toHaveCount(1);
   await expect(memphisCard).toHaveCount(1);
+  const localCairoAttractions = cairoPanel.getByTestId("city-attractions");
+  await expect(localCairoAttractions.getByTestId("editorial-card-AttractionEditorial")
+    .filter({ hasText: "Necrópole de Saqqara" })).toHaveCount(0);
+  await expect(localCairoAttractions.getByTestId("editorial-card-AttractionEditorial")
+    .filter({ hasText: "Mênfis (Mit Rahina)" })).toHaveCount(0);
   await expect(saqqaraCard.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Saqqara · 08h–16h");
   await expect(saqqaraCard.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Ramadan: horário reduzido");
   await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 600 · geral");
