@@ -1,0 +1,32 @@
+---
+import "./ComparisonCard.css";
+
+interface Props {
+  className?: string;
+  ariaLabel?: string;
+  testId?: string;
+  dataAttributes?: Record<string, string | number | boolean>;
+}
+
+const { className = "", ariaLabel, testId, dataAttributes = {} } = Astro.props;
+---
+
+<article
+  class:list={["comparison-card", className]}
+  aria-label={ariaLabel}
+  data-testid={testId}
+  {...dataAttributes}
+>
+  <div class="comparison-card__media">
+    <slot name="media" />
+  </div>
+  <div class="comparison-card__content">
+    <slot name="eyebrow" />
+    <slot name="heading" />
+    <slot name="summary" />
+    <div class="comparison-card__body">
+      <slot />
+    </div>
+    <slot name="details" />
+  </div>
+</article>
