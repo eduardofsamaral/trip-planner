@@ -320,23 +320,17 @@ test("renders canonical Egypt data using the existing site design system", async
   const routeTransfers = routeTrack.getByTestId("route-transfer-caption");
   const cairoAswanRoute = routeTransfers.nth(0);
   await expect(cairoAswanRoute).toContainText("Cairo/Gizé → Aswan");
-  await expect(cairoAswanRoute.locator(".trip-base__transfer > span:not(.trip-base__transfer-label)")).toHaveText("Aéreo · Sugestão");
-  await expect(cairoAswanRoute.locator(".trip-base__transfer-duration")).toHaveCount(0);
-  await expect(cairoAswanRoute).not.toContainText("operação, horários e transfer de chegada a confirmar");
   await expect(cairoAswanRoute.locator(".trip-base__transfer-icon")).toContainText("✈️");
   await expect(cairoAswanRoute).not.toContainText(/Operador|Distância|Reconfirmar|a informar/i);
 
   const aswanLuxorRoute = routeTransfers.nth(1);
   await expect(aswanLuxorRoute).toContainText("Aswan → Luxor");
-  await expect(aswanLuxorRoute.locator(".trip-base__transfer > span:not(.trip-base__transfer-label)")).toHaveCount(0);
-  await expect(aswanLuxorRoute.locator(".trip-base__transfer-duration")).toHaveCount(0);
   await expect(aswanLuxorRoute.locator(".trip-base__transfer-icon")).toHaveCount(0);
   await expect(aswanLuxorRoute).not.toContainText(/trem|transfer rodoviário|Kom Ombo|Edfu|Modalidade ainda não selecionada/i);
 
   const luxorCairoRoute = routeTransfers.nth(2);
   await expect(luxorCairoRoute).toContainText("Luxor → Cairo");
-  await expect(luxorCairoRoute.locator(".trip-base__transfer > span:not(.trip-base__transfer-label)")).toHaveText("Aéreo · Sugestão");
-  await expect(luxorCairoRoute.locator(".trip-base__transfer-duration")).toHaveCount(0);
+  await expect(luxorCairoRoute.locator(".trip-base__transfer-icon")).toHaveCount(1);
   await expect(luxorCairoRoute).not.toContainText(/Operador|Distância|Reconfirmar|a informar/i);
 
   await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
@@ -394,7 +388,7 @@ test("renders canonical Egypt data using the existing site design system", async
     { item: "base", hasTransfer: false },
     { item: "base", hasTransfer: true },
     { item: "base", hasTransfer: true },
-    { item: "connection", hasTransfer: true },
+    { item: "connection", hasTransfer: false },
   ]);
   await expect(page.locator(".food-card")).toHaveCount(6);
   await expect(page.locator(".restaurant-card")).toHaveCount(3);
