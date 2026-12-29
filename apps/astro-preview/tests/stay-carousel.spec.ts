@@ -36,10 +36,23 @@ test.describe("StaySection carousel", () => {
         bounds.x + bounds.width <= viewportBounds!.x + viewportBounds!.width + 1;
     };
 
+    const waitForScrollToSettle = async () => {
+      let previousPosition = Number.NaN;
+      let stableSamples = 0;
+      await expect.poll(async () => {
+        const currentPosition = await viewport.evaluate((element) => element.scrollLeft);
+        stableSamples =
+          Math.abs(currentPosition - previousPosition) < 1 ? stableSamples + 1 : 0;
+        previousPosition = currentPosition;
+        return stableSamples;
+      }).toBeGreaterThanOrEqual(2);
+    };
+
     for (let step = 0; step < 4 && !(await lastCardIsFullyVisible()); step += 1) {
       const before = await viewport.evaluate((element) => element.scrollLeft);
       await next.click();
       await expect.poll(() => viewport.evaluate((element) => element.scrollLeft)).toBeGreaterThan(before);
+      await waitForScrollToSettle();
     }
 
     expect(await lastCardIsFullyVisible()).toBe(true);
@@ -51,6 +64,7 @@ test.describe("StaySection carousel", () => {
       const before = await viewport.evaluate((element) => element.scrollLeft);
       await previous.click();
       await expect.poll(() => viewport.evaluate((element) => element.scrollLeft)).toBeLessThan(before);
+      await waitForScrollToSettle();
     }
     await expect(previous).toBeDisabled();
     await expect(cards.first()).toBeVisible();
