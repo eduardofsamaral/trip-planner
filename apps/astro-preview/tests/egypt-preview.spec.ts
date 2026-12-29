@@ -105,7 +105,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(cairoTransport.locator("[data-transport-option]")).toHaveCount(5);
   await expect(cairoTransport.getByText(/EGP 10–20/)).toBeVisible();
   await expect(cairoTransport.getByText(/por pessoa e viagem/)).toBeVisible();
-  await expect(transportTable.locator("tbody tr").first()).toContainText("Quando usar");
+  await expect(transportTable.locator("tbody tr").first().locator('td[data-label="Quando usar"]')).toContainText("Use para deslocamentos porta a porta");
   await expect(cairoTransport.getByText("Detalhes e cuidados", { exact: true }).first()).toBeVisible();
   await expect(transportTable.locator("tbody tr").first().locator("td[data-label]")).toHaveCount(5);
   await expect(cairoTransport.locator(".astro-transport-option__metrics")).toHaveCount(0);
