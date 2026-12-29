@@ -1160,6 +1160,18 @@ test("presents the Aswan–Luxor transfer consistently in circuit and intercity 
   const circuitCard = routeTransfer.locator("xpath=ancestor::article");
   await expect(circuitCard).toHaveAttribute("data-route-item", "circuit");
   await expect(circuitCard.locator("h3")).toHaveText("Aswan → Luxor");
+  await expect(circuitCard.locator(".trip-base__breadcrumb")).toHaveText(
+    "Aswan → Kom Ombo → Edfu → Luxor",
+  );
+  await expect(circuitCard.locator(".trip-base__content > p:not(.trip-base__breadcrumb)")).toHaveCount(0);
+  await expect(routeTransfer.locator(".trip-base__transfer-label")).toHaveText("Deslocamento");
+  const transferFacts = routeTransfer.locator(".trip-base__transfer-facts > div");
+  await expect(transferFacts).toHaveCount(5);
+  await expect(routeTransfer).toContainText("Modalidade");
+  await expect(routeTransfer).toContainText("Duração estimada com paradas");
+  await expect(routeTransfer).toContainText("Paradas");
+  await expect(routeTransfer).toContainText("Tempo de condução");
+  await expect(routeTransfer).toContainText("Distância rodoviária");
   await expect(routeTransfer).toContainText("Transfer privado rodoviário");
   await expect(routeTransfer).toContainText("Tempo de condução");
   await expect(routeTransfer).toContainText("4 h");

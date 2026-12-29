@@ -811,7 +811,6 @@ type IntercityRouteItem = {
   id: string;
   title: string;
   meta?: string;
-  description?: string;
   icon?: string;
   image?: ReturnType<typeof routeImageByMediaId>;
   route?: string;
@@ -827,7 +826,6 @@ type IntercityTransfer = {
   route?: string;
   icon?: string;
   facts?: Array<{ label: string; value: string }>;
-  compact?: boolean;
 };
 const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((group, index) => {
   const isConnection = group.groupType === "transit_connection";
@@ -862,7 +860,6 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
     route,
     ...(leg?.modeIcon ? { icon: leg.modeIcon } : {}),
     ...(leg?.facts.length ? { facts: leg.facts } : {}),
-    ...(stage.groupId ? { compact: true } : {}),
   };
   if (stage.groupId) {
     const circuit = itineraryCircuits.find((item) => item.id === stage.groupId);
@@ -874,7 +871,6 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
           id: circuit.id,
           title: route,
           meta: "Circuito itinerante",
-          description: typeof circuit.description === "string" ? circuit.description : undefined,
           breadcrumb: typeof circuit.routeLabel === "string" ? circuit.routeLabel : undefined,
           icon: "🚐",
           image: routeImageByMediaId("egypt-2027:media-usage:aswan-luxor-circuit"),
