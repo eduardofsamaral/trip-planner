@@ -2,13 +2,37 @@
 import CircuitStop from "../CircuitStop/CircuitStop.astro";
 import CircuitTransportDetails from "../CircuitTransportDetails/CircuitTransportDetails.astro";
 import "./ItineraryCircuitPanel.css";
+type CircuitEvidence = {
+  id: string;
+  claim?: string;
+  notes?: string;
+  status?: string;
+  observedAt?: string;
+  sources: string[];
+};
+type CircuitAttraction = {
+  item: Record<string, any>;
+  images: Record<string, any>[];
+  priority?: Record<string, any>;
+  summary: string;
+  details: [string, unknown][];
+  sources: Array<{ label: string; url: string; status?: string; observedAt?: string }>;
+};
+type CircuitStop = {
+  id: string;
+  title: string;
+  notes?: string;
+  durationLabel?: string;
+  overnightCount?: number;
+  attractions: CircuitAttraction[];
+};
 interface Props {
-  circuit: Record<string, any>;
+  circuit: { id: string };
   origin: string;
   destination: string;
-  stops: Array<Record<string, any>>;
+  stops: CircuitStop[];
   transportLeg: Record<string, any>;
-  transportEvidence: Array<Record<string, any>>;
+  transportEvidence: CircuitEvidence[];
   budgetItems: Record<string, any>[];
 }
 const { circuit, origin, destination, stops, transportLeg, transportEvidence, budgetItems } =
