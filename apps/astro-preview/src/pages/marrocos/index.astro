@@ -92,8 +92,25 @@ const cityBasePanels = bases.map((base) => {
   return { ...base, editorialItems: [...(city ? [city] : []), ...localItems], regions };
 });
 const basePlaceIds = new Set(bases.flatMap((base) => base.places.map((place) => place.id)));
-const circuitStopPlaceIds = new Set(
+const directCircuitStopPlaceIds = new Set(
   (circuit?.places ?? []).filter((place) => !basePlaceIds.has(place.id)).map((place) => place.id),
+);
+const circuitStopPlaceIds = new Set([
+  ...directCircuitStopPlaceIds,
+  ...domainRecords
+    .filter((record) => record.type === "Place" && directCircuitStopPlaceIds.has(record.parent?.id ?? ""))
+    .map((record) => record.id),
+]);
+const circuitEditorialPlaceIdsByStop = Object.fromEntries(
+  [...directCircuitStopPlaceIds].map((placeId) => [
+    placeId,
+    [
+      placeId,
+      ...domainRecords
+        .filter((record) => record.type === "Place" && record.parent?.id === placeId)
+        .map((record) => record.id),
+    ],
+  ]),
 );
 const circuitEditorialItems = editorialItems.filter(
   (item) =>
@@ -598,6 +615,7 @@ const cultureSafetyTopics = domainRecords
                       durationLabel={circuit.durationLabel}
                       places={circuit.places}
                       basePlaceIds={[...basePlaceIds]}
+                      editorialPlaceIdsByStop={circuitEditorialPlaceIdsByStop}
                       editorialItems={circuitEditorialItems}
                       domainRecords={domainRecords}
                       media={media as Array<Record<string, any>>}
