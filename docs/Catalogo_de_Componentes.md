@@ -563,9 +563,9 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 ### TransportComparison — comparação local e transversal
 
 - **Estado e referência:** componente Astro implementado em `apps/astro-preview/src/components/TransportComparison/TransportComparison.astro` com CSS próprio; reutilizado em bate-voltas e transporte local.
-- **API:** `title`, `titleLevel` (`h3` por padrão; `h4` em subseções de cidade-base), `context`, `options`, `operationStatus` e `ariaLabel`. Cada opção inclui modalidade, estado/recomendação, rótulo, quando usar, descrição, critérios comparáveis opcionais e limitações em disclosure.
+- **API:** `title`, `titleLevel` (`h3` por padrão; `h4` em subseções de cidade-base), `context`, `options` e `ariaLabel`. Cada opção inclui modalidade, estado/recomendação, rótulo, quando usar, descrição, critérios comparáveis opcionais e limitações.
 - **Responsabilidades:** apresenta alternativas já ordenadas e não calcula tarifas, não infere disponibilidade nem escolhe serviços. `LocalTransportEditorial` é resolvido por cidade-base antes de chegar ao componente.
-- **Apresentação:** cards compactos em grade responsiva; descrição e indicação de uso visíveis, limitações recolhidas em disclosure. Custos mantêm moeda e escopo explícitos.
+- **Apresentação:** tabela comparativa com modalidades simultaneamente visíveis, critérios padronizados e estado/recomendação junto ao nome. Descrição, conexões e limitações ficam em disclosure por modalidade. Em telas estreitas, cada linha se reorganiza em bloco legível sem ocultar opções. Custos mantêm moeda e escopo explícitos; avisos gerais não ocupam o cabeçalho.
 - **Propriedade CSS Astro:** `TransportComparison.css` é a única proprietária das classes `.astro-transport-*`. As antigas famílias `.transport-card*`, `.transport-options` e `.transport-option*` são exclusivas do markup Liquid e permanecem em `assets/main.scss`; não devem voltar a `editorial-contracts.css`.
 
 ### IntercityRoute — cartões do percurso geográfico
