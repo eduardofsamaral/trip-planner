@@ -19,7 +19,7 @@ test("ComparisonCard centralizes the shared visual shell without absorbing domai
   expect(comparisonCss).toContain("min-height: 36rem");
   expect(comparisonCss).toContain("height: 10rem");
   expect(comparisonCss).toContain("var(--ds-semantic-");
-  expect(comparisonCss).not.toMatch(/#[0-9a-f]{3,8}\\b|\\brgba?\\s*\\(/i);
+  expect(comparisonCss).not.toMatch(/#[0-9a-f]{3,8}\b|\brgba?\s*\(/i);
 
   for (const [astro, css, domainClass] of [
     [region, regionCss, "astro-region-card"],
@@ -32,8 +32,8 @@ test("ComparisonCard centralizes the shared visual shell without absorbing domai
     expect(astro).toContain('slot="heading"');
     expect(css).toContain(domainClass);
     expect(css).toContain("var(--ds-semantic-");
-    expect(css).not.toMatch(/#[0-9a-f]{3,8}\\b|\\brgba?\\s*\\(/i);
-    expect(astro).not.toMatch(/<style\\b|\\sstyle\\s*=/i);
+    expect(css).not.toMatch(/#[0-9a-f]{3,8}\b|\brgba?\s*\(/i);
+    expect(astro).not.toMatch(/<style\b|\sstyle\s*=/i);
   }
 
   expect(region).toContain("data-region-role");
@@ -48,19 +48,19 @@ test("RegionSection and StaySection keep independent, accessible carousel contra
     ["RegionSection", "region-carousel", "region-card", "data-region-next"],
     ["StaySection", "stay-carousel", "editorial-card-StayEditorial", "data-stay-next"],
   ]) {
-    const root = `src/components/${component}`;
-    const astro = await readFile(`${root}/${component}.astro`, "utf8");
-    const css = await readFile(`${root}/${component}.css`, "utf8");
-    const script = await readFile(`${root}/${component}.ts`, "utf8");
+    const root = \`src/components/\${component}\`;
+    const astro = await readFile(\`\${root}/\${component}.astro\`, "utf8");
+    const css = await readFile(\`\${root}/\${component}.css\`, "utf8");
+    const script = await readFile(\`\${root}/\${component}.ts\`, "utf8");
 
-    expect(astro).toContain(`import "./${component}.css";`);
-    expect(astro).toContain(`data-testid="${viewport}"`);
-    expect(astro).toContain(`data-testid="${card}"`);
+    expect(astro).toContain(\`import "./\${component}.css";\`);
+    expect(astro).toContain(\`data-testid="\${viewport}"\`);
     expect(astro).toContain(next);
     expect(astro).toContain("aria-roledescription");
     expect(css).toContain("align-items: stretch");
     expect(css).toContain("scroll-snap-type: x mandatory");
     expect(css).toContain("var(--ds-semantic-");
+    expect(script).toContain(card);
     expect(script).toContain("scrollTo");
     expect(script).toContain("ResizeObserver");
   }
