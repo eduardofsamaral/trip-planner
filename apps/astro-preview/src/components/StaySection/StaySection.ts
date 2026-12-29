@@ -32,7 +32,7 @@ document.querySelectorAll<HTMLElement>('[data-testid="stay-carousel"]').forEach(
 
   previous.addEventListener("click", () => {
     const current = viewport.scrollLeft;
-    const target = [...cards].reverse().find((card) => cardEnd(card) < current - 1);
+    const target = [...cards].reverse().find((card) => cardStart(card) < current - 1);
     if (target) viewport.scrollTo({ left: cardStart(target), behavior: "smooth" });
   });
 
