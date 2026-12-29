@@ -435,7 +435,7 @@ test("renders canonical Egypt data using the existing site design system", async
   const aswanLuxorRoute = routeTransfers.nth(1);
   await expect(aswanLuxorRoute.locator("xpath=ancestor::article")).toHaveAttribute("data-route-item", "circuit");
   await expect(aswanLuxorRoute.locator("xpath=ancestor::article").locator("h3")).toHaveText("Aswan → Luxor");
-  await expect(aswanLuxorRoute.locator(".trip-base__transfer-icon")).toContainText("🚐");
+  await expect(aswanLuxorRoute.locator("xpath=ancestor::article").locator(".trip-base__icon")).toContainText("🚐");
   await expect(aswanLuxorRoute).toContainText("Transfer privado rodoviário");
   await expect(aswanLuxorRoute).toContainText("7–9 h (com visitas)");
   await expect(aswanLuxorRoute).toContainText("Kom Ombo · Edfu");
