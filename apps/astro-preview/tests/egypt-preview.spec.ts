@@ -249,7 +249,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("inclusivo: EGP 1400");
   await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("Estacionamento: EGP 25");
   await expect(memphisCard.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("09h–15h");
-  await expect(memphisCard.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 200");
+  await expect(memphisCard.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 200 · Mênfis");
   await expect(memphisCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("Estacionamento: EGP 25");
   await expect(memphisCard.locator(".experience-card__photo img")).toHaveAttribute("src", /Memphis%20open%20air%20museum/);
   await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__note')).not.toContainText("Mênfis");
