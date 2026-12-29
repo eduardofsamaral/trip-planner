@@ -68,25 +68,25 @@ const visibleTopics = topics.filter((topic) => topic.summary || topic.guidance.l
           <header class="astro-culture-topic__header">
             <div class="astro-culture-topic__identity">
               <div class="astro-culture-topic__title-row">
-              <span class="astro-culture-topic__icon" aria-hidden="true">
-                {topic.kind === "culture" && (
-                  <svg viewBox="0 0 24 24" focusable="false">
-                    <path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M8 10v11M16 10v11M20 10v11" />
-                  </svg>
-                )}
-                {topic.kind === "etiquette" && (
-                  <svg viewBox="0 0 24 24" focusable="false">
-                    <path d="M14 4h-4l-1 3H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-4l-1-3Z" />
-                    <circle cx="12" cy="13" r="3.5" />
-                  </svg>
-                )}
-                {topic.kind === "safety" && (
-                  <svg viewBox="0 0 24 24" focusable="false">
-                    <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" />
-                    <path d="M12 8v4m0 4h.01" />
-                  </svg>
-                )}
-              </span>
+                <span class="astro-culture-topic__icon" aria-hidden="true">
+                  {topic.kind === "culture" && (
+                    <svg viewBox="0 0 24 24" focusable="false">
+                      <path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M8 10v11M16 10v11M20 10v11" />
+                    </svg>
+                  )}
+                  {topic.kind === "etiquette" && (
+                    <svg viewBox="0 0 24 24" focusable="false">
+                      <path d="M14 4h-4l-1 3H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-4l-1-3Z" />
+                      <circle cx="12" cy="13" r="3.5" />
+                    </svg>
+                  )}
+                  {topic.kind === "safety" && (
+                    <svg viewBox="0 0 24 24" focusable="false">
+                      <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" />
+                      <path d="M12 8v4m0 4h.01" />
+                    </svg>
+                  )}
+                </span>
                 <div class="astro-culture-topic__title-copy">
                   <p class="astro-culture-topic__kind">{kindLabels[topic.kind]}</p>
                   <h4 id={`culture-topic-${topic.id}`}>{topic.title}</h4>
