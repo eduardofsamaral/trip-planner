@@ -24,7 +24,7 @@
   text-transform: uppercase;
 }
 
-.astro-visa-card__header h2 {
+.astro-visa-card__header h3 {
   margin: 0;
   color: var(--ds-semantic-color-text-primary);
   font-size: var(--ds-semantic-font-size-heading-subsection);
@@ -74,6 +74,22 @@
   font-weight: var(--ds-semantic-font-weight-semibold);
   text-decoration: underline;
   text-underline-offset: 0.15em;
+}
+
+.astro-visa-card__metadata {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--ds-semantic-space-2xs) var(--ds-semantic-space-md);
+  margin: var(--ds-semantic-space-md) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}
+
+.astro-visa-card__metadata strong {
+  color: var(--ds-semantic-color-text-primary);
+  font-weight: var(--ds-semantic-font-weight-semibold);
 }
 
 .astro-visa-card__reconfirmation {
