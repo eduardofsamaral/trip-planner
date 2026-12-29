@@ -154,4 +154,23 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
     expect(validate?.({ ...base, ...evidence, duration_minutes: 240, duration_scope: "door_to_door" })).toBe(true);
     expect(validate?.({ ...base, ...evidence, duration_minutes: 240, duration_scope: "unknown" })).toBe(false);
   });
+  it("requires a safety level only for safety NarrativeBlocks", () => {
+    const validate = schema("domain/narrative-block");
+    const base = {
+      id: "egypt:narrative-block:conditional",
+      type: "NarrativeBlock",
+      kind: "culture",
+      title: "Cultura",
+      summary: "Contexto cultural.",
+      guidance: ["Respeitar costumes locais."],
+      sources: [{ label: "Fonte oficial", url: "https://example.org" }],
+      verification_date: "2026-12-28",
+      source_status: "current",
+      reconfirmation: "Reconfirmar antes da visita.",
+    };
+    expect(validate?.(base)).toBe(true);
+    expect(validate?.({ ...base, kind: "safety" })).toBe(false);
+    expect(validate?.({ ...base, kind: "safety", safety_level: "warning" })).toBe(true);
+  });
+
 });
