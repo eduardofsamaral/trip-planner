@@ -70,7 +70,6 @@ records:
     places:
       - *a2
       - *a3
-    overnight_count: 0
     status_state: primary
     duration_label: 7–9 h · com visitas
     notes: Circuito itinerante rodoviário entre as hospedagens de Aswan e Luxor, com paradas para visitar os templos de Kom Ombo e Edfu. As duas localidades são paradas de visita, sem hospedagem ou pernoite.
