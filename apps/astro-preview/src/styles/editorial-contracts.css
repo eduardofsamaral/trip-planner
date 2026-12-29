@@ -154,6 +154,7 @@ body {
   font-family: var(--ds-semantic-font-family-body);
   line-height: var(--ds-semantic-line-height-body);
 }
+
 h1,
 h2,
 h3,
@@ -188,6 +189,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   letter-spacing: 0.13em;
   text-transform: uppercase;
 }
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
