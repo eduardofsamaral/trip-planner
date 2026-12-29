@@ -274,17 +274,6 @@ const transferSubtitle = (transfer?: RouteItem) => {
                     ))}
                   </dl>
                 )}
-                {item.incomingTransfer.status && <small>{item.incomingTransfer.status}</small>}
-                {item.incomingTransfer.evidenceStatus && (
-                  <small class="trip-base__transfer-evidence">
-                    {item.incomingTransfer.evidenceStatus}
-                  </small>
-                )}
-                {item.incomingTransfer.alert && (
-                  <p class="trip-base__transfer-alert" role="note">
-                    {item.incomingTransfer.alert}
-                  </p>
-                )}
               </footer>
             )}
           </div>
