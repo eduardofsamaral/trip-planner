@@ -56,7 +56,7 @@
 }
 
 .stay-card__more {
-  margin-top: auto;
+  margin-top: var(--ds-semantic-space-sm);
   padding-top: var(--ds-semantic-space-sm);
   border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
 }
