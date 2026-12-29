@@ -854,10 +854,12 @@ const transportModeLabel = (value?: string) =>
           <section class="trip-route" aria-labelledby="bases-title">
             <div class="catalog-heading">
               <div>
-                <h2 id="bases-title">{itineraryCircuits.length > 0 ? "Cidades-base e circuito" : "Cidades-base"}</h2>
+                <h2 id="bases-title">
+                  {itineraryCircuits.length > 0 ? "Cidades-base e circuito" : "Cidades-base"}
+                </h2>
                 <p>
-                  Selecione uma cidade-base ou circuito para consultar as experiências e os deslocamentos
-                  relacionados.
+                  Selecione uma cidade-base ou circuito para consultar as experiências e os
+                  deslocamentos relacionados.
                 </p>
               </div>
             </div>
@@ -894,7 +896,7 @@ const transportModeLabel = (value?: string) =>
                   const base = cityBasePanels.find((candidate) => candidate.id === item.id);
                   if (!base) return null;
                   return (
-<section
+                    <section
                       class="trip-city-section tabs__panel"
                       role="tabpanel"
                       id={`city-base-panel-${tabId}`}
@@ -1032,54 +1034,53 @@ const transportModeLabel = (value?: string) =>
                 const circuit = itineraryCircuits.find((candidate) => candidate.id === item.id);
                 if (!circuit) return null;
                 return (
-<section
-                          class="trip-city-section tabs__panel"
-                          role="tabpanel"
-                          id={`city-base-panel-${tabId}`}
-                          data-tab-panel={tabId}
-                          aria-labelledby={`city-base-tab-${tabId}`}
-                          data-testid="itinerary-circuit-panel"
-                        >
-                          <header class="trip-city-chapter">
-                            <div class="trip-city-chapter__topline">
-                              <p class="trip-city-chapter__eyebrow">
-                                Circuito itinerante · {String(index + 1).padStart(2, "0")}
-                              </p>
-                              <span class="trip-city-chapter__nights">Sem pernoite próprio</span>
+                  <section
+                    class="trip-city-section tabs__panel"
+                    role="tabpanel"
+                    id={`city-base-panel-${tabId}`}
+                    data-tab-panel={tabId}
+                    aria-labelledby={`city-base-tab-${tabId}`}
+                    data-testid="itinerary-circuit-panel"
+                  >
+                    <header class="trip-city-chapter">
+                      <div class="trip-city-chapter__topline">
+                        <p class="trip-city-chapter__eyebrow">
+                          Circuito itinerante · {String(index + 1).padStart(2, "0")}
+                        </p>
+                        <span class="trip-city-chapter__nights">Sem pernoite próprio</span>
+                      </div>
+                      <div class="trip-city-chapter__identity">
+                        <div class="trip-city-chapter__copy">
+                          <h3>{circuit.title}</h3>
+                          <p>{circuit.notes}</p>
+                        </div>
+                      </div>
+                    </header>
+                    <section class="trip-route" aria-label="Etapas e informações do circuito">
+                      <h4>Aswan → Kom Ombo → Edfu → Luxor</h4>
+                      <p>
+                        Transfer privado rodoviário preferido no planejamento, com retirada na
+                        hospedagem em Aswan e desembarque na hospedagem em Luxor. Kom Ombo e Edfu
+                        são paradas de visita, não cidades-base.
+                      </p>
+                      {(circuitTransportLeg?.facts ?? []).length > 0 && (
+                        <dl class="trip-circuit-facts">
+                          {(circuitTransportLeg?.facts ?? []).map((fact) => (
+                            <div>
+                              <dt>{fact.label}</dt>
+                              <dd>{fact.value}</dd>
                             </div>
-                            <div class="trip-city-chapter__identity">
-                              <div class="trip-city-chapter__copy">
-                                <h3>{circuit.title}</h3>
-                                <p>{circuit.notes}</p>
-                              </div>
-                            </div>
-                          </header>
-                          <section class="trip-route" aria-label="Etapas e informações do circuito">
-                            <h4>Aswan → Kom Ombo → Edfu → Luxor</h4>
-                            <p>
-                              Transfer privado rodoviário preferido no planejamento, com retirada na
-                              hospedagem em Aswan e desembarque na hospedagem em Luxor. Kom Ombo e
-                              Edfu são paradas de visita, não cidades-base.
-                            </p>
-                            {(circuitTransportLeg?.facts ?? []).length > 0 && (
-                              <dl class="trip-circuit-facts">
-                                {(circuitTransportLeg?.facts ?? []).map((fact) => (
-                                  <div>
-                                    <dt>{fact.label}</dt>
-                                    <dd>{fact.value}</dd>
-                                  </div>
-                                ))}
-                              </dl>
-                            )}
-                            {circuitTransportLeg?.operationalAlert && (
-                              <p role="note">{circuitTransportLeg.operationalAlert}</p>
-                            )}
-                            <p>
-                              Modalidade sugerida; operador, cotação e contratação ainda não
-                              definidos.
-                            </p>
-                          </section>
-                        </section>
+                          ))}
+                        </dl>
+                      )}
+                      {circuitTransportLeg?.operationalAlert && (
+                        <p role="note">{circuitTransportLeg.operationalAlert}</p>
+                      )}
+                      <p>
+                        Modalidade sugerida; operador, cotação e contratação ainda não definidos.
+                      </p>
+                    </section>
+                  </section>
                 );
               })}
             </div>
