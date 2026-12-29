@@ -65,8 +65,13 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByTestId("excursion-overview-card").first()).toContainText("Dia inteiro");
       await expect(page.getByTestId("excursion-overview-card").first()).toContainText("Roteiro principal");
       await expect(page.getByTestId("excursion-overview-card").nth(1)).toContainText("Extensão opcional");
-      await expect(page.locator("[data-tab-panel]")).toHaveCount(4);
-      await expect(page.locator("[data-tab-trigger]")).toHaveCount(4);
+      await expect(page.locator("[data-tab-panel]")).toHaveCount(5);
+      await expect(page.locator("[data-tab-trigger]")).toHaveCount(5);
+      await expect(page.locator('[data-tab-trigger="atlas-sahara"]')).toContainText("Atlas–Saara");
+      await expect(page.locator("#city-base-panel-atlas-sahara")).toContainText("Circuito itinerante");
+      await expect(page.locator("#city-base-panel-atlas-sahara").getByTestId("circuit-editorial-content")).toBeVisible();
+      await expect(page.locator("#city-base-panel-atlas-sahara").getByTestId("editorial-card-AttractionEditorial")).toHaveCount(1);
+      await expect(page.locator("#city-base-panel-fez").getByTestId("editorial-card-AttractionEditorial")).not.toContainText("Dunas de Erg Chebbi");
       await expect(page.getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("#city-base-panel-fez").getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("#city-base-panel-rabat").getByTestId("excursion-card")).toHaveCount(0);
