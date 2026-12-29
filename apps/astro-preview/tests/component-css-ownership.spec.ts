@@ -281,3 +281,16 @@ test("Astro global tokens have one generated owner", async () => {
       .some((line) => line.trim().startsWith("--ds-") || line.trim().startsWith("--theme-map-")),
   ).toBe(false);
 });
+
+test("Astro global base rules have one stylesheet owner", async () => {
+  const globalCss = await readFile("src/styles/global.css", "utf8");
+  const editorialCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+
+  expect(globalCss).toContain("text-decoration: underline;");
+  expect(globalCss).toContain("text-underline-offset: 0.18em;");
+  expect(editorialCss).not.toContain("\\nbody {");
+  expect(editorialCss).not.toContain("\\na {");
+  expect(editorialCss).not.toContain("\\na:hover {");
+  expect(editorialCss).not.toContain("\\nh1,\\n");
+  expect(editorialCss.split("@media (prefers-reduced-motion: reduce)").length - 1).toBe(1);
+});
