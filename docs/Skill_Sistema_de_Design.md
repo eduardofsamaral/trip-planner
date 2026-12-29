@@ -557,7 +557,7 @@ Não reutilizar o componente de tag para Chips, Indicators ou Alerts: cada um co
 
 ### ClassificationBadge — rótulo de classificação
 
-- `ClassificationBadge` é um componente visual compartilhado para apresentar rótulos curtos de classificação já resolvidos pela camada de domínio.
+- `ClassificationBadge` é um componente visual compartilhado para apresentar rótulos curtos de classificação já resolvidos pela camada de domínio. Sua implementação existe nos renderers Astro (`components/ClassificationBadge/ClassificationBadge.astro`, com CSS externo) e Liquid (`_includes/components/classification-badge.html`).
 - A API recebe `label` e `tone`; tons permitidos: `neutral`, `positive`, `info`, `warning`, `emphasis` e `muted`. `class` é reservado à composição contextual.
 - O componente não interpreta prioridade, evidência, disponibilidade, recomendação ou estado operacional. Não transforma palavras em estados, não cria rótulos, não adiciona complementos e não controla a superfície do card.
 - O domínio escolhe o rótulo e o tom; o componente visual apenas apresenta. Variantes do badge e destaque do card são decisões independentes.
