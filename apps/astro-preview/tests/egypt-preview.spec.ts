@@ -1199,9 +1199,27 @@ test("presents the Aswan–Luxor transfer consistently in circuit and intercity 
     expect(layout.valueTop).toBeGreaterThanOrEqual(layout.labelBottom);
   };
 
+  const assertTransfersAreAnchoredToCardBottom = async () => {
+    const gaps = await page
+      .locator(".trip-bases--route--carousel > .trip-base")
+      .evaluateAll((cards) =>
+        cards.flatMap((card) => {
+          const content = card.querySelector<HTMLElement>(".trip-base__content");
+          const transfer = card.querySelector<HTMLElement>(".trip-base__transfer");
+          if (!content || !transfer) return [];
+          return [content.getBoundingClientRect().bottom - transfer.getBoundingClientRect().bottom];
+        }),
+      );
+    expect(gaps.length).toBeGreaterThan(0);
+    for (const gap of gaps) expect(gap).toBeGreaterThanOrEqual(20);
+    for (const gap of gaps) expect(gap).toBeLessThanOrEqual(28);
+  };
+
   await assertThreeColumnFactLayout();
+  await assertTransfersAreAnchoredToCardBottom();
   await page.setViewportSize({ width: 390, height: 844 });
   await assertThreeColumnFactLayout();
+  await assertTransfersAreAnchoredToCardBottom();
   await page.setViewportSize({ width: 1440, height: 1000 });
 
   await expect(routeTransfer).not.toContainText("Paradas");
