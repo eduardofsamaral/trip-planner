@@ -67,9 +67,10 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         self.assertNotRegex(PREVIEW_CSS, r"(?m)^\s*\.(?:trip-bases|trip-base)")
         for selector in (
             ".trip-bases--route {",
-            ".trip-bases--route > .trip-base {",
+            ".trip-route-stage {",
+            ".trip-route-stage + .trip-route-stage {",
             ".trip-bases--route .trip-base__icon {",
-            ".trip-bases--route .trip-base__transfer {",
+            ".trip-route-transfer {",
         ):
             with self.subTest(selector=selector):
                 self.assertIn(selector, INTERCITY_ROUTE_CSS)
