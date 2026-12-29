@@ -239,9 +239,9 @@ test("Jekyll theme shell and catalog helper styles stay out of Astro global CSS"
   const astroFiles = await collectAstroFiles("src");
   const astroMarkup = (
     await Promise.all(astroFiles.map((path) => readFile(path, "utf8")))
-  ).join("\\n");
+  ).join("\n");
   const legacyOnlySelectors =
-    /\\.site-nav\\s+\\.page-link\\b|\\.page-content\\b|\\.catalog-empty(?:\\[hidden\\])?\\b|\\.catalog-note\\b/;
+    /\.site-nav\s+\.page-link\b|\.page-content\b|\.catalog-empty(?:\[hidden\])?\b|\.catalog-note\b/;
 
   expect(legacyHome).toContain('class="catalog-empty"');
   expect(legacyHome).toContain('class="catalog-note"');
