@@ -91,15 +91,17 @@ const cityBasePanels = bases.map((base) => {
   return { ...base, editorialItems: [...(city ? [city] : []), ...localItems], regions };
 });
 const basePlaceIds = new Set(bases.flatMap((base) => base.places.map((place) => place.id)));
-const circuitPlaceIds = new Set(
-  (circuit?.places ?? []).map((place) => place.id).filter((placeId) => !basePlaceIds.has(placeId)),
+const circuitStopPlaceIds = new Set(
+  (circuit?.places ?? [])
+    .filter((place) => !basePlaceIds.has(place.id))
+    .map((place) => place.id),
 );
-const placeBelongsToCircuit = (placeId: string) =>
-  circuitPlaceIds.has(placeId) || circuitPlaceIds.has(placesById.get(placeId)?.parent?.id ?? "");
 const circuitEditorialItems = editorialItems.filter(
   (item) =>
     item.type === "AttractionEditorial" &&
-    refsOf(item).some((ref) => ref.type === "Place" && placeBelongsToCircuit(ref.id)),
+    refsOf(item).some(
+      (ref) => ref.type === "Place" && circuitStopPlaceIds.has(ref.id),
+    ),
 );
 const excursionCardItems = dayTrips.map((group) => {
   const base = bases.find((candidate) => candidate.id === group.parentGroupId);
