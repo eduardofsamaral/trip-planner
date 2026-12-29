@@ -386,7 +386,10 @@ test("renders canonical Egypt data using the existing site design system", async
   const aswanLuxorRoute = routeTransfers.nth(1);
   await expect(aswanLuxorRoute).toContainText("Aswan → Luxor");
   await expect(aswanLuxorRoute.locator(".trip-base__transfer-icon")).toContainText("🚐");
-  await expect(aswanLuxorRoute).not.toContainText(/trem|transfer rodoviário|Kom Ombo|Edfu|Modalidade ainda não selecionada/i);
+  await expect(aswanLuxorRoute).toContainText("Transfer privado rodoviário");
+  await expect(aswanLuxorRoute).toContainText("7–9 h (com visitas)");
+  await expect(aswanLuxorRoute).toContainText("Kom Ombo · Edfu");
+  await expect(aswanLuxorRoute).toContainText("Sugestão");
 
   const luxorCairoRoute = routeTransfers.nth(2);
   await expect(luxorCairoRoute).toContainText("Luxor → Cairo");
@@ -974,7 +977,8 @@ test("presents the Aswan–Luxor transfer consistently in circuit and intercity 
   await expect(transportCard).toContainText("Kom Ombo");
   await expect(transportCard).toContainText("Edfu");
   await expect(transportCard).toContainText("7–9 h");
-  await expect(transportCard).not.toContainText(/reservado|contratado/i);
+  await expect(transportCard).toContainText("Não reservado");
+  await expect(transportCard).not.toContainText(/contratado/i);
 });
 
 test("shows Dendera as an optional excursion inside Luxor without duplicating its summary", async ({ page }) => {
