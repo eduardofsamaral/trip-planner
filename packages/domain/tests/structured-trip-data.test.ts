@@ -88,7 +88,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(publication.editorialItems).toHaveLength(54);
     expect(publication.editorialItems.filter((item) => item.type === "NarrativeBlock")).toHaveLength(3);
   });
-  it("composes Morocco with its unchanged publication plan", () => {
+  it("composes Morocco with its preparation blocks", () => {
     const result = load("marrocos", "morocco-2027");
     expect(result.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -96,7 +96,8 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(parsed.issues).toEqual([]);
     const publication = composePublicationDocument(result.dataset!, parsed.plan!);
     expect(publication.status).toBe("ready");
-    expect(publication.editorialItems).toHaveLength(28);
+    expect(publication.editorialItems).toHaveLength(31);
+    expect(publication.editorialItems.filter((item) => item.type === "NarrativeBlock")).toHaveLength(3);
   });
   it("keeps ten responsibility files per trip and global catalogs separate", () => {
     for (const folder of ["egito", "marrocos"]) {
