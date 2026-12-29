@@ -203,6 +203,7 @@ test("legacy editorial contracts stay out of Astro global CSS", async () => {
   expect(globalCss).not.toContain(".section-eyebrow");
   expect(astroMarkup).not.toContain("section-eyebrow");
   expect(astroMarkup).not.toContain("trip-page--egypt .trip-content");
+  expect(astroMarkup).not.toContain("trip-content");
   expect(legacyCss).toContain(".trip-page--egypt .trip-content");
   expect(legacyCss).toContain(".section-eyebrow");
   expect(globalCss).toContain(".tabs__list");
