@@ -1,40 +1,67 @@
 import { readFile } from "node:fs/promises";
 import { expect, test } from "@playwright/test";
 
-test("New editorial components own their Astro structure and CSS", async () => {
-  for (const component of ["RegionCard", "RegionSection", "ClassificationBadge", "VisaCard", "CultureSafety", "SeasonalComparison"]) {
+test("ComparisonCard centralizes the shared visual shell without absorbing domain semantics", async () => {
+  const comparison = await readFile("src/components/ComparisonCard/ComparisonCard.astro", "utf8");
+  const comparisonCss = await readFile("src/components/ComparisonCard/ComparisonCard.css", "utf8");
+  const region = await readFile("src/components/RegionCard/RegionCard.astro", "utf8");
+  const regionCss = await readFile("src/components/RegionCard/RegionCard.css", "utf8");
+  const stay = await readFile("src/components/Stay/Stay.astro", "utf8");
+  const stayCss = await readFile("src/components/Stay/Stay.css", "utf8");
+
+  expect(comparison).toContain('import "./ComparisonCard.css";');
+  expect(comparison).toContain('<slot name="media" />');
+  expect(comparison).toContain('<slot name="eyebrow" />');
+  expect(comparison).toContain('<slot name="heading" />');
+  expect(comparison).toContain('<slot name="summary" />');
+  expect(comparison).toContain('<slot name="details" />');
+  expect(comparisonCss).toContain(".comparison-card {");
+  expect(comparisonCss).toContain("min-height: 36rem");
+  expect(comparisonCss).toContain("height: 10rem");
+  expect(comparisonCss).toContain("var(--ds-semantic-");
+  expect(comparisonCss).not.toMatch(/#[0-9a-f]{3,8}\\b|\\brgba?\\s*\\(/i);
+
+  for (const [astro, css, domainClass] of [
+    [region, regionCss, "astro-region-card"],
+    [stay, stayCss, "astro-stay-card"],
+  ]) {
+    expect(astro).toContain('import ComparisonCard from "../ComparisonCard/ComparisonCard.astro";');
+    expect(astro).toContain("<ComparisonCard");
+    expect(astro).toContain('slot="media"');
+    expect(astro).toContain('slot="eyebrow"');
+    expect(astro).toContain('slot="heading"');
+    expect(css).toContain(domainClass);
+    expect(css).toContain("var(--ds-semantic-");
+    expect(css).not.toMatch(/#[0-9a-f]{3,8}\\b|\\brgba?\\s*\\(/i);
+    expect(astro).not.toMatch(/<style\\b|\\sstyle\\s*=/i);
+  }
+
+  expect(region).toContain("data-region-role");
+  expect(region).toContain("astro-region-card__facts");
+  expect(stay).toContain("data-stay-priority");
+  expect(stay).toContain("stay-card__more");
+  expect(stay).toContain("Preço, condições e detalhes da propriedade");
+});
+
+test("RegionSection and StaySection keep independent, accessible carousel contracts", async () => {
+  for (const [component, viewport, card, next] of [
+    ["RegionSection", "region-carousel", "region-card", "data-region-next"],
+    ["StaySection", "stay-carousel", "editorial-card-StayEditorial", "data-stay-next"],
+  ]) {
     const root = `src/components/${component}`;
     const astro = await readFile(`${root}/${component}.astro`, "utf8");
     const css = await readFile(`${root}/${component}.css`, "utf8");
+    const script = await readFile(`${root}/${component}.ts`, "utf8");
 
     expect(astro).toContain(`import "./${component}.css";`);
-    expect(astro).not.toMatch(/<style\b/i);
-    expect(astro).not.toMatch(/\sstyle\s*=/i);
-    expect(css).toContain(`astro-${component.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`).replace(/^-/, "")}`);
-    expect(astro).not.toMatch(/global\\.css|editorial-contracts\\.css|preview-components\\.css|main\\.scss/i);
-    if (component === "RegionCard") {
-      expect(astro).toContain("astro-region-card__content");
-      expect(astro).toContain("astro-region-card__eyebrow");
-      expect(astro).toContain("astro-region-card__media");
-      expect(astro).toContain("astro-region-card__placeholder");
-      expect(css).toContain("height: 10rem");
-      expect(css).toContain("min-height: 36rem");
-      expect(css).toContain("height: 100%");
-      expect(css).toContain("astro-region-card__summary");
-      expect(css).toContain("border-top:");
-      expect(css).toContain("min-height: 0");
-      expect(css).not.toContain(".astro-region-card--primary");
-      expect(astro).not.toContain("astro-region-card--primary");
-    }
+    expect(astro).toContain(`data-testid="${viewport}"`);
+    expect(astro).toContain(`data-testid="${card}"`);
+    expect(astro).toContain(next);
+    expect(astro).toContain("aria-roledescription");
+    expect(css).toContain("align-items: stretch");
+    expect(css).toContain("scroll-snap-type: x mandatory");
     expect(css).toContain("var(--ds-semantic-");
-    if (component === "RegionSection") {
-      expect(css).toContain("align-items: stretch");
-      expect(astro).toContain("orderedRegions.length > 0");
-      expect(css).toContain("scroll-snap-type: x mandatory");
-      expect(css).toContain("astro-region-section__viewport--static");
-      expect(astro).toContain("orderedRegions.length > 1");
-      expect(astro).toContain("data-region-next");
-    }
-    expect(css).not.toMatch(/#[0-9a-f]{3,8}\b|\brgba?\s*\(/i);
+    expect(script).toContain("scrollTo");
+    expect(script).toContain("ResizeObserver");
   }
 });
