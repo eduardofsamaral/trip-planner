@@ -3141,6 +3141,6 @@
         "reason": "historical_source_granularity_superseded_by_separate_publication_units"
       }
     ],
-    "interpretation": "This reconciliation is an explicit coverage register, not a claim that missing records have verified field-level provenance. The 31 records retain their original source ranges; the 25 listed units still require provenance mapping from their current source files/datasets. The historical Saqqara-and-Memphis combined record is retained as migration history and is not a current publication unit."
+    "interpretation": "This reconciliation is an explicit coverage register, not a claim that missing records have verified field-level provenance. The 31 records retain their original source ranges; the 24 listed units still require provenance mapping from their current source files/datasets. The historical Saqqara-and-Memphis combined record is retained as migration history and is not a current publication unit."
   }
 }
