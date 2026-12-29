@@ -1,0 +1,27 @@
+---
+import "./TransportSummary.css";
+type Stage = { id: string; sequence: number; from: string; to: string; status: string };
+type Props = { outbound: { from: string; to: string; status: string }; stages: Stage[]; return: { from: string; to: string; status: string } };
+const { outbound, stages, return: returnLeg } = Astro.props;
+---
+<section class="transport-summary" data-testid="transport-summary" aria-label="Percurso principal">
+  <ol class="transport-summary__steps">
+    <li class="transport-summary__step transport-summary__step--international">
+      <span class="transport-summary__kind">Ida internacional</span>
+      <strong>{outbound.from} <span aria-hidden="true">→</span> {outbound.to}</strong>
+      <span class="transport-summary__status">{outbound.status}</span>
+    </li>
+    {stages.sort((a, b) => a.sequence - b.sequence).map((stage, index) => (
+      <li class="transport-summary__step" data-route-stage={stage.id}>
+        <span class="transport-summary__kind">Etapa {index + 1}</span>
+        <strong>{stage.from} <span aria-hidden="true">→</span> {stage.to}</strong>
+        <span class="transport-summary__status">{stage.status}</span>
+      </li>
+    ))}
+    <li class="transport-summary__step transport-summary__step--international">
+      <span class="transport-summary__kind">Retorno internacional</span>
+      <strong>{returnLeg.from} <span aria-hidden="true">→</span> {returnLeg.to}</strong>
+      <span class="transport-summary__status">{returnLeg.status}</span>
+    </li>
+  </ol>
+</section>

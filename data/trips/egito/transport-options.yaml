@@ -1,0 +1,404 @@
+schema_version: 0.1.0
+trip_id: egypt-2027
+records:
+  - id: egypt-2027:evidence:egypt-international-flight-comparison-dec-2026
+    type: Evidence
+    claim: Comparação de malha REC–CAI e CAI–REC: ausência de voo direto Recife–Cairo; rota de uma escala via Madri e alternativas com duas escalas. Durações preservadas como amostras de datas próximas, não como horários ou disponibilidade para 23/02/2027 e 09/03/2027.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://www.flightconnections.com/flights-from-rec-to-cai
+      - https://www.flightroutes.com/REC-CAI
+      - https://www.momondo.com.br/passagem/recife/cairo
+      - https://br.trip.com/flights/cairo-to-recife/airfares-cai-rec/
+    notes: Amostras não são cotações nem horários para as datas exatas. Reconfirmar emissão única, escalas, proteção de conexão, bagagem, tarifa e regras de trânsito.
+  - id: egypt-2027:evidence:egypt-cairo-aswan-rail-options-dec-2026
+    type: Evidence
+    claim: Comparação de trem noturno e diurno Cairo–Aswan. Fontes de horários indicam serviços noturnos com jornada aproximada de 13h40–14h; a pesquisa do roteiro preserva faixa indicativa de 9–11h para serviços diurnos. A tarifa publicada para cabine compartilhada parte de US$ 110 por pessoa.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://www.seat61.com/cairo-to-luxor-and-aswan-by-sleeper-train.htm
+      - https://egyptguide.tours/en/guides/cairo-to-aswan
+      - https://enr.gov.eg/o-city/obs/enr/railway/en/booktickets
+    notes: Frequência, duração, classe, tarifa e disponibilidade variam por trem e data. A ENR informa restrição de compra online para estrangeiros; confirmar agente autorizado e operação.
+  - id: egypt-2027:evidence:egypt-luxor-cairo-ground-options-dec-2026
+    type: Evidence
+    claim: Comparação de transporte Luxor–Cairo: a SuperJet publica quatro partidas diárias, viagem direta de aproximadamente 9h10–9h40 e tarifa inicial de US$ 8; serviços ferroviários consultados variam de 8h50 a 13h15, e o trem noturno em torno de 9h25–9h30. Voo direto tem cerca de 1h10 no ar e estimativa porta a porta de 4–5h.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://www.superjetegypt.com/routes/luxor-to-cairo
+      - https://egypttrains.com/luxor/cairo?lang=en
+      - https://booking.bluebus.com.eg/guides/luxor-to-cairo-bus-sleeper-train-or-flight
+      - https://www.kayak.com/flight-routes/Luxor-LXR/Cairo-CAI
+    notes: Tarifas, partidas e duração são referências de pesquisa, não cotação personalizada. Confirmar ponto de chegada, canal de compra para estrangeiros, estação, bagagem e possível chegada noturna.
+  - id: egypt-2027:evidence:egypt-cairo-aswan-superjet-bus-dec-2026
+    type: Evidence
+    claim: A SuperJet publica um ônibus noturno direto diário Cairo–Aswan, com percurso aproximado de 12–12h15 e tarifa inicial de US$ 15 na classe 5 Stars; inclui paradas urbanas e passa por Luxor.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://www.superjetegypt.com/routes/cairo-to-aswan
+    notes: Quadro, tarifa, locais de embarque/desembarque e serviço devem ser reconfirmados para a data da viagem. O tempo publicado não inclui acesso do hotel ao terminal nem terminal à hospedagem.
+  - id: egypt-2027:evidence:egypt-aswan-luxor-cruise-dec-2026
+    type: Evidence
+    claim: Operadores publicam cruzeiros Aswan–Luxor de 3 noites/4 dias; uma oferta para 2026/2027 indica tarifa inicial de US$ 1.800 por pessoa em alta temporada, mais 10% de VAT a bordo.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://iteru-cruise.com/time-table/
+      - https://movenpick.accor.com/content/dam/brands/mov/hotels/africa/eg/luxor/b4n2/2602_mkt_0027.pdf
+    notes: Valor publicado é de pacote de cruzeiro, não transporte simples, e pode incluir serviços não comparáveis a trem/transfer. Reconfirmar datas, categoria, inclusões, taxas e disponibilidade para fevereiro/março de 2027.
+  - id: egypt-2027:evidence:egypt-aswan-luxor-options-dec-2026
+    type: Evidence
+    claim: Comparação de alternativas Aswan–Luxor: trem diurno direto de aproximadamente 3–4 horas; transfer privado com paradas em Kom Ombo e Edfu de aproximadamente 7–9 horas incluindo visitas; cruzeiro pelo Nilo normalmente substitui o deslocamento simples por experiência de 3 noites/4 dias.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://egyptprivatetrips.com/to_book/aswan-to-luxor-transfer-with-kom-ombo-and-edfu/
+      - https://www.booking.com/attractions/eg/prblkvvzxpi6-private-aswan-to-luxor-tour-with-kom-ombo-and-edfu-temples.html
+      - https://www.haqqitours.com/en/egypt/aswan/attractions/aswan-to-luxor-private-transfers/
+      - https://www.seat61.com/Egypt.htm
+      - https://enr.gov.eg/o-city/obs/enr/railway/en/booktickets
+    notes: A faixa de 7–9h inclui visitas, não é tempo de condução pura nem duração porta a porta calculada para hotéis específicos. Não há operador, cotação ou contratação escolhidos. Reconfirmar horários/classes e compra do trem por canal autorizado, serviço do transfer, permissões/checkpoints e condições finais.
+
+  - id: egypt-2027:transport-option-group:international-outbound
+    type: TransportOptionGroup
+    kind: international_flight
+    direction: outbound
+    origin: { label: Recife, code: REC, airport: Guararapes }
+    destination: { label: Cairo, code: CAI, airport: Cairo International }
+    comparison_date: 2026-12-29
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: egypt-2027:evidence:rec-cai-flight-network-dec-2026 }
+      - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-international-flight-comparison-dec-2026 }
+    notes: Amostras de datas próximas; não são horários, tarifas ou disponibilidade confirmados para 23/02/2027.
+    options:
+      - id: rec-mad-cai
+        mode: flight
+        status: preferred
+        label: Preferência de pesquisa · 1 escala
+        certainty: estimate
+        booking_status: not_booked
+        operator: Azul / Iberia / EgyptAir · combinação e emissão a confirmar
+        route: [REC, MAD, CAI]
+        connections: [MAD · Madrid-Barajas]
+        journey_duration: { min_minutes: 1100, max_minutes: 1380 }
+        comfort: Menor número de escalas; conforto final depende do bilhete, franquia e conexão protegida.
+        frequency: Malha publicada com conexão via MAD; horários exatos a consultar.
+        connection_risk: Médio até confirmar bilhete único, tempo mínimo de conexão e bagagem despachada até CAI.
+        description: A pesquisa de malha identifica Madri como a ligação mais simples. A amostra de aproximadamente 18h20 não corresponde comprovadamente a 23/02/2027.
+        when_to_use: Primeira opção para cotar, somente em emissão única com conexão protegida.
+        limitations: Reconsultar a combinação exata para duas pessoas; não há cotação ou reserva.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:rec-cai-flight-network-dec-2026 }
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-international-flight-comparison-dec-2026 }
+      - id: rec-lis-bcn-cai
+        mode: flight
+        status: low_priority
+        label: Baixa prioridade · 2 escalas
+        certainty: estimate
+        booking_status: not_booked
+        operator: Combinação de companhias a confirmar
+        route: [REC, LIS, BCN, CAI]
+        connections: [LIS · Lisboa, BCN · Barcelona]
+        journey_duration: { min_minutes: 2410, max_minutes: 2410 }
+        comfort: Menor conforto relativo pelo número de escalas e jornada mais longa na amostra.
+        frequency: Dependente dos horários de cada segmento; frequência não consolidada.
+        connection_risk: Alto se os segmentos não forem emitidos em um único bilhete com conexões protegidas.
+        description: A amostra de cerca de 40h10 foi observada para outra data em março; não representa tempo garantido em 23/02/2027.
+        when_to_use: Somente se houver vantagem relevante de tarifa ou horário em bilhete único.
+        limitations: Não aceitar self-transfer nem conexão sem proteção.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-international-flight-comparison-dec-2026 }
+  - id: egypt-2027:transport-option-group:international-return
+    type: TransportOptionGroup
+    kind: international_flight
+    direction: return
+    origin: { label: Cairo, code: CAI, airport: Cairo International }
+    destination: { label: Recife, code: REC, airport: Guararapes }
+    comparison_date: 2026-12-29
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-international-flight-comparison-dec-2026 }
+    notes: Amostras de datas próximas; não são horários, tarifas ou disponibilidade confirmados para 09/03/2027.
+    options:
+      - id: cai-mad-rec
+        mode: flight
+        status: preferred
+        label: Preferência preliminar · 1 escala
+        certainty: estimate
+        booking_status: not_booked
+        operator: Iberia / EgyptAir · combinação e emissão a confirmar
+        route: [CAI, MAD, REC]
+        connections: [MAD · Madrid-Barajas]
+        journey_duration: { min_minutes: 1350, max_minutes: 1350 }
+        comfort: Uma escala, com menos transferências aeroportuárias.
+        frequency: Horários e operação para 09/03/2027 devem ser reconfirmados.
+        connection_risk: Médio até confirmar bilhete único, conexão protegida, franquia e tempo mínimo em MAD.
+        description: Referência de aproximadamente 22h30 em datas próximas; não é cotação nem confirmação para a data do roteiro.
+        when_to_use: Primeira opção para cotar, mantendo a última noite em Cairo.
+        limitations: Checar horário de chegada a Recife e bagagem até o destino final.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-international-flight-comparison-dec-2026 }
+      - id: cai-bcn-lis-rec
+        mode: flight
+        status: alternative
+        label: Alternativa · 2 escalas
+        certainty: estimate
+        booking_status: not_booked
+        operator: Combinação de companhias a confirmar
+        route: [CAI, BCN, LIS, REC]
+        connections: [BCN · Barcelona, LIS · Lisboa]
+        journey_duration: { min_minutes: 1350, max_minutes: 1350 }
+        comfort: Menor conforto relativo por exigir uma conexão adicional na amostra comparada.
+        frequency: Dependente da combinação de segmentos e horários.
+        connection_risk: Maior risco operacional pela segunda conexão; exigir bilhete único protegido.
+        description: Amostra próxima também indicou cerca de 22h30, mas com transferência adicional. Confirmar duração e conexões na data exata.
+        when_to_use: Comparar somente se a tarifa ou os horários compensarem a conexão extra.
+        limitations: Não aceitar self-transfer ou bilhetes separados sem proteção.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-international-flight-comparison-dec-2026 }
+  - id: egypt-2027:transport-option-group:cairo-aswan
+    type: TransportOptionGroup
+    kind: intercity
+    route_stage_ref: { scope: trip, type: RouteStage, id: egypt-2027:route-stage:01 }
+    origin: { label: Cairo/Gizé, code: CAI }
+    destination: { label: Aswan, code: ASW }
+    comparison_date: 2026-12-29
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-domestic-transport-costs-2026-2027 }
+      - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-cairo-aswan-rail-options-dec-2026 }
+    notes: Comparação de opções diretas pesquisadas. A pesquisa disponível não confirmou serviço rodoviário comparável para este trecho.
+    options:
+      - id: cai-asw-flight
+        mode: flight
+        status: preferred
+        label: Referência preferencial · a cotar
+        certainty: estimate
+        booking_status: not_booked
+        operator: Air Cairo · serviço e horário a confirmar
+        route: [CAI, ASW]
+        segment_duration: { min_minutes: 80, max_minutes: 90 }
+        cost: { amount: 69, currency: USD, scope: per_person, note: Amostra de tarifa em data próxima; não é cotação para o dia do deslocamento. }
+        comfort: Mais rápido no trecho; exige antecedência no aeroporto e traslado até a hospedagem.
+        frequency: Há voos diretos na malha consultada; horários para a data planejada a reconfirmar.
+        connection_risk: Sem conexão aérea intermediária; considerar alteração de horário e transfer aeroporto–hospedagem.
+        description: Amostra pesquisada apresenta cerca de 1h20 de voo e tarifa a partir de US$ 69 em data próxima. O tempo porta a porta não está comprovado.
+        when_to_use: Primeira escolha se o horário e a tarifa para a data real forem adequados.
+        limitations: Confirmar bagagem, aeroporto, tarifa final, transfer e disponibilidade.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-domestic-transport-costs-2026-2027 }
+      - id: cai-asw-sleeper
+        mode: train
+        status: alternative
+        label: Alternativa noturna · cabine leito
+        certainty: estimate
+        booking_status: not_booked
+        operator: Trem noturno · ENR/Abela (canal de venda a confirmar)
+        route: [Cairo, Aswan]
+        segment_duration: { min_minutes: 820, max_minutes: 840 }
+        cost: { amount: 110, currency: USD, scope: per_person, note: Referência publicada para cabine compartilhada; confirmar classe, taxas e disponibilidade. }
+        comfort: Permite viajar à noite em cabine leito; conforto depende da categoria e ocupação.
+        frequency: Serviços noturnos publicados em horários específicos; reconfirmar operação.
+        connection_risk: Sem conexão modal prevista; risco de atraso e de canal de compra para estrangeiros.
+        description: Referência aproximada de 13h40–14h e US$ 110 por pessoa em cabine compartilhada. Compra online direta pela ENR para estrangeiros permanece restrita segundo a evidência oficial.
+        when_to_use: Considerar quando a economia ou a experiência ferroviária compensar a duração noturna.
+        limitations: Confirmar disponibilidade por passaporte brasileiro, categoria leito e agente autorizado.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-cairo-aswan-rail-options-dec-2026 }
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:enr-foreign-nationality-booking }
+      - id: cai-asw-day-train
+        mode: train
+        status: alternative
+        label: Alternativa diurna · assento
+        certainty: estimate
+        booking_status: not_booked
+        operator: Egyptian National Railways (ENR)
+        route: [Cairo, Aswan]
+        segment_duration: { min_minutes: 540, max_minutes: 660 }
+        comfort: Jornada longa sentada; classe e material circulante precisam ser verificados.
+        frequency: Depende do quadro ferroviário e da categoria do trem.
+        connection_risk: Baixo risco de conexão modal se direto; risco de atraso e do canal de compra para estrangeiros.
+        description: Faixa indicativa de 9–11 horas preservada da pesquisa do roteiro; não corresponde a um trem/horário selecionado.
+        when_to_use: Somente se serviço direto, classe e horário forem confirmados e a jornada couber no calendário.
+        limitations: Confirmar serviço, estação, categoria, duração e canal de compra.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-cairo-aswan-rail-options-dec-2026 }
+      - id: cai-asw-superjet
+        mode: bus
+        status: alternative
+        label: Alternativa noturna · direto
+        certainty: estimate
+        booking_status: not_booked
+        operator: SuperJet · classe 5 Stars
+        route: [Cairo Abd Al Moneim Riad / Giza Square, Aswan Saad Zaghloul Street]
+        segment_duration: { min_minutes: 720, max_minutes: 735 }
+        cost: { amount: 15, currency: USD, scope: per_person, note: Tarifa inicial publicada em dezembro de 2026; confirmar no checkout. }
+        comfort: Ônibus noturno direto; conforto depende da categoria 5 Stars e do espaço para bagagem.
+        frequency: Uma partida direta diária publicada; confirmar o quadro para a data escolhida.
+        connection_risk: Sem troca de veículo prevista; considerar paradas intermediárias, trânsito e chegada pela manhã.
+        description: A SuperJet publica saída à noite em Cairo/Gizé e chegada pela manhã em Aswan, com cerca de 12–12h15 de viagem.
+        when_to_use: Alternativa econômica se a viagem noturna e a chegada rodoviária forem aceitáveis.
+        limitations: Confirmar terminal escolhido, local exato de chegada, bagagem, serviço e tarifa.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-cairo-aswan-superjet-bus-dec-2026 }
+  - id: egypt-2027:transport-option-group:luxor-cairo
+    type: TransportOptionGroup
+    kind: intercity
+    route_stage_ref: { scope: trip, type: RouteStage, id: egypt-2027:route-stage:03 }
+    origin: { label: Luxor, code: LXR }
+    destination: { label: Cairo, code: CAI }
+    comparison_date: 2026-12-29
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-domestic-transport-costs-2026-2027 }
+      - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-luxor-cairo-ground-options-dec-2026 }
+    notes: O retorno a Cairo deve preservar a última noite logística e margem antes do voo internacional.
+    options:
+      - id: lxr-cai-flight
+        mode: flight
+        status: preferred
+        label: Referência preferencial · a cotar
+        certainty: estimate
+        booking_status: not_booked
+        operator: Companhia aérea a confirmar
+        route: [LXR, CAI]
+        segment_duration: { min_minutes: 70, max_minutes: 105 }
+        door_to_door_duration: { min_minutes: 240, max_minutes: 300 }
+        cost: { amount: 48, currency: USD, scope: per_person, note: Amostra observada para 08/03/2027; não é cotação para a data planejada. }
+        comfort: Mais rápido no trecho e preserva a margem da última noite em Cairo.
+        frequency: Há serviço aéreo publicado; confirmar voos e horários para a data.
+        connection_risk: Sem conexão aérea intermediária na opção direta; manter margem para atrasos e traslado.
+        description: Pesquisa aponta cerca de 1h10–1h45 no ar e aproximadamente 4–5 horas porta a porta como referência operacional. Preço é amostra de data próxima.
+        when_to_use: Preferível para preservar descanso e a última noite em Cairo.
+        limitations: Confirmar aeroporto, companhia, franquia, horário e traslado.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-domestic-transport-costs-2026-2027 }
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-luxor-cairo-ground-options-dec-2026 }
+      - id: lxr-cai-day-train
+        mode: train
+        status: alternative
+        label: Alternativa ferroviária · assento
+        certainty: estimate
+        booking_status: not_booked
+        operator: Egyptian National Railways (ENR)
+        route: [Luxor, Cairo]
+        segment_duration: { min_minutes: 530, max_minutes: 795 }
+        comfort: Varia conforme classe e material circulante; jornada de muitas horas.
+        frequency: Múltiplas categorias e horários; quadro específico a reconfirmar.
+        connection_risk: Baixo risco de conexão modal se direto; risco de atraso e impacto na margem do voo internacional.
+        description: A fonte consultada mostra serviços entre aproximadamente 8h50 e 13h15, dependendo do trem e da classe.
+        when_to_use: Somente com chegada a Cairo no dia anterior e ampla margem para o voo internacional.
+        limitations: Confirmar horário, classe, compra para estrangeiros e noite logística.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-luxor-cairo-ground-options-dec-2026 }
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:enr-foreign-nationality-booking }
+      - id: lxr-cai-superjet
+        mode: bus
+        status: alternative
+        label: Alternativa rodoviária · direto
+        certainty: estimate
+        booking_status: not_booked
+        operator: SuperJet · classe 5 Stars
+        route: [Luxor Railway Station, Giza / Cairo]
+        segment_duration: { min_minutes: 550, max_minutes: 580 }
+        cost: { amount: 8, currency: USD, scope: per_person, note: Tarifa inicial publicada; confirmar no checkout e para o serviço selecionado. }
+        comfort: Ônibus direto de longa distância; conforto depende da categoria 5 Stars.
+        frequency: Quatro partidas diárias publicadas; reconfirmar quadro na data da viagem.
+        connection_risk: Sem troca de veículo na rota direta; considerar trânsito e possível chegada após a meia-noite.
+        description: O operador publica jornada de aproximadamente 9h10–9h40 e tarifa inicial de US$ 8 entre Luxor e Giza/Cairo.
+        when_to_use: Comparar se o custo for prioritário e a chegada rodoviária não comprometer o descanso.
+        limitations: Confirmar ponto de chegada (Giza ou Cairo), bagagem, horário e trânsito.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-luxor-cairo-ground-options-dec-2026 }
+      - id: lxr-cai-sleeper
+        mode: train
+        status: alternative
+        label: Alternativa noturna · leito
+        certainty: estimate
+        booking_status: not_booked
+        operator: Trem noturno · ENR/Abela (canal de venda a confirmar)
+        route: [Luxor, Cairo]
+        segment_duration: { min_minutes: 565, max_minutes: 570 }
+        comfort: Permite deslocar à noite; cabine e serviço precisam ser confirmados.
+        frequency: Serviços noturnos publicados; confirmar partida, chegada e dias de operação.
+        connection_risk: Sem conexão modal prevista; risco de atraso e compra para estrangeiros.
+        description: Referência aproximada de 9h25–9h30, sujeita ao trem e horário selecionados.
+        when_to_use: Apenas com margem para imprevistos e chegada no dia anterior ao voo internacional.
+        limitations: Não programar atividade ou conexão crítica logo após a chegada; confirmar canal de compra.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-luxor-cairo-ground-options-dec-2026 }
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:enr-foreign-nationality-booking }
+  - id: egypt-2027:transport-option-group:aswan-luxor
+    type: TransportOptionGroup
+    kind: intercity
+    route_stage_ref: { scope: trip, type: RouteStage, id: egypt-2027:route-stage:02 }
+    origin: { label: Aswan }
+    destination: { label: Luxor }
+    comparison_date: 2026-12-29
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-aswan-luxor-options-dec-2026 }
+      - { scope: trip, type: Evidence, id: egypt-2027:evidence:enr-foreign-nationality-booking }
+      - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-aswan-luxor-cruise-dec-2026 }
+    notes: O transfer preferido no planejamento inclui paradas em Kom Ombo e Edfu. O cruzeiro tem duração e escopo diferentes e exigiria reestruturar as noites-base; não é equivalente a um traslado direto.
+    options:
+      - id: asw-lxr-private-stops
+        mode: transfer
+        status: preferred
+        label: Preferência do roteiro · privado com visitas
+        certainty: estimate
+        booking_status: not_booked
+        operator: Operador ainda não escolhido
+        route: [Aswan, Kom Ombo, Edfu, Luxor]
+        journey_duration: { min_minutes: 420, max_minutes: 540 }
+        comfort: Retirada e desembarque na hospedagem podem reduzir trocas com bagagem; confirmar veículo, ar-condicionado e padrão do serviço na cotação.
+        frequency: Serviço privado sob demanda; depende de confirmação do operador.
+        connection_risk: Não há conexão entre veículos prevista; validar permissões/checkpoints, tempo de visita, última entrada de Edfu e margem de chegada.
+        description: Estimativa de 7–9 horas incluindo visitas a Kom Ombo e Edfu. Não representa tempo de condução pura nem duração porta a porta calculada para hotéis específicos.
+        when_to_use: Melhor alinhamento com a decisão de incluir os dois templos no deslocamento para Luxor.
+        limitations: Guia, ingressos, permissões, espera, alimentação, preço total e cancelamento precisam constar por escrito na cotação.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-aswan-luxor-options-dec-2026 }
+      - id: asw-lxr-day-train
+        mode: train
+        status: alternative
+        label: Alternativa direta · trem diurno
+        certainty: estimate
+        booking_status: not_booked
+        operator: Egyptian National Railways (ENR)
+        route: [Aswan, Luxor]
+        segment_duration: { min_minutes: 180, max_minutes: 240 }
+        comfort: Viagem independente sem paradas turísticas incluídas; conforto varia por classe e material circulante.
+        frequency: Serviços e horários dependem do quadro ferroviário; verificar a data selecionada.
+        connection_risk: Baixo risco de conexão modal se o serviço for direto; confirmar estação, pontualidade e acesso à hospedagem.
+        description: Faixa de aproximadamente 3–4 horas preservada da pesquisa editorial; não corresponde a trem ou horário selecionado.
+        when_to_use: Melhor opção para deslocamento direto e chegada sem o tempo adicional de visitas.
+        limitations: A ENR informa que a reserva online para estrangeiros está em desenvolvimento; confirmar compra por canal autorizado e disponibilidade.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-aswan-luxor-options-dec-2026 }
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:enr-foreign-nationality-booking }
+      - id: asw-lxr-nile-cruise
+        mode: cruise
+        status: conditional
+        label: Experiência alternativa · cruzeiro 3 noites
+        certainty: estimate
+        booking_status: not_booked
+        operator: Operadores de cruzeiro no Nilo · barco e categoria a escolher
+        route: [Aswan, Kom Ombo, Edfu, Luxor]
+        journey_duration: { min_minutes: 4320, max_minutes: 4320 }
+        cost: { amount: 1800, currency: USD, scope: per_person, note: Tarifa inicial de alta temporada publicada para 2026/2027; VAT de 10% cobrado à parte a bordo. Não é tarifa de transporte simples. }
+        comfort: Hospedagem e deslocamento em embarcação; conforto depende do barco e da categoria de cabine.
+        frequency: Saídas em dias específicos; operador consultado lista partidas Aswan–Luxor de sexta a segunda.
+        connection_risk: Baixo risco de conexão entre modais; risco de calendário, nível do rio, operador e inclusões do pacote.
+        description: Cruzeiro de 3 noites/4 dias, com hospedagem e visitas durante o trajeto. É uma experiência que substitui noites em terra, não um traslado rápido.
+        when_to_use: Somente se houver decisão de substituir parte da estadia em Aswan/Luxor por uma experiência fluvial.
+        limitations: Exige rever noites, passeios, bagagem e orçamento; confirmar calendário e inclusões. O preço inicial não é cotação para as datas do roteiro.
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: egypt-2027:evidence:egypt-aswan-luxor-cruise-dec-2026 }
+

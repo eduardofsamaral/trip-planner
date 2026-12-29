@@ -1,0 +1,34 @@
+---
+import "./TransportExecutionSection.css";
+import TransportSummary from "../TransportSummary/TransportSummary.astro";
+import InternationalFlights from "../InternationalFlights/InternationalFlights.astro";
+import IntercityTransportSection from "../IntercityTransportSection/IntercityTransportSection.astro";
+type Option = {
+  id:string; mode:string; status:"preferred"|"reference"|"alternative"|"conditional"|"unconfirmed"|"low_priority"|"not_recommended"|"not_approved";
+  label:string; operator?:string; route?:string[]; connections?:string[]; journeyDuration?:string; segmentDuration?:string; doorToDoorDuration?:string;
+  cost?:string; costScope?:string; costNote?:string; comfort?:string; frequency?:string; connectionRisk?:string; description?:string;
+  whenToUse?:string; limitations?:string; bookingStatus?:string; certainty?:string;
+  evidence?:Array<{label:string;url:string;status?:string;observedAt?:string}>;
+};
+type Group={id:string;kind:string;direction?:"outbound"|"return";routeStageId:string;origin:string;originCode?:string;originAirport?:string;destination:string;destinationCode?:string;destinationAirport?:string;options:Option[];notes?:string};
+type RouteStage={id:string;sequence:number;from:{name:string};to:{name:string}};
+const { stages, groups } = Astro.props as { stages:RouteStage[]; groups:Group[] };
+const flights=groups.filter((group)=>group.kind==="international_flight");
+const stageSequence=new Map(stages.map((stage)=>[stage.id,stage.sequence]));
+const intercity=groups.filter((group)=>group.kind==="intercity").sort((a,b)=>(stageSequence.get(a.routeStageId)??999)-(stageSequence.get(b.routeStageId)??999));
+const preferredLabel=(group?:Group)=>group?.options.find((option)=>option.status==="preferred")?.label;
+const routeSummaryStages=[...stages].sort((a,b)=>a.sequence-b.sequence).map((stage,index)=>{
+  const group=intercity.find((item)=>item.routeStageId===stage.id);
+  return {id:stage.id,sequence:stage.sequence,from:stage.from.name,to:stage.to.name,status:group?preferredLabel(group)??"Alternativas em avaliação":index===1?"Circuito/experiência com paradas · ver comparação":"Deslocamento a confirmar"};
+});
+---
+<section class="transport-execution" data-testid="transport-execution" aria-labelledby="transport-execution-title">
+  <h3 id="transport-execution-title">Transportes</h3>
+  <TransportSummary
+    outbound={{from:"Recife (REC)",to:"Cairo (CAI)",status:preferredLabel(flights.find((group)=>group.direction==="outbound"))??"Alternativas em pesquisa"}}
+    stages={routeSummaryStages}
+    return={{from:"Cairo (CAI)",to:"Recife (REC)",status:preferredLabel(flights.find((group)=>group.direction==="return"))??"Alternativas em pesquisa"}}
+  />
+  <InternationalFlights groups={flights}/>
+  <IntercityTransportSection groups={intercity}/>
+</section>
