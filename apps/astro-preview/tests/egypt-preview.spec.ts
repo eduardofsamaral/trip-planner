@@ -124,13 +124,13 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(luxorRegions.nth(2)).toHaveAttribute("data-region-role", "alternative");
   await expect(luxorRegions.nth(3)).toHaveAttribute("data-region-role", "experience");
   const downtownRegion = cairoBase.getByTestId("region-card").first();
-  await expect(downtownRegion.locator(":scope > figure")).toHaveCount(1);
+  await expect(downtownRegion.locator(":scope > .astro-region-card__media > figure")).toHaveCount(1);
   const downtownStructure = await downtownRegion.evaluate((card) => {
     const content = card.querySelector(".astro-region-card__content");
     const eyebrow = content?.querySelector(".astro-region-card__eyebrow");
     return {
       topLevel: Array.from(card.children).map((child) =>
-        child.tagName.toLowerCase() === "figure" ? "image" :
+        child.classList.contains("astro-region-card__media") ? "media" :
         child.classList.contains("astro-region-card__content") ? "content" : "other"
       ),
       contentOrder: content
@@ -144,7 +144,7 @@ test("renders canonical Egypt data using the existing site design system", async
     };
   });
   expect(downtownStructure).toEqual({
-    topLevel: ["image", "content"],
+    topLevel: ["media", "content"],
     contentOrder: ["eyebrow", "heading"],
     areaInsideEyebrow: true,
     badgeInsideEyebrow: true,
