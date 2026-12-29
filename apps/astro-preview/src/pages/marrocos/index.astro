@@ -10,6 +10,10 @@ import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import RegionSection from "../../components/RegionSection/RegionSection.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
 import Chip from "../../components/Chip/Chip.astro";
+import VisaCard from "../../components/VisaCard/VisaCard.astro";
+import CultureSafety from "../../components/CultureSafety/CultureSafety.astro";
+import EmergencyContacts from "../../components/EmergencyContacts.astro";
+import TransportExecutionSection from "../../components/TransportExecutionSection/TransportExecutionSection.astro";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } =
@@ -221,6 +225,31 @@ const pendingLabels: Record<string, string> = {
   "stay-region-casablanca": "Orientação territorial de hospedagem · Casablanca",
 };
 const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " ");
+
+const visaRequirement = domainRecords.find((record) => record.type === "VisaRequirement") as
+  | Record<string, any>
+  | undefined;
+const emergencyContacts = domainRecords.filter((record) => record.type === "EmergencyContact");
+const cultureSafetyTopics = domainRecords
+  .filter((record) => record.type === "NarrativeBlock")
+  .map((record) => ({
+    id: String(record.id).split(":").pop(),
+    kind: String(record.kind) as "culture" | "etiquette" | "safety",
+    title: String(record.title),
+    summary: typeof record.summary === "string" ? record.summary : undefined,
+    guidance: Array.isArray(record.guidance) ? record.guidance.map(String) : [],
+    safetyLevel:
+      record.safety_level === "warning" || record.safety_level === "critical"
+        ? record.safety_level
+        : undefined,
+    sources: Array.isArray(record.sources)
+      ? record.sources.map((source) => ({ label: String(source.label), url: String(source.url) }))
+      : [],
+    checkedAt: typeof record.verification_date === "string" ? record.verification_date : undefined,
+    sourceStatus: typeof record.source_status === "string" ? record.source_status : undefined,
+    reconfirmation: typeof record.reconfirmation === "string" ? record.reconfirmation : undefined,
+  }));
+
 ---
 
 <BaseLayout
@@ -487,6 +516,7 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
           }
         />
       </section>
+      <TransportExecutionSection stages={routeStages} groups={[]} />
     </Fragment>
     <Fragment slot="budget">
       <section class="trip-route" aria-labelledby="budget-title">
@@ -519,10 +549,57 @@ const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " "
         </ul>
       </section>
     </Fragment>
-    <Fragment slot="preparation-visa" />
-    <Fragment slot="preparation-culture-safety" />
-    <Fragment slot="preparation-contacts" />
-    <Fragment slot="sources" />
+    <Fragment slot="preparation-visa">
+      {visaRequirement && (
+        <VisaCard
+          requirementState={String(visaRequirement.requirement_state) as "required" | "exempt" | "conditional" | "unconfirmed"}
+          destination="Marrocos"
+          nationality={String((visaRequirement.nationality as Record<string, unknown>)?.label ?? "Brasileira")}
+          validity={String((visaRequirement.validity as Record<string, unknown>)?.maximum_stay ?? "")}
+          documents={Array.isArray(visaRequirement.documents) ? visaRequirement.documents.map(String).join("; ") : undefined}
+          sourceStatus="needs_reconfirmation"
+          sourceLabel="Visit Morocco — formalidades"
+          sourceUrl={String((visaRequirement.application as Record<string, unknown>)?.url ?? "https://www.visitmorocco.com/pt/formalidades")}
+          checkedAt={String(visaRequirement.verification_date ?? "")}
+          reconfirmation={String(visaRequirement.reconfirmation ?? "")}
+          procedureUrl={String((visaRequirement.application as Record<string, unknown>)?.url ?? "https://www.visitmorocco.com/pt/formalidades")}
+          procedureLabel="Consultar formalidades oficiais de entrada"
+        />
+      )}
+    </Fragment>
+    <Fragment slot="preparation-culture-safety">
+      <CultureSafety
+        topics={cultureSafetyTopics}
+        title="Cultura, etiqueta e segurança"
+        description="Orientações registradas a partir das fontes consultadas em dezembro de 2026. Reconfirmar avisos, regras e condições antes e durante a viagem."
+      />
+    </Fragment>
+    <Fragment slot="preparation-contacts">
+      <p>
+        Os números nacionais apresentam divergência entre fontes oficiais: 190/19 para polícia e
+        150/15 para ambulância e bombeiros. Os dois registros foram preservados; confirmar a
+        discagem e a cobertura antes do embarque.
+      </p>
+      <EmergencyContacts contacts={emergencyContacts as Array<Record<string, any>>} />
+    </Fragment>
+    <Fragment slot="sources">
+      <section class="trip-route" aria-labelledby="morocco-sources-title">
+        <div class="catalog-heading">
+          <div>
+            <h2 id="morocco-sources-title">Fontes e reconfirmação</h2>
+            <p>Referências oficiais e operacionais usadas no planejamento; consultar novamente antes de contratar ou viajar.</p>
+          </div>
+        </div>
+        <ul>
+          <li><a href="https://www.visitmorocco.com/pt/formalidades" target="_blank" rel="noopener noreferrer">Visit Morocco — formalidades de entrada</a></li>
+          <li><a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">ONCF — horários e bilhetes ferroviários</a></li>
+          <li><a href="https://www.gov.uk/foreign-travel-advice/morocco" target="_blank" rel="noopener noreferrer">GOV.UK — aviso de viagem ao Marrocos</a></li>
+          <li><a href="https://www.smartraveller.gov.au/destinations/africa/morocco" target="_blank" rel="noopener noreferrer">Smartraveller — Morocco travel advice</a></li>
+          <li><a href="https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles" target="_blank" rel="noopener noreferrer">France Diplomatie — contatos úteis</a></li>
+          <li><a href="https://www.gov.br/mre/pt-br/embaixada-rabat" target="_blank" rel="noopener noreferrer">Embaixada do Brasil em Rabat</a></li>
+        </ul>
+      </section>
+    </Fragment>
     <Fragment slot="diagnostics">
       <p data-testid="migration-coverage">
         {coverage.publicEditorialUnitCount} fichas editoriais previstas ·
