@@ -83,9 +83,15 @@ const orderedRegions = regions
 
 <script>
   document.querySelectorAll<HTMLElement>('[data-testid="region-carousel"]').forEach((viewport) => {
-    if (viewport.dataset.controlsReady || viewport.classList.contains("astro-region-section__viewport--static")) return;
+    if (
+      viewport.dataset.controlsReady ||
+      viewport.classList.contains("astro-region-section__viewport--static")
+    )
+      return;
     viewport.dataset.controlsReady = "true";
-    const controls = viewport.parentElement?.querySelector<HTMLElement>(".astro-region-section__controls");
+    const controls = viewport.parentElement?.querySelector<HTMLElement>(
+      ".astro-region-section__controls",
+    );
     const previous = controls?.querySelector<HTMLButtonElement>("[data-region-prev]");
     const next = controls?.querySelector<HTMLButtonElement>("[data-region-next]");
     if (!previous || !next) return;
