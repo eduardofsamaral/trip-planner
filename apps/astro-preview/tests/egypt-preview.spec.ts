@@ -728,7 +728,12 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(luxorCairoDay.locator(".daily-timeline__summary")).not.toContainText(/voo doméstico/i);
   const returnDay = page.getByTestId("day-card").nth(14);
   await expect(returnDay.locator(".daily-timeline__summary")).not.toContainText(/voo internacional de retorno/i);
-  await expect(page.getByTestId("mobility-legend").locator(".daily-timeline__mobility-legend")).toContainText(/voo internacional/i);
+  await expect(
+    page
+      .getByTestId("mobility-legend")
+      .locator(".daily-timeline__mobility-legend")
+      .filter({ hasText: /voo internacional/i }),
+  ).toHaveCount(1);
   await expect(page.getByRole("heading", { name: "Orçamento", exact: true })).toBeVisible();
   const cityNames = await page.locator("#city-base-panel-cairo-gize .trip-city-chapter h3, #city-base-panel-aswan .trip-city-chapter h3, #city-base-panel-luxor .trip-city-chapter h3").allTextContents();
   expect(cityNames).toHaveLength(3);
