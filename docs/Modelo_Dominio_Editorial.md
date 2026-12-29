@@ -50,3 +50,10 @@ As regras de domínio, modelagem, apresentação, conteúdo e validação são u
 Não se mantém um padrão legado permanente nem se antecipam alterações transversais nos roteiros ainda não migrados. A adequação de cada legado ocorre no escopo da sua própria migração, preservando conteúdo, fontes, evidências, decisões e estados válidos. Nenhum dado ausente deve ser inferido para preencher lacunas.
 
 Antes da implementação, auditar divergências em cinco dimensões: domínio e relações; atributos versus narrativa editorial; composição e apresentação; integridade e proveniência do conteúdo; validação automatizada. Corrigir as divergências encontradas no mesmo lote da migração e incluir critérios e testes observáveis para cada regra aplicável.
+
+
+## NarrativeBlock — conteúdo narrativo transversal
+
+Use `NarrativeBlock` para conteúdo discursivo transversal com desenvolvimento próprio, que não pertence a uma ficha de Place, Attraction, City ou outra entidade. A família admite os temas `culture`, `etiquette` e `safety`; cada bloco possui título, resumo, orientações curtas, fontes individualizadas, data de verificação, estado da fonte e instrução de reconfirmação. Blocos de segurança exigem `safety_level`.
+
+O Publication Plan seleciona e ordena os registros. O renderer não lê Markdown para selecionar ou publicar conteúdo. Não duplicar em NarrativeBlock fatos canônicos já mantidos em registros de domínio.

@@ -113,7 +113,7 @@ describe("Egypt typed editorial aggregate", () => {
     ]);
   });
 
-  it("publishes all 47 migrated Egypt fiches with complete public-block coverage", () => {
+  it("publishes all 50 migrated Egypt editorial records, including three NarrativeBlock", () => {
     const loaded = loadEgypt();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -128,16 +128,16 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "complete",
-      publicEditorialUnitCount: 47,
-      migratedEditorialUnitCount: 47,
+      publicEditorialUnitCount: 50,
+      migratedEditorialUnitCount: 50,
       pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 47,
+      editorialRecordCount: 50,
     });
-    expect(publication.editorialItems).toHaveLength(47);
-    expect(publication.editorialItems.every((record) => record.type.endsWith("Editorial"))).toBe(true);
-    expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial", "RegionEditorial", "LocalTransportEditorial"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
+    expect(publication.editorialItems).toHaveLength(50);
+    expect(publication.editorialItems.every((record) => record.type.endsWith("Editorial") || record.type === "NarrativeBlock")).toBe(true);
+    expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial", "RegionEditorial", "LocalTransportEditorial", "NarrativeBlock"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
       CityEditorial: 3,
       AttractionEditorial: 9,
       FoodEditorial: 6,
@@ -145,6 +145,7 @@ describe("Egypt typed editorial aggregate", () => {
       StayEditorial: 10,
       RegionEditorial: 13,
       LocalTransportEditorial: 3,
+      NarrativeBlock: 3,
     });
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.trip.id).toBe("egypt-2027");

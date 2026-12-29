@@ -190,6 +190,7 @@ const schemaByType: Record<string, string> = {
   TransitConnection: "transit-connection",
   TransportLeg: "transport-leg",
   VisaRequirement: "visa-requirement",
+  NarrativeBlock: "narrative-block",
 };
 
 function selectorKey(selector: SourceSelector): string {

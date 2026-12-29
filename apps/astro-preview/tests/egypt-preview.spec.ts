@@ -813,3 +813,35 @@ test("uses semantic h2 headings without decorative dividers for editorial sectio
     expect(style.wrapperBorder).toBe("0px");
   }
 });
+
+test("renders the published culture, etiquette and safety records in preparation", async ({ page }) => {
+  await page.goto("egito/");
+  const preparation = page.locator('[data-template-section="preparation"]');
+  const cultureSafety = preparation.getByTestId("culture-safety");
+  const contacts = preparation.getByTestId("emergency-contacts");
+
+  await expect(cultureSafety).toBeVisible();
+  await expect(contacts).toBeVisible();
+  const ids = await cultureSafety.locator("[data-topic-id]").evaluateAll((nodes) =>
+    nodes.map((node) => node.getAttribute("data-topic-id")),
+  );
+  expect(ids).toEqual([
+    "egypt-2027:narrative-block:cultural-context",
+    "egypt-2027:narrative-block:etiquette-photography",
+    "egypt-2027:narrative-block:personal-security",
+  ]);
+  await expect(cultureSafety.getByText("Cultura e convivência religiosa")).toBeVisible();
+  await expect(cultureSafety.getByText(/Fotografia pessoal não comercial/)).toBeVisible();
+  await expect(cultureSafety.getByText(/alto grau de cautela/)).toBeVisible();
+  await expect(cultureSafety.getByRole("link", { name: /Smartraveller — aviso de viagem/ })).toHaveAttribute(
+    "href",
+    "https://www.smartraveller.gov.au/destinations/africa/egypt",
+  );
+  await expect(cultureSafety.getByText("Consultado em 28/12/2026")).toHaveCount(3);
+  await expect(cultureSafety.getByText(/Reconsultar avisos oficiais imediatamente/)).toBeVisible();
+  const followsContacts = await cultureSafety.evaluate(
+    (node, contact) => Boolean(node.compareDocumentPosition(contact as Node) & Node.DOCUMENT_POSITION_FOLLOWING),
+    await contacts.elementHandle(),
+  );
+  expect(followsContacts).toBe(true);
+});

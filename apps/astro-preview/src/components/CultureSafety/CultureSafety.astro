@@ -12,9 +12,10 @@ interface Topic {
   summary?: string;
   guidance: string[];
   safetyLevel?: SafetyLevel;
-  sourceLabel?: string;
-  sourceUrl?: string;
+  sources?: Array<{ label: string; url: string }>;
   checkedAt?: string;
+  sourceStatus?: "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable";
+  reconfirmation?: string;
 }
 
 interface Props {
@@ -73,15 +74,18 @@ const visibleTopics = topics.filter((topic) => topic.summary || topic.guidance.l
               <p>{item}</p>
             ))}
           </div>
-          {(topic.sourceLabel || topic.sourceUrl || topic.checkedAt) && (
+          {(topic.sources?.length || topic.checkedAt || topic.reconfirmation) && (
             <footer class="astro-culture-topic__source">
-              {topic.sourceLabel && <span>{topic.sourceLabel}</span>}
-              {topic.sourceUrl && (
-                <a href={topic.sourceUrl} target="_blank" rel="noopener noreferrer">
-                  Fonte
+              {topic.sources?.map((source) => (
+                <a href={source.url} target="_blank" rel="noopener noreferrer">
+                  {source.label}
                 </a>
+              ))}
+              {topic.checkedAt && <span>Consultado em {topic.checkedAt}</span>}
+              {topic.sourceStatus && topic.sourceStatus !== "current" && (
+                <span>Fonte requer reconfirmação</span>
               )}
-              {topic.checkedAt && <span>Verificado em {topic.checkedAt}</span>}
+              {topic.reconfirmation && <span>{topic.reconfirmation}</span>}
             </footer>
           )}
         </article>

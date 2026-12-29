@@ -245,8 +245,51 @@ describe("composePublicationDocument", () => {
     const parsed = parsePublicationPlan(source, validators.get("https://trip-planner.local/schemas/publication-plan.schema.json"));
     expect(parsed.issues).toEqual([]);
     expect(parsed.plan?.sections.map((section) => section.content_type)).toEqual([
-      "CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "RegionEditorial", "StayEditorial", "LocalTransportEditorial",
+      "CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "RegionEditorial", "StayEditorial", "LocalTransportEditorial", "NarrativeBlock",
     ]);
+  });
+
+  it("publishes NarrativeBlock records selected by the publication plan", () => {
+    const baseDataset = fixtureDataset();
+    const narrative = {
+      scope: "trip" as const,
+      id: "egypt:narrative-block:culture",
+      type: "NarrativeBlock",
+      kind: "culture",
+      title: "Cultura e convivência religiosa",
+      summary: "Contexto cultural.",
+      guidance: ["Respeitar costumes locais."],
+      sources: [{ label: "Fonte oficial", url: "https://example.org/culture" }],
+      verification_date: "2026-12-28",
+      source_status: "current",
+      reconfirmation: "Reconfirmar antes da visita.",
+    };
+    const dataset: DomainDataset = {
+      ...baseDataset,
+      records: [...baseDataset.records, narrative],
+    };
+    const basePlan = plan();
+    const publicationPlan = plan({
+      sections: [
+        ...basePlan.sections,
+        {
+          id: "culture-safety",
+          title: "Cultura, etiqueta e segurança",
+          sequence: 2,
+          content_type: "NarrativeBlock",
+          units: [{
+            id: "culture",
+            kind: "editorial_record",
+            visibility: "public",
+            status: "migrated",
+            reference: { scope: "trip", type: "NarrativeBlock", id: narrative.id },
+          }],
+        },
+      ],
+    });
+    const document = composePublicationDocument(dataset, publicationPlan);
+    expect(document.status).toBe("ready");
+    expect(document.editorialItems).toContainEqual(narrative);
   });
 
   it("rejects malformed plans and reports duplicate or incomplete declarations", () => {
