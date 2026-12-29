@@ -16,6 +16,7 @@ import VisaCard from "../../components/VisaCard/VisaCard.astro";
 import TripGallery from "../../components/TripGallery/TripGallery.astro";
 import Chip from "../../components/Chip/Chip.astro";
 import TransportExecutionSection from "../../components/TransportExecutionSection/TransportExecutionSection.astro";
+import ItineraryCircuitPanel from "../../components/ItineraryCircuitPanel/ItineraryCircuitPanel.astro";
 import SeasonalComparison from "../../components/SeasonalComparison/SeasonalComparison.astro";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
@@ -24,6 +25,7 @@ const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places,
 const tripHeader = trip as typeof trip & { summary?: string; subtitle?: string };
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const itineraryCircuits = visitGroups.filter((item) => item.groupType === "itinerary_circuit");
+const passageStops = visitGroups.filter((item) => item.groupType === "passage_stop");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
 const seasonalComparison = domainRecords.find((record) => record.type === "SeasonalComparison");
@@ -900,9 +902,143 @@ const intercityRouteItems: IntercityRouteItem[] = routeSequenceGroups.flatMap((g
   }
   return [card, transfer];
 });
-const circuitTransportLeg = intercityRouteLegs.find(
-  (leg) => leg.fromId === "place:city:aswan" && leg.toId === "place:city:luxor",
-);
+const circuitTransportLegRecord = domainRecords.find((record) => {
+  const from = record.from as { id?: string } | undefined;
+  const to = record.to as { id?: string } | undefined;
+  return (
+    record.type === "TransportLeg" &&
+    from?.id === "place:city:aswan" &&
+    to?.id === "place:city:luxor"
+  );
+});
+type CircuitEvidenceViewModel = {
+  id: string;
+  claim?: string;
+  notes?: string;
+  status?: string;
+  observedAt?: string;
+  sources: string[];
+};
+type CircuitAttractionViewModel = {
+  item: any;
+  images: Array<(typeof media)[number]>;
+  priority?: { label: string; className: string; tone: string };
+  summary: string;
+  details: [string, unknown][];
+  sources: Array<{ label: string; url: string; status?: string; observedAt?: string }>;
+};
+type CircuitStopViewModel = {
+  id: string;
+  title: string;
+  notes?: string;
+  durationLabel?: string;
+  overnightCount: number;
+  attractions: CircuitAttractionViewModel[];
+};
+const circuitEvidenceFor = (references: unknown): CircuitEvidenceViewModel[] => {
+  if (!Array.isArray(references)) return [];
+  return references.flatMap((reference) => {
+    const ref = reference as { id?: string; type?: string };
+    if (ref.type !== "Evidence") return [];
+    const record = domainRecords.find(
+      (candidate) => candidate.type === "Evidence" && candidate.id === ref.id,
+    );
+    if (!record) return [];
+    return [
+      {
+        id: String(record.id),
+        claim: typeof record.claim === "string" ? record.claim : undefined,
+        notes: typeof record.notes === "string" ? record.notes : undefined,
+        status: typeof record.status === "string" ? record.status : undefined,
+        observedAt: typeof record.observed_at === "string" ? record.observed_at : undefined,
+        sources: Array.isArray(record.sources) ? record.sources.map(String) : [],
+      },
+    ];
+  });
+};
+const attractionPriority = (value: unknown) => {
+  const map: Record<string, { label: string; className: string; tone: string }> = {
+    must_see: { label: "Imperdível", className: "must-see", tone: "emphasis" },
+    recommended: { label: "Recomendada", className: "recommended", tone: "positive" },
+    complementary: { label: "Complementar", className: "complementary", tone: "muted" },
+    alternative: { label: "Alternativa", className: "alternative", tone: "info" },
+    less_suitable: { label: "Menor adequação", className: "less-suitable", tone: "warning" },
+  };
+  return map[String(value ?? "")];
+};
+const circuitPresentationFor = (
+  circuit: (typeof itineraryCircuits)[number],
+): {
+  origin: string;
+  destination: string;
+  stops: CircuitStopViewModel[];
+  transportLeg: Record<string, any>;
+  transportEvidence: CircuitEvidenceViewModel[];
+} => {
+  const stage = routeStages.find((candidate) => candidate.groupId === circuit.id);
+  const leg = circuitTransportLegRecord;
+  const orderedStopRefs = Array.isArray(leg?.intermediate_stops)
+    ? [...leg.intermediate_stops].sort((a, b) => Number(a.sequence ?? 0) - Number(b.sequence ?? 0))
+    : [];
+  const stops: CircuitStopViewModel[] = orderedStopRefs.flatMap((reference) => {
+    const stopReference = reference.visit_group_ref as { id?: string; type?: string } | undefined;
+    const group = passageStops.find((candidate) => candidate.id === stopReference?.id);
+    if (!group || group.parentGroupId !== circuit.id) return [];
+    const placeIds = group.places.map((place) => place.id);
+    const stopAttractions: CircuitAttractionViewModel[] = attractionItems
+      .filter((item) =>
+        (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
+          (subject) => subject.type === "Place" && placeIds.includes(subject.id),
+        ),
+      )
+      .map((item) => {
+        const references = Array.isArray(item.media_refs) ? item.media_refs : [];
+        const images = references
+          .map((reference) => media.find((asset) => asset.id === reference.id))
+          .filter((asset): asset is (typeof media)[number] => Boolean(asset));
+        const details = [
+          ...Object.entries((item.sections ?? {}) as Record<string, unknown>),
+          ...(typeof item.best_visit_window === "string"
+            ? [["best_visit_window", item.best_visit_window] as [string, unknown]]
+            : []),
+        ];
+        return {
+          item,
+          images,
+          priority: attractionPriority(item.classification),
+          summary: typeof item.summary === "string" ? item.summary : "",
+          details,
+          sources: circuitEvidenceFor(item.evidence_refs).flatMap((evidence) =>
+            evidence.sources.map((url) => ({
+              label: url.replace(/^https?:\/\//, "").replace(/\/$/, ""),
+              url,
+              status: evidence.status,
+              observedAt: evidence.observedAt
+                ? evidence.observedAt.slice(0, 10).split("-").reverse().join("/")
+                : undefined,
+            })),
+          ),
+        };
+      });
+    return [
+      {
+        id: group.id,
+        title: group.title,
+        notes: group.notes,
+        durationLabel: group.durationLabel,
+        overnightCount: group.overnightCount ?? 0,
+        attractions: stopAttractions,
+      },
+    ];
+  });
+  return {
+    origin: stage?.from.name ?? circuit.places[0]?.name ?? "Origem",
+    destination: stage?.to.name ?? circuit.places.at(-1)?.name ?? "Destino",
+    stops,
+    transportLeg: (leg ?? {}) as Record<string, any>,
+    transportEvidence: circuitEvidenceFor(leg?.evidence_refs),
+  };
+};
 const routeMapPoints = routeSequenceGroups.flatMap((group) => {
   const place = places.find((candidate) => candidate.id === group.places[0]?.id);
   if (!place?.coordinates) return [];
@@ -1297,30 +1433,11 @@ const transportModeLabel = (value?: string) =>
                         </div>
                       </div>
                     </header>
-                    <section class="trip-route" aria-label="Etapas e informações do circuito">
-                      <h4>Aswan → Kom Ombo → Edfu → Luxor</h4>
-                      <p>
-                        Transfer privado rodoviário preferido no planejamento, com retirada na
-                        hospedagem em Aswan e desembarque na hospedagem em Luxor. Kom Ombo e Edfu
-                        são paradas de visita, não cidades-base.
-                      </p>
-                      {(circuitTransportLeg?.facts ?? []).length > 0 && (
-                        <dl class="trip-circuit-facts">
-                          {(circuitTransportLeg?.facts ?? []).map((fact) => (
-                            <div>
-                              <dt>{fact.label}</dt>
-                              <dd>{fact.value}</dd>
-                            </div>
-                          ))}
-                        </dl>
-                      )}
-                      {circuitTransportLeg?.operationalAlert && (
-                        <p role="note">{circuitTransportLeg.operationalAlert}</p>
-                      )}
-                      <p>
-                        Modalidade sugerida; operador, cotação e contratação ainda não definidos.
-                      </p>
-                    </section>
+                    <ItineraryCircuitPanel
+                      circuit={circuit}
+                      {...circuitPresentationFor(circuit)}
+                      budgetItems={budgetItems}
+                    />
                   </section>
                 );
               })}

@@ -553,3 +553,22 @@ records:
     address: 90 Mohamed Farid Street, El Manshiya, Luxor
     parent: { scope: shared, type: Place, id: place:city:luxor }
 
+
+  - id: place:attraction:kom-ombo-temple
+    type: Place
+    name: Templo de Kom Ombo
+    place_type: attraction
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:egypt
+  - id: place:attraction:edfu-temple
+    type: Place
+    name: Templo de Hórus, em Edfu
+    place_type: attraction
+    country_code: EG
+    parent:
+      scope: shared
+      type: Place
+      id: place:country:egypt

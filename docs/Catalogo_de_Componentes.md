@@ -584,6 +584,16 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 - **Comparações:** IntercityRoute não compara alternativas. Alternativas, custos e condições detalhadas permanecem em Execução → Transportes e usam TransportComparison (#513), conforme a #516.
 - **Responsividade/acessibilidade:** preservar a sequência geográfica no carrossel horizontal, com rolagem por toque/trackpad/teclado, controles nomeados e foco visível. Em telas estreitas, permitir a navegação horizontal sem clipping dos fatos dentro dos cartões; campos ausentes não geram rótulos vazios.
 
+### ItineraryCircuitPanel, CircuitStop e CircuitTransportDetails — apresentação de circuitos com paradas
+
+- **Responsabilidade:** compor o painel de um circuito itinerante com sequência geográfica, paradas de passagem e serviço de transporte entre hospedagens.
+- **ItineraryCircuitPanel:** apresenta a trilha do dia (origem, paradas e destino), as fichas das paradas e, em bloco separado, os detalhes do transporte.
+- **CircuitStop:** identifica a parada, duração estimada e ausência de pernoite; apresenta fichas `AttractionEditorial` com imagens, indicadores, detalhes de visita, custo, cuidados e fontes.
+- **CircuitTransportDetails:** apresenta modalidade, certeza, reserva/contratação, faixa de duração com visitas, retirada, desembarque, bagagem, operador/cotação, alerta operacional e checklist. Fontes e evidências ficam acessíveis em expansão.
+- **Associação de dados:** a ordem vem de `TransportLeg.intermediate_stops.sequence`; cada `visit_group_ref` resolve um `VisitGroup(group_type=passage_stop)` que precisa apontar para o circuito pai. A ficha de atração é resolvida pelo `Place` em `AttractionEditorial.subject_refs`. Não associar por posição de arrays nem inferir parada a partir de texto livre.
+- **Limites:** paradas não criam tabs, cidades-base ou pernoites. Não duplicar mapa/IntercityRoute. Operador, preço, guia e contratação ausentes não são inferidos. Evidências `needs_reconfirmation` mantêm alerta e data de consulta.
+- **CSS e responsividade:** cada componente mantém folha local. Trilha, paradas e transporte empilham em mobile; painéis externos usam superfície suave e conteúdo interno usa superfície de cartão conforme os tokens.
+
 ### IntercityTransportSection — comparativos de deslocamentos entre cidades-base
 
 - **Implementação Astro:** `apps/astro-preview/src/components/IntercityTransportSection/IntercityTransportSection.astro`.

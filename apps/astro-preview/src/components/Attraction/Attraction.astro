@@ -9,6 +9,8 @@ interface Props {
   priority?: Record<string, any>;
   summary: string;
   details: [string, unknown][];
+  sources?: Array<{ label: string; url: string; status?: string; observedAt?: string }>;
+  titleTag?: "h4" | "h5";
   titleFor: (key: string) => string;
   plainLines: (value: unknown) => string[];
   budgetItems?: Record<string, any>[];
@@ -20,6 +22,8 @@ const {
   priority,
   summary,
   details,
+  sources = [],
+  titleTag = "h4",
   titleFor,
   plainLines,
   budgetItems = [],
@@ -78,6 +82,14 @@ const summarizeOpeningHours = (value: unknown) => {
     return {
       value: `Diariamente · ${daily[1]}–${closing[1]}`,
       note: lastEntry ? `Última entrada: ${lastEntry[1]}` : "Confirmar horário de entrada",
+    };
+  }
+  if (closing) {
+    return {
+      value: `Fechamento às ${closing[1]}`,
+      note: lastEntry
+        ? `Última entrada: ${lastEntry[1]}`
+        : "Abertura e última entrada variam; reconfirmar",
     };
   }
   const range = text.match(/(\d{2}h[–-]\d{2}h)/);
@@ -175,7 +187,11 @@ const indicators = [
   )}
 
   <header class="experience-card__header">
-    <h4 class="experience-card__title">{item.title}</h4>
+    {titleTag === "h5" ? (
+      <h5 class="experience-card__title">{item.title}</h5>
+    ) : (
+      <h4 class="experience-card__title">{item.title}</h4>
+    )}
     {priority && (
       <span
         class:list={[
@@ -209,9 +225,13 @@ const indicators = [
     </div>
   )}
 
-  {details.length > 0 && (
+  {(details.length > 0 || sources.length > 0) && (
     <details class="experience-card__disclosure">
-      <summary class="experience-card__disclosure-summary">Detalhes da visita e contexto</summary>
+      <summary class="experience-card__disclosure-summary">
+        {sources.length > 0
+          ? "Detalhes da visita, contexto e fontes"
+          : "Detalhes da visita e contexto"}
+      </summary>
       <div class="experience-card__details">
         {details.map(([key, value]) => (
           <InfoSection title={titleFor(key)} titleTag="h5" className="experience-card__detail">
@@ -226,6 +246,27 @@ const indicators = [
             )}
           </InfoSection>
         ))}
+        {sources.length > 0 && (
+          <InfoSection
+            title="Fontes e reconfirmação"
+            titleTag="h5"
+            className="experience-card__detail"
+          >
+            <ul class="experience-card__sources">
+              {sources.map((source) => (
+                <li>
+                  <a href={source.url} target="_blank" rel="noopener noreferrer">
+                    {source.label}
+                  </a>
+                  {source.observedAt && <span> · consultado em {source.observedAt}</span>}
+                  {source.status === "needs_reconfirmation" && (
+                    <strong> · reconfirmar antes da viagem</strong>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </InfoSection>
+        )}
       </div>
     </details>
   )}

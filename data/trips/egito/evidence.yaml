@@ -634,3 +634,30 @@ records:
     sources:
       - https://egymonuments.gov.eg/archaeological-sites/saqqara/
     notes: Descrição histórica e patrimonial consultada no portal do Ministério egípcio.
+
+  - id: egypt-2027:evidence:kom-ombo-temple-context
+    type: Evidence
+    claim: O Templo de Kom Ombo é um complexo greco-romano dedicado a Sobek e Haroeris, com dois eixos e santuários paralelos; o Museu do Crocodilo apresenta a relação do sítio com o culto de Sobek e múmias de crocodilos.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:kom-ombo-temple
+    status: current
+    certainty: fact
+    observed_at: 2026-12-29T15:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/en/monuments/kom-ombo-temple/
+    notes: Contexto histórico e arquitetônico publicado pelo Ministério do Turismo e Antiguidades. Horários, ingressos e acesso ao museu permanecem sujeitos à reconfirmação operacional.
+  - id: egypt-2027:evidence:edfu-temple-context
+    type: Evidence
+    claim: O Templo de Edfu é dedicado a Hórus e é um dos templos ptolomaicos mais bem preservados; o conjunto inclui pilone, estátuas de Hórus, pátio, salas hipostilas e santuário.
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:edfu-temple
+    status: current
+    certainty: fact
+    observed_at: 2026-12-29T15:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/en/monuments/temple-of-edfu/
+    notes: Contexto histórico e arquitetônico publicado pelo Ministério do Turismo e Antiguidades. Horários, última entrada e ingressos devem ser reconfirmados para a data da visita.

@@ -412,3 +412,44 @@ records:
     transport_mode: car
     overnight_count: 0
     certainty: suggestion
+
+  - id: egypt-2027:visit-group:kom-ombo-passage-stop
+    type: VisitGroup
+    group_type: passage_stop
+    title: Kom Ombo
+    places:
+      - scope: shared
+        type: Place
+        id: place:attraction:kom-ombo-temple
+    overnight_count: 0
+    parent_group:
+      scope: trip
+      type: VisitGroup
+      id: egypt-2027:visit-group:aswan-luxor-circuit
+    stage_refs:
+      - scope: trip
+        type: RouteStage
+        id: egypt-2027:route-stage:02
+    status_state: primary
+    duration_label: 45–75 min de visita
+    notes: Templo duplo de Sobek e Haroeris; o Museu do Crocodilo é um complemento no mesmo complexo, sujeito a acesso no dia.
+  - id: egypt-2027:visit-group:edfu-passage-stop
+    type: VisitGroup
+    group_type: passage_stop
+    title: Edfu
+    places:
+      - scope: shared
+        type: Place
+        id: place:attraction:edfu-temple
+    overnight_count: 0
+    parent_group:
+      scope: trip
+      type: VisitGroup
+      id: egypt-2027:visit-group:aswan-luxor-circuit
+    stage_refs:
+      - scope: trip
+        type: RouteStage
+        id: egypt-2027:route-stage:02
+    status_state: primary
+    duration_label: 1–1.5 h de visita
+    notes: Templo de Hórus; parada de passagem sem mudança de hospedagem.

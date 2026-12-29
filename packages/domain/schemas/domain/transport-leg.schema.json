@@ -160,6 +160,13 @@
           "purpose": {
             "type": "string",
             "minLength": 1
+          },
+          "sequence": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "visit_group_ref": {
+            "$ref": "../common/reference.schema.json"
           }
         }
       }
@@ -171,6 +178,36 @@
     "duration_with_stops_max_minutes": {
       "type": "integer",
       "exclusiveMinimum": 0
+    },
+    "booking_status": {
+      "enum": [
+        "not_booked",
+        "quote_requested",
+        "quote_received",
+        "contracted",
+        "ticketed",
+        "cancelled"
+      ]
+    },
+    "pickup": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dropoff": {
+      "type": "string",
+      "minLength": 1
+    },
+    "luggage_policy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "confirmation_checklist": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
     }
   },
   "allOf": [
@@ -247,6 +284,46 @@
             ],
             "properties": {
               "intermediate_stops": {}
+            }
+          },
+          {
+            "required": [
+              "booking_status"
+            ],
+            "properties": {
+              "booking_status": {}
+            }
+          },
+          {
+            "required": [
+              "pickup"
+            ],
+            "properties": {
+              "pickup": {}
+            }
+          },
+          {
+            "required": [
+              "dropoff"
+            ],
+            "properties": {
+              "dropoff": {}
+            }
+          },
+          {
+            "required": [
+              "luggage_policy"
+            ],
+            "properties": {
+              "luggage_policy": {}
+            }
+          },
+          {
+            "required": [
+              "confirmation_checklist"
+            ],
+            "properties": {
+              "confirmation_checklist": {}
             }
           }
         ]

@@ -583,6 +583,19 @@ A ordem pode variar quando a logística justificar, sem duplicar conteúdo em bl
 - Não duplicar o resumo dentro da cidade-base: a seção local mantém a ficha detalhada e pode ter sua própria subseção “Bate-voltas e excursões”.
 - Se não houver item relevante, omitir o componente inteiro. Não criar cards vazios ou sugestões genéricas apenas para preencher a seção.
 
+#### Apresentação de circuitos com paradas de passagem
+
+Quando um circuito incluir paradas de passagem sem pernoite:
+- apresentar uma trilha visual sequencial com origem, cada parada e destino, na ordem operacional do percurso;
+- dar a cada parada um bloco próprio, com nome, função no percurso, tempo estimado de visita e indicação explícita de ausência de pernoite;
+- ligar as atrações à parada correta e apresentar fichas próprias com o que observar, percurso/experiência, acesso e custo, horários, cuidados, integração e fontes;
+- agrupar várias atrações sob a parada correspondente, mantendo a hierarquia de cada ficha;
+- separar os detalhes do serviço de transporte das atrações: modalidade, duração incluindo visitas, retirada/desembarque, bagagem, operador/cotação, estado de contratação e checklist operacional;
+- distinguir informação confirmada, estimativa, preferência e pendência; não transformar preferência em reserva nem estimativa em horário/tarifa contratados;
+- manter evidências e data de consulta disponíveis em detalhes, com aviso quando a informação exigir reconfirmação.
+
+As paradas continuam associadas ao trecho e não recebem tab própria, cidade-base ou pernoite implícito. A composição não substitui mapa/IntercityRoute, responsável pelo percurso geográfico.
+
 #### Conteúdo do circuito itinerante
 
 O painel de circuito deve refletir o encadeamento real da experiência. Pode incluir:
