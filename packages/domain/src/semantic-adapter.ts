@@ -189,6 +189,7 @@ const schemaByType: Record<string, string> = {
   RouteStage: "route-stage",
   TransitConnection: "transit-connection",
   TransportLeg: "transport-leg",
+  VisaRequirement: "visa-requirement",
 };
 
 function selectorKey(selector: SourceSelector): string {

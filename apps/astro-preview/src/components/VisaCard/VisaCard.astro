@@ -7,10 +7,14 @@ type RequirementState = "required" | "exempt" | "conditional" | "unconfirmed";
 interface Props {
   requirementState: RequirementState;
   destination: string;
+  nationality?: string;
+  eligibility?: string;
+  processingTime?: string;
   modality?: string;
   cost?: string;
   validity?: string;
   documents?: string;
+  sourceStatus?: "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable";
   sourceLabel?: string;
   sourceUrl?: string;
   checkedAt?: string;
@@ -22,10 +26,14 @@ interface Props {
 const {
   requirementState,
   destination,
+  nationality,
+  eligibility,
+  processingTime,
   modality,
   cost,
   validity,
   documents,
+  sourceStatus = "unavailable",
   sourceLabel,
   sourceUrl,
   checkedAt,
@@ -68,6 +76,19 @@ const hasProcedure = Boolean(procedureUrl && procedureLabel);
     <ClassificationBadge label={presentation.label} tone={presentation.tone} />
   </header>
 
+  {(nationality || eligibility) && (
+    <p class="astro-visa-card__reconfirmation">
+      {nationality && <strong>Nacionalidade considerada: {nationality}. </strong>}
+      {eligibility}
+    </p>
+  )}
+
+  {processingTime && (
+    <p class="astro-visa-card__reconfirmation">
+      <strong>Prazo de processamento:</strong> {processingTime}
+    </p>
+  )}
+
   {facts.length > 0 && (
     <dl class="astro-visa-card__facts">
       {facts.map((fact) => (
@@ -88,6 +109,12 @@ const hasProcedure = Boolean(procedureUrl && procedureLabel);
         </a>
       )}
       {checkedAt && <span>Consulta: {checkedAt}</span>}
+    </p>
+  )}
+
+  {sourceStatus !== "current" && (
+    <p class="astro-visa-card__reconfirmation" data-testid="visa-source-warning">
+      A fonte registrada não está marcada como vigente. Reconfirme as condições no canal oficial.
     </p>
   )}
 

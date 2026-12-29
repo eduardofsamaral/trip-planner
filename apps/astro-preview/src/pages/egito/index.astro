@@ -11,6 +11,7 @@ import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
 import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
+import VisaCard from "../../components/VisaCard/VisaCard.astro";
 import TripGallery from "../../components/TripGallery/TripGallery.astro";
 import Chip from "../../components/Chip/Chip.astro";
 import IntercityTransportSection from "../../components/IntercityTransportSection/IntercityTransportSection.astro";
@@ -126,6 +127,65 @@ const localTransportItems = editorialItems.filter(
   (item) => item.type === "LocalTransportEditorial",
 );
 const emergencyContacts = domainRecords.filter((record) => record.type === "EmergencyContact");
+const visaRequirement = domainRecords.find(
+  (record) =>
+    record.type === "VisaRequirement" && record.id === "egypt-2027:visa-requirement:entry",
+);
+const visaEvidence =
+  visaRequirement && Array.isArray(visaRequirement.evidence_refs)
+    ? visaRequirement.evidence_refs
+        .map((ref) =>
+          domainRecords.find((record) => record.type === "Evidence" && record.id === ref.id),
+        )
+        .find((record) => record !== undefined)
+    : undefined;
+const visaNationality = visaRequirement?.nationality as { label?: string } | undefined;
+const visaCost = visaRequirement?.cost as
+  { amount?: number; currency?: string; unit?: string; basis?: string } | undefined;
+const visaApplication = visaRequirement?.application as
+  { url?: string; label?: string; modality?: string } | undefined;
+const visaProcessing = visaRequirement?.processing_time as { note?: string } | undefined;
+const visaSourceStatus =
+  typeof visaEvidence?.status === "string" ? visaEvidence.status : "unavailable";
+const visaPurposeLabel =
+  visaRequirement?.purpose === "tourism"
+    ? "turismo"
+    : typeof visaRequirement?.purpose === "string"
+      ? visaRequirement.purpose
+      : undefined;
+const visaEntryLabel =
+  visaRequirement?.entry_count === "single"
+    ? "entrada única"
+    : visaRequirement?.entry_count === "multiple"
+      ? "múltiplas entradas"
+      : undefined;
+const visaModalityLabel = [
+  visaRequirement?.visa_type === "e_visa"
+    ? "e-Visa"
+    : typeof visaRequirement?.visa_type === "string"
+      ? visaRequirement.visa_type
+      : undefined,
+  visaPurposeLabel,
+  visaEntryLabel,
+  visaApplication?.modality === "online" ? "solicitação online" : undefined,
+]
+  .filter(Boolean)
+  .join(" · ");
+const visaValidity = visaRequirement?.validity as
+  { passport_validity?: string; stay?: string } | undefined;
+const visaDocuments = Array.isArray(visaRequirement?.documents) ? visaRequirement.documents : [];
+const visaSources = Array.isArray(visaEvidence?.sources) ? visaEvidence.sources : [];
+const visaSourceUrl = visaSources.find(
+  (source) => typeof source === "string" && source.includes("visa2egypt.gov.eg"),
+) as string | undefined;
+const visaCostLabel =
+  visaCost?.amount !== undefined && visaCost.currency
+    ? `${new Intl.NumberFormat("pt-BR", { style: "currency", currency: visaCost.currency, maximumFractionDigits: 0 }).format(visaCost.amount)} ${visaCost.unit ?? ""} · ${visaCost.basis ?? ""}`.trim()
+    : undefined;
+const visaValidityLabel = [visaValidity?.passport_validity, visaValidity?.stay]
+  .filter(Boolean)
+  .join(" ");
+
 const transversalItems = editorialItems.filter((item) =>
   ["FoodEditorial", "RestaurantEditorial", "StayEditorial"].includes(String(item.type)),
 );
@@ -918,6 +978,50 @@ const transportModeLabel = (value?: string) =>
             <TripBudgetSummary
               summary={budgetSummary as any}
               categoryTotals={budgetCategoryTotals}
+            />
+          )}
+        </Fragment>
+        <Fragment slot="preparation-visa">
+          {visaRequirement && (
+            <VisaCard
+              requirementState={
+                visaRequirement.requirement_state as
+                  "required" | "exempt" | "conditional" | "unconfirmed"
+              }
+              destination="Egito"
+              nationality={visaNationality?.label}
+              eligibility={
+                typeof visaRequirement.eligibility === "string"
+                  ? visaRequirement.eligibility
+                  : undefined
+              }
+              modality={visaModalityLabel || undefined}
+              cost={visaCostLabel}
+              processingTime={visaProcessing?.note}
+              validity={visaValidityLabel}
+              documents={visaDocuments.join("; ")}
+              sourceStatus={
+                visaSourceStatus as
+                  "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable"
+              }
+              sourceLabel="Portal oficial Egypt e-Visa · FAQ"
+              sourceUrl={visaSourceUrl}
+              checkedAt={
+                typeof visaRequirement?.verification_date === "string"
+                  ? visaRequirement.verification_date
+                  : undefined
+              }
+              sourceStatus={
+                visaSourceStatus as
+                  "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable"
+              }
+              reconfirmation={
+                typeof visaRequirement.reconfirmation === "string"
+                  ? visaRequirement.reconfirmation
+                  : undefined
+              }
+              procedureUrl={visaApplication?.url}
+              procedureLabel={visaApplication?.label}
             />
           )}
         </Fragment>

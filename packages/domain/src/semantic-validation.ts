@@ -516,6 +516,37 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     }
   }
 
+  // Visa requirements must resolve a destination and evidence before publication.
+  for (const visa of records.filter((record) => record.type === "VisaRequirement")) {
+    const path = `records[${visa.id}]`;
+    const evidenceRefs = asArray(visa.evidence_refs).map(asReference).filter((value): value is TypedReference => Boolean(value));
+    if (!["required", "exempt", "conditional", "unconfirmed"].includes(String(visa.requirement_state))) {
+      add("visa-requirement-state-invalid", "blocking", `${path}.requirement_state`, "Estado do requisito de visto deve usar um valor canônico.");
+    }
+    if (visa.requirement_state === "exempt" && (visa.visa_type !== "visa_free" || visa.entry_count !== "not_applicable")) {
+      add("visa-exemption-inconsistent", "blocking", path, "Dispensa de visto exige visa_free e entry_count not_applicable.");
+    }
+    if (!asReference(visa.destination) || asReference(visa.destination)?.type !== "Place") {
+      add("visa-destination-required", "blocking", `${path}.destination`, "Requisito de visto deve apontar para um destino tipado.");
+    }
+    if (evidenceRefs.length === 0 || typeof visa.verification_date !== "string") {
+      add("visa-evidence-required", "blocking", path, "Requisito de visto deve declarar Evidence e data de verificação.");
+      continue;
+    }
+    if (visa.verification_date > asOf) {
+      add("visa-verification-date-future", "blocking", `${path}.verification_date`, "A data de verificação do visto não pode estar no futuro.");
+    }
+    const resolvedSources = evidenceRefs
+      .map(resolveRecord)
+      .filter((record): record is DomainRecord => Boolean(record && record.type === "Evidence"));
+    if (resolvedSources.length !== evidenceRefs.length) {
+      add("visa-evidence-unresolved", "blocking", `${path}.evidence_refs`, "Todas as fontes do requisito devem resolver para Evidence.");
+    }
+    if (resolvedSources.some((source) => source.status !== "current")) {
+      add("visa-evidence-reconfirmation", "warning", `${path}.evidence_refs`, "Ao menos uma evidência do requisito exige reconfirmação; o card deve sinalizar a necessidade.");
+    }
+  }
+
   // Official emergency contacts must be supported by currently valid evidence.
   for (const contact of records.filter((record) => record.type === "EmergencyContact" && record.contact_kind === "official")) {
     const path = `records[${contact.id}]`;
