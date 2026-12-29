@@ -2,23 +2,70 @@
 import "./IntercityTransportSection.css";
 import TransportComparison from "../TransportComparison/TransportComparison.astro";
 type Option = {
-  id:string; mode:string; status:"preferred"|"reference"|"alternative"|"conditional"|"unconfirmed"|"low_priority"|"not_recommended"|"not_approved";
-  label:string; operator?:string; route?:string[]; connections?:string[]; journeyDuration?:string; segmentDuration?:string; doorToDoorDuration?:string;
-  cost?:string; costScope?:string; costNote?:string; comfort?:string; frequency?:string; connectionRisk?:string; description?:string;
-  whenToUse?:string; limitations?:string; bookingStatus?:string; certainty?:string;
-  evidence?:Array<{label:string;url:string;status?:string;observedAt?:string}>;
+  id: string;
+  mode: string;
+  status:
+    | "preferred"
+    | "reference"
+    | "alternative"
+    | "conditional"
+    | "unconfirmed"
+    | "low_priority"
+    | "not_recommended"
+    | "not_approved";
+  label: string;
+  operator?: string;
+  route?: string[];
+  connections?: string[];
+  journeyDuration?: string;
+  segmentDuration?: string;
+  doorToDoorDuration?: string;
+  cost?: string;
+  costScope?: string;
+  costNote?: string;
+  comfort?: string;
+  frequency?: string;
+  connectionRisk?: string;
+  description?: string;
+  whenToUse?: string;
+  limitations?: string;
+  bookingStatus?: string;
+  certainty?: string;
+  evidence?: Array<{ label: string; url: string; status?: string; observedAt?: string }>;
 };
-type Group={id:string;routeStageId:string;origin:string;destination:string;options:Option[];notes?:string};
-const { groups } = Astro.props as { groups:Group[] };
+type Group = {
+  id: string;
+  routeStageId: string;
+  origin: string;
+  destination: string;
+  options: Option[];
+  notes?: string;
+};
+const { groups } = Astro.props as { groups: Group[] };
 ---
-{groups.length>0&&(
-  <section class="intercity-transport" data-testid="intercity-transport" aria-labelledby="intercity-transport-title">
+
+{groups.length > 0 && (
+  <section
+    class="intercity-transport"
+    data-testid="intercity-transport"
+    aria-labelledby="intercity-transport-title"
+  >
     <h4 id="intercity-transport-title">Deslocamentos entre cidades-base</h4>
     <div class="intercity-transport__grid">
-      {groups.map((group)=>(
-        <article class="intercity-transport-card" data-testid="intercity-transport-card" data-route-stage={group.routeStageId}>
-          <TransportComparison title={`${group.origin} → ${group.destination}`} titleLevel="h5" includeAdvancedCriteria={true} ariaLabel={`Comparação de transporte: ${group.origin} para ${group.destination}`} options={group.options}/>
-          {group.notes&&<p class="intercity-transport-card__notes">{group.notes}</p>}
+      {groups.map((group) => (
+        <article
+          class="intercity-transport-card"
+          data-testid="intercity-transport-card"
+          data-route-stage={group.routeStageId}
+        >
+          <TransportComparison
+            title={`${group.origin} → ${group.destination}`}
+            titleLevel="h5"
+            includeAdvancedCriteria={true}
+            ariaLabel={`Comparação de transporte: ${group.origin} para ${group.destination}`}
+            options={group.options}
+          />
+          {group.notes && <p class="intercity-transport-card__notes">{group.notes}</p>}
         </article>
       ))}
     </div>

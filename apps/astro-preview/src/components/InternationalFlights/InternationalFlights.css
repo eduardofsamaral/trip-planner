@@ -20,8 +20,12 @@
   border-radius: var(--ds-semantic-radius-md);
   background: var(--ds-semantic-color-surface-card);
 }
-.international-flights__leg .astro-transport-comparison { margin-block: 0; }
-.international-flights__leg .astro-transport-comparison__header { margin-bottom: var(--ds-semantic-space-sm); }
+.international-flights__leg .astro-transport-comparison {
+  margin-block: 0;
+}
+.international-flights__leg .astro-transport-comparison__header {
+  margin-bottom: var(--ds-semantic-space-sm);
+}
 .international-flights__notes,
 .international-flights__logistics {
   margin: var(--ds-semantic-space-sm) 0 0;
@@ -34,5 +38,7 @@
   border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
 }
 @media (max-width: 900px) {
-  .international-flights__grid { grid-template-columns: minmax(0, 1fr); }
+  .international-flights__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }

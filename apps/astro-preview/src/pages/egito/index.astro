@@ -432,68 +432,121 @@ const formatTransportCost = (value: unknown) => {
   if (!value || typeof value !== "object") return undefined;
   const cost = value as { amount?: number; currency?: string; scope?: string; note?: string };
   if (typeof cost.amount !== "number" || typeof cost.currency !== "string") return undefined;
-  const scopes: Record<string, string> = { per_person: "por pessoa", per_group: "pelo grupo", per_vehicle: "por veículo" };
+  const scopes: Record<string, string> = {
+    per_person: "por pessoa",
+    per_group: "pelo grupo",
+    per_vehicle: "por veículo",
+  };
   return {
-    amount: new Intl.NumberFormat("pt-BR", { style: "currency", currency: cost.currency, maximumFractionDigits: 0 }).format(cost.amount),
+    amount: new Intl.NumberFormat("pt-BR", {
+      style: "currency",
+      currency: cost.currency,
+      maximumFractionDigits: 0,
+    }).format(cost.amount),
     scope: typeof cost.scope === "string" ? scopes[cost.scope] : undefined,
     note: typeof cost.note === "string" ? cost.note : undefined,
   };
 };
-const transportOptionGroups = domainRecords.filter((record) => record.type === "TransportOptionGroup").map((record) => {
-  const origin = record.origin as { label?: string; code?: string; airport?: string } | undefined;
-  const destination = record.destination as { label?: string; code?: string; airport?: string } | undefined;
-  const options = (Array.isArray(record.options) ? record.options : []).map((raw) => {
-    const option = raw as Record<string, unknown>;
-    const cost = formatTransportCost(option.cost);
-    const modeLabels: Record<string, string> = {
-      flight: "Aéreo",
-      train: String(option.id).includes("sleeper") ? "Trem noturno (leito)" : String(option.id).includes("day") ? "Trem diurno" : "Trem",
-      bus: "Ônibus", transfer: "Transfer privado", cruise: "Cruzeiro pelo Nilo",
-    };
-    const bookingLabels: Record<string, string> = {
-      not_booked: "Não reservado", quote_requested: "Cotação solicitada", quote_received: "Cotação recebida",
-      booked: "Reservado", ticketed: "Bilhete emitido", cancelled: "Cancelado",
-    };
-    const certaintyLabels: Record<string, string> = {
-      fact: "Informação factual", estimate: "Estimativa", suggestion: "Sugestão", confirmed: "Informação confirmada",
-    };
-    const evidence = (Array.isArray(option.evidence_refs) ? option.evidence_refs : [])
-      .map((reference) => transportEvidenceById.get(String((reference as { id?: string }).id)))
-      .filter((item): item is NonNullable<typeof item> => Boolean(item))
-      .flatMap((item) => (Array.isArray(item.sources) ? item.sources : []).map((source) => ({
-        url: String(source), label: String(source), status: String(item.status ?? ""),
-        observedAt: typeof item.observed_at === "string" ? item.observed_at.slice(0, 10).split("-").reverse().join("/") : undefined,
-      })));
+const transportOptionGroups = domainRecords
+  .filter((record) => record.type === "TransportOptionGroup")
+  .map((record) => {
+    const origin = record.origin as { label?: string; code?: string; airport?: string } | undefined;
+    const destination = record.destination as
+      { label?: string; code?: string; airport?: string } | undefined;
+    const options = (Array.isArray(record.options) ? record.options : []).map((raw) => {
+      const option = raw as Record<string, unknown>;
+      const cost = formatTransportCost(option.cost);
+      const modeLabels: Record<string, string> = {
+        flight: "Aéreo",
+        train: String(option.id).includes("sleeper")
+          ? "Trem noturno (leito)"
+          : String(option.id).includes("day")
+            ? "Trem diurno"
+            : "Trem",
+        bus: "Ônibus",
+        transfer: "Transfer privado",
+        cruise: "Cruzeiro pelo Nilo",
+      };
+      const bookingLabels: Record<string, string> = {
+        not_booked: "Não reservado",
+        quote_requested: "Cotação solicitada",
+        quote_received: "Cotação recebida",
+        booked: "Reservado",
+        ticketed: "Bilhete emitido",
+        cancelled: "Cancelado",
+      };
+      const certaintyLabels: Record<string, string> = {
+        fact: "Informação factual",
+        estimate: "Estimativa",
+        suggestion: "Sugestão",
+        confirmed: "Informação confirmada",
+      };
+      const evidence = (Array.isArray(option.evidence_refs) ? option.evidence_refs : [])
+        .map((reference) => transportEvidenceById.get(String((reference as { id?: string }).id)))
+        .filter((item): item is NonNullable<typeof item> => Boolean(item))
+        .flatMap((item) =>
+          (Array.isArray(item.sources) ? item.sources : []).map((source) => ({
+            url: String(source),
+            label: String(source),
+            status: String(item.status ?? ""),
+            observedAt:
+              typeof item.observed_at === "string"
+                ? item.observed_at.slice(0, 10).split("-").reverse().join("/")
+                : undefined,
+          })),
+        );
+      return {
+        id: String(option.id),
+        mode: modeLabels[String(option.mode)] ?? String(option.mode),
+        status: option.status as
+          | "preferred"
+          | "reference"
+          | "alternative"
+          | "conditional"
+          | "unconfirmed"
+          | "low_priority"
+          | "not_recommended"
+          | "not_approved",
+        label: String(option.label),
+        operator: typeof option.operator === "string" ? option.operator : undefined,
+        route: Array.isArray(option.route) ? option.route.map(String) : undefined,
+        connections: Array.isArray(option.connections) ? option.connections.map(String) : undefined,
+        duration: formatTransportDuration(option.journey_duration),
+        segmentDuration: formatTransportDuration(option.segment_duration),
+        doorToDoorDuration: formatTransportDuration(option.door_to_door_duration),
+        journeyDuration: formatTransportDuration(option.journey_duration),
+        cost: cost?.amount,
+        currency: undefined,
+        costScope: cost?.scope,
+        costNote: cost?.note,
+        comfort: typeof option.comfort === "string" ? option.comfort : undefined,
+        frequency: typeof option.frequency === "string" ? option.frequency : undefined,
+        connectionRisk:
+          typeof option.connection_risk === "string" ? option.connection_risk : undefined,
+        description: typeof option.description === "string" ? option.description : undefined,
+        whenToUse: typeof option.when_to_use === "string" ? option.when_to_use : undefined,
+        limitations: typeof option.limitations === "string" ? option.limitations : undefined,
+        bookingStatus:
+          bookingLabels[String(option.booking_status)] ?? "Estado de reserva não informado",
+        certainty: certaintyLabels[String(option.certainty)] ?? "Grau não informado",
+        evidence,
+      };
+    });
     return {
-      id: String(option.id), mode: modeLabels[String(option.mode)] ?? String(option.mode),
-      status: option.status as "preferred" | "reference" | "alternative" | "conditional" | "unconfirmed" | "low_priority" | "not_recommended" | "not_approved",
-      label: String(option.label), operator: typeof option.operator === "string" ? option.operator : undefined,
-      route: Array.isArray(option.route) ? option.route.map(String) : undefined,
-      connections: Array.isArray(option.connections) ? option.connections.map(String) : undefined,
-      duration: formatTransportDuration(option.journey_duration),
-      segmentDuration: formatTransportDuration(option.segment_duration),
-      doorToDoorDuration: formatTransportDuration(option.door_to_door_duration),
-      journeyDuration: formatTransportDuration(option.journey_duration),
-      cost: cost?.amount, currency: undefined, costScope: cost?.scope, costNote: cost?.note,
-      comfort: typeof option.comfort === "string" ? option.comfort : undefined,
-      frequency: typeof option.frequency === "string" ? option.frequency : undefined,
-      connectionRisk: typeof option.connection_risk === "string" ? option.connection_risk : undefined,
-      description: typeof option.description === "string" ? option.description : undefined,
-      whenToUse: typeof option.when_to_use === "string" ? option.when_to_use : undefined,
-      limitations: typeof option.limitations === "string" ? option.limitations : undefined,
-      bookingStatus: bookingLabels[String(option.booking_status)] ?? "Estado de reserva não informado",
-      certainty: certaintyLabels[String(option.certainty)] ?? "Grau não informado", evidence,
+      id: String(record.id),
+      kind: String(record.kind),
+      direction: typeof record.direction === "string" ? record.direction : undefined,
+      routeStageId: String((record.route_stage_ref as { id?: string } | undefined)?.id ?? ""),
+      origin: origin?.label ?? "Origem",
+      originCode: origin?.code,
+      originAirport: origin?.airport,
+      destination: destination?.label ?? "Destino",
+      destinationCode: destination?.code,
+      destinationAirport: destination?.airport,
+      notes: typeof record.notes === "string" ? record.notes : undefined,
+      options,
     };
   });
-  return {
-    id: String(record.id), kind: String(record.kind),
-    direction: typeof record.direction === "string" ? record.direction : undefined,
-    routeStageId: String((record.route_stage_ref as { id?: string } | undefined)?.id ?? ""),
-    origin: origin?.label ?? "Origem", originCode: origin?.code, originAirport: origin?.airport,
-    destination: destination?.label ?? "Destino", destinationCode: destination?.code, destinationAirport: destination?.airport,
-    notes: typeof record.notes === "string" ? record.notes : undefined, options,
-  };
-});
 
 const transportModeLabels: Record<string, string> = {
   flight: "Aéreo",

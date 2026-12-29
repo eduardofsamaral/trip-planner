@@ -160,8 +160,33 @@
 }
 
 .astro-transport-comparison__operator,
-.astro-transport-comparison__route { margin: var(--ds-semantic-space-2xs) 0 0; color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); overflow-wrap: anywhere; }
-.astro-transport-comparison__booking { display: inline-block; margin-top: var(--ds-semantic-space-xs); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-semibold); }
-.astro-transport-comparison__cost-note { display: block; margin-top: var(--ds-semantic-space-2xs); color: var(--ds-semantic-color-text-secondary); font-size: var(--ds-semantic-font-size-xs); font-weight: var(--ds-semantic-font-weight-normal); }
-.astro-transport-comparison__sources { margin: var(--ds-semantic-space-xs) 0 0; padding-inline-start: var(--ds-semantic-space-md); font-size: var(--ds-semantic-font-size-xs); }
-.astro-transport-comparison__sources a { color: var(--ds-semantic-color-text-primary); text-decoration: underline; text-underline-offset: 0.15em; }
+.astro-transport-comparison__route {
+  margin: var(--ds-semantic-space-2xs) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  overflow-wrap: anywhere;
+}
+.astro-transport-comparison__booking {
+  display: inline-block;
+  margin-top: var(--ds-semantic-space-xs);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+}
+.astro-transport-comparison__cost-note {
+  display: block;
+  margin-top: var(--ds-semantic-space-2xs);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-normal);
+}
+.astro-transport-comparison__sources {
+  margin: var(--ds-semantic-space-xs) 0 0;
+  padding-inline-start: var(--ds-semantic-space-md);
+  font-size: var(--ds-semantic-font-size-xs);
+}
+.astro-transport-comparison__sources a {
+  color: var(--ds-semantic-color-text-primary);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}

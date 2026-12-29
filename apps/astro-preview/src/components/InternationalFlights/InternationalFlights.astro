@@ -2,36 +2,92 @@
 import "./InternationalFlights.css";
 import TransportComparison from "../TransportComparison/TransportComparison.astro";
 type Option = {
-  id:string; mode:string; status:"preferred"|"reference"|"alternative"|"conditional"|"unconfirmed"|"low_priority"|"not_recommended"|"not_approved";
-  label:string; operator?:string; route?:string[]; connections?:string[]; journeyDuration?:string;
-  cost?:string; costScope?:string; costNote?:string; comfort?:string; frequency?:string; connectionRisk?:string;
-  description?:string; whenToUse?:string; limitations?:string; bookingStatus?:string; certainty?:string;
-  evidence?:Array<{label:string;url:string;status?:string;observedAt?:string}>;
+  id: string;
+  mode: string;
+  status:
+    | "preferred"
+    | "reference"
+    | "alternative"
+    | "conditional"
+    | "unconfirmed"
+    | "low_priority"
+    | "not_recommended"
+    | "not_approved";
+  label: string;
+  operator?: string;
+  route?: string[];
+  connections?: string[];
+  journeyDuration?: string;
+  cost?: string;
+  costScope?: string;
+  costNote?: string;
+  comfort?: string;
+  frequency?: string;
+  connectionRisk?: string;
+  description?: string;
+  whenToUse?: string;
+  limitations?: string;
+  bookingStatus?: string;
+  certainty?: string;
+  evidence?: Array<{ label: string; url: string; status?: string; observedAt?: string }>;
 };
 type Group = {
-  id:string; direction?:"outbound"|"return"; origin:string; originCode?:string; originAirport?:string;
-  destination:string; destinationCode?:string; destinationAirport?:string; options:Option[]; notes?:string;
+  id: string;
+  direction?: "outbound" | "return";
+  origin: string;
+  originCode?: string;
+  originAirport?: string;
+  destination: string;
+  destinationCode?: string;
+  destinationAirport?: string;
+  options: Option[];
+  notes?: string;
 };
-const { groups } = Astro.props as { groups:Group[] };
-const outbound=groups.find((group)=>group.direction==="outbound");
-const returning=groups.find((group)=>group.direction==="return");
+const { groups } = Astro.props as { groups: Group[] };
+const outbound = groups.find((group) => group.direction === "outbound");
+const returning = groups.find((group) => group.direction === "return");
 ---
-{(outbound||returning)&&(
-  <section class="international-flights" data-testid="international-flights" aria-labelledby="international-flights-title">
+
+{(outbound || returning) && (
+  <section
+    class="international-flights"
+    data-testid="international-flights"
+    aria-labelledby="international-flights-title"
+  >
     <h4 id="international-flights-title">Voos internacionais</h4>
     <div class="international-flights__grid">
-      {outbound&&(
+      {outbound && (
         <article class="international-flights__leg" data-flight-direction="outbound">
-          <TransportComparison title={`${outbound.origin} (${outbound.originCode}) → ${outbound.destination} (${outbound.destinationCode})`} context={`Aeroportos de referência: ${outbound.originAirport} → ${outbound.destinationAirport}`} titleLevel="h5" includeAdvancedCriteria={true} ariaLabel="Alternativas de voo internacional de ida" options={outbound.options}/>
-          {outbound.notes&&<p class="international-flights__notes">{outbound.notes}</p>}
-          <p class="international-flights__logistics">Chegada: confirmar imigração, bagagem até o destino final e transfer identificado até a hospedagem.</p>
+          <TransportComparison
+            title={`${outbound.origin} (${outbound.originCode}) → ${outbound.destination} (${outbound.destinationCode})`}
+            context={`Aeroportos de referência: ${outbound.originAirport} → ${outbound.destinationAirport}`}
+            titleLevel="h5"
+            includeAdvancedCriteria={true}
+            ariaLabel="Alternativas de voo internacional de ida"
+            options={outbound.options}
+          />
+          {outbound.notes && <p class="international-flights__notes">{outbound.notes}</p>}
+          <p class="international-flights__logistics">
+            Chegada: confirmar imigração, bagagem até o destino final e transfer identificado até a
+            hospedagem.
+          </p>
         </article>
       )}
-      {returning&&(
+      {returning && (
         <article class="international-flights__leg" data-flight-direction="return">
-          <TransportComparison title={`${returning.origin} (${returning.originCode}) → ${returning.destination} (${returning.destinationCode})`} context={`Aeroportos de referência: ${returning.originAirport} → ${returning.destinationAirport}`} titleLevel="h5" includeAdvancedCriteria={true} ariaLabel="Alternativas de voo internacional de retorno" options={returning.options}/>
-          {returning.notes&&<p class="international-flights__notes">{returning.notes}</p>}
-          <p class="international-flights__logistics">Retorno: preservar a última noite em Cairo e confirmar franquia, proteção da conexão e chegada a Recife.</p>
+          <TransportComparison
+            title={`${returning.origin} (${returning.originCode}) → ${returning.destination} (${returning.destinationCode})`}
+            context={`Aeroportos de referência: ${returning.originAirport} → ${returning.destinationAirport}`}
+            titleLevel="h5"
+            includeAdvancedCriteria={true}
+            ariaLabel="Alternativas de voo internacional de retorno"
+            options={returning.options}
+          />
+          {returning.notes && <p class="international-flights__notes">{returning.notes}</p>}
+          <p class="international-flights__logistics">
+            Retorno: preservar a última noite em Cairo e confirmar franquia, proteção da conexão e
+            chegada a Recife.
+          </p>
         </article>
       )}
     </div>
