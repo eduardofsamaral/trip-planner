@@ -50,7 +50,17 @@ type Group = {
   notes?: string;
 };
 type RouteStage = { id: string; sequence: number; from: { name: string }; to: { name: string } };
-const { stages, groups } = Astro.props as { stages: RouteStage[]; groups: Group[] };
+const {
+  stages,
+  groups,
+  outbound = { from: "Recife (REC)", to: "Cairo (CAI)" },
+  return: returnRoute = { from: "Cairo (CAI)", to: "Recife (REC)" },
+} = Astro.props as {
+  stages: RouteStage[];
+  groups: Group[];
+  outbound?: { from: string; to: string };
+  return?: { from: string; to: string };
+};
 const flights = groups.filter((group) => group.kind === "international_flight");
 const stageSequence = new Map(stages.map((stage) => [stage.id, stage.sequence]));
 const intercity = groups
@@ -87,16 +97,16 @@ const routeSummaryStages = [...stages]
   <h3 id="transport-execution-title">Transportes</h3>
   <TransportSummary
     outbound={{
-      from: "Recife (REC)",
-      to: "Cairo (CAI)",
+      from: outbound.from,
+      to: outbound.to,
       status:
         preferredLabel(flights.find((group) => group.direction === "outbound")) ??
         "Alternativas em pesquisa",
     }}
     stages={routeSummaryStages}
     return={{
-      from: "Cairo (CAI)",
-      to: "Recife (REC)",
+      from: returnRoute.from,
+      to: returnRoute.to,
       status:
         preferredLabel(flights.find((group) => group.direction === "return")) ??
         "Alternativas em pesquisa",

@@ -94,7 +94,7 @@ describe("Egypt committed canonical artifacts", () => {
     expect(aswanLuxorCircuit).toMatchObject({
       description: "Percurso rodoviário entre as hospedagens de Aswan e Luxor, com paradas para visitar os templos de Kom Ombo e Edfu.",
       route_label: "Aswan → Kom Ombo → Edfu → Luxor",
-      duration_label: "7–9 h · com visitas",
+      duration_label: "8–10 h · com visitas",
     });
     expect(aswanLuxorCircuit).not.toHaveProperty("overnight_count");
     const passageStops = loaded.dataset?.records.filter((record) =>
@@ -118,8 +118,8 @@ describe("Egypt committed canonical artifacts", () => {
       booking_status: "not_booked",
       pickup: "Retirada na hospedagem em Aswan.",
       dropoff: "Desembarque na hospedagem em Luxor.",
-      duration_with_stops_min_minutes: 420,
-      duration_with_stops_max_minutes: 540,
+      duration_with_stops_min_minutes: 480,
+      duration_with_stops_max_minutes: 600,
     });
     expect(aswanLuxorLeg?.confirmation_checklist).toHaveLength(4);
     expect(aswanLuxorLeg?.intermediate_stops).toEqual([

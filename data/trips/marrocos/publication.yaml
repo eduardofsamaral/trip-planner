@@ -2,8 +2,8 @@
   "schema_version": "0.1.0",
   "trip_id": "morocco-2027",
   "scope": "editorial",
-  "inventory_status": "incomplete",
-  "inventory_note": "As 4 fichas CityEditorial, 16 AttractionEditorial, 2 FoodEditorial e 1 RestaurantEditorial foram migradas com referências tipadas, mídias e proveniência. Permanecem pendentes a ficha estruturada do bate-volta Meknes/Volubilis e as quatro fichas de orientação territorial de hospedagem. Voos, vistos, orçamento detalhado, transportes do circuito e confirmação de conexões ferroviárias, contatos e preparação ainda exigem conciliação operacional; o inventário global não está completo.",
+  "inventory_status": "complete",
+  "inventory_note": "As 28 fichas editoriais públicas previstas estão migradas com referências tipadas e proveniência. Foram também estruturados três blocos públicos de preparação (cultura, etiqueta e segurança), além de visto, contatos de emergência e comparações de transporte. Dados operacionais, horários, valores variáveis, operadores e contatos sujeitos a atualização continuam identificados como referências a reconfirmar; a conclusão do inventário editorial não equivale a reserva ou confirmação operacional.",
   "sections": [
     {
       "id": "city-context",
@@ -343,11 +343,16 @@
           "id": "attraction-meknes-volubilis",
           "kind": "editorial_record",
           "visibility": "public",
-          "status": "pending",
+          "status": "migrated",
           "source": {
             "path": "trips/marrocos.md",
             "heading": "##### Meknes (Volubilis opcional)",
             "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
+          },
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-meknes-volubilis"
           }
         }
       ]
@@ -420,49 +425,125 @@
       "id": "stay-regions",
       "title": "Bairros e hospedagem",
       "sequence": 5,
-      "content_type": "StayEditorial",
+      "content_type": "RegionEditorial",
       "units": [
         {
           "id": "stay-region-marrakech",
           "kind": "editorial_record",
           "visibility": "public",
-          "status": "pending",
+          "status": "migrated",
           "source": {
             "path": "trips/marrocos.md",
             "heading": "Bairros e hospedagem · Medina · acesso prático por portão",
             "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
+          },
+          "reference": {
+            "scope": "trip",
+            "type": "RegionEditorial",
+            "id": "morocco-2027:editorial:region-marrakech"
           }
         },
         {
           "id": "stay-region-fez",
           "kind": "editorial_record",
           "visibility": "public",
-          "status": "pending",
+          "status": "migrated",
           "source": {
             "path": "trips/marrocos.md",
             "heading": "Bairros e hospedagem · Fez el-Bali · proximidade de portão e táxi",
             "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
+          },
+          "reference": {
+            "scope": "trip",
+            "type": "RegionEditorial",
+            "id": "morocco-2027:editorial:region-fez"
           }
         },
         {
           "id": "stay-region-rabat",
           "kind": "editorial_record",
           "visibility": "public",
-          "status": "pending",
+          "status": "migrated",
           "source": {
             "path": "trips/marrocos.md",
             "heading": "Bairros e hospedagem · Centro de Rabat · estação e patrimônio",
             "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
+          },
+          "reference": {
+            "scope": "trip",
+            "type": "RegionEditorial",
+            "id": "morocco-2027:editorial:region-rabat"
           }
         },
         {
           "id": "stay-region-casablanca",
           "kind": "editorial_record",
           "visibility": "public",
-          "status": "pending",
+          "status": "migrated",
           "source": {
             "path": "trips/marrocos.md",
             "heading": "Bairros e hospedagem · Área central · Casa Voyageurs e Mesquita Hassan II",
+            "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
+          },
+          "reference": {
+            "scope": "trip",
+            "type": "RegionEditorial",
+            "id": "morocco-2027:editorial:region-casablanca"
+          }
+        }
+      ]
+    },
+    {
+      "id": "preparation",
+      "title": "Preparação, cultura e segurança",
+      "sequence": 6,
+      "content_type": "NarrativeBlock",
+      "units": [
+        {
+          "id": "culture",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "NarrativeBlock",
+            "id": "morocco-2027:narrative-block:culture"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "#### Cultura, etiqueta e segurança",
+            "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
+          }
+        },
+        {
+          "id": "etiquette",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "NarrativeBlock",
+            "id": "morocco-2027:narrative-block:etiquette"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "#### Cultura, etiqueta e segurança",
+            "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
+          }
+        },
+        {
+          "id": "safety",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "NarrativeBlock",
+            "id": "morocco-2027:narrative-block:safety"
+          },
+          "source": {
+            "path": "trips/marrocos.md",
+            "heading": "#### Cultura, etiqueta e segurança",
             "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
           }
         }

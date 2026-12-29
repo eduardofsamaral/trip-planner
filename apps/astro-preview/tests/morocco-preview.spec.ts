@@ -11,11 +11,13 @@ test.describe("Morocco Astro preview", () => {
     await openMoroccoPreview(page);
       await expect(page).toHaveTitle(/Marrocos — Preview Astro/);
       await expect(page.getByRole("heading", { name: "Marrocos", level: 1 })).toBeVisible();
-      await expect(page.getByTestId("preview-status")).toContainText("Preview parcial");
-      await expect(page.getByTestId("morocco-hero-gallery")).toHaveAttribute("data-component", "trip-gallery");
-      await expect(page.getByTestId("morocco-gallery")).toHaveAttribute("data-component", "trip-gallery");
-      await expect(page.getByTestId("preview-status")).toContainText("23 fichas editoriais migradas");
-      await expect(page.getByTestId("preview-status")).toContainText("5 unidades permanecem pendentes");
+      await expect(page.getByTestId("morocco-preview")).toHaveAttribute("data-testid", "morocco-preview");
+      await expect(page.locator('[data-template-section="opening"]')).toBeVisible();
+      await expect(page.locator('[data-template-section="route"]')).toBeVisible();
+      await expect(page.locator('[data-template-section="groups"]')).toBeVisible();
+      await expect(page.locator('[data-template-section="budget"]')).toBeVisible();
+      await expect(page.getByTestId("migration-coverage")).toContainText("31 unidades públicas previstas");
+      await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
       await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("editorial-content")).toBeVisible();
   });
 
@@ -69,7 +71,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator("#city-base-panel-fez").getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("#city-base-panel-rabat").getByTestId("excursion-card")).toHaveCount(0);
       await expect(page.getByTestId("excursion-card").first().getByTestId("excursion-place")).toHaveCount(1);
-      await expect(page.getByTestId("excursion-card").first()).toContainText("Nenhuma ficha de atração migrada está vinculada a esta localidade.");
+      await expect(page.getByTestId("excursion-card").first()).toContainText("Meknes (Volubilis opcional)");
       const meknesLink = page.getByTestId("excursion-overview-card").first().getByRole("link", { name: "Ver detalhes da excursão" });
       const meknesTarget = (await meknesLink.getAttribute("href"))!.slice(1);
       await meknesLink.click();
@@ -81,9 +83,9 @@ test.describe("Morocco Astro preview", () => {
 
   test("attraction inventory remains independent from other editorial domains", async ({ page }) => {
     await openMoroccoPreview(page);
-      await expect(page.locator(".experience-card")).toHaveCount(16);
+      await expect(page.locator(".experience-card")).toHaveCount(17);
 
-      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(16);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(17);
 
       await expect(page.getByRole("heading", { name: "Atrações e experiências", exact: true }).first()).toBeVisible();
   });
@@ -145,8 +147,10 @@ test.describe("Morocco Astro preview", () => {
   test("page sections, gallery, pending migration and content hygiene", async ({ page }) => {
     await openMoroccoPreview(page);
       await expect(page.locator(".trip-city-chapter")).toHaveCount(4);
-      await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(5);
-      await expect(page.getByTestId("pending-migration").locator("li")).toHaveCount(5);
+      await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(6);
+      await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
+      await expect(page.getByTestId("region-section")).toHaveCount(4);
+      await expect(page.getByTestId("region-card")).toHaveCount(4);
 
       await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
       await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
@@ -163,6 +167,24 @@ test.describe("Morocco Astro preview", () => {
       expect(bodyText).not.toContain("{% capture");
 
       await page.screenshot({ path: "test-results/morocco-desktop.png", fullPage: true });
+  });
+
+  test("canonical preparation, emergency contacts and transport sections", async ({ page }) => {
+    await openMoroccoPreview(page);
+    await expect(page.locator('[data-template-section="preparation"]')).toBeVisible();
+    await expect(page.getByTestId("visa-card")).toHaveAttribute("data-visa-requirement", "exempt");
+    await expect(page.getByTestId("culture-safety")).toBeVisible();
+    await expect(page.locator("[data-culture-topic]")).toHaveCount(3);
+    await expect(page.getByTestId("emergency-contacts")).toBeVisible();
+    await expect(page.locator(".emergency-contact-card")).toHaveCount(9);
+    await expect(page.getByTestId("transport-execution")).toBeVisible();
+    await expect(page.getByTestId("intercity-transport-card")).toHaveCount(2);
+    await expect(page.getByTestId("intercity-transport-card").nth(0)).toContainText("Fez → Rabat");
+    await expect(page.getByTestId("intercity-transport-card").nth(1)).toContainText("Rabat → Casablanca");
+    await expect(page.getByTestId("transport-option-card")).toHaveCount(4);
+    await expect(page.locator('[data-template-section="sources"] a')).toHaveCount(6);
+    await expect(page.locator('.emergency-contact-card').filter({ hasText: '190' })).toBeVisible();
+    await expect(page.locator('.emergency-contact-card').filter({ hasText: '150' })).toBeVisible();
   });
 
   test("remains usable on mobile without horizontal overflow", async ({ page }) => {

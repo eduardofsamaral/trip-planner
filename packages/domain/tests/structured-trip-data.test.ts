@@ -67,7 +67,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(result.dataset?.manifest.trip_id).toBe("morocco-2027");
     const records = result.dataset?.records ?? [];
     const sharedRecords = result.dataset?.sharedRecords ?? [];
-    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(23);
+    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(28);
     expect(records.filter((record) => record.type === "DayPlan")).toHaveLength(20);
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(20);
     expect(records.filter((record) => record.type === "RouteStage")).toHaveLength(6);
@@ -88,15 +88,16 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(publication.editorialItems).toHaveLength(54);
     expect(publication.editorialItems.filter((item) => item.type === "NarrativeBlock")).toHaveLength(3);
   });
-  it("composes Morocco with its unchanged publication plan", () => {
+  it("composes Morocco with its preparation blocks", () => {
     const result = load("marrocos", "morocco-2027");
     expect(result.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
     const parsed = parsePublicationPlan(read("data/trips/marrocos/publication.yaml"), validators.get("https://trip-planner.local/schemas/publication-plan.schema.json"));
     expect(parsed.issues).toEqual([]);
     const publication = composePublicationDocument(result.dataset!, parsed.plan!);
-    expect(publication.status).toBe("partial");
-    expect(publication.editorialItems).toHaveLength(23);
+    expect(publication.status).toBe("ready");
+    expect(publication.editorialItems).toHaveLength(31);
+    expect(publication.editorialItems.filter((item) => item.type === "NarrativeBlock")).toHaveLength(3);
   });
   it("keeps ten responsibility files per trip and global catalogs separate", () => {
     for (const folder of ["egito", "marrocos"]) {

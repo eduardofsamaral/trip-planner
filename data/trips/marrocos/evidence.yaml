@@ -263,3 +263,73 @@ records:
       - https://www.casatramway.ma/
       - https://www.ratpdev.com/fr/casablanca/
     notes: Tarifas, frequências, linhas e condições operacionais devem ser reconfirmadas antes da viagem.
+
+  - id: morocco-2027:evidence:visa-brazil-tourism
+    type: Evidence
+    claim: As fontes oficiais consultadas indicam dispensa de visto para turismo de curta duração de brasileiros no Marrocos, sujeita às condições de entrada e decisão da autoridade de fronteira.
+    subject:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.visitmorocco.com/pt/formalidades
+      - https://www.gov.br/empresas-e-negocios/pt-br/invest-export-brasil/exportar/conheca-os-mercados/como_exportar_privado/como-exportar.pdf/marrocos.pdf#page=89
+    notes: Reconfirmar permanência permitida, validade do passaporte e documentos antes de emitir e novamente antes do embarque. Dispensa de visto não garante admissão.
+  - id: morocco-2027:evidence:travel-advisories
+    type: Evidence
+    claim: Avisos de viagem consultados registram cautela elevada, riscos de furtos, golpes, assédio, segurança rodoviária e restrições em áreas específicas fora do percurso-base.
+    subject:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.gov.uk/foreign-travel-advice/morocco
+      - https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-securite
+      - https://www.smartraveller.gov.au/destinations/africa/morocco
+    notes: Avaliações de governos estrangeiros não são garantia de segurança nem avaliação específica do governo brasileiro. Reconsultar antes da partida e durante a viagem.
+  - id: morocco-2027:evidence:emergency-contacts
+    type: Evidence
+    claim: Fontes governamentais publicam números nacionais e contatos locais de emergência e assistência consular para o Marrocos, com divergência entre 19/190 para polícia e 15/150 para ambulância/bombeiros.
+    subject:
+      scope: shared
+      type: Place
+      id: place:country:morocco
+    status: current
+    certainty: fact
+    sources:
+      - https://www.gov.uk/foreign-travel-advice/morocco/getting-help
+      - https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles
+      - https://www.smartraveller.gov.au/destinations/africa/morocco
+      - https://www.gov.br/mre/pt-br/embaixada-rabat
+    notes: Não resolver a divergência por suposição. Confirmar números, discagem a partir de celular e disponibilidade local antes do embarque.
+
+  - id: morocco-2027:evidence:transport-fez-rabat
+    type: Evidence
+    claim: ONCF é a referência ferroviária para Fez–Rabat; CTM é alternativa rodoviária a comparar. Duração e tarifa publicadas são referências e precisam de reconfirmação.
+    subject:
+      scope: trip
+      type: RouteStage
+      id: morocco-2027:route-stage:fez-rabat
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.oncf-voyages.ma/
+      - https://ctm.ma/
+    notes: Duração de referência do trem de aproximadamente 2h59 e tarifa observada de 125 MAD normal ou desde 49 MAD antecipada; não são horários nem preços garantidos.
+  - id: morocco-2027:evidence:transport-rabat-casablanca
+    type: Evidence
+    claim: ONCF é a referência ferroviária para Rabat–Casablanca; CTM é alternativa rodoviária a comparar. Duração e tarifa publicadas são referências e precisam de reconfirmação.
+    subject:
+      scope: trip
+      type: RouteStage
+      id: morocco-2027:route-stage:rabat-casablanca
+    status: needs_reconfirmation
+    certainty: fact
+    sources:
+      - https://www.oncf-voyages.ma/
+      - https://ctm.ma/
+    notes: Duração de referência do trem de aproximadamente 1h06; ônibus tem referência secundária de 1h–1h20 e desde 35 MAD, sujeito a confirmação.

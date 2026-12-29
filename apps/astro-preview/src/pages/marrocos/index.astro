@@ -7,6 +7,13 @@ import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 import TripGallery from "../../components/TripGallery/TripGallery.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
+import RegionSection from "../../components/RegionSection/RegionSection.astro";
+import TripPageTemplate from "../../components/TripPageTemplate.astro";
+import Chip from "../../components/Chip/Chip.astro";
+import VisaCard from "../../components/VisaCard/VisaCard.astro";
+import CultureSafety from "../../components/CultureSafety/CultureSafety.astro";
+import EmergencyContacts from "../../components/EmergencyContacts.astro";
+import TransportExecutionSection from "../../components/TransportExecutionSection/TransportExecutionSection.astro";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } =
@@ -48,8 +55,18 @@ const cityBasePanels = bases.map((base) => {
             (ref.type === "Place" && ref.id === basePlaceId),
         ),
     ) ?? editorialItems.find((item) => item.type === "CityEditorial" && item.title === base.title);
+  const regions = editorialItems.filter(
+    (item) =>
+      item.type === "RegionEditorial" &&
+      refsOf(item).some((ref) => ref.type === "VisitGroup" && ref.id === base.id),
+  );
   const localItems = editorialItems.filter((item) => {
-    if (item === city || item.type === "CityEditorial" || item.type === "FoodEditorial")
+    if (
+      item === city ||
+      item.type === "CityEditorial" ||
+      item.type === "FoodEditorial" ||
+      item.type === "RegionEditorial"
+    )
       return false;
     const refs = refsOf(item);
     const placeRefs = refs.filter((ref) => ref.type === "Place");
@@ -70,7 +87,7 @@ const cityBasePanels = bases.map((base) => {
     }
     return true;
   });
-  return { ...base, editorialItems: [...(city ? [city] : []), ...localItems] };
+  return { ...base, editorialItems: [...(city ? [city] : []), ...localItems], regions };
 });
 const circuitEditorialItems = editorialItems.filter(
   (item) =>
@@ -208,354 +225,567 @@ const pendingLabels: Record<string, string> = {
   "stay-region-casablanca": "Orientação territorial de hospedagem · Casablanca",
 };
 const pendingLabel = (id: string) => pendingLabels[id] ?? id.replaceAll("-", " ");
+
+const visaRequirement = domainRecords.find((record) => record.type === "VisaRequirement") as
+  Record<string, any> | undefined;
+const emergencyContacts = domainRecords.filter((record) => record.type === "EmergencyContact");
+
+const formatTransportDuration = (value: unknown) => {
+  if (!value || typeof value !== "object") return undefined;
+  const range = value as { min_minutes?: number; max_minutes?: number };
+  const format = (minutes: number) => {
+    const hours = Math.floor(minutes / 60);
+    const rest = minutes % 60;
+    return rest ? hours + "h" + String(rest).padStart(2, "0") : hours + "h";
+  };
+  if (typeof range.min_minutes !== "number") return undefined;
+  return typeof range.max_minutes === "number" && range.max_minutes !== range.min_minutes
+    ? format(range.min_minutes) + "–" + format(range.max_minutes)
+    : format(range.min_minutes);
+};
+const transportEvidenceById = new Map(
+  domainRecords.filter((record) => record.type === "Evidence").map((record) => [record.id, record]),
+);
+const transportOptionGroups = domainRecords
+  .filter((record) => record.type === "TransportOptionGroup")
+  .map((record) => {
+    const origin = record.origin as { label?: string; code?: string; airport?: string };
+    const destination = record.destination as { label?: string; code?: string; airport?: string };
+    const options = (Array.isArray(record.options) ? record.options : []).map((raw) => {
+      const option = raw as Record<string, any>;
+      const cost = option.cost as
+        { amount?: number; currency?: string; scope?: string; note?: string } | undefined;
+      const evidence = (Array.isArray(option.evidence_refs) ? option.evidence_refs : [])
+        .map((reference) => transportEvidenceById.get(String(reference.id)))
+        .filter((item): item is NonNullable<typeof item> => Boolean(item))
+        .flatMap((item) =>
+          (Array.isArray(item.sources) ? item.sources : []).map((url) => ({
+            url: String(url),
+            label: String(url),
+            status: String(item.status ?? ""),
+          })),
+        );
+      return {
+        id: String(option.id),
+        mode:
+          ({ train: "Trem", bus: "Ônibus" } as Record<string, string>)[String(option.mode)] ??
+          String(option.mode),
+        modeCode: String(option.mode),
+        status: String(option.status) as
+          | "preferred"
+          | "reference"
+          | "alternative"
+          | "conditional"
+          | "unconfirmed"
+          | "low_priority"
+          | "not_recommended"
+          | "not_approved",
+        label: String(option.label),
+        operator: typeof option.operator === "string" ? option.operator : undefined,
+        journeyDuration: formatTransportDuration(option.journey_duration),
+        cost:
+          cost?.amount !== undefined && cost.currency
+            ? new Intl.NumberFormat("pt-BR", {
+                style: "currency",
+                currency: cost.currency,
+                maximumFractionDigits: 0,
+              }).format(cost.amount)
+            : undefined,
+        costScope:
+          cost?.scope === "per_person"
+            ? "por pessoa"
+            : cost?.scope === "per_group"
+              ? "pelo grupo"
+              : cost?.scope === "per_vehicle"
+                ? "por veículo"
+                : undefined,
+        costNote: cost?.note,
+        comfort: option.comfort,
+        frequency: option.frequency,
+        connectionRisk: option.connection_risk,
+        description: option.description,
+        whenToUse: option.when_to_use,
+        limitations: option.limitations,
+        bookingStatus:
+          option.booking_status === "not_booked"
+            ? "Não reservado"
+            : String(option.booking_status ?? "Não informado"),
+        certainty:
+          option.certainty === "estimate"
+            ? "Estimativa"
+            : option.certainty === "suggestion"
+              ? "Sugestão"
+              : String(option.certainty ?? "Não informado"),
+        evidence,
+      };
+    });
+    return {
+      id: String(record.id),
+      kind: String(record.kind),
+      routeStageId: String((record.route_stage_ref as { id?: string } | undefined)?.id ?? ""),
+      origin: origin?.label ?? "Origem",
+      originCode: origin?.code,
+      originAirport: origin?.airport,
+      destination: destination?.label ?? "Destino",
+      destinationCode: destination?.code,
+      destinationAirport: destination?.airport,
+      options,
+      notes: typeof record.notes === "string" ? record.notes : undefined,
+    };
+  });
+
+const cultureSafetyTopics = domainRecords
+  .filter((record) => record.type === "NarrativeBlock")
+  .map((record) => ({
+    id: String(record.id).split(":").pop() ?? String(record.id),
+    kind: String(record.kind) as "culture" | "etiquette" | "safety",
+    title: String(record.title),
+    summary: typeof record.summary === "string" ? record.summary : undefined,
+    guidance: Array.isArray(record.guidance) ? record.guidance.map(String) : [],
+    safetyLevel:
+      record.safety_level === "warning" || record.safety_level === "critical"
+        ? (record.safety_level as "warning" | "critical")
+        : undefined,
+    sources: Array.isArray(record.sources)
+      ? record.sources.map((source) => ({ label: String(source.label), url: String(source.url) }))
+      : [],
+    checkedAt: typeof record.verification_date === "string" ? record.verification_date : undefined,
+    sourceStatus:
+      typeof record.source_status === "string"
+        ? (record.source_status as
+            "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable")
+        : undefined,
+    reconfirmation: typeof record.reconfirmation === "string" ? record.reconfirmation : undefined,
+  }));
 ---
 
 <BaseLayout
   title="Marrocos — Preview Astro | Atlas Pessoal de Viagens"
   description="Preview estruturado do roteiro de Marrocos, com quatro cidades-base e circuito itinerante Atlas–Saara."
 >
-  <main class="trip-page" data-testid="morocco-preview">
-    <section class="trip-hero" aria-labelledby="trip-title">
-      <div class="trip-hero__copy">
-        <p class="trip-hero__eyebrow">
-          Atlas pessoal de viagens · Norte da África · Outono de 2027
-        </p>
-        <h1 id="trip-title">{trip.title}</h1>
-        <p class="trip-hero__subtitle">Entre o Atlas, as medinas e as dunas do Saara</p>
-        <p class="trip-hero__summary">
-          Marrakech, travessia de cinco dias pelo Alto Atlas e Saara, Fez, Rabat e Casablanca em uma
-          rota contínua. Essaouira e Chefchaouen permanecem extensões opcionais fora do
-          percurso-base.
-        </p>
-        <div class="trip-facts" aria-label="Informações essenciais da viagem">
-          <div class="trip-facts__grid">
-            <div class="trip-fact">
-              <div class="trip-fact__content">
-                <span class="trip-fact__label">Duração</span>
-                <strong class="trip-fact__value">
-                  {baseDays} dias-base · até {dayPlans.length} com margens
-                </strong>
-              </div>
-              <img
-                class="trip-fact__icon"
-                src="/trip-planner/assets/icons/clock.svg"
-                alt=""
-                aria-hidden="true"
-              />
-            </div>
-            <div class="trip-fact">
-              <div class="trip-fact__content">
-                <span class="trip-fact__label">Hospedagem</span>
-                <strong class="trip-fact__value">{totalNights} noites</strong>
-              </div>
-              <img
-                class="trip-fact__icon"
-                src="/trip-planner/assets/icons/bed.svg"
-                alt=""
-                aria-hidden="true"
-              />
-            </div>
-            <div class="trip-fact">
-              <div class="trip-fact__content">
-                <span class="trip-fact__label">Cidades-base</span>
-                <strong class="trip-fact__value">{bases.length} bases</strong>
-              </div>
-              <img
-                class="trip-fact__icon"
-                src="/trip-planner/assets/icons/map-pin.svg"
-                alt=""
-                aria-hidden="true"
-              />
-            </div>
-          </div>
-        </div>
+  <TripPageTemplate pageClass="trip-page--morocco" testId="morocco-preview">
+    <Fragment slot="opening-copy">
+      <p class="trip-hero__eyebrow">Atlas pessoal de viagens · Norte da África · Outono de 2027</p>
+      <h1 id="trip-title">{trip.title}</h1>
+      <p class="trip-hero__subtitle">Entre o Atlas, as medinas e as dunas do Saara</p>
+      <p class="trip-hero__summary">
+        Marrakech, travessia de cinco dias pelo Alto Atlas e Saara, Fez, Rabat e Casablanca em uma
+        rota contínua. Essaouira e Chefchaouen permanecem extensões opcionais fora do percurso-base.
+      </p>
+      <div class="trip-summary-chips" aria-label="Resumo da viagem">
+        <Chip
+          summaryKind="period"
+          icon="/trip-planner/assets/icons/calendar-check.svg"
+          value="Outono de 2027"
+        />
+        <Chip
+          summaryKind="nights"
+          icon="/trip-planner/assets/icons/moon.svg"
+          value={`${totalNights} noites`}
+        />
+        <Chip
+          summaryKind="stays"
+          icon="/trip-planner/assets/icons/bed.svg"
+          value={`${bases.length + (circuit ? 1 : 0)} hospedagens`}
+        />
+        <Chip
+          summaryKind="budget"
+          icon="/trip-planner/assets/icons/price-tag.svg"
+          value={
+            totalBudget
+              ? formatMoney(totalBudget.amount_min, totalBudget.amount_max, totalBudget.currency)
+              : "A confirmar"
+          }
+        />
       </div>
+    </Fragment>
+    <Fragment slot="opening-gallery">
       {hero && (
         <TripGallery
-          images={[hero]}
-          variant="single"
-          label="Imagem de abertura de Marrocos"
-          testId="morocco-hero-gallery"
-        />
-      )}
-    </section>
-
-    <aside
-      class="trip-hero__status"
-      aria-labelledby="preview-status-title"
-      data-testid="preview-status"
-    >
-      <p class="trip-status-tag" id="preview-status-title">
-        Preview {document.status === "partial" ? "parcial" : document.status} · Ambiente de
-        validação
-      </p>
-      <p>
-        {coverage.migratedEditorialUnitCount} fichas editoriais migradas são exibidas;{" "}
-        {coverage.pendingEditorialUnitCount} unidades permanecem pendentes. O inventário continua{" "}
-        {coverage.inventoryStatus === "complete" ? "completo" : "incompleto"}; o conteúdo não
-        estruturado não é tratado como concluído nem publicado.
-      </p>
-      <p class="trip-facts__note">
-        {coverage.publicEditorialUnitCount} unidades públicas previstas ·{" "}
-        {coverage.migratedEditorialUnitCount} migradas · {coverage.pendingEditorialUnitCount}{" "}
-        pendentes.
-      </p>
-    </aside>
-
-    <section class="trip-route" aria-labelledby="route-title">
-      <div class="trip-route__heading">
-        <div>
-          <h2 id="route-title">Deslocamento entre etapas</h2>
-          <p>
-            Marrakech → Alto Atlas e Saara → Fez → Rabat → Casablanca, sem retorno à cidade de
-            entrada.
-          </p>
-        </div>
-      </div>
-      <IntercityRoute
-        items={intercityRouteItems}
-        label="Sequência geográfica de cidades-base e deslocamentos em Marrocos"
-      />
-    </section>
-
-    <ExcursionOverview
-      items={excursionOverviewItems}
-      title="Bate-voltas e extensões"
-      description="Resumo das visitas fora das cidades-base. As fichas completas ficam na aba da cidade de origem."
-    />
-
-    {circuitEditorialItems.length > 0 && (
-      <section class="trip-route" aria-labelledby="circuit-editorial-title">
-        <div class="catalog-heading">
-          <div>
-            <h2 id="circuit-editorial-title">Experiências do circuito Atlas–Saara</h2>
-            <p>Fichas editoriais das atrações vinculadas ao trecho itinerante do deserto.</p>
-          </div>
-        </div>
-        <EditorialSections
-          items={circuitEditorialItems}
-          domainRecords={domainRecords}
-          media={media as Array<Record<string, any>>}
-          budgetItems={budgetItems as Array<Record<string, any>>}
-          sections={publicationPlan.sections}
-        />
-      </section>
-    )}
-
-    <section class="trip-route" aria-labelledby="calendar-title">
-      <div class="catalog-heading">
-        <div>
-          <h2 id="calendar-title">Calendário da viagem</h2>
-          <p>
-            18 dias-base e até dois dias opcionais de contingência; nenhum deles acrescenta noites
-            automaticamente.
-          </p>
-        </div>
-      </div>
-      <DailyTimeline
-        days={dayPlans.map((day) => ({
-          ...day,
-          entries: day.entries.map((entry) => ({
-            ...entry,
-            transportMode: entry.kind === "excursion" ? entry.transportMode : undefined,
-          })),
-        }))}
-        formatDate={(value) =>
-          value
-            ? new Intl.DateTimeFormat("pt-BR", { dateStyle: "medium", timeZone: "UTC" }).format(
-                new Date(`${value}T12:00:00Z`),
-              )
-            : ""
-        }
-        transportModeLabel={(mode) =>
-          (
-            ({
-              plane: "Aéreo",
-              train: "Trem",
-              bus: "Ônibus",
-              car: "Carro",
-              boat: "Barco",
-              walking: "A pé",
-            }) as Record<string, string>
-          )[mode ?? ""] ??
-          mode ??
-          "Não informado"
-        }
-      />
-    </section>
-
-    {gallery.length > 0 && (
-      <section class="trip-route" aria-labelledby="gallery-title">
-        <div class="catalog-heading">
-          <div>
-            <h2 id="gallery-title">Paisagens do percurso</h2>
-            <p>Imagens preservadas com créditos e licenças de origem.</p>
-          </div>
-        </div>
-        <TripGallery
-          images={gallery}
-          variant="collection"
-          label="Paisagens do percurso"
+          images={[hero, ...gallery]}
+          variant="opening"
+          label="Galeria do roteiro de Marrocos"
           testId="morocco-gallery"
         />
-      </section>
-    )}
-
-    {foodEditorialItems.length > 0 && (
-      <section class="trip-route" aria-labelledby="gastronomy-title">
-        <div class="catalog-heading">
+      )}
+    </Fragment>
+    <Fragment slot="route">
+      <section class="trip-route" aria-labelledby="route-title">
+        <div class="trip-route__heading">
           <div>
-            <h2 id="gastronomy-title">Gastronomia local</h2>
+            <h2 id="route-title">Deslocamento entre etapas</h2>
             <p>
-              Pratos e bebidas que fazem parte da experiência culinária marroquina; a oferta varia
-              por cidade e estabelecimento.
+              Marrakech → Alto Atlas e Saara → Fez → Rabat → Casablanca, sem retorno à cidade de
+              entrada.
             </p>
           </div>
         </div>
-        <EditorialSections
-          items={foodEditorialItems}
-          domainRecords={domainRecords}
-          media={media as Array<Record<string, any>>}
-          budgetItems={budgetItems as Array<Record<string, any>>}
-          sections={publicationPlan.sections.filter((section) => section.id === "gastronomy")}
+        <IntercityRoute
+          items={intercityRouteItems}
+          label="Sequência geográfica de cidades-base e deslocamentos em Marrocos"
         />
       </section>
-    )}
-
-    <section class="trip-route" aria-labelledby="bases-title">
-      <div class="catalog-heading">
-        <div>
-          <h2 id="bases-title">Cidades-base</h2>
-          <p>
-            Selecione uma cidade-base para consultar seu contexto, atrações e experiências,
-            incluindo os bate-voltas que partem dela.
-          </p>
+    </Fragment>
+    <Fragment slot="groups">
+      <ExcursionOverview
+        items={excursionOverviewItems}
+        title="Bate-voltas e extensões"
+        description="Resumo das visitas fora das cidades-base. As fichas completas ficam na aba da cidade de origem."
+      />
+      {circuitEditorialItems.length > 0 && (
+        <section class="trip-route" aria-labelledby="circuit-editorial-title">
+          <div class="catalog-heading">
+            <div>
+              <h2 id="circuit-editorial-title">Experiências do circuito Atlas–Saara</h2>
+              <p>Fichas editoriais das atrações vinculadas ao trecho itinerante do deserto.</p>
+            </div>
+          </div>
+          <EditorialSections
+            items={circuitEditorialItems}
+            domainRecords={domainRecords}
+            media={media as Array<Record<string, any>>}
+            budgetItems={budgetItems as Array<Record<string, any>>}
+            sections={publicationPlan.sections}
+          />
+        </section>
+      )}
+      <section class="trip-route" aria-labelledby="bases-title">
+        <div class="catalog-heading">
+          <div>
+            <h2 id="bases-title">Cidades-base</h2>
+            <p>
+              Selecione uma cidade-base para consultar seu contexto, atrações e experiências,
+              incluindo os bate-voltas que partem dela.
+            </p>
+          </div>
         </div>
-      </div>
-      <div data-tabs="city-navigation">
-        <div class="tabs__list" hidden role="tablist" aria-label="Cidades-base do roteiro">
+        <div data-tabs="city-navigation">
+          <div class="tabs__list" hidden role="tablist" aria-label="Cidades-base do roteiro">
+            {cityBasePanels.map((base, index) => {
+              const tabId = base.id.split(":").pop();
+              return (
+                <button
+                  class="tabs__tab"
+                  id={`city-base-tab-${tabId}`}
+                  type="button"
+                  role="tab"
+                  data-tab-trigger={tabId}
+                  aria-controls={`city-base-panel-${tabId}`}
+                  aria-selected={index === 0 ? "true" : "false"}
+                  tabindex={index === 0 ? 0 : -1}
+                >
+                  {base.title}
+                </button>
+              );
+            })}
+          </div>
           {cityBasePanels.map((base, index) => {
             const tabId = base.id.split(":").pop();
             return (
-              <button
-                class="tabs__tab"
-                id={`city-base-tab-${tabId}`}
-                type="button"
-                role="tab"
-                data-tab-trigger={tabId}
-                aria-controls={`city-base-panel-${tabId}`}
-                aria-selected={index === 0 ? "true" : "false"}
-                tabindex={index === 0 ? 0 : -1}
+              <section
+                class="trip-city-section tabs__panel"
+                id={`city-base-panel-${tabId}`}
+                data-tab-panel={tabId}
+                aria-labelledby={`city-base-tab-${tabId}`}
               >
-                {base.title}
-              </button>
+                <header class="trip-city-chapter">
+                  <div class="trip-city-chapter__topline">
+                    <p class="trip-city-chapter__eyebrow">
+                      Cidade-base · {String(index + 1).padStart(2, "0")}
+                    </p>
+                    <span class="trip-city-chapter__nights">{base.overnightCount ?? 0} noites</span>
+                  </div>
+                  <div class="trip-city-chapter__identity">
+                    <div class="trip-city-chapter__copy">
+                      <h3>{base.title}</h3>
+                      <p>{base.notes}</p>
+                    </div>
+                  </div>
+                </header>
+                {base.editorialItems.length > 0 && (
+                  <div data-testid="editorial-content">
+                    <EditorialSections
+                      items={base.editorialItems}
+                      domainRecords={domainRecords}
+                      media={media as Array<Record<string, any>>}
+                      budgetItems={budgetItems as Array<Record<string, any>>}
+                      sections={publicationPlan.sections}
+                      compactCityHeader={true}
+                    />
+                  </div>
+                )}
+                {base.regions.length > 0 && (
+                  <RegionSection
+                    title="Bairros e regiões para hospedagem"
+                    ariaLabel={`Bairros e regiões para hospedagem em ${base.title}`}
+                    regions={base.regions.map((region) => ({
+                      id: region.id,
+                      name: String(region.title),
+                      role: String(region.role) as
+                        | "primary"
+                        | "alternative"
+                        | "conditional"
+                        | "not_recommended"
+                        | "experience",
+                      area: String(region.area),
+                      profile: String(region.profile),
+                      summary: String(region.summary),
+                      access: String(region.access),
+                      convenience: String(region.convenience),
+                      tradeoff: String(region.tradeoff),
+                      ...(typeof region.details === "string" ? { details: region.details } : {}),
+                    }))}
+                  />
+                )}
+                {excursionCardItems.some((item) => item.originId === base.places[0]?.id) && (
+                  <ExcursionCards
+                    items={excursionCardItems.filter(
+                      (item) => item.originId === base.places[0]?.id,
+                    )}
+                    media={media as Array<Record<string, any>>}
+                    budgetItems={budgetItems as Array<Record<string, any>>}
+                    sections={publicationPlan.sections.filter(
+                      (section) => section.id === "attractions",
+                    )}
+                    domainRecords={domainRecords}
+                    title="Bate-voltas e extensões"
+                    label={`Bate-voltas com saída de ${base.title}`}
+                  />
+                )}
+              </section>
             );
           })}
         </div>
-        {cityBasePanels.map((base, index) => {
-          const tabId = base.id.split(":").pop();
-          return (
-            <section
-              class="trip-city-section tabs__panel"
-              id={`city-base-panel-${tabId}`}
-              data-tab-panel={tabId}
-              aria-labelledby={`city-base-tab-${tabId}`}
-            >
-              <header class="trip-city-chapter">
-                <div class="trip-city-chapter__topline">
-                  <p class="trip-city-chapter__eyebrow">
-                    Cidade-base · {String(index + 1).padStart(2, "0")}
-                  </p>
-                  <span class="trip-city-chapter__nights">{base.overnightCount ?? 0} noites</span>
-                </div>
-                <div class="trip-city-chapter__identity">
-                  <div class="trip-city-chapter__copy">
-                    <h3>{base.title}</h3>
-                    <p>{base.notes}</p>
-                  </div>
-                </div>
-              </header>
-              {base.editorialItems.length > 0 && (
-                <div data-testid="editorial-content">
-                  <EditorialSections
-                    items={base.editorialItems}
-                    domainRecords={domainRecords}
-                    media={media as Array<Record<string, any>>}
-                    budgetItems={budgetItems as Array<Record<string, any>>}
-                    sections={publicationPlan.sections}
-                    compactCityHeader={true}
-                  />
-                </div>
-              )}
-              {excursionCardItems.some((item) => item.originId === base.places[0]?.id) && (
-                <ExcursionCards
-                  items={excursionCardItems.filter((item) => item.originId === base.places[0]?.id)}
-                  media={media as Array<Record<string, any>>}
-                  budgetItems={budgetItems as Array<Record<string, any>>}
-                  sections={publicationPlan.sections.filter(
-                    (section) => section.id === "attractions",
-                  )}
-                  domainRecords={domainRecords}
-                  title="Bate-voltas e extensões"
-                  label={`Bate-voltas com saída de ${base.title}`}
-                />
-              )}
-            </section>
-          );
-        })}
-      </div>
-    </section>
-
-    <section class="trip-route" aria-labelledby="budget-title">
-      <div class="catalog-heading">
-        <div>
-          <h2 id="budget-title">Orçamento e ingressos estruturados</h2>
-          <p>
-            Valores preservados como estimativas ou referências publicadas; não representam reservas
-            ou compras.
-          </p>
-        </div>
-      </div>
-      {totalBudget && (
-        <article class="trip-fact">
-          <div class="trip-fact__content">
-            <span class="trip-fact__label">{String(totalBudget.label)}</span>
-            <strong class="trip-fact__value">
-              {formatMoney(totalBudget.amount_min, totalBudget.amount_max, totalBudget.currency)}
-            </strong>
+      </section>
+    </Fragment>
+    <Fragment slot="seasonality" />
+    <Fragment slot="transversal">
+      {foodEditorialItems.length > 0 && (
+        <section class="trip-route" aria-labelledby="gastronomy-title">
+          <div class="catalog-heading">
+            <div>
+              <h2 id="gastronomy-title">Gastronomia local</h2>
+              <p>
+                Pratos e bebidas que fazem parte da experiência culinária marroquina; a oferta varia
+                por cidade e estabelecimento.
+              </p>
+            </div>
           </div>
-        </article>
+          <EditorialSections
+            items={foodEditorialItems}
+            domainRecords={domainRecords}
+            media={media as Array<Record<string, any>>}
+            budgetItems={budgetItems as Array<Record<string, any>>}
+            sections={publicationPlan.sections.filter((section) => section.id === "gastronomy")}
+          />
+        </section>
       )}
-      <ul class="trip-budget-list" data-testid="budget-items">
-        {admissionItems.map((item) => (
-          <li>
-            <span>{String(item.label)}</span>
-            <strong>{formatMoney(item.amount_min, item.amount_max, item.currency)}</strong>
-          </li>
-        ))}
-      </ul>
-    </section>
-
-    <section class="trip-route" aria-labelledby="pending-title" data-testid="pending-migration">
-      <div class="catalog-heading">
-        <div>
-          <h2 id="pending-title">Conteúdo ainda em estruturação</h2>
-          <p>Unidades identificadas na fonte, mas ainda sem ficha tipada publicável.</p>
+    </Fragment>
+    <Fragment slot="execution">
+      <section class="trip-route" aria-labelledby="calendar-title">
+        <div class="catalog-heading">
+          <div>
+            <h2 id="calendar-title">Calendário da viagem</h2>
+            <p>
+              18 dias-base e até dois dias opcionais de contingência; nenhum deles acrescenta noites
+              automaticamente.
+            </p>
+          </div>
         </div>
-      </div>
-      <ul>
-        {pendingUnits.map((unit) => (
-          <li>
-            <strong>{pendingLabel(unit.id)}</strong>
-            <span> · {unit.section}</span>
-          </li>
-        ))}
-      </ul>
+        <DailyTimeline
+          days={dayPlans.map((day) => ({
+            ...day,
+            entries: day.entries.map((entry) => ({
+              ...entry,
+              transportMode: entry.kind === "excursion" ? entry.transportMode : undefined,
+            })),
+          }))}
+          formatDate={(value) =>
+            value
+              ? new Intl.DateTimeFormat("pt-BR", { dateStyle: "medium", timeZone: "UTC" }).format(
+                  new Date(`${value}T12:00:00Z`),
+                )
+              : ""
+          }
+          transportModeLabel={(mode) =>
+            (
+              ({
+                plane: "Aéreo",
+                train: "Trem",
+                bus: "Ônibus",
+                car: "Carro",
+                boat: "Barco",
+                walking: "A pé",
+              }) as Record<string, string>
+            )[mode ?? ""] ??
+            mode ??
+            "Não informado"
+          }
+        />
+      </section>
+      <TransportExecutionSection
+        stages={routeStages}
+        groups={transportOptionGroups}
+        outbound={{ from: "Recife (REC)", to: "Marrakech (RAK)" }}
+        return={{ from: "Casablanca (CMN)", to: "Recife (REC)" }}
+      />
+    </Fragment>
+    <Fragment slot="budget">
+      <section class="trip-route" aria-labelledby="budget-title">
+        <div class="catalog-heading">
+          <div>
+            <h2 id="budget-title">Orçamento e ingressos estruturados</h2>
+            <p>
+              Valores preservados como estimativas ou referências publicadas; não representam
+              reservas ou compras.
+            </p>
+          </div>
+        </div>
+        {totalBudget && (
+          <article class="trip-fact">
+            <div class="trip-fact__content">
+              <span class="trip-fact__label">{String(totalBudget.label)}</span>
+              <strong class="trip-fact__value">
+                {formatMoney(totalBudget.amount_min, totalBudget.amount_max, totalBudget.currency)}
+              </strong>
+            </div>
+          </article>
+        )}
+        <ul class="trip-budget-list" data-testid="budget-items">
+          {admissionItems.map((item) => (
+            <li>
+              <span>{String(item.label)}</span>
+              <strong>{formatMoney(item.amount_min, item.amount_max, item.currency)}</strong>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </Fragment>
+    <Fragment slot="preparation-visa">
+      {visaRequirement && (
+        <VisaCard
+          requirementState={
+            String(visaRequirement.requirement_state) as
+              "required" | "exempt" | "conditional" | "unconfirmed"
+          }
+          destination="Marrocos"
+          nationality={String(
+            (visaRequirement.nationality as Record<string, unknown>)?.label ?? "Brasileira",
+          )}
+          validity={String(
+            (visaRequirement.validity as Record<string, unknown>)?.maximum_stay ?? "",
+          )}
+          documents={
+            Array.isArray(visaRequirement.documents)
+              ? visaRequirement.documents.map(String).join("; ")
+              : undefined
+          }
+          sourceStatus="needs_reconfirmation"
+          sourceLabel="Visit Morocco — formalidades"
+          sourceUrl={String(
+            (visaRequirement.application as Record<string, unknown>)?.url ??
+              "https://www.visitmorocco.com/pt/formalidades",
+          )}
+          checkedAt={String(visaRequirement.verification_date ?? "")}
+          reconfirmation={String(visaRequirement.reconfirmation ?? "")}
+          procedureUrl={String(
+            (visaRequirement.application as Record<string, unknown>)?.url ??
+              "https://www.visitmorocco.com/pt/formalidades",
+          )}
+          procedureLabel="Consultar formalidades oficiais de entrada"
+        />
+      )}
+    </Fragment>
+    <Fragment slot="preparation-culture-safety">
+      <CultureSafety
+        topics={cultureSafetyTopics}
+        title="Cultura, etiqueta e segurança"
+        description="Orientações registradas a partir das fontes consultadas em dezembro de 2026. Reconfirmar avisos, regras e condições antes e durante a viagem."
+      />
+    </Fragment>
+    <Fragment slot="preparation-contacts">
       <p>
-        Voos, visto, orçamento detalhado, contatos, preparação, transporte do circuito e confirmação
-        de conexões ferroviárias continuam no inventário de migração; não foram omitidos nem
-        considerados concluídos.
+        Os números nacionais apresentam divergência entre fontes oficiais: 190/19 para polícia e
+        150/15 para ambulância e bombeiros. Os dois registros foram preservados; confirmar a
+        discagem e a cobertura antes do embarque.
       </p>
-    </section>
-  </main>
+      <EmergencyContacts contacts={emergencyContacts as Array<Record<string, any>>} />
+    </Fragment>
+    <Fragment slot="sources">
+      <section class="trip-route" aria-labelledby="morocco-sources-title">
+        <div class="catalog-heading">
+          <div>
+            <h2 id="morocco-sources-title">Fontes e reconfirmação</h2>
+            <p>
+              Referências oficiais e operacionais usadas no planejamento; consultar novamente antes
+              de contratar ou viajar.
+            </p>
+          </div>
+        </div>
+        <ul>
+          <li>
+            <a
+              href="https://www.visitmorocco.com/pt/formalidades"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit Morocco — formalidades de entrada
+            </a>
+          </li>
+          <li>
+            <a href="https://www.oncf-voyages.ma/" target="_blank" rel="noopener noreferrer">
+              ONCF — horários e bilhetes ferroviários
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.gov.uk/foreign-travel-advice/morocco"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GOV.UK — aviso de viagem ao Marrocos
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.smartraveller.gov.au/destinations/africa/morocco"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Smartraveller — Morocco travel advice
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.diplomatie.gouv.fr/fr/information-par-pays/maroc/conseils-aux-voyageurs-contacts-utiles"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              France Diplomatie — contatos úteis
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.gov.br/mre/pt-br/embaixada-rabat"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Embaixada do Brasil em Rabat
+            </a>
+          </li>
+        </ul>
+      </section>
+    </Fragment>
+    <Fragment slot="diagnostics">
+      <p data-testid="migration-coverage">
+        {coverage.publicEditorialUnitCount} unidades públicas previstas (28 fichas editoriais + 3
+        blocos de preparação) ·{coverage.migratedEditorialUnitCount} migradas ·{" "}
+        {coverage.pendingEditorialUnitCount} pendentes.
+      </p>
+      <p>
+        Informações operacionais de voos, transporte, preparação e contatos permanecem sujeitas a
+        validação documental; não são tratadas como confirmadas nesta migração.
+      </p>
+    </Fragment>
+  </TripPageTemplate>
 </BaseLayout>

@@ -47,13 +47,32 @@ describe("Morocco structured publication aggregate", () => {
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.profile === "string")).toBe(true);
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.arrival_and_mobility === "string")).toBe(true);
     expect(cityEditorial.every((record) => Array.isArray((record.sections as Record<string, unknown>)?.local_transport) && ((record.sections as Record<string, unknown>).local_transport as unknown[]).length > 0)).toBe(true);
-    expect(records.filter((record) => record.type === "Evidence")).toHaveLength(21);
-    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(16);
+    expect(records.filter((record) => record.type === "Evidence")).toHaveLength(26);
+    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(17);
+    const meknesEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-meknes-volubilis");
+    expect(meknesEditorial).toMatchObject({
+      title: "Meknes (Volubilis opcional)",
+      classification: "recommended",
+      typical_visit_duration: { minimum: 1, maximum: 1, unit: "days", scope: "full_experience" },
+    });
+    expect(meknesEditorial?.subject_refs).toEqual([
+      { scope: "shared", type: "Place", id: "place:city:meknes" },
+      { scope: "trip", type: "Activity", id: "morocco-2027:activity:day-12" },
+    ]);
+    expect(records.filter((record) => record.type === "Excursion")).toHaveLength(2);
     const attractionEditorials = records.filter((record) => record.type === "AttractionEditorial");
     expect(attractionEditorials.every((record) => typeof record.typical_visit_duration === "object")).toBe(true);
     expect(attractionEditorials.every((record) => !(record.sections as Record<string, unknown>)?.estimated_duration && !(record.sections as Record<string, unknown>)?.when_to_visit)).toBe(true);
     expect(records.filter((record) => record.type === "FoodEditorial")).toHaveLength(2);
     expect(records.filter((record) => record.type === "RestaurantEditorial")).toHaveLength(1);
+    expect(records.filter((record) => record.type === "RegionEditorial")).toHaveLength(4);
+    const regionEditorials = records.filter((record) => record.type === "RegionEditorial");
+    expect(regionEditorials.map((record) => record.title)).toEqual([
+      "Medina · acesso prático por portão",
+      "Fez el-Bali · proximidade de portão e táxi",
+      "Centro de Rabat · estação e patrimônio",
+      "Área central · Casa Voyageurs e Mesquita Hassan II",
+    ]);
     const foodRecords = records.filter((record) => record.type === "FoodEditorial");
     const foodExperiences = records.filter((record) => record.type === "FoodExperience");
     expect(foodExperiences.find((record) => record.id.endsWith(":tajine"))?.category).toBe("dish");
@@ -99,7 +118,7 @@ describe("Morocco structured publication aggregate", () => {
     expect(provenance.every((sha) => sha === sourceSha)).toBe(true);
   });
 
-  it("publishes 23 typed fiches, preserves five pending units and composes all 20 days and media", () => {
+  it("publishes 28 core fiches and three preparation blocks, composing all 20 days and media", () => {
     const loaded = load();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -111,17 +130,17 @@ describe("Morocco structured publication aggregate", () => {
     expect(parsed.plan).toBeTruthy();
 
     const publication = composePublicationDocument(loaded.dataset!, parsed.plan!);
-    expect(publication.status).toBe("partial");
+    expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
-      inventoryStatus: "incomplete",
-      publicEditorialUnitCount: 28,
-      migratedEditorialUnitCount: 23,
-      pendingEditorialUnitCount: 5,
+      inventoryStatus: "complete",
+      publicEditorialUnitCount: 31,
+      migratedEditorialUnitCount: 31,
+      pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 23,
+      editorialRecordCount: 31,
     });
-    expect(publication.editorialItems).toHaveLength(23);
+    expect(publication.editorialItems).toHaveLength(31);
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.dayPlans).toHaveLength(20);
     expect(publication.dayPlans.map((day) => day.dayNumber)).toEqual(Array.from({ length: 20 }, (_, index) => index + 1));
