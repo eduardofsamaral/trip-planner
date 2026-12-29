@@ -284,7 +284,7 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(Math.abs(leadImageDimensions.imageRight - leadImageDimensions.cardRight)).toBeLessThan(2);
   expect(leadImageDimensions.imageHeight).toBeLessThanOrEqual(432);
   await expect(firstAttraction.locator(".experience-card__photo figcaption")).toBeVisible();
-  await expect(page.locator("[data-tab-panel]")).toHaveCount(3);
+  await expect(page.locator("[data-tab-panel]")).toHaveCount(4);
   await expect(page.locator(".trip-city-section > .trip-city-chapter")).toHaveCount(3);
   await expect(page.locator('[data-component="trip-gallery"]')).toHaveCount(1);
   await expect(page.locator(".trip-gallery__item")).toHaveCount(5);
@@ -905,7 +905,7 @@ test("navigates independently between city bases and the Aswan–Luxor itinerary
   await expect(tablist.getByRole("tab")).toHaveCount(4);
   await expect(page.locator("[data-tab-panel][role='tabpanel']")).toHaveCount(4);
 
-  await expect(tablist.getByRole("tab").allTextContents()).resolves.toEqual(["Cairo/Gizé", "Aswan", "Aswan–Luxor via Kom Ombo e Edfu", "Luxor"]);
+  await expect(tablist.getByRole("tab").allTextContents().then((titles) => titles.map((title) => title.replace(/\\s+/g, " ").trim()))).resolves.toEqual(["Cairo/Gizé", "Aswan", "Aswan–Luxor via Kom Ombo e Edfu", "Luxor"]);
   await expect(page.locator("[data-tab-panel]").evaluateAll((panels) => panels.map((panel) => panel.getAttribute("data-tab-panel")))).resolves.toEqual(["cairo-gize", "aswan", "aswan-luxor-circuit", "luxor"]);
 
   const circuitTab = tablist.getByRole("tab", { name: "Aswan–Luxor via Kom Ombo e Edfu", exact: true });
