@@ -340,15 +340,36 @@ records:
   - id: egypt-2027:visit-group:day-trip-3
     type: VisitGroup
     group_type: day_trip
-    title: Dendera
+    title: Dendera — Templo de Hathor
     places:
       - scope: shared
         type: Place
         id: place:other:dendera
     status_state: suggestion
-    duration_label: Meio dia longo
-    notes: Bate-volta opcional de 5–6 h porta a porta. Abydos + Dendera exigiria 10–11 h e não é recomendado para o calendário atual.
+    duration_label: 5–6 h porta a porta
+    notes: Bate-volta opcional para o Templo de Hathor, com retorno à hospedagem em Luxor. Não integra o calendário-base; Abydos + Dendera é um circuito distinto e não recomendado para esta estadia.
+    stage_refs:
+      - scope: trip
+        type: Excursion
+        id: egypt-2027:excursion:dendera
     parent_group:
       scope: trip
       type: VisitGroup
       id: egypt-2027:visit-group:luxor
+
+  - id: egypt-2027:excursion:dendera
+    type: Excursion
+    title: Dendera desde Luxor
+    departure_base:
+      scope: shared
+      type: Place
+      id: place:city:luxor
+    destinations:
+      - scope: shared
+        type: Place
+        id: place:other:dendera
+    transport_mode: car
+    travel_hours_each_way: 1.5
+    effective_visit_hours: 2
+    overnight_count: 0
+    certainty: suggestion

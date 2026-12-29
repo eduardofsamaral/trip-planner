@@ -113,7 +113,7 @@ describe("Egypt typed editorial aggregate", () => {
     ]);
   });
 
-  it("publishes all 50 migrated Egypt editorial records, including three NarrativeBlock", () => {
+  it("publishes all 51 migrated Egypt editorial records, including three NarrativeBlock", () => {
     const loaded = loadEgypt();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -128,18 +128,18 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "complete",
-      publicEditorialUnitCount: 50,
-      migratedEditorialUnitCount: 50,
+      publicEditorialUnitCount: 51,
+      migratedEditorialUnitCount: 51,
       pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 50,
+      editorialRecordCount: 51,
     });
-    expect(publication.editorialItems).toHaveLength(50);
+    expect(publication.editorialItems).toHaveLength(51);
     expect(publication.editorialItems.every((record) => record.type.endsWith("Editorial") || record.type === "NarrativeBlock")).toBe(true);
     expect(Object.fromEntries(["CityEditorial", "AttractionEditorial", "FoodEditorial", "RestaurantEditorial", "StayEditorial", "RegionEditorial", "LocalTransportEditorial", "NarrativeBlock"].map((type) => [type, publication.editorialItems.filter((record) => record.type === type).length]))).toEqual({
       CityEditorial: 3,
-      AttractionEditorial: 9,
+      AttractionEditorial: 10,
       FoodEditorial: 6,
       RestaurantEditorial: 3,
       StayEditorial: 10,
@@ -157,6 +157,110 @@ describe("Egypt typed editorial aggregate", () => {
     expect(publication.dayPlans).toHaveLength(16);
     expect(publication.dayPlans.map((item) => item.dayNumber)).toEqual(Array.from({ length: 16 }, (_, index) => index + 1));
   }, 20000);
+  it("publishes Dendera as an optional Luxor day trip without adding it to the base calendar", () => {
+    const loaded = loadEgypt();
+    const blocking = loaded.issues.filter((issue) => issue.severity === "blocking");
+    expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
+    const records = loaded.dataset!.records;
+    const find = (id: string) => records.find((record) => record.id === id);
+    const dendera = find("egypt-2027:editorial:dendera");
+    expect(dendera).toMatchObject({
+      type: "AttractionEditorial",
+      title: "Templo de Hathor, em Dendera",
+      classification: "recommended",
+      subject_refs: [{ scope: "shared", type: "Place", id: "place:other:dendera" }],
+      typical_visit_duration: { minimum: 1.5, maximum: 2, unit: "hours", scope: "on_site" },
+      cost_refs: expect.arrayContaining([
+        { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:dendera-admission" },
+        { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:dendera-roof-panorama" },
+        { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:dendera-catacombs-serdab" },
+        { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:dendera-parking" },
+      ]),
+    });
+    expect(dendera?.media_refs).toEqual(expect.arrayContaining([
+      { scope: "trip", type: "MediaUsage", id: "egypt-2027:media-usage:dendera-exterior" },
+      { scope: "trip", type: "MediaUsage", id: "egypt-2027:media-usage:dendera-hypostyle" },
+      { scope: "trip", type: "MediaUsage", id: "egypt-2027:media-usage:dendera-ceiling" },
+    ]));
+    expect(find("egypt-2027:media-usage:dendera-exterior")).toMatchObject({
+      type: "MediaUsage", role: "hero", position: 0, visibility: "public",
+    });
+    expect(find("egypt-2027:media-usage:dendera-hypostyle")).toMatchObject({
+      type: "MediaUsage", role: "illustration", position: 1, visibility: "public",
+    });
+    expect(find("egypt-2027:media-usage:dendera-ceiling")).toMatchObject({
+      type: "MediaUsage", role: "illustration", position: 2, visibility: "public",
+    });
+    expect(find("egypt-2027:evidence:dendera-admission")).toMatchObject({
+      type: "Evidence", status: "needs_reconfirmation", certainty: "fact",
+    });
+    expect(find("egypt-2027:evidence:dendera-hours")).toMatchObject({
+      type: "Evidence", status: "needs_reconfirmation", certainty: "fact",
+    });
+    expect(find("egypt-2027:evidence:dendera-context")).toMatchObject({
+      type: "Evidence", status: "verified", certainty: "fact",
+    });
+    expect(find("egypt-2027:excursion:dendera")).toMatchObject({
+      type: "Excursion",
+      title: "Dendera desde Luxor",
+      departure_base: { scope: "shared", type: "Place", id: "place:city:luxor" },
+      destinations: [{ scope: "shared", type: "Place", id: "place:other:dendera" }],
+      transport_mode: "car",
+      travel_hours_each_way: 1.5,
+      effective_visit_hours: 2,
+      overnight_count: 0,
+      certainty: "suggestion",
+    });
+    expect(find("egypt-2027:budget:dendera-roof-panorama")).toMatchObject({
+      type: "BudgetItem", amount_min: 100, amount_max: 100, currency: "EGP",
+      cost_scope: "per_person", quantity: 2, certainty: "fact",
+      category: "optional_attraction_admission",
+    });
+    expect(find("egypt-2027:budget:dendera-catacombs-serdab")).toMatchObject({
+      type: "BudgetItem", amount_min: 100, amount_max: 100, currency: "EGP",
+      cost_scope: "per_person", quantity: 2, certainty: "fact",
+      category: "optional_attraction_admission",
+    });
+    expect(find("egypt-2027:budget:dendera-parking")).toMatchObject({
+      type: "BudgetItem", amount_min: 25, amount_max: 25, currency: "EGP",
+      cost_scope: "per_group", quantity: 1, certainty: "fact",
+      category: "other_expenses",
+    });
+    expect(find("egypt-2027:budget:dendera-admission")).toMatchObject({
+      type: "BudgetItem", amount_min: 300, amount_max: 300, currency: "EGP",
+      cost_scope: "per_person", quantity: 2, certainty: "fact",
+      related_entity: { scope: "shared", type: "Place", id: "place:other:dendera" },
+    });
+    const publication = composePublicationDocument(
+      loaded.dataset!,
+      parsePublicationPlan(
+        read("data/trips/egito/publication.yaml"),
+        createDomainSchemaValidators().get("https://trip-planner.local/schemas/publication-plan.schema.json"),
+      ).plan!,
+    );
+    const group = publication.visitGroups.find((item) => item.id === "egypt-2027:visit-group:day-trip-3");
+    expect(group).toMatchObject({
+      groupType: "day_trip",
+      title: "Dendera — Templo de Hathor",
+      durationLabel: "5–6 h porta a porta",
+      statusState: "suggestion",
+      parentGroupId: "egypt-2027:visit-group:luxor",
+    });
+    expect(find("egypt-2027:visit-group:day-trip-3")?.stage_refs).toContainEqual({
+      scope: "trip", type: "Excursion", id: "egypt-2027:excursion:dendera",
+    });
+    expect(publication.dayPlans).toHaveLength(16);
+    expect(publication.dayPlans.some((day) => JSON.stringify(day).toLowerCase().includes("dendera"))).toBe(false);
+    expect(publication.editorialItems).toContainEqual(expect.objectContaining({
+      id: "egypt-2027:editorial:dendera", type: "AttractionEditorial",
+    }));
+    const astroPage = read("apps/astro-preview/src/pages/egito/index.astro");
+    expect(astroPage).toContain("const visitGroupPlaceIds = group.places.map((place) => place.id);");
+    expect(astroPage).toContain("const excursionDestinationIds = Array.isArray(excursionRecord?.destinations)");
+    expect(astroPage).toContain("...new Set([...excursionPlaceIds, ...visitGroupPlaceIds, ...excursionDestinationIds])");
+    expect(astroPage).toContain("const excursionTransportLabel = excursionRecord?.transport_mode");
+  });
+
   it("keeps the Astro loader independent from Markdown parsing and legacy publication markers", () => {
     const loader = read("apps/astro-preview/src/lib/egypt.ts");
     expect(loader).not.toContain("trips/egito.md");
@@ -473,7 +577,7 @@ describe("Egypt typed editorial aggregate", () => {
     for (const [id, classification] of expected) {
       expect(find(id), id).toMatchObject({ type: "AttractionEditorial", classification });
     }
-    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(9);
+    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(10);
 
     for (const id of [
       "place:attraction:cairo-citadel",
