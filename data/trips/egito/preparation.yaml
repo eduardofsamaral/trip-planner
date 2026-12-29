@@ -1,180 +1,62 @@
 schema_version: 0.1.0
 trip_id: egypt-2027
 records:
-  - id: egypt-2027:visa-requirement:entry
-    type: VisaRequirement
-    destination:
-      scope: shared
-      type: Place
-      id: place:country:egypt
-    nationality:
-      country_code: BR
-      label: Brasileira
-    requirement_state: required
-    visa_type: e_visa
-    purpose: tourism
-    entry_count: single
-    eligibility: Brasileiros constam entre as nacionalidades elegíveis para solicitação eletrônica de e-Visa; a elegibilidade individual depende da análise oficial.
-    application:
-      modality: online
-      url: https://visa2egypt.gov.eg/
-      label: Solicitar e consultar o e-Visa no portal oficial
-    cost:
-      amount: 30
-      currency: USD
-      unit: por pessoa
-      basis: entrada única para turismo
-    processing_time:
-      note: Prazo de processamento não confirmado na evidência registrada; consultar o portal antes da solicitação.
-      status: unconfirmed
-    validity:
-      passport_validity: Passaporte válido por pelo menos seis meses na chegada.
-      stay: Permanência autorizada deve ser confirmada no e-Visa emitido e nas regras vigentes.
-    documents:
-      - Passaporte válido por pelo menos seis meses na chegada
-      - e-Visa emitido e impresso
-      - Itinerário da viagem
-      - Dados da hospedagem
-    evidence_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:egypt-evisa-brazilian-tourism
-    verification_date: "2026-12-27"
-    reconfirmation: Reconfirmar elegibilidade, tarifa, documentos, prazo de processamento, validade e permanência no portal oficial antes de solicitar e antes do embarque. A emissão não garante admissão na fronteira.
-  - id: egypt-2027:emergency-contact:police
-    type: EmergencyContact
-    service_type: police
-    name: Polícia
-    contact_kind: official
-    phone: "122"
-    channels:
-      - type: phone
-        value: "122"
-        purpose: Emergência policial local
-    jurisdiction: Egito
-    availability:
-      status: requires_verification
-      hours_note: Reconfirmar disponibilidade e escopo antes do embarque.
-    source_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:egypt-emergency-local-numbers
-    verification_date: "2026-12-16"
-  - id: egypt-2027:emergency-contact:ambulance
-    type: EmergencyContact
-    service_type: ambulance
-    name: Ambulância
-    contact_kind: official
-    phone: "123"
-    channels:
-      - type: phone
-        value: "123"
-        purpose: Emergência médica
-    jurisdiction: Egito
-    availability:
-      status: requires_verification
-      hours_note: Reconfirmar disponibilidade e escopo antes do embarque.
-    source_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:egypt-emergency-local-numbers
-    verification_date: "2026-12-16"
-  - id: egypt-2027:emergency-contact:fire
-    type: EmergencyContact
-    service_type: fire
-    name: Bombeiros
-    contact_kind: official
-    phone: "180"
-    channels:
-      - type: phone
-        value: "180"
-        purpose: Incêndio e resgate
-    jurisdiction: Egito
-    availability:
-      status: requires_verification
-      hours_note: Reconfirmar disponibilidade e escopo antes do embarque.
-    source_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:egypt-emergency-local-numbers
-    verification_date: "2026-12-16"
-  - id: egypt-2027:emergency-contact:tourist-police
-    type: EmergencyContact
-    service_type: police
-    name: Polícia turística
-    contact_kind: official
-    phone: "126"
-    channels:
-      - type: phone
-        value: "126"
-        purpose: Ocorrências e apoio a visitantes
-    jurisdiction: Egito
-    availability:
-      status: requires_verification
-      hours_note: Reconfirmar disponibilidade e escopo antes do embarque.
-    source_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:egypt-emergency-local-numbers
-    verification_date: "2026-12-16"
-  - id: egypt-2027:emergency-contact:tourism-hotline
-    type: EmergencyContact
-    service_type: other
-    name: Ministério do Turismo e Antiguidades
-    contact_kind: official
-    phone: "19654"
-    channels:
-      - type: phone
-        value: "19654"
-        purpose: Reclamações sobre serviços e locais turísticos
-    jurisdiction: Egito
-    availability:
-      status: requires_verification
-      hours_note: Reconfirmar disponibilidade e escopo antes do embarque.
-    source_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:egypt-emergency-local-numbers
-    verification_date: "2026-12-16"
-  - id: egypt-2027:emergency-contact:brazil-embassy-cairo
-    type: EmergencyContact
-    service_type: consulate
-    name: Embaixada do Brasil no Cairo
-    contact_kind: official
-    channels:
-      - type: form
-        value: https://ec-cairo.itamaraty.gov.br/
-        purpose: Agendamento e orientações consulares; confirmar contato de plantão antes da viagem.
-    jurisdiction: Egito · circunscrição consular da Embaixada no Cairo
-    availability:
-      status: requires_verification
-      hours_note: Confirmar horário e contato de plantão diretamente com a Embaixada.
-    source_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:brazil-embassy-cairo-econsular
-    verification_date: "2026-12-16"
-    notes: O portal e-Consular é canal de serviços consulares, não substitui serviços locais de emergência.
-  - id: egypt-2027:emergency-contact:itamaraty-consular-duty
-    type: EmergencyContact
-    service_type: consulate
-    name: Plantão Consular do Itamaraty · Brasil
-    contact_kind: official
-    phone: "+55 61 98260-0610"
-    channels:
-      - type: phone
-        value: "+55 61 98260-0610"
-        purpose: Emergências consulares graves e imediatas fora do horário comercial
-      - type: email
-        value: dac@itamaraty.gov.br
-        purpose: Divisão de Assistência Consular
-    jurisdiction: Brasil · assistência consular a brasileiros no exterior
-    availability:
-      status: requires_verification
-      hours_note: Plantão fora do horário comercial; reconfirmar escopo e disponibilidade.
-    source_refs:
-      - scope: trip
-        type: Evidence
-        id: egypt-2027:evidence:brazil-itamaraty-consular-duty
-    verification_date: "2026-12-16"
-    notes: Não substitui os serviços locais nem o atendimento da Embaixada no Cairo.
+  - id: egypt-2027:narrative-block:cultural-context
+    type: NarrativeBlock
+    kind: culture
+    title: Cultura e convivência religiosa
+    summary: A convivência com tradições religiosas e espaços de culto pede respeito aos costumes locais, sem confundir diferenças culturais com alertas de segurança.
+    guidance:
+      - Em mesquitas e bairros tradicionais, usar roupas discretas que cubram ombros e joelhos; levar lenço quando exigido e retirar os calçados quando indicado.
+      - Respeitar os horários de oração e manter discrição em demonstrações públicas de afeto.
+    sources:
+      - label: Experience Egypt — informações práticas
+        url: https://www.experienceegypt.eg/en/usefulinfo
+      - label: Experience Egypt — perguntas frequentes
+        url: https://www.experienceegypt.eg/en/home/faq
+    verification_date: "2026-12-28"
+    source_status: current
+    reconfirmation: Confirmar as exigências específicas de vestimenta e acesso com cada local antes da visita; regras de espaços religiosos podem variar.
+  - id: egypt-2027:narrative-block:etiquette-photography
+    type: NarrativeBlock
+    kind: etiquette
+    title: Fotografia, drones e negociação
+    summary: As regras oficiais permitem fotografia pessoal em muitos espaços, mas há restrições claras para pessoas, crianças, ambientes internos, equipamentos profissionais e drones.
+    guidance:
+      - Fotografia pessoal não comercial em espaços públicos é permitida sem autorização e sem cobrança. Fotografar crianças é proibido; cidadãos egípcios só podem ser fotografados com consentimento por escrito.
+      - Em museus e sítios arqueológicos internos, fotografar apenas sem flash. Não fotografar instalações governamentais, policiais, militares ou outros locais sensíveis sem autorização.
+      - Equipamentos profissionais e drones exigem autorização específica; a orientação oficial dos Estados Unidos recomenda não levar drones ao Egito, pois podem ser confiscados na entrada. Não transportar nem utilizar drones sem autorização governamental prévia.
+      - Combinar o preço e o serviço antes de aceitar transporte, guia, passeio ou compra; confirmar o valor final e o que está incluído. Manter notas pequenas para gorjetas (baksheesh).
+    sources:
+      - label: Experience Egypt — regras de fotografia
+        url: https://www.experienceegypt.eg/en/home/faq
+      - label: Experience Egypt — informações práticas e drones
+        url: https://www.experienceegypt.eg/en/usefulinfo
+      - label: U.S. Department of State — aviso de viagem ao Egito
+        url: https://travel.state.gov/en/international-travel/travel-advisories/egypt.html
+    verification_date: "2026-12-28"
+    source_status: current
+    reconfirmation: Reconfirmar as regras de fotografia e drones com as atrações e autoridades antes da viagem; restrições podem variar por local.
+  - id: egypt-2027:narrative-block:personal-security
+    type: NarrativeBlock
+    kind: safety
+    title: Segurança pessoal e contingências
+    summary: Em 28/12/2026, Smartraveller recomendava alto grau de cautela para o Egito, incluindo Cairo, Gizé, Luxor, Aswan e Abu Simbel. Áreas como North Sinai e a faixa próxima à fronteira com a Líbia têm alertas mais severos. O FCDO também desaconselhava viagens a North Sinai e a áreas próximas à fronteira com a Líbia; o aviso norte-americano estava no nível 2. Esses avisos são referências estrangeiras, não uma garantia de segurança nem uma recomendação específica do governo brasileiro.
+    safety_level: warning
+    guidance:
+      - Evitar manifestações, protestos, grandes aglomerações e locais sob alertas oficiais. Reconsultar os avisos de viagem antes da partida e durante a estadia, pois a situação regional pode mudar e afetar voos e deslocamentos.
+      - Manter atenção a furtos, cobranças abusivas e golpes em áreas turísticas. Confirmar preço, percurso e serviço antes de contratar; preferir aplicativos de transporte ou transfers organizados por hospedagens e operadores verificáveis.
+      - Mulheres, inclusive estrangeiras, podem sofrer atenção indesejada e assédio verbal ou físico. Em caso de ocorrência, procurar funcionários do local, operador confiável ou polícia turística; a responsabilidade é de quem assedia.
+      - Não realizar deslocamentos para North Sinai, áreas próximas às fronteiras com Líbia e Sudão ou outras regiões sob alerta sem reavaliar formalmente a necessidade e as condições. Não sair de rotas autorizadas nem entrar em áreas remotas sem operador licenciado e confirmação das permissões.
+      - Manter passaporte e dinheiro reserva protegidos, compartilhar o itinerário com pessoa de confiança e guardar offline os contatos de emergência e a assistência 24 horas do seguro.
+      - Confirmar cobertura do seguro para atendimento médico, hospitalização, evacuação e interrupção da viagem; limitações de atendimento podem existir fora dos grandes centros.
+    sources:
+      - label: Smartraveller — aviso de viagem ao Egito (atualizado em 05/12/2026; vigente em 28/12/2026)
+        url: https://www.smartraveller.gov.au/destinations/africa/egypt
+      - label: FCDO — aviso de viagem ao Egito (atualizado em 04/12/2026; vigente em 28/12/2026)
+        url: https://www.gov.uk/foreign-travel-advice/egypt
+      - label: U.S. Department of State — aviso de viagem ao Egito (24/11/2026)
+        url: https://travel.state.gov/en/international-travel/travel-advisories/egypt.html
+    verification_date: "2026-12-28"
+    source_status: current
+    reconfirmation: Reconsultar avisos oficiais imediatamente antes da partida e durante a viagem. As classificações e áreas abrangidas podem mudar a qualquer momento; conferir também as orientações do Itamaraty e as condições de cobertura do seguro.

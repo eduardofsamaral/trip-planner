@@ -23,6 +23,9 @@
     },
     {
       "$ref": "editorial-local-transport.schema.json"
+    },
+    {
+      "$ref": "narrative-block.schema.json"
     }
   ]
 }

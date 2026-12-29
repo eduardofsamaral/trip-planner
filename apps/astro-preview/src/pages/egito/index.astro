@@ -11,6 +11,7 @@ import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
 import ExcursionCards from "../../components/ExcursionCards/ExcursionCards.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
+import CultureSafety from "../../components/CultureSafety/CultureSafety.astro";
 import VisaCard from "../../components/VisaCard/VisaCard.astro";
 import TripGallery from "../../components/TripGallery/TripGallery.astro";
 import Chip from "../../components/Chip/Chip.astro";
@@ -127,6 +128,33 @@ const localTransportItems = editorialItems.filter(
   (item) => item.type === "LocalTransportEditorial",
 );
 const emergencyContacts = domainRecords.filter((record) => record.type === "EmergencyContact");
+const cultureSafetyTopics = editorialItems
+  .filter((record) => record.type === "NarrativeBlock")
+  .map((record) => ({
+    id: String(record.id),
+    kind: record.kind as "culture" | "etiquette" | "safety",
+    title: String(record.title),
+    summary: typeof record.summary === "string" ? record.summary : undefined,
+    guidance: Array.isArray(record.guidance) ? record.guidance.map(String) : [],
+    safetyLevel: record.safety_level as "warning" | "critical" | undefined,
+    sources: Array.isArray(record.sources)
+      ? record.sources.map((source) => ({
+          label: String(source.label),
+          url: String(source.url),
+        }))
+      : [],
+    checkedAt: typeof record.verification_date === "string"
+      ? record.verification_date.split("-").reverse().join("/")
+      : undefined,
+    sourceStatus: record.source_status as
+      | "current"
+      | "needs_reconfirmation"
+      | "expired"
+      | "superseded"
+      | "unavailable"
+      | undefined,
+    reconfirmation: typeof record.reconfirmation === "string" ? record.reconfirmation : undefined,
+  }));
 const visaRequirement = domainRecords.find(
   (record) =>
     record.type === "VisaRequirement" && record.id === "egypt-2027:visa-requirement:entry",
@@ -1024,6 +1052,13 @@ const transportModeLabel = (value?: string) =>
               procedureLabel={visaApplication?.label}
             />
           )}
+        </Fragment>
+        <Fragment slot="preparation-culture-safety">
+          <CultureSafety
+            topics={cultureSafetyTopics}
+            title="Cultura, etiqueta e segurança"
+            description="Orientações práticas e alertas contextualizados, com fontes e datas de consulta. As recomendações sensíveis a mudanças devem ser reconfirmadas antes da viagem."
+          />
         </Fragment>
         <Fragment slot="preparation-contacts">
           <EmergencyContacts contacts={emergencyContacts as Array<Record<string, any>>} />

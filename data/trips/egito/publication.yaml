@@ -3,7 +3,7 @@ trip_id: egypt-2027
 scope: editorial
 inventory_status: complete
 inventory_note: >-
-  Inventário editorial completo: 44 fichas tipadas reconciliadas (3 cidades, 9 atrações, 6 experiências gastronômicas, 3 restaurantes, 13 regiões e 10 hospedagens e 3 comparativos de transporte local) e quatro documentos narrativos que concluem os blocos PUBLIC-02–05. Os campos remanescentes do front matter de voos internacionais e visto foram preservados em transport.md e preparation.md, com mapeamento de proveniência. A conclusão da migração não significa reserva, escolha de hospedagem, disponibilidade ou confirmação da viagem; dados temporais devem ser reconfirmados.
+  Inventário editorial completo: 44 fichas tipadas reconciliadas (3 cidades, 9 atrações, 6 experiências gastronômicas, 3 restaurantes, 13 regiões e 10 hospedagens e 3 comparativos de transporte local) e quatro documentos narrativos que concluem os blocos PUBLIC-02–05, incluindo três NarrativeBlock para cultura, etiqueta/fotografia e segurança. Os campos remanescentes do front matter de voos internacionais e visto foram preservados em transport.md e preparation.md, com mapeamento de proveniência. A conclusão da migração não significa reserva, escolha de hospedagem, disponibilidade ou confirmação da viagem; dados temporais devem ser reconfirmados.
 sections:
   - id: city-context
     title: Sobre a cidade
@@ -326,3 +326,27 @@ sections:
         status: migrated
         reference: { scope: trip, type: LocalTransportEditorial, id: egypt-2027:editorial:local-transport-luxor }
         source: { path: trips/egito.md, heading: "Cidades-base > Luxor > Transporte local", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+
+  - id: culture-safety
+    title: Cultura, etiqueta e segurança
+    sequence: 8
+    content_type: NarrativeBlock
+    units:
+      - id: cultural-context
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: NarrativeBlock, id: egypt-2027:narrative-block:cultural-context }
+        source: { path: editorial/trips/egypt-2027/preparation.md, heading: "Cultura, etiqueta e fotografia" }
+      - id: etiquette-photography
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: NarrativeBlock, id: egypt-2027:narrative-block:etiquette-photography }
+        source: { path: editorial/trips/egypt-2027/preparation.md, heading: "Cultura, etiqueta e fotografia" }
+      - id: personal-security
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: NarrativeBlock, id: egypt-2027:narrative-block:personal-security }
+        source: { path: editorial/trips/egypt-2027/preparation.md, heading: "Segurança pessoal e contingências" }

@@ -117,3 +117,8 @@ A primeira fatia implementa o contrato de publicação editorial sem antecipar o
 **Limite explícito desta fatia:** o Publication Plan v1 governa as famílias editoriais. Rota, cidades-base, calendário, orçamento e mídia continuam compostos a partir dos registros canônicos e das regras de visibilidade existentes. A cobertura desses dados operacionais deve ser incorporada/validada antes do corte público definitivo; portanto, esta PR não declara a arquitetura de publicação completa.
 
 **Pilotos:** o plano do Egito está criado e permanece parcial. O plano de Marrocos, a migração narrativa restante, a paridade integral e a validação de CI continuam pendentes.
+
+
+## Primeira integração de NarrativeBlock — Cultura, etiqueta e segurança
+
+A seção de preparação do Egito usa três registros `NarrativeBlock` publicados pelo Publication Plan: contexto cultural, etiqueta/fotografia e segurança pessoal. A família mantém fontes por tópico, data de consulta, estado da fonte e instrução de reconfirmação; tópicos de segurança declaram nível de atenção. A integração reutiliza o componente Astro `CultureSafety` já entregue na PR #523, sem criar um renderer paralelo. Esta implementação inicial limita os registros ao Egito, já migrado; não antecipa a migração de Marrocos.
