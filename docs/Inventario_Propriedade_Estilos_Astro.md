@@ -59,7 +59,7 @@ Componentes Astro sem folha própria identificada nesta amostra: `EditorialSecti
 | `.project-navigation` | Navegação documental em `index.md` (Jekyll) | `assets/main.scss` (legado) | [x] Removido da folha global Astro; preservado no SCSS legado |
 | `.trip-breadcrumb` | Navegação estrutural em `_layouts/trip.html` (Jekyll) | `assets/main.scss` (legado) | [x] Removido da folha global Astro; preservado no SCSS legado |
 | `.experience-region` | Nenhum consumidor Astro ou markup Liquid/Markdown identificado na busca | `assets/main.scss` (legado, preservado) | [x] Removido da folha global Astro por ausência de consumidor na camada Astro; não remover do legado nesta etapa |
-| `.trip-summary-chips` | Abertura do roteiro Egito em `pages/egito/index.astro` | `components/TripPageTemplate.css` | [x] Movido da folha global para a folha do template, que envolve o slot `opening-copy`; regra Liquid equivalente preservada no SCSS
+| `.trip-summary-chips` | Abertura do roteiro Egito em `pages/egito/index.astro` | `components/TripPageTemplate.css` | [x] Movido da folha global para a folha do template, que envolve o slot `opening-copy`; regra Liquid equivalente preservada no SCSS |
 | `.ticket-reference*`, `.ticket-status*`, `.table-scroll` | Tabelas e referências de ingressos em `trips/egito.md` e `trips/marrocos.md` | `assets/main.scss` (legado) | [x] Removidos da folha global Astro; preservados no SCSS e no conteúdo Jekyll |
 | `.trip-section-subtitle` | Subtítulos editoriais nos roteiros Markdown legados | `assets/main.scss` (legado) | [x] Sem emissão Astro; removido da folha global e preservado no SCSS |
 | `.atlas-alert*` | `_includes/components/alert.html` | `assets/main.scss` (legado) | [x] Include Liquid confirmado; removido apenas da folha global Astro |
