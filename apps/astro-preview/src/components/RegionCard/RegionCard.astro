@@ -45,16 +45,22 @@ const presentation = rolePresentation[role];
   data-region-id={id}
   data-region-role={role}
 >
-  {image && (
-    <figure class="astro-region-card__figure">
-      <img src={image.src} alt={image.alt} loading="lazy" />
-      {image.credit && <figcaption>{image.credit}</figcaption>}
-    </figure>
-  )}
+  <div class="astro-region-card__media">
+    {image ? (
+      <figure class="astro-region-card__figure">
+        <img src={image.src} alt={image.alt} loading="lazy" />
+        {image.credit && <figcaption>{image.credit}</figcaption>}
+      </figure>
+    ) : (
+      <div class="astro-region-card__placeholder" aria-label="Imagem não disponível">
+        <span aria-hidden="true">◇</span>
+      </div>
+    )}
+  </div>
 
   <div class="astro-region-card__content">
     <div class="astro-region-card__eyebrow">
-      {area && <p class="astro-region-card__area">{area}</p>}
+      <p class="astro-region-card__area">{area || "Área não especificada"}</p>
       {presentation && <ClassificationBadge label={presentation.label} tone={presentation.tone} />}
     </div>
 
@@ -62,8 +68,8 @@ const presentation = rolePresentation[role];
       <h3>{name}</h3>
     </header>
 
-    {profile && <p class="astro-region-card__profile">{profile}</p>}
-    {summary && <p class="astro-region-card__summary">{summary}</p>}
+    <p class="astro-region-card__profile">{profile || "\u00a0"}</p>
+    <p class="astro-region-card__summary">{summary || "\u00a0"}</p>
 
     {(access || convenience || tradeoff) && (
       <dl class="astro-region-card__facts">
