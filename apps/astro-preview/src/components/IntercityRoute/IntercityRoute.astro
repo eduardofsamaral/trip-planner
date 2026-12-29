@@ -64,6 +64,23 @@ const transferSubtitle = (transfer?: RouteItem) => {
   const mode = transfer?.facts?.find((fact) => fact.label === "Modalidade")?.value;
   return [mode, transfer?.status].filter(Boolean).join(" · ");
 };
+const transferFactsFor = (item: DisplayRouteItem) => {
+  const facts = item.incomingTransfer?.facts ?? [];
+  if (item.kind !== "circuit") return facts;
+
+  const modality = facts.find((fact) => fact.label === "Modalidade");
+  const duration =
+    facts.find((fact) => fact.label === "Duração estimada com paradas") ??
+    facts.find((fact) => fact.label === "Duração porta a porta") ??
+    facts.find((fact) => fact.label === "Duração do trecho");
+  const distance = facts.find((fact) => fact.label.startsWith("Distância "));
+
+  return [
+    modality,
+    duration ? { label: "Duração do percurso", value: duration.value } : undefined,
+    distance,
+  ].filter((fact): fact is { label: string; value: string } => Boolean(fact));
+};
 ---
 
 <div class="intercity-route-carousel" data-carousel="intercity">
@@ -131,9 +148,9 @@ const transferSubtitle = (transfer?: RouteItem) => {
                 {item.incomingTransfer.route ?? item.incomingTransfer.title}
               </strong>
               {item.incomingTransfer.detail && <span>{item.incomingTransfer.detail}</span>}
-              {item.incomingTransfer.facts && item.incomingTransfer.facts.length > 0 && (
+              {transferFactsFor(item).length > 0 && (
                 <dl class="trip-base__transfer-facts">
-                  {item.incomingTransfer.facts.map((fact) => (
+                  {transferFactsFor(item).map((fact) => (
                     <div>
                       <dt>{fact.label}</dt>
                       <dd>{fact.value}</dd>

@@ -461,13 +461,13 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(aswanLuxorCard).toHaveAttribute("data-route-item", "circuit");
 
   await expect(aswanLuxorRoute).toContainText("Transfer privado rodoviário");
-  await expect(aswanLuxorRoute).toContainText("Tempo de condução");
-  await expect(aswanLuxorRoute).toContainText("4 h");
-  await expect(aswanLuxorRoute).toContainText("Duração estimada com paradas");
+  await expect(aswanLuxorRoute).toContainText("Duração do percurso");
   await expect(aswanLuxorRoute).toContainText("8–10 h (com visitas)");
   await expect(aswanLuxorRoute).toContainText("Distância rodoviária");
   await expect(aswanLuxorRoute).toContainText("230 km");
-  await expect(aswanLuxorRoute).toContainText("Kom Ombo · Edfu");
+  await expect(aswanLuxorRoute).not.toContainText("Tempo de condução");
+  await expect(aswanLuxorRoute).not.toContainText("4 h");
+  await expect(aswanLuxorRoute).not.toContainText("Kom Ombo · Edfu");
   await expect(aswanLuxorRoute).not.toContainText(/Sugestão|Reconfirmar antes da viagem|última entrada/i);
 
   const luxorCairoRoute = routeTransfers.nth(2);
@@ -1165,19 +1165,45 @@ test("presents the Aswan–Luxor transfer consistently in circuit and intercity 
   );
   await expect(circuitCard.locator(".trip-base__content > p:not(.trip-base__breadcrumb)")).toHaveCount(0);
   await expect(routeTransfer.locator(".trip-base__transfer-label")).toHaveText("Deslocamento");
+  const routeTitle = routeTransfer.locator("strong");
+  const firstFactLabel = routeTransfer.locator(".trip-base__transfer-facts dt").first();
+  const firstFactValue = routeTransfer.locator(".trip-base__transfer-facts dd").first();
+  expect(await routeTitle.evaluate((element) => parseFloat(getComputedStyle(element).fontSize))).toBeGreaterThanOrEqual(24);
+  expect(await firstFactLabel.evaluate((element) => parseFloat(getComputedStyle(element).fontSize))).toBeGreaterThanOrEqual(16);
+  expect(await firstFactValue.evaluate((element) => parseFloat(getComputedStyle(element).fontSize))).toBeGreaterThanOrEqual(20);
   const transferFacts = routeTransfer.locator(".trip-base__transfer-facts > div");
-  await expect(transferFacts).toHaveCount(5);
-  await expect(routeTransfer).toContainText("Modalidade");
-  await expect(routeTransfer).toContainText("Duração estimada com paradas");
-  await expect(routeTransfer).toContainText("Paradas");
-  await expect(routeTransfer).toContainText("Tempo de condução");
-  await expect(routeTransfer).toContainText("Distância rodoviária");
-  await expect(routeTransfer).toContainText("Transfer privado rodoviário");
-  await expect(routeTransfer).toContainText("Tempo de condução");
-  await expect(routeTransfer).toContainText("4 h");
-  await expect(routeTransfer).toContainText("8–10 h (com visitas)");
-  await expect(routeTransfer).toContainText("230 km");
-  await expect(routeTransfer).toContainText("Kom Ombo · Edfu");
+  await expect(transferFacts).toHaveCount(3);
+  await expect(transferFacts.nth(0).locator("dt")).toHaveText("Modalidade");
+  await expect(transferFacts.nth(0).locator("dd")).toHaveText("Transfer privado rodoviário");
+  await expect(transferFacts.nth(1).locator("dt")).toHaveText("Duração do percurso");
+  await expect(transferFacts.nth(1).locator("dd")).toHaveText("8–10 h (com visitas)");
+  await expect(transferFacts.nth(2).locator("dt")).toHaveText("Distância rodoviária");
+  await expect(transferFacts.nth(2).locator("dd")).toHaveText("230 km");
+
+  const assertThreeColumnFactLayout = async () => {
+    const layout = await routeTransfer.locator(".trip-base__transfer-facts").evaluate((grid) => {
+      const columns = getComputedStyle(grid).gridTemplateColumns.split(" ").length;
+      const firstLabel = grid.querySelector("dt")!.getBoundingClientRect();
+      const firstValue = grid.querySelector("dd")!.getBoundingClientRect();
+      return {
+        columns,
+        labelBottom: firstLabel.bottom,
+        valueTop: firstValue.top,
+      };
+    });
+    expect(layout.columns).toBe(3);
+    expect(layout.valueTop).toBeGreaterThanOrEqual(layout.labelBottom);
+  };
+
+  await assertThreeColumnFactLayout();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await assertThreeColumnFactLayout();
+  await page.setViewportSize({ width: 1440, height: 1000 });
+
+  await expect(routeTransfer).not.toContainText("Paradas");
+  await expect(routeTransfer).not.toContainText("Tempo de condução");
+  await expect(routeTransfer).not.toContainText("4 h");
+  await expect(routeTransfer).not.toContainText("Kom Ombo · Edfu");
   await expect(routeTransfer).not.toContainText(/Sugestão|Reconfirmar antes da viagem|última entrada|a informar|reservado|contratado/i);
 
   const transportCard = page.getByTestId("intercity-transport").getByTestId("intercity-transport-card").nth(1);
