@@ -107,6 +107,11 @@
   color: var(--ds-semantic-color-accent-strong);
   font-weight: var(--ds-semantic-font-weight-semibold);
 }
+.seasonal-criterion__source + .seasonal-criterion__source {
+  margin-top: var(--ds-semantic-space-sm);
+  padding-top: var(--ds-semantic-space-sm);
+  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+}
 .seasonal-criterion__evidence p {
   margin: var(--ds-semantic-space-xs) 0;
   overflow-wrap: anywhere;
