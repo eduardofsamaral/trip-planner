@@ -204,6 +204,36 @@ const areaNameFor = (item: Record<string, any>) => {
 const foodCategoryFor = (item: Record<string, any>) =>
   foodExperienceFor(item)?.category ?? item.category;
 
+const foodProfileFor = (item: Record<string, any>) => {
+  const category = foodExperienceFor(item)?.category ?? item.category;
+  const labels: Record<string, string> = {
+    dish: "Prato",
+    drink: "Bebida",
+    dessert: "Sobremesa",
+    snack: "Lanche",
+    street_food: "Comida de rua",
+    bread: "Pão",
+    sauce: "Molho",
+    ingredient: "Ingrediente",
+    meal: "Refeição",
+    culinary_experience: "Experiência culinária",
+    other: "Gastronomia",
+  };
+  return typeof category === "string" ? labels[category] ?? undefined : undefined;
+};
+
+const foodMealPeriodFor = (item: Record<string, any>) => {
+  const period = foodExperienceFor(item)?.meal_period;
+  const labels: Record<string, string> = {
+    breakfast: "Café da manhã",
+    lunch: "Almoço",
+    dinner: "Jantar",
+    snack: "Lanche",
+    any: "Ao longo do dia",
+  };
+  return typeof period === "string" ? labels[period] ?? period : undefined;
+};
+
 const attractionDetailsFor = (item: Record<string, any>): [string, unknown][] => [
   ...detailEntries(asRecord(item.sections)),
   ...(typeof item.best_visit_window === "string"
@@ -371,6 +401,8 @@ const editorialComponents = {
                 const props = {
                   item,
                   category: foodCategoryFor(item),
+                  profile: foodProfileFor(item),
+                  mealPeriod: foodMealPeriodFor(item),
                   images: mediaFor(item),
                   priority: classification(item.classification),
                   summary: typeof item.summary === "string" ? item.summary : "",
