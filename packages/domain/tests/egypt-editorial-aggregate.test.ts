@@ -344,7 +344,7 @@ describe("Egypt typed editorial aggregate", () => {
     expect(mappedProvenance).toHaveLength(24);
     for (const record of mappedProvenance) {
       const sourceContent = read(record.source_file);
-      const gitBlobSha = createHash("sha256").update(Buffer.concat([Buffer.from(`blob ${Buffer.byteLength(sourceContent)}\\0`), Buffer.from(sourceContent, "utf8")])).digest("hex");
+      const gitBlobSha = createHash("sha256").update(Buffer.concat([Buffer.from(`blob ${Buffer.byteLength(sourceContent)}\0`), Buffer.from(sourceContent, "utf8")])).digest("hex");
       expect(record.source_blob_sha).toBe(gitBlobSha);
       const sourceLineCount = sourceContent.split(/\r?\n/).length;
       expect(Object.keys(record.field_provenance).length).toBeGreaterThan(0);
