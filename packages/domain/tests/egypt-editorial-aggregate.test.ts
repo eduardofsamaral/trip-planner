@@ -300,6 +300,26 @@ describe("Egypt typed editorial aggregate", () => {
     expect(traceability.records).toHaveLength(31);
     expect(traceability.documents).toHaveLength(4);
     expect(traceability.records.every((record) => record.source_block === 1 && record.publication.eligible === true)).toBe(true);
+    const publicationPlan = read("data/trips/egito/publication.yaml");
+    const publicationRefs = [...publicationPlan.matchAll(/reference:\s*\{[^}]*type:\s*([^,}]+),\s*id:\s*([^}]+)\}/g)];
+    expect(publicationRefs).toHaveLength(54);
+    expect(traceability.publication_reconciliation).toMatchObject({
+      publication_plan: "data/trips/egito/publication.yaml",
+      publication_unit_count: 54,
+      traceability_record_count: 31,
+      publication_units_without_field_provenance: expect.arrayContaining([
+        expect.objectContaining({ id: "egypt-2027:editorial:saqqara-necropolis", type: "AttractionEditorial" }),
+        expect.objectContaining({ id: "egypt-2027:editorial:memphis-mit-rahina", type: "AttractionEditorial" }),
+        expect.objectContaining({ id: "egypt-2027:editorial:region-cairo-downtown-tahrir", type: "RegionEditorial" }),
+        expect.objectContaining({ id: "egypt-2027:editorial:local-transport-cairo-gize", type: "LocalTransportEditorial" }),
+        expect.objectContaining({ id: "egypt-2027:narrative-block:cultural-context", type: "NarrativeBlock" }),
+      ]),
+      historical_traceability_records_not_in_publication: [
+        expect.objectContaining({ id: "egypt-2027:editorial:saqqara-and-memphis", type: "AttractionEditorial" }),
+      ],
+    });
+    expect(traceability.publication_reconciliation.publication_units_without_field_provenance).toHaveLength(25);
+    expect(traceability.publication_reconciliation.historical_traceability_records_not_in_publication).toHaveLength(1);
     const sourceTraceability = JSON.parse(read("data/trips/egito/traceability.json")) as { pending: string[]; summary: { pending_frontmatter_fields: number } };
     expect(sourceTraceability.pending).toEqual([]);
     expect(sourceTraceability.summary.pending_frontmatter_fields).toBe(0);
