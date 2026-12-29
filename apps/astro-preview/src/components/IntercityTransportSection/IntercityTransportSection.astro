@@ -4,6 +4,7 @@ import TransportComparison from "../TransportComparison/TransportComparison.astr
 type Option = {
   id: string;
   mode: string;
+  modeCode?: string;
   status:
     | "preferred"
     | "reference"
@@ -31,6 +32,7 @@ type Option = {
   limitations?: string;
   bookingStatus?: string;
   certainty?: string;
+  certaintyCode?: string;
   evidence?: Array<{ label: string; url: string; status?: string; observedAt?: string }>;
 };
 type Group = {
@@ -42,6 +44,8 @@ type Group = {
   notes?: string;
 };
 const { groups } = Astro.props as { groups: Group[] };
+const preferredOption = (group: Group) =>
+  group.options.find((option) => option.status === "preferred") ?? group.options[0];
 ---
 
 {groups.length > 0 && (
@@ -57,6 +61,8 @@ const { groups } = Astro.props as { groups: Group[] };
           class="intercity-transport-card"
           data-testid="intercity-transport-card"
           data-route-stage={group.routeStageId}
+          data-certainty={preferredOption(group)?.certaintyCode}
+          data-transport-mode={preferredOption(group)?.modeCode}
         >
           <TransportComparison
             title={`${group.origin} → ${group.destination}`}
