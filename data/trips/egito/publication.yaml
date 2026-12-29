@@ -3,7 +3,7 @@ trip_id: egypt-2027
 scope: editorial
 inventory_status: complete
 inventory_note: >-
-  Inventário editorial completo: 48 fichas tipadas reconciliadas (3 cidades, 10 atrações, 6 experiências gastronômicas, 3 restaurantes, 13 regiões, 10 hospedagens e 3 comparativos de transporte local) e quatro documentos narrativos que concluem os blocos PUBLIC-02–05, incluindo três NarrativeBlock para cultura, etiqueta/fotografia e segurança. Os campos remanescentes do front matter de voos internacionais e visto foram preservados em transport.md e preparation.md, com mapeamento de proveniência. A conclusão da migração não significa reserva, escolha de hospedagem, disponibilidade ou confirmação da viagem; dados temporais devem ser reconfirmados.
+  Inventário editorial completo: 49 fichas tipadas reconciliadas (3 cidades, 11 atrações, 6 experiências gastronômicas, 3 restaurantes, 13 regiões, 10 hospedagens e 3 comparativos de transporte local) e quatro documentos narrativos que concluem os blocos PUBLIC-02–05, incluindo três NarrativeBlock para cultura, etiqueta/fotografia e segurança. Os campos remanescentes do front matter de voos internacionais e visto foram preservados em transport.md e preparation.md, com mapeamento de proveniência. A conclusão da migração não significa reserva, escolha de hospedagem, disponibilidade ou confirmação da viagem; dados temporais devem ser reconfirmados.
 sections:
   - id: city-context
     title: Sobre a cidade
@@ -51,12 +51,18 @@ sections:
         status: migrated
         reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:cairo-citadel-and-historic-cairo }
         source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Atrações e experiências > Cairo histórico > Cidadela de Saladino e Cairo histórico", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
-      - id: saqqara-and-memphis
+      - id: saqqara-necropolis
         kind: editorial_record
         visibility: public
         status: migrated
-        reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:saqqara-and-memphis }
-        source: { path: trips/egito.md, heading: "Cidades-base > Cairo/Gizé > Bate-voltas e excursões > Saqqara e Mênfis", sha256: be5fe739b11bea43da5835f6c39e348c241745233cb6b91d747500f7eb2b4750 }
+        reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:saqqara-necropolis }
+        source: { path: editorial/trips/egypt-2027/destinations/place-attraction-saqqara-necropolis.md, heading: "Necrópole de Saqqara" }
+      - id: memphis-mit-rahina
+        kind: editorial_record
+        visibility: public
+        status: migrated
+        reference: { scope: trip, type: AttractionEditorial, id: egypt-2027:editorial:memphis-mit-rahina }
+        source: { path: editorial/trips/egypt-2027/destinations/place-attraction-memphis-mit-rahina.md, heading: "Mênfis (Mit Rahina)" }
       - id: philae-temple
         kind: editorial_record
         visibility: public

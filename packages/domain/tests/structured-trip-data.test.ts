@@ -42,12 +42,12 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(result.dataset?.manifest.trip_id).toBe("egypt-2027");
     const records = result.dataset?.records ?? [];
     const sharedRecords = result.dataset?.sharedRecords ?? [];
-    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(48);
+    expect(records.filter((record) => String(record.type).endsWith("Editorial"))).toHaveLength(49);
     expect(records.filter((record) => record.type === "DayPlan")).toHaveLength(16);
-    expect(records.filter((record) => record.type === "Activity")).toHaveLength(13);
+    expect(records.filter((record) => record.type === "Activity")).toHaveLength(12);
     expect(records.filter((record) => record.type === "TransportLeg")).toHaveLength(3);
     expect(records.find((record) => record.id === "egypt-2027:transport-leg:aswan-luxor")?.mode).toBe("transfer");
-    expect(records.filter((record) => record.type === "Excursion")).toHaveLength(2);
+    expect(records.filter((record) => record.type === "Excursion")).toHaveLength(3);
     expect(records.filter((record) => record.type === "CityEditorial")).toHaveLength(3);
     expect(sharedRecords.filter((record) => record.type === "Place").length).toBeGreaterThan(50);
     const keys = [...sharedRecords, ...records].map((record) => String(record.scope) + ":" + record.type + ":" + record.id);
@@ -77,7 +77,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(parsed.issues).toEqual([]);
     const publication = composePublicationDocument(result.dataset!, parsed.plan!);
     expect(publication.status).toBe("ready");
-    expect(publication.editorialItems).toHaveLength(51);
+    expect(publication.editorialItems).toHaveLength(52);
     expect(publication.editorialItems.filter((item) => item.type === "NarrativeBlock")).toHaveLength(3);
   });
   it("composes Morocco with its unchanged publication plan", () => {

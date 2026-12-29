@@ -120,15 +120,6 @@ records:
       scope: shared
       type: Place
       id: place:city:aswan
-  - id: place:other:saqqara-e-menfis
-    type: Place
-    name: Saqqara e Mênfis
-    place_type: other
-    country_code: EG
-    parent:
-      scope: shared
-      type: Place
-      id: place:country:egypt
   - id: place:other:dendera
     type: Place
     name: Dendera

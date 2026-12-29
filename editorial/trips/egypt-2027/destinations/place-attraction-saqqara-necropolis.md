@@ -6,20 +6,14 @@ destination_ref:
   type: Place
   id: place:attraction:saqqara-necropolis
 records:
-  - id: egypt-2027:editorial:saqqara-and-memphis
+  - id: egypt-2027:editorial:saqqara-necropolis
     type: AttractionEditorial
-    title: Saqqara e Mênfis
-    summary: "A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental. O essencial: complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental."
+    title: Necrópole de Saqqara
+    summary: "Saqqara é uma das principais necrópoles da antiga capital egípcia. A pirâmide escalonada de Djoser, concebida por Imhotep, marca uma etapa decisiva na evolução das construções monumentais em pedra. O conjunto inclui recintos funerários, mastabas e tumbas de diferentes períodos; a visita deve ser organizada em torno das áreas efetivamente abertas e incluídas no bilhete escolhido."
     subject_refs:
       - scope: shared
         type: Place
         id: place:attraction:saqqara-necropolis
-      - scope: shared
-        type: Place
-        id: place:attraction:memphis-mit-rahina
-      - scope: trip
-        type: Activity
-        id: egypt-2027:activity:day-05
     media_refs:
       - scope: trip
         type: MediaUsage
@@ -33,12 +27,13 @@ records:
         id: egypt-2027:evidence:saqqara-hours
       - scope: trip
         type: Evidence
-        id: egypt-2027:evidence:memphis-admission-hours
+        id: egypt-2027:evidence:saqqara-historical-context
     typical_visit_duration:
-      minimum: 1
-      maximum: 1
-      unit: days
-      scope: full_experience
+      minimum: 3
+      maximum: 4
+      unit: hours
+      scope: on_site
+    best_visit_window: Outubro–março, preferencialmente no início da manhã, para reduzir a exposição ao calor nas áreas externas.
     cost_refs:
       - scope: trip
         type: BudgetItem
@@ -48,55 +43,55 @@ records:
         id: egypt-2027:budget:saqqara-inclusive-admission
       - scope: trip
         type: BudgetItem
-        id: egypt-2027:budget:memphis-admission
+        id: egypt-2027:budget:saqqara-parking
     sections:
-      observation: Observar a implantação do complexo de Djoser, os recintos cerimoniais, os relevos, a arquitetura das tumbas abertas no dia e a relação entre os diferentes setores da necrópole. Em Mênfis, observar a escultura monumental e os vestígios da antiga capital.
+      observation: "O complexo da pirâmide escalonada de Djoser é o núcleo visual da visita. Observar os pátios, a arquitetura funerária, os relevos e a relação entre os diferentes setores da necrópole. O Museu Imhotep e as tumbas adicionais dependem do bilhete e da operação do dia."
       experience:
-        - "Circuito de dia inteiro: reservar aproximadamente 3–4 h em Saqqara e 45–75 min em Mênfis, além dos deslocamentos desde Cairo."
-        - Saqqara é extensa; priorizar o complexo de Djoser, as áreas incluídas no bilhete escolhido e as tumbas efetivamente abertas.
+        - "Reservar aproximadamente 3–4 horas dentro do sítio. Saqqara é extensa e os pontos de interesse ficam distribuídos; selecionar previamente o que é prioritário, em vez de tentar visitar todas as áreas."
+        - "O percurso inclui áreas abertas, caminhada sobre terreno irregular e trechos com pouca sombra."
+        - "A Pirâmide de Djoser é o principal destaque, mas a abertura de tumbas e espaços específicos pode variar. Confirmar no acesso quais áreas estão incluídas no ingresso adquirido."
       access_and_cost:
-        access: "Saqqara: EGP 600 para entrada geral ou EGP 1.400 para o bilhete inclusivo de adulto estrangeiro. Mênfis: EGP 200 por adulto estrangeiro, em bilhete separado. A opção inclusiva de Saqqara não cobre Mênfis."
-        notes: "Provisão com bilhete inclusivo de Saqqara + Mênfis: EGP 1.600 por pessoa, sem transporte, guia, alimentação ou estacionamento. O bilhete geral de Saqqara (EGP 600) é uma opção distinta e não deve ser confundido com o inclusivo. A plataforma oficial informa Visa e Mastercard nos canais de venda; confirmar no checkout o escopo das áreas abertas."
-      opening_hours: "Saqqara: 08h–16h; durante o Ramadan, a plataforma oficial informa última entrada às 15h30. Mênfis: 08h–16h em verão/inverno e 09h–15h durante o Ramadan. Os horários variam por regime sazonal; planejar a sequência pelo fechamento mais cedo."
+        access: "Para adulto estrangeiro, a bilheteria oficial apresenta entrada geral por EGP 600 e opção inclusiva por EGP 1.400; para estudante estrangeiro, EGP 300 e EGP 700, respectivamente. A opção inclusiva amplia o escopo para o Museu Imhotep e tumbas especificadas; não presumir que todo o sítio ou todas as tumbas estejam abertas."
+        notes: "Referências tarifárias consultadas em 29/12/2026. O bilhete geral e o inclusivo são opções distintas; a visita conjunta a Mênfis exige ingresso separado para aquele sítio. Estacionamento de carro/táxi: EGP 25 por veículo, cobrado à parte. Confirmar o conteúdo dos bilhetes e os preços no checkout oficial."
+      opening_hours: "Saqqara: 08h–16h diariamente; durante o Ramadan, a plataforma oficial informa última entrada às 15h30."
       precautions:
-        - Saqqara é um conjunto arqueológico extenso, com áreas abertas, terreno irregular e pouca sombra. Levar água, proteção solar e calçado firme.
-        - Respeitar regras de conservação e limites de acesso das tumbas; confirmar previamente a sequência, a espera do motorista e o retorno à hospedagem.
-      itinerary_integration: A visita já ocupa um dia próprio no calendário-base. Dahshur permanece uma extensão independente, não incluída automaticamente neste circuito; acrescentá-la exigiria reavaliar duração, transporte e ingressos.
+        - "Levar água, proteção solar e calçado firme. A necrópole é extensa, com áreas expostas e terreno irregular."
+        - "Respeitar as regras de conservação e os limites de acesso das tumbas; não presumir que todos os espaços estejam abertos."
+        - "Planejar a sequência com o motorista/guia e confirmar ponto de encontro, espera contratada e retorno à hospedagem."
+      itinerary_integration: "É a primeira parada do circuito de dia inteiro Saqqara → Mênfis desde Cairo/Gizé. Reservar cerca de 3–4 h em Saqqara antes de seguir para Mênfis; os ingressos e fichas dos dois sítios são independentes."
     classification: recommended
 ---
 
 # Necrópole de Saqqara
 
-## Saqqara e Mênfis
+## O que observar
 
-A pirâmide escalonada de Djoser, associada ao arquiteto Imhotep, marca etapa decisiva na evolução das construções monumentais em pedra. A necrópole reúne túmulos de diferentes períodos; Mênfis foi centro político e religioso fundamental. O essencial: complexo funerário de Djoser, recintos e relevos, tumbas abertas no dia e, em Mênfis, vestígios e escultura monumental.
+A pirâmide escalonada de Djoser é o destaque, mas o sítio é uma grande paisagem funerária. Observe a arquitetura do complexo, os pátios e os elementos que mostram a transição para a construção monumental em pedra, além das tumbas de diferentes períodos que estiverem abertas.
 
-### Observation
+## Percurso e experiência
 
-Observar a implantação do complexo de Djoser, os recintos cerimoniais, os relevos, a arquitetura das tumbas abertas no dia e a relação entre os diferentes setores da necrópole. Em Mênfis, observar a escultura monumental e os vestígios da antiga capital.
+Reserve cerca de 3–4 horas no local. Comece pelo complexo de Djoser e priorize as áreas efetivamente incluídas no bilhete e abertas no dia. O Museu Imhotep e tumbas adicionais podem alterar a duração e o preço total.
 
-### Experience
+## Acesso e custo
 
-- Circuito de dia inteiro: reservar aproximadamente 3–4 h em Saqqara e 45–75 min em Mênfis, além dos deslocamentos desde Cairo.
-- Saqqara é extensa; priorizar o complexo de Djoser, as áreas incluídas no bilhete escolhido e as tumbas efetivamente abertas.
+A bilheteria oficial apresenta entrada geral para adulto estrangeiro por EGP 600 e bilhete inclusivo por EGP 1.400; para estudante estrangeiro, EGP 300 e EGP 700. São opções distintas, e a abrangência do bilhete inclusivo deve ser conferida no checkout. Estacionamento de carro/táxi: EGP 25 por veículo. A entrada de Mênfis não está incluída.
 
-### Access And Cost
+## Horários
 
-[object Object]
+O Ministério informa funcionamento das 08h às 16h. Durante o Ramadan, a plataforma de ingressos apresenta última entrada às 15h30. Reconfirmar o horário aplicável antes da visita.
 
-### Opening Hours
+## Cuidados
 
-Saqqara: 08h–16h; durante o Ramadan, a plataforma oficial informa última entrada às 15h30. Mênfis: 08h–16h em verão/inverno e 09h–15h durante o Ramadan. Os horários variam por regime sazonal; planejar a sequência pelo fechamento mais cedo.
+Levar água, proteção solar e calçado firme. O terreno é irregular e várias áreas ficam expostas ao sol. Confirmar quais tumbas e espaços estarão abertos e manter as regras de conservação.
 
-### Precautions
+## Integração ao roteiro
 
-- Saqqara é um conjunto arqueológico extenso, com áreas abertas, terreno irregular e pouca sombra. Levar água, proteção solar e calçado firme.
-- Respeitar regras de conservação e limites de acesso das tumbas; confirmar previamente a sequência, a espera do motorista e o retorno à hospedagem.
+Saqqara é a primeira parada do bate-volta de dia inteiro desde Cairo/Gizé. O circuito prossegue para Mênfis (Mit Rahina), com ingresso separado, e retorna à mesma hospedagem. Dahshur não está incluída automaticamente.
 
-### Itinerary Integration
+## Duração estimada
 
-A visita já ocupa um dia próprio no calendário-base. Dahshur permanece uma extensão independente, não incluída automaticamente neste circuito; acrescentá-la exigiria reavaliar duração, transporte e ingressos.
+3–4 horas dentro da necrópole, sem incluir o deslocamento até a próxima parada.
 
-### Estimated Duration
+## Quando visitar
 
-Dia inteiro, incluindo deslocamentos desde Cairo, 3–4 h em Saqqara e cerca de 45–75 min em Mênfis.
+Preferencialmente entre outubro e março, no início da manhã, quando a exposição ao calor tende a ser menor.
