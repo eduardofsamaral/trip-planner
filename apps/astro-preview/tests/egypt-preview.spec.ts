@@ -379,17 +379,23 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(luxorCairo).toContainText("noite logística em Cairo");
   await expect(luxorCairo.locator(".intercity-transport-card__facts dt")).toHaveCount(0);
 
-  await routeTrack.evaluate((element) => element.scrollTo({ left: 0 }));
   const routeLayout = await routeTrack.evaluate((element) => ({
     direction: getComputedStyle(element).flexDirection,
     alignment: getComputedStyle(element).alignItems,
-    order: Array.from(element.children).map((item) => item.getAttribute("data-route-item")),
-    nextItemPeeks: (() => { const cards = Array.from(element.children) as HTMLElement[]; const viewport = element.getBoundingClientRect(); return cards.some((card) => { const rect = card.getBoundingClientRect(); return rect.left < viewport.right && rect.right > viewport.right; }); })(),
+    stages: Array.from(element.children).map((stage) => ({
+      kind: stage.getAttribute("data-route-stage"),
+      item: stage.querySelector(":scope > [data-route-item]")?.getAttribute("data-route-item"),
+      hasTransfer: Boolean(stage.querySelector(":scope > .trip-route-transfer")),
+    })),
   }));
-  expect(routeLayout.direction).toBe("row");
+  expect(routeLayout.direction).toBe("column");
   expect(routeLayout.alignment).toBe("stretch");
-  expect(routeLayout.order).toEqual(["base", "base", "base", "connection"]);
-  expect(routeLayout.nextItemPeeks).toBe(true);
+  expect(routeLayout.stages).toEqual([
+    { kind: "base", item: "base", hasTransfer: true },
+    { kind: "base", item: "base", hasTransfer: true },
+    { kind: "base", item: "base", hasTransfer: true },
+    { kind: "connection", item: "connection", hasTransfer: false },
+  ]);
   await expect(page.locator(".food-card")).toHaveCount(6);
   await expect(page.locator(".restaurant-card")).toHaveCount(3);
   await expect(page.locator(".stay-card")).toHaveCount(10);
