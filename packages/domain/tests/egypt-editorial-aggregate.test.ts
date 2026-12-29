@@ -284,6 +284,13 @@ describe("Egypt typed editorial aggregate", () => {
         publication_eligible: boolean;
       };
       documents: Array<{ id: string; path: string; status: string }>;
+      publication_reconciliation: {
+        publication_plan: string;
+        publication_unit_count: number;
+        traceability_record_count: number;
+        publication_units_without_field_provenance: Array<{ id: string; type: string; reason: string }>;
+        historical_traceability_records_not_in_publication: Array<{ id: string; type: string; reason: string }>;
+      };
     };
     const source = read("trips/egito.md");
     expect(traceability.source.sha256).toBe(createHash("sha256").update(source, "utf8").digest("hex"));
