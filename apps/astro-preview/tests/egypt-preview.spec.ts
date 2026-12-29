@@ -528,7 +528,7 @@ test("remains usable on a narrow mobile viewport without horizontal overflow", a
     getComputedStyle(gallery).gridTemplateColumns.split(" ").length,
   );
   expect(mobileGalleryColumns).toBe(1);
-  const regionViewport = page.locator("#city-base-panel-cairo-gize [data-testid="region-carousel"]");
+  const regionViewport = page.locator('#city-base-panel-cairo-gize [data-testid="region-carousel"]');
   const regionCardWidth = await regionViewport.locator(".astro-region-card").first().evaluate((card) => card.getBoundingClientRect().width);
   const regionViewportWidth = await regionViewport.evaluate((element) => element.clientWidth);
   expect(regionCardWidth).toBeLessThan(regionViewportWidth);
