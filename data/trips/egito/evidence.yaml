@@ -62,7 +62,7 @@ records:
     claim: A fonte legada registra EGP 1.830 para adulto estrangeiro desde 01/11/2026; notícia publicada em 29/10/2026 informa tarifa padrão de US$ 35 para visitantes estrangeiros a partir da mesma data. O portal oficial é a referência para preço final por nacionalidade, categoria e data.
     status: needs_reconfirmation
     certainty: estimate
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://tickets.gem.eg/
       - https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=581222
@@ -76,7 +76,7 @@ records:
     claim: O portal oficial informa horário do complexo de 08h30–19h aos domingos, segundas, terças, quintas e sextas, e 08h30–22h às quartas e sábados; galerias funcionam 09h–18h e 09h–21h, respectivamente, com última entrada uma hora antes do fechamento das galerias.
     status: needs_reconfirmation
     certainty: fact
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://tickets.gem.eg/
       - https://gem.eg/faqs
@@ -90,7 +90,7 @@ records:
     claim: O Ministério do Turismo e Antiguidades publica entrada de área por EGP 550 para adulto estrangeiro e funcionamento diário das 08h às 17h. A entrada de área não comprova inclusão de todos os edifícios, museus ou espaços internos.
     status: needs_reconfirmation
     certainty: fact
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://egymonuments.gov.eg/en/archaeological-sites/cairo-citadel
     notes: Última entrada não aparece separada. Confirmar quais mesquitas, museus e edifícios estarão abertos e se exigem bilhete adicional.
@@ -100,10 +100,10 @@ records:
       scope: shared
       type: Place
       id: place:attraction:saqqara-necropolis
-    claim: O Ministério publica EGP 600 para a entrada geral de Saqqara e EGP 1.400 para o bilhete inclusivo, que abrange o sítio, Museu Imhotep e tumbas especificadas. A plataforma oficial de ingressos apresenta a entrada geral por EGP 600.
+    claim: O Ministério publica EGP 600 para a entrada geral de Saqqara e EGP 1.400 para o bilhete inclusivo, que abrange o sítio, Museu Imhotep e tumbas especificadas; para estudante estrangeiro, EGP 300 e EGP 700, respectivamente. A bilheteria oficial também lista estacionamento de carro/táxi por EGP 25 por veículo.
     status: needs_reconfirmation
     certainty: fact
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://egymonuments.gov.eg/archaeological-sites/saqqara/
       - https://egymonuments.com/details/SaqqaraMonuments
@@ -117,7 +117,7 @@ records:
     claim: A página do Ministério informa 08h–16h diariamente. A plataforma oficial de ingressos informa última entrada às 16h em verão/inverno e 15h30 durante o Ramadan.
     status: needs_reconfirmation
     certainty: fact
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://egymonuments.gov.eg/archaeological-sites/saqqara/
       - https://egymonuments.com/details/SaqqaraMonuments
@@ -128,14 +128,14 @@ records:
       scope: shared
       type: Place
       id: place:attraction:memphis-mit-rahina
-    claim: A plataforma oficial de ingressos lista EGP 200 para adulto estrangeiro e horários 08h–16h em verão/inverno e 09h–15h durante o Ramadan.
+    claim: A plataforma oficial de ingressos lista EGP 200 para adulto estrangeiro, EGP 100 para estudante estrangeiro e horários 08h–16h em verão/inverno e 09h–15h durante o Ramadan.
     status: needs_reconfirmation
     certainty: fact
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://egymonuments.com/locations/details/Memphis
       - https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/
-    notes: A página patrimonial do Ministério documenta a antiga capital e a necrópole; a tarifa e os horários operacionais vêm da bilheteria oficial.
+    notes: A página patrimonial do Ministério documenta a antiga capital e a necrópole; a tarifa e os horários operacionais vêm da bilheteria oficial. O portal também lista estacionamento de carro/táxi por EGP 25 por veículo; reconfirmar no checkout.
   - id: egypt-2027:evidence:philae-admission-hours
     type: Evidence
     subject:
@@ -145,7 +145,7 @@ records:
     claim: O Ministério e a bilheteria oficial listam EGP 550 para adulto estrangeiro. A plataforma oficial informa abertura diária às 07h e última entrada às 15h; o barco até a ilha é serviço separado.
     status: needs_reconfirmation
     certainty: fact
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://egymonuments.gov.eg/archaeological-sites/philae/
       - https://egymonuments.com/details/PhilaeTemple
@@ -159,7 +159,7 @@ records:
     claim: A bilheteria oficial apresenta EGP 822 para adulto estrangeiro no ingresso padrão. A página do Ministério e a tabela ministerial consultadas ainda exibem EGP 750; para orçamento, prevalece provisoriamente o valor atual do checkout oficial.
     status: needs_reconfirmation
     certainty: fact
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://egymonuments.com/locations/details/AbuSimbel
       - https://egymonuments.gov.eg/archaeological-sites/abu-simbel/
@@ -174,7 +174,7 @@ records:
     claim: O Ministério informa 06h–17h diariamente; a bilheteria oficial informa abertura às 06h e última entrada às 16h.
     status: needs_reconfirmation
     certainty: fact
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://egymonuments.gov.eg/archaeological-sites/abu-simbel/
       - https://egymonuments.com/locations/details/AbuSimbel
@@ -188,7 +188,7 @@ records:
     claim: O Ministério publica ingresso de EGP 600 para adulto estrangeiro e funcionamento diário 06h–17h. A bilheteria oficial indica última entrada às 16h.
     status: needs_reconfirmation
     certainty: fact
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://egymonuments.gov.eg/archaeological-sites/karnak/
       - https://egymonuments.com/details/KarnakTemple
@@ -202,7 +202,7 @@ records:
     claim: O Ministério lista ingresso de EGP 500 e horário 07h–20h. A bilheteria oficial também lista EGP 500, mas informa abertura às 06h e última entrada às 19h.
     status: needs_reconfirmation
     certainty: fact
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://egymonuments.gov.eg/monuments/luxor-temple/
       - https://egymonuments.com/details/LuxorTemple
@@ -216,7 +216,7 @@ records:
     claim: O Ministério lista EGP 750 para adulto estrangeiro e funcionamento diário 06h–17h para a entrada geral do Vale dos Reis. Tumbas especiais são cobradas separadamente.
     status: needs_reconfirmation
     certainty: fact
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://egymonuments.gov.eg/en/archaeological-sites/valley-of-the-kings
     notes: O bilhete geral cobre três tumbas conforme a regra publicada; a seleção de tumbas abertas varia e bilhetes especiais exigem tarifa e disponibilidade próprias.
@@ -229,7 +229,7 @@ records:
     claim: A bilheteria oficial lista EGP 440 para adulto estrangeiro; a página do Ministério lista EGP 360. O Ministério publica funcionamento 06h–17h, enquanto a bilheteria informa última entrada às 16h no inverno/Ramadan e 17h no verão.
     status: needs_reconfirmation
     certainty: fact
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://egymonuments.com/details/HatshepsutTemple
       - https://egymonuments.gov.eg/en/archaeological-sites/deir-al-bahari
@@ -285,7 +285,7 @@ records:
     claim: "Taxas médias de referência consultadas em 27/12/2026: 1 EGP = R$ 0,104848 e 1 USD = R$ 5,6492. As taxas são usadas para converter os custos locais e o e-Visa do orçamento estimado; não incluem spread, IOF ou tarifas de cartão."
     status: current
     certainty: fact
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://wise.com/br/currency-converter/egp-to-brl-rate/history
       - https://wise.com/us/currency-converter/usd-to-brl-rate/history
@@ -295,7 +295,7 @@ records:
     claim: Referências de custo alimentar no Egito em 2026 indicam refeições simples por cerca de EGP 200–250 por pessoa e refeições intermediárias para duas pessoas entre EGP 1.000 e 1.500; a estimativa cobre 16 dias com combinação de refeições locais e restaurantes regulares.
     status: needs_reconfirmation
     certainty: estimate
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://travel.com.br/cairo/dinheiro/
       - https://news.travel.orange.com/en/egypt-travel-budget
@@ -306,7 +306,7 @@ records:
     claim: Referências atuais para voos domésticos Cairo–Aswan mostram tarifas a partir de US$ 68 e datas de fevereiro/março de 2027 em faixa aproximada de US$ 69–152 por trecho; voo Luxor–Cairo em 08/03/2027 aparece a partir de US$ 48. O trem diurno e transfers completam a estimativa de transporte interno.
     status: needs_reconfirmation
     certainty: estimate
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://flightmapworld.com/routes/cai-cairo/asw-aswan/air-cairo-sm
       - https://www.kayak.com/flight-routes/Luxor-LXR/Cairo-CAI
@@ -317,7 +317,7 @@ records:
     claim: Referências de operadores indicam excursão compartilhada a Abu Simbel por US$ 80 por pessoa, transporte privativo em Luxor entre US$ 60 e US$ 160 por veículo/dia, e transporte guiado para os circuitos de Luxor e Aswan em faixas semelhantes. A estimativa também reserva margem para Saqqara/Mênfis, barco de Philae e serviços locais.
     status: needs_reconfirmation
     certainty: estimate
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://jourtels.com/trip/abu-simbel-group-trip-from-aswan/
       - https://rideeg.com/transfer/luxor-day-east-west-bank/
@@ -329,7 +329,7 @@ records:
     claim: Referências brasileiras de novembro/dezembro de 2026 indicam planos básicos para 15 dias a partir de cerca de R$ 130 por pessoa e planos com cobertura médica maior em torno de R$ 170 por pessoa; a faixa do roteiro foi ampliada para 16 dias, duas pessoas e coberturas mais robustas.
     status: needs_reconfirmation
     certainty: estimate
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://passagens.dev/seguro-viagem/egito
       - https://wise.com/br/blog/seguro-viagem-egito
@@ -340,7 +340,7 @@ records:
     claim: Um eSIM de 10 GB por 15 dias custa cerca de US$ 32 por linha na Airalo; a estimativa inclui duas linhas ou partilha de dados, gorjetas, pequenas despesas locais e margem para spread/IOF de pagamentos internacionais.
     status: needs_reconfirmation
     certainty: estimate
-    observed_at: 2026-12-27T00:00:00Z
+    observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://www.airalo.com/egypt-esim/giza-mobile-15days-5gb
       - https://roamscore.com/en/prices/egypt/
@@ -576,3 +576,30 @@ records:
     sources:
       - https://egymonuments.gov.eg/en/monuments/temple-of-dendera
     notes: Contexto histórico e descrição do monumento consultados no portal oficial do Ministério em 29/12/2026.
+  - id: egypt-2027:evidence:memphis-historical-context
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:memphis-mit-rahina
+    claim: Memphis, junto à atual Mit Rahina, foi capital do Egito durante os primeiros períodos dinásticos e o Reino Antigo e permaneceu importante por milênios como centro político e religioso, especialmente ligado ao culto de Ptah. O sítio arqueológico visitável de Mit Rahina é distinto da necrópole de Saqqara.
+    status: current
+    certainty: fact
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/
+      - https://whc.unesco.org/en/list/86/
+    notes: Contexto patrimonial consultado no Ministério egípcio e na UNESCO. As duas localidades pertencem ao conjunto patrimonial de Memphis e sua necrópole, mas são sítios visitáveis distintos.
+  - id: egypt-2027:evidence:saqqara-historical-context
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:saqqara-necropolis
+    claim: Saqqara é uma extensa necrópole ao sul do Cairo, com a pirâmide escalonada de Djoser, associada a Imhotep, e túmulos de diferentes períodos, incluindo estruturas do Reino Antigo.
+    status: current
+    certainty: fact
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/archaeological-sites/saqqara/
+    notes: Descrição histórica e patrimonial consultada no portal do Ministério egípcio.

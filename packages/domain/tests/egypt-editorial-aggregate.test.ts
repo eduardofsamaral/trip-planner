@@ -567,7 +567,8 @@ describe("Egypt typed editorial aggregate", () => {
 
     const expected = [
       ["egypt-2027:editorial:cairo-citadel-and-historic-cairo", "recommended"],
-      ["egypt-2027:editorial:saqqara-and-memphis", "recommended"],
+      ["egypt-2027:editorial:saqqara-necropolis", "recommended"],
+      ["egypt-2027:editorial:memphis-mit-rahina", "recommended"],
       ["egypt-2027:editorial:philae-temple", "must_see"],
       ["egypt-2027:editorial:abu-simbel", "complementary"],
       ["egypt-2027:editorial:karnak", "must_see"],
@@ -577,7 +578,7 @@ describe("Egypt typed editorial aggregate", () => {
     for (const [id, classification] of expected) {
       expect(find(id), id).toMatchObject({ type: "AttractionEditorial", classification });
     }
-    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(10);
+    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(11);
 
     for (const id of [
       "place:attraction:cairo-citadel",
@@ -596,11 +597,53 @@ describe("Egypt typed editorial aggregate", () => {
       { scope: "shared", type: "Place", id: "place:attraction:muhammad-ali-mosque" },
       { scope: "trip", type: "Activity", id: "egypt-2027:activity:day-06" },
     ]);
-    expect(find("egypt-2027:editorial:saqqara-and-memphis")?.subject_refs).toEqual([
+    expect(find("egypt-2027:editorial:saqqara-necropolis")?.subject_refs).toEqual([
       { scope: "shared", type: "Place", id: "place:attraction:saqqara-necropolis" },
-      { scope: "shared", type: "Place", id: "place:attraction:memphis-mit-rahina" },
-      { scope: "trip", type: "Activity", id: "egypt-2027:activity:day-05" },
     ]);
+    expect(find("egypt-2027:editorial:memphis-mit-rahina")?.subject_refs).toEqual([
+      { scope: "shared", type: "Place", id: "place:attraction:memphis-mit-rahina" },
+    ]);
+    expect(find("egypt-2027:editorial:saqqara-necropolis")?.cost_refs).toEqual(expect.arrayContaining([
+      { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:saqqara-general-admission" },
+      { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:saqqara-inclusive-admission" },
+      { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:saqqara-parking" },
+    ]));
+    expect(find("egypt-2027:editorial:memphis-mit-rahina")?.cost_refs).toEqual(expect.arrayContaining([
+      { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:memphis-admission" },
+      { scope: "trip", type: "BudgetItem", id: "egypt-2027:budget:memphis-parking" },
+    ]));
+    expect(find("egypt-2027:media-usage:saqqara")).toMatchObject({
+      type: "MediaUsage", role: "hero", visibility: "public",
+      subject: { scope: "shared", type: "Place", id: "place:attraction:saqqara-necropolis" },
+    });
+    expect(find("egypt-2027:media-usage:memphis")).toMatchObject({
+      type: "MediaUsage", role: "hero", visibility: "public",
+      subject: { scope: "shared", type: "Place", id: "place:attraction:memphis-mit-rahina" },
+    });
+    const dayFive = find("egypt-2027:day:05");
+    expect(dayFive?.entries).toEqual([{
+      sequence: 1,
+      item_ref: { scope: "trip", type: "Excursion", id: "egypt-2027:excursion:saqqara-memphis" },
+    }]);
+    expect(find("egypt-2027:activity:day-05")).toBeUndefined();
+    expect(find("egypt-2027:excursion:saqqara-memphis")).toMatchObject({
+      type: "Excursion",
+      departure_base: { scope: "shared", type: "Place", id: "place:city:cairo-giza" },
+      destinations: [
+        { scope: "shared", type: "Place", id: "place:attraction:saqqara-necropolis" },
+        { scope: "shared", type: "Place", id: "place:attraction:memphis-mit-rahina" },
+      ],
+      transport_mode: "car",
+      overnight_count: 0,
+      certainty: "suggestion",
+    });
+    expect(find("egypt-2027:visit-group:day-trip-1")?.stage_refs).toContainEqual({
+      scope: "trip", type: "Excursion", id: "egypt-2027:excursion:saqqara-memphis",
+    });
+    expect(find("egypt-2027:visit-group:day-trip-1")?.places).toEqual([
+      { scope: "shared", type: "Place", id: "place:attraction:saqqara-necropolis" },
+    ]);
+    expect(findShared("place:other:saqqara-e-menfis")).toBeUndefined();
     expect(find("egypt-2027:editorial:philae-temple")?.subject_refs).toContainEqual({
       scope: "trip", type: "Activity", id: "egypt-2027:activity:day-08",
     });
@@ -620,6 +663,22 @@ describe("Egypt typed editorial aggregate", () => {
     expect(find("egypt-2027:budget:saqqara-general-admission")).toMatchObject({ amount_min: 600, currency: "EGP", certainty: "fact" });
     expect(find("egypt-2027:budget:saqqara-inclusive-admission")).toMatchObject({ amount_min: 1400, currency: "EGP", certainty: "fact" });
     expect(find("egypt-2027:budget:memphis-admission")).toMatchObject({ amount_min: 200, currency: "EGP", certainty: "fact" });
+    expect(find("egypt-2027:budget:saqqara-parking")).toMatchObject({
+      type: "BudgetItem", amount_min: 25, amount_max: 25, currency: "EGP",
+      cost_scope: "per_group", quantity: 1, certainty: "fact",
+      related_entity: { scope: "shared", type: "Place", id: "place:attraction:saqqara-necropolis" },
+    });
+    expect(find("egypt-2027:budget:memphis-parking")).toMatchObject({
+      type: "BudgetItem", amount_min: 25, amount_max: 25, currency: "EGP",
+      cost_scope: "per_group", quantity: 1, certainty: "fact",
+      related_entity: { scope: "shared", type: "Place", id: "place:attraction:memphis-mit-rahina" },
+    });
+    expect(find("egypt-2027:evidence:saqqara-historical-context")).toMatchObject({
+      type: "Evidence", status: "current", certainty: "fact",
+    });
+    expect(find("egypt-2027:evidence:memphis-historical-context")).toMatchObject({
+      type: "Evidence", status: "current", certainty: "fact",
+    });
     expect(find("egypt-2027:budget:abu-simbel-admission")).toMatchObject({ amount_min: 822, currency: "EGP", certainty: "fact" });
     expect(find("egypt-2027:budget:hatshepsut-temple-admission")).toMatchObject({ amount_min: 440, currency: "EGP", certainty: "fact" });
     expect(find("egypt-2027:evidence:abu-simbel-admission")?.notes).toContain("EGP 750");
@@ -628,6 +687,7 @@ describe("Egypt typed editorial aggregate", () => {
     for (const id of [
       "egypt-2027:media-asset:cairo-citadel",
       "egypt-2027:media-asset:saqqara",
+      "egypt-2027:media-asset:memphis",
       "egypt-2027:media-asset:philae",
       "egypt-2027:media-asset:abu-simbel",
       "egypt-2027:media-asset:karnak",
@@ -639,6 +699,7 @@ describe("Egypt typed editorial aggregate", () => {
     for (const id of [
       "egypt-2027:media-usage:cairo-citadel",
       "egypt-2027:media-usage:saqqara",
+      "egypt-2027:media-usage:memphis",
       "egypt-2027:media-usage:philae",
       "egypt-2027:media-usage:abu-simbel",
       "egypt-2027:media-usage:karnak",

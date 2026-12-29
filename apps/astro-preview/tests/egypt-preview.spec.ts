@@ -228,14 +228,28 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(luxorDayTrip).toContainText("Carro");
   await expect(luxorDayTrip).not.toContainText("Bate-volta opcional para o Templo de Hathor");
   await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
-  const saqqaraCards = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Saqqara e Mênfis" });
-  await expect(saqqaraCards).toHaveCount(1);
-  const saqqara = saqqaraCards.first();
-  await expect(saqqara.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Saqqara · 08h–16h");
-  await expect(saqqara.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Ramadan: horário reduzido");
-  await expect(saqqara.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 600 · geral");
-  await expect(saqqara.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("inclusivo: EGP 1400 · Mênfis: EGP 200");
-  await expect(saqqara.getByTestId("attraction-indicator")).toHaveCount(3);
+  const cairoPanel = page.locator("#city-base-panel-cairo-gize");
+  const saqqaraMemphisTrip = cairoPanel.getByTestId("excursion-card").filter({ hasText: "Saqqara e Mênfis" });
+  await expect(saqqaraMemphisTrip).toHaveCount(1);
+  await expect(saqqaraMemphisTrip).toContainText("Cairo/Gizé");
+  const saqqaraCard = saqqaraMemphisTrip.getByTestId("editorial-card-AttractionEditorial")
+    .filter({ hasText: "Necrópole de Saqqara" });
+  const memphisCard = saqqaraMemphisTrip.getByTestId("editorial-card-AttractionEditorial")
+    .filter({ hasText: "Mênfis (Mit Rahina)" });
+  await expect(saqqaraCard).toHaveCount(1);
+  await expect(memphisCard).toHaveCount(1);
+  await expect(saqqaraCard.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Saqqara · 08h–16h");
+  await expect(saqqaraCard.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Ramadan: horário reduzido");
+  await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 600 · geral");
+  await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("inclusivo: EGP 1400");
+  await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("Estacionamento: EGP 25");
+  await expect(memphisCard.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("09h–15h");
+  await expect(memphisCard.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 200");
+  await expect(memphisCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("Estacionamento: EGP 25");
+  await expect(memphisCard.locator(".experience-card__photo img")).toHaveAttribute("src", /Memphis%20open%20air%20museum/);
+  await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__note')).not.toContainText("Mênfis");
+  await expect(saqqaraCard.getByTestId("attraction-indicator")).toHaveCount(3);
+  await expect(memphisCard.getByTestId("attraction-indicator")).toHaveCount(3);
   await expect(gemAttraction).not.toContainText("Estimated Duration");
   await expect(gemAttraction).not.toContainText("access:");
   await expect(gemAttraction).not.toContainText("notes:");
@@ -489,7 +503,7 @@ test("renders canonical Egypt data using the existing site design system", async
   const stayAreaTexts = await page.locator(".stay-card__area").allTextContents();
   expect(stayAreaTexts.every((area) => !area.includes("Localização não informada"))).toBe(true);
 
-  await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(10);
+  await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(11);
   await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(6);
   const foodImageAttribution = page.getByTestId("editorial-card-FoodEditorial").first().getByTestId("food-image-attribution");
   await expect(foodImageAttribution).toBeVisible();

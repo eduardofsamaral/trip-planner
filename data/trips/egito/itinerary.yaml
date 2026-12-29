@@ -23,12 +23,6 @@ records:
     title: Grande Museu Egípcio
     activity_type: attraction
     certainty: suggestion
-  - id: egypt-2027:activity:day-05
-    type: Activity
-    title: Saqqara e Mênfis
-    activity_type: excursion
-    certainty: suggestion
-    notes: "Modalidade indicada: motorista/guia ou excursão."
   - id: egypt-2027:activity:day-06
     type: Activity
     title: Cidadela, Mesquita de Muhammad Ali e Khan el-Khalili
