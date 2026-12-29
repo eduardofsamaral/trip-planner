@@ -314,15 +314,7 @@ const intercityTransportLegs = domainRecords
     return {
       id: record.id,
       mode: record.mode as
-        | "flight"
-        | "train"
-        | "bus"
-        | "car"
-        | "ferry"
-        | "boat"
-        | "walk"
-        | "transfer"
-        | "other",
+        "flight" | "train" | "bus" | "car" | "ferry" | "boat" | "walk" | "transfer" | "other",
       fromId: from?.id ?? "",
       toId: to?.id ?? "",
       durationMinutes:
