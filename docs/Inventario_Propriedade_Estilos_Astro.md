@@ -569,3 +569,15 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 - Atualizado o Catálogo para distinguir explicitamente os contratos Astro e Liquid. Adicionado teste estrutural para garantir consumidor, import local e ausência de dependência da folha global/build Jekyll.
 - Não foi extraído um componente filho adicional: os cards são composição interna de um único consumidor; não há segundo uso independente que justifique fragmentação.
 - Nenhum dado, conteúdo editorial, markup, token, include ou CSS foi alterado.
+
+
+## 9.28 Isolamento dos estilos de voos internacionais legados
+
+**Branch:** `refactor/issue-496-flight-comparison-css`.
+
+- Auditoria confirmou que `.flight-comparison`, `.flight-leg*` e `.flight-option*` são classes emitidas pelo include Liquid `_includes/trip/international-flights.html`; as páginas Astro Egito e Marrocos não usam esse markup.
+- O componente semântico `InternationalFlights` do Catálogo atualmente aponta para o include Liquid. Não há implementação nem consumidor Astro identificado.
+- Removidas essas regras de `editorial-contracts.css`, inclusive a referência responsiva a `.flight-comparison` e o seletor de detalhe compartilhado `.flight-leg__heading > span`; preservados os estilos de `.circuit-stage__day` e `.trip-price-card__city`.
+- Também removida da folha global Astro a família `.trip-excursion-facts`, sem consumidor Astro identificado. Sua ocorrência no SCSS legado foi preservada.
+- Preservados integralmente `assets/main.scss`, include Liquid, dados, conteúdo editorial e tokens. Não foi criado componente Astro artificial nem antecipada a migração do conteúdo de voos.
+- Adicionado teste estrutural que verifica o include Liquid, ausência das famílias na folha global e nas páginas Astro, e preservação no SCSS legado.
