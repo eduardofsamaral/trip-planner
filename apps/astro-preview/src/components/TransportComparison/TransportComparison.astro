@@ -46,16 +46,21 @@ const {
 } = Astro.props;
 const HeadingTag = titleLevel;
 
-const criteriaText = (option: TransportOption) =>
-  [
-    option.duration ? `Duração: ${option.duration}` : undefined,
-    option.cost
-      ? `Custo: ${option.cost}${option.currency ? ` ${option.currency}` : ""}${option.costScope ? ` · ${option.costScope}` : ""}`
-      : undefined,
-    option.comfort ? `Conforto: ${option.comfort}` : undefined,
-    option.frequency ? `Frequência: ${option.frequency}` : undefined,
-    option.connectionRisk ? `Conexões e risco: ${option.connectionRisk}` : undefined,
-  ].filter((value): value is string => Boolean(value));
+const criteria = [
+  { key: "duration", label: "Duração" },
+  { key: "cost", label: "Custo" },
+  { key: "comfort", label: "Conforto" },
+  { key: "frequency", label: "Frequência" },
+  { key: "connectionRisk", label: "Conexões e risco" },
+] as const;
+
+const metricValue = (option: TransportOption, key: (typeof criteria)[number]["key"]) => {
+  if (key === "cost") {
+    if (!option.cost) return undefined;
+    return `${option.cost} ${option.currency}${option.costScope ? ` · ${option.costScope}` : ""}`;
+  }
+  return option[key];
+};
 ---
 
 {options.length > 0 && (
@@ -86,22 +91,35 @@ const criteriaText = (option: TransportOption) =>
             <h4>{option.mode}</h4>
             <span class="astro-transport-option__status">{option.label}</span>
           </header>
+
           {option.description && (
             <p class="astro-transport-option__description">{option.description}</p>
           )}
+
           {option.whenToUse && (
-            <p class="astro-transport-option__when">
-              <strong>Quando usar:</strong> {option.whenToUse}
-            </p>
+            <div class="astro-transport-option__when">
+              <strong>Quando usar</strong>
+              <p>{option.whenToUse}</p>
+            </div>
           )}
+
+          <dl class="astro-transport-option__metrics" aria-label={`Critérios: ${option.mode}`}>
+            {criteria.map((criterion) => {
+              const value = metricValue(option, criterion.key);
+              return value ? (
+                <div class="astro-transport-option__metric">
+                  <dt>{criterion.label}</dt>
+                  <dd>{value}</dd>
+                </div>
+              ) : null;
+            })}
+          </dl>
+
           {option.limitations && (
             <details class="astro-transport-option__details">
               <summary>Limitações e cuidados</summary>
               <p>{option.limitations}</p>
             </details>
-          )}
-          {criteriaText(option).length > 0 && (
-            <p class="astro-transport-option__criteria">{criteriaText(option).join(" · ")}</p>
           )}
         </article>
       ))}
