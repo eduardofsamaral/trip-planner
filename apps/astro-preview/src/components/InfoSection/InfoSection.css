@@ -80,3 +80,26 @@
     gap: var(--ds-semantic-space-xs);
   }
 }
+
+
+/* Listas editoriais mantêm o mesmo eixo textual em todas as fichas de domínio. */
+.info-section__content :is(ul, ol) {
+  box-sizing: border-box;
+  margin: 0 0 var(--ds-semantic-space-md);
+  padding-inline-start: 1.5rem;
+  list-style-position: outside;
+  text-align: start;
+}
+
+.info-section__content :is(ul, ol) > li {
+  padding-inline-start: 0.25rem;
+  text-align: start;
+}
+
+.info-section__content :is(ul, ol) > li + li {
+  margin-block-start: var(--ds-semantic-space-xs);
+}
+
+.info-section__content :is(ul, ol) > li::marker {
+  color: var(--ds-semantic-color-text-secondary);
+}
