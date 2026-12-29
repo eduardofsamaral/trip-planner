@@ -451,7 +451,34 @@ const intercityRouteLegs = domainRecords
           : undefined,
     };
   });
-const routeSequenceGroups = [...bases, ...transitConnections];
+const allRouteGroups = [...bases, ...transitConnections];
+const routeGroupsFromStages: typeof allRouteGroups = [];
+const usedRouteGroupIds = new Set<string>();
+for (const stage of [...routeStages].sort((a, b) => a.sequence - b.sequence)) {
+  const previousGroup = routeGroupsFromStages.at(-1);
+  const fromGroup =
+    previousGroup?.places[0]?.id === stage.from.id
+      ? previousGroup
+      : allRouteGroups.find(
+          (group) =>
+            !usedRouteGroupIds.has(group.id) && group.places[0]?.id === stage.from.id,
+        );
+  if (fromGroup && !usedRouteGroupIds.has(fromGroup.id)) {
+    routeGroupsFromStages.push(fromGroup);
+    usedRouteGroupIds.add(fromGroup.id);
+  }
+  const toGroup = allRouteGroups.find(
+    (group) => !usedRouteGroupIds.has(group.id) && group.places[0]?.id === stage.to.id,
+  );
+  if (toGroup) {
+    routeGroupsFromStages.push(toGroup);
+    usedRouteGroupIds.add(toGroup.id);
+  }
+}
+const routeSequenceGroups =
+  routeGroupsFromStages.length === allRouteGroups.length
+    ? routeGroupsFromStages
+    : allRouteGroups;
 const routeIconByCity: Record<string, string> = { "Cairo/Gizé": "🏛️", Aswan: "⛵", Luxor: "🏛️" };
 type IntercityRouteItem = {
   kind: "base" | "transfer" | "connection";
