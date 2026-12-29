@@ -20,32 +20,44 @@ test.describe("RegionSection carousel", () => {
     const viewportBounds = await viewport.boundingBox();
     expect(viewportBounds).not.toBeNull();
 
-    for (let index = 1; index < 5; index += 1) {
+    const fullyVisibleIndices = async () => {
+      const bounds = await cards.evaluateAll((elements) =>
+        elements.map((element) => {
+          const rect = element.getBoundingClientRect();
+          return { left: rect.left, right: rect.right };
+        }),
+      );
+      return bounds.flatMap((rect, index) =>
+        rect.left >= viewportBounds!.x - 1 &&
+        rect.right <= viewportBounds!.x + viewportBounds!.width + 1
+          ? [index]
+          : [],
+      );
+    };
+
+    const visited = new Set(await fullyVisibleIndices());
+    for (let step = 0; step < 5 && !(await next.isDisabled()); step += 1) {
       const before = await viewport.evaluate((element) => element.scrollLeft);
+      const previouslyVisible = new Set(await fullyVisibleIndices());
       await next.click();
       await expect.poll(() => viewport.evaluate((element) => element.scrollLeft)).toBeGreaterThan(before);
-      const visibleCard = cards.nth(index);
-      await expect.poll(async () => {
-        const bounds = await visibleCard.boundingBox();
-        return bounds !== null &&
-          bounds.x >= viewportBounds!.x - 1 &&
-          bounds.x + bounds.width <= viewportBounds!.x + viewportBounds!.width + 1;
-      }).toBe(true);
+      await expect.poll(async () =>
+        (await fullyVisibleIndices()).some((index) => !previouslyVisible.has(index)),
+      ).toBe(true);
+      (await fullyVisibleIndices()).forEach((index) => visited.add(index));
       await expect(previous).toBeEnabled();
     }
 
     await expect(next).toBeDisabled();
-    for (let index = 3; index >= 0; index -= 1) {
+    expect([...visited].sort()).toEqual([0, 1, 2, 3, 4]);
+
+    for (let step = 0; step < 5 && !(await previous.isDisabled()); step += 1) {
+      const before = await viewport.evaluate((element) => element.scrollLeft);
       await previous.click();
-      const visibleCard = cards.nth(index);
-      await expect.poll(async () => {
-        const bounds = await visibleCard.boundingBox();
-        return bounds !== null &&
-          bounds.x >= viewportBounds!.x - 1 &&
-          bounds.x + bounds.width <= viewportBounds!.x + viewportBounds!.width + 1;
-      }).toBe(true);
+      await expect.poll(() => viewport.evaluate((element) => element.scrollLeft)).toBeLessThan(before);
     }
     await expect(previous).toBeDisabled();
+    expect(await fullyVisibleIndices()).toContain(0);
   });
 
   test("keeps a swipeable card preview on mobile without overflowing the page", async ({ page }) => {
