@@ -135,6 +135,15 @@ test("renders canonical Egypt data using the existing site design system", async
   expect(downtownOrder).toEqual(["image", "area", "heading"]);
   await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first()).toBeVisible();
   await expect(page.locator(".food-card__eyebrow").filter({ hasText: /Prato/ }).first()).toBeVisible();
+  const firstFoodCard = page.getByTestId("editorial-card-FoodEditorial").first();
+  await expect(firstFoodCard.getByTestId("food-profile-chip")).toBeVisible();
+  await expect(firstFoodCard.getByTestId("food-meal-period-chip")).toBeVisible();
+  await expect(firstFoodCard.locator(".food-card__facts .atlas-chip")).toHaveCount(2);
+  await expect(firstFoodCard.getByTestId("food-profile-chip")).toHaveAttribute("aria-label", /^Perfil culinário:/);
+  await expect(firstFoodCard.getByTestId("food-meal-period-chip")).toHaveAttribute("aria-label", /^Momento de consumo:/);
+  await expect(firstFoodCard.getByTestId("food-profile-chip").locator("img")).toHaveAttribute("src", "/trip-planner/assets/icons/utensils.svg");
+  await expect(firstFoodCard.getByTestId("food-meal-period-chip").locator("img")).toHaveAttribute("src", "/trip-planner/assets/icons/meal-time.svg");
+  await expect(firstFoodCard.locator(".food-card__facts")).not.toContainText("Contexto");
   await expect(page.getByText("Tahrir / Downtown").first()).toBeVisible();
   await expect(page.getByText("Downtown Cairo").first()).toBeVisible();
   await expect(page.getByText("Corniche El Nile · Aswan, Egito").first()).toHaveCount(1);

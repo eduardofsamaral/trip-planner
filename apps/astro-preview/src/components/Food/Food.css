@@ -1052,3 +1052,20 @@
   outline: var(--ds-semantic-focus-width) solid var(--ds-semantic-color-accent);
   outline-offset: var(--ds-semantic-focus-offset);
 }
+
+/* Gastronomia: fatos compactos e distintos, com ícones semânticos. */
+.food-carousel .food-card--dish .food-card__facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ds-semantic-space-xs);
+  margin: var(--ds-semantic-space-sm) 0 0;
+}
+
+.food-carousel .food-card--dish .food-card__facts .atlas-chip {
+  flex: 0 1 auto;
+  width: auto;
+  max-width: 100%;
+  flex-wrap: nowrap;
+  white-space: normal;
+}

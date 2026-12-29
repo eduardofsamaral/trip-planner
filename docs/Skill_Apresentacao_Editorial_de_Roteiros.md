@@ -1883,3 +1883,12 @@ O ClassificationBadge deve usar sentence case (capitalização normal), preserva
 - Não inferir estado operacional por palavras livres. Não inferir disponibilidade, frequência, operador, custo, conexão, duração ou reserva a partir do modal ou da rota.
 - O grupo de voos internacionais só é publicado quando houver dados estruturados com origem, destino, segmentos/conexões e alternativas sustentadas. Não criar cards vazios nem reconstruir silenciosamente dados a partir de Markdown que o renderer Astro não consome.
 - Testar a ordem dos trechos, o vínculo RouteStage–TransportLeg, rótulos de certeza, escopo da duração, moeda/escopo do custo, omissão de campos ausentes e ausência de alegações de reserva. Validar desktop, mobile, acessibilidade e ausência de overflow.
+
+
+### 6.07 — 28/12/2026: chips semânticos de gastronomia no Astro
+
+- Nos cards de pratos e bebidas, apresentar separadamente o perfil/tipo culinário e o momento de consumo, quando cada informação existir no registro canônico `FoodExperience`.
+- O perfil/tipo usa `utensils.svg`; o momento de consumo usa `meal-time.svg`. Ambos são chips compactos com ícone à esquerda, texto autoexplicativo e ícone decorativo oculto de leitores de tela.
+- Não usar o rótulo genérico “Contexto (Tipo)” nem combinar categoria e período em uma única string. Não inferir momento de consumo quando `meal_period` estiver ausente; omitir o respectivo chip.
+- Categoria e `meal_period` permanecem como fontes de verdade de seus respectivos fatos. A descrição e os detalhes editoriais continuam independentes, sem duplicar esses dados em prosa.
+- Validar separação e omissão dos chips, semântica e carregamento dos ícones, nomes acessíveis, responsividade e ausência de overflow. Preservar os contratos independentes de restaurantes, atrações e hospedagem.
