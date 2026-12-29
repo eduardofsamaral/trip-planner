@@ -207,3 +207,24 @@ test("legacy editorial contracts stay out of Astro global CSS", async () => {
   expect(legacyCss).toContain(".trip-summary-grid");
   expect(legacyCss).toContain(".trip-excursion-facts");
 });
+
+
+test("remaining page-specific and legacy styles stay out of Astro global CSS", async () => {
+  const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+  const templateCss = await readFile("src/components/TripPageTemplate.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const homepage = await readFile("../../index.md", "utf8");
+  const tripLayout = await readFile("../../_layouts/trip.html", "utf8");
+  const egyptPage = await readFile("src/pages/egito/index.astro", "utf8");
+
+  expect(homepage).toContain('class="project-navigation"');
+  expect(tripLayout).toContain('class="trip-breadcrumb"');
+  expect(egyptPage).toContain('class="trip-summary-chips"');
+  expect(templateCss).toContain(".trip-summary-chips");
+  expect(globalCss).not.toMatch(/\\.(?:experience-region|project-navigation|trip-breadcrumb|trip-summary-chips)\\b/);
+  expect(globalCss).toContain(".trip-status-tag");
+  expect(legacyCss).toContain(".experience-region {");
+  expect(legacyCss).toContain(".project-navigation {");
+  expect(legacyCss).toContain(".trip-breadcrumb {");
+  expect(legacyCss).toContain(".trip-summary-chips {");
+});
