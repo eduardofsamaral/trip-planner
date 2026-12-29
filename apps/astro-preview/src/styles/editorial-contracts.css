@@ -1,16 +1,3 @@
-html {
-  scroll-behavior: smooth;
-}
-body {
-  color: var(--ds-semantic-color-text-primary);
-  background: var(--ds-semantic-color-surface-page);
-  font-family: var(--ds-semantic-font-family-body);
-  line-height: var(--ds-semantic-line-height-body);
-}
-
-h1,
-h2,
-h3,
 h4,
 h5 {
   color: var(--ds-semantic-color-text-primary);
@@ -22,28 +9,8 @@ h2 {
   padding-bottom: 0.55rem;
   border-bottom: 1px solid var(--ds-semantic-color-border-subtle);
 }
-a {
-  color: var(--ds-semantic-color-accent-strong);
-  text-decoration: underline;
-  text-underline-offset: 0.18em;
-  text-decoration-thickness: 0.08em;
-}
-a:hover {
-  color: var(--ds-semantic-color-accent);
-}
 img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   border-radius: var(--ds-semantic-radius-md);
-}
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-  }
 }
 .trip-status-tag {
   display: inline-block;
@@ -154,7 +121,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   }
 }
 
-/* Acessibilidade: sobrescreve cinzas de baixo contraste herdados do tema Minima. */
+/* Citações: mantém contraste de leitura no tema editorial Astro. */
 
 blockquote {
   color: var(--ds-semantic-color-text-secondary);
