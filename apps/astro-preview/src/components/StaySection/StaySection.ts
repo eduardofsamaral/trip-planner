@@ -21,6 +21,7 @@ document.querySelectorAll<HTMLElement>('[data-testid="stay-carousel"]').forEach(
   );
   const cardStart = (card: HTMLElement) =>
     card.getBoundingClientRect().left - viewport.getBoundingClientRect().left + viewport.scrollLeft;
+  const cardEnd = (card: HTMLElement) => cardStart(card) + card.getBoundingClientRect().width;
 
   const update = () => {
     const max = viewport.scrollWidth - viewport.clientWidth;
@@ -31,13 +32,13 @@ document.querySelectorAll<HTMLElement>('[data-testid="stay-carousel"]').forEach(
 
   previous.addEventListener("click", () => {
     const current = viewport.scrollLeft;
-    const target = [...cards].reverse().find((card) => cardStart(card) < current - 1);
+    const target = [...cards].reverse().find((card) => cardEnd(card) < current - 1);
     if (target) viewport.scrollTo({ left: cardStart(target), behavior: "smooth" });
   });
 
   next.addEventListener("click", () => {
-    const current = viewport.scrollLeft;
-    const target = cards.find((card) => cardStart(card) > current + 1);
+    const visibleEnd = viewport.scrollLeft + viewport.clientWidth;
+    const target = cards.find((card) => cardEnd(card) > visibleEnd + 1);
     if (target) viewport.scrollTo({ left: cardStart(target), behavior: "smooth" });
   });
 
