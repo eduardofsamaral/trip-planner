@@ -1165,6 +1165,12 @@ test("presents the Aswan–Luxor transfer consistently in circuit and intercity 
   );
   await expect(circuitCard.locator(".trip-base__content > p:not(.trip-base__breadcrumb)")).toHaveCount(0);
   await expect(routeTransfer.locator(".trip-base__transfer-label")).toHaveText("Deslocamento");
+  const routeTitle = routeTransfer.locator("strong");
+  const firstFactLabel = routeTransfer.locator(".trip-base__transfer-facts dt").first();
+  const firstFactValue = routeTransfer.locator(".trip-base__transfer-facts dd").first();
+  expect(await routeTitle.evaluate((element) => parseFloat(getComputedStyle(element).fontSize))).toBeGreaterThanOrEqual(24);
+  expect(await firstFactLabel.evaluate((element) => parseFloat(getComputedStyle(element).fontSize))).toBeGreaterThanOrEqual(16);
+  expect(await firstFactValue.evaluate((element) => parseFloat(getComputedStyle(element).fontSize))).toBeGreaterThanOrEqual(20);
   const transferFacts = routeTransfer.locator(".trip-base__transfer-facts > div");
   await expect(transferFacts).toHaveCount(5);
   await expect(routeTransfer).toContainText("Modalidade");
