@@ -3,7 +3,7 @@
   "trip_id": "morocco-2027",
   "scope": "editorial",
   "inventory_status": "incomplete",
-  "inventory_note": "As 4 fichas CityEditorial, 16 AttractionEditorial, 2 FoodEditorial e 1 RestaurantEditorial foram migradas com referências tipadas, mídias e proveniência. Permanecem pendentes a ficha estruturada do bate-volta Meknes/Volubilis e as quatro fichas de orientação territorial de hospedagem. Voos, vistos, orçamento detalhado, transportes do circuito e confirmação de conexões ferroviárias, contatos e preparação ainda exigem conciliação operacional; o inventário global não está completo.",
+  "inventory_note": "As quatro CityEditorial, 16 AttractionEditorial, 2 FoodEditorial, 1 RestaurantEditorial e 4 RegionEditorial estão migradas com referências tipadas e proveniência. Permanece pendente a ficha estruturada do bate-volta Meknes/Volubilis; os dados operacionais variáveis, incluindo transportes, voos, vistos, contatos e preparação, exigem reconfirmação e tipagem complementar. O inventário global permanece incompleto.",
   "sections": [
     {
       "id": "city-context",
@@ -426,44 +426,64 @@
           "id": "stay-region-marrakech",
           "kind": "editorial_record",
           "visibility": "public",
-          "status": "pending",
+          "status": "migrated",
           "source": {
             "path": "trips/marrocos.md",
             "heading": "Bairros e hospedagem · Medina · acesso prático por portão",
             "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
+          },
+          "reference": {
+            "scope": "trip",
+            "type": "RegionEditorial",
+            "id": "morocco-2027:editorial:region-marrakech"
           }
         },
         {
           "id": "stay-region-fez",
           "kind": "editorial_record",
           "visibility": "public",
-          "status": "pending",
+          "status": "migrated",
           "source": {
             "path": "trips/marrocos.md",
             "heading": "Bairros e hospedagem · Fez el-Bali · proximidade de portão e táxi",
             "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
+          },
+          "reference": {
+            "scope": "trip",
+            "type": "RegionEditorial",
+            "id": "morocco-2027:editorial:region-fez"
           }
         },
         {
           "id": "stay-region-rabat",
           "kind": "editorial_record",
           "visibility": "public",
-          "status": "pending",
+          "status": "migrated",
           "source": {
             "path": "trips/marrocos.md",
             "heading": "Bairros e hospedagem · Centro de Rabat · estação e patrimônio",
             "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
+          },
+          "reference": {
+            "scope": "trip",
+            "type": "RegionEditorial",
+            "id": "morocco-2027:editorial:region-rabat"
           }
         },
         {
           "id": "stay-region-casablanca",
           "kind": "editorial_record",
           "visibility": "public",
-          "status": "pending",
+          "status": "migrated",
           "source": {
             "path": "trips/marrocos.md",
             "heading": "Bairros e hospedagem · Área central · Casa Voyageurs e Mesquita Hassan II",
             "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
+          },
+          "reference": {
+            "scope": "trip",
+            "type": "RegionEditorial",
+            "id": "morocco-2027:editorial:region-casablanca"
           }
         }
       ]

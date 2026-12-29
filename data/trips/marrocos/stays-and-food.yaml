@@ -18,3 +18,75 @@ records:
     opening_hours_note: "Horário publicado: diariamente, 8h–23h. Reconfirmar antes da visita."
     price_level: unknown
     certainty: fact
+  - id: morocco-2027:editorial:region-marrakech
+    type: RegionEditorial
+    title: "Medina · acesso prático por portão"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: morocco-2027:visit-group:marrakech
+    area: "Medina de Marrakech"
+    profile: "Base para visitar a medina, os souks, Jemaa el-Fna, palácios e jardins; a escolha do endereço deve equilibrar caminhabilidade e acesso com bagagem."
+    summary: "Priorizar uma rua com desembarque viável em portão/ponto de encontro e percurso realista até o riad. A medina mantém as principais atrações caminháveis."
+    role: primary
+    access: "Veículos não alcançam muitas ruas internas. Confirmar distância a pé com malas, escadarias, piso, iluminação no retorno e se a hospedagem oferece encontro ou ajuda com bagagem."
+    convenience: "Verificar restaurantes, mercados, farmácias e serviços no raio caminhável do endereço exato; não presumir que toda a medina tenha a mesma conveniência."
+    tradeoff: "Alternativa de pesquisa: Guéliz/Ville Nouvelle, desde que a propriedade tenha acesso simples a táxis, ônibus e serviços cotidianos. Comparar o tempo e custo de deslocamento diário até a medina."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:transport-marrakech
+  - id: morocco-2027:editorial:region-fez
+    type: RegionEditorial
+    title: "Fez el-Bali · proximidade de portão e táxi"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: morocco-2027:visit-group:fez
+    area: "Fez el-Bali"
+    profile: "Área de pesquisa para explorar a medina histórica mantendo acesso razoável a portões e pontos de táxi."
+    summary: "Priorizar área da medina com acesso razoável por portão e ponto de táxi, para reduzir o percurso com bagagem e facilitar o retorno depois das visitas."
+    role: primary
+    access: "Verificar ladeiras, escadarias, piso irregular e distância real do ponto de desembarque. Confirmar carregador ou transfer confiável se o riad ficar em rua interna."
+    convenience: "Avaliar restaurantes, mercados, farmácias e serviços no entorno imediato, além do caminho entre a hospedagem e os principais setores da medina."
+    tradeoff: "Alternativa de pesquisa: Ville Nouvelle, em área moderna próxima à estação e com acesso simples à medina. Comparar custo e tempo de táxi em cada dia. Não há propriedade individual validada."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:transport-fez
+  - id: morocco-2027:editorial:region-rabat
+    type: RegionEditorial
+    title: "Centro de Rabat · estação e patrimônio"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: morocco-2027:visit-group:rabat
+    area: "Centro de Rabat"
+    profile: "Área central que permite combinar patrimônio, medina e ligação ferroviária, condicionada à estação efetivamente usada."
+    summary: "Priorizar região central próxima à estação ONCF efetivamente usada (Rabat Ville ou Rabat Agdal), com ligação prática à Kasbah dos Oudaias, Torre Hassan, Mausoléu e Chellah."
+    role: primary
+    access: "A escolha entre Ville e Agdal depende da estação indicada no bilhete e do endereço exato da hospedagem. Comparar caminhada, tram/táxi, retorno à noite e conexão ferroviária para Casablanca."
+    convenience: "Verificar restaurantes, comércio, farmácias e serviços cotidianos a pé, além do acesso às paradas de tram e táxi."
+    tradeoff: "A região é um critério de pesquisa, não uma recomendação de propriedade. Confirmar micro-localização e percurso porta a porta antes de incluir qualquer hotel na shortlist."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:transport-rabat
+  - id: morocco-2027:editorial:region-casablanca
+    type: RegionEditorial
+    title: "Área central · Casa Voyageurs e Mesquita Hassan II"
+    subject_refs:
+      - scope: trip
+        type: VisitGroup
+        id: morocco-2027:visit-group:casablanca
+    area: "Centro de Casablanca"
+    profile: "Pesquisar uma área que equilibre estação/transfer do aeroporto, visita à Mesquita Hassan II e conexão de saída pelo aeroporto CMN."
+    summary: "Pesquisar área com acesso prático à estação/transfer do aeroporto e à Mesquita Hassan II. Não escolher apenas pela proximidade em linha reta: comparar tempo porta a porta e trânsito."
+    role: primary
+    access: "A proximidade da estação e da mesquita pode apontar para setores diferentes. Definir prioridade conforme o horário do voo de retorno e a sessão de visita guiada; confirmar o tempo até CMN."
+    convenience: "Verificar restaurantes, comércio, farmácias e ligação à rede de tramway/busway no endereço exato."
+    tradeoff: "Duas noites são a referência atual: uma para a chegada desde Rabat e passeio urbano leve, outra para a Mesquita Hassan II e a cidade antes do voo. Nenhuma propriedade está selecionada ou reservada."
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:transport-casablanca
