@@ -192,3 +192,9 @@
     gap: var(--ds-semantic-space-2xs);
   }
 }
+
+/* A imagem e a faixa de crédito não têm arredondamento próprio. */
+.astro-region-card__figure img,
+.astro-region-card__figure figcaption {
+  border-radius: 0;
+}
