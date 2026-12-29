@@ -14,6 +14,7 @@ import VisaCard from "../../components/VisaCard/VisaCard.astro";
 import CultureSafety from "../../components/CultureSafety/CultureSafety.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
 import TransportExecutionSection from "../../components/TransportExecutionSection/TransportExecutionSection.astro";
+import ItineraryCircuitHeader from "../../components/ItineraryCircuitHeader/ItineraryCircuitHeader.astro";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } =
@@ -89,7 +90,10 @@ const cityBasePanels = bases.map((base) => {
   });
   return { ...base, editorialItems: [...(city ? [city] : []), ...localItems], regions };
 });
-const circuitPlaceIds = new Set((circuit?.places ?? []).map((place) => place.id));
+const basePlaceIds = new Set(bases.flatMap((base) => base.places.map((place) => place.id)));
+const circuitPlaceIds = new Set(
+  (circuit?.places ?? []).map((place) => place.id).filter((placeId) => !basePlaceIds.has(placeId)),
+);
 const placeBelongsToCircuit = (placeId: string) =>
   circuitPlaceIds.has(placeId) || circuitPlaceIds.has(placesById.get(placeId)?.parent?.id ?? "");
 const circuitEditorialItems = editorialItems.filter(
@@ -180,8 +184,9 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
     kind: isCircuit ? ("circuit" as const) : ("base" as const),
     id: group.id,
     title: group.title,
-    meta: isCircuit ? "5 dias · 4 noites" : `${group.overnightCount ?? 0} noites`,
-    description: group.notes,
+    meta: isCircuit ? group.durationLabel : `${group.overnightCount ?? 0} noites`,
+    description: isCircuit ? group.description : group.notes,
+    breadcrumb: isCircuit ? group.routeLabel : undefined,
     icon: isCircuit ? "🧭" : (routeIconByCity[group.title] ?? "📍"),
     image: routeImage
       ? {
@@ -579,20 +584,15 @@ const cultureSafetyTopics = domainRecords
                     data-tab-panel="atlas-sahara"
                     aria-labelledby="city-base-tab-atlas-sahara"
                   >
-                    <header class="trip-city-chapter">
-                      <div class="trip-city-chapter__topline">
-                        <p class="trip-city-chapter__eyebrow">Circuito itinerante</p>
-                        <span class="trip-city-chapter__nights">
-                          {circuit.durationLabel ?? "Duração a confirmar"}
-                        </span>
-                      </div>
-                      <div class="trip-city-chapter__identity">
-                        <div class="trip-city-chapter__copy">
-                          <h3>{circuit.title}</h3>
-                          <p>{circuit.description ?? circuit.notes}</p>
-                        </div>
-                      </div>
-                    </header>
+                    <ItineraryCircuitHeader
+                      id={circuit.id}
+                      sequence={2}
+                      title={circuit.title}
+                      durationLabel={circuit.durationLabel}
+                      overnightCount={circuit.overnightCount}
+                      description={circuit.description}
+                      routeLabel={circuit.routeLabel}
+                    />
                     {circuitEditorialItems.length > 0 && (
                       <div data-testid="circuit-editorial-content">
                         <EditorialSections
