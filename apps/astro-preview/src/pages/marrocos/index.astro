@@ -267,7 +267,9 @@ const transportOptionGroups = domainRecords
         );
       return {
         id: String(option.id),
-        mode: ({ train: "Trem", bus: "Ônibus" } as Record<string, string>)[String(option.mode)] ?? String(option.mode),
+        mode:
+          ({ train: "Trem", bus: "Ônibus" } as Record<string, string>)[String(option.mode)] ??
+          String(option.mode),
         modeCode: String(option.mode),
         status: String(option.status) as
           | "preferred"
@@ -350,7 +352,8 @@ const cultureSafetyTopics = domainRecords
     checkedAt: typeof record.verification_date === "string" ? record.verification_date : undefined,
     sourceStatus:
       typeof record.source_status === "string"
-        ? (record.source_status as "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable")
+        ? (record.source_status as
+            "current" | "needs_reconfirmation" | "expired" | "superseded" | "unavailable")
         : undefined,
     reconfirmation: typeof record.reconfirmation === "string" ? record.reconfirmation : undefined,
   }));
