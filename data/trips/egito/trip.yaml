@@ -58,7 +58,7 @@ records:
     from: *a2
     to: *a3
     overnights: 3
-    notes: "Alternativas entre Aswan e Luxor: trem diurno direto ou transfer rodoviário organizado; a opção com paradas pode seguir via Kom Ombo e Edfu. Modalidade ainda não selecionada; comparar duração porta a porta, custo e conforto antes de decidir."
+    notes: "Preferência de planejamento: transfer privado rodoviário Aswan → Kom Ombo → Edfu → Luxor, com retirada na hospedagem, bagagem no veículo e desembarque na hospedagem em Luxor. Estimativa de 7–9 horas incluindo visitas; não programar atração com horário rígido na chegada. Sugestão, não contratação; confirmar cotação, guia, ingressos, permissões e horários."
   - id: egypt-2027:route-stage:03
     type: RouteStage
     sequence: 3
@@ -224,14 +224,14 @@ records:
     overnight_place: *a3
     kind: transit
     title: Aswan → Luxor
-    summary: Chegada à hospedagem em Luxor; não programar atração com horário rígido na chegada.
+    summary: "Transfer privado rodoviário preferido no planejamento, com retirada na hospedagem em Aswan e paradas em Kom Ombo e Edfu antes do desembarque na hospedagem em Luxor. Estimativa preliminar de 7–9 horas incluindo visitas. Não programar atração com horário rígido na chegada; confirmar serviço, guia, ingressos, permissões, horários e cotação antes da viagem."
     entries:
       - sequence: 1
         item_ref:
           scope: trip
           type: Activity
           id: egypt-2027:activity:day-11
-    notes: Alternativas de transporte ainda em avaliação.
+    notes: Preferência registrada como sugestão; não há operador selecionado nem contratação.
   - id: egypt-2027:day:12
     type: DayPlan
     day_number: 12
