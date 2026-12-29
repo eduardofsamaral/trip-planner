@@ -1,0 +1,292 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trip-planner.local/schemas/domain/visa-requirement.schema.json",
+  "title": "VisaRequirement",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "destination",
+    "nationality",
+    "requirement_state",
+    "visa_type",
+    "purpose",
+    "entry_count",
+    "application",
+    "evidence_refs",
+    "verification_date",
+    "reconfirmation"
+  ],
+  "properties": {
+    "id": {
+      "$ref": "../common/id.schema.json"
+    },
+    "type": {
+      "const": "VisaRequirement"
+    },
+    "destination": {
+      "$ref": "../common/reference.schema.json"
+    },
+    "nationality": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "country_code",
+        "label"
+      ],
+      "properties": {
+        "country_code": {
+          "type": "string",
+          "pattern": "^[A-Z]{2}$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "requirement_state": {
+      "enum": [
+        "required",
+        "exempt",
+        "conditional",
+        "unconfirmed"
+      ]
+    },
+    "visa_type": {
+      "enum": [
+        "visa",
+        "e_visa",
+        "visa_on_arrival",
+        "visa_free",
+        "transit_visa",
+        "other"
+      ]
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "entry_count": {
+      "enum": [
+        "single",
+        "multiple",
+        "not_applicable",
+        "unconfirmed"
+      ]
+    },
+    "eligibility": {
+      "type": "string"
+    },
+    "application": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "modality": {
+          "enum": [
+            "online",
+            "consulate",
+            "visa_centre",
+            "on_arrival",
+            "not_applicable",
+            "unconfirmed"
+          ]
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "label": {
+          "type": "string"
+        }
+      }
+    },
+    "cost": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "amount",
+        "currency",
+        "unit"
+      ],
+      "properties": {
+        "amount": {
+          "type": "number",
+          "minimum": 0
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "basis": {
+          "type": "string"
+        }
+      }
+    },
+    "processing_time": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "minimum_days": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "maximum_days": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "note": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "estimate",
+            "unconfirmed"
+          ]
+        }
+      }
+    },
+    "validity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "valid_for": {
+          "type": "string"
+        },
+        "maximum_stay": {
+          "type": "string"
+        },
+        "passport_validity": {
+          "type": "string"
+        },
+        "stay": {
+          "type": "string"
+        }
+      }
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "evidence_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scope",
+          "type",
+          "id"
+        ],
+        "properties": {
+          "scope": {
+            "enum": [
+              "shared",
+              "trip"
+            ]
+          },
+          "type": {
+            "const": "Evidence"
+          },
+          "id": {
+            "$ref": "../common/id.schema.json"
+          }
+        }
+      }
+    },
+    "verification_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "reconfirmation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "connection_rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "country",
+          "requirement_state"
+        ],
+        "properties": {
+          "country": {
+            "type": "string",
+            "minLength": 1
+          },
+          "requirement_state": {
+            "enum": [
+              "required",
+              "exempt",
+              "conditional",
+              "unconfirmed"
+            ]
+          },
+          "note": {
+            "type": "string"
+          },
+          "evidence_refs": {
+            "type": "array",
+            "items": {
+              "$ref": "../common/reference.schema.json"
+            }
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "requirement_state": {
+            "const": "exempt"
+          }
+        },
+        "required": [
+          "requirement_state"
+        ]
+      },
+      "then": {
+        "properties": {
+          "visa_type": {
+            "const": "visa_free"
+          },
+          "entry_count": {
+            "const": "not_applicable"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "requirement_state": {
+            "const": "required"
+          }
+        },
+        "required": [
+          "requirement_state"
+        ]
+      },
+      "then": {
+        "required": [
+          "application",
+          "evidence_refs"
+        ]
+      }
+    }
+  ]
+}

@@ -1,6 +1,46 @@
 schema_version: 0.1.0
 trip_id: egypt-2027
 records:
+  - id: egypt-2027:visa-requirement:entry
+    type: VisaRequirement
+    destination:
+      scope: shared
+      type: Place
+      id: place:country:egypt
+    nationality:
+      country_code: BR
+      label: Brasileira
+    requirement_state: required
+    visa_type: e_visa
+    purpose: tourism
+    entry_count: single
+    eligibility: Brasileiros constam entre as nacionalidades elegíveis para solicitação eletrônica de e-Visa; a elegibilidade individual depende da análise oficial.
+    application:
+      modality: online
+      url: https://visa2egypt.gov.eg/
+      label: Solicitar e consultar o e-Visa no portal oficial
+    cost:
+      amount: 30
+      currency: USD
+      unit: por pessoa
+      basis: entrada única para turismo
+    processing_time:
+      note: Prazo de processamento não confirmado na evidência registrada; consultar o portal antes da solicitação.
+      status: unconfirmed
+    validity:
+      passport_validity: Passaporte válido por pelo menos seis meses na chegada.
+      stay: Permanência autorizada deve ser confirmada no e-Visa emitido e nas regras vigentes.
+    documents:
+      - Passaporte válido por pelo menos seis meses na chegada
+      - e-Visa emitido e impresso
+      - Itinerário da viagem
+      - Dados da hospedagem
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:egypt-evisa-brazilian-tourism
+    verification_date: "2026-12-27"
+    reconfirmation: Reconfirmar elegibilidade, tarifa, documentos, prazo de processamento, validade e permanência no portal oficial antes de solicitar e antes do embarque. A emissão não garante admissão na fronteira.
   - id: egypt-2027:emergency-contact:police
     type: EmergencyContact
     service_type: police

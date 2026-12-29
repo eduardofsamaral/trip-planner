@@ -355,3 +355,8 @@ O campo `role` utilizado pelo `trip/city-chapter.html` no cabeçalho de cidade-b
 - operator e distance_km não são inferidos a partir de nomes de empresas, terminais, rotas ou fontes narrativas. Só preencher quando houver dado estruturado sustentado.
 - RouteStage mantém a sequência geográfica e o contexto do trecho; TransportLeg é associado por correspondência exata das referências from/to. Não associar apenas pela posição de arrays ou semelhança textual.
 - Alternativas não selecionadas não devem ser modeladas como TransportLeg operacional. Usar uma estrutura de opções de comparação própria e TransportComparison quando houver dados comparáveis; até lá, preservar a nota de avaliação sem escolher uma opção.
+
+
+## VisaRequirement — dados de domínio para VisaCard
+
+`VisaRequirement` é o registro estruturado que alimenta o `VisaCard`. `requirement_state` descreve exclusivamente a exigência para uma nacionalidade e destino; não representa elegibilidade individual, solicitação, emissão ou admissão fronteiriça. Nacionalidade, destino, finalidade e número de entradas são explícitos. `application` descreve modalidade e canal oficial. Custos registram quantidade, moeda ISO e unidade; prazos são classificados como confirmados, estimados ou não confirmados. Validade do passaporte e permanência são campos distintos, documentos são itens individuais, e `evidence_refs` aponta para fontes datadas. Evidências não vigentes exigem reconfirmação no card. Regras de conexão podem ser registradas por país quando fizerem parte do itinerário e devem ter Evidence própria. Não há valores inferidos para campos ausentes.
