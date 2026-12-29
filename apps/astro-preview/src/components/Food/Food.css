@@ -966,7 +966,7 @@
   line-height: var(--ds-semantic-line-height-compact);
 }
 
- .food-carousel .food-card--dish > .food-card__body {
+.food-carousel .food-card--dish > .food-card__body {
   display: flex;
   flex-direction: column;
   min-width: 0;
