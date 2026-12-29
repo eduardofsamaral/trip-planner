@@ -90,6 +90,31 @@ describe("JSON Schema validation with Ajv 2020-12", () => {
     expect(validate?.({ ...transferWithStops, evidence_refs: undefined })).toBe(false);
     expect(validate?.({ ...transferWithStops, duration_with_stops_max_minutes: undefined })).toBe(false);
     expect(validate?.({ ...transferWithStops, intermediate_stops: [{ name: "Edfu" }] })).toBe(false);
+    const plannedCircuitTransfer = {
+      ...transferWithStops,
+      booking_status: "not_booked",
+      pickup: "Retirada na hospedagem em Aswan.",
+      dropoff: "Desembarque na hospedagem em Luxor.",
+      luggage_policy: "A bagagem acompanha os viajantes durante as visitas.",
+      confirmation_checklist: ["Confirmar motorista e veículo."],
+      intermediate_stops: [
+        {
+          name: "Kom Ombo",
+          sequence: 1,
+          visit_group_ref: { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:kom-ombo" },
+          purpose: "Visita ao templo duplo.",
+        },
+        {
+          name: "Edfu",
+          sequence: 2,
+          visit_group_ref: { scope: "trip", type: "VisitGroup", id: "egypt:visit-group:edfu" },
+          purpose: "Visita ao Templo de Hórus.",
+        },
+      ],
+    };
+    expect(validate?.(plannedCircuitTransfer)).toBe(true);
+    expect(validate?.({ ...plannedCircuitTransfer, booking_status: "reserved" })).toBe(false);
+    expect(validate?.({ ...plannedCircuitTransfer, confirmation_checklist: [] })).toBe(false);
   });
 
   it("validates distinct global shared and trip-scoped envelopes", () => {

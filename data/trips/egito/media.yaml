@@ -583,3 +583,50 @@ records:
     caption: Estátua colossal de Ramsés II no museu a céu aberto de Mênfis
     alt: Estátua colossal de Ramsés II no museu a céu aberto de Mênfis, em Mit Rahina
     visibility: public
+
+  - id: egypt-2027:media-asset:kom-ombo-temple
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Kom_Ombo,_Egypt.jpg?width=1200
+    media_type: image
+    credit: Carole Raddato · CC BY-SA 2.0
+    license: CC BY-SA 2.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Temple_of_Kom_Ombo,_Egypt.jpg
+    alt_default: Colunatas e fachada do Templo de Kom Ombo às margens do Nilo
+  - id: egypt-2027:media-usage:kom-ombo-temple
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: egypt-2027:media-asset:kom-ombo-temple
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:kom-ombo-temple
+    role: hero
+    position: 0
+    caption: Templo de Kom Ombo · Carole Raddato, CC BY-SA 2.0
+    alt: Colunatas e fachada do Templo de Kom Ombo às margens do Nilo
+    visibility: public
+  - id: egypt-2027:media-asset:edfu-temple
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Temple_of_Horus_-_Edfu,_Egypt_%284058791100%29.jpg?width=1200
+    media_type: image
+    credit: David Berkowitz · CC BY 2.0
+    license: CC BY 2.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Temple_of_Horus_-_Edfu,_Egypt_(4058791100).jpg
+    alt_default: Fachada monumental e colunas do Templo de Hórus em Edfu
+  - id: egypt-2027:media-usage:edfu-temple
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: egypt-2027:media-asset:edfu-temple
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:edfu-temple
+    role: hero
+    position: 0
+    caption: Templo de Hórus em Edfu · David Berkowitz, CC BY 2.0
+    alt: Fachada monumental e colunas do Templo de Hórus em Edfu
+    visibility: public

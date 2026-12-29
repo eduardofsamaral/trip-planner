@@ -1,0 +1,168 @@
+.itinerary-circuit {
+  display: grid;
+  gap: var(--ds-semantic-space-xl);
+  margin-block: var(--ds-semantic-space-lg);
+}
+.circuit-route-path {
+  display: grid;
+  gap: var(--ds-semantic-space-md);
+  padding: var(--ds-semantic-space-lg);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-lg);
+  background: var(--ds-semantic-color-surface-soft);
+}
+.circuit-route-path__heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--ds-semantic-space-md);
+}
+.circuit-route-path__heading > div {
+  display: grid;
+  gap: var(--ds-semantic-space-2xs);
+}
+.circuit-route-path__eyebrow,
+.itinerary-circuit__eyebrow {
+  margin: 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-bold);
+  text-transform: uppercase;
+}
+.circuit-route-path__heading h4,
+.itinerary-circuit__stops h4 {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-heading-card);
+}
+.circuit-route-path__heading > span {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  text-align: end;
+}
+.circuit-route-path__nodes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  gap: var(--ds-semantic-space-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.circuit-route-path__node {
+  position: relative;
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: var(--ds-semantic-space-xs);
+  min-width: 0;
+  padding: var(--ds-semantic-space-sm);
+  text-align: center;
+}
+.circuit-route-path__node:not(:last-child)::after {
+  position: absolute;
+  z-index: 0;
+  top: var(--ds-semantic-space-md);
+  left: calc(50% + var(--ds-semantic-space-md));
+  width: calc(100% - var(--ds-semantic-space-md));
+  height: var(--ds-semantic-border-width-strong);
+  background: var(--ds-semantic-color-border-strong);
+  content: "";
+}
+.circuit-route-path__number {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: var(--ds-semantic-space-xl);
+  height: var(--ds-semantic-space-xl);
+  border: var(--ds-semantic-border-width-strong) solid var(--ds-semantic-color-border-strong);
+  border-radius: var(--ds-semantic-radius-pill);
+  background: var(--ds-semantic-color-surface-card);
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-bold);
+}
+.circuit-route-path__node--stop .circuit-route-path__number {
+  background: var(--ds-semantic-color-surface-card);
+  border-color: var(--ds-semantic-color-border-strong);
+}
+.circuit-route-path__node strong {
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.circuit-route-path__node small {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.itinerary-circuit__stops {
+  display: grid;
+  gap: var(--ds-semantic-space-md);
+}
+.itinerary-circuit__stops > header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--ds-semantic-space-md);
+}
+.itinerary-circuit__stops > header > div {
+  display: grid;
+  gap: var(--ds-semantic-space-2xs);
+}
+.itinerary-circuit__stops > header > p {
+  margin: 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+  text-align: end;
+}
+.itinerary-circuit__stop-list {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: var(--ds-semantic-space-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (max-width: 900px) {
+  .circuit-route-path__heading,
+  .itinerary-circuit__stops > header {
+    display: grid;
+    align-items: start;
+  }
+  .circuit-route-path__heading > span,
+  .itinerary-circuit__stops > header > p {
+    text-align: start;
+  }
+}
+@media (max-width: 760px) {
+  .circuit-route-path__nodes {
+    grid-template-columns: minmax(0,1fr);
+    gap: var(--ds-semantic-space-xs);
+  }
+  .circuit-route-path__node {
+    grid-template-columns: auto minmax(0,1fr);
+    grid-template-rows: auto auto;
+    align-items: center;
+    justify-items: start;
+    text-align: start;
+  }
+  .circuit-route-path__node:not(:last-child)::after {
+    top: auto;
+    bottom: calc(-1 * var(--ds-semantic-space-sm));
+    left: var(--ds-semantic-space-md);
+    width: var(--ds-semantic-border-width-strong);
+    height: var(--ds-semantic-space-md);
+  }
+  .circuit-route-path__number {
+    grid-row: 1 / span 2;
+  }
+  .circuit-route-path__node strong,
+  .circuit-route-path__node small {
+    grid-column: 2;
+  }
+  .itinerary-circuit__stop-list {
+    grid-template-columns: minmax(0,1fr);
+  }
+}

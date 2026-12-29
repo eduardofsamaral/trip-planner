@@ -523,3 +523,27 @@
 .experience-card--image-first {
   padding-block-start: 0;
 }
+
+.experience-card__sources {
+  display: grid;
+  gap: var(--ds-semantic-space-xs);
+  margin: 0;
+  padding-inline-start: var(--ds-semantic-space-lg);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.experience-card__sources a {
+  color: var(--ds-semantic-color-text-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--ds-semantic-color-border-strong);
+  text-underline-offset: var(--ds-semantic-space-2xs);
+}
+.experience-card__sources strong {
+  color: var(--ds-semantic-color-text-primary);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+}
+
+.experience-card__title:is(h5) {
+  font-size: var(--ds-semantic-font-size-heading-card);
+}
