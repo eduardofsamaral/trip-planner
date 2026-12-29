@@ -100,7 +100,7 @@ records:
       scope: shared
       type: Place
       id: place:attraction:saqqara-necropolis
-    claim: O Ministério publica EGP 600 para a entrada geral de Saqqara e EGP 1.400 para o bilhete inclusivo, que abrange o sítio, Museu Imhotep e tumbas especificadas. A plataforma oficial de ingressos apresenta a entrada geral por EGP 600.
+    claim: O Ministério publica EGP 600 para a entrada geral de Saqqara e EGP 1.400 para o bilhete inclusivo, que abrange o sítio, Museu Imhotep e tumbas especificadas; para estudante estrangeiro, EGP 300 e EGP 700, respectivamente. A bilheteria oficial também lista estacionamento de carro/táxi por EGP 25 por veículo.
     status: needs_reconfirmation
     certainty: fact
     observed_at: 2026-12-29T00:00:00Z
@@ -583,10 +583,23 @@ records:
       type: Place
       id: place:attraction:memphis-mit-rahina
     claim: Memphis, junto à atual Mit Rahina, foi capital do Egito durante os primeiros períodos dinásticos e o Reino Antigo e permaneceu importante por milênios como centro político e religioso, especialmente ligado ao culto de Ptah. O sítio arqueológico visitável de Mit Rahina é distinto da necrópole de Saqqara.
-    status: verified
+    status: current
     certainty: fact
     observed_at: 2026-12-29T00:00:00Z
     sources:
       - https://egymonuments.gov.eg/en/world-heritage/memphis-and-its-necropolis/
       - https://whc.unesco.org/en/list/86/
     notes: Contexto patrimonial consultado no Ministério egípcio e na UNESCO. As duas localidades pertencem ao conjunto patrimonial de Memphis e sua necrópole, mas são sítios visitáveis distintos.
+  - id: egypt-2027:evidence:saqqara-historical-context
+    type: Evidence
+    subject:
+      scope: shared
+      type: Place
+      id: place:attraction:saqqara-necropolis
+    claim: Saqqara é uma extensa necrópole ao sul do Cairo, com a pirâmide escalonada de Djoser, associada a Imhotep, e túmulos de diferentes períodos, incluindo estruturas do Reino Antigo.
+    status: current
+    certainty: fact
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://egymonuments.gov.eg/archaeological-sites/saqqara/
+    notes: Descrição histórica e patrimonial consultada no portal do Ministério egípcio.

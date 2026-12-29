@@ -75,6 +75,9 @@ records:
         id: egypt-2027:budget:khufu-pyramid-admission
       - scope: trip
         type: BudgetItem
+        id: egypt-2027:budget:saqqara-parking
+      - scope: trip
+        type: BudgetItem
         id: egypt-2027:budget:memphis-parking
       - scope: trip
         type: BudgetItem
@@ -616,3 +619,21 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:memphis-admission-hours
+  - id: egypt-2027:budget:saqqara-parking
+    type: BudgetItem
+    label: Saqqara · estacionamento de carro/táxi · por veículo
+    amount_min: 25
+    amount_max: 25
+    currency: EGP
+    cost_scope: per_group
+    quantity: 1
+    certainty: fact
+    category: other_expenses
+    related_entity:
+      scope: shared
+      type: Place
+      id: place:attraction:saqqara-necropolis
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:saqqara-admission

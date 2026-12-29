@@ -242,6 +242,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(saqqaraCard.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Ramadan: horário reduzido");
   await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 600 · geral");
   await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("inclusivo: EGP 1400");
+  await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("Estacionamento: EGP 25");
   await expect(memphisCard.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("09h–15h");
   await expect(memphisCard.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 200");
   await expect(memphisCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("Estacionamento: EGP 25");

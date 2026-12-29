@@ -25,6 +25,9 @@ records:
       - scope: trip
         type: Evidence
         id: egypt-2027:evidence:saqqara-hours
+      - scope: trip
+        type: Evidence
+        id: egypt-2027:evidence:saqqara-historical-context
     typical_visit_duration:
       minimum: 3
       maximum: 4
@@ -38,6 +41,9 @@ records:
       - scope: trip
         type: BudgetItem
         id: egypt-2027:budget:saqqara-inclusive-admission
+      - scope: trip
+        type: BudgetItem
+        id: egypt-2027:budget:saqqara-parking
     sections:
       observation: "O complexo da pirâmide escalonada de Djoser é o núcleo visual da visita. Observar os pátios, a arquitetura funerária, os relevos e a relação entre os diferentes setores da necrópole. O Museu Imhotep e as tumbas adicionais dependem do bilhete e da operação do dia."
       experience:
@@ -45,8 +51,8 @@ records:
         - "O percurso inclui áreas abertas, caminhada sobre terreno irregular e trechos com pouca sombra."
         - "A Pirâmide de Djoser é o principal destaque, mas a abertura de tumbas e espaços específicos pode variar. Confirmar no acesso quais áreas estão incluídas no ingresso adquirido."
       access_and_cost:
-        access: "Para adulto estrangeiro, a bilheteria oficial apresenta entrada geral por EGP 600 e opção inclusiva por EGP 1.400. A opção inclusiva amplia o escopo para o Museu Imhotep e tumbas especificadas; não presumir que todo o sítio ou todas as tumbas estejam abertas."
-        notes: "Referências tarifárias consultadas em 29/12/2026. O bilhete geral e o inclusivo são opções distintas; a visita conjunta a Mênfis exige ingresso separado para aquele sítio. Confirmar o conteúdo dos bilhetes e os preços no checkout oficial."
+        access: "Para adulto estrangeiro, a bilheteria oficial apresenta entrada geral por EGP 600 e opção inclusiva por EGP 1.400; para estudante estrangeiro, EGP 300 e EGP 700, respectivamente. A opção inclusiva amplia o escopo para o Museu Imhotep e tumbas especificadas; não presumir que todo o sítio ou todas as tumbas estejam abertas."
+        notes: "Referências tarifárias consultadas em 29/12/2026. O bilhete geral e o inclusivo são opções distintas; a visita conjunta a Mênfis exige ingresso separado para aquele sítio. Estacionamento de carro/táxi: EGP 25 por veículo, cobrado à parte. Confirmar o conteúdo dos bilhetes e os preços no checkout oficial."
       opening_hours: "Saqqara: 08h–16h diariamente; durante o Ramadan, a plataforma oficial informa última entrada às 15h30."
       precautions:
         - "Levar água, proteção solar e calçado firme. A necrópole é extensa, com áreas expostas e terreno irregular."
@@ -68,7 +74,7 @@ Reserve cerca de 3–4 horas no local. Comece pelo complexo de Djoser e priorize
 
 ## Acesso e custo
 
-A bilheteria oficial apresenta entrada geral para adulto estrangeiro por EGP 600 e bilhete inclusivo por EGP 1.400. São opções distintas, e a abrangência do bilhete inclusivo deve ser conferida no checkout. A entrada de Mênfis não está incluída.
+A bilheteria oficial apresenta entrada geral para adulto estrangeiro por EGP 600 e bilhete inclusivo por EGP 1.400; para estudante estrangeiro, EGP 300 e EGP 700. São opções distintas, e a abrangência do bilhete inclusivo deve ser conferida no checkout. Estacionamento de carro/táxi: EGP 25 por veículo. A entrada de Mênfis não está incluída.
 
 ## Horários
 

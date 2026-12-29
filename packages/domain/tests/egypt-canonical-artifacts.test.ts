@@ -117,9 +117,9 @@ describe("Egypt committed canonical artifacts", () => {
       ...((summary.included_item_refs as Array<{ id: string }>).map((reference) => reference.id)),
       ...((summary.optional_item_refs as Array<{ id: string }>).map((reference) => reference.id)),
     ];
-    expect(publishedBudgetIds).toHaveLength(25);
-    expect(new Set(publishedBudgetIds).size).toBe(25);
-    expect(budgetItems.filter((record) => publishedBudgetIds.includes(record.id))).toHaveLength(25);
+    expect(publishedBudgetIds).toHaveLength(26);
+    expect(new Set(publishedBudgetIds).size).toBe(26);
+    expect(budgetItems.filter((record) => publishedBudgetIds.includes(record.id))).toHaveLength(26);
     expect(budgetItems.some((record) => record.category === "trip_total")).toBe(false);
     const includedItems = budgetItems.filter((record) =>
       (summary.included_item_refs as Array<{ id: string }>).some((reference) => reference.id === record.id),

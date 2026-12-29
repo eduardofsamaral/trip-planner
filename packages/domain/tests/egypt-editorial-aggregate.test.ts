@@ -640,13 +640,21 @@ describe("Egypt typed editorial aggregate", () => {
     expect(find("egypt-2027:budget:saqqara-general-admission")).toMatchObject({ amount_min: 600, currency: "EGP", certainty: "fact" });
     expect(find("egypt-2027:budget:saqqara-inclusive-admission")).toMatchObject({ amount_min: 1400, currency: "EGP", certainty: "fact" });
     expect(find("egypt-2027:budget:memphis-admission")).toMatchObject({ amount_min: 200, currency: "EGP", certainty: "fact" });
+    expect(find("egypt-2027:budget:saqqara-parking")).toMatchObject({
+      type: "BudgetItem", amount_min: 25, amount_max: 25, currency: "EGP",
+      cost_scope: "per_group", quantity: 1, certainty: "fact",
+      related_entity: { scope: "shared", type: "Place", id: "place:attraction:saqqara-necropolis" },
+    });
     expect(find("egypt-2027:budget:memphis-parking")).toMatchObject({
       type: "BudgetItem", amount_min: 25, amount_max: 25, currency: "EGP",
       cost_scope: "per_group", quantity: 1, certainty: "fact",
       related_entity: { scope: "shared", type: "Place", id: "place:attraction:memphis-mit-rahina" },
     });
+    expect(find("egypt-2027:evidence:saqqara-historical-context")).toMatchObject({
+      type: "Evidence", status: "current", certainty: "fact",
+    });
     expect(find("egypt-2027:evidence:memphis-historical-context")).toMatchObject({
-      type: "Evidence", status: "verified", certainty: "fact",
+      type: "Evidence", status: "current", certainty: "fact",
     });
     expect(find("egypt-2027:budget:abu-simbel-admission")).toMatchObject({ amount_min: 822, currency: "EGP", certainty: "fact" });
     expect(find("egypt-2027:budget:hatshepsut-temple-admission")).toMatchObject({ amount_min: 440, currency: "EGP", certainty: "fact" });
