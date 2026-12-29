@@ -53,11 +53,13 @@
       "enum": [
         "segment",
         "door_to_door"
-      ]
+      ],
+      "deprecated": true,
+      "description": "Campo transitório para interpretar duration_minutes em registros legados; novos registros devem usar segment_duration_minutes e/ou door_to_door_duration_minutes."
     },
     "distance_km": {
       "type": "number",
-      "minimum": 0
+      "exclusiveMinimum": 0
     },
     "operator": {
       "type": "string",
@@ -109,20 +111,12 @@
         "$ref": "../common/reference.schema.json"
       }
     },
-    "operator": {
-      "type": "string",
-      "minLength": 1
-    },
     "segment_duration_minutes": {
       "type": "integer",
       "exclusiveMinimum": 0
     },
     "door_to_door_duration_minutes": {
       "type": "integer",
-      "exclusiveMinimum": 0
-    },
-    "distance_km": {
-      "type": "number",
       "exclusiveMinimum": 0
     },
     "operational_alert": {
@@ -136,14 +130,6 @@
       "items": {
         "$ref": "../common/reference.schema.json"
       }
-    },
-    "duration_scope": {
-      "enum": [
-        "segment",
-        "door_to_door"
-      ],
-      "deprecated": true,
-      "description": "Campo transitório para interpretar duration_minutes em registros legados; novos registros devem usar segment_duration_minutes e/ou door_to_door_duration_minutes."
     },
     "distance_basis": {
       "enum": [
