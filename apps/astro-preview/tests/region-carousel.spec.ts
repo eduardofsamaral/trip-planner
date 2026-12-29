@@ -16,10 +16,36 @@ test.describe("RegionSection carousel", () => {
     await expect(next).toBeVisible();
     await expect(next).toBeEnabled();
 
-    const before = await viewport.evaluate((element) => element.scrollLeft);
-    await next.click();
-    await expect.poll(() => viewport.evaluate((element) => element.scrollLeft)).toBeGreaterThan(before);
-    await expect(section.getByRole("button", { name: "Região anterior" })).toBeEnabled();
+    const previous = section.getByRole("button", { name: "Região anterior" });
+    const viewportBounds = await viewport.boundingBox();
+    expect(viewportBounds).not.toBeNull();
+
+    for (let index = 1; index < 5; index += 1) {
+      const before = await viewport.evaluate((element) => element.scrollLeft);
+      await next.click();
+      await expect.poll(() => viewport.evaluate((element) => element.scrollLeft)).toBeGreaterThan(before);
+      const visibleCard = cards.nth(index);
+      await expect.poll(async () => {
+        const bounds = await visibleCard.boundingBox();
+        return bounds !== null &&
+          bounds.x >= viewportBounds!.x - 1 &&
+          bounds.x + bounds.width <= viewportBounds!.x + viewportBounds!.width + 1;
+      }).toBe(true);
+      await expect(previous).toBeEnabled();
+    }
+
+    await expect(next).toBeDisabled();
+    for (let index = 3; index >= 0; index -= 1) {
+      await previous.click();
+      const visibleCard = cards.nth(index);
+      await expect.poll(async () => {
+        const bounds = await visibleCard.boundingBox();
+        return bounds !== null &&
+          bounds.x >= viewportBounds!.x - 1 &&
+          bounds.x + bounds.width <= viewportBounds!.x + viewportBounds!.width + 1;
+      }).toBe(true);
+    }
+    await expect(previous).toBeDisabled();
   });
 
   test("keeps a swipeable card preview on mobile without overflowing the page", async ({ page }) => {
