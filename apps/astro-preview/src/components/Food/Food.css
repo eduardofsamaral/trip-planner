@@ -317,7 +317,7 @@
 }
 .food-card--dish .food-card__details {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--ds-semantic-space-xs);
+  gap: var(--ds-semantic-space-lg);
   margin: var(--ds-semantic-space-2xs) 0 var(--ds-semantic-space-sm);
 }
 .food-card--dish .food-card__details .food-card__detail {
@@ -766,7 +766,7 @@
 
 .food-card--dish .food-card__details {
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--ds-semantic-space-xs);
+  gap: var(--ds-semantic-space-lg);
   margin: var(--ds-semantic-space-2xs) 0 var(--ds-semantic-space-sm);
 }
 
