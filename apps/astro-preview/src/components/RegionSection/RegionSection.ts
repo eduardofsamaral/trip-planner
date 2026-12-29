@@ -19,7 +19,7 @@ document.querySelectorAll<HTMLElement>('[data-testid="region-carousel"]').forEac
     const max = viewport.scrollWidth - viewport.clientWidth;
     previous.disabled = viewport.scrollLeft <= 1;
     next.disabled = viewport.scrollLeft >= max - 1;
-    controls.classList.toggle("is-scrollable", max > 1);
+    controls?.classList.toggle("is-scrollable", max > 1);
   };
 
   previous.addEventListener("click", () => {
