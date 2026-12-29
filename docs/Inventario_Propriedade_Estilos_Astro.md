@@ -15,7 +15,7 @@ A coexistência com Jekyll/Liquid é intencional durante a migração: arquivos 
 |---|---:|---|---|
 | `styles/global.css` | 1.668 caracteres; 11 grupos de seletores | Imports, fonte Manrope, reset/box-sizing, base de html/body, links, foco, controles, imagens, headings e seleção | Permanecer como entrada global mínima; remover imports de estilos de componentes após migração |
 | `styles/design-tokens.generated.css` | Gerada por `scripts/extract-design-tokens.mjs` antes de check/build/dev | Tokens derivados do bloco `:root` de `assets/main.scss`; não é artefato versionado na árvore consultada | Continuar global, com geração determinística; não duplicar tokens em folhas locais |
-| `styles/editorial-contracts.css` | 11.600 caracteres após a remoção do lote 9.36 | Contratos visuais compartilhados, regras editoriais e estilos legados ainda não classificados | Decompor por propriedade; remover somente famílias sem consumidor Astro comprovado |
+| `styles/editorial-contracts.css` | 11,332 caracteres após a remoção do lote 9.36 | Contratos visuais compartilhados, regras editoriais e estilos legados ainda não classificados | Decompor por propriedade; remover somente famílias sem consumidor Astro comprovado |
 | `styles/preview-components.css` | Removida nesta etapa | Estilos específicos da landing (`.landing`, `.eyebrow`, `h1`, `.link-card`) | [x] Transferidos para `pages/index.css`; a folha deixou de ser importada globalmente e foi removida |
 
 Os números de seletores são uma contagem sintática inicial de blocos de regra, não uma contagem de seletores CSS atômicos: grupos separados por vírgula contam como um bloco. Regras aninhadas, `@media`, pseudo-estados e seletores compostos precisam ser preservados na análise de migração.
@@ -49,6 +49,8 @@ Componentes Astro sem folha própria identificada nesta amostra: `EditorialSecti
 | `.site-header`, `.site-title`, `.site-nav__links`, `.site-footer`, `.footer-*`, `.wrapper` | `BaseLayout.astro` | `layouts/BaseLayout.css` | [x] Extraído das duas folhas globais Astro |
 | `.site-nav .page-link`, `.page-content`, `.page-content > p > img` | Shell do tema Minima/Jekyll; não emitidos pelo `BaseLayout.astro` nem pelas páginas Astro | `assets/main.scss` (legado) | [x] Removidos de `editorial-contracts.css`; preservados no SCSS legado |
 | `.catalog-empty`, `.catalog-empty[hidden]`, `.catalog-note` | `index.md` (homepage/catálogo Jekyll) | `assets/main.scss` (legado) | [x] Auxiliares exclusivos do catálogo; removidos da folha global Astro e preservados no SCSS |
+| `.section-eyebrow` | `_layouts/trip.html`, includes Liquid e `index.md`; sem emissão em arquivos Astro | `assets/main.scss` (legado) | [x] Removido da folha global Astro; preservado para os consumidores Jekyll |
+| `.trip-page--egypt .trip-content` | `_layouts/trip.html`; a página Astro tem `trip-page--egypt`, mas não emite o descendente `.trip-content` | `assets/main.scss` (legado) | [x] Seletor não correspondia ao markup Astro; removido da folha global e preservado no SCSS |
 | `.landing`, `.landing .eyebrow`, `.landing h1`, `.landing .link-card*` | `pages/index.astro` | `pages/index.css` | [x] Folha importada exclusivamente pela página; seletores de título e eyebrow escopados ao landing |
 | `.trip-page`, `.trip-content`, `.trip-gallery*`, `.trip-facts*`, `.trip-route*`, `.trip-map*`, `.trip-city-section`, `.trip-city-navigation`, `.catalog-heading` | `TripPageTemplate.astro` e slots de Egito/Marrocos | `components/TripPageTemplate.css` | [x] Composição migrada; `.trip-page--egypt` permanece como exceção de página e será tratada com o CSS específico do destino |
 | `.experience-card*` | `Attraction.astro` | Attraction | Regras equivalentes já existem em `Attraction.css`; há duplicação/precedência a resolver |
@@ -692,9 +694,10 @@ A galeria editorial passou de markup inline das páginas para componente Astro p
 
 ## 9.36 Remoção dos estilos residuais do shell Minima e dos auxiliares do catálogo Jekyll
 
-- A revisão da folha global encontrou contratos que não haviam sido abrangidos pelo lote de homepage/catálogo: `.site-nav .page-link`, `.page-content`, `.page-content > p > img`, `.catalog-empty`, `.catalog-empty[hidden]` e `.catalog-note`.
+- A revisão da folha global encontrou contratos que não haviam sido abrangidos pelos lotes anteriores: `.site-nav .page-link`, `.page-content`, `.page-content > p > img`, `.catalog-empty`, `.catalog-empty[hidden]`, `.catalog-note`, `.section-eyebrow` e `.trip-page--egypt .trip-content`.
 - `.site-nav .page-link` e `.page-content*` pertencem ao shell/markup padrão do tema Minima/Jekyll; não são emitidos pelo `BaseLayout.astro` nem pelas páginas Astro.
 - `.catalog-empty*` e `.catalog-note` são emitidos exclusivamente por `index.md`, na homepage/catálogo Jekyll.
+- `.section-eyebrow` é usado pelo layout e por includes Jekyll, mas não aparece em arquivos Astro. `.trip-page--egypt .trip-content` pertence ao conteúdo legado: a página Astro do Egito aplica `trip-page--egypt`, porém não renderiza o descendente `.trip-content`.
 - Removidas essas regras de `editorial-contracts.css`, incluindo o ajuste mobile de `.page-content`. Preservados todos os estilos correspondentes em `assets/main.scss`, sem alterar a homepage, o tema, os includes ou o conteúdo legado.
 - Adicionado teste Playwright que varre recursivamente os arquivos Astro, verifica a ausência dos seletores na folha global e no markup Astro, e confirma a preservação no SCSS e a emissão dos auxiliares no índice Jekyll.
 - Nenhum componente, markup, conteúdo editorial, dado, token ou regra de domínio foi alterado.
