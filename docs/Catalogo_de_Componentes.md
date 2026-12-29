@@ -326,7 +326,8 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 - **Relações:** ExcursionOverview complementa mapa e sequência da rota; ExcursionCards fornece o destino de navegação exato do resumo, inclusive quando o painel de origem está inicialmente oculto por abas. Ambos são componentes de apresentação independentes do Egito e reutilizáveis nos demais roteiros Astro.
 
 #### VisitCard — logística de visita
-- **Estado e referência:** migração da API semântica e dos pilotos Egito/Marrocos nesta PR; renderer em `_includes/trip/visit-card.html`.
+- **Estado e referência:** renderer legado em `_includes/trip/visit-card.html`; os pilotos Egito/Marrocos continuam no caminho Liquid até migração editorial própria.
+- **Propriedade CSS:** exclusivamente Liquid, com estilos em `assets/main.scss`; `.visit-card*` e `.trip-visit-chapter*` não pertencem a `editorial-contracts.css` nem possuem consumidor Astro atual.
 - **Finalidade/contexto:** representar logística de excursões e deslocamentos associados a uma visita, sem confundir a ficha logística com um card de atração.
 - **Campos semânticos:** percurso, duração e modalidade de referência são chips nomeados no cabeçalho, junto ao chip de percurso. `duration_label` identifica a dimensão medida e `travel_mode_icon` fornece o ícone da modalidade, sem reutilizar o ícone de percurso. Origem/destino não são indicadores nem campos posicionais. O cabeçalho controla a ordem dos chips.
 - **Subseções e ícones:** route, alternatives, operating_conditions, precautions e itinerary_fit são chaves semânticas fixas. Seus ícones são mapeados por chave, nunca pelo texto do título ou posição, e permanecem distintos dentro do card.
