@@ -278,4 +278,5 @@ test("Astro global tokens have one generated owner", async () => {
     editorialCss
       .split(String.fromCharCode(10))
       .some((line) => line.trim().startsWith("--ds-") || line.trim().startsWith("--theme-map-")),
-  ).toBe(false);});
+  ).toBe(false);
+});
