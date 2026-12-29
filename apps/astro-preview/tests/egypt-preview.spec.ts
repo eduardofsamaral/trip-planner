@@ -831,6 +831,12 @@ test("renders the published culture, etiquette and safety records in preparation
   const sectionHeading = cultureSafety.locator(":scope > .atlas-section-heading");
   await expect(sectionHeading.getByRole("heading", { name: "Cultura, etiqueta e segurança", level: 3 })).toBeVisible();
   await expect(sectionHeading).toContainText("Orientações práticas e alertas contextualizados");
+  const topicIcons = cultureSafety.locator(".astro-culture-topic__icon");
+  await expect(topicIcons).toHaveCount(3);
+  await expect(topicIcons.nth(0)).toHaveAttribute("aria-hidden", "true");
+  await expect(topicIcons.nth(0).locator("svg")).toBeVisible();
+  await expect(topicIcons.nth(1).locator("svg")).toBeVisible();
+  await expect(topicIcons.nth(2).locator("svg")).toBeVisible();
   const ids = await cultureSafety.locator("[data-topic-id]").evaluateAll((nodes) =>
     nodes.map((node) => node.getAttribute("data-topic-id")),
   );
