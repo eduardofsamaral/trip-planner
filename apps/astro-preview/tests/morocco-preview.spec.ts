@@ -80,7 +80,8 @@ test.describe("Morocco Astro preview", () => {
       await expect(circuitPanel.getByTestId("circuit-route-path").locator('[data-route-kind="base"]')).toHaveCount(2);
       await expect(circuitPanel.getByTestId("circuit-route-path").locator('[data-route-kind="stop"]')).toHaveCount(8);
       await expect(circuitPanel.getByTestId("circuit-stop")).toHaveCount(8);
-      await expect(circuitPanel.getByTestId("circuit-stop").filter({ hasText: "Dades" })).toHaveCount(1);
+      await expect(circuitPanel.locator('[data-stop-id="place:region:dades-ouarzazate"]')).toHaveCount(1);
+      await expect(circuitPanel.locator('[data-stop-id="place:other:dades-valley"]')).toHaveCount(1);
       await expect(circuitPanel.getByTestId("circuit-stop").filter({ hasText: "Merzouga" })).toHaveCount(1);
       await expect(circuitPanel.getByTestId("circuit-stop").filter({ hasText: "Midelt" })).toHaveCount(1);
       await expect(circuitPanel.getByTestId("circuit-stop").filter({ hasText: "Marrakech" })).toHaveCount(0);
