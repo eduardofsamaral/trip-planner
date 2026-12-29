@@ -420,7 +420,7 @@
       "id": "stay-regions",
       "title": "Bairros e hospedagem",
       "sequence": 5,
-      "content_type": "StayEditorial",
+      "content_type": "RegionEditorial",
       "units": [
         {
           "id": "stay-region-marrakech",
