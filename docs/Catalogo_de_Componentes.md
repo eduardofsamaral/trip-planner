@@ -155,7 +155,7 @@ As APIs dos componentes de domínio seguem o documento normativo [Contratos Sem�
 
 #### ClassificationBadge — rótulo de classificação
 
-- **Estado e referência:** implementado no Astro em `components/ClassificationBadge/ClassificationBadge.astro` e no renderer legado em `_includes/components/classification-badge.html`; os dois mantêm a mesma API semântica.
+- **Estado e referência:** implementado no Astro em `apps/astro-preview/src/components/ClassificationBadge/ClassificationBadge.astro` e no renderer legado em `_includes/components/classification-badge.html`; os dois mantêm a mesma API semântica.
 - **Responsabilidade:** apresentar um rótulo curto cuja classificação já foi resolvida pelo componente de domínio. Não interpreta estados de domínio, não gera recomendações, não acrescenta complementos e não escolhe a semântica do texto.
 - **API:** `label` obrigatório; `tone` opcional (`neutral`, `positive`, `info`, `warning`, `emphasis`, `muted`); classe contextual opcional (`class` no Liquid, `className` no Astro). Rótulo vazio é omitido; tom ausente ou inválido retorna a `neutral`.
 - **Apresentação:** cápsula compacta, tipografia e espaçamento controlados por tokens, sentence case preservado sem transformação automática, quebra de linha permitida e variantes cromáticas acessíveis. A cor não substitui o rótulo.
