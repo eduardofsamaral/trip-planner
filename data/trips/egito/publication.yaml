@@ -3,7 +3,7 @@ trip_id: egypt-2027
 scope: editorial
 inventory_status: complete
 inventory_note: >-
-  Inventário editorial completo: 44 fichas tipadas reconciliadas (3 cidades, 9 atrações, 6 experiências gastronômicas, 3 restaurantes, 13 regiões e 10 hospedagens e 3 comparativos de transporte local) e quatro documentos narrativos que concluem os blocos PUBLIC-02–05, incluindo três NarrativeBlock para cultura, etiqueta/fotografia e segurança. Os campos remanescentes do front matter de voos internacionais e visto foram preservados em transport.md e preparation.md, com mapeamento de proveniência. A conclusão da migração não significa reserva, escolha de hospedagem, disponibilidade ou confirmação da viagem; dados temporais devem ser reconfirmados.
+  Inventário editorial completo: 47 fichas tipadas reconciliadas (3 cidades, 9 atrações, 6 experiências gastronômicas, 3 restaurantes, 13 regiões, 10 hospedagens e 3 comparativos de transporte local) e quatro documentos narrativos que concluem os blocos PUBLIC-02–05, incluindo três NarrativeBlock para cultura, etiqueta/fotografia e segurança. Os campos remanescentes do front matter de voos internacionais e visto foram preservados em transport.md e preparation.md, com mapeamento de proveniência. A conclusão da migração não significa reserva, escolha de hospedagem, disponibilidade ou confirmação da viagem; dados temporais devem ser reconfirmados.
 sections:
   - id: city-context
     title: Sobre a cidade

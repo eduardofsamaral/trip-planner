@@ -76,7 +76,8 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(parsed.issues).toEqual([]);
     const publication = composePublicationDocument(result.dataset!, parsed.plan!);
     expect(publication.status).toBe("ready");
-    expect(publication.editorialItems).toHaveLength(47);
+    expect(publication.editorialItems).toHaveLength(50);
+    expect(publication.editorialItems.filter((item) => item.type === "NarrativeBlock")).toHaveLength(3);
   });
   it("composes Morocco with its unchanged publication plan", () => {
     const result = load("marrocos", "morocco-2027");
