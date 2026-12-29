@@ -2,7 +2,7 @@
   display: flex;
   flex-direction: column;
   min-width: 0;
-  padding: var(--ds-semantic-space-md);
+  overflow: hidden;
   border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
   border-radius: var(--ds-semantic-radius-lg);
   background: var(--ds-semantic-color-surface-card);
@@ -15,22 +15,44 @@
 
 .astro-region-card__figure {
   overflow: hidden;
-  margin: calc(-1 * var(--ds-semantic-space-md)) calc(-1 * var(--ds-semantic-space-md))
-    var(--ds-semantic-space-md);
-  border-radius: var(--ds-semantic-radius-lg) var(--ds-semantic-radius-lg) 0 0;
+  margin: 0;
   background: var(--ds-semantic-color-surface-soft);
 }
 
 .astro-region-card__figure img {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 7;
-  max-height: 13rem;
+  aspect-ratio: 16 / 5;
+  max-height: 9rem;
   object-fit: cover;
 }
 
 .astro-region-card__figure figcaption {
-  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-sm);
+  padding: var(--ds-semantic-space-2xs) var(--ds-semantic-space-md);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-compact);
+}
+
+.astro-region-card__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  padding: var(--ds-semantic-space-md);
+}
+
+.astro-region-card__eyebrow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--ds-semantic-space-sm);
+  margin-bottom: var(--ds-semantic-space-2xs);
+}
+
+.astro-region-card__area {
+  min-width: 0;
+  margin: 0;
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-xs);
   line-height: var(--ds-semantic-line-height-compact);
@@ -39,7 +61,6 @@
 .astro-region-card__header {
   display: flex;
   align-items: flex-start;
-  justify-content: space-between;
   gap: var(--ds-semantic-space-sm);
 }
 
@@ -51,17 +72,36 @@
   line-height: var(--ds-semantic-line-height-tight);
 }
 
+.astro-region-card__profile {
+  margin: var(--ds-semantic-space-xs) 0 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-semibold);
+}
+
+.astro-region-card__summary {
+  margin: var(--ds-semantic-space-sm) 0 0;
+  padding: var(--ds-semantic-space-sm);
+  border-radius: var(--ds-semantic-radius-md);
+  color: var(--ds-semantic-color-text-primary);
+  background: var(--ds-semantic-color-surface-soft);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}
+
 .astro-region-card__facts {
   display: grid;
-  gap: var(--ds-semantic-space-sm);
-  margin: var(--ds-semantic-space-md) 0 0;
+  gap: 0;
+  margin: var(--ds-semantic-space-sm) 0 0;
 }
 
 .astro-region-card__fact {
   display: grid;
-  grid-template-columns: minmax(6.5rem, 0.34fr) minmax(0, 1fr);
+  grid-template-columns: minmax(5.5rem, 0.3fr) minmax(0, 1fr);
   gap: var(--ds-semantic-space-sm);
   min-width: 0;
+  padding-block: var(--ds-semantic-space-sm);
+  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
 }
 
 .astro-region-card__fact dt {
@@ -84,7 +124,7 @@
 }
 
 .astro-region-card__details {
-  margin-top: var(--ds-semantic-space-md);
+  margin-top: var(--ds-semantic-space-sm);
   padding-top: var(--ds-semantic-space-sm);
   border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
 }
@@ -109,33 +149,13 @@
 }
 
 @media (max-width: 520px) {
-  .astro-region-card__header {
-    flex-direction: column;
+  .astro-region-card__eyebrow {
+    flex-direction: column-reverse;
+    align-items: flex-start;
   }
 
   .astro-region-card__fact {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--ds-semantic-space-2xs);
   }
-}
-
-.astro-region-card__area {
-  margin: 0 0 var(--ds-semantic-space-xs);
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-  line-height: var(--ds-semantic-line-height-compact);
-}
-
-.astro-region-card__profile {
-  margin: var(--ds-semantic-space-xs) 0 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-semibold);
-}
-
-.astro-region-card__summary {
-  margin: var(--ds-semantic-space-sm) 0 0;
-  color: var(--ds-semantic-color-text-primary);
-  font-size: var(--ds-semantic-font-size-sm);
-  line-height: var(--ds-semantic-line-height-body);
 }
