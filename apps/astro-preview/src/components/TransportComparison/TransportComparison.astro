@@ -1,6 +1,5 @@
 ---
 import "./TransportComparison.css";
-
 type TransportStatus =
   | "preferred"
   | "reference"
@@ -9,7 +8,6 @@ type TransportStatus =
   | "unconfirmed"
   | "not_recommended"
   | "not_approved";
-
 type TransportOption = {
   id: string;
   mode: string;
@@ -26,39 +24,29 @@ type TransportOption = {
   | { cost?: undefined; currency?: undefined; costScope?: undefined }
   | { cost: string; currency: string; costScope?: string }
 );
-
 interface Props {
   title?: string;
   context?: string;
   options: TransportOption[];
-  operationStatus?: string;
   ariaLabel?: string;
   titleLevel?: "h3" | "h4";
 }
-
 const {
   title = "Comparativo de transporte",
   context,
   options,
-  operationStatus,
   ariaLabel = "Opções de transporte",
   titleLevel = "h3",
 } = Astro.props;
 const HeadingTag = titleLevel;
-
-const criteria = [
-  { key: "duration", label: "Duração" },
-  { key: "cost", label: "Custo" },
-  { key: "comfort", label: "Conforto" },
-  { key: "frequency", label: "Frequência" },
-  { key: "connectionRisk", label: "Conexões e risco" },
-] as const;
-
-const metricValue = (option: TransportOption, key: (typeof criteria)[number]["key"]) => {
-  if (key === "cost") {
-    if (!option.cost) return undefined;
-    return `${option.cost} ${option.currency}${option.costScope ? ` · ${option.costScope}` : ""}`;
-  }
+const metricValue = (
+  option: TransportOption,
+  key: "duration" | "cost" | "comfort" | "frequency",
+) => {
+  if (key === "cost")
+    return option.cost
+      ? `${option.cost} ${option.currency}${option.costScope ? ` · ${option.costScope}` : ""}`
+      : undefined;
   return option[key];
 };
 ---
@@ -74,55 +62,60 @@ const metricValue = (option: TransportOption, key: (typeof criteria)[number]["ke
         <HeadingTag>{title}</HeadingTag>
         {context && <p>{context}</p>}
       </div>
-      {operationStatus && <p class="astro-transport-comparison__operation">{operationStatus}</p>}
     </header>
-
-    <div class="astro-transport-comparison__options">
-      {options.map((option) => (
-        <article
-          class:list={[
-            "astro-transport-option",
-            option.status === "preferred" && "astro-transport-option--preferred",
-          ]}
-          data-transport-option={option.id}
-          data-transport-status={option.status}
-        >
-          <header class="astro-transport-option__header">
-            <h4>{option.mode}</h4>
-            <span class="astro-transport-option__status">{option.label}</span>
-          </header>
-
-          {option.description && (
-            <p class="astro-transport-option__description">{option.description}</p>
-          )}
-
-          {option.whenToUse && (
-            <div class="astro-transport-option__when">
-              <strong>Quando usar:</strong>
-              <p>{option.whenToUse}</p>
-            </div>
-          )}
-
-          <dl class="astro-transport-option__metrics" aria-label={`Critérios: ${option.mode}`}>
-            {criteria.map((criterion) => {
-              const value = metricValue(option, criterion.key);
-              return value ? (
-                <div class="astro-transport-option__metric">
-                  <dt>{criterion.label}</dt>
-                  <dd>{value}</dd>
-                </div>
-              ) : null;
-            })}
-          </dl>
-
-          {option.limitations && (
-            <details class="astro-transport-option__details">
-              <summary>Limitações e cuidados</summary>
-              <p>{option.limitations}</p>
-            </details>
-          )}
-        </article>
-      ))}
+    <div
+      class="astro-transport-comparison__table-wrap"
+      role="region"
+      aria-label={`Tabela: ${ariaLabel}`}
+      tabindex="0"
+    >
+      <table class="astro-transport-comparison__table">
+        <thead>
+          <tr>
+            <th scope="col">Modalidade</th>
+            <th scope="col">Quando usar</th>
+            <th scope="col">Duração</th>
+            <th scope="col">Custo</th>
+            <th scope="col">Conforto</th>
+            <th scope="col">Frequência</th>
+          </tr>
+        </thead>
+        <tbody>
+          {options.map((option) => (
+            <tr
+              data-transport-option={option.id}
+              data-transport-status={option.status}
+              class:list={{ "astro-transport-option--preferred": option.status === "preferred" }}
+            >
+              <th scope="row" class="astro-transport-comparison__mode" data-label="Modalidade">
+                <div class="astro-transport-comparison__mode-name">{option.mode}</div>
+                <span class="astro-transport-comparison__status">{option.label}</span>
+                {(option.description || option.connectionRisk || option.limitations) && (
+                  <details class="astro-transport-comparison__details">
+                    <summary>Detalhes e cuidados</summary>
+                    {option.description && <p>{option.description}</p>}
+                    {option.connectionRisk && (
+                      <p>
+                        <strong>Conexões e risco:</strong> {option.connectionRisk}
+                      </p>
+                    )}
+                    {option.limitations && (
+                      <p>
+                        <strong>Limitações:</strong> {option.limitations}
+                      </p>
+                    )}
+                  </details>
+                )}
+              </th>
+              <td data-label="Quando usar">{option.whenToUse || "—"}</td>
+              <td data-label="Duração">{metricValue(option, "duration") || "—"}</td>
+              <td data-label="Custo">{metricValue(option, "cost") || "—"}</td>
+              <td data-label="Conforto">{metricValue(option, "comfort") || "—"}</td>
+              <td data-label="Frequência">{metricValue(option, "frequency") || "—"}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
     </div>
   </section>
 )}
