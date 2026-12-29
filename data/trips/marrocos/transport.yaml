@@ -1,3 +1,119 @@
 schema_version: 0.1.0
 trip_id: morocco-2027
-records: []
+records:
+  - id: morocco-2027:transport-options:fez-rabat
+    type: TransportOptionGroup
+    kind: intercity
+    route_stage_ref:
+      scope: trip
+      type: RouteStage
+      id: morocco-2027:route-stage:fez-rabat
+    origin:
+      label: Fez
+    destination:
+      label: Rabat
+    comparison_date: "2026-12-18"
+    notes: Comparação de referência entre estações e hospedagens; o tempo porta a porta depende dos endereços e dos horários efetivos.
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:transport-fez-rabat
+    options:
+      - id: fez-rabat-oncf
+        mode: train
+        status: preferred
+        label: Trem ONCF direto
+        certainty: estimate
+        booking_status: not_booked
+        operator: ONCF
+        journey_duration:
+          min_minutes: 179
+        cost:
+          amount: 125
+          currency: MAD
+          scope: per_person
+          note: Tarifa normal de referência observada; compra antecipada pode variar e deve ser confirmada.
+        frequency: Serviço regular de referência; consultar grade vigente.
+        comfort: Mais confortável que deslocamento rodoviário sujeito a trânsito, com acesso às estações.
+        connection_risk: Baixo quando o serviço é direto; confirmar estação e horário.
+        description: Opção principal para manter o percurso contínuo entre cidades-base.
+        when_to_use: Preferir após confirmar horário e acesso porta a porta às estações.
+        limitations: Tarifa e duração não são garantidas para a data da viagem.
+        evidence_refs:
+          - scope: trip
+            type: Evidence
+            id: morocco-2027:evidence:transport-fez-rabat
+      - id: fez-rabat-ctm
+        mode: bus
+        status: alternative
+        label: Ônibus CTM
+        certainty: suggestion
+        booking_status: not_booked
+        operator: CTM
+        frequency: Consultar frequência e horários na data.
+        comfort: Depende do serviço e da franquia de bagagem.
+        connection_risk: Considerar acesso aos terminais e trânsito rodoviário.
+        description: Alternativa rodoviária; duração e tarifa comparáveis ainda não foram confirmadas.
+        when_to_use: Considerar apenas se os horários e o custo porta a porta forem mais convenientes.
+        limitations: Confirmar duração, tarifa, terminal, bagagem e política de alteração.
+        evidence_refs:
+          - scope: trip
+            type: Evidence
+            id: morocco-2027:evidence:transport-fez-rabat
+  - id: morocco-2027:transport-options:rabat-casablanca
+    type: TransportOptionGroup
+    kind: intercity
+    route_stage_ref:
+      scope: trip
+      type: RouteStage
+      id: morocco-2027:route-stage:rabat-casablanca
+    origin:
+      label: Rabat
+    destination:
+      label: Casablanca
+    comparison_date: "2026-12-18"
+    notes: Comparação de referência entre estações e hospedagens; o tempo porta a porta depende dos endereços e dos horários efetivos.
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:transport-rabat-casablanca
+    options:
+      - id: rabat-casablanca-oncf
+        mode: train
+        status: preferred
+        label: Trem ONCF direto
+        certainty: estimate
+        booking_status: not_booked
+        operator: ONCF
+        journey_duration:
+          min_minutes: 66
+        frequency: Serviço frequente de referência; consultar grade vigente.
+        comfort: Evita o trânsito rodoviário entre as duas cidades.
+        connection_risk: Baixo quando o serviço é direto; confirmar estação e horário.
+        description: Referência principal para o deslocamento entre Rabat e Casablanca.
+        when_to_use: Preferir após confirmar horário e acesso porta a porta às estações.
+        limitations: Duração e tarifa devem ser confirmadas na data da viagem.
+        evidence_refs:
+          - scope: trip
+            type: Evidence
+            id: morocco-2027:evidence:transport-rabat-casablanca
+      - id: rabat-casablanca-ctm
+        mode: bus
+        status: alternative
+        label: Ônibus CTM
+        certainty: estimate
+        booking_status: not_booked
+        operator: CTM
+        journey_duration:
+          min_minutes: 60
+          max_minutes: 80
+        frequency: Consultar frequência e horários na data.
+        comfort: Depende do serviço, do trânsito e da franquia de bagagem.
+        connection_risk: Médio, sujeito ao trânsito e ao acesso aos terminais.
+        description: Alternativa rodoviária com referência de duração de 1h–1h20.
+        when_to_use: Considerar se o terminal e o horário forem mais convenientes que o trem.
+        limitations: Tarifa observada desde 35 MAD é referência secundária e precisa ser reconfirmada.
+        evidence_refs:
+          - scope: trip
+            type: Evidence
+            id: morocco-2027:evidence:transport-rabat-casablanca
