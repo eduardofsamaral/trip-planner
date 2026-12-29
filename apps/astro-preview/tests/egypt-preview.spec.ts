@@ -529,7 +529,7 @@ test("renders canonical Egypt data using the existing site design system", async
   const stayAreaTexts = await page.locator(".stay-card__area").allTextContents();
   expect(stayAreaTexts.every((area) => !area.includes("Localização não informada"))).toBe(true);
 
-  await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(11);
+  await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(13);
   await expect(page.getByTestId("editorial-card-FoodEditorial")).toHaveCount(6);
   const foodImageAttribution = page.getByTestId("editorial-card-FoodEditorial").first().getByTestId("food-image-attribution");
   await expect(foodImageAttribution).toBeVisible();
