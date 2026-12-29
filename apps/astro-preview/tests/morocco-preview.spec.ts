@@ -178,6 +178,10 @@ test.describe("Morocco Astro preview", () => {
     await expect(page.getByTestId("emergency-contacts")).toBeVisible();
     await expect(page.locator(".emergency-contact-card")).toHaveCount(9);
     await expect(page.getByTestId("transport-execution")).toBeVisible();
+    await expect(page.getByTestId("intercity-transport-card")).toHaveCount(2);
+    await expect(page.getByTestId("intercity-transport-card").nth(0)).toContainText("Fez → Rabat");
+    await expect(page.getByTestId("intercity-transport-card").nth(1)).toContainText("Rabat → Casablanca");
+    await expect(page.getByTestId("transport-option-card")).toHaveCount(4);
     await expect(page.locator('[data-template-section="sources"] a')).toHaveCount(6);
     await expect(page.getByText(/190\/19 para polícia e 150\/15/)).toBeVisible();
   });
