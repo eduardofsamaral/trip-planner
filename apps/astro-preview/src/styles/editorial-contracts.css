@@ -153,7 +153,8 @@ body {
   background: var(--ds-semantic-color-surface-page);
   font-family: var(--ds-semantic-font-family-body);
   line-height: var(--ds-semantic-line-height-body);
-}h1,
+}
+h1,
 h2,
 h3,
 h4,
@@ -186,7 +187,8 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   font-weight: 750;
   letter-spacing: 0.13em;
   text-transform: uppercase;
-}@media (prefers-reduced-motion: reduce) {
+}
+@media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
