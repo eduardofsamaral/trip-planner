@@ -164,7 +164,8 @@ test("Jekyll homepage and catalog styles stay out of Astro global CSS", async ()
   expect(legacyHome).toContain('class="trip-card"');
   expect(globalCss).not.toMatch(legacySelectors);
   expect(astroMarkup).not.toMatch(legacySelectors);
-  expect(globalCss).toContain(".section-eyebrow {");
+  expect(globalCss).not.toContain(".section-eyebrow {");
+  expect(legacyCss).toContain(".section-eyebrow {");
   expect(legacyCss).toContain(".home-hero {");
   expect(legacyCss).toContain(".trip-overview {");
   expect(legacyCss).toContain(".catalog-controls {");
@@ -180,6 +181,7 @@ test("legacy editorial contracts stay out of Astro global CSS", async () => {
   const alertInclude = await readFile("../../_includes/components/alert.html", "utf8");
   const seasonalInclude = await readFile("../../_includes/trip/seasonal-comparison.html", "utf8");
   const flightsInclude = await readFile("../../_includes/trip/international-flights.html", "utf8");
+  const tripLayout = await readFile("../../_layouts/trip.html", "utf8");
   const astroFiles = await collectAstroFiles("src");
   const astroMarkup = (
     await Promise.all(astroFiles.map((path) => readFile(path, "utf8")))
@@ -196,7 +198,15 @@ test("legacy editorial contracts stay out of Astro global CSS", async () => {
   expect(flightsInclude).toContain('class="flight-comparison"');
   expect(globalCss).not.toMatch(legacyOnlySelectors);
   expect(astroMarkup).not.toMatch(legacyOnlySelectors);
-  expect(globalCss).toContain(".trip-page--egypt .trip-content");
+  expect(tripLayout).toContain('class="trip-content"');
+  expect(tripLayout).toContain('class="section-eyebrow"');
+  expect(globalCss).not.toContain(".trip-page--egypt .trip-content");
+  expect(globalCss).not.toContain(".section-eyebrow");
+  expect(astroMarkup).not.toContain("section-eyebrow");
+  expect(astroMarkup).not.toContain("trip-page--egypt .trip-content");
+  expect(astroMarkup).not.toContain("trip-content");
+  expect(legacyCss).toContain(".trip-page--egypt .trip-content");
+  expect(legacyCss).toContain(".section-eyebrow");
   expect(globalCss).toContain(".tabs__list");
   expect(globalCss).toContain(".trip-status-tag");
   expect(legacyCss).toContain(".ticket-reference {");
@@ -230,4 +240,74 @@ test("remaining page-specific and legacy styles stay out of Astro global CSS", a
   expect(legacyCss).toContain(".project-navigation {");
   expect(legacyCss).toContain(".trip-breadcrumb {");
   expect(legacyCss).toContain(".trip-summary-chips {");
+});
+
+test("Jekyll theme shell and catalog helper styles stay out of Astro global CSS", async () => {
+  const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const legacyHome = await readFile("../../index.md", "utf8");
+  const astroFiles = await collectAstroFiles("src");
+  const astroMarkup = (
+    await Promise.all(astroFiles.map((path) => readFile(path, "utf8")))
+  ).join("\n");
+  const legacyOnlySelectors =
+    /\.site-nav\s+\.page-link\b|\.page-content\b|\.catalog-empty(?:\[hidden\])?\b|\.catalog-note\b/;
+
+  expect(legacyHome).toContain('class="catalog-empty"');
+  expect(legacyHome).toContain('class="catalog-note"');
+  expect(globalCss).not.toMatch(legacyOnlySelectors);
+  expect(astroMarkup).not.toMatch(legacyOnlySelectors);
+  expect(legacyCss).toContain(".site-nav .page-link");
+  expect(legacyCss).toContain(".page-content {");
+  expect(legacyCss).toContain(".page-content > p > img");
+  expect(legacyCss).toContain(".catalog-empty {");
+  expect(legacyCss).toContain(".catalog-note {");
+});
+
+test("Astro global tokens have one generated owner", async () => {
+  const globalCss = await readFile("src/styles/global.css", "utf8");
+  const editorialCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+
+  expect(globalCss).toContain('@import "./design-tokens.generated.css";');
+  expect(globalCss).toContain('@import "./editorial-contracts.css";');
+  expect(globalCss.indexOf("design-tokens.generated.css")).toBeLessThan(
+    globalCss.indexOf("editorial-contracts.css"),
+  );
+  expect(editorialCss).not.toContain("--ds-primitive-color-ink:");
+  expect(editorialCss).not.toContain("--ds-semantic-font-size-xs:");
+  expect(editorialCss).not.toContain("--theme-map-route:");
+  expect(
+    editorialCss
+      .split(String.fromCharCode(10))
+      .some((line) => line.trim().startsWith("--ds-") || line.trim().startsWith("--theme-map-")),
+  ).toBe(false);
+});
+
+test("Astro global base rules have one stylesheet owner", async () => {
+  const globalCss = await readFile("src/styles/global.css", "utf8");
+  const editorialCss = await readFile("src/styles/editorial-contracts.css", "utf8");
+
+  expect(globalCss).toContain("text-decoration: underline;");
+  expect(globalCss).toContain("text-underline-offset: 0.18em;");
+  expect(editorialCss).not.toContain("body {");
+  expect(editorialCss).not.toContain("a {");
+  expect(editorialCss).not.toContain("a:hover {");
+  expect(editorialCss).not.toContain("h1,");
+  expect(editorialCss.split("@media (prefers-reduced-motion: reduce)").length - 1).toBe(1);
+});
+
+test("TripPageTemplate excludes legacy content wrapper selectors", async () => {
+  const templateCss = await readFile("src/components/TripPageTemplate.css", "utf8");
+  const legacyCss = await readFile("../../assets/main.scss", "utf8");
+  const astroFiles = await collectAstroFiles("src");
+  const astroMarkup = (
+    await Promise.all(astroFiles.map((path) => readFile(path, "utf8")))
+  ).join("\n");
+
+  expect(templateCss).not.toContain(".trip-content");
+  expect(templateCss).not.toContain("section-eyebrow");
+  expect(astroMarkup).not.toContain("trip-content");
+  expect(astroMarkup).not.toContain("section-eyebrow");
+  expect(legacyCss).toContain(".trip-content");
+  expect(legacyCss).toContain(".section-eyebrow");
 });

@@ -93,6 +93,8 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
 
     def test_trip_page_template_owns_page_composition_styles(self):
         self.assertIn('import "./TripPageTemplate.css";', TRIP_TEMPLATE)
+        self.assertNotIn(".trip-content", TRIP_TEMPLATE_CSS)
+        self.assertNotIn("section-eyebrow", TRIP_TEMPLATE_CSS)
 
         selectors = (
             ".trip-page {",
@@ -104,9 +106,6 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
             ".trip-route__heading {",
             ".trip-map {",
             ".trip-map__fallback {",
-            ".trip-content {",
-            ".trip-content > h3 {",
-            ".trip-content > h4,",
             ".trip-city-section {",
             ".trip-city-navigation {",
             ".catalog-heading {",

@@ -1,170 +1,3 @@
-:root {
-  /* Primitivos: valores-base exclusivos da definição central de tokens. */
-
-  --ds-primitive-color-ink: #24312f;
-  --ds-primitive-color-muted: #4b5954;
-  --ds-primitive-color-paper: #f7f6f2;
-  --ds-primitive-color-card: #fffefa;
-  --ds-primitive-color-line: #e5e2d9;
-  --ds-primitive-color-accent: #37685b;
-  --ds-primitive-color-accent-strong: #244b42;
-  --ds-primitive-color-circuit: #51416a;
-  --ds-primitive-color-text-on-circuit: #fbf9ff;
-  --ds-primitive-color-sand: #e9e1d1;
-  --ds-primitive-color-map-optional-marker: #8a7651;
-  --ds-primitive-color-soft: #f1f0e9;
-  --ds-primitive-color-text-on-soft: #52615c;
-  --ds-primitive-color-border-strong: #c8d9d7;
-  --ds-primitive-color-border-neutral: #d8d7cf;
-  --ds-primitive-color-surface-neutral: #efeee9;
-  --ds-primitive-color-surface-info: #e8f0ef;
-  --ds-primitive-color-surface-success: #eef3ed;
-  --ds-primitive-color-surface-warning: #faf5e8;
-  --ds-primitive-color-text-neutral: #626d70;
-  --ds-primitive-color-text-info: #286477;
-  --ds-primitive-color-text-success: #426252;
-  --ds-primitive-color-text-warning: #594a2d;
-  --ds-primitive-color-border-warning: #eadcb8;
-  --ds-primitive-color-text-warning-strong: #76551d;
-  --ds-primitive-color-surface-progress: #f0eaf5;
-  --ds-primitive-color-text-progress: #6a4d83;
-  --ds-primitive-color-border-progress: #e0d4eb;
-  --ds-primitive-color-surface-danger: #f8eaea;
-  --ds-primitive-color-text-danger: #8b3e3e;
-  --ds-primitive-color-border-danger: #eed1d1;
-  --ds-primitive-color-priority-must-see: #8f4937;
-  --ds-primitive-color-priority-must-see-surface: #f3e8e2;
-  --ds-primitive-color-priority-must-see-border: #e4c9bd;
-  --ds-primitive-color-text-on-accent: #f1f5f1;
-  --ds-primitive-color-accent-overlay-border: rgba(255, 254, 250, 0.28);
-  --ds-primitive-color-accent-overlay-surface: rgba(255, 254, 250, 0.08);
-  --ds-primitive-color-accent-overlay-subtle-border: rgba(255, 254, 250, 0.24);
-  --ds-primitive-color-accent-overlay-subtle-surface: rgba(255, 254, 250, 0.07);
-
-  --ds-primitive-font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --ds-primitive-font-display: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --ds-primitive-radius-sm: 10px;
-  --ds-primitive-radius-md: 12px;
-  --ds-primitive-radius-lg: 18px;
-  --ds-primitive-radius-pill: 999px;
-
-  /* Papéis semânticos: API consumida pelos componentes. */
-
-  --ds-semantic-color-text-primary: var(--ds-primitive-color-ink);
-  --ds-semantic-color-text-secondary: var(--ds-primitive-color-muted);
-  --ds-semantic-color-text-on-soft: var(--ds-primitive-color-text-on-soft);
-  --ds-semantic-color-text-neutral: var(--ds-primitive-color-text-neutral);
-  --ds-semantic-color-text-info: var(--ds-primitive-color-text-info);
-  --ds-semantic-color-text-success: var(--ds-primitive-color-text-success);
-  --ds-semantic-color-text-warning: var(--ds-primitive-color-text-warning);
-  --ds-semantic-color-text-warning-strong: var(--ds-primitive-color-text-warning-strong);
-  --ds-semantic-color-surface-page: var(--ds-primitive-color-paper);
-  --ds-semantic-color-surface-card: var(--ds-primitive-color-card);
-  --ds-semantic-color-surface-soft: var(--ds-primitive-color-soft);
-  --ds-semantic-color-surface-sand: var(--ds-primitive-color-sand);
-  --ds-semantic-color-surface-neutral: var(--ds-primitive-color-surface-neutral);
-  --ds-semantic-color-surface-info: var(--ds-primitive-color-surface-info);
-  --ds-semantic-color-surface-success: var(--ds-primitive-color-surface-success);
-  --ds-semantic-color-surface-warning: var(--ds-primitive-color-surface-warning);
-  --ds-semantic-color-border-subtle: var(--ds-primitive-color-line);
-  --ds-semantic-color-border-strong: var(--ds-primitive-color-border-strong);
-  --ds-semantic-color-border-neutral: var(--ds-primitive-color-border-neutral);
-  --ds-semantic-color-border-warning: var(--ds-primitive-color-border-warning);
-  --ds-semantic-color-surface-progress: var(--ds-primitive-color-surface-progress);
-  --ds-semantic-color-text-progress: var(--ds-primitive-color-text-progress);
-  --ds-semantic-color-border-progress: var(--ds-primitive-color-border-progress);
-  --ds-semantic-color-surface-danger: var(--ds-primitive-color-surface-danger);
-  --ds-semantic-color-text-danger: var(--ds-primitive-color-text-danger);
-  --ds-semantic-color-border-danger: var(--ds-primitive-color-border-danger);
-  --ds-semantic-color-text-priority-must-see: var(--ds-primitive-color-priority-must-see);
-  --ds-semantic-color-surface-priority-must-see: var(
-    --ds-primitive-color-priority-must-see-surface
-  );
-  --ds-semantic-color-border-priority-must-see: var(--ds-primitive-color-priority-must-see-border);
-  --ds-semantic-color-text-on-accent: var(--ds-primitive-color-text-on-accent);
-  --ds-semantic-color-border-accent-overlay: var(--ds-primitive-color-accent-overlay-border);
-  --ds-semantic-color-surface-accent-overlay: var(--ds-primitive-color-accent-overlay-surface);
-  --ds-semantic-color-border-accent-overlay-subtle: var(
-    --ds-primitive-color-accent-overlay-subtle-border
-  );
-  --ds-semantic-color-surface-accent-overlay-subtle: var(
-    --ds-primitive-color-accent-overlay-subtle-surface
-  );
-  --ds-semantic-color-accent: var(--ds-primitive-color-accent);
-  --ds-semantic-color-accent-strong: var(--ds-primitive-color-accent-strong);
-  --ds-semantic-color-circuit: var(--ds-primitive-color-circuit);
-  --ds-semantic-color-text-on-circuit: var(--ds-primitive-color-text-on-circuit);
-
-  --ds-semantic-font-family-body: var(--ds-primitive-font-body);
-  --ds-semantic-font-family-display: var(--ds-primitive-font-display);
-  --ds-semantic-font-size-xs: 0.68rem;
-  --ds-semantic-font-size-sm: 0.8rem;
-  --ds-semantic-font-size-md: 0.9rem;
-  --ds-semantic-font-size-lg: 1rem;
-  --ds-semantic-font-size-body: 1rem;
-  --ds-semantic-font-size-heading-chapter: clamp(2rem, 3.2vw, 2.35rem);
-  --ds-semantic-font-size-heading-section: 1.5rem;
-  --ds-semantic-font-size-heading-subsection: 1.125rem;
-  --ds-semantic-font-size-heading-card: 1.35rem;
-  --ds-semantic-line-height-tight: 1.2;
-  --ds-semantic-line-height-body: 1.68;
-  --ds-semantic-line-height-compact: 1.35;
-  --ds-semantic-font-weight-regular: 400;
-  --ds-semantic-font-weight-medium: 500;
-  --ds-semantic-font-weight-semibold: 600;
-  --ds-semantic-font-weight-bold: 700;
-  --ds-semantic-font-weight-extrabold: 800;
-  --ds-semantic-letter-spacing-label: 0.055em;
-  --ds-semantic-letter-spacing-emphasis: 0.06em;
-
-  --ds-semantic-space-2xs: 0.2rem;
-  --ds-semantic-space-xs: 0.35rem;
-  --ds-semantic-space-sm: 0.55rem;
-  --ds-semantic-space-md: 0.75rem;
-  --ds-semantic-space-lg: 1rem;
-  --ds-semantic-space-xl: 1.25rem;
-  --ds-semantic-space-2xl: 1.9rem;
-
-  --ds-semantic-radius-sm: var(--ds-primitive-radius-sm);
-  --ds-semantic-radius-md: var(--ds-primitive-radius-md);
-  --ds-semantic-radius-lg: var(--ds-primitive-radius-lg);
-  --ds-semantic-radius-pill: var(--ds-primitive-radius-pill);
-  --ds-semantic-border-width: 1px;
-  --ds-semantic-border-width-accent: 3px;
-  --ds-semantic-shadow-card: 0 8px 24px rgba(25, 35, 30, 0.045);
-  --ds-semantic-focus-width: 2px;
-  --ds-semantic-focus-offset: 3px;
-  --ds-semantic-motion-fast: 0.18s;
-
-  /* Tema Atlas: papéis consumidos por CSS e JavaScript. */
-
-  --theme-map-route: var(--ds-semantic-color-accent);
-  --theme-map-marker: var(--ds-semantic-color-accent-strong);
-  --theme-map-marker-fill: var(--ds-semantic-color-accent);
-  --theme-map-optional-marker: var(--ds-primitive-color-map-optional-marker);
-  --theme-map-optional-marker-fill: var(--ds-semantic-color-surface-sand);
-}
-
-html {
-  scroll-behavior: smooth;
-}
-body {
-  color: var(--ds-semantic-color-text-primary);
-  background: var(--ds-semantic-color-surface-page);
-  font-family: var(--ds-semantic-font-family-body);
-  line-height: var(--ds-semantic-line-height-body);
-}
-
-.site-nav .page-link {
-  color: var(--ds-semantic-color-text-secondary);
-}
-.page-content {
-  padding-top: 2.5rem;
-  padding-bottom: 4rem;
-}
-h1,
-h2,
-h3,
 h4,
 h5 {
   color: var(--ds-semantic-color-text-primary);
@@ -176,64 +9,8 @@ h2 {
   padding-bottom: 0.55rem;
   border-bottom: 1px solid var(--ds-semantic-color-border-subtle);
 }
-a {
-  color: var(--ds-semantic-color-accent-strong);
-  text-decoration: underline;
-  text-underline-offset: 0.18em;
-  text-decoration-thickness: 0.08em;
-}
-a:hover {
-  color: var(--ds-semantic-color-accent);
-}
 img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   border-radius: var(--ds-semantic-radius-md);
-}
-.section-eyebrow {
-  margin: 0 0 0.8rem;
-  color: var(--ds-semantic-color-accent);
-  font-size: 0.76rem;
-  font-weight: 750;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
-}
-
-.catalog-empty {
-  padding: 2rem;
-  border: 1px dashed #c8cec5;
-  border-radius: 16px;
-  color: var(--ds-semantic-color-text-secondary);
-  text-align: center;
-  background: #fbfaf6;
-}
-.catalog-empty[hidden] {
-  display: none;
-}
-.catalog-note {
-  margin-top: 1rem;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: 0.82rem;
-}
-
-.page-content > p > img {
-  max-height: 440px;
-  object-fit: cover;
-}
-
-@media (max-width: 640px) {
-  .page-content {
-    padding-top: 1.2rem;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-  }
 }
 .trip-status-tag {
   display: inline-block;
@@ -250,10 +27,6 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   letter-spacing: 0.015em;
   white-space: normal;
 }
-.trip-page--egypt .trip-content {
-  font-size: var(--ds-semantic-font-size-body);
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -348,7 +121,7 @@ img:not(.trip-fact__icon):not(.financial-indicator__icon) {
   }
 }
 
-/* Acessibilidade: sobrescreve cinzas de baixo contraste herdados do tema Minima. */
+/* Citações: mantém contraste de leitura no tema editorial Astro. */
 
 blockquote {
   color: var(--ds-semantic-color-text-secondary);
