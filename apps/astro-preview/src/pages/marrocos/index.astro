@@ -366,6 +366,10 @@ const transportOptionGroups = domainRecords
     return {
       id: String(record.id),
       kind: String(record.kind),
+      direction:
+        record.direction === "outbound" || record.direction === "return"
+          ? record.direction
+          : undefined,
       routeStageId: String((record.route_stage_ref as { id?: string } | undefined)?.id ?? ""),
       origin: origin?.label ?? "Origem",
       originCode: origin?.code,
@@ -375,6 +379,22 @@ const transportOptionGroups = domainRecords
       destinationAirport: destination?.airport,
       options,
       notes: typeof record.notes === "string" ? record.notes : undefined,
+      supportingSections: Array.isArray(record.supporting_sections)
+        ? record.supporting_sections.map((section: Record<string, any>) => ({
+            id: String(section.id),
+            title: String(section.title),
+            presentation: String(section.presentation) as "cards" | "bullets",
+            items: Array.isArray(section.items)
+              ? section.items.map((item: Record<string, any>) => ({
+                  id: String(item.id),
+                  title: typeof item.title === "string" ? item.title : undefined,
+                  code: typeof item.code === "string" ? item.code : undefined,
+                  description: String(item.description),
+                  badge: typeof item.badge === "string" ? item.badge : undefined,
+                }))
+              : [],
+          }))
+        : undefined,
     };
   });
 
