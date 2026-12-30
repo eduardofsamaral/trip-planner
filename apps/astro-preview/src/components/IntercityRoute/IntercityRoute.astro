@@ -70,6 +70,7 @@ const transferFactsFor = (item: DisplayRouteItem) => {
 
   const modality = facts.find((fact) => fact.label === "Modalidade");
   const duration =
+    facts.find((fact) => fact.label === "Condução acumulada") ??
     facts.find((fact) => fact.label === "Duração estimada com paradas") ??
     facts.find((fact) => fact.label === "Duração porta a porta") ??
     facts.find((fact) => fact.label === "Duração do trecho");
@@ -77,7 +78,7 @@ const transferFactsFor = (item: DisplayRouteItem) => {
 
   return [
     modality,
-    duration ? { label: "Duração do percurso", value: duration.value } : undefined,
+    duration,
     distance,
   ].filter((fact): fact is { label: string; value: string } => Boolean(fact));
 };
