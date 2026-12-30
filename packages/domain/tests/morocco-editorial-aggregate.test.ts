@@ -154,7 +154,7 @@ describe("Morocco structured publication aggregate", () => {
     expect(new Set(markdownHashes).size).toBe(1);
   });
 
-  it("publishes 35 core fiches and three preparation blocks, composing all 20 days and media", () => {
+  it("publishes 36 core fiches and three preparation blocks, composing all 20 days and media", () => {
     const loaded = load();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -169,14 +169,14 @@ describe("Morocco structured publication aggregate", () => {
     expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "complete",
-      publicEditorialUnitCount: 38,
-      migratedEditorialUnitCount: 38,
+      publicEditorialUnitCount: 39,
+      migratedEditorialUnitCount: 39,
       pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 38,
+      editorialRecordCount: 39,
     });
-    expect(publication.editorialItems).toHaveLength(38);
+    expect(publication.editorialItems).toHaveLength(39);
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.dayPlans).toHaveLength(20);
     expect(publication.dayPlans.map((day) => day.dayNumber)).toEqual(Array.from({ length: 20 }, (_, index) => index + 1));
