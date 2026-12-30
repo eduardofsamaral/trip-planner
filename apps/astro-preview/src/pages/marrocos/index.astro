@@ -244,9 +244,6 @@ const totalNights =
   bases.reduce((sum, item) => sum + (item.overnightCount ?? 0), 0) + (circuit?.overnightCount ?? 0);
 const contingencyDays = dayPlans.filter((day) => day.dayNumber > 18).length;
 const baseDays = dayPlans.length - contingencyDays;
-const admissionItems = budgetItems.filter(
-  (item) => item.category === "attraction_admission" || item.category === "dining",
-);
 const pendingUnits = publicationPlan.sections.flatMap((section) =>
   section.units
     .filter((unit) => unit.status === "pending")
@@ -726,38 +723,6 @@ const cultureSafetyTopics = domainRecords
       {budgetSummary && (
         <TripBudgetSummary summary={budgetSummary as any} categoryTotals={budgetCategoryTotals} />
       )}
-      <section class="trip-route" aria-labelledby="budget-items-title">
-        <div class="catalog-heading">
-          <div>
-            <h2 id="budget-items-title">Itens de orçamento pesquisados</h2>
-            <p>
-              Valores individuais preservados por moeda e escopo. Não representam reservas ou
-              compras; não há conversão implícita para a moeda-base.
-            </p>
-          </div>
-        </div>
-        <ul class="trip-budget-list" data-testid="budget-items">
-          {admissionItems.map((item) => (
-            <li>
-              <span>{String(item.label)}</span>
-              <strong>
-                {new Intl.NumberFormat("pt-BR", {
-                  style: "currency",
-                  currency: String(item.currency),
-                  maximumFractionDigits: 0,
-                }).formatRange(Number(item.amount_min), Number(item.amount_max))}
-              </strong>
-            </li>
-          ))}
-        </ul>
-        {budgetItems.some((item) => item.id.endsWith(":trip-total-reference")) && (
-          <p data-testid="legacy-budget-reference">
-            Faixa histórica preservada em BRL: R$ 31.600–41.500 para duas pessoas, com contingência
-            de 10%. Não consolidada: os custos detalhados ainda não cobrem todas as categorias da
-            viagem.
-          </p>
-        )}
-      </section>
     </Fragment>
     <Fragment slot="preparation-visa">
       {visaRequirement && (
