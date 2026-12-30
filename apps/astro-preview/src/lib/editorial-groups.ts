@@ -1,5 +1,3 @@
-import type { EditorialRecord } from "../../../../packages/domain/src/editorial-records.js";
-
 export interface EditorialPublicationUnitReference {
   scope: string;
   type: string;
@@ -18,7 +16,7 @@ export interface EditorialPublicationSection {
   units: EditorialPublicationUnit[];
 }
 
-export interface ComposedEditorialGroup {
+export interface ComposedEditorialGroup<T> {
   id: string;
   type: string;
   title: string;
@@ -29,10 +27,10 @@ export interface ComposedEditorialGroup {
  * Resolves Publication Plan sections into ordered, deduplicated editorial groups.
  * The Publication Plan remains the authority for section order and membership.
  */
-export function composeEditorialGroups(
+export function composeEditorialGroups<T extends { scope: string; type: string; id: string }>(
   sections: readonly EditorialPublicationSection[],
-  records: readonly EditorialRecord[],
-): ComposedEditorialGroup[] {
+  records: readonly T[],
+): ComposedEditorialGroup<T>[] {
   const recordsByIdentity = new Map(
     records.map((record) => [`trip:${record.type}:${record.id}`, record] as const),
   );
@@ -41,7 +39,7 @@ export function composeEditorialGroups(
     .sort((left, right) => left.sequence - right.sequence)
     .map((section) => {
       const seen = new Set<string>();
-      const entries: EditorialRecord[] = [];
+      const entries: T[] = [];
 
       for (const unit of section.units) {
         const reference = unit.reference;
