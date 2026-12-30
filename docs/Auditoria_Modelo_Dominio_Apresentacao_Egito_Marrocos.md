@@ -317,3 +317,48 @@ A ativação do bloqueio deve ocorrer depois de estabilizar os checks, mas não 
 ### Limitações desta etapa
 
 A proposta de enforcement foi documentada, mas não implementada. Não foram alterados workflows, rulesets, schemas, tipos, dados ou testes. Não foram executados typecheck, testes de domínio, build ou Playwright. A validação registro a registro e a confirmação da proteção efetiva da branch permanecem pendentes.
+
+
+## 14. Reconciliação dos inventários dos Publication Plans — Egito × Marrocos
+
+**Baseline dos dados:** `main` em `b8f7779c9e6d6e998a2493a827cbe39604893423161aaac2cbbceeef00ae3d82`. Os dois Publication Plans e o teste E2E de Marrocos foram relidos diretamente dessa referência.
+
+### 14.1 Contagem por unidade publicada
+
+A contagem foi feita sobre as unidades efetivas de `sections[].units[]`, e não somando ocorrências de tipos em todos os arquivos agregados (os agregados repetem referências e podem conter registros usados em mais de um contexto).
+
+| Tipo de unidade | Egito | Marrocos |
+|---|---:|---:|
+| CityEditorial | 3 | 4 |
+| AttractionEditorial | 13 | 25 |
+| FoodEditorial | 6 | 2 |
+| RestaurantEditorial | 3 | 1 |
+| RegionEditorial | 13 | 4 |
+| StayEditorial | 10 | 0 |
+| LocalTransportEditorial | 3 | 4 |
+| NarrativeBlock | 3 | 3 |
+| **Total de unidades públicas** | **54** | **43** |
+
+### 14.2 Reconciliação com os totais declarados
+
+- **Egito:** o `inventory_note` declara 51 fichas tipadas (3 cidades, 13 atrações, 6 experiências gastronômicas, 3 restaurantes, 13 regiões, 10 hospedagens e 3 comparativos de transporte local). A soma confere em 51. O Publication Plan contém ainda 3 unidades `NarrativeBlock`, totalizando 54 unidades públicas. As 54 unidades estão com status `migrated` e visibilidade `public`.
+- **Marrocos:** o `inventory_note` declara 36 fichas editoriais públicas. Esse subtotal corresponde a 4 cidades + 25 atrações + 2 fichas de gastronomia + 1 restaurante + 4 regiões. O plano contém adicionalmente 4 unidades `LocalTransportEditorial` e 3 `NarrativeBlock`, totalizando 43 unidades. O teste `apps/astro-preview/tests/morocco-preview.spec.ts` espera explicitamente “43 unidades públicas previstas” e “0 pendentes”. As 43 unidades do plano estão com status `migrated`.
+
+**Conclusão:** a diferença entre “36 fichas” e “43 unidades” em Marrocos não é, por si só, uma divergência de cobertura: os totais medem subconjuntos diferentes. Do mesmo modo, os 51 registros tipados do Egito não incluem os três NarrativeBlock. A contagem reconciliada elimina a suspeita inicial de inconsistência numérica, mas não prova que cada referência resolva nem que cada registro passe pelo schema.
+
+### 14.3 Consequências para o contrato de publicação
+
+1. O campo `inventory_note` é texto livre e usa subtotais com escopos distintos entre os pilotos. Não deve ser usado como fonte computável de cobertura.
+2. A cobertura deve ser calculada a partir de `sections[].units[]`, classificando explicitamente unidades editoriais, transporte local e narrativa; o teste E2E deve comparar a cobertura publicada com esse resultado, não com um número hardcoded independente.
+3. A validação deve verificar, além de status/visibilidade, a resolução única da referência `scope + type + id`, a compatibilidade do tipo referenciado e a preservação da ordem/sequência.
+4. Os Publication Plans usam convenções de apresentação diferentes (Egito com títulos em YAML e Marrocos em JSON; ambos passam pelo parser YAML conforme a fronteira observada). Essa diferença de serialização não deve ser confundida com diferença semântica.
+
+### 14.4 Evidências e limites
+
+- `data/trips/egito/publication.yaml` — blob SHA `82ecbfb4fd84d7764e2b6656fce8d52aadcddf1469dad9b5f4782ecc131a1eb6`.
+- `data/trips/marrocos/publication.yaml` — blob SHA `59485a020739d198b9f742dcd8795b7f98ec06b4026369bd04f32bdb010bda5f`.
+- `apps/astro-preview/tests/morocco-preview.spec.ts` — blob SHA `d8385201a92df33b625d6905cb1c2d12e2b6d0793600f2b1977ea42c8da76826`.
+- `packages/domain/src/publication-plan.ts` — blob SHA `9815d04e777173d4c6ade8364653463fadf77eb0f97a3d1b029d79672b3cb7b7`. A validação atual expõe contadores de unidades públicas migradas/pendentes/excluídas/internas, mas seus resultados ainda precisam ser executados contra ambos os datasets completos e usados como gate.
+- A leitura de `packages/domain/src/references.ts` confirma que a função de resolução detecta referência ausente, ambígua e incompatibilidade de tipo; não foi executada nesta etapa contra o conjunto integral.
+
+Nenhum dado foi alterado. Não foram executados testes, typecheck, build ou Playwright. Esta reconciliação é uma verificação estática de contagens e do teste E2E, não uma validação de integridade referencial.
