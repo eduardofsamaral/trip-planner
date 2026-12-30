@@ -545,3 +545,63 @@ A suíte de domínio carrega Egito e Marrocos, verifica ausência de issues bloc
 Schemas consultados: todos os arquivos em `packages/domain/schemas/domain/`, além de `common/reference.schema.json` e `common/id.schema.json`. Código consultado: `semantic-validation.ts`, `references.ts`, `schema-validation.ts`, `publication-composition.ts`, `semantic-adapter.ts`, loaders Egito/Marrocos, `CityBase.astro`, `EditorialSections.astro` e `TransportComparison.astro`. Testes consultados: `structured-trip-data.test.ts` e script do pacote `packages/domain/package.json`.
 
 A extração desta seção foi estrutural, baseada no conteúdo dos schemas. Não foi criada ferramenta automatizada de equivalência nem executada uma análise exaustiva de todas as instâncias de cada propriedade nos dados. Nenhum registro, schema, tipo ou componente foi modificado.
+
+## 18. Auditoria dos adapters e preservação de propriedades
+
+**Referência:** branch `architecture/domain-presentation-audit`, head anterior à inclusão desta seção `fcb8ae34fb91af928987029a370dc99b556fa3b8593494f0b43694f8e578876c`. Foram inspecionados `publication-composition.ts`, `semantic-adapter.ts`, `EditorialSections.astro`, `CityBase.astro` e loaders Egito/Marrocos.
+
+### 18.1 Domínio → PublicationDocument
+
+| Origem | Projeção atual | Campos não expostos ou transformados | Risco/observação |
+|---|---|---|---|
+| Place | PublicationPlace | address, postal_code, timezone; parent reduzido a parentId | Projeção parcial; confirmar quais consumidores precisam desses campos. |
+| VisitGroup | PublicationVisitGroup | start_date, end_date, access_difficulty, exception_justification, exception_review_required, stage_refs, overnight_allocations | Dados de planejamento/revisão não chegam a esse view model. |
+| RouteStage | PublicationRouteStage | transport ref e overnight_allocations; group reduzido a groupId | Perde ligação explícita à opção/trecho de transporte e à alocação datada. |
+| DayPlan | PublicationDayPlan | timezone, crosses_midnight, is_rest_day e janelas temporais das entries | A timeline não recebe horários individuais por essa projeção. |
+| Activity entry | PublicationActivityEntry | start_local, end_local, timezone, duration_minutes, place, crosses_midnight | Pode perder horário, duração e local da atividade. |
+| Transport entry | PublicationTransportEntry | departure/arrival, duration, distance, operator, cost, overnight, stops, booking status, luggage, evidence e checklist | Perda substancial de dados do trecho na timeline. |
+| Excursion entry | PublicationExcursionEntry | travel_hours_each_way e effective_visit_hours | Projeção parcial. |
+| BudgetItem / TripBudgetSummary | DomainRecord preservado | sem adapter estrito; subtotais ignoram itens sem quantity/amount/currency; categoria exige mapeamento e taxa quando moeda difere | Dados crus sobrevivem, mas consumidores continuam responsáveis por coerção. Itens não somados não geram diagnóstico específico. |
+| Editorial* | DomainRecord preservado | sem view model discriminado | Fronteira editorial → apresentação continua genérica. |
+| MediaUsage + MediaAsset | PublicationMedia | mime_type não exposto; visibility usada como filtro e não preservada; alt pode cair para string vazia | Crédito/licença/origem são preservados quando existem; ausência de alt pode ficar silenciosa. |
+
+### 18.2 Coerções e perda de integridade
+
+- `toPlace` usa ID como fallback de nome; `resolveDayEntry` usa 0 como fallback de sequência e ID como fallback de título. São coerções silenciosas que podem mascarar dados inválidos se o adapter for chamado fora da fronteira validada.
+- `RouteStage.transport`, `VisitGroup.stage_refs` e alocações datadas de pernoite não são projetados.
+- A composição de Activity, TransportLeg e Excursion é discriminada na saída, mas preserva apenas parte dos campos dos schemas.
+- Os subtotais ignoram itens sem campos necessários e conversões sem taxa, sem issue específica que indique subtotal parcial. Confirmar política antes de alterar cálculo.
+
+### 18.3 PublicationDocument → EditorialSections
+
+O componente recebe `Array<Record<string, any>>` para editorial, domínio, mídia e orçamento e executa seleção, ordenação, associação de referências, enriquecimento e construção de props.
+
+- A associação editorial usa `subject_refs`, mas pode recorrer à igualdade entre nome e título (`uniqueDomainRecordByName`), associação textual sem referência canônica.
+- `domainRecordFor` tenta scope/type/id e depois volta a procurar apenas por ID, podendo mascarar referência incompatível.
+- `mediaFor` procura por ID sem validar scope/type.
+- `foodDetailsFor` resolve `where_to_find` corretamente por scope/type/id, mas extrai somente nomes; ingredientes, alergênicos e período são formatados no componente.
+- `restaurantDetailsFor` combina Restaurant, BudgetItem e editorial e formata valores monetários localmente.
+- `detailEntries`, `plainLines`, `titleFor` e mapas de classificação/categoria/período executam interpretação e apresentação dentro do componente.
+- StayEditorial é ordenado localmente por classificação; CityBase seleciona famílias e ordena transporte local. Seleção/ordem estão distribuídas entre Publication Plan e componentes.
+- O dispatch específico nomeia AttractionEditorial, FoodEditorial e RestaurantEditorial; CityEditorial e StayEditorial têm ramos especiais. Os demais tipos dependem do caminho genérico e podem não encontrar componente. Cobertura por tipo ainda precisa de testes.
+
+### 18.4 Semantic Adapter
+
+`SemanticAdapterPlan.manifest` é `Record<string, unknown>`; envelopes recebem `Array<Record<string, unknown>>`; registros são `DomainRecord[]`; `schemaByType` é mapa manual. O mapa não apresenta entradas explícitas para todos os tipos existentes nos schemas (por exemplo, RestaurantEditorial, StayEditorial, RegionEditorial, LocalTransportEditorial, TransportLeg e TripBudgetSummary). Alguns tipos editoriais podem ser encaminhados pelo schema agregador `editorial-content`, mas isso precisa ser demonstrado por testes do fluxo completo, não presumido.
+
+### 18.5 Classificação e tratamento
+
+| Achado | Classe | Tratamento |
+|---|---|---|
+| Campos canônicos não expostos em Publication* | Projeção parcial possivelmente intencional | Definir view models por caso de uso e documentar exclusões. |
+| Fallback ID como nome/título e associação por nome | Coerção/associação semântica | Remover após adicionar diagnóstico e testes de referências explícitas. |
+| Resolução de mídia/entidade sem scope/type | Risco de integridade | Exigir scope + type + id e testar colisões entre escopos. |
+| Ordenação/seleção dentro dos componentes | Responsabilidade deslocada | Mover para adapter/composição tipada, respeitando Publication Plan. |
+| Props e records genéricos | Contrato permissivo | Criar unions de domínio e view models estritos. |
+| Valores monetários não somados sem diagnóstico | Risco de incompletude | Definir issue/estado de subtotal parcial antes de mudar cálculos. |
+
+Nenhuma perda foi classificada automaticamente como defeito funcional; algumas exclusões podem ser intencionais. Não remover campos de origem nem alterar dados para adequá-los aos adapters.
+
+### 18.6 Vertical slice proposta
+
+A primeira vertical slice recomendada é **Place → PublicationPlace → view model de cidade-base**, por ser dependência comum de VisitGroup, RouteStage, DayPlan e Excursion. Deve introduzir tipos canônicos discriminados, resolução estrita scope/type/id, view model explícito, props estritas em CityBase e testes positivos/negativos de referência e preservação. Comparar Egito e Marrocos sem migrar registros editoriais. Esta proposta ainda não foi implementada.
