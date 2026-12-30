@@ -110,32 +110,6 @@
   font-size: var(--ds-semantic-font-size-body);
   line-height: var(--ds-semantic-line-height-body);
 }
-.daily-timeline__entries {
-  display: grid;
-  gap: var(--ds-semantic-space-sm);
-  margin-top: var(--ds-semantic-space-md);
-}
-.daily-timeline__entry {
-  min-width: 0;
-  padding: var(--ds-semantic-space-sm) 0 0 var(--ds-semantic-space-md);
-  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-left: var(--ds-semantic-border-width-accent) solid var(--ds-semantic-color-border-subtle);
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-body);
-  line-height: var(--ds-semantic-line-height-body);
-}
-.daily-timeline__entry p {
-  margin: var(--ds-semantic-space-2xs) 0 0;
-}
-.daily-timeline__entry-label {
-  color: var(--ds-semantic-color-accent-strong);
-  font-size: var(--ds-semantic-font-size-xs);
-  font-weight: var(--ds-semantic-font-weight-bold);
-}
-.daily-timeline__entry-title {
-  color: var(--ds-semantic-color-text-primary);
-  font-weight: var(--ds-semantic-font-weight-semibold);
-}
 .daily-timeline__logistics {
   display: flex;
   flex-wrap: wrap;

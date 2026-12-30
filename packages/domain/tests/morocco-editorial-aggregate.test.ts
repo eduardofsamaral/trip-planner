@@ -147,7 +147,7 @@ describe("Morocco structured publication aggregate", () => {
     expect(new Set(markdownHashes).size).toBe(1);
   });
 
-  it("publishes 28 core fiches and three preparation blocks, composing all 20 days and media", () => {
+  it("publishes 35 core fiches and three preparation blocks, composing all 20 days and media", () => {
     const loaded = load();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();

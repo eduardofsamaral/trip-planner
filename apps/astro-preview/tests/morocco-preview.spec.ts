@@ -300,4 +300,24 @@ test.describe("Morocco Astro preview", () => {
       expect(results.violations).toEqual([]);
   });
 
+
+  test("daily timeline mobility legend uses canonical typed modes", async ({ page }) => {
+    await openMoroccoPreview(page);
+    const rabatToCasablanca = page
+      .locator(".daily-timeline__card")
+      .filter({ hasText: "Rabat → Casablanca e passeio leve" });
+    await expect(rabatToCasablanca.locator(".daily-timeline__mobility-legend")).toContainText(
+      "Trem · Tramway · Carro / táxi · A pé",
+    );
+    await expect(rabatToCasablanca.locator(".daily-timeline__mobility-legend")).toContainText("🚆");
+    await expect(rabatToCasablanca.locator(".daily-timeline__mobility-legend")).toContainText("🚊");
+    await expect(rabatToCasablanca).not.toContainText("A transferência ocorre depois do dia completo em Rabat");
+    const outboundFlight = page
+      .locator(".daily-timeline__card")
+      .filter({ hasText: "Recife → Marrakech" });
+    await expect(outboundFlight.locator(".daily-timeline__mobility-legend")).toContainText("Aéreo");
+    await expect(outboundFlight.locator(".daily-timeline__mobility-legend")).toContainText("✈️");
+    const meknes = page.locator(".daily-timeline__card").filter({ hasText: "Meknes (Volubilis opcional)" });
+    await expect(meknes.locator(".daily-timeline__mobility-legend")).toHaveCount(0);
+  });
 });

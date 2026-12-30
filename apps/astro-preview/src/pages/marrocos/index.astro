@@ -685,13 +685,7 @@ const cultureSafetyTopics = domainRecords
           </div>
         </div>
         <DailyTimeline
-          days={dayPlans.map((day) => ({
-            ...day,
-            entries: day.entries.map((entry) => ({
-              ...entry,
-              transportMode: entry.kind === "excursion" ? entry.transportMode : undefined,
-            })),
-          }))}
+          days={dayPlans}
           formatDate={(value) =>
             value
               ? new Intl.DateTimeFormat("pt-BR", { dateStyle: "medium", timeZone: "UTC" }).format(
@@ -700,18 +694,18 @@ const cultureSafetyTopics = domainRecords
               : ""
           }
           transportModeLabel={(mode) =>
-            (
-              ({
-                plane: "Aéreo",
-                train: "Trem",
-                bus: "Ônibus",
-                car: "Carro",
-                boat: "Barco",
-                walking: "A pé",
-              }) as Record<string, string>
-            )[mode ?? ""] ??
-            mode ??
-            "Não informado"
+            ({
+              flight: "Aéreo",
+              train: "Trem",
+              tram: "Tramway",
+              bus: "Ônibus",
+              car: "Carro / táxi",
+              ferry: "Balsa",
+              boat: "Barco",
+              walk: "A pé",
+              transfer: "Transfer",
+              other: "Outro modal",
+            })[mode ?? ""] ?? "Não informado"
           }
         />
       </section>

@@ -656,9 +656,9 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Atração" })).toHaveCount(0);
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Sugestão" })).toHaveCount(0);
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: /Aéreo|Ônibus|Transporte|Excursão/ })).toHaveCount(0);
-  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /Voo aéreo.*Cairo\/Gizé.*Aswan/ })).toBeVisible();
-  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /Excursão de ônibus.*Abu Simbel/ })).toBeVisible();
-  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /^\s*🚐\s*Aeroporto → hospedagem/i })).toBeVisible();
+  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: "Aéreo" })).toHaveCount(4);
+  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: "Excursão · ônibus · Abu Simbel" })).toBeVisible();
+  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: "Transfer" })).toHaveCount(3);
   for (const dayNumber of [7, 9, 14]) {
     const day = page.getByTestId("day-card").nth(dayNumber - 1);
     await expect(day.locator(".daily-timeline__mobility-legend")).toHaveCount(1);
@@ -711,7 +711,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(firstDay.locator(".daily-timeline__summary")).toContainText("Data operacional de referência");
   await expect(firstDay.locator(".daily-timeline__summary")).not.toContainText(/voo internacional/i);
   await expect(firstDay.locator(".daily-timeline__entry p").filter({ hasText: "Saída de Recife (REC)" })).toHaveCount(0);
-  await expect(firstDay.locator(".daily-timeline__mobility-legend")).toContainText(/voo internacional/i);
+  await expect(firstDay.locator(".daily-timeline__mobility-legend")).toContainText(/aéreo/i);
   await expect(firstDay.locator(".daily-timeline__entry-label")).toHaveCount(0);
 
   const cairoAswanDay = page.getByTestId("day-card").nth(6);
@@ -727,7 +727,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(luxorCairoDay.locator(".daily-timeline__summary")).not.toContainText(/voo doméstico/i);
   const returnDay = page.getByTestId("day-card").nth(14);
   await expect(returnDay.locator(".daily-timeline__summary")).not.toContainText(/voo internacional de retorno/i);
-  await expect(returnDay.locator(".daily-timeline__mobility-legend")).toContainText(/voo internacional/i);
+  await expect(returnDay.locator(".daily-timeline__mobility-legend")).toContainText("Aéreo");
   await expect(page.getByRole("heading", { name: "Orçamento", exact: true })).toBeVisible();
   const cityNames = await page.locator("#city-base-panel-cairo-gize .trip-city-chapter h3, #city-base-panel-aswan .trip-city-chapter h3, #city-base-panel-luxor .trip-city-chapter h3").allTextContents();
   expect(cityNames).toHaveLength(3);

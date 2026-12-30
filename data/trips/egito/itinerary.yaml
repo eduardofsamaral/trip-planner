@@ -5,12 +5,14 @@ records:
     type: Activity
     title: Recife → Cairo
     activity_type: transfer
+    mobility_modes: [flight]
     certainty: suggestion
     notes: "Modalidade indicada: voo internacional."
   - id: egypt-2027:activity:day-02
     type: Activity
     title: Chegada ao Egito
     activity_type: transfer
+    mobility_modes: [transfer]
     certainty: suggestion
     notes: "Modalidade indicada: aeroporto → hospedagem."
   - id: egypt-2027:activity:day-03
@@ -32,6 +34,7 @@ records:
     type: Activity
     title: Philae, Nilo e centro de Aswan
     activity_type: attraction
+    mobility_modes: [transfer, boat]
     certainty: suggestion
     notes: "Modalidade indicada: transfer local e barco para philae."
   - id: egypt-2027:excursion:abu-simbel
@@ -59,6 +62,7 @@ records:
     type: Activity
     title: Aswan → Luxor
     activity_type: transfer
+    mobility_modes: [transfer]
     certainty: suggestion
     notes: "Deslocamento preferencial: transfer privado rodoviário Aswan → Kom Ombo → Edfu → Luxor, com retirada na hospedagem de Aswan, bagagem no veículo e desembarque na hospedagem em Luxor. Estimativa preliminar de 7–9 horas incluindo as visitas; não programar atração com horário rígido na chegada. Guia, ingressos, permissões, preço, horários e operação dependem de cotação e reconfirmação."
   - id: egypt-2027:activity:day-12
@@ -70,12 +74,14 @@ records:
     type: Activity
     title: "Margem oeste: Vale dos Reis e Hatshepsut"
     activity_type: attraction
+    mobility_modes: [car]
     certainty: suggestion
     notes: "Modalidade indicada: motorista/guia recomendado."
   - id: egypt-2027:activity:day-15
     type: Activity
     title: Cairo → Recife
     activity_type: transfer
+    mobility_modes: [flight]
     certainty: suggestion
     notes: "Modalidade indicada: voo internacional."
   - id: egypt-2027:activity:day-16
