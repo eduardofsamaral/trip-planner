@@ -76,11 +76,9 @@ const transferFactsFor = (item: DisplayRouteItem) => {
     facts.find((fact) => fact.label === "Duração do trecho");
   const distance = facts.find((fact) => fact.label.startsWith("Distância "));
 
-  return [
-    modality,
-    duration,
-    distance,
-  ].filter((fact): fact is { label: string; value: string } => Boolean(fact));
+  return [modality, duration, distance].filter((fact): fact is { label: string; value: string } =>
+    Boolean(fact),
+  );
 };
 ---
 

@@ -207,16 +207,19 @@ const routeTransportLegs = domainRecords
     const evidence = evidenceRefs
       .map((ref) => routeEvidenceById.get(String((ref as { id?: string }).id)))
       .filter((item): item is NonNullable<typeof item> => Boolean(item));
-    const publishable = evidenceRefs.length > 0 && evidence.length === evidenceRefs.length &&
+    const publishable =
+      evidenceRefs.length > 0 &&
+      evidence.length === evidenceRefs.length &&
       evidence.every((item) => ["current", "needs_reconfirmation"].includes(String(item.status)));
     return {
       id: String(record.id),
       mode: String(record.mode ?? ""),
       fromId: from?.id ?? "",
       toId: to?.id ?? "",
-      durationMinutes: typeof record.segment_duration_minutes === "number"
-        ? record.segment_duration_minutes
-        : undefined,
+      durationMinutes:
+        typeof record.segment_duration_minutes === "number"
+          ? record.segment_duration_minutes
+          : undefined,
       distanceKm: typeof record.distance_km === "number" ? record.distance_km : undefined,
       distanceBasis: typeof record.distance_basis === "string" ? record.distance_basis : undefined,
       operator: typeof record.operator === "string" ? record.operator : undefined,
@@ -255,11 +258,24 @@ const legForStage = (stage: (typeof routeStages)[number]) => {
   return matches.length === 1 && matches[0].publishable ? matches[0] : undefined;
 };
 const factsForLeg = (leg: (typeof routeTransportLegs)[number]) => [
-  { label: "Modalidade", value: leg.mode === "transfer" ? "Excursão rodoviária (modalidade de referência)" : (routeModeLabels[leg.mode] ?? leg.mode) },
+  {
+    label: "Modalidade",
+    value:
+      leg.mode === "transfer"
+        ? "Excursão rodoviária (modalidade de referência)"
+        : (routeModeLabels[leg.mode] ?? leg.mode),
+  },
   ...(leg.operator ? [{ label: "Operador", value: leg.operator }] : []),
-  ...(leg.durationMinutes !== undefined ? [{ label: "Duração do trecho", value: formatRouteMinutes(leg.durationMinutes) }] : []),
+  ...(leg.durationMinutes !== undefined
+    ? [{ label: "Duração do trecho", value: formatRouteMinutes(leg.durationMinutes) }]
+    : []),
   ...(leg.distanceKm !== undefined && leg.distanceBasis && routeDistanceLabels[leg.distanceBasis]
-    ? [{ label: routeDistanceLabels[leg.distanceBasis], value: `${new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 }).format(leg.distanceKm)} km` }]
+    ? [
+        {
+          label: routeDistanceLabels[leg.distanceBasis],
+          value: `${new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 }).format(leg.distanceKm)} km`,
+        },
+      ]
     : []),
 ];
 const makeTransferItem = (
@@ -314,7 +330,10 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
     const facts = [
       { label: "Modalidade", value: "Excursão rodoviária compartilhada a cotar" },
       { label: "Condução acumulada", value: formatRouteMinutes(totalDriving) },
-      { label: "Distância rodoviária", value: `${new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 }).format(totalDistance)} km` },
+      {
+        label: "Distância rodoviária",
+        value: `${new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 }).format(totalDistance)} km`,
+      },
     ];
     const transfer = makeTransferItem(
       group.id + ":transport",
@@ -335,10 +354,7 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
   const detail = leg.reconfirmationRequired
     ? "Referência estimada; reconfirmar duração, estação e serviço antes da viagem."
     : "Serviço de referência.";
-  return [
-    card,
-    makeTransferItem(nextStage.id, route, leg.mode, factsForLeg(leg), detail),
-  ];
+  return [card, makeTransferItem(nextStage.id, route, leg.mode, factsForLeg(leg), detail)];
 });
 const gallery = media.filter((item) => item.role === "gallery");
 const totalNights =
