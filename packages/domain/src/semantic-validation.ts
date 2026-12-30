@@ -1,4 +1,5 @@
 import { validateReferences, type IndexedRecord, type TypedReference } from "./references.js";
+import type { EditorialRecord } from "./editorial-records.js";
 
 export type ValidationSeverity = "blocking" | "warning" | "informational";
 export interface DomainIssue {
@@ -28,6 +29,8 @@ export interface DomainDataset {
   manifest: TripManifest;
   sharedRecords?: readonly DomainRecord[];
   records: readonly DomainRecord[];
+  /** Editorial records validated against their family JSON Schema by loadTripDataset. */
+  editorialRecords?: readonly EditorialRecord[];
 }
 
 const refLike = (value: unknown): value is TypedReference =>
