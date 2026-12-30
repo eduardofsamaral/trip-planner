@@ -48,7 +48,7 @@ describe("Morocco structured publication aggregate", () => {
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.arrival_and_mobility === "string")).toBe(true);
     expect(cityEditorial.every((record) => Array.isArray((record.sections as Record<string, unknown>)?.local_transport) && ((record.sections as Record<string, unknown>).local_transport as unknown[]).length > 0)).toBe(true);
     expect(records.filter((record) => record.type === "Evidence")).toHaveLength(27);
-    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(17);
+    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(24);
     const meknesEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-meknes-volubilis");
     expect(meknesEditorial).toMatchObject({
       title: "Meknes (Volubilis opcional)",
