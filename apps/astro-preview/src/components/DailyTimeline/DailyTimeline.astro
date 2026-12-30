@@ -34,22 +34,28 @@ const mobilityLegend = (day: Props["days"][number]) =>
         `Excursão de ${transportModeLabel(entry.transportMode).toLowerCase()}${destinations ? ` · ${destinations}` : ""}`,
       ];
     }
-    if (typeof entry.notes === "string" && entry.notes.startsWith("Modalidade indicada:")) {
-      const label = entry.notes.replace(/^Modalidade indicada:\s*/, "");
-      return [label.charAt(0).toLocaleUpperCase("pt-BR") + label.slice(1)];
+    if (
+      typeof entry.notes === "string" &&
+      /^(?:Modalidade indicada|Transporte):\\s*/.test(entry.notes)
+    ) {
+      const note = entry.notes.replace(/^(?:Modalidade indicada|Transporte):\\s*/, "").trim();
+      const label = note.match(/^[^.!?]+[.!?]?/)?.[0]?.trim() ?? note;
+      return label ? [label.charAt(0).toLocaleUpperCase("pt-BR") + label.slice(1)] : [];
     }
     return [];
   });
 const mobilityIcon = (label: string) =>
-  /voo|aéreo/i.test(label)
+  /voo|aéreo|avião/i.test(label)
     ? "✈️"
-    : /barco|barca|philae/i.test(label)
-      ? "⛵"
-      : /ônibus|excursão/i.test(label)
-        ? "🚌"
-        : /aeroporto|hospedagem|transfer|motorista|carro/i.test(label)
-          ? "🚐"
-          : "🚶";
+    : /trem|oncf|ferrovi/i.test(label)
+      ? "🚆"
+      : /barco|barca|philae|balsa|ferry/i.test(label)
+        ? "⛴️"
+        : /ônibus|excursão/i.test(label)
+          ? "🚌"
+          : /aeroporto|hospedagem|transfer|motorista|carro|veículo|4x4|camelo/i.test(label)
+            ? "🚐"
+            : "🚶";
 const baseLabel = (day: Props["days"][number]) => day.overnightPlace?.name ?? day.base?.name;
 ---
 
