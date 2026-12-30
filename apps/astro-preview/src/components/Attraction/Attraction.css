@@ -253,6 +253,12 @@
 .experience-card__photo figcaption a {
   color: inherit;
   text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
+.experience-card__photo figcaption a {
+  color: inherit;
+  text-decoration: underline;
 }
 
 .experience-card--feature > .experience-card__intro,
