@@ -47,16 +47,26 @@ describe("Morocco structured publication aggregate", () => {
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.arrival_and_mobility === "string")).toBe(true);
     expect(cityEditorial.every((record) => Array.isArray((record.sections as Record<string, unknown>)?.local_transport) && ((record.sections as Record<string, unknown>).local_transport as unknown[]).length > 0)).toBe(true);
     expect(records.filter((record) => record.type === "Evidence")).toHaveLength(29);
-    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(24);
-    const meknesEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-meknes-volubilis");
+    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(25);
+    const meknesEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-meknes");
     expect(meknesEditorial).toMatchObject({
-      title: "Meknes (Volubilis opcional)",
+      title: "Meknes — cidade imperial",
       classification: "recommended",
       typical_visit_duration: { minimum: 1, maximum: 1, unit: "days", scope: "full_experience" },
     });
     expect(meknesEditorial?.subject_refs).toEqual([
       { scope: "shared", type: "Place", id: "place:city:meknes" },
-      { scope: "trip", type: "Activity", id: "morocco-2027:activity:day-12" },
+      { scope: "trip", type: "Excursion", id: "morocco-2027:excursion:meknes" },
+    ]);
+    const volubilisEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-volubilis");
+    expect(volubilisEditorial).toMatchObject({
+      title: "Volubilis — sítio arqueológico romano",
+      classification: "complementary",
+      typical_visit_duration: { minimum: 1, maximum: 2, unit: "hours", scope: "on_site" },
+    });
+    expect(volubilisEditorial?.subject_refs).toEqual([
+      { scope: "shared", type: "Place", id: "place:other:volubilis" },
+      { scope: "trip", type: "Excursion", id: "morocco-2027:excursion:volubilis" },
     ]);
     expect(records.filter((record) => record.type === "Excursion")).toHaveLength(2);
     const attractionEditorials = records.filter((record) => record.type === "AttractionEditorial");
