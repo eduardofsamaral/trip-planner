@@ -18,7 +18,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator('[data-template-section="route"]')).toBeVisible();
       await expect(page.locator('[data-template-section="groups"]')).toBeVisible();
       await expect(page.locator('[data-template-section="budget"]')).toBeVisible();
-      await expect(page.getByTestId("migration-coverage")).toContainText("38 unidades públicas previstas");
+      await expect(page.getByTestId("migration-coverage")).toContainText("39 unidades públicas previstas");
       await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
       await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("city-base")).toBeVisible();
   });
@@ -68,12 +68,8 @@ test.describe("Morocco Astro preview", () => {
 
   test("visit-group inventory and excursion navigation", async ({ page }) => {
     await openMoroccoPreview(page);
-      await expect(page.getByTestId("excursion-overview")).toBeVisible();
-      await expect(page.getByTestId("excursion-overview-card")).toHaveCount(2);
-      await expect(page.getByTestId("excursion-overview-card").first()).toContainText("Fez → Meknes → Fez");
-      await expect(page.getByTestId("excursion-overview-card").first()).toContainText("Dia inteiro");
-      await expect(page.getByTestId("excursion-overview-card").first()).toContainText("Roteiro principal");
-      await expect(page.getByTestId("excursion-overview-card").nth(1)).toContainText("Extensão opcional");
+      await expect(page.getByTestId("excursion-overview")).toHaveCount(0);
+      await expect(page.getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("[data-tab-panel]")).toHaveCount(5);
       await expect(page.locator("[data-tab-trigger]")).toHaveCount(5);
       await expect(page.locator('[data-tab-trigger="atlas-sahara"]')).toContainText("Atlas–Saara");
@@ -120,14 +116,10 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator("#city-base-panel-fez").getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("#city-base-panel-rabat").getByTestId("excursion-card")).toHaveCount(0);
       await expect(page.getByTestId("excursion-card").first().getByTestId("excursion-place")).toHaveCount(1);
-      await expect(page.getByTestId("excursion-card").first()).toContainText("Meknes (Volubilis opcional)");
-      const meknesLink = page.getByTestId("excursion-overview-card").first().getByRole("link", { name: "Ver detalhes da excursão" });
-      const meknesTarget = (await meknesLink.getAttribute("href"))!.slice(1);
-      await meknesLink.click();
-      await expect.poll(() => new URL(page.url()).hash).toBe(`#${meknesTarget}`);
-      await expect(page.locator("#city-base-panel-fez")).toBeVisible();
-      await expect(page.locator(`[id="${meknesTarget}"]`)).toBeVisible();
-      await expect(page.locator(`[id="${meknesTarget}"]`)).toHaveAttribute("data-testid", "excursion-card");
+      await expect(page.getByTestId("excursion-card").first()).toContainText("Meknes");
+      const meknesCard = page.locator("#city-base-panel-fez").getByTestId("excursion-card").filter({ hasText: "Meknes" }).first();
+      await expect(meknesCard).toBeVisible();
+      await expect(meknesCard).toHaveAttribute("id", "day-trip-morocco-2027:visit-group:meknes");
   });
 
   test("attraction inventory remains independent from other editorial domains", async ({ page }) => {
@@ -245,7 +237,7 @@ test.describe("Morocco Astro preview", () => {
     await expect(bahia.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("MAD 100");
 
     await page.locator('[data-tab-trigger="fez"]').click();
-    const meknes = attractions.filter({ hasText: "Meknes (Volubilis opcional)" }).first();
+    const meknes = attractions.filter({ hasText: "Meknes — cidade imperial" }).first();
     const meknesStats = meknes.locator(".experience-card__stats");
     await expect(meknes.locator('[data-indicator="best_time"] .atlas-indicator__label')).toHaveText("Quando visitar");
     const readGridLayout = () =>
