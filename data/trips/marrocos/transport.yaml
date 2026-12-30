@@ -123,7 +123,7 @@ records:
     direction: outbound
     origin: { label: Recife, code: REC, airport: Guararapes }
     destination: { label: Marrakech, code: RAK, airport: Menara }
-    comparison_date: 2026-12-29
+    comparison_date: "2026-12-29"
     evidence_refs:
       - { scope: trip, type: Evidence, id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026 }
     notes: "Preferir bilhete multi-city REC–RAK / CMN–REC. Não há voo direto identificado. Os tempos apresentados são soma dos trechos no ar e excluem a espera em Lisboa ou Madri; não representam duração porta a porta nem horários para outubro/2027."
