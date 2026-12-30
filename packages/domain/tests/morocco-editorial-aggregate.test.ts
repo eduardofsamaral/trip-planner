@@ -100,24 +100,21 @@ describe("Morocco structured publication aggregate", () => {
       { scope: "trip", type: "BudgetItem", id: "morocco-2027:budget:restaurant-argana-tanjia" },
     ]);
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(20);
-    const legacyTotal = records.find((record) => record.id === "morocco-2027:budget:trip-total-reference");
-    expect(legacyTotal).toMatchObject({
-      amount_min: 31600, amount_max: 41500, currency: "BRL", category: "trip_total",
-      certainty: "estimate", booking_status: "not_booked",
-    });
+    expect(records.some((record) => record.id === "morocco-2027:budget:trip-total-reference")).toBe(false);
     const budgetSummary = records.find((record) => record.type === "TripBudgetSummary");
     expect(budgetSummary).toMatchObject({
       id: "morocco-2027:budget-summary:main",
       party_size: 2, duration_days: 18, duration_nights: 16,
-      base_currency: "BRL", status: "incomplete", contingency_percent: 10,
+      base_currency: "BRL", status: "complete", amount_min: 31568, amount_max: 43611,
+      contingency_percent: 10, missing_categories: [],
     });
-    expect(budgetSummary?.missing_categories).toEqual([
-      "international_airfare", "accommodation", "meals", "internal_transport",
-      "excursions", "visas", "travel_insurance", "other_expenses",
-    ]);
     const includedRefs = budgetSummary?.included_item_refs as Array<{ id: string }>;
-    expect(includedRefs).toHaveLength(0);
-    expect(includedRefs).toEqual([]);
+    expect(includedRefs).toHaveLength(18);
+    expect(includedRefs.map((reference) => reference.id)).toContain("morocco-2027:budget:sahara-shared-tour-estimate");
+    expect(includedRefs.map((reference) => reference.id)).toContain("morocco-2027:budget:visa-exemption");
+    expect(includedRefs.every((reference) =>
+      records.find((record) => record.id === reference.id && record.type === "BudgetItem" && typeof record.quantity === "number"),
+    )).toBe(true);
 
 
     const groups = records.filter((record) => record.type === "VisitGroup");
