@@ -241,6 +241,62 @@ records:
     license: CC BY 4.0
     source_uri: https://commons.wikimedia.org/wiki/File:مسجد_الحسن_الثاني.jpg
     alt_default: Mesquita Hassan II junto ao Atlântico durante o crepúsculo, em Casablanca
+  - id: morocco-2027:media-asset:attraction-ait-ben-haddou
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Ksar_of_A%C3%AFt_Ben_Haddou.jpg?width=960
+    media_type: image
+    credit: Nawfal Kharbach
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Ksar_of_A%C3%AFt_Ben_Haddou.jpg
+    alt_default: Ksar fortificado de Aït Ben Haddou, com construções de terra na encosta do vale do Ounila
+  - id: morocco-2027:media-asset:attraction-dades-ouarzazate
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Skoura_Oasis%2C_Draa-Tafilalet%2C_Morocco.jpg?width=960
+    media_type: image
+    credit: IceBerries420
+    license: CC0 1.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Skoura_Oasis,_Draa-Tafilalet,_Morocco.jpg
+    alt_default: Oásis de Skoura, na região de Ouarzazate, com palmeiras e montanhas ao fundo
+  - id: morocco-2027:media-asset:attraction-dades-valley
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Monkey_Fingers_Dades_Gorge.jpg?width=960
+    media_type: image
+    credit: Elena Tatiana Chis
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Monkey_Fingers_Dades_Gorge.jpg
+    alt_default: Formações rochosas conhecidas como Monkey Fingers na Garganta do Dades, Marrocos
+  - id: morocco-2027:media-asset:attraction-todra-gorges
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Todra_Gorge.jpg?width=960
+    media_type: image
+    credit: Jon Lean
+    license: CC BY-SA 2.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Todra_Gorge.jpg
+    alt_default: Paredões de arenito e passagem do rio na Garganta de Todra, perto de Tinerhir
+  - id: morocco-2027:media-asset:attraction-ziz-valley
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Ziz_Valley_%2854243669083%29.jpg?width=960
+    media_type: image
+    credit: Jorge Franganillo
+    license: CC BY 2.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Ziz_Valley_(54243669083).jpg
+    alt_default: Palmeiral e relevo do Vale do Ziz em Ouled Chaker, Marrocos
+  - id: morocco-2027:media-asset:attraction-midelt
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/View_of_the_City_of_Midelt.jpg?width=960
+    media_type: image
+    credit: RACHID BAYA
+    license: CC BY 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:View_of_the_City_of_Midelt.jpg
+    alt_default: Vista da cidade de Midelt com as montanhas ao fundo
+  - id: morocco-2027:media-asset:attraction-ifrane
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Ifrane_city_center.jpg?width=960
+    media_type: image
+    credit: Mounir Neddi
+    license: CC0 1.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Ifrane_city_center.jpg
+    alt_default: Centro urbano de Ifrane com praça arborizada e edifícios de telhados inclinados
   - id: morocco-2027:media-usage:attraction-madraca-ben-youssef
     type: MediaUsage
     asset:
@@ -323,6 +379,7 @@ records:
       id: morocco-2027:editorial:attraction-dunas-de-erg-chebbi
     role: hero
     position: 15
+    caption: Dunas de Erg Chebbi · experiência de deserto junto a Merzouga
     alt: Dunas de Erg Chebbi, próximas a Merzouga
     visibility: public
   - id: morocco-2027:media-usage:attraction-madraca-al-attarine
@@ -662,4 +719,109 @@ records:
     role: thumbnail
     position: 34
     alt: Mesquita Hassan II junto ao Atlântico durante o crepúsculo, em Casablanca
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-ait-ben-haddou
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-ait-ben-haddou
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-ait-ben-haddou
+    role: hero
+    position: 35
+    caption: Aït Ben Haddou · ksar histórico
+    alt: Ksar fortificado de Aït Ben Haddou, com construções de terra na encosta do vale do Ounila
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-dades-ouarzazate
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-dades-ouarzazate
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-dades-ouarzazate
+    role: hero
+    position: 36
+    caption: Oásis de Skoura · região de Ouarzazate
+    alt: Oásis de Skoura, na região de Ouarzazate, com palmeiras e montanhas ao fundo
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-dades-valley
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-dades-valley
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-dades-valley
+    role: hero
+    position: 37
+    caption: Vale do Dades · formações Monkey Fingers
+    alt: Formações rochosas conhecidas como Monkey Fingers na Garganta do Dades, Marrocos
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-todra-gorges
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-todra-gorges
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-todra-gorges
+    role: hero
+    position: 38
+    caption: Gargantas de Todra · cânion
+    alt: Paredões de arenito e passagem do rio na Garganta de Todra, perto de Tinerhir
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-ziz-valley
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-ziz-valley
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-ziz-valley
+    role: hero
+    position: 39
+    caption: Vale do Ziz · palmeiral
+    alt: Palmeiral e relevo do Vale do Ziz em Ouled Chaker, Marrocos
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-midelt
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-midelt
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-midelt
+    role: hero
+    position: 40
+    caption: Midelt · cidade e montanhas
+    alt: Vista da cidade de Midelt com as montanhas ao fundo
+    visibility: public
+  - id: morocco-2027:media-usage:attraction-ifrane
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:attraction-ifrane
+    subject:
+      scope: trip
+      type: AttractionEditorial
+      id: morocco-2027:editorial:attraction-ifrane
+    role: hero
+    position: 41
+    caption: Ifrane · centro urbano
+    alt: Centro urbano de Ifrane com praça arborizada e edifícios de telhados inclinados
     visibility: public

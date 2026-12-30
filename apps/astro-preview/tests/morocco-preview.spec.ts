@@ -140,6 +140,60 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator(`[id="${meknesTarget}"]`)).toHaveAttribute("data-testid", "excursion-card");
   });
 
+  test("circuit attraction images are unique, licensed and linked to their source", async ({ page }) => {
+    await openMoroccoPreview(page);
+    await page.locator('[data-tab-trigger="atlas-sahara"]').click();
+    const circuitPanel = page.locator("#city-base-panel-atlas-sahara");
+    await expect(circuitPanel).toBeVisible();
+
+    const expectedStops = [
+      { id: "place:other:ait-ben-haddou", caption: "Aït Ben Haddou", license: "CC BY-SA 4.0" },
+      { id: "place:region:dades-ouarzazate", caption: "Oásis de Skoura", license: "CC0 1.0" },
+      { id: "place:other:dades-valley", caption: "Monkey Fingers", license: "CC BY-SA 4.0" },
+      { id: "place:other:todra-gorges", caption: "Gargantas de Todra", license: "CC BY-SA 2.0" },
+      { id: "place:city:merzouga", caption: "Dunas de Erg Chebbi", license: "CC BY-SA 4.0" },
+      { id: "place:other:ziz-valley-errachidia", caption: "Vale do Ziz", license: "CC BY 2.0" },
+      { id: "place:city:midelt", caption: "Midelt", license: "CC BY 4.0" },
+      { id: "place:city:ifrane", caption: "Ifrane", license: "CC0 1.0" },
+    ];
+    const routeCards = page.locator('[data-testid="intercity-route"] > .trip-base');
+    const routeSources = await routeCards.locator(".trip-base__media img").evaluateAll((images) =>
+      images.map((image) => (image as HTMLImageElement).currentSrc || (image as HTMLImageElement).src),
+    );
+    const gallerySources = await page.getByTestId("morocco-gallery").locator("img").evaluateAll((images) =>
+      images.map((image) => (image as HTMLImageElement).currentSrc || (image as HTMLImageElement).src),
+    );
+    const imageSources: string[] = [];
+
+    for (const expected of expectedStops) {
+      const stop = circuitPanel.locator(`[data-stop-id="${expected.id}"]`);
+      const image = stop.locator(".experience-card__photo img");
+      await expect(image).toHaveCount(1);
+      await image.scrollIntoViewIfNeeded();
+      await expect(image).toHaveAttribute("alt", /.+/);
+      const caption = stop.locator(".experience-card__photo figcaption");
+      await expect(caption).toContainText(expected.caption);
+      await expect(caption).toContainText(expected.license);
+      await expect(caption.getByRole("link", { name: "Fonte da imagem" })).toHaveAttribute(
+        "href",
+        /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/,
+      );
+      await expect.poll(() => image.evaluate((element) => {
+        const photo = element as HTMLImageElement;
+        return photo.complete && photo.naturalWidth > 0;
+      })).toBe(true);
+      imageSources.push(await image.evaluate((element) => {
+        const photo = element as HTMLImageElement;
+        return photo.currentSrc || photo.src;
+      }));
+    }
+
+    expect(imageSources).toHaveLength(8);
+    expect(new Set(imageSources).size).toBe(8);
+    expect(imageSources.some((source) => gallerySources.includes(source))).toBe(false);
+    expect(imageSources.some((source) => routeSources.includes(source))).toBe(false);
+  });
+
   test("attraction inventory remains independent from other editorial domains", async ({ page }) => {
     await openMoroccoPreview(page);
       await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(24);
