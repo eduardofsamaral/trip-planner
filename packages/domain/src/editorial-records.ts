@@ -129,6 +129,7 @@ export interface StayEditorial extends EditorialRecordBase {
     limitations?: string[];
     suitability?: string;
     conditions?: string;
+    price_and_conditions?: string;
     area_label?: string;
   };
   classification?: "recommended" | "alternative" | "less_suitable" | "reference" | "excluded";
