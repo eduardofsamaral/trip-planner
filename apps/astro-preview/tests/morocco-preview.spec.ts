@@ -198,6 +198,13 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(5);
       const routeCards = page.locator('[data-testid="intercity-route"] > .trip-base');
       await expect(routeCards).toHaveCount(5);
+      const circuitRouteCard = page.locator('[data-route-id="morocco-2027:visit-group:atlas-sahara"]');
+      await expect(circuitRouteCard.locator(".trip-base__transfer-facts")).toContainText(["Excursão rodoviária compartilhada a cotar", "19h", "1.080 km"]);
+      const fezRouteCard = page.locator('[data-route-id="morocco-2027:visit-group:fez"]');
+      await expect(fezRouteCard.locator(".trip-base__transfer-facts")).toContainText(["Trem ONCF", "2h59", "231 km"]);
+      const rabatRouteCard = page.locator('[data-route-id="morocco-2027:visit-group:rabat"]');
+      await expect(rabatRouteCard.locator(".trip-base__transfer-facts")).toContainText(["Trem ONCF", "1h15", "90 km"]);
+      await expect(routeCards.locator(".trip-base__media img")).toHaveCSS("border-radius", "0px");
       await expect(routeCards.locator(".trip-base__media img")).toHaveCount(5);
       await expect(routeCards.locator(".trip-base__media--fallback")).toHaveCount(0);
       await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
