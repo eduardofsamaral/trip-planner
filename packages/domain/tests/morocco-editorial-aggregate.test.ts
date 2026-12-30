@@ -46,7 +46,7 @@ describe("Morocco structured publication aggregate", () => {
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.profile === "string")).toBe(true);
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.arrival_and_mobility === "string")).toBe(true);
     expect(cityEditorial.every((record) => Array.isArray((record.sections as Record<string, unknown>)?.local_transport) && ((record.sections as Record<string, unknown>).local_transport as unknown[]).length > 0)).toBe(true);
-    expect(records.filter((record) => record.type === "Evidence")).toHaveLength(27);
+    expect(records.filter((record) => record.type === "Evidence")).toHaveLength(29);
     expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(24);
     const meknesEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-meknes-volubilis");
     expect(meknesEditorial).toMatchObject({
@@ -100,24 +100,21 @@ describe("Morocco structured publication aggregate", () => {
       { scope: "trip", type: "BudgetItem", id: "morocco-2027:budget:restaurant-argana-tanjia" },
     ]);
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(20);
-    const legacyTotal = records.find((record) => record.id === "morocco-2027:budget:trip-total-reference");
-    expect(legacyTotal).toMatchObject({
-      amount_min: 31600, amount_max: 41500, currency: "BRL", category: "trip_total",
-      certainty: "estimate", booking_status: "not_booked",
-    });
+    expect(records.some((record) => record.id === "morocco-2027:budget:trip-total-reference")).toBe(false);
     const budgetSummary = records.find((record) => record.type === "TripBudgetSummary");
     expect(budgetSummary).toMatchObject({
       id: "morocco-2027:budget-summary:main",
       party_size: 2, duration_days: 18, duration_nights: 16,
-      base_currency: "BRL", status: "incomplete", contingency_percent: 10,
+      base_currency: "BRL", status: "complete", amount_min: 31623, amount_max: 43611,
+      contingency_percent: 10, missing_categories: [],
     });
-    expect(budgetSummary?.missing_categories).toEqual([
-      "international_airfare", "accommodation", "meals", "internal_transport",
-      "excursions", "visas", "travel_insurance", "other_expenses",
-    ]);
     const includedRefs = budgetSummary?.included_item_refs as Array<{ id: string }>;
-    expect(includedRefs).toHaveLength(0);
-    expect(includedRefs).toEqual([]);
+    expect(includedRefs).toHaveLength(18);
+    expect(includedRefs.map((reference) => reference.id)).toContain("morocco-2027:budget:sahara-shared-tour-estimate");
+    expect(includedRefs.map((reference) => reference.id)).toContain("morocco-2027:budget:visa-exemption");
+    expect(includedRefs.every((reference) =>
+      records.find((record) => record.id === reference.id && record.type === "BudgetItem" && typeof record.quantity === "number"),
+    )).toBe(true);
 
 
     const groups = records.filter((record) => record.type === "VisitGroup");
@@ -187,11 +184,36 @@ describe("Morocco structured publication aggregate", () => {
       routeLabel: "Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez",
     });
     expect(publication.media).toHaveLength(25);
-    expect(publication.budgetSummary?.type).toBe("TripBudgetSummary");
-    expect(publication.budgetSummary?.status).toBe("incomplete");
-    expect(publication.budgetCategoryTotals).toEqual([]);
-    expect(publication.budgetSubtotals).toEqual([]);
-    expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total-reference"))).toBe(true);
+    expect(publication.budgetSummary).toMatchObject({
+      type: "TripBudgetSummary",
+      status: "complete",
+      amount_min: 31623,
+      amount_max: 43611,
+    });
+    expect(publication.budgetCategoryTotals).toHaveLength(9);
+    expect(publication.budgetCategoryTotals).toMatchObject([
+      { category: "international_airfare", currency: "BRL", amountMin: 13000, amountMax: 18000, itemCount: 1 },
+      { category: "accommodation", currency: "BRL", amountMin: 4899.372921, amountMax: 8137.941462, itemCount: 1 },
+      { category: "meals", currency: "BRL", amountMin: 3266.248614, amountMax: 4362.3795048, itemCount: 1 },
+      { category: "internal_transport", currency: "BRL", amountMin: 802.722117, amountMax: 1328.643504, itemCount: 1 },
+      { category: "excursions", currency: "BRL", amountMin: 4723.992, amountMax: 4723.992, itemCount: 1 },
+      { category: "attractions", currency: "BRL", amountMin: 963.2665403999998, amountMax: 963.2665403999998, itemCount: 10 },
+      { category: "visas", currency: "BRL", amountMin: 0, amountMax: 0, itemCount: 1 },
+      { category: "travel_insurance", currency: "BRL", amountMin: 650, amountMax: 1300, itemCount: 1 },
+      { category: "other_expenses", currency: "BRL", amountMin: 442.881168, amountMax: 830.40219, itemCount: 1 },
+    ]);
+    expect(publication.budgetSubtotals.map((item) => item.currency)).toEqual(["BRL", "EUR", "MAD"]);
+    expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total-reference"))).toBe(false);
+  });
+
+  it("keeps the legacy Jekyll public budget aligned while preserving internal history", () => {
+    const markdown = read("trips/marrocos.md");
+    const publicContent = markdown.split("<!-- INTERNAL:START -->")[0];
+    expect(publicContent).toContain("R$ 31.623–43.611");
+    expect(publicContent).not.toContain("R$ 31.600–41.500");
+    expect(publicContent).toContain('label="Excursões" value="R$ 4.724"');
+    expect(publicContent).toContain('label="Vistos" value="R$ 0"');
+    expect(markdown.slice(markdown.indexOf("<!-- INTERNAL:START -->"))).toContain("R$ 31.600–41.500");
   });
 
   it("keeps the Astro loader independent from Markdown and legacy Liquid markers", () => {

@@ -240,19 +240,23 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
   });
 
-  test("renders canonical incomplete budget summary without treating the legacy range as a total", async ({ page }) => {
+  test("renders the recalculated budget without the researched item catalog", async ({ page }) => {
     await openMoroccoPreview(page);
     const budget = page.getByTestId("trip-budget-summary");
     await expect(budget).toBeVisible();
-    await expect(budget).toHaveAttribute("data-budget-status", "incomplete");
-    await expect(budget.getByTestId("trip-budget-summary-total")).toHaveText("Não consolidado");
+    await expect(budget).toHaveAttribute("data-budget-status", "complete");
+    await expect(budget.getByTestId("trip-budget-summary-total")).toContainText(/31\.623.*43\.611/);
     await expect(budget).toContainText("2 pessoas");
     await expect(budget).toContainText("18 dias e 16 noites");
     await expect(budget).toContainText("contingência de 10%");
-    await expect(budget.locator('[data-budget-category="attractions"]')).toBeVisible();
-    await expect(budget.locator('[data-budget-category="international_airfare"]')).toContainText("A cotar");
-    await expect(page.getByTestId("legacy-budget-reference")).toContainText("R$ 31.600–41.500");
-    await expect(page.getByTestId("budget-items").locator("li")).toHaveCount(12);
+    await expect(budget.locator('[data-budget-category="international_airfare"]')).toContainText("R$ 13.000");
+    await expect(budget.locator('[data-budget-category="international_airfare"]')).toContainText("R$ 18.000");
+    await expect(budget.locator('[data-budget-category="attractions"]')).toContainText("R$ 963");
+    await expect(budget.locator('[data-budget-category="visas"]')).toContainText("R$ 0");
+    await expect(budget.getByText("A cotar")).toHaveCount(0);
+    await expect(page.getByRole("heading", { name: "Itens de orçamento pesquisados", exact: true })).toHaveCount(0);
+    await expect(page.getByTestId("legacy-budget-reference")).toHaveCount(0);
+    await expect(page.getByTestId("budget-items")).toHaveCount(0);
   });
 
   test("page sections, gallery, pending migration and content hygiene", async ({ page }) => {
@@ -273,7 +277,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
 
       await expect(page.getByRole("heading", { name: "Orçamento", exact: true })).toBeVisible();
-      await expect(page.getByRole("heading", { name: "Itens de orçamento pesquisados" })).toBeVisible();
+      await expect(page.getByRole("heading", { name: "Itens de orçamento pesquisados", exact: true })).toHaveCount(0);
 
       const bodyText = await page.locator("body").innerText();
       expect(bodyText).not.toContain("Gastronomia egípcia");
