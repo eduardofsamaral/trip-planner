@@ -101,6 +101,25 @@ describe("Morocco structured publication aggregate", () => {
       { scope: "trip", type: "BudgetItem", id: "morocco-2027:budget:restaurant-argana-tanjia" },
     ]);
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(20);
+    const legacyTotal = records.find((record) => record.id === "morocco-2027:budget:trip-total-reference");
+    expect(legacyTotal).toMatchObject({
+      amount_min: 31600, amount_max: 41500, currency: "BRL", category: "trip_total",
+      certainty: "estimate", booking_status: "not_booked",
+    });
+    const budgetSummary = records.find((record) => record.type === "TripBudgetSummary");
+    expect(budgetSummary).toMatchObject({
+      id: "morocco-2027:budget-summary:main",
+      party_size: 2, duration_days: 18, duration_nights: 16,
+      base_currency: "BRL", status: "incomplete", contingency_percent: 10,
+    });
+    expect(budgetSummary?.missing_categories).toEqual([
+      "international_airfare", "accommodation", "meals", "internal_transport",
+      "excursions", "visas", "travel_insurance", "other_expenses",
+    ]);
+    const includedRefs = budgetSummary?.included_item_refs as Array<{ id: string }>;
+    expect(includedRefs).toHaveLength(12);
+    expect(includedRefs.some((ref) => ref.id === legacyTotal?.id)).toBe(false);
+
 
     const groups = records.filter((record) => record.type === "VisitGroup");
     expect(groups.filter((record) => record.group_type === "base")).toHaveLength(4);
@@ -158,7 +177,11 @@ describe("Morocco structured publication aggregate", () => {
       routeLabel: "Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez",
     });
     expect(publication.media).toHaveLength(25);
-    expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total"))).toBe(true);
+    expect(publication.budgetSummary?.type).toBe("TripBudgetSummary");
+    expect(publication.budgetSummary?.status).toBe("incomplete");
+    expect(publication.budgetCategoryTotals.map((item) => item.category)).toContain("attractions");
+    expect(publication.budgetSubtotals.map((item) => item.currency)).toEqual(["MAD"]);
+    expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total-reference"))).toBe(true);
   });
 
   it("keeps the Astro loader independent from Markdown and legacy Liquid markers", () => {
