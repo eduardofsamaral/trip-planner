@@ -1887,7 +1887,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 {% include trip/budget-category.html label="Transporte interno" value="R$ 803–1.329" note="Trens, bate-volta Meknes, mobilidade urbana, táxis e traslados" icon="train.svg" %}
 {% include trip/budget-category.html label="Excursões" value="R$ 4.724" note="Circuito compartilhado Marrakech–Saara–Fez · 5 dias / 4 noites" icon="car.svg" %}
 {% include trip/budget-category.html label="Atrações" value="R$ 963" note="Dez ingressos principais para duas pessoas" icon="ticket.svg" %}
-{% include trip/budget-category.html label="Vistos" value="R$ 0" note="Brasileiros dispensados para turismo; reconfirmar regra oficial" icon="passport.svg" %}
+{% include trip/budget-category.html label="Vistos" value="R$ 0" note="Brasileiros dispensados para turismo; reconfirmar regra oficial" icon="clipboard-check.svg" %}
 {% include trip/budget-category.html label="Seguro-viagem" value="R$ 650–1.300" note="Duas pessoas · provisão sujeita à idade e cobertura" icon="shield-check.svg" %}
 {% include trip/budget-category.html label="Outras despesas" value="R$ 443–830" note="Taxas turísticas, gorjetas e conectividade" icon="credit-card.svg" %}
 </div></div>
