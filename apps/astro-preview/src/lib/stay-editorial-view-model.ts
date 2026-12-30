@@ -53,11 +53,10 @@ export function composeStayEditorialViewModel(
   const canonicalArea = resolveStayAreaName(item, records);
   const editorialArea = sections.area_label;
   const stay = resolveRelatedDomainRecord(item, "Stay", records);
-  const placeReference = stay?.place ??
-    subjectReferencesFor(item).find((reference) => reference.type === "Place");
+  const placeReference =
+    stay?.place ?? subjectReferencesFor(item).find((reference) => reference.type === "Place");
   const place = placeReference ? resolveDomainRecord(placeReference, records) : undefined;
-  const placeName =
-    typeof place?.name === "string" && place.name.trim() ? place.name : undefined;
+  const placeName = typeof place?.name === "string" && place.name.trim() ? place.name : undefined;
   return {
     areaName:
       canonicalArea ??
