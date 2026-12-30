@@ -166,14 +166,14 @@ test.describe("Morocco Astro preview", () => {
     await expect(attractionsSection).toHaveCount(1);
     await expect(excursionsSection).toHaveCount(1);
     const attractionsBeforeExcursions = await attractionsSection.evaluate(
-      (attractions, excursions) => Boolean(attractions.compareDocumentPosition(excursions) & Node.DOCUMENT_POSITION_FOLLOWING),
+      (attractions, excursions) => Boolean(excursions && attractions.compareDocumentPosition(excursions) & Node.DOCUMENT_POSITION_FOLLOWING),
       await excursionsSection.elementHandle(),
     );
     expect(attractionsBeforeExcursions).toBe(true);
     const gastronomySection = panel.getByTestId("city-gastronomy");
     if (await gastronomySection.count()) {
       const excursionsBeforeGastronomy = await excursionsSection.evaluate(
-        (excursions, gastronomy) => Boolean(excursions.compareDocumentPosition(gastronomy) & Node.DOCUMENT_POSITION_FOLLOWING),
+        (excursions, gastronomy) => Boolean(gastronomy && excursions.compareDocumentPosition(gastronomy) & Node.DOCUMENT_POSITION_FOLLOWING),
         await gastronomySection.elementHandle(),
       );
       expect(excursionsBeforeGastronomy).toBe(true);
