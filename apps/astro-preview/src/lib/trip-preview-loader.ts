@@ -23,9 +23,7 @@ function readEditorialTree(directory: string): string[] {
   return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
     const path = resolve(directory, entry.name);
     if (entry.isDirectory()) return readEditorialTree(path);
-    return entry.isFile() && entry.name.endsWith(".md")
-      ? [readFileSync(path, "utf8")]
-      : [];
+    return entry.isFile() && entry.name.endsWith(".md") ? [readFileSync(path, "utf8")] : [];
   });
 }
 
@@ -47,12 +45,8 @@ export function loadTripPreview(config: TripPreviewLoaderConfig) {
         readRepositoryFile("data/shared/places.yaml"),
         readRepositoryFile("data/shared/experiences.yaml"),
       ],
-      aggregateYamls: config.aggregateFiles.map((file) =>
-        readRepositoryFile(dataPath(file)),
-      ),
-      editorialMarkdowns: readEditorialTree(
-        resolve(repositoryRoot, config.editorialDirectory),
-      ),
+      aggregateYamls: config.aggregateFiles.map((file) => readRepositoryFile(dataPath(file))),
+      editorialMarkdowns: readEditorialTree(resolve(repositoryRoot, config.editorialDirectory)),
     },
     validators,
   );
