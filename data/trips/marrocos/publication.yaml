@@ -613,9 +613,81 @@
       ]
     },
     {
+      "id": "local-transport",
+      "title": "Transporte local",
+      "sequence": 6,
+      "content_type": "LocalTransportEditorial",
+      "units": [
+        {
+          "id": "local-transport-marrakech",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "LocalTransportEditorial",
+            "id": "morocco-2027:editorial:local-transport-marrakech"
+          },
+          "source": {
+            "path": "editorial/trips/morocco-2027/destinations/place-city-marrakech.md",
+            "heading": "Transporte local · Marrakech",
+            "sha256": "migrated-from-city-editorial-local_transport"
+          }
+        },
+        {
+          "id": "local-transport-fez",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "LocalTransportEditorial",
+            "id": "morocco-2027:editorial:local-transport-fez"
+          },
+          "source": {
+            "path": "editorial/trips/morocco-2027/destinations/place-city-fez.md",
+            "heading": "Transporte local · Fez",
+            "sha256": "migrated-from-city-editorial-local_transport"
+          }
+        },
+        {
+          "id": "local-transport-rabat",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "LocalTransportEditorial",
+            "id": "morocco-2027:editorial:local-transport-rabat"
+          },
+          "source": {
+            "path": "editorial/trips/morocco-2027/destinations/place-city-rabat.md",
+            "heading": "Transporte local · Rabat",
+            "sha256": "migrated-from-city-editorial-local_transport"
+          }
+        },
+        {
+          "id": "local-transport-casablanca",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "LocalTransportEditorial",
+            "id": "morocco-2027:editorial:local-transport-casablanca"
+          },
+          "source": {
+            "path": "editorial/trips/morocco-2027/destinations/place-city-casablanca.md",
+            "heading": "Transporte local · Casablanca",
+            "sha256": "migrated-from-city-editorial-local_transport"
+          }
+        }
+      ]
+    },
+    {
       "id": "preparation",
       "title": "Preparação, cultura e segurança",
-      "sequence": 6,
+      "sequence": 7,
       "content_type": "NarrativeBlock",
       "units": [
         {
