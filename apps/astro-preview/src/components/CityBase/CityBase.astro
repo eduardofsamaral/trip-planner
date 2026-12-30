@@ -3,6 +3,7 @@ import "./CityBase.css";
 import EditorialSections from "../EditorialSections.astro";
 import RegionSection from "../RegionSection/RegionSection.astro";
 import ExcursionCards from "../ExcursionCards/ExcursionCards.astro";
+import TransportComparison from "../TransportComparison/TransportComparison.astro";
 
 type RegionRole = "primary" | "alternative" | "conditional" | "not_recommended" | "experience";
 type Region = {
@@ -173,13 +174,14 @@ const sectionFor = (id: string) => sections.filter((section) => section.id === i
   )}
 
   {localTransport.length > 0 && (
-    <section class="city-base__local-transport" data-testid="city-local-transport">
-      <h4>Transporte local</h4>
-      <ul>
-        {localTransport.map((line) => (
-          <li>{String(line)}</li>
-        ))}
-      </ul>
-    </section>
+    <div data-testid="city-local-transport">
+      <TransportComparison
+        title="Transporte local"
+        titleLevel="h4"
+        presentation="list"
+        items={localTransport.map((line) => String(line))}
+        ariaLabel={`Informações de transporte local em ${base.title}`}
+      />
+    </div>
   )}
 </div>
