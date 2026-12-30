@@ -705,3 +705,35 @@ A extração deve preservar as diferenças legítimas dos dados dos dois roteiro
 ### 20.5 Limites desta evidência
 
 O mapeamento acima foi feito por leitura estática dos dois renderers e dos contratos consultados. Ainda não constitui prova de equivalência visual, de que todas as relações dos dados atuais sejam completas, nem de que o novo view model cubra todos os consumidores de `EditorialSections` e `ExcursionCards`. A próxima etapa é definir tipos fechados a partir dos tipos reais exportados pelo domínio e dos contratos dos componentes filhos, adicionar testes do adapter com fixtures dos dois pilotos e só então substituir a composição duplicada. Não alterar conteúdo editorial ou regras de publicação para facilitar a extração.
+
+
+## 21. Gate técnico para implementação do adapter compartilhado
+
+A consulta atual da main (SHA `b8f7779c9e6d6e998a2493a827cbe39604893423161aaac2cbbceeef00ae3d82`) e a inspeção da branch confirmam um bloqueio técnico anterior ao adapter: `PublicationDocument.editorialItems` e `PublicationPlanValidation.editorialItems` continuam declarados como `DomainRecord[]`; `DomainRecord` é uma interface aberta derivada de `IndexedRecord`. Logo, um adapter que consuma essas coleções ainda teria que revalidar tipos e fazer narrowing manual em runtime, contrariando a tipagem forte exigida pela #651.
+
+### 21.1 Estado dos contratos e testes de renderização
+
+- `PublicationVisitGroup` e `PublicationPlace` são interfaces projetadas, mas a projeção editorial permanece genérica.
+- Os testes E2E já protegem comportamentos importantes nos dois pilotos: ordem dos blocos de cidade-base, conteúdo, quantidade de excursões, regiões, transporte local e distinção entre cidade-base e circuito.
+- Marrocos tem testes específicos para `CityBase`; Egito testa a composição equivalente diretamente na página. Esses testes são bons contratos comportamentais de regressão, mas não substituem testes unitários do adapter.
+- A matriz de responsabilidades da seção 20 permanece válida; não é seguro implementar o adapter usando `DomainRecord[]` como se fosse um contrato discriminado.
+
+### 21.2 Sequência de implementação obrigatória
+
+1. **Tipagem discriminada editorial:** definir tipos TS confiáveis por família editorial e uma união discriminada que corresponda aos schemas; dados serializados permanecem `unknown` até validação.
+2. **Composição de publicação:** projetar `editorialItems` como união discriminada, mantendo o Publication Plan como autoridade de seleção/ordem/visibilidade e preservando proveniência e referências.
+3. **Adapter de cidade-base:** criar função pura e testável que recebe documento de publicação validado, plano validado e ID de VisitGroup; resolve referências por escopo/tipo/ID, retorna view model fechado e diagnósticos tipados.
+4. **Testes de adapter:** fixtures dos dois pilotos e casos negativos de referência ausente, ambígua, tipo incompatível, colisão de ID e campos obrigatórios ausentes; provar preservação de mídia, crédito/licença, conteúdo opcional e ordenação.
+5. **Componente compartilhado:** substituir primeiro o caminho de Marrocos; depois migrar Egito em mudança coordenada, preservando a ordem editorial já coberta pelos E2E.
+6. **Validação final:** typecheck, suíte de domínio, E2E Egito/Marrocos, build/publicação e inspeção visual desktop/mobile; comparar conteúdo e estrutura antes/depois.
+
+### 21.3 Critérios de bloqueio e preservação
+
+- Não criar adapter sobre `DomainRecord[]` com guards locais como solução definitiva.
+- Não usar igualdade de títulos/nomes como referência substituta.
+- Não alterar Publication Plan, schemas ou dados para contornar um adapter incompleto.
+- Não remover os caminhos atuais de Egito/Marrocos antes de comprovar paridade do view model e da renderização.
+- Não expandir `PublicationPlace` com propriedades que não tenham consumidor demonstrado.
+- Cada etapa deve ser uma PR coerente ou uma sequência pequena de commits na PR apropriada, sem merge automático.
+
+**Conclusão:** a próxima implementação deve começar pela união discriminada dos registros editoriais e sua projeção tipada no PublicationDocument. A extração visual de CityBase vem depois; fazê-la antes perpetuaria a fragilidade atual em outra camada.
