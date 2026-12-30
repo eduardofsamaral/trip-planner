@@ -309,27 +309,46 @@ records:
 
   - id: morocco-2027:evidence:transport-fez-rabat
     type: Evidence
-    claim: ONCF é a referência ferroviária para Fez–Rabat; CTM é alternativa rodoviária a comparar. Duração e tarifa publicadas são referências e precisam de reconfirmação.
+    claim: Referências de distância e duração do trem direto Fez–Rabat, com grade publicada pela ONCF e horários compilados por fontes secundárias.
     subject:
       scope: trip
       type: RouteStage
       id: morocco-2027:route-stage:fez-rabat
     status: needs_reconfirmation
-    certainty: fact
+    certainty: estimate
+    observed_at: "2026-12-29T00:00:00Z"
     sources:
       - https://www.oncf-voyages.ma/
-      - https://ctm.ma/
-    notes: Duração de referência do trem de aproximadamente 2h59 e tarifa observada de 125 MAD normal ou desde 49 MAD antecipada; não são horários nem preços garantidos.
+      - https://gare.ma/en/train-fes-rabat
+      - https://www.rome2rio.com/Train/F%C3%A8s/Gare-Rabat-Ville
+    notes: Aproximadamente 231 km por ferrovia e 2h56–3h01 de viagem direta; o registro usa 2h59 como referência. Horários, estação, tarifa e duração devem ser reconfirmados para a data da viagem.
   - id: morocco-2027:evidence:transport-rabat-casablanca
     type: Evidence
-    claim: ONCF é a referência ferroviária para Rabat–Casablanca; CTM é alternativa rodoviária a comparar. Duração e tarifa publicadas são referências e precisam de reconfirmação.
+    claim: Referências de distância e duração do trem entre Rabat e Casablanca; o tempo depende das estações e do serviço escolhido.
     subject:
       scope: trip
       type: RouteStage
       id: morocco-2027:route-stage:rabat-casablanca
     status: needs_reconfirmation
-    certainty: fact
+    certainty: estimate
+    observed_at: "2026-12-29T00:00:00Z"
     sources:
       - https://www.oncf-voyages.ma/
-      - https://ctm.ma/
-    notes: Duração de referência do trem de aproximadamente 1h06; ônibus tem referência secundária de 1h–1h20 e desde 35 MAD, sujeito a confirmação.
+      - https://www.rome2rio.com/Train/Rabat/Casablanca-Station-Morocco
+    notes: Aproximadamente 90 km e 1h09–1h20; o registro usa 1h15 como referência. Confirmar estação de chegada, horário, tarifa e acesso à hospedagem.
+
+  - id: morocco-2027:evidence:route-atlas-sahara
+    type: Evidence
+    claim: Distâncias e tempos de condução indicativos para o circuito rodoviário Marrakech–Dades–Merzouga–Midelt–Fez, sujeitos a rota, paradas, trânsito e condições das estradas.
+    subject:
+      scope: trip
+      type: VisitGroup
+      id: morocco-2027:visit-group:atlas-sahara
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: "2026-12-29T00:00:00Z"
+    sources:
+      - https://www.moroccotravel101.com/tours/5-day-desert-tour-from-marrakech/
+      - https://www.escortedmoroccotours.com/tours/5-days-sahara-desert-tour
+      - https://merzougadesertactivities.com/morocco-desert-tours/marrakech-to-merzouga-5-day-desert-tour
+    notes: Valores arredondados para planejamento: Marrakech–Dades 330 km/6h30; Dades–Merzouga 280 km/4h30; Merzouga–Midelt 270 km/4h30; Midelt–Fez 200 km/3h30. Soma aproximada de 1.080 km e 19 h de condução, sem incluir visitas, refeições, pausas, traslados ao acampamento ou atrasos. A modalidade compartilhada continua sendo preferência de pesquisa; operador e serviço ainda não selecionados.
