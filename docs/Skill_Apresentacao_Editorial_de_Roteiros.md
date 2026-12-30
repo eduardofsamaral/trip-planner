@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.31
+**Versão:** 6.32
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -48,10 +48,11 @@ Qualquer mudança no contrato de propriedade desses campos deve atualizar, na me
 
 A galeria de abertura, os cards de percurso/deslocamento e as fichas de atrações cumprem funções distintas e devem usar conjuntos de imagens próprios.
 
-- **Galeria de abertura:** apresenta a identidade e a variedade da viagem; não deve ser reutilizada nos cards das cidades-base ou circuitos.
-- **Percurso e etapas:** cada cidade-base ou circuito itinerante deve ter imagem própria, escolhida para representar a paisagem, o contexto urbano ou a experiência característica daquele agrupamento. Não repetir a mesma imagem entre agrupamentos diferentes.
-- **Atrações:** usar imagens específicas da atração, distintas da galeria de abertura e das imagens-resumo das etapas.
-- **Deslocamentos:** quando houver imagem associada a um trecho ou etapa, priorizar o trajeto, a paisagem percorrida ou o meio de transporte. Não usar fotografia genérica da cidade como substituta de uma imagem do deslocamento.
+- **Critério obrigatório de atrativo turístico:** toda imagem publicada deve apresentar um atrativo turístico real e identificável, ou uma experiência/paisagem que seja, por si, parte relevante da visita. Priorizar monumentos, arquitetura emblemática, sítios históricos, paisagens naturais marcantes, mercados tradicionais, manifestações culturais e experiências reconhecíveis do destino. A imagem precisa despertar interesse e comunicar por que aquele lugar merece ser visitado; não basta ser apenas uma fotografia diferente, bonita, documental ou geograficamente relacionada à cidade.
+- **Galeria de abertura:** apresenta a identidade e a variedade da viagem com imagens de atrativos e experiências representativos; não deve ser reutilizada nos cards das cidades-base ou circuitos.
+- **Percurso e etapas:** cada cidade-base ou circuito itinerante deve ter imagem própria, escolhida por seu apelo turístico e por representar um atrativo, paisagem ou experiência característica daquele agrupamento. Não repetir a mesma imagem entre agrupamentos diferentes. Evitar cenas genéricas de ruas, fachadas sem relevância, áreas portuárias/industriais ou vistas sem elemento de interesse claro, salvo quando forem atrações ou experiências intencionais do roteiro.
+- **Atrações:** usar imagens específicas da atração, que mostrem o elemento que justifica a visita, distintas da galeria de abertura e das imagens-resumo das etapas.
+- **Deslocamentos:** quando houver imagem associada a um trecho ou etapa, priorizar uma paisagem, marco ou experiência visualmente marcante do trajeto. Fotografias do meio de transporte só devem ser usadas quando o próprio transporte for parte relevante da experiência; não usar fotografia genérica da cidade ou infraestrutura sem apelo turístico.
 - **Sem imagem adequada:** omitir a imagem ou manter o fallback visual previsto pelo componente; não reutilizar outra fotografia apenas para preencher o espaço.
 - **Dados e proveniência:** registrar cada arquivo como `MediaAsset` e cada aplicação contextual como `MediaUsage`, com sujeito tipado, texto alternativo, crédito, licença e origem verificáveis. Não duplicar o arquivo sob outro ID para contornar a regra de não reutilização.
 
