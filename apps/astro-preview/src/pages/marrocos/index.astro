@@ -41,16 +41,13 @@ const cityBasePanels = bases.map((base, index) => {
     editorialItems.find(
       (item) =>
         item.type === "CityEditorial" &&
-        refsOf(item).some(
-          (ref) =>
-            (ref.type === "VisitGroup" && ref.id === base.id) ||
-            (ref.type === "Place" && ref.id === basePlaceId),
-        ),
+        (editorialReferencesVisitGroup(item, base.id) ||
+          refsOf(item).some((ref) => ref.type === "Place" && ref.id === basePlaceId)),
     ) ?? editorialItems.find((item) => item.type === "CityEditorial" && item.title === base.title);
   const regions = editorialItems.filter(
     (item): item is RegionEditorial =>
       item.type === "RegionEditorial" &&
-      refsOf(item).some((ref) => ref.type === "VisitGroup" && ref.id === base.id),
+      editorialReferencesVisitGroup(item, base.id),
   );
   const localItems = editorialItems.filter((item) => {
     if (
@@ -62,23 +59,12 @@ const cityBasePanels = bases.map((base, index) => {
       return false;
     const refs = refsOf(item);
     if (item.type === "LocalTransportEditorial") {
-      return refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id);
+      return editorialReferencesVisitGroup(item, base.id);
     }
     const placeRefs = refs.filter((ref) => ref.type === "Place");
     if (!placeRefs.some((ref) => placeBelongsToBase(ref.id, basePlaceId, places))) return false;
     if (item.type === "AttractionEditorial") {
-      const activityIds = refs.filter((ref) => ref.type === "Activity").map((ref) => ref.id);
-      const isExcursion = activityIds.some((id) =>
-        dayPlans.some(
-          (day) =>
-            day.base?.id === basePlaceId &&
-            day.entries.some(
-              (entry) =>
-                entry.id === id && entry.kind === "activity" && entry.activityType === "excursion",
-            ),
-        ),
-      );
-      if (isExcursion) return false;
+      if (isExcursionAttraction(item, basePlaceId, dayPlans)) return false;
     }
     return true;
   });
