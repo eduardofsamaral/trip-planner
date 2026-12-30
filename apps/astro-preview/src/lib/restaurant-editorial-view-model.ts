@@ -1,4 +1,5 @@
 import {
+  isLookupReference,
   resolveAreaName,
   resolveRelatedDomainRecord,
   resolveRestaurantSpecialties,
@@ -47,8 +48,8 @@ function observedPrices(
   item: EditorialLookupRecord,
   budgetItems: readonly BudgetRecord[],
 ): string[] {
-  const references = Array.isArray((item as Record<string, any>).price_refs)
-    ? (item as Record<string, any>).price_refs
+  const references = Array.isArray(item.price_refs)
+    ? item.price_refs.filter(isLookupReference)
     : [];
   return references
     .map((reference: Record<string, any>) => {
@@ -63,7 +64,7 @@ function observedPrices(
           : "valor não informado";
       return `${budget.label}: ${amount} ${currency}${budget.certainty === "estimate" ? " (estimativa)" : ""}`;
     })
-    .filter((entry): entry is string => Boolean(entry));
+    .filter((entry: string | undefined): entry is string => Boolean(entry));
 }
 
 export function composeRestaurantEditorialViewModel(
