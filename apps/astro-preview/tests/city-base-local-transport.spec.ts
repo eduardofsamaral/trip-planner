@@ -10,6 +10,7 @@ const record = (
   scope: "trip",
   type: "LocalTransportEditorial",
   id,
+  title: id,
   subject_refs: [{ scope: "trip", type: "VisitGroup", id: visitGroupId }],
   options,
   evidence_refs: [],
