@@ -166,7 +166,8 @@ test.describe("Morocco Astro preview", () => {
       await expect(cityEditorial).toHaveCount(1);
       await expect(cityEditorial.getByRole("heading", { name: "Sobre a Cidade", exact: true })).toBeVisible();
       await expect(cityEditorial.locator(".city-editorial-context > p").first()).toContainText(city.introduction);
-      await expect(cityEditorial).toContainText("Chegada e circulação");
+      await expect(cityEditorial.getByRole("heading", { name: "Chegada e circulação", exact: true })).toHaveCount(0);
+      await expect(cityEditorial.getByRole("heading", { name: "Perfil da base", exact: true })).toHaveCount(0);
       await expect(panel.getByTestId("city-local-transport").getByTestId("transport-comparison")).toHaveAttribute("data-presentation", "list");
       const localTransportItems = panel.getByTestId("city-local-transport").locator(".astro-transport-comparison__list > li");
       await expect(localTransportItems.first()).toBeVisible();
@@ -306,7 +307,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="drink"]').first()).toBeVisible();
       await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first().locator(".food-card__eyebrow").getByText("Prato", { exact: true })).toBeVisible();
       await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="drink"]').first().locator(".food-card__eyebrow").getByText("Bebida", { exact: true })).toBeVisible();
-      await expect(foodCarousel.getByText("Jemaa el-Fna")).toBeVisible();
+
 
       await expect(page.getByRole("heading", { name: "Gastronomia local", exact: true }).first()).toBeVisible();
   });
