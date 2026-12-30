@@ -167,6 +167,9 @@
         "area_label": {
           "type": "string",
           "minLength": 1
+        },
+        "price_and_conditions": {
+          "type": "string"
         }
       }
     },

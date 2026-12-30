@@ -3,6 +3,7 @@ import EditorialSections from "../EditorialSections.astro";
 import RegionSection from "../RegionSection/RegionSection.astro";
 import ExcursionCards from "../ExcursionCards/ExcursionCards.astro";
 import TransportComparison from "../TransportComparison/TransportComparison.astro";
+import type { EditorialRecord } from "../../../../../packages/domain/src/editorial-records.js";
 
 type RegionRole = "primary" | "alternative" | "conditional" | "not_recommended" | "experience";
 type Region = {
@@ -39,7 +40,7 @@ type CityBaseRecord = {
 
 interface Props {
   base: CityBaseRecord;
-  editorialItems: Array<Record<string, any>>;
+  editorialItems: EditorialRecord[];
   regions: Region[];
   excursions: Excursion[];
   domainRecords: Array<Record<string, any>>;
@@ -57,7 +58,13 @@ interface Props {
 const { base, editorialItems, regions, excursions, domainRecords, media, budgetItems, sections } =
   Astro.props as Props;
 
-const itemsOf = (type: string) => editorialItems.filter((item) => item.type === type);
+function itemsOf<T extends EditorialRecord["type"]>(
+  type: T,
+): Extract<EditorialRecord, { type: T }>[] {
+  return editorialItems.filter(
+    (item): item is Extract<EditorialRecord, { type: T }> => item.type === type,
+  );
+}
 const cityEditorial = itemsOf("CityEditorial");
 const attractions = itemsOf("AttractionEditorial");
 const gastronomy = itemsOf("FoodEditorial");
@@ -74,27 +81,21 @@ const transportStatusRank: Record<string, number> = {
   not_approved: 6,
 };
 const localTransport = localTransportRecords
-  .filter(
-    (item) =>
-      Array.isArray(item.subject_refs) &&
-      item.subject_refs.some(
-        (ref: Record<string, any>) => ref.type === "VisitGroup" && ref.id === base.id,
-      ),
-  )
-  .flatMap((record) => (Array.isArray(record.options) ? record.options : []))
-  .map((option: Record<string, any>, index: number) => ({ option, index }))
+  .filter((item) => item.subject_refs.some((ref) => ref.id === base.id))
+  .flatMap((record) => record.options)
+  .map((option, index) => ({ option, index }))
   .sort(
     (a, b) =>
       (transportStatusRank[String(a.option.status)] ?? 99) -
         (transportStatusRank[String(b.option.status)] ?? 99) || a.index - b.index,
   )
   .map(({ option }) => ({
-    id: String(option.id),
-    mode: String(option.mode),
+    id: option.id,
+    mode: option.mode,
     status: option.status,
-    label: String(option.label),
-    whenToUse: String(option.when_to_use),
-    description: String(option.description),
+    label: option.label,
+    whenToUse: option.when_to_use,
+    description: option.description,
     ...(typeof option.duration === "string" ? { duration: option.duration } : {}),
     ...(typeof option.cost === "string" ? { cost: option.cost } : {}),
     ...(typeof option.currency === "string" ? { currency: option.currency } : {}),
