@@ -25,7 +25,7 @@ test("attraction indicators compose duration, hours, visit window and explicit t
     {
       id: "duration",
       label: "Duração estimada",
-      value: "2–3h",
+      value: "2h–3h",
       note: "No local",
       icon: "/trip-planner/assets/icons/timer.svg",
     },
@@ -75,7 +75,7 @@ test("attraction indicators fall back to related Place admission costs when expl
     {
       id: "admission",
       label: "Ingresso",
-      value: "EGP 100–120 · geral",
+      value: "EGP 100–120",
       note: "Estimativa",
       icon: "/trip-planner/assets/icons/ticket.svg",
     },
