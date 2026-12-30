@@ -110,8 +110,18 @@ test.describe("Morocco Astro preview", () => {
       await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Museu Al Batha" })).toHaveCount(0);
       await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Bou Inania" })).toHaveCount(0);
       await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(8);
-      for (const title of ["Aït Ben Haddou", "Região de Dades/Ouarzazate", "Vale do Dades", "Gargantas de Todra", "Dunas de Erg Chebbi", "Vale do Ziz", "Midelt", "Ifrane"]) {
-        await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: title })).toHaveCount(1);
+      for (const stopId of [
+        "place:other:ait-ben-haddou",
+        "place:region:dades-ouarzazate",
+        "place:other:dades-valley",
+        "place:other:todra-gorges",
+        "place:city:merzouga",
+        "place:other:ziz-valley-errachidia",
+        "place:city:midelt",
+        "place:city:ifrane",
+      ]) {
+        const stop = circuitPanel.locator(`[data-stop-id="${stopId}"]`);
+        await expect(stop.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(1);
       }
       await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial")).toContainText("Dunas de Erg Chebbi");
       await expect(page.locator("#city-base-panel-fez").getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(0);
