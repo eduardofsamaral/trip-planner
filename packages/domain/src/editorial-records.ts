@@ -12,13 +12,15 @@ export type EditorialReferenceType =
   | "Restaurant"
   | "Stay"
   | "MediaUsage"
-  | "Evidence";
+  | "Evidence"
+  | "FoodExperience";
 
 export type EditorialReference = Omit<TypedReference, "type"> & {
-  type: EditorialReferenceType | string;
+  type: EditorialReferenceType;
 };
 
 export interface EditorialRecordBase {
+  scope: "trip";
   id: string;
   title: string;
   summary?: string;
@@ -133,6 +135,7 @@ export interface StayEditorial extends EditorialRecordBase {
 }
 
 export interface NarrativeBlock {
+  scope: "trip";
   id: string;
   type: "NarrativeBlock";
   kind: "culture" | "etiquette" | "safety";
