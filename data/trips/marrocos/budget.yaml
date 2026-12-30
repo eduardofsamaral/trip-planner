@@ -359,7 +359,7 @@ records:
         id: morocco-2027:evidence:budget-cost-estimates-2026-12-30
   - id: morocco-2027:budget:internal-transport-estimate
     type: BudgetItem
-    label: Transporte interno · trens, transporte urbano, táxis e traslados
+    label: Transporte interno · trens, bate-volta a Meknes, mobilidade urbana, táxis e traslados
     amount_min: 1450
     amount_max: 2400
     currency: MAD
