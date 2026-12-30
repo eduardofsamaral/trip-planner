@@ -4,11 +4,36 @@ import EditorialSections from "../EditorialSections.astro";
 import RegionSection from "../RegionSection/RegionSection.astro";
 import ExcursionCards from "../ExcursionCards/ExcursionCards.astro";
 
+type RegionRole = "primary" | "alternative" | "conditional" | "not_recommended" | "experience";
+type Region = {
+  id: string;
+  name: string;
+  role: RegionRole;
+  area?: string;
+  profile?: string;
+  summary?: string;
+  access?: string;
+  convenience?: string;
+  tradeoff?: string;
+  details?: string;
+};
+type Excursion = {
+  id: string;
+  title: string;
+  origin: string;
+  originId: string;
+  destinations: Array<{ id: string; name: string; attractions: Array<Record<string, any>> }>;
+  durationLabel?: string;
+  transportLabel?: string;
+  summary?: string;
+  statusState?: "primary" | "optional" | "suggestion";
+};
+
 interface Props {
   base: Record<string, any>;
   editorialItems: Array<Record<string, any>>;
-  regions: Array<Record<string, any>>;
-  excursions: Array<Record<string, any>>;
+  regions: Region[];
+  excursions: Excursion[];
   domainRecords: Array<Record<string, any>>;
   media: Array<Record<string, any>>;
   budgetItems: Array<Record<string, any>>;
