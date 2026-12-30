@@ -132,23 +132,31 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByRole("heading", { name: "Atrações e experiências", exact: true }).first()).toBeVisible();
   });
 
-  test("city-base tabs present their own canonical city introduction without duplication", async ({ page }) => {
+  test("city introductions are titled and scoped to their corresponding base tabs", async ({ page }) => {
     await openMoroccoPreview(page);
-    const expectedCities = ["Marrakech", "Fez", "Rabat", "Casablanca"];
+    const expectedCities = [
+      { id: "marrakech", introduction: "Entre os souks, os pátios dos palácios" },
+      { id: "fez", introduction: "Entre os labirintos de Fez el-Bali" },
+      { id: "rabat", introduction: "Capital marroquina de amplas avenidas e jardins" },
+      { id: "casablanca", introduction: "Entre a arquitetura art déco, a vida portuária" },
+    ];
+
     for (const city of expectedCities) {
-      const panel = page.locator(`#city-base-panel-${city.toLowerCase()}`);
-      const about = panel.getByTestId("city-about");
-      await expect(about).toHaveCount(1);
-      await expect(about.getByRole("heading", { name: "Sobre a Cidade", exact: true })).toBeVisible();
-      await expect(about.locator("p")).not.toBeEmpty();
-      const aboutText = (await about.locator("p").innerText()).trim();
-      await expect(panel.locator(".trip-city-chapter__copy")).not.toContainText(aboutText);
+      const panel = page.locator(`#city-base-panel-${city.id}`);
+      const cityEditorial = panel.getByTestId("editorial-group-CityEditorial");
+      await expect(cityEditorial).toHaveCount(1);
+      await expect(cityEditorial.getByRole("heading", { name: "Sobre a Cidade", exact: true })).toBeVisible();
+      await expect(cityEditorial.locator(".city-editorial-context > p").first()).toContainText(city.introduction);
+      await expect(cityEditorial).toContainText("Chegada e circulação");
+      await expect(cityEditorial).toContainText("Transporte local");
       await expect(panel.locator(".trip-city-chapter__copy")).toContainText("noites como base");
+      await expect(panel.locator(".trip-city-chapter__copy")).not.toContainText(city.introduction);
     }
-    await expect(page.getByText("Contexto das cidades-base", { exact: true })).toHaveCount(0);
-    await expect(page.getByText("Contexto da Cidade", { exact: true })).toHaveCount(0);
-    await expect(page.locator("#city-base-panel-atlas-sahara [data-testid='city-about']")).toHaveCount(0);
-    await expect(page.locator('[data-testid="editorial-group-CityEditorial"]')).toHaveCount(0);
+
+    await expect(page.getByRole("heading", { name: "Contexto das cidades-base", exact: true })).toHaveCount(0);
+    await expect(page.getByRole("heading", { name: "Contexto da Cidade", exact: true })).toHaveCount(0);
+    await expect(page.locator("#city-base-panel-atlas-sahara").getByTestId("editorial-group-CityEditorial")).toHaveCount(0);
+    await expect(page.getByTestId("editorial-group-CityEditorial")).toHaveCount(4);
   });
 
   test("gastronomy inventory, carousel interaction and dish classification", async ({ page }) => {
