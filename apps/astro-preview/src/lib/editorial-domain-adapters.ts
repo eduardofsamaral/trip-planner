@@ -87,3 +87,13 @@ export function resolveAreaName(
   const restaurant = resolveRelatedDomainRecord(item, "Restaurant", records);
   return restaurant?.area ? resolveDomainRecord(restaurant.area, records)?.name : undefined;
 }
+
+export function resolveRestaurantSpecialties(
+  item: EditorialLookupRecord,
+  records: readonly EditorialLookupRecord[],
+): string[] {
+  const specialties = resolveRelatedDomainRecord(item, "Restaurant", records)?.specialties;
+  return Array.isArray(specialties)
+    ? specialties.filter((value): value is string => typeof value === "string")
+    : [];
+}
