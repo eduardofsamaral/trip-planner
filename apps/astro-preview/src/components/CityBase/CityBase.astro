@@ -58,7 +58,9 @@ interface Props {
 const { base, editorialItems, regions, excursions, domainRecords, media, budgetItems, sections } =
   Astro.props as Props;
 
-function itemsOf<T extends EditorialRecord["type"]>(type: T): Extract<EditorialRecord, { type: T }>[] {
+function itemsOf<T extends EditorialRecord["type"]>(
+  type: T,
+): Extract<EditorialRecord, { type: T }>[] {
   return editorialItems.filter(
     (item): item is Extract<EditorialRecord, { type: T }> => item.type === type,
   );
