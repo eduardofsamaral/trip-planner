@@ -668,13 +668,7 @@ const cultureSafetyTopics = domainRecords
           </div>
         </div>
         <DailyTimeline
-          days={dayPlans.map((day) => ({
-            ...day,
-            entries: day.entries.map((entry) => ({
-              ...entry,
-              transportMode: entry.kind === "excursion" ? entry.transportMode : undefined,
-            })),
-          }))}
+          days={dayPlans}
           formatDate={(value) =>
             value
               ? new Intl.DateTimeFormat("pt-BR", { dateStyle: "medium", timeZone: "UTC" }).format(
@@ -682,7 +676,6 @@ const cultureSafetyTopics = domainRecords
                 )
               : ""
           }
-
         />
       </section>
       <TransportExecutionSection
