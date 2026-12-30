@@ -7,6 +7,7 @@ import StaySection from "./StaySection/StaySection.astro";
 import { composeEditorialGroups } from "../lib/editorial-groups.js";
 import { composeFoodEditorialViewModel } from "../lib/food-editorial-view-model.js";
 import { composeRestaurantEditorialViewModel } from "../lib/restaurant-editorial-view-model.js";
+import { composeStayEditorialViewModel } from "../lib/stay-editorial-view-model.js";
 import {
   resolveFoodExperience,
   type EditorialLookupRecord,
@@ -267,16 +268,20 @@ const editorialComponents = {
     }
 
     if (group.type === "StayEditorial") {
-      const stays = orderedEntries.map((item) => ({
-        item,
-        images: mediaFor(item),
-        priority: classification(item.classification),
-        summary: typeof item.summary === "string" ? item.summary : "",
-        details: detailEntries(asRecord(item.sections), ["area_label"]),
-        titleFor,
-        plainLines,
-        classification,
-      }));
+      const stays = orderedEntries.map((item) => {
+        const stayView = composeStayEditorialViewModel(lookupItem(item), lookupRecords);
+        return {
+          item,
+          images: mediaFor(item),
+          priority: classification(item.classification),
+          summary: typeof item.summary === "string" ? item.summary : "",
+          details: stayView.details,
+          areaName: stayView.areaName,
+          titleFor,
+          plainLines,
+          classification,
+        };
+      });
 
       return <StaySection title={group.title} stays={stays} />;
     }
