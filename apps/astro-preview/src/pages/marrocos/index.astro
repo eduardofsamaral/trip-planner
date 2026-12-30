@@ -130,29 +130,14 @@ const excursionCardItems = dayTrips.map((group) => {
         .filter((entry) => entry.kind === "activity" && entry.activityType === "excursion")
         .map((entry) => entry.id),
     );
-  const placeIds = group.places.map((place) => place.id);
-  const excursionMatches = domainRecords.filter(
-    (record) =>
-      record.type === "Excursion" &&
-      record.departure_base?.id === basePlaceId &&
-      Array.isArray(record.destinations) &&
-      record.destinations.length === 1 &&
-      record.destinations[0]?.id === group.places[0]?.id,
-  );
-  const excursion = excursionMatches.length === 1 ? excursionMatches[0] : undefined;
-  const excursionId = excursion?.id;
   const destinations = group.places.map((place) => ({
     id: place.id,
     name: place.name,
     attractions: editorialItems.filter(
       (item) =>
         item.type === "AttractionEditorial" &&
-        (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
-          (ref) => ref.type === "Place" && ref.id === place.id,
-        ) &&
-        (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
-          (ref) => ref.type === "Excursion" && ref.id === excursionId,
-        ),
+        refsOf(item).some((ref) => ref.type === "Place" && ref.id === place.id) &&
+        refsOf(item).some((ref) => ref.type === "Activity" && activityIds.includes(ref.id)),
     ),
   }));
   const relatedEntries = dayPlans
@@ -542,11 +527,6 @@ const cultureSafetyTopics = domainRecords
       </section>
     </Fragment>
     <Fragment slot="groups">
-      <ExcursionOverview
-        items={excursionOverviewItems}
-        title="Bate-voltas e extensões"
-        description="Resumo das visitas fora das cidades-base. As fichas completas ficam na aba da cidade de origem."
-      />
       <section class="trip-route" aria-labelledby="bases-title">
         <div class="catalog-heading">
           <div>
