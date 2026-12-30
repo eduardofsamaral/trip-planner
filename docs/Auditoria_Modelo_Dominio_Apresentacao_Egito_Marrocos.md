@@ -247,3 +247,73 @@ O `semantic-adapter.ts` também define `SemanticAdapterPlan.manifest` como `Reco
 ### Limitações atualizadas
 
 A cobertura de extração de propriedades de primeiro nível dos 30 schemas foi concluída. Não foram executados testes/builds nem validação integral dos datasets nesta etapa. A comparação registro a registro, a integridade referencial completa, a matriz de consumidores e a inspeção visual continuam pendentes; a auditoria permanece aberta.
+
+
+## 13. Mecanismo de aplicação dos contratos — proposta de enforcement
+
+**Objetivo:** fazer com que contratos de domínio, publicação e apresentação sejam verificáveis automaticamente e que violações críticas impeçam a integração. Documentação e revisão humana continuam necessárias, mas deixam de ser o único mecanismo de proteção.
+
+### 13.1 O que já existe e o que ainda não garante
+
+- `.github/workflows/skills-governance.yml` publica o check **Required Skills evidence** e verifica se o corpo da PR contém as seções e evidências exigidas pelo protocolo. Esse workflow fiscaliza a documentação da PR; não valida schemas, dados, tipos TypeScript, view models ou componentes.
+- `packages/domain/package.json` já expõe `typecheck` e `test`. É uma base para checks de domínio, mas a existência dos scripts não prova que a CI os execute em todos os caminhos de alteração.
+- `apps/astro-preview/package.json` expõe `check`, `build`, `test:e2e` e `test`; o script `test` encadeia check, build e Playwright. A estratégia E2E normativa exige, porém, casos independentes por domínio.
+- `apps/astro-preview/tests/egypt-preview.spec.ts` começa com um teste amplo que concentra verificações de vários domínios. `morocco-preview.spec.ts` já contém casos separados para diferentes comportamentos. A cobertura atual precisa ser reorganizada de acordo com a Skill E2E; não se deve usar o teste monolítico como gate suficiente.
+- `CityBase.astro` ainda recebe coleções `Record<string, any>`, seleciona e ordena transporte local e cria objetos de opção dentro do componente. Typecheck isolado não impede esse acoplamento enquanto os contratos de entrada continuarem permissivos.
+
+### 13.2 Gates automáticos propostos
+
+| Gate | Verificação obrigatória | Falha que deve bloquear |
+|---|---|---|
+| Schema e dados | Validar todos os manifestos, envelopes e registros dos roteiros ativos contra schemas; rejeitar propriedades inválidas e discriminadores desconhecidos | Registro inválido, tipo sem schema, envelope inválido |
+| Integridade referencial | Resolver todas as referências tipadas por `scope + type + id`; detectar ausentes, ambíguas, incompatíveis e duplicadas | Referência quebrada ou ID duplicado |
+| Publication Plan | Validar cada unidade, família editorial, status, visibilidade, exclusão justificada, cobertura e ausência de referências duplicadas | Unidade migrada sem registro, tipo divergente ou inventário inconsistente |
+| Schema ↔ TypeScript | Gerar tipos a partir dos schemas ou executar teste de equivalência que detecte drift; validar que todo discriminador possui schema e tipo correspondente | Schema sem tipo, tipo sem schema ou união discriminada incompleta |
+| Fronteira de domínio | Typecheck + regras estáticas para impedir `any`, `Record<string, any>`, imports de UI e coerções genéricas nas camadas protegidas | Escape de tipo ou dependência proibida |
+| Adapters | Testes unitários para cada mapper domínio → view model, incluindo campos opcionais, estados, referências, mídia, créditos/licenças e ausência explícita | Perda de campo, fallback silencioso ou projeção inválida |
+| Componentes | Props estritas, sem registros crus; testes de contrato para variantes, estados vazios, acessibilidade e responsividade | API permissiva ou comportamento divergente |
+| E2E | Casos independentes por domínio e roteiro; falha em um domínio não pode suprimir os demais | Regressão funcional, semântica ou de navegação |
+| Build e formatação | Typecheck, lint/formatação, build Astro e testes aplicáveis ao conjunto afetado | Erro de compilação, formatação ou build |
+
+Os checks devem ser incrementais por dependência e por caminho alterado, mas o conjunto completo de contratos dos roteiros ativos deve ter uma execução integral periódica e antes de mudanças estruturais de domínio. Otimização de CI não pode permitir que um arquivo de dados seja alterado sem executar seu validador correspondente.
+
+### 13.3 Como impedir merge no GitHub
+
+1. Dar nomes estáveis aos jobs/checks críticos, por exemplo `Domain schemas and references`, `Domain type contracts`, `Publication coverage`, `Astro component contracts`, `Astro E2E` e `Required Skills evidence`.
+2. Configurar ruleset ou proteção da branch `main` para exigir PR e todos os checks aplicáveis. Checks de domínio e governança não devem ser opcionais quando os respectivos arquivos forem alterados.
+3. Exigir resolução de conversas e aprovações conforme a política de revisão do repositório; mudanças em schemas, Skills e contratos devem ter revisão de responsáveis pelo domínio.
+4. Restringir bypass administrativo e force-push conforme a política adotada pelo projeto. Se houver bypass de emergência, exigir registro e revisão posterior.
+5. Verificar na configuração efetiva do GitHub que os nomes dos checks estão selecionados como obrigatórios. A existência do workflow ou um check vermelho, isoladamente, não prova que a branch esteja protegida.
+
+**Limitação de evidência:** nesta etapa foi inspecionado o workflow de governança, mas não foi possível confirmar a configuração efetiva de rulesets/proteção da branch `main`. Portanto, não se afirma que os checks atuais bloqueiem merge.
+
+### 13.4 Política para evitar contratos decorativos
+
+- Cada regra normativa deve apontar para pelo menos um teste/check executável ou ser explicitamente classificada como revisão humana.
+- Cada check deve apontar para a regra, schema ou contrato que fiscaliza.
+- Os checks devem falhar com mensagens que identifiquem arquivo, registro, propriedade e regra violada.
+- Não permitir `skip`, `continue-on-error`, tolerância genérica ou redução de expectativa para contornar violação de contrato.
+- Exceções temporárias precisam de identificador, justificativa, responsável e critério de remoção; não podem ocultar dados inválidos nem converter ausência obrigatória em fallback.
+- Testes sintéticos devem cobrir variantes legítimas e casos inválidos. Não basta validar somente os dois datasets atuais, pois eles não exercitam todos os ramos dos schemas.
+- Mudanças em schemas, tipos, adapters e consumidores devem ser integradas com seus testes e documentação na mesma PR, conforme o Protocolo.
+
+### 13.5 Implantação em etapas
+
+1. **Baseline sem bloqueio novo:** medir falhas reais nos dois pilotos e classificar defeitos, exceções legítimas e testes obsoletos. Não apagar nem corrigir conteúdo automaticamente.
+2. **Checks informativos:** publicar resultados e inventário de violações sem alterar ainda a política de merge.
+3. **Correção dos contratos:** implementar união discriminada, adapters tipados e testes de sincronização schema ↔ TypeScript; dividir testes E2E por domínio.
+4. **Enforcement:** tornar os checks estáveis obrigatórios no ruleset da main, após demonstrar que executam corretamente e cobrem os caminhos relevantes.
+5. **Prevenção de regressão:** manter fixtures positivas/negativas, cobertura de todos os tipos, validação integral dos roteiros ativos e auditoria periódica de exceções.
+
+A ativação do bloqueio deve ocorrer depois de estabilizar os checks, mas não pode ser esquecida como tarefa futura indefinida. A entrega da arquitetura deve incluir a configuração e a evidência do ruleset, ou registrar explicitamente esse item como bloqueio administrativo ainda pendente.
+
+### 13.6 Evidências adicionais observadas nesta etapa
+
+- Os dois loaders usam `loadTripDataset` e `composePublicationDocument`, mas repetem configuração e sequência de execução em `apps/astro-preview/src/lib/egypt.ts` e `morocco.ts`. A extração de infraestrutura comum deve manter as listas de agregados específicas como configuração declarativa.
+- `validateReferences` compara `scope`, `id` e `type`, e `validateDomain` percorre referências aninhadas nos registros. Isso fornece uma base de integridade referencial, mas ainda precisa ser executado contra os dois datasets completos e complementado com testes de cobertura/erros.
+- `validatePublicationPlan` já verifica referências, tipo de seção, IDs/sequências e status de unidades. Ainda é necessário testar explicitamente a cobertura integral do inventário e garantir que o resultado seja gate de CI.
+- O teste amplo de Egito e os testes mais segmentados de Marrocos não cumprem de forma uniforme a estratégia E2E normativa. A refatoração deverá preservar todas as expectativas válidas e provar independência entre domínios.
+
+### Limitações desta etapa
+
+A proposta de enforcement foi documentada, mas não implementada. Não foram alterados workflows, rulesets, schemas, tipos, dados ou testes. Não foram executados typecheck, testes de domínio, build ou Playwright. A validação registro a registro e a confirmação da proteção efetiva da branch permanecem pendentes.
