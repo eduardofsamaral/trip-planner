@@ -50,3 +50,18 @@ test("editorial adapter does not resolve ambiguous name-only fallback", () => {
 
   expect(resolveFoodExperience(item, records)).toBeUndefined();
 });
+
+test("editorial adapter rejects explicit type or scope mismatches", () => {
+  const records: EditorialLookupRecord[] = [
+    { scope: "trip-a", type: "Restaurant", id: "shared-id", name: "Mercado" },
+  ];
+
+  expect(resolveDomainRecord(
+    { scope: "trip-a", type: "FoodExperience", id: "shared-id" },
+    records,
+  )).toBeUndefined();
+  expect(resolveDomainRecord(
+    { scope: "trip-b", type: "Restaurant", id: "shared-id" },
+    records,
+  )).toBeUndefined();
+});
