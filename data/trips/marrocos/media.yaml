@@ -201,6 +201,46 @@ records:
     license: CC BY-SA 4.0
     source_uri: https://commons.wikimedia.org/wiki/File:The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg
     alt_default: Esplanada e arquitetura da Mesquita Hassan II à beira-mar em Casablanca
+  - id: morocco-2027:media-asset:route-marrakech
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Jemaa_el-Fnaa_%287160846079%29.jpg?width=1200
+    media_type: image
+    credit: Jorge Láscar · CC BY 2.0
+    license: CC BY 2.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Jemaa_el-Fnaa_%287160846079%29.jpg
+    alt_default: Praça Jemaa el-Fna ao entardecer, com o movimento da medina de Marrakech
+  - id: morocco-2027:media-asset:route-atlas-sahara
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Tizi_N_tichka_road%2C_Morocco.jpg?width=1200
+    media_type: image
+    credit: GuHKS · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Tizi_N_tichka_road,_Morocco.jpg
+    alt_default: Estrada sinuosa da passagem Tizi n'Tichka, atravessando o Alto Atlas
+  - id: morocco-2027:media-asset:route-fez
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_of_Street_Scene_-_Medina_%28Old_City%29_-_Fez_-_Morocco.jpg?width=1200
+    media_type: image
+    credit: Adam Jones, Ph.D. · CC BY-SA 3.0
+    license: CC BY-SA 3.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Panorama_of_Street_Scene_-_Medina_(Old_City)_-_Fez_-_Morocco.jpg
+    alt_default: Panorama de uma rua da medina antiga de Fez
+  - id: morocco-2027:media-asset:route-rabat
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Kasbah_of_the_Udayas%2C_Rabat_-_mouth_of_bouregreg.jpg?width=1200
+    media_type: image
+    credit: Aemazy · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Kasbah_of_the_Udayas,_Rabat_-_mouth_of_bouregreg.jpg
+    alt_default: Vista do estuário do Bouregreg a partir das muralhas da Kasbah dos Oudaias, em Rabat
+  - id: morocco-2027:media-asset:route-casablanca
+    type: MediaAsset
+    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Casablanca-port.jpg?width=1200
+    media_type: image
+    credit: Niels Johannes · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Casablanca-port.jpg
+    alt_default: Embarcações no porto de Casablanca
   - id: morocco-2027:media-usage:attraction-madraca-ben-youssef
     type: MediaUsage
     asset:
@@ -552,4 +592,74 @@ records:
     position: 5
     caption: Casablanca · Mesquita Hassan II
     alt: Esplanada e arquitetura da Mesquita Hassan II à beira-mar em Casablanca
+    visibility: public
+  - id: morocco-2027:media-usage:route-marrakech
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:route-marrakech
+    subject:
+      scope: trip
+      type: VisitGroup
+      id: morocco-2027:visit-group:marrakech
+    role: thumbnail
+    position: 30
+    alt: Praça Jemaa el-Fna ao entardecer, com o movimento da medina de Marrakech
+    visibility: public
+  - id: morocco-2027:media-usage:route-atlas-sahara
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:route-atlas-sahara
+    subject:
+      scope: trip
+      type: VisitGroup
+      id: morocco-2027:visit-group:atlas-sahara
+    role: thumbnail
+    position: 31
+    alt: Estrada sinuosa da passagem Tizi n'Tichka, atravessando o Alto Atlas
+    visibility: public
+  - id: morocco-2027:media-usage:route-fez
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:route-fez
+    subject:
+      scope: trip
+      type: VisitGroup
+      id: morocco-2027:visit-group:fez
+    role: thumbnail
+    position: 32
+    alt: Panorama de uma rua da medina antiga de Fez
+    visibility: public
+  - id: morocco-2027:media-usage:route-rabat
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:route-rabat
+    subject:
+      scope: trip
+      type: VisitGroup
+      id: morocco-2027:visit-group:rabat
+    role: thumbnail
+    position: 33
+    alt: Vista do estuário do Bouregreg a partir das muralhas da Kasbah dos Oudaias, em Rabat
+    visibility: public
+  - id: morocco-2027:media-usage:route-casablanca
+    type: MediaUsage
+    asset:
+      scope: trip
+      type: MediaAsset
+      id: morocco-2027:media-asset:route-casablanca
+    subject:
+      scope: trip
+      type: VisitGroup
+      id: morocco-2027:visit-group:casablanca
+    role: thumbnail
+    position: 34
+    alt: Embarcações no porto de Casablanca
     visibility: public
