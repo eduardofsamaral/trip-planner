@@ -2,7 +2,6 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import EditorialSections from "../../components/EditorialSections.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
-import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 import TripGallery from "../../components/TripGallery/TripGallery.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
@@ -26,16 +25,6 @@ const hero = media.find((item) => item.role === "hero");
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const circuit = visitGroups.find((item) => item.groupType === "itinerary_circuit");
 const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
-const excursionOverviewItems = dayTrips.map((item) => ({
-  id: item.id,
-  origin: item.parentGroupTitle ?? "Base de origem",
-  destination: item.title,
-  returnTo: item.parentGroupTitle ?? "Base de origem",
-  durationLabel: item.durationLabel,
-  summary: item.notes,
-  statusState: item.statusState ?? "suggestion",
-  href: `#day-trip-${item.id}`,
-}));
 const refsOf = (item: Record<string, any>) =>
   Array.isArray(item.subject_refs) ? item.subject_refs : [];
 const placesById = new Map<string, { parent?: { id?: string } }>(
@@ -134,30 +123,17 @@ const circuitEditorialItems = editorialItems.filter(
 const excursionCardItems = dayTrips.map((group) => {
   const base = bases.find((candidate) => candidate.id === group.parentGroupId);
   const basePlaceId = base?.places[0]?.id ?? "";
-  const activityIds = dayPlans
-    .filter((day) => day.base?.id === basePlaceId && day.kind === "excursion")
-    .flatMap((day) =>
-      day.entries
-        .filter((entry) => entry.kind === "activity" && entry.activityType === "excursion")
-        .map((entry) => entry.id),
-    );
-  const placeIds = group.places.map((place) => place.id);
-  const relatedAttractions = editorialItems.filter(
-    (item) =>
-      item.type === "AttractionEditorial" &&
-      (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
-        (ref) =>
-          (ref.type === "Activity" && activityIds.includes(ref.id)) ||
-          (ref.type === "Place" && placeIds.includes(ref.id)),
-      ),
-  );
+  const activityIds = domainRecords
+    .filter((record) => record.type === "Activity" && record.activity_type === "excursion")
+    .map((record) => record.id);
   const destinations = group.places.map((place) => ({
     id: place.id,
     name: place.name,
-    attractions: relatedAttractions.filter((item) =>
-      (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
-        (ref) => ref.type === "Place" && ref.id === place.id,
-      ),
+    attractions: editorialItems.filter(
+      (item) =>
+        item.type === "AttractionEditorial" &&
+        refsOf(item).some((ref) => ref.type === "Place" && ref.id === place.id) &&
+        refsOf(item).some((ref) => ref.type === "Activity" && activityIds.includes(ref.id)),
     ),
   }));
   const relatedEntries = dayPlans
@@ -547,11 +523,6 @@ const cultureSafetyTopics = domainRecords
       </section>
     </Fragment>
     <Fragment slot="groups">
-      <ExcursionOverview
-        items={excursionOverviewItems}
-        title="Bate-voltas e extensões"
-        description="Resumo das visitas fora das cidades-base. As fichas completas ficam na aba da cidade de origem."
-      />
       <section class="trip-route" aria-labelledby="bases-title">
         <div class="catalog-heading">
           <div>
@@ -864,7 +835,7 @@ const cultureSafetyTopics = domainRecords
     </Fragment>
     <Fragment slot="diagnostics">
       <p data-testid="migration-coverage">
-        {coverage.publicEditorialUnitCount} unidades públicas previstas (28 fichas editoriais + 3
+        {coverage.publicEditorialUnitCount} unidades públicas previstas (29 fichas editoriais + 3
         blocos de preparação) ·{coverage.migratedEditorialUnitCount} migradas ·{" "}
         {coverage.pendingEditorialUnitCount} pendentes.
       </p>

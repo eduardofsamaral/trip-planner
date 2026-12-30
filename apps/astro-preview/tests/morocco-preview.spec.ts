@@ -18,7 +18,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator('[data-template-section="route"]')).toBeVisible();
       await expect(page.locator('[data-template-section="groups"]')).toBeVisible();
       await expect(page.locator('[data-template-section="budget"]')).toBeVisible();
-      await expect(page.getByTestId("migration-coverage")).toContainText("38 unidades públicas previstas");
+      await expect(page.getByTestId("migration-coverage")).toContainText("39 unidades públicas previstas");
       await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
       await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("city-base")).toBeVisible();
   });
@@ -78,12 +78,8 @@ test.describe("Morocco Astro preview", () => {
 
   test("visit-group inventory and excursion navigation", async ({ page }) => {
     await openMoroccoPreview(page);
-      await expect(page.getByTestId("excursion-overview")).toBeVisible();
-      await expect(page.getByTestId("excursion-overview-card")).toHaveCount(2);
-      await expect(page.getByTestId("excursion-overview-card").first()).toContainText("Fez → Meknes → Fez");
-      await expect(page.getByTestId("excursion-overview-card").first()).toContainText("Dia inteiro");
-      await expect(page.getByTestId("excursion-overview-card").first()).toContainText("Roteiro principal");
-      await expect(page.getByTestId("excursion-overview-card").nth(1)).toContainText("Extensão opcional");
+      await expect(page.getByTestId("excursion-overview")).toHaveCount(0);
+      await expect(page.getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("[data-tab-panel]")).toHaveCount(5);
       await expect(page.locator("[data-tab-trigger]")).toHaveCount(5);
       await expect(page.locator('[data-tab-trigger="atlas-sahara"]')).toContainText("Atlas–Saara");
@@ -130,14 +126,11 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator("#city-base-panel-fez").getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("#city-base-panel-rabat").getByTestId("excursion-card")).toHaveCount(0);
       await expect(page.getByTestId("excursion-card").first().getByTestId("excursion-place")).toHaveCount(1);
-      await expect(page.getByTestId("excursion-card").first()).toContainText("Meknes (Volubilis opcional)");
-      const meknesLink = page.getByTestId("excursion-overview-card").first().getByRole("link", { name: "Ver detalhes da excursão" });
-      const meknesTarget = (await meknesLink.getAttribute("href"))!.slice(1);
-      await meknesLink.click();
-      await expect.poll(() => new URL(page.url()).hash).toBe(`#${meknesTarget}`);
-      await expect(page.locator("#city-base-panel-fez")).toBeVisible();
-      await expect(page.locator(`[id="${meknesTarget}"]`)).toBeVisible();
-      await expect(page.locator(`[id="${meknesTarget}"]`)).toHaveAttribute("data-testid", "excursion-card");
+      await expect(page.getByTestId("excursion-card").first()).toContainText("Meknes");
+      await page.locator('[data-tab-trigger="fez"]').click();
+      const meknesCard = page.locator('#city-base-panel-fez [data-excursion-id="morocco-2027:visit-group:meknes"]');
+      await expect(meknesCard).toBeVisible();
+      await expect(meknesCard).toHaveAttribute("id", "day-trip-morocco-2027:visit-group:meknes");
   });
 
   test("circuit attraction images are unique, licensed and linked to their source", async ({ page }) => {
@@ -196,11 +189,60 @@ test.describe("Morocco Astro preview", () => {
 
   test("attraction inventory remains independent from other editorial domains", async ({ page }) => {
     await openMoroccoPreview(page);
-      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(24);
-      await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Meknes (Volubilis opcional)" })).toHaveCount(1);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(25);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Meknes — cidade imperial" })).toHaveCount(1);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Volubilis — sítio arqueológico romano" })).toHaveCount(1);
       await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(1);
 
       await expect(page.getByRole("heading", { name: "Atrações e experiências", exact: true }).first()).toBeVisible();
+  });
+
+  test("Meknes and Volubilis excursions render their own canonical attraction cards inside Fez", async ({ page }) => {
+    await openMoroccoPreview(page);
+    await page.locator('[data-tab-trigger="fez"]').click();
+    const panel = page.locator("#city-base-panel-fez");
+    await expect(panel).toBeVisible();
+
+    const excursionCards = panel.getByTestId("excursion-card");
+    await expect(excursionCards).toHaveCount(2);
+
+    const meknesCard = excursionCards.filter({ hasText: "Meknes" }).first();
+    await expect(meknesCard).toHaveAttribute("data-excursion-id", "morocco-2027:visit-group:meknes");
+    await expect(meknesCard).toContainText("Roteiro principal");
+    await expect(meknesCard.getByTestId("excursion-place")).toContainText("Meknes");
+    await expect(meknesCard.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(1);
+    await expect(meknesCard).toContainText("Bab Mansour");
+    await expect(meknesCard).toContainText("Place el-Hedim");
+    await expect(meknesCard).not.toContainText("sítio arqueológico romano");
+
+    const volubilisCard = page.locator('#city-base-panel-fez [data-excursion-id="morocco-2027:visit-group:volubilis"]');
+    await expect(volubilisCard).toHaveCount(1);
+    await expect(volubilisCard).toBeVisible();
+    await expect(volubilisCard).toContainText("Extensão opcional");
+    await expect(volubilisCard.getByTestId("excursion-place")).toContainText("Volubilis");
+    await expect(volubilisCard.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(1);
+    await expect(volubilisCard).toContainText("sítio arqueológico romano");
+    await expect(volubilisCard).toContainText("mosaicos");
+    await expect(volubilisCard).not.toContainText("Bab Mansour");
+
+    const attractionsSection = panel.getByTestId("city-attractions");
+    const excursionsSection = panel.getByTestId("excursion-cards");
+    await expect(attractionsSection).toHaveCount(1);
+    await expect(excursionsSection).toHaveCount(1);
+    const attractionsBeforeExcursions = await attractionsSection.evaluate(
+      (attractions, excursions) => Boolean(excursions && attractions.compareDocumentPosition(excursions) & Node.DOCUMENT_POSITION_FOLLOWING),
+      await excursionsSection.elementHandle(),
+    );
+    expect(attractionsBeforeExcursions).toBe(true);
+    const gastronomySection = panel.getByTestId("city-gastronomy");
+    if (await gastronomySection.count()) {
+      const excursionsBeforeGastronomy = await excursionsSection.evaluate(
+        (excursions, gastronomy) => Boolean(gastronomy && excursions.compareDocumentPosition(gastronomy) & Node.DOCUMENT_POSITION_FOLLOWING),
+        await gastronomySection.elementHandle(),
+      );
+      expect(excursionsBeforeGastronomy).toBe(true);
+    }
+
   });
 
   test("city introductions are titled and scoped to their corresponding base tabs", async ({ page }) => {
@@ -278,7 +320,7 @@ test.describe("Morocco Astro preview", () => {
     await expect(bahia.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("MAD 100");
 
     await page.locator('[data-tab-trigger="fez"]').click();
-    const meknes = attractions.filter({ hasText: "Meknes (Volubilis opcional)" }).first();
+    const meknes = attractions.filter({ hasText: "Meknes — cidade imperial" }).first();
     const meknesStats = meknes.locator(".experience-card__stats");
     await expect(meknes.locator('[data-indicator="best_time"] .atlas-indicator__label')).toHaveText("Quando visitar");
     const readGridLayout = () =>

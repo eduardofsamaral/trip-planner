@@ -47,15 +47,25 @@ describe("Morocco structured publication aggregate", () => {
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.arrival_and_mobility === "string")).toBe(true);
     expect(cityEditorial.every((record) => Array.isArray((record.sections as Record<string, unknown>)?.local_transport) && ((record.sections as Record<string, unknown>).local_transport as unknown[]).length > 0)).toBe(true);
     expect(records.filter((record) => record.type === "Evidence")).toHaveLength(29);
-    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(24);
-    const meknesEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-meknes-volubilis");
+    expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(25);
+    const meknesEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-meknes");
     expect(meknesEditorial).toMatchObject({
-      title: "Meknes (Volubilis opcional)",
+      title: "Meknes — cidade imperial",
       classification: "recommended",
       typical_visit_duration: { minimum: 1, maximum: 1, unit: "days", scope: "full_experience" },
     });
     expect(meknesEditorial?.subject_refs).toEqual([
       { scope: "shared", type: "Place", id: "place:city:meknes" },
+      { scope: "trip", type: "Activity", id: "morocco-2027:activity:day-12" },
+    ]);
+    const volubilisEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-volubilis");
+    expect(volubilisEditorial).toMatchObject({
+      title: "Volubilis — sítio arqueológico romano",
+      classification: "complementary",
+      typical_visit_duration: { minimum: 1, maximum: 2, unit: "hours", scope: "on_site" },
+    });
+    expect(volubilisEditorial?.subject_refs).toEqual([
+      { scope: "shared", type: "Place", id: "place:other:volubilis" },
       { scope: "trip", type: "Activity", id: "morocco-2027:activity:day-12" },
     ]);
     expect(records.filter((record) => record.type === "Excursion")).toHaveLength(2);
@@ -144,7 +154,7 @@ describe("Morocco structured publication aggregate", () => {
     expect(new Set(markdownHashes).size).toBe(1);
   });
 
-  it("publishes 35 core fiches and three preparation blocks, composing all 20 days and media", () => {
+  it("publishes 36 core fiches and three preparation blocks, composing all 20 days and media", () => {
     const loaded = load();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -159,14 +169,14 @@ describe("Morocco structured publication aggregate", () => {
     expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "complete",
-      publicEditorialUnitCount: 38,
-      migratedEditorialUnitCount: 38,
+      publicEditorialUnitCount: 39,
+      migratedEditorialUnitCount: 39,
       pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 38,
+      editorialRecordCount: 39,
     });
-    expect(publication.editorialItems).toHaveLength(38);
+    expect(publication.editorialItems).toHaveLength(39);
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.dayPlans).toHaveLength(20);
     expect(publication.dayPlans.map((day) => day.dayNumber)).toEqual(Array.from({ length: 20 }, (_, index) => index + 1));
@@ -183,7 +193,7 @@ describe("Morocco structured publication aggregate", () => {
       description: "Uma jornada por paisagens em transformação: passagens do Alto Atlas, kasbahs de terra, vales e gargantas do sul, oásis e dunas do Saara, seguindo pelo Médio Atlas até Fez.",
       routeLabel: "Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez",
     });
-    expect(publication.media).toHaveLength(25);
+    expect(publication.media).toHaveLength(30);
     expect(publication.budgetSummary).toMatchObject({
       type: "TripBudgetSummary",
       status: "complete",
