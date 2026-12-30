@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import type { PublicationVisitGroup } from "../../../../packages/domain/src/publication-composition.js";
+import type { PublicationVisitGroup } from "../../../packages/domain/src/publication-composition.js";
 import { composeVisitGroupCollections } from "../src/lib/visit-group-collections.js";
 
 const group = (id: string, groupType: string): PublicationVisitGroup => ({
