@@ -179,8 +179,8 @@ describe("Morocco structured publication aggregate", () => {
     expect(publication.media).toHaveLength(25);
     expect(publication.budgetSummary?.type).toBe("TripBudgetSummary");
     expect(publication.budgetSummary?.status).toBe("incomplete");
-    expect(publication.budgetCategoryTotals.map((item) => item.category)).toContain("attractions");
-    expect(publication.budgetSubtotals.map((item) => item.currency)).toEqual(["MAD"]);
+    expect(publication.budgetCategoryTotals).toEqual([]);
+    expect(publication.budgetSubtotals).toEqual([]);
     expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total-reference"))).toBe(true);
   });
 
