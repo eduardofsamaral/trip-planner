@@ -241,4 +241,23 @@ test.describe("Morocco Astro preview", () => {
       expect(results.violations).toEqual([]);
   });
 
+
+  test("daily timeline mobility legend is populated from Morocco transport notes", async ({ page }) => {
+    await openMoroccoPreview(page);
+    const rabatToCasablanca = page
+      .locator(".daily-timeline__card")
+      .filter({ hasText: "Rabat → Casablanca e passeio leve" });
+    await expect(rabatToCasablanca.locator(".daily-timeline__mobility-legend")).toContainText(
+      "Trem ONCF e mobilidade urbana.",
+    );
+    await expect(rabatToCasablanca.locator(".daily-timeline__mobility-legend")).toContainText("🚆");
+    await expect(rabatToCasablanca).not.toContainText("A transferência ocorre depois do dia completo em Rabat");
+    const outboundFlight = page
+      .locator(".daily-timeline__card")
+      .filter({ hasText: "Recife → Marrakech" });
+    await expect(outboundFlight.locator(".daily-timeline__mobility-legend")).toContainText(
+      "Voo internacional.",
+    );
+    await expect(outboundFlight.locator(".daily-timeline__mobility-legend")).toContainText("✈️");
+  });
 });
