@@ -651,3 +651,57 @@ O primeiro slice pode substituir o caminho de Marrocos, mas a validação de par
 - Nenhum dado editorial, Publication Plan, schema ou decisão de viagem é alterado neste slice.
 
 **Status:** gate documental concluído; implementação ainda não iniciada. O consumidor único e a diferença de caminho entre os pilotos tornam inseguro tratar CityBase como componente universal nesta etapa.
+
+
+## 20. Mapeamento comparativo da composição de cidade-base
+
+A inspeção detalhada dos dois renderers confirmou que a diferença não é apenas o nome do componente. O Egito já possui uma projeção de cidade-base na página, enquanto Marrocos distribui parte da projeção na página e parte em `CityBase.astro`.
+
+### 20.1 Egito — projeção e renderização atuais
+
+Em `apps/astro-preview/src/pages/egito/index.astro`:
+- A página seleciona `VisitGroup` de tipo base e constrói `cityBasePanels`.
+- Cidade editorial é associada por uma cadeia de fallback: referência a VisitGroup, referência a Place e, por fim, igualdade de título. O último fallback não é uma associação tipada e pode ocultar referências ausentes/ambíguas.
+- Regiões são filtradas por referência a VisitGroup e projetadas na página; mídia é resolvida por ID sem validar escopo/tipo.
+- Transporte local é selecionado por VisitGroup e ordenado por uma tabela de status duplicada na página.
+- Atrações são associadas por relações indiretas com Activity/Place, DayPlan, parent Place e DayTrip. A página também exclui atrações associadas a excursões.
+- Gastronomia/restaurantes são associados por Place e, para alguns FoodEditorial, por FoodExperience → Restaurant → RestaurantEditorial; existe fallback por igualdade de nome de FoodExperience.
+- A página agrega cidade editorial, atrações, conteúdo gastronômico/restaurantes, regiões, transporte local e bate-voltas num objeto derivado, e depois repete a composição HTML da cidade-base no markup.
+- O renderer apresenta cidade, contexto, atrações, bate-voltas, gastronomia, restaurantes, regiões, hospedagem e transporte local. A ordem atual é visível no trecho de renderização da página, mas não está encapsulada em um contrato de view model de cidade-base.
+
+### 20.2 Marrocos — projeção e renderização atuais
+
+Em `apps/astro-preview/src/pages/marrocos/index.astro`:
+- A página prepara `cityBasePanels`, regiões e excursões e entrega coleções genéricas ao `CityBase`.
+- `CityBase.astro` filtra `editorialItems` por `type`, associa `LocalTransportEditorial` ao VisitGroup, ordena opções por status e converte propriedades para strings.
+- O componente recebe `Record<string, any>[]` para editorial, domínio, mídia e orçamento, além de seções com `content_type: string`.
+- O componente controla títulos canônicos, ordem de seções, associação de transporte e projeção de campos. Portanto, não é apenas uma camada de markup.
+- A página ainda faz projeção de regiões e associação de excursões por `originId`, com casts e conversões locais.
+
+### 20.3 Matriz de responsabilidades observadas
+
+| Responsabilidade | Egito | Marrocos | Fronteira-alvo |
+|---|---|---|---|
+| Seleção da base | Página | Página | Adapter |
+| Identidade/nome da base | PublicationVisitGroup | View model local | Adapter tipado |
+| Associação CityEditorial | VisitGroup → Place → título (fallback) | Component filter by type; association prebuilt partly in page | Adapter por referência tipada; sem fallback por título |
+| Atrações | Página combina Place, Activity, DayPlan e DayTrip | EditorialItems já preparados parcialmente | Adapter semântico |
+| Gastronomia/restaurantes | Página combina Place, FoodExperience e RestaurantEditorial | Filtros por tipo no componente | Adapter semântico |
+| Regiões e mídia | Página, referência de mídia por ID | Página mapeia campos; componente recebe Region[] | Adapter com referência tipada e proveniência preservada |
+| Transporte local | Página associa e ordena | CityBase associa e ordena | Adapter/selector testado |
+| Ordem e títulos editoriais | Markup da página | CityBase | Componente de domínio compartilhado |
+| HTML e CSS | Página + componentes filhos | CityBase + componentes filhos | Componente de domínio compartilhado |
+
+### 20.4 Contrato proposto para a extração
+
+A primeira extração não deve copiar os campos atuais de `CityBase` nem mover o código inteiro da página para outro arquivo. O contrato deve separar:
+- **Input canônico:** `PublicationDocument`, `PublicationPlan` validado e identificadores da base.
+- **Adapter:** associa registros por referências tipadas, resolve mídia e constrói um view model fechado.
+- **View model:** identidade da base, contexto editorial, atrações, excursões, gastronomia, restaurantes, regiões, hospedagem e transporte local, cada coleção já tipada e na ordem aprovada.
+- **Componente:** recebe somente o view model e compõe componentes filhos. Não recebe `DomainRecord`, `Record<string, any>`, Publication Plan cru nem catálogo completo de mídia/orçamento.
+
+A extração deve preservar as diferenças legítimas dos dados dos dois roteiros. Não deve criar campos obrigatórios artificiais nem usar igualdade de título/nome como substituto de referência. Se o adapter encontrar ausência, ambiguidade ou incompatibilidade, deve retornar diagnóstico tipado e bloquear apenas a projeção afetada conforme a criticidade definida; não descartar silenciosamente registros.
+
+### 20.5 Limites desta evidência
+
+O mapeamento acima foi feito por leitura estática dos dois renderers e dos contratos consultados. Ainda não constitui prova de equivalência visual, de que todas as relações dos dados atuais sejam completas, nem de que o novo view model cubra todos os consumidores de `EditorialSections` e `ExcursionCards`. A próxima etapa é definir tipos fechados a partir dos tipos reais exportados pelo domínio e dos contratos dos componentes filhos, adicionar testes do adapter com fixtures dos dois pilotos e só então substituir a composição duplicada. Não alterar conteúdo editorial ou regras de publicação para facilitar a extração.
