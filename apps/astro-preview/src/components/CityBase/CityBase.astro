@@ -20,6 +20,19 @@ type Excursion = {
   statusState?: "primary" | "optional" | "suggestion";
 };
 
+type RegionCardData = {
+  id: string;
+  name: string;
+  role: RegionEditorial["role"];
+  area?: string;
+  profile?: string;
+  summary?: string;
+  access?: string;
+  convenience?: string;
+  tradeoff?: string;
+  details?: string;
+};
+
 type CityBaseRecord = {
   id: string;
   title: string;
@@ -31,7 +44,7 @@ type CityBaseRecord = {
 interface Props {
   base: CityBaseRecord;
   editorialItems: EditorialRecord[];
-  regions: RegionEditorial[];
+  regions: Array<RegionEditorial | RegionCardData>;
   excursions: Excursion[];
   domainRecords: Array<Record<string, any>>;
   media: Array<Record<string, any>>;
@@ -185,7 +198,18 @@ const sectionFor = (id: string) => sections.filter((section) => section.id === i
       <RegionSection
         title="Bairros e regiões para hospedagem"
         ariaLabel={`Bairros e regiões para hospedagem em ${base.title}`}
-        regions={regions}
+        regions={regions.map((region) => ({
+          id: region.id,
+          name: "title" in region ? region.title : region.name,
+          role: region.role,
+          area: region.area,
+          profile: region.profile,
+          summary: region.summary,
+          access: region.access,
+          convenience: region.convenience,
+          tradeoff: region.tradeoff,
+          details: region.details,
+        }))}
       />
     </div>
   )}

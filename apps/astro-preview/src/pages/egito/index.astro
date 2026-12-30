@@ -1322,7 +1322,20 @@ const transportModeLabel = (value?: string) =>
                       )}
                       {base.regions.length > 0 && (
                         <div data-testid="city-regions">
-                          <RegionSection regions={base.regions} />
+                          <RegionSection
+                            regions={base.regions.map((region) => ({
+                              id: region.id,
+                              name: region.title,
+                              role: region.role,
+                              area: region.area,
+                              profile: region.profile,
+                              summary: region.summary,
+                              access: region.access,
+                              convenience: region.convenience,
+                              tradeoff: region.tradeoff,
+                              details: region.details,
+                            }))}
+                          />
                         </div>
                       )}
                       {base.editorialItems.some((item) => item.type === "StayEditorial") && (

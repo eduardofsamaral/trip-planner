@@ -4,6 +4,7 @@ import Attraction from "./Attraction/Attraction.astro";
 import Food from "./Food/Food.astro";
 import Restaurant from "./Restaurant/Restaurant.astro";
 import StaySection from "./StaySection/StaySection.astro";
+import { composeEditorialGroups } from "../lib/editorial-groups.js";
 
 interface Props {
   items: Array<Record<string, any>>;
@@ -37,14 +38,7 @@ const {
   cityExcludedSections = [],
 } = Astro.props;
 
-const groups = [...sections]
-  .sort((a, b) => a.sequence - b.sequence)
-  .map((section) => ({
-    id: section.id,
-    type: section.content_type,
-    title: section.title,
-    units: section.units,
-  }));
+const groups = composeEditorialGroups(sections, items);
 
 const asRecord = (value: unknown): Record<string, any> =>
   typeof value === "object" && value !== null && !Array.isArray(value)
@@ -324,28 +318,7 @@ const editorialComponents = {
 
 <div class="editorial-sections">
   {groups.map((group) => {
-    // A section may contain repeated references to the same canonical record.
-    // Resolve each identity once so a repeated unit cannot duplicate an editorial card.
-    const entriesByIdentity = new Map<string, Record<string, any>>();
-    for (const unit of group.units) {
-      const reference = unit.reference;
-      if (!reference) continue;
-
-      const identity = [reference.scope, reference.type, reference.id].join(":");
-      if (entriesByIdentity.has(identity)) continue;
-
-      const item = items.find(
-        (candidate) =>
-          candidate.scope === reference.scope &&
-          candidate.type === reference.type &&
-          candidate.id === reference.id,
-      );
-
-      if (item) entriesByIdentity.set(identity, item);
-    }
-    const entries = [...entriesByIdentity.values()];
-
-    if (!entries.length) return null;
+    const entries = group.entries;
 
     const orderedEntries =
       group.type === "StayEditorial"
