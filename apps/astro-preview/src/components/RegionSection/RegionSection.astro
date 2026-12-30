@@ -1,27 +1,14 @@
 ---
 import RegionCard from "../RegionCard/RegionCard.astro";
+import type { RegionEditorial } from "../../../../../packages/domain/src/editorial-records.js";
 import SectionHeading from "../SectionHeading/SectionHeading.astro";
 import "./RegionSection.css";
 
-type RegionRole = "primary" | "alternative" | "conditional" | "experience" | "not_recommended";
-
-interface RegionCardData {
-  id: string;
-  name: string;
-  role: RegionRole;
-  area?: string;
-  profile?: string;
-  summary?: string;
-  access?: string;
-  convenience?: string;
-  tradeoff?: string;
-  details?: string;
-  image?: { src: string; alt: string; credit?: string };
-}
+type RegionRole = RegionEditorial["role"];
 
 interface Props {
   title?: string;
-  regions: RegionCardData[];
+  regions: RegionEditorial[];
   ariaLabel?: string;
 }
 
@@ -40,7 +27,21 @@ const roleOrder: Record<RegionRole, number> = {
 };
 
 const orderedRegions = regions
-  .map((region, index) => ({ region, index }))
+  .map((region, index) => ({
+    region: {
+      id: region.id,
+      name: region.title,
+      role: region.role,
+      area: region.area,
+      profile: region.profile,
+      summary: region.summary,
+      access: region.access,
+      convenience: region.convenience,
+      tradeoff: region.tradeoff,
+      details: region.details,
+    },
+    index,
+  }))
   .sort((a, b) => roleOrder[a.region.role] - roleOrder[b.region.role] || a.index - b.index)
   .map(({ region }) => region);
 ---
