@@ -1,4 +1,7 @@
-import type { EditorialRecord, EditorialReference } from "../../../../packages/domain/src/editorial-records.js";
+import type {
+  EditorialRecord,
+  EditorialReference,
+} from "../../../../packages/domain/src/editorial-records.js";
 import type {
   PublicationDayPlan,
   PublicationPlace,

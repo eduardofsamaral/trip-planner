@@ -25,8 +25,17 @@ import CityBase from "../../components/CityBase/CityBase.astro";
 import type { RegionEditorial } from "../../../../../packages/domain/src/editorial-records.js";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
-const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, places, coverage } =
-  document;
+const {
+  trip,
+  visitGroups,
+  routeStages,
+  dayPlans,
+  budgetItems,
+  editorialItems,
+  media,
+  places,
+  coverage,
+} = document;
 const budgetSummary = document.budgetSummary as Record<string, any> | undefined;
 const budgetCategoryTotals = document.budgetCategoryTotals;
 const hero = media.find((item) => item.role === "hero");
@@ -46,8 +55,7 @@ const cityBasePanels = bases.map((base, index) => {
     ) ?? editorialItems.find((item) => item.type === "CityEditorial" && item.title === base.title);
   const regions = editorialItems.filter(
     (item): item is RegionEditorial =>
-      item.type === "RegionEditorial" &&
-      editorialReferencesVisitGroup(item, base.id),
+      item.type === "RegionEditorial" && editorialReferencesVisitGroup(item, base.id),
   );
   const localItems = editorialItems.filter((item) => {
     if (
