@@ -123,7 +123,7 @@ test.describe("Morocco Astro preview", () => {
         const stop = circuitPanel.locator(`[data-stop-id="${stopId}"]`);
         await expect(stop.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(1);
       }
-      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial")).toContainText("Dunas de Erg Chebbi");
+      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(1);
       await expect(page.locator("#city-base-panel-fez").getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(0);
       await expect(page.getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("#city-base-panel-fez").getByTestId("excursion-card")).toHaveCount(2);
