@@ -18,7 +18,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator('[data-template-section="route"]')).toBeVisible();
       await expect(page.locator('[data-template-section="groups"]')).toBeVisible();
       await expect(page.locator('[data-template-section="budget"]')).toBeVisible();
-      await expect(page.getByTestId("migration-coverage")).toContainText("39 unidades públicas previstas");
+      await expect(page.getByTestId("migration-coverage")).toContainText("43 unidades públicas previstas");
       await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
       await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("city-base")).toBeVisible();
   });
@@ -264,10 +264,11 @@ test.describe("Morocco Astro preview", () => {
       await expect(cityEditorial.locator(".city-editorial-context > p").first()).toContainText(city.introduction);
       await expect(cityEditorial.getByRole("heading", { name: "Chegada e circulação", exact: true })).toHaveCount(0);
       await expect(cityEditorial.getByRole("heading", { name: "Perfil da base", exact: true })).toHaveCount(0);
-      await expect(panel.getByTestId("city-local-transport").getByTestId("transport-comparison")).toHaveAttribute("data-presentation", "list");
-      const localTransportItems = panel.getByTestId("city-local-transport").locator(".astro-transport-comparison__list > li");
-      await expect(localTransportItems.first()).toBeVisible();
-      expect(await localTransportItems.count()).toBeGreaterThan(0);
+      const localTransport = panel.getByTestId("city-local-transport").getByTestId("transport-comparison");
+      await expect(localTransport).toHaveAttribute("data-presentation", "cards");
+      const localTransportCards = localTransport.getByTestId("transport-option-card");
+      await expect(localTransportCards.first()).toBeVisible();
+      expect(await localTransportCards.count()).toBeGreaterThan(0);
       await expect(panel.getByTestId("city-local-transport")).toContainText("Transporte local");
       await expect(panel.getByTestId("city-base")).toHaveCount(1);
 
@@ -526,7 +527,10 @@ test.describe("Morocco Astro preview", () => {
     await expect(page.getByTestId("intercity-transport-card")).toHaveCount(2);
     await expect(page.getByTestId("intercity-transport-card").nth(0)).toContainText("Fez → Rabat");
     await expect(page.getByTestId("intercity-transport-card").nth(1)).toContainText("Rabat → Casablanca");
-    await expect(page.getByTestId("transport-option-card")).toHaveCount(4);
+    await expect(page.locator("#city-base-panel-marrakech").getByTestId("transport-option-card")).toHaveCount(3);
+    await expect(page.locator("#city-base-panel-fez").getByTestId("transport-option-card")).toHaveCount(3);
+    await expect(page.locator("#city-base-panel-rabat").getByTestId("transport-option-card")).toHaveCount(3);
+    await expect(page.locator("#city-base-panel-casablanca").getByTestId("transport-option-card")).toHaveCount(3);
     await expect(page.locator('[data-template-section="sources"] a')).toHaveCount(6);
     await expect(page.locator('.emergency-contact-card').filter({ hasText: '190' })).toBeVisible();
     await expect(page.locator('.emergency-contact-card').filter({ hasText: '150' })).toBeVisible();
