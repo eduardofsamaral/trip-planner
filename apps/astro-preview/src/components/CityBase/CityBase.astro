@@ -1,0 +1,159 @@
+---
+import "./CityBase.css";
+import EditorialSections from "../EditorialSections.astro";
+import RegionSection from "../RegionSection/RegionSection.astro";
+import ExcursionCards from "../ExcursionCards/ExcursionCards.astro";
+
+interface Props {
+  base: Record<string, any>;
+  editorialItems: Array<Record<string, any>>;
+  regions: Array<Record<string, any>>;
+  excursions: Array<Record<string, any>>;
+  domainRecords: Array<Record<string, any>>;
+  media: Array<Record<string, any>>;
+  budgetItems: Array<Record<string, any>>;
+  sections: Array<{
+    id: string;
+    title: string;
+    sequence: number;
+    content_type: string;
+    units: Array<{ reference?: { scope: string; type: string; id: string } }>;
+  }>;
+}
+
+const {
+  base,
+  editorialItems,
+  regions,
+  excursions,
+  domainRecords,
+  media,
+  budgetItems,
+  sections,
+} = Astro.props as Props;
+
+const itemsOf = (type: string) => editorialItems.filter((item) => item.type === type);
+const cityEditorial = itemsOf("CityEditorial");
+const attractions = itemsOf("AttractionEditorial");
+const gastronomy = itemsOf("FoodEditorial");
+const restaurants = itemsOf("RestaurantEditorial");
+const accommodation = itemsOf("StayEditorial");
+const localTransport = cityEditorial.flatMap((item) =>
+  Array.isArray(item.sections?.local_transport) ? item.sections.local_transport : [],
+);
+const sectionFor = (id: string) => sections.filter((section) => section.id === id);
+const basePlaceId = base.places?.[0]?.id ?? "";
+---
+
+<div class="city-base" data-testid="city-base" data-city-base-id={base.id}>
+  <header class="trip-city-chapter">
+    <div class="trip-city-chapter__topline">
+      <p class="trip-city-chapter__eyebrow">
+        Cidade-base · {String(base.sequence ?? 1).padStart(2, "0")}
+      </p>
+      <span class="trip-city-chapter__nights">{base.overnightCount ?? 0} noites</span>
+    </div>
+    <div class="trip-city-chapter__identity">
+      <div class="trip-city-chapter__copy">
+        <h3>{base.title}</h3>
+      </div>
+    </div>
+  </header>
+
+  {cityEditorial.length > 0 && (
+    <div data-testid="city-context">
+      <EditorialSections
+        items={cityEditorial}
+        media={media}
+        budgetItems={budgetItems}
+        sections={sectionFor("city-context")}
+        domainRecords={domainRecords}
+        compactCityHeader={true}
+        cityExcludedSections={["route_role", "local_transport"]}
+      />
+    </div>
+  )}
+
+  {attractions.length > 0 && (
+    <div data-testid="city-attractions">
+      <EditorialSections
+        items={attractions}
+        media={media}
+        budgetItems={budgetItems}
+        sections={sectionFor("attractions")}
+        domainRecords={domainRecords}
+        compactCityHeader={true}
+      />
+    </div>
+  )}
+
+  {excursions.length > 0 && (
+    <ExcursionCards
+      items={excursions}
+      media={media}
+      budgetItems={budgetItems}
+      sections={sectionFor("attractions")}
+      domainRecords={domainRecords}
+      title="Bate-voltas e extensões"
+      label={`Bate-voltas com saída de ${base.title}`}
+    />
+  )}
+
+  {gastronomy.length > 0 && (
+    <div data-testid="city-gastronomy">
+      <EditorialSections
+        items={gastronomy}
+        media={media}
+        budgetItems={budgetItems}
+        sections={sectionFor("gastronomy")}
+        domainRecords={domainRecords}
+        compactCityHeader={true}
+      />
+    </div>
+  )}
+
+  {restaurants.length > 0 && (
+    <div data-testid="city-restaurants">
+      <EditorialSections
+        items={restaurants}
+        media={media}
+        budgetItems={budgetItems}
+        sections={sectionFor("restaurants")}
+        domainRecords={domainRecords}
+        compactCityHeader={true}
+      />
+    </div>
+  )}
+
+  {regions.length > 0 && (
+    <div data-testid="city-regions">
+      <RegionSection
+        title="Bairros e regiões para hospedagem"
+        ariaLabel={`Bairros e regiões para hospedagem em ${base.title}`}
+        regions={regions}
+      />
+    </div>
+  )}
+
+  {accommodation.length > 0 && (
+    <div data-testid="city-accommodation">
+      <EditorialSections
+        items={accommodation}
+        media={media}
+        budgetItems={budgetItems}
+        sections={sectionFor("accommodation")}
+        domainRecords={domainRecords}
+        compactCityHeader={true}
+      />
+    </div>
+  )}
+
+  {localTransport.length > 0 && (
+    <section class="city-base__local-transport" data-testid="city-local-transport">
+      <h4>Transporte local</h4>
+      <ul>
+        {localTransport.map((line) => <li>{String(line)}</li>)}
+      </ul>
+    </section>
+  )}
+</div>
