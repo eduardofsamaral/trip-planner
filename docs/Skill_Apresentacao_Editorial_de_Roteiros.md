@@ -1136,6 +1136,8 @@ Essas regras substituem orientações anteriores conflitantes sobre altura míni
 - Quando a divisão por períodos estiver definida, apresentar manhã/tarde/noite em blocos compactos. Não inventar horários exatos nem dividir todos os dias artificialmente.
 - Exibir a noite associada ao dia em selo discreto, com cidade e contagem (por exemplo, “Noite 2/5”). Dias sem pernoite no destino — voos, trânsito ou chegada final — recebem identificação de dia, sem inventar hospedagem.
 - Apresentar modalidade de transporte com ícone e texto somente quando houver um deslocamento definido no planejamento. O ícone é complementar e não substitui a descrição textual.
+- A modalidade deve vir de dados canônicos tipados: `Activity.mobility_modes` para mobilidades associadas a uma atividade, `TransportLeg.mode` para trechos e `Excursion.transport_mode` para excursões. `mobility_modes` registra somente modalidades efetivamente previstas, não alternativas ainda em aberto.
+- `DailyTimeline` não interpreta `notes`, títulos ou rótulos para inferir modalidade. Notas operacionais permanecem intactas e não substituem os campos estruturados.
 - Destacar notas operacionais relevantes, como excursões longas, margem de recuperação, dependência de horário ou transporte ainda em avaliação, sem transformar sugestões em decisões confirmadas.
 - Distinguir visualmente dias de chegada, visitas, excursões, deslocamentos e recuperação por meio de rótulos textuais; não depender apenas de cor.
 - A linha vertical deve conectar os marcadores, permanecer atrás deles e não atravessar os cards. Os cards devem ter altura natural conforme o conteúdo.
