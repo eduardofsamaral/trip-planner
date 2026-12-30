@@ -142,7 +142,9 @@ test.describe("Morocco Astro preview", () => {
     ];
 
     for (const city of expectedCities) {
+      await page.locator(`[data-tab-trigger="${city.id}"]`).click();
       const panel = page.locator(`#city-base-panel-${city.id}`);
+      await expect(panel).toBeVisible();
       const cityEditorial = panel.getByTestId("editorial-group-CityEditorial");
       await expect(cityEditorial).toHaveCount(1);
       await expect(cityEditorial.getByRole("heading", { name: "Sobre a Cidade", exact: true })).toBeVisible();
