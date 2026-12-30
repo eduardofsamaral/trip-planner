@@ -212,14 +212,42 @@ test.describe("Morocco Astro preview", () => {
     const meknes = attractions.filter({ hasText: "Meknes (Volubilis opcional)" }).first();
     const meknesStats = meknes.locator(".experience-card__stats");
     await expect(meknes.locator('[data-indicator="best_time"] .atlas-indicator__label')).toHaveText("Quando visitar");
-    const desktopColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/).length);
-    expect(desktopColumns).toBe(4);
+    const readGridLayout = () =>
+      meknesStats.evaluate((element) => {
+        const card = element.closest<HTMLElement>(".experience-card");
+        if (!card) throw new Error("Attraction card not found");
+        const cardStyle = window.getComputedStyle(card);
+        const availableWidth =
+          card.clientWidth -
+          Number.parseFloat(cardStyle.paddingLeft) -
+          Number.parseFloat(cardStyle.paddingRight);
+        const indicatorWidths = Array.from(
+          element.querySelectorAll<HTMLElement>(":scope > .atlas-indicator"),
+        ).map((indicator) => indicator.getBoundingClientRect().width);
+        return {
+          columns: window.getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/).length,
+          statsWidth: element.getBoundingClientRect().width,
+          availableWidth,
+          indicatorWidths,
+        };
+      });
+
+    const desktopLayout = await readGridLayout();
+    expect(desktopLayout.columns).toBe(2);
+    expect(desktopLayout.statsWidth).toBeGreaterThanOrEqual(desktopLayout.availableWidth - 1);
+    expect(Math.abs(desktopLayout.indicatorWidths[0] - desktopLayout.indicatorWidths[1])).toBeLessThan(1);
+
     await page.setViewportSize({ width: 800, height: 1000 });
-    const tabletColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/).length);
-    expect(tabletColumns).toBe(2);
+    const tabletLayout = await readGridLayout();
+    expect(tabletLayout.columns).toBe(2);
+    expect(tabletLayout.statsWidth).toBeGreaterThanOrEqual(tabletLayout.availableWidth - 1);
+    expect(Math.abs(tabletLayout.indicatorWidths[0] - tabletLayout.indicatorWidths[1])).toBeLessThan(1);
+
     await page.setViewportSize({ width: 390, height: 844 });
-    const mobileColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/).length);
-    expect(mobileColumns).toBe(1);
+    const mobileLayout = await readGridLayout();
+    expect(mobileLayout.columns).toBe(1);
+    expect(mobileLayout.statsWidth).toBeGreaterThanOrEqual(mobileLayout.availableWidth - 1);
+    expect(mobileLayout.indicatorWidths.every((width) => width >= mobileLayout.statsWidth - 1)).toBe(true);
   });
 
   test("gastronomy inventory, carousel interaction and dish classification", async ({ page }) => {

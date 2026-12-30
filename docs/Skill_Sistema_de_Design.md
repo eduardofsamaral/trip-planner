@@ -6,7 +6,7 @@ permalink: /metodo/sistema-de-design/
 
 # Skill — Sistema de Design
 
-**Versão:** 3.5  
+**Versão:** 3.6  
 **Projeto:** Planejador de Viagens  
 **Escopo:** governança da linguagem visual, tokens, temas, componentes visuais e validação da interface publicada.
 
@@ -476,7 +476,7 @@ A biblioteca interna mantém dois contratos distintos, sem variante híbrida:
 
 - **Chip** (_includes/components/chip.html): metadado compacto em cápsula, com ícone à esquerda quando aplicável, valor textual e nota opcional. Seu contrato visual compartilhado é definido uma única vez no componente e consumido por componentes de domínio. FoodCard, RestaurantCard e StayCard preservam conteúdo, rótulos, quantidade, ordem, notas e regras próprios; não devem criar sobrescritas locais de aparência.
 - **Indicator** (_includes/components/indicator.html): informação estruturada nos cards de domínio, com rótulo, valor e nota à esquerda e ícone à direita, em caixa retangular. Não possui variante Chip nem variante financeira.
-- Quando houver um ou dois Indicators em um ExperienceCard, limitar a largura de cada item a 25% em desktop, 50% em tablet (até 900px) e 100% em mobile (até 640px), sempre alinhado ao início. Coleções com três ou mais Indicators mantêm a distribuição responsiva atual. A regra pertence ao contrato visual compartilhado, não a ajustes locais dos cards.
+- Em ExperienceCard com um único Indicator, o item ocupa 100% da largura disponível. Com dois Indicators, cada item ocupa metade da largura útil, em duas colunas iguais; até 640px, os itens são empilhados em uma coluna e cada um ocupa 100%. Coleções com três ou mais Indicators mantêm a distribuição responsiva atual. A regra pertence ao contrato visual compartilhado, não a ajustes locais dos cards.
 - **TripFact** (_includes/trip/trip-fact.html): fato geral e não financeiro da síntese da viagem, como duração, noites, bases, período e origem/retorno.
 - **FinancialIndicator** (_includes/trip/financial-indicator.html): orçamento global da viagem, com rótulo, valor, escopo e ressalva próprios. Não é uma variante de Indicator e não recebe destaque visual exclusivo: compartilha com TripFact superfície, borda, tipografia, espaçamento e alinhamento.
 - **BudgetCategory** (_includes/trip/budget-category.html): item da decomposição do orçamento, com ícone semântico específico para a natureza do custo.
@@ -548,9 +548,14 @@ O contrato visual deve manter alinhamento central, espaçamento interno consiste
 
 ### 2.6 — 22/12/2026: largura responsiva para coleções de um ou dois Indicators
 
-- Limita cada Indicator a 25% em desktop, 50% em tablet e 100% em mobile quando o ExperienceCard contém um ou dois itens.
-- Coleções com três ou mais indicadores preservam a distribuição responsiva existente.
-- A regra de dois itens identifica exatamente dois filhos por `:nth-child(2):last-child`; não altera grids de três ou mais itens.
+- Regra original, posteriormente revisada pela seção 2.7: limitava cada Indicator a 25% em desktop, 50% em tablet e 100% em mobile para coleções com um ou dois itens.
+- A regra de dois itens identificava exatamente dois filhos por `:nth-child(2):last-child`, sem alterar grids de três ou mais itens.
+
+### 2.7 — 30/12/2026: uso integral da largura para um ou dois Indicators
+
+- Um único item ocupa toda a largura útil do grupo.
+- Dois itens compartilham a largura em duas colunas iguais; em viewports de até 640px, são empilhados e ocupam 100% cada.
+- Coleções com três ou mais itens preservam a grade responsiva existente.
 
 ## Governança visual das tags semânticas
 
