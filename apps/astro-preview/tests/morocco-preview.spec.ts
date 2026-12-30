@@ -140,6 +140,40 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByRole("heading", { name: "Atrações e experiências", exact: true }).first()).toBeVisible();
   });
 
+  test("Meknes and Volubilis excursions render their own canonical attraction cards inside Fez", async ({ page }) => {
+    await openMoroccoPreview(page);
+    await page.locator('[data-tab-trigger="fez"]').click();
+    const panel = page.locator("#city-base-panel-fez");
+    await expect(panel).toBeVisible();
+
+    const excursionCards = panel.getByTestId("excursion-card");
+    await expect(excursionCards).toHaveCount(2);
+
+    const meknesCard = excursionCards.filter({ hasText: "Meknes" }).first();
+    await expect(meknesCard).toHaveAttribute("data-excursion-id", "morocco-2027:visit-group:meknes");
+    await expect(meknesCard).toContainText("Roteiro principal");
+    await expect(meknesCard.getByTestId("excursion-place")).toContainText("Meknes");
+    await expect(meknesCard.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(1);
+    await expect(meknesCard).toContainText("Bab Mansour");
+    await expect(meknesCard).toContainText("Place el-Hedim");
+    await expect(meknesCard).not.toContainText("sítio arqueológico romano");
+
+    const volubilisCard = excursionCards.filter({ hasText: "Volubilis" }).first();
+    await expect(volubilisCard).toHaveAttribute("data-excursion-id", "morocco-2027:visit-group:volubilis");
+    await expect(volubilisCard).toContainText("Extensão opcional");
+    await expect(volubilisCard.getByTestId("excursion-place")).toContainText("Volubilis");
+    await expect(volubilisCard.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(1);
+    await expect(volubilisCard).toContainText("sítio arqueológico romano");
+    await expect(volubilisCard).toContainText("mosaicos");
+    await expect(volubilisCard).not.toContainText("Bab Mansour");
+
+    const baseOrder = await panel.locator(".city-base > [data-testid]").evaluateAll((nodes) =>
+      nodes.map((node) => node.getAttribute("data-testid")),
+    );
+    expect(baseOrder.indexOf("city-attractions")).toBeLessThan(baseOrder.indexOf("excursion-cards"));
+    expect(baseOrder.indexOf("excursion-cards")).toBeLessThan(baseOrder.indexOf("city-gastronomy"));
+  });
+
   test("city introductions are titled and scoped to their corresponding base tabs", async ({ page }) => {
     await openMoroccoPreview(page);
     const expectedCities = [
