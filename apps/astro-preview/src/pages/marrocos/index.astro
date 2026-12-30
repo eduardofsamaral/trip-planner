@@ -3,6 +3,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import EditorialSections from "../../components/EditorialSections.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
+import { composeVisitGroupCollections } from "../../lib/visit-group-collections.js";
 import TripGallery from "../../components/TripGallery/TripGallery.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
@@ -23,9 +24,8 @@ const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, m
 const budgetSummary = document.budgetSummary as Record<string, any> | undefined;
 const budgetCategoryTotals = document.budgetCategoryTotals;
 const hero = media.find((item) => item.role === "hero");
-const bases = visitGroups.filter((item) => item.groupType === "base");
-const circuit = visitGroups.find((item) => item.groupType === "itinerary_circuit");
-const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
+const { bases, itineraryCircuits, dayTrips } = composeVisitGroupCollections(visitGroups);
+const circuit = itineraryCircuits[0];
 const refsOf = (item: Record<string, any>) =>
   Array.isArray(item.subject_refs) ? item.subject_refs : [];
 const placesById = new Map<string, { parent?: { id?: string } }>(

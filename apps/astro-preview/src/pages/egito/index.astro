@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { loadEgyptPreview } from "../../lib/egypt.js";
+import { composeVisitGroupCollections } from "../../lib/visit-group-collections.js";
 import EditorialSections from "../../components/EditorialSections.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
@@ -24,10 +25,9 @@ import type { RegionEditorial } from "../../../../../packages/domain/src/editori
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places, budgetItems } =
   document;
-const bases = visitGroups.filter((item) => item.groupType === "base");
-const itineraryCircuits = visitGroups.filter((item) => item.groupType === "itinerary_circuit");
+const { bases, itineraryCircuits, dayTrips, transitConnections } =
+  composeVisitGroupCollections(visitGroups);
 const passageStops = visitGroups.filter((item) => item.groupType === "passage_stop");
-const dayTrips = visitGroups.filter((item) => item.groupType === "day_trip");
 const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
 const seasonalComparison = domainRecords.find((record) => record.type === "SeasonalComparison");
 const seasonalEvidenceIds = new Set(
@@ -161,7 +161,6 @@ const excursionCardItems = dayTrips.map((group) => {
     statusState: group.statusState ?? "suggestion",
   };
 });
-const transitConnections = visitGroups.filter((item) => item.groupType === "transit_connection");
 const hero = media.find((item) => item.id === "egypt-2027:media-usage:cover");
 const gallery = media
   .filter((item) => item.role === "gallery" && (item.position ?? 0) > 1)
