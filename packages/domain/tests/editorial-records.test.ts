@@ -28,6 +28,7 @@ describe("discriminated editorial record contracts", () => {
 
   it("keeps the union discriminated at compile time", () => {
     const city = {
+      scope: "trip",
       id: "trip:city-editorial:sample",
       type: "CityEditorial",
       title: "Sample city",
@@ -36,6 +37,7 @@ describe("discriminated editorial record contracts", () => {
     } satisfies EditorialRecord;
 
     const narrative = {
+      scope: "trip",
       id: "trip:narrative-block:sample",
       type: "NarrativeBlock",
       kind: "culture",
