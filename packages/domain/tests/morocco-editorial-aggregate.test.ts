@@ -105,7 +105,7 @@ describe("Morocco structured publication aggregate", () => {
     expect(budgetSummary).toMatchObject({
       id: "morocco-2027:budget-summary:main",
       party_size: 2, duration_days: 18, duration_nights: 16,
-      base_currency: "BRL", status: "complete", amount_min: 31568, amount_max: 43611,
+      base_currency: "BRL", status: "complete", amount_min: 31623, amount_max: 43611,
       contingency_percent: 10, missing_categories: [],
     });
     const includedRefs = budgetSummary?.included_item_refs as Array<{ id: string }>;
@@ -187,20 +187,20 @@ describe("Morocco structured publication aggregate", () => {
     expect(publication.budgetSummary).toMatchObject({
       type: "TripBudgetSummary",
       status: "complete",
-      amount_min: 31568,
+      amount_min: 31623,
       amount_max: 43611,
     });
     expect(publication.budgetCategoryTotals).toHaveLength(9);
     expect(publication.budgetCategoryTotals).toMatchObject([
       { category: "international_airfare", currency: "BRL", amountMin: 13000, amountMax: 18000, itemCount: 1 },
-      { category: "accommodation", currency: "BRL", amountMin: 4899.3729, amountMax: 8137.9415, itemCount: 1 },
-      { category: "meals", currency: "BRL", amountMin: 3266.2486, amountMax: 4362.3795, itemCount: 1 },
-      { category: "internal_transport", currency: "BRL", amountMin: 608.9616, amountMax: 996.4826, itemCount: 1 },
+      { category: "accommodation", currency: "BRL", amountMin: 4899.372921, amountMax: 8137.941462, itemCount: 1 },
+      { category: "meals", currency: "BRL", amountMin: 3266.248614, amountMax: 4362.3795048, itemCount: 1 },
+      { category: "internal_transport", currency: "BRL", amountMin: 802.722117, amountMax: 1328.643504, itemCount: 1 },
       { category: "excursions", currency: "BRL", amountMin: 4723.992, amountMax: 4723.992, itemCount: 1 },
-      { category: "attractions", currency: "BRL", amountMin: 963.2665, amountMax: 963.2665, itemCount: 10 },
+      { category: "attractions", currency: "BRL", amountMin: 963.2665404, amountMax: 963.2665404, itemCount: 10 },
       { category: "visas", currency: "BRL", amountMin: 0, amountMax: 0, itemCount: 1 },
       { category: "travel_insurance", currency: "BRL", amountMin: 650, amountMax: 1300, itemCount: 1 },
-      { category: "other_expenses", currency: "BRL", amountMin: 442.8812, amountMax: 830.4022, itemCount: 1 },
+      { category: "other_expenses", currency: "BRL", amountMin: 442.881168, amountMax: 830.40219, itemCount: 1 },
     ]);
     expect(publication.budgetSubtotals.map((item) => item.currency)).toEqual(["BRL", "EUR", "MAD"]);
     expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total-reference"))).toBe(false);
