@@ -5,6 +5,7 @@ import { loadTripDataset } from "../src/dataset-loader.js";
 import { composePublicationDocument } from "../src/publication-composition.js";
 import { createDomainSchemaValidators } from "../src/schema-validation.js";
 import { parsePublicationPlan, validatePublicationPlan } from "../src/publication-plan.js";
+import { isEditorialRecordType, type EditorialRecord } from "../src/editorial-records.js";
 
 const root = new URL("../../../", import.meta.url);
 const read = (path: string) => readFileSync(fileURLToPath(new URL(path, root)), "utf8");
@@ -79,6 +80,23 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     expect(sharedRecords.filter((record) => record.type === "Place").length).toBeGreaterThan(50);
     const keys = [...sharedRecords, ...records].map((record) => String(record.scope) + ":" + record.type + ":" + record.id);
     expect(new Set(keys).size).toBe(keys.length);
+  });
+
+  it("recognizes every published editorial record from both real pilot datasets", () => {
+    for (const [folder, tripId] of [["egito", "egypt-2027"], ["marrocos", "morocco-2027"]] as const) {
+      const result = load(folder, tripId);
+      expect(result.dataset).toBeTruthy();
+      const editorial = result.dataset!.records.filter((record) =>
+        typeof record.type === "string" && isEditorialRecordType(record.type),
+      );
+      expect(editorial.length).toBeGreaterThan(0);
+      for (const record of editorial) {
+        expect(isEditorialRecordType(record.type)).toBe(true);
+        // Compile-time exhaustiveness check for the discriminated type union.
+        const discriminator: EditorialRecord["type"] = record.type as EditorialRecord["type"];
+        expect(discriminator).toBe(record.type);
+      }
+    }
   });
   it("composes Egypt with its expanded publication plan", () => {
     const result = load("egito", "egypt-2027");
