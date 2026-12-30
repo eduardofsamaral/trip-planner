@@ -15,6 +15,7 @@ import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSumm
 import ItineraryCircuitHeader from "../../components/ItineraryCircuitHeader/ItineraryCircuitHeader.astro";
 import ItineraryCircuitPresentation from "../../components/ItineraryCircuitPresentation/ItineraryCircuitPresentation.astro";
 import CityBase from "../../components/CityBase/CityBase.astro";
+import type { RegionEditorial } from "@trip-planner/domain/editorial-records";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } =
@@ -49,7 +50,7 @@ const cityBasePanels = bases.map((base, index) => {
         ),
     ) ?? editorialItems.find((item) => item.type === "CityEditorial" && item.title === base.title);
   const regions = editorialItems.filter(
-    (item) =>
+    (item): item is RegionEditorial =>
       item.type === "RegionEditorial" &&
       refsOf(item).some((ref) => ref.type === "VisitGroup" && ref.id === base.id),
   );
