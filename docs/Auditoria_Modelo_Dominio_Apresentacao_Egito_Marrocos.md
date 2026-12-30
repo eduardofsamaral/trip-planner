@@ -180,3 +180,70 @@ Outros pontos a validar:
 
 ### Limitação
 Os 30 schemas de domínio foram enumerados e os principais contratos estruturais foram inspecionados, mas ainda faltam extração sistemática de todos os campos/enums/required/refs para a matriz, validação dos registros completos e comparação com os tipos TypeScript. Não se considera o inventário de conformidade concluído.
+
+
+## 12. Extração sistemática dos 30 schemas e rastreamento de tipos
+
+### 12.1 Cobertura estrutural concluída nesta etapa
+
+Os 30 arquivos em `packages/domain/schemas/domain/` foram enumerados e tiveram `required` e propriedades de primeiro nível extraídos. A extração também registrou enums explícitos e referências diretas em propriedades/itens de arrays quando presentes. Isso fecha a cobertura de primeiro nível dos schemas, mas não a auditoria recursiva de todos os sub-schemas, condicionais, `oneOf/anyOf`, limites numéricos e formatos.
+
+Famílias e campos obrigatórios observados:
+
+| Família | Schemas | Campos obrigatórios de destaque |
+|---|---|---|
+| Itinerário | Activity, DayPlan, Excursion, RouteStage, VisitGroup | `activity_type`; `day_number/entries`; `departure_base/destinations/transport_mode`; `sequence/from/to`; `group_type/title/places` |
+| Lugares e mobilidade | Place, TransportLeg, TransitConnection, TransportOptionGroup | `name/place_type`; `mode/from/to`; `place/arrival_leg/departure_leg`; `kind/origin/destination/comparison_date/evidence_refs/options` |
+| Editorial | AttractionEditorial, CityEditorial, FoodEditorial, LocalTransportEditorial, RegionEditorial, RestaurantEditorial, StayEditorial | Cidade exige `about`; transporte local exige `options/evidence_refs`; região exige `area/profile/summary/role/access/convenience/tradeoff/evidence_refs`; as demais famílias exigem identidade, título e referências de assunto |
+| Entidades e experiências | Restaurant, Stay, FoodExperience | Restaurante exige `name/place`; hospedagem exige `name/place/stay_type`; experiência alimentar exige `name/category` |
+| Orçamento | BudgetItem, TripBudgetSummary | Item exige intervalo de valores, moeda, escopo e certeza; resumo exige grupo, duração, moeda-base, status, contingência e referências de itens |
+| Governança/preparação | Decision, EmergencyContact, Evidence, NarrativeBlock, VisaRequirement | Decisão exige assunto/decisão/data; contato exige serviço/canais/jurisdição; evidência exige claim/status/sources; narrativa exige kind/guidance/sources/verificação; visto exige destino/nacionalidade/estado/tipo/finalidade/evidências/verificação |
+| Mídia e sazonalidade | MediaAsset, MediaUsage, SeasonalComparison | Asset exige URI/tipo de mídia; uso exige asset/role; comparação exige escopo/períodos/decisão/limitações/reconfirmação |
+
+Os enums fechados confirmam vocabulários úteis para tipos discriminados, por exemplo: `VisitGroup.group_type`, `TransportLeg.mode`, `Excursion.transport_mode`, `Place.place_type`, estados de publicação/reserva, classificações editoriais, visibilidade e status de evidência. Não se deve, porém, fechar automaticamente campos que o schema ainda define como texto livre sem primeiro comparar todos os registros e usos.
+
+### 12.2 Tipos TypeScript e fronteira real
+
+A inspeção de `packages/domain/src/semantic-validation.ts` confirma:
+- `DomainRecord` estende `IndexedRecord` e declara `[key: string]: unknown`.
+- `DomainDataset.records` e `sharedRecords` são coleções de `DomainRecord`, não uma união discriminada por `type`.
+- `TripManifest` tem interface própria, mas a fronteira de registros não preserva no tipo estático a especificidade validada por schema.
+
+A inspeção de `packages/domain/src/dataset-loader.ts` confirma:
+- Envelopes e registros passam por validação de schema.
+- A normalização exige `id` e `type`, injeta `scope` e retorna `DomainRecord`.
+- A validação de runtime, portanto, não resulta em tipos específicos de registro disponíveis aos consumidores TypeScript.
+
+A inspeção de `packages/domain/src/publication-composition.ts` confirma:
+- A composição recebe `DomainDataset` genérico.
+- Vários campos são lidos por guards (`asString`, `asNumber`, `asReference`) e filtros em runtime.
+- `toPlace` substitui nome ausente pelo ID; a legitimidade desse fallback precisa ser confrontada com o schema e os dados, pois pode mascarar registro inválido.
+- `PublicationDocument` tipa parte da saída, mas mantém `budgetItems`, `budgetSummary`, `editorialItems` e listas relacionadas como `DomainRecord`.
+
+O `semantic-adapter.ts` também define `SemanticAdapterPlan.manifest` como `Record<string, unknown>`, e envelopes com arrays de `Record<string, unknown>`. É um contrato de fronteira/transformação, não prova de que a saída do loader seja fortemente tipada. A existência de mapa `schemaByType` no adapter confirma associação manual entre discriminadores e schemas; é necessário testar sincronização para evitar drift.
+
+### 12.3 Matriz de divergências arquiteturais confirmadas
+
+| Conceito/fronteira | Egito | Marrocos | Contrato/consumidor | Divergência e impacto | Tratamento |
+|---|---|---|---|---|---|
+| Registros de domínio | Validado e normalizado como DomainRecord | Mesmo caminho | Schemas + dataset-loader + semantic-validation | Tipos estáticos genéricos após validação; consumidores precisam de guards e coerções | Criar união discriminada derivada/validada dos schemas e testar correspondência |
+| Transporte local | LocalTransportEditorial | LocalTransportEditorial após PR #650 | editorial-local-transport + CityBase + TransportComparison | Representação de dados agora alinhada; adapter ainda está embutido em CityBase | Extrair mapper/view model e tipar componente |
+| Cidade editorial | CityEditorial | CityEditorial | editorial-city + EditorialSections | Schema exige about, mas distribuição interna de sections/conteúdo pode variar; falta comparação integral dos registros | Classificar diferenças de conteúdo versus duplicação de propriedade |
+| Região | RegionEditorial | RegionEditorial | editorial-region + RegionSection | Schema exige diversos campos de avaliação; view model Region em CityBase repete parte do contrato e usa campos opcionais adicionais | Definir adapter e confirmar semântica dos campos |
+| Orçamento | BudgetItem/TripBudgetSummary | Mesmas famílias | schemas + publication-composition + componentes | Saída pública mantém DomainRecord em itens e resumo | Criar modelos de publicação específicos, preservando referências e certeza |
+| Mídia | MediaAsset + MediaUsage | Mesmas famílias | schemas + composePublicationDocument | PublicationMedia preserva URI, alt, caption, credit, license e source_uri; demais consumidores precisam ser rastreados | Testar integridade de metadados em todos os adapters |
+| Loader | egypt.ts lê agregados específicos e editorial Markdown | morocco.ts usa mesmas funções com conjunto de agregados distinto | loadTripDataset + composePublicationDocument | Sequência compartilhada, configuração por destino e descoberta editorial repetidas nos dois arquivos | Extrair configuração declarativa apenas após confirmar diferenças legítimas |
+| Apresentação CityBase | Componente compartilhado | Componente compartilhado | CityBase.astro | Recebe arrays genéricos e faz seleção/ordenação/projeção local | View models explícitos e adapter testado fora do componente |
+
+### 12.4 Critérios para a próxima fase
+
+1. Extrair recursivamente os contratos referenciados pelos 30 schemas, incluindo condicionais, enums aninhados, formatos e restrições.
+2. Comparar todos os registros Egito/Marrocos por tipo e propriedade, sem presumir equivalência apenas pelo nome do schema.
+3. Validar Publication Plan: unidades selecionadas, exclusões, pendências, cobertura, referências e ordem.
+4. Mapear cada campo de domínio até os consumidores e registrar perdas/coerções/fallbacks.
+5. Definir a estratégia de tipos (geração ou equivalência testada) e só então propor a vertical slice CityBase/transporte.
+6. Não remover `CityEditorial.sections.local_transport` nem alterar enums/required antes da busca completa de consumidores e registros.
+
+### Limitações atualizadas
+
+A cobertura de extração de propriedades de primeiro nível dos 30 schemas foi concluída. Não foram executados testes/builds nem validação integral dos datasets nesta etapa. A comparação registro a registro, a integridade referencial completa, a matriz de consumidores e a inspeção visual continuam pendentes; a auditoria permanece aberta.
