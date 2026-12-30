@@ -1,5 +1,6 @@
 import type { DomainDataset, DomainRecord } from "./semantic-validation.js";
 import type { TypedReference } from "./references.js";
+import type { EditorialRecord } from "./editorial-records.js";
 import { validatePublicationPlan, type PublicationPlan } from "./publication-plan.js";
 
 export interface PublicationPlace {
@@ -132,8 +133,8 @@ export interface PublicationDocument {
   optionalBudgetItems: DomainRecord[];
   budgetSubtotals: { currency: string; amountMin: number; amountMax: number; itemCount: number }[];
   budgetCategoryTotals: PublicationBudgetCategoryTotal[];
-  editorialItems: DomainRecord[];
-  editorialPreviewItems: DomainRecord[];
+  editorialItems: EditorialRecord[];
+  editorialPreviewItems: EditorialRecord[];
   media: PublicationMedia[];
   coverage: {
     inventoryStatus: "complete" | "incomplete";
