@@ -4,6 +4,12 @@ import EditorialSections from "../../components/EditorialSections.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 import { composeVisitGroupCollections } from "../../lib/visit-group-collections.js";
+import {
+  editorialReferencesVisitGroup,
+  editorialSubjectReferences,
+  isExcursionAttraction,
+  placeBelongsToBase,
+} from "../../lib/city-base-editorial-association.js";
 import TripGallery from "../../components/TripGallery/TripGallery.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
@@ -19,22 +25,14 @@ import CityBase from "../../components/CityBase/CityBase.astro";
 import type { RegionEditorial } from "../../../../../packages/domain/src/editorial-records.js";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
-const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } =
+const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, places, coverage } =
   document;
 const budgetSummary = document.budgetSummary as Record<string, any> | undefined;
 const budgetCategoryTotals = document.budgetCategoryTotals;
 const hero = media.find((item) => item.role === "hero");
 const { bases, itineraryCircuits, dayTrips } = composeVisitGroupCollections(visitGroups);
 const circuit = itineraryCircuits[0];
-const refsOf = (item: Record<string, any>) =>
-  Array.isArray(item.subject_refs) ? item.subject_refs : [];
-const placesById = new Map<string, { parent?: { id?: string } }>(
-  domainRecords
-    .filter((record) => record.type === "Place")
-    .map((record) => [record.id, record as { parent?: { id?: string } }]),
-);
-const placeBelongsToBase = (placeId: string, basePlaceId: string) =>
-  placeId === basePlaceId || placesById.get(placeId)?.parent?.id === basePlaceId;
+const refsOf = editorialSubjectReferences;
 
 const foodEditorialItems = editorialItems.filter((item) => item.type === "FoodEditorial");
 const cityBasePanels = bases.map((base, index) => {
@@ -43,16 +41,13 @@ const cityBasePanels = bases.map((base, index) => {
     editorialItems.find(
       (item) =>
         item.type === "CityEditorial" &&
-        refsOf(item).some(
-          (ref) =>
-            (ref.type === "VisitGroup" && ref.id === base.id) ||
-            (ref.type === "Place" && ref.id === basePlaceId),
-        ),
+        (editorialReferencesVisitGroup(item, base.id) ||
+          refsOf(item).some((ref) => ref.type === "Place" && ref.id === basePlaceId)),
     ) ?? editorialItems.find((item) => item.type === "CityEditorial" && item.title === base.title);
   const regions = editorialItems.filter(
     (item): item is RegionEditorial =>
       item.type === "RegionEditorial" &&
-      refsOf(item).some((ref) => ref.type === "VisitGroup" && ref.id === base.id),
+      editorialReferencesVisitGroup(item, base.id),
   );
   const localItems = editorialItems.filter((item) => {
     if (
@@ -64,23 +59,12 @@ const cityBasePanels = bases.map((base, index) => {
       return false;
     const refs = refsOf(item);
     if (item.type === "LocalTransportEditorial") {
-      return refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id);
+      return editorialReferencesVisitGroup(item, base.id);
     }
     const placeRefs = refs.filter((ref) => ref.type === "Place");
-    if (!placeRefs.some((ref) => placeBelongsToBase(ref.id, basePlaceId))) return false;
+    if (!placeRefs.some((ref) => placeBelongsToBase(ref.id, basePlaceId, places))) return false;
     if (item.type === "AttractionEditorial") {
-      const activityIds = refs.filter((ref) => ref.type === "Activity").map((ref) => ref.id);
-      const isExcursion = activityIds.some((id) =>
-        dayPlans.some(
-          (day) =>
-            day.base?.id === basePlaceId &&
-            day.entries.some(
-              (entry) =>
-                entry.id === id && entry.kind === "activity" && entry.activityType === "excursion",
-            ),
-        ),
-      );
-      if (isExcursion) return false;
+      if (isExcursionAttraction(item, basePlaceId, dayPlans)) return false;
     }
     return true;
   });
