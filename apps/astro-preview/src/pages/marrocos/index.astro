@@ -682,20 +682,7 @@ const cultureSafetyTopics = domainRecords
                 )
               : ""
           }
-          transportModeLabel={(mode) =>
-            (
-              ({
-                plane: "Aéreo",
-                train: "Trem",
-                bus: "Ônibus",
-                car: "Carro",
-                boat: "Barco",
-                walking: "A pé",
-              }) as Record<string, string>
-            )[mode ?? ""] ??
-            mode ??
-            "Não informado"
-          }
+
         />
       </section>
       <TransportExecutionSection
