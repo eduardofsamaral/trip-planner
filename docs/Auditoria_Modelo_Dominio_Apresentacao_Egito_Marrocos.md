@@ -362,3 +362,45 @@ A contagem foi feita sobre as unidades efetivas de `sections[].units[]`, e não 
 - A leitura de `packages/domain/src/references.ts` confirma que a função de resolução detecta referência ausente, ambígua e incompatibilidade de tipo; não foi executada nesta etapa contra o conjunto integral.
 
 Nenhum dado foi alterado. Não foram executados testes, typecheck, build ou Playwright. Esta reconciliação é uma verificação estática de contagens e do teste E2E, não uma validação de integridade referencial.
+
+
+## 15. Validação executável de referências e Publication Plans — Egito × Marrocos
+
+**Baseline de código e dados:** branch `architecture/domain-presentation-audit`, partindo da main `b8f7779c9e6d6e998a2493a827cbe39604893423161aaac2cbbceeef00ae3d82`. Esta seção complementa e atualiza as limitações registradas nas seções 13.6 e 14.4.
+
+### 15.1 Integridade referencial
+
+O loader `loadTripDataset` chama `validateDomain`, que percorre referências tipadas no manifesto e nos registros dos dois escopos e delega a resolução a `validateReferences`. A suíte de integração foi reforçada para verificar explicitamente, em cada dataset, ausência de ocorrências dos códigos:
+
+- `missing-reference`;
+- `ambiguous-reference`;
+- `type-mismatch`.
+
+A asserção é executada sobre o resultado completo do loader, que agrega os catálogos compartilhados, agregados da viagem e frontmatter dos arquivos editoriais Markdown. As demais regras blocking do domínio também continuam exigindo resultado vazio.
+
+### 15.2 Publication Plans
+
+Os testes agora chamam diretamente `validatePublicationPlan` para os dois planos, além de verificar a composição final. Critérios observáveis:
+
+| Critério | Egito | Marrocos |
+|---|---:|---:|
+| Unidades públicas | 54 | 43 |
+| Unidades migradas | 54 | 43 |
+| Pendentes | 0 | 0 |
+| Excluídas | 0 | 0 |
+| Internas | 0 | 0 |
+| Issues semânticas | 0 | 0 |
+| Itens editoriais compostos | 54 | 43 |
+
+A validação também fiscaliza IDs e sequências duplicados, referências repetidas/não resolvidas, incompatibilidade entre tipo de seção e registro, unidades migradas sem referência, inventário completo com unidades pendentes e registros editoriais não listados.
+
+### 15.3 Evidência de execução
+
+- Teste alterado: `packages/domain/tests/structured-trip-data.test.ts`.
+- Funções verificadas: `loadTripDataset`, `validateDomain` / `validateReferences`, `parsePublicationPlan`, `validatePublicationPlan` e `composePublicationDocument`.
+- Os resultados do workflow `PoC domain validation` no commit `8665e6c7f6eb69ef6911b275c56e797cdac3e15f900e06b2a88324fed80e10d1` foram aprovados; typecheck e Vitest passaram nesse baseline.
+- As novas asserções de integridade referencial e cobertura integral ainda precisam ser executadas no novo head desta atualização. Não antecipar resultado de CI.
+
+### 15.4 Limitações remanescentes
+
+Esta execução comprova a integridade referencial segundo o conjunto de campos que `validateDomain` reconhece como referências tipadas e a cobertura semântica segundo as regras atuais de `validatePublicationPlan`. Não comprova equivalência completa entre JSON Schemas e tipos TypeScript, nem que todos os tipos de referência possíveis estejam declarados corretamente nos schemas. A auditoria de matriz schema × tipo × consumidor, a validação de todos os ramos com fixtures positivas/negativas e a confirmação da proteção efetiva da branch permanecem pendentes.
