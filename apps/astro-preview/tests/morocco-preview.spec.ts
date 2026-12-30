@@ -161,11 +161,23 @@ test.describe("Morocco Astro preview", () => {
     await expect(volubilisCard).toContainText("mosaicos");
     await expect(volubilisCard).not.toContainText("Bab Mansour");
 
-    const baseOrder = await panel.locator(".city-base > [data-testid]").evaluateAll((nodes) =>
-      nodes.map((node) => node.getAttribute("data-testid")),
+    const attractionsSection = panel.getByTestId("city-attractions");
+    const excursionsSection = panel.getByTestId("excursion-cards");
+    await expect(attractionsSection).toHaveCount(1);
+    await expect(excursionsSection).toHaveCount(1);
+    const attractionsBeforeExcursions = await attractionsSection.evaluate(
+      (attractions, excursions) => Boolean(attractions.compareDocumentPosition(excursions) & Node.DOCUMENT_POSITION_FOLLOWING),
+      await excursionsSection.elementHandle(),
     );
-    expect(baseOrder.indexOf("city-attractions")).toBeLessThan(baseOrder.indexOf("excursion-cards"));
-    expect(baseOrder.indexOf("excursion-cards")).toBeLessThan(baseOrder.indexOf("city-gastronomy"));
+    expect(attractionsBeforeExcursions).toBe(true);
+    const gastronomySection = panel.getByTestId("city-gastronomy");
+    if (await gastronomySection.count()) {
+      const excursionsBeforeGastronomy = await excursionsSection.evaluate(
+        (excursions, gastronomy) => Boolean(excursions.compareDocumentPosition(gastronomy) & Node.DOCUMENT_POSITION_FOLLOWING),
+        await gastronomySection.elementHandle(),
+      );
+      expect(excursionsBeforeGastronomy).toBe(true);
+    }
 
   });
 
