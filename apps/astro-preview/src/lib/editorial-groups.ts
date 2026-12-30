@@ -32,7 +32,7 @@ export function composeEditorialGroups<T extends { scope: string; type: string; 
   records: readonly T[],
 ): ComposedEditorialGroup<T>[] {
   const recordsByIdentity = new Map(
-    records.map((record) => [`trip:${record.type}:${record.id}`, record] as const),
+    records.map((record) => [`${record.scope}:${record.type}:${record.id}`, record] as const),
   );
 
   return [...sections]
