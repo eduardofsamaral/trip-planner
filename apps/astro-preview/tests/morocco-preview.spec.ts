@@ -23,6 +23,15 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("city-base")).toBeVisible();
   });
 
+  test("city context hides base profile and arrival sections", async ({ page }) => {
+    await openMoroccoPreview(page);
+    const fezPanel = page.getByRole("tabpanel", { name: "Fez" });
+    const cityContext = fezPanel.getByTestId("city-context");
+    await expect(cityContext).toBeVisible();
+    await expect(cityContext.getByRole("heading", { name: "Perfil da base", exact: true })).toHaveCount(0);
+    await expect(cityContext.getByRole("heading", { name: "Chegada e circulação", exact: true })).toHaveCount(0);
+  });
+
   test("base route and intercity carousel behavior", async ({ page }) => {
     await openMoroccoPreview(page);
       await expect(page.locator(".trip-bases .trip-base")).toHaveCount(5);
