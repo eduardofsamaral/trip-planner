@@ -171,7 +171,7 @@ records:
     alt_default: Mesquita Koutoubia, marco arquitetônico de Marrakech
   - id: morocco-2027:media-asset:gallery-2
     type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Ait_ben_hadou.jpg?width=1200
+    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Ait_ben_hadou.jpg/960px-Ait_ben_hadou.jpg
     media_type: image
     credit: Zuuhair · CC BY-SA 4.0
     license: CC BY-SA 4.0
@@ -179,15 +179,15 @@ records:
     alt_default: Ksar fortificado de Aït Ben Haddou na encosta do vale do Ounila
   - id: morocco-2027:media-asset:gallery-3
     type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Erg_Chebbi.jpg?width=1200
+    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Merzouga_desert_Erg_Chebbi.jpg/960px-Merzouga_desert_Erg_Chebbi.jpg
     media_type: image
-    credit: ThartmannWiki · CC BY-SA 4.0
+    credit: Elena Tatiana Chis · CC BY-SA 4.0
     license: CC BY-SA 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Erg_Chebbi.jpg
-    alt_default: Dunas de areia do Erg Chebbi próximas a Merzouga
+    source_uri: https://commons.wikimedia.org/wiki/File:Merzouga_desert_Erg_Chebbi.jpg
+    alt_default: Dunas de Erg Chebbi ao nascer do sol, próximas a Merzouga
   - id: morocco-2027:media-asset:gallery-4
     type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Medina_of_Fez.jpg?width=1200
+    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Medina_of_Fez.jpg/960px-Medina_of_Fez.jpg
     media_type: image
     credit: Yuliya Boda · CC BY-SA 4.0
     license: CC BY-SA 4.0
@@ -195,7 +195,7 @@ records:
     alt_default: Vista da medina histórica de Fez, com seus telhados e construções tradicionais
   - id: morocco-2027:media-asset:gallery-5
     type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg?width=1200
+    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg/960px-The_Open_Area_of_Hassan_II_Mosque_-_Casablanca_Morocco.jpg
     media_type: image
     credit: Ayman.mesa25 · CC BY-SA 4.0
     license: CC BY-SA 4.0
@@ -203,7 +203,7 @@ records:
     alt_default: Esplanada e arquitetura da Mesquita Hassan II à beira-mar em Casablanca
   - id: morocco-2027:media-asset:route-marrakech
     type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Jemaa_el-Fnaa_%287160846079%29.jpg?width=1200
+    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Jemaa_el-Fnaa_%287160846079%29.jpg/960px-Jemaa_el-Fnaa_%287160846079%29.jpg
     media_type: image
     credit: Jorge Láscar · CC BY 2.0
     license: CC BY 2.0
@@ -211,15 +211,15 @@ records:
     alt_default: Praça Jemaa el-Fna ao entardecer, com o movimento da medina de Marrakech
   - id: morocco-2027:media-asset:route-atlas-sahara
     type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Tizi_N_tichka_road%2C_Morocco.jpg?width=1200
+    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Atlas_Mountains_-_P4030534_%2826496166051%29.jpg/960px-Atlas_Mountains_-_P4030534_%2826496166051%29.jpg
     media_type: image
-    credit: GuHKS · CC BY-SA 4.0
-    license: CC BY-SA 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Tizi_N_tichka_road,_Morocco.jpg
-    alt_default: Estrada sinuosa da passagem Tizi n'Tichka, atravessando o Alto Atlas
+    credit: t_y_l · CC BY-SA 2.0
+    license: CC BY-SA 2.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Atlas_Mountains_-_P4030534_(26496166051).jpg
+    alt_default: Paisagem rochosa das montanhas do Alto Atlas na passagem Tizi n'Tichka
   - id: morocco-2027:media-asset:route-fez
     type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_of_Street_Scene_-_Medina_%28Old_City%29_-_Fez_-_Morocco.jpg?width=1200
+    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Panorama_of_Street_Scene_-_Medina_%28Old_City%29_-_Fez_-_Morocco.jpg/960px-Panorama_of_Street_Scene_-_Medina_%28Old_City%29_-_Fez_-_Morocco.jpg
     media_type: image
     credit: Adam Jones, Ph.D. · CC BY-SA 3.0
     license: CC BY-SA 3.0
@@ -227,7 +227,7 @@ records:
     alt_default: Panorama de uma rua da medina antiga de Fez
   - id: morocco-2027:media-asset:route-rabat
     type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Kasbah_of_the_Udayas%2C_Rabat_-_mouth_of_bouregreg.jpg?width=1200
+    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Kasbah_of_the_Udayas%2C_Rabat_-_mouth_of_bouregreg.jpg/960px-Kasbah_of_the_Udayas%2C_Rabat_-_mouth_of_bouregreg.jpg
     media_type: image
     credit: Aemazy · CC BY-SA 4.0
     license: CC BY-SA 4.0
@@ -235,7 +235,7 @@ records:
     alt_default: Vista do estuário do Bouregreg a partir das muralhas da Kasbah dos Oudaias, em Rabat
   - id: morocco-2027:media-asset:route-casablanca
     type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Casablanca-port.jpg?width=1200
+    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Casablanca-port.jpg/960px-Casablanca-port.jpg
     media_type: image
     credit: Niels Johannes · CC BY-SA 4.0
     license: CC BY-SA 4.0
@@ -619,7 +619,7 @@ records:
       id: morocco-2027:visit-group:atlas-sahara
     role: thumbnail
     position: 31
-    alt: Estrada sinuosa da passagem Tizi n'Tichka, atravessando o Alto Atlas
+    alt: Paisagem rochosa das montanhas do Alto Atlas na passagem Tizi n'Tichka
     visibility: public
   - id: morocco-2027:media-usage:route-fez
     type: MediaUsage
