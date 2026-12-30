@@ -67,6 +67,7 @@ const cityBasePanels = bases.map((base) => {
   );
   const localItems = editorialItems.filter((item) => {
     if (
+      item === city ||
       item.type === "CityEditorial" ||
       item.type === "FoodEditorial" ||
       item.type === "RegionEditorial"
@@ -91,7 +92,12 @@ const cityBasePanels = bases.map((base) => {
     }
     return true;
   });
-  return { ...base, cityEditorial: city, editorialItems: localItems, regions };
+  return {
+    ...base,
+    cityEditorial: city,
+    editorialItems: [...(city ? [city] : []), ...localItems],
+    regions,
+  };
 });
 const basePlaceIds = new Set(bases.flatMap((base) => base.places.map((place) => place.id)));
 const directCircuitStopPlaceIds = new Set(
@@ -561,22 +567,6 @@ const cultureSafetyTopics = domainRecords
                       </div>
                     </div>
                   </header>
-                  {base.cityEditorial && (
-                    <section
-                      class="trip-route"
-                      aria-labelledby={`city-about-${tabId}`}
-                      data-testid="city-about"
-                    >
-                      <div class="catalog-heading">
-                        <div>
-                          <h2 id={`city-about-${tabId}`}>Sobre a Cidade</h2>
-                        </div>
-                      </div>
-                      <div class="trip-city-section__editorial city-editorial-context">
-                        <p>{base.cityEditorial.about}</p>
-                      </div>
-                    </section>
-                  )}
                   {base.editorialItems.length > 0 && (
                     <div data-testid="editorial-content">
                       <EditorialSections
