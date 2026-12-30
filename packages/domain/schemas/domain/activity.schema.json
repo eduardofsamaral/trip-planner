@@ -31,6 +31,14 @@
         "other"
       ]
     },
+    "mobility_modes": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": ["flight", "train", "tram", "bus", "car", "ferry", "boat", "walk", "transfer", "other"]
+      },
+      "description": "Modalidades efetivamente previstas para acesso ou mobilidade associados à atividade; não registrar aqui alternativas ainda não decididas."
+    },
     "place": {
       "$ref": "../common/reference.schema.json"
     },

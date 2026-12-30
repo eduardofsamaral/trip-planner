@@ -47,6 +47,7 @@ interface PublicationDayEntryBase {
 export interface PublicationActivityEntry extends PublicationDayEntryBase {
   kind: "activity";
   activityType?: string;
+  mobilityModes?: string[];
 }
 
 export interface PublicationTransportEntry extends PublicationDayEntryBase {
@@ -233,6 +234,7 @@ function resolveDayEntry(
       sequence,
       title,
       ...(asString(record.activity_type) ? { activityType: asString(record.activity_type) } : {}),
+      ...(Array.isArray(record.mobility_modes) ? { mobilityModes: record.mobility_modes.filter((mode): mode is string => typeof mode === "string") } : {}),
       ...(certainty ? { certainty } : {}),
       ...(notes ? { notes } : {}),
     };
