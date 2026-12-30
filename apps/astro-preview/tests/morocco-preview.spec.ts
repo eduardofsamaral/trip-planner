@@ -148,10 +148,16 @@ test.describe("Morocco Astro preview", () => {
       await expect(cityEditorial.getByRole("heading", { name: "Sobre a Cidade", exact: true })).toBeVisible();
       await expect(cityEditorial.locator(".city-editorial-context > p").first()).toContainText(city.introduction);
       await expect(cityEditorial).toContainText("Chegada e circulação");
-      await expect(cityEditorial).toContainText("Transporte local");
+      await expect(panel.getByTestId("city-local-transport")).toContainText("Transporte local");
+      await expect(panel.getByTestId("city-base")).toHaveCount(1);
       await expect(cityEditorial.locator(".info-section")).toContainText("noites como base");
       await expect(panel.locator(".trip-city-chapter__copy")).not.toContainText("noites como base");
       await expect(panel.locator(".trip-city-chapter__copy")).not.toContainText(city.introduction);
+      const baseContentOrder = await panel.locator(".city-base > [data-testid]").evaluateAll((nodes) =>
+        nodes.map((node) => node.getAttribute("data-testid")),
+      );
+      const transportIndex = baseContentOrder.indexOf("city-local-transport");
+      expect(transportIndex).toBe(baseContentOrder.length - 1);
     }
 
     await expect(page.getByRole("heading", { name: "Contexto das cidades-base", exact: true })).toHaveCount(0);
