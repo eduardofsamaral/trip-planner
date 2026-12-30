@@ -48,7 +48,10 @@ function plainLines(value: unknown): string[] {
   }
   if (value && typeof value === "object") {
     return Object.entries(value as Record<string, unknown>)
-      .filter(([key, entry]) => !key.endsWith("_refs") && typeof entry === "string" && Boolean(entry.trim()))
+      .filter(
+        ([key, entry]) =>
+          !key.endsWith("_refs") && typeof entry === "string" && Boolean(entry.trim()),
+      )
       .map(([key, entry]) => `${key.replaceAll("_", " ")}: ${entry}`);
   }
   return [];
@@ -59,14 +62,16 @@ export function composeFoodEditorialViewModel(
   records: readonly EditorialLookupRecord[],
 ): FoodEditorialViewModel {
   const food = resolveFoodExperience(item, records);
-  const category = typeof food?.category === "string"
-    ? food.category
-    : typeof item.category === "string"
-      ? item.category
+  const category =
+    typeof food?.category === "string"
+      ? food.category
+      : typeof item.category === "string"
+        ? item.category
+        : undefined;
+  const mealPeriod =
+    typeof food?.meal_period === "string"
+      ? (mealPeriodLabels[food.meal_period] ?? food.meal_period)
       : undefined;
-  const mealPeriod = typeof food?.meal_period === "string"
-    ? (mealPeriodLabels[food.meal_period] ?? food.meal_period)
-    : undefined;
 
   const restaurantNames = Array.isArray(food?.where_to_find)
     ? food.where_to_find
@@ -87,9 +92,7 @@ export function composeFoodEditorialViewModel(
     ["where_to_find", restaurantNames],
   ];
 
-  details.push(
-    ...canonicalDetails.filter(([, value]) => plainLines(value).length > 0),
-  );
+  details.push(...canonicalDetails.filter(([, value]) => plainLines(value).length > 0));
 
   return {
     category,
