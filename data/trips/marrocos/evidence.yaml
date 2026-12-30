@@ -345,4 +345,51 @@ records:
       - https://www.flytap.com/pt_br/passagens-para-marrocos
       - https://www.iberia.com/br/voos-baratos/Recife-Marrakech/
     notes: "Pesquisa da malha consultada em 29/12/2026. Tempos representam soma dos trechos no ar, sem espera, acesso aos aeroportos ou eventual pernoite. As ligações via Praia e Ilha do Sal são sazonais e a fonte indica término em outubro; não presumir operação em novembro. Reconfirmar malha para a data exata, bilhete único, proteção de conexão, bagagem, terminais, tarifa final e regras de trânsito antes da emissão."
-
+- id: morocco-2027:evidence:budget-cost-estimates-2026-12-30
+    type: Evidence
+    claim: Estimativas de planejamento para as nove categorias do orçamento de Marrocos, dimensionadas para duas pessoas, 18 dias e 16 noites, com contingência global de 10%.
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: "2026-12-30T00:00:00Z"
+    sources:
+      - https://www.kayak.com.br/voos/Recife-Guararapes-Intl-REC/Marrakech-Menara-RAK
+      - https://destination.ma/guides/riad-or-hotel-in-morocco
+      - https://www.budgetyourtrip.com/morocco/fez
+      - https://www.budgetyourtrip.com/morocco/rabat
+      - https://www.budgetyourtrip.com/morocco/casablanca
+      - https://doitinmorocco.com/where-to-eat/food-budget
+      - https://www.moroccopulsetravel.com/en/tours/marrakech-group-shared-sahara-5-days/
+      - https://www.oncf-voyages.ma/
+      - https://www.hellosafe.com.br/seguro-viagem/europa
+    notes: >
+      Voo: referência KAYAK REC–RAK de ida e volta em torno de R$ 6.369–7.917 por adulto,
+      usada apenas como proxy para planejar o bilhete multi-city REC–RAK / CMN–REC em
+      R$ 6.500–9.000 por pessoa; ainda não há cotação para as datas de outubro/2027.
+      Hospedagem: 12 noites fora do circuito, em quarto duplo; faixas por cidade foram
+      modeladas a partir de riads de padrão intermediário em Marrakech e médias de quarto
+      duplo em Fez, Rabat e Casablanca, com margem para padrão confortável. Não são tarifas
+      para datas específicas. Alimentação: referência de refeições equilibradas por cidade,
+      para duas pessoas, com abatimento das quatro manhãs e duas noites de jantar incluídas
+      no circuito. Circuito: preço publicado de €390 por pessoa para saída compartilhada
+      de cinco dias e quatro noites, categoria Luxury/superior, com hospedagens, quatro
+      cafés da manhã e dois jantares incluídos. Transporte interno e outras despesas são
+      allowances de planejamento para trens, mobilidade urbana, táxis, traslados, taxas,
+      gorjetas e conectividade. Seguro é benchmark de comparação, sujeito à idade e cobertura.
+      Ingressos são a soma dos dez itens individuais já registrados, multiplicados por dois.
+      Todos os valores variáveis precisam ser reconfirmados antes da reserva; nenhum item
+      representa disponibilidade, cotação vinculante ou pagamento.
+  - id: morocco-2027:evidence:budget-fx-rates-2026-12-30
+    type: Evidence
+    claim: Taxas de referência para converter os custos estimados em MAD e EUR para a moeda-base BRL.
+    status: current
+    certainty: fact
+    observed_at: "2026-12-30T00:00:00Z"
+    sources:
+      - https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/eurofxref-graph-brl.en.html
+      - https://wise.com/us/currency-converter/eur-to-mad-rate/history
+    notes: >
+      EUR/BRL: 1 EUR = 6,0564 BRL na taxa de referência do BCE de 29/12/2026.
+      EUR/MAD: 1 EUR ≈ 10,94 MAD na referência de mercado consultada em 30/12/2026.
+      MAD/BRL foi derivada pela razão 6,0564 / 10,94 = 0,55360146 BRL por MAD.
+      Taxas médias de referência, sem spread, IOF, tarifas bancárias ou variação futura;
+      devem ser atualizadas antes da viagem e da contratação dos serviços.
