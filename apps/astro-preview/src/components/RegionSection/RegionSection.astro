@@ -4,6 +4,8 @@ import type { RegionEditorial } from "../../../../../packages/domain/src/editori
 import SectionHeading from "../SectionHeading/SectionHeading.astro";
 import "./RegionSection.css";
 
+type RegionRole = RegionEditorial["role"];
+
 interface Props {
   title?: string;
   regions: RegionEditorial[];
