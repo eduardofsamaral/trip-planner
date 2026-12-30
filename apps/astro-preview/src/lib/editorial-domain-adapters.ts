@@ -10,6 +10,7 @@ export interface EditorialLookupRecord {
   scope?: string;
   name?: string;
   title?: string;
+  sections?: unknown;
   category?: string;
   meal_period?: string;
   ingredients?: unknown;
