@@ -115,7 +115,7 @@ describe("Morocco structured publication aggregate", () => {
       sections: Array<{ units: Array<{ source?: { sha256?: string } }> }>;
     };
     const provenance = plan.sections.flatMap((section) => section.units).map((unit) => unit.source?.sha256);
-    expect(provenance.every((sha) => sha === sourceSha)).toBe(true);
+    expect(provenance.every((sha) => sha === sourceSha), JSON.stringify({ sourceSha, provenance }, null, 2)).toBe(true);
   });
 
   it("publishes 35 core fiches and three preparation blocks, composing all 20 days and media", () => {
