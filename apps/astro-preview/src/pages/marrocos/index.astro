@@ -62,6 +62,9 @@ const cityBasePanels = bases.map((base, index) => {
     )
       return false;
     const refs = refsOf(item);
+    if (item.type === "LocalTransportEditorial") {
+      return refs.some((ref) => ref.type === "VisitGroup" && ref.id === base.id);
+    }
     const placeRefs = refs.filter((ref) => ref.type === "Place");
     if (!placeRefs.some((ref) => placeBelongsToBase(ref.id, basePlaceId))) return false;
     if (item.type === "AttractionEditorial") {
