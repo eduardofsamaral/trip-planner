@@ -47,6 +47,7 @@ export function resolveDomainRecord(
       (!reference.scope || !record.scope || record.scope === reference.scope),
   );
   if (matches.length === 1) return matches[0];
+  if (reference.type || reference.scope) return undefined;
   const byId = records.filter((record) => record.id === reference.id);
   return byId.length === 1 ? byId[0] : undefined;
 }
