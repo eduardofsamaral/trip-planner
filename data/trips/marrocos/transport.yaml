@@ -117,7 +117,7 @@ records:
           - scope: trip
             type: Evidence
             id: morocco-2027:evidence:transport-rabat-casablanca
-- id: morocco-2027:transport-options:international-outbound
+  - id: morocco-2027:transport-options:international-outbound
     type: TransportOptionGroup
     kind: international_flight
     direction: outbound
