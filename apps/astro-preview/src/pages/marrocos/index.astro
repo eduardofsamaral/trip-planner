@@ -14,6 +14,8 @@ import VisaCard from "../../components/VisaCard/VisaCard.astro";
 import CultureSafety from "../../components/CultureSafety/CultureSafety.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
 import TransportExecutionSection from "../../components/TransportExecutionSection/TransportExecutionSection.astro";
+import ItineraryCircuitHeader from "../../components/ItineraryCircuitHeader/ItineraryCircuitHeader.astro";
+import ItineraryCircuitPresentation from "../../components/ItineraryCircuitPresentation/ItineraryCircuitPresentation.astro";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } =
@@ -89,13 +91,37 @@ const cityBasePanels = bases.map((base) => {
   });
   return { ...base, editorialItems: [...(city ? [city] : []), ...localItems], regions };
 });
-const circuitPlaceIds = new Set((circuit?.places ?? []).map((place) => place.id));
-const placeBelongsToCircuit = (placeId: string) =>
-  circuitPlaceIds.has(placeId) || circuitPlaceIds.has(placesById.get(placeId)?.parent?.id ?? "");
+const basePlaceIds = new Set(bases.flatMap((base) => base.places.map((place) => place.id)));
+const directCircuitStopPlaceIds = new Set(
+  (circuit?.places ?? []).filter((place) => !basePlaceIds.has(place.id)).map((place) => place.id),
+);
+const circuitStopPlaceIds = new Set([
+  ...directCircuitStopPlaceIds,
+  ...domainRecords
+    .filter(
+      (record) =>
+        record.type === "Place" &&
+        directCircuitStopPlaceIds.has(placesById.get(record.id)?.parent?.id ?? ""),
+    )
+    .map((record) => record.id),
+]);
+const circuitEditorialPlaceIdsByStop = Object.fromEntries(
+  [...directCircuitStopPlaceIds].map((placeId) => [
+    placeId,
+    [
+      placeId,
+      ...domainRecords
+        .filter(
+          (record) => record.type === "Place" && placesById.get(record.id)?.parent?.id === placeId,
+        )
+        .map((record) => record.id),
+    ],
+  ]),
+);
 const circuitEditorialItems = editorialItems.filter(
   (item) =>
     item.type === "AttractionEditorial" &&
-    refsOf(item).some((ref) => ref.type === "Place" && placeBelongsToCircuit(ref.id)),
+    refsOf(item).some((ref) => ref.type === "Place" && circuitStopPlaceIds.has(ref.id)),
 );
 const excursionCardItems = dayTrips.map((group) => {
   const base = bases.find((candidate) => candidate.id === group.parentGroupId);
@@ -180,8 +206,9 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
     kind: isCircuit ? ("circuit" as const) : ("base" as const),
     id: group.id,
     title: group.title,
-    meta: isCircuit ? "5 dias · 4 noites" : `${group.overnightCount ?? 0} noites`,
-    description: group.notes,
+    meta: isCircuit ? group.durationLabel : `${group.overnightCount ?? 0} noites`,
+    description: isCircuit ? group.description : group.notes,
+    breadcrumb: isCircuit ? group.routeLabel : undefined,
     icon: isCircuit ? "🧭" : (routeIconByCity[group.title] ?? "📍"),
     image: routeImage
       ? {
@@ -579,32 +606,28 @@ const cultureSafetyTopics = domainRecords
                     data-tab-panel="atlas-sahara"
                     aria-labelledby="city-base-tab-atlas-sahara"
                   >
-                    <header class="trip-city-chapter">
-                      <div class="trip-city-chapter__topline">
-                        <p class="trip-city-chapter__eyebrow">Circuito itinerante</p>
-                        <span class="trip-city-chapter__nights">
-                          {circuit.durationLabel ?? "Duração a confirmar"}
-                        </span>
-                      </div>
-                      <div class="trip-city-chapter__identity">
-                        <div class="trip-city-chapter__copy">
-                          <h3>{circuit.title}</h3>
-                          <p>{circuit.description ?? circuit.notes}</p>
-                        </div>
-                      </div>
-                    </header>
-                    {circuitEditorialItems.length > 0 && (
-                      <div data-testid="circuit-editorial-content">
-                        <EditorialSections
-                          items={circuitEditorialItems}
-                          domainRecords={domainRecords}
-                          media={media as Array<Record<string, any>>}
-                          budgetItems={budgetItems as Array<Record<string, any>>}
-                          sections={publicationPlan.sections}
-                          compactCityHeader={true}
-                        />
-                      </div>
-                    )}
+                    <ItineraryCircuitHeader
+                      id={circuit.id}
+                      sequence={2}
+                      title={circuit.title}
+                      durationLabel={circuit.durationLabel}
+                      overnightCount={circuit.overnightCount}
+                      description={circuit.description}
+                      routeLabel={circuit.routeLabel}
+                    />
+                    <ItineraryCircuitPresentation
+                      id={circuit.id}
+                      title={circuit.title}
+                      durationLabel={circuit.durationLabel}
+                      places={circuit.places}
+                      basePlaceIds={[...basePlaceIds]}
+                      editorialPlaceIdsByStop={circuitEditorialPlaceIdsByStop}
+                      editorialItems={circuitEditorialItems}
+                      domainRecords={domainRecords}
+                      media={media as Array<Record<string, any>>}
+                      budgetItems={budgetItems as Array<Record<string, any>>}
+                      sections={publicationPlan.sections}
+                    />
                   </section>
                 )}
               </Fragment>

@@ -1,0 +1,156 @@
+.itinerary-circuit-presentation {
+  display: grid;
+  gap: var(--ds-semantic-space-xl);
+  min-width: 0;
+  margin-top: var(--ds-semantic-space-lg);
+}
+.itinerary-circuit-presentation__route,
+.itinerary-circuit-presentation__stops {
+  display: grid;
+  gap: var(--ds-semantic-space-md);
+  min-width: 0;
+}
+.itinerary-circuit-presentation__route-heading,
+.itinerary-circuit-presentation__section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--ds-semantic-space-md);
+}
+.itinerary-circuit-presentation__route-heading > div,
+.itinerary-circuit-presentation__section-heading > div {
+  display: grid;
+  gap: var(--ds-semantic-space-2xs);
+}
+.itinerary-circuit-presentation__eyebrow,
+.itinerary-circuit-presentation__stop-eyebrow {
+  margin: 0;
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-bold);
+  text-transform: uppercase;
+}
+.itinerary-circuit-presentation__route-heading h4,
+.itinerary-circuit-presentation__section-heading h4,
+.itinerary-circuit-presentation__stop-header h4 {
+  margin: 0;
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-heading-card);
+}
+.itinerary-circuit-presentation__route-heading > span {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  text-align: end;
+}
+.itinerary-circuit-presentation__route-nodes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+  gap: var(--ds-semantic-space-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.itinerary-circuit-presentation__route-node {
+  position: relative;
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: var(--ds-semantic-space-xs);
+  min-width: 0;
+  padding: var(--ds-semantic-space-sm);
+  text-align: center;
+}
+.itinerary-circuit-presentation__route-node:not(:last-child)::after {
+  position: absolute;
+  z-index: 0;
+  top: var(--ds-semantic-space-md);
+  left: calc(50% + var(--ds-semantic-space-md));
+  width: calc(100% - var(--ds-semantic-space-md));
+  height: var(--ds-semantic-border-width-strong);
+  background: var(--ds-semantic-color-border-strong);
+  content: "";
+}
+.itinerary-circuit-presentation__number {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: var(--ds-semantic-space-xl);
+  height: var(--ds-semantic-space-xl);
+  border: var(--ds-semantic-border-width-strong) solid var(--ds-semantic-color-border-strong);
+  border-radius: var(--ds-semantic-radius-pill);
+  background: var(--ds-semantic-color-surface-card);
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-xs);
+  font-weight: var(--ds-semantic-font-weight-bold);
+}
+.itinerary-circuit-presentation__route-node strong {
+  color: var(--ds-semantic-color-text-primary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.itinerary-circuit-presentation__route-node small {
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-xs);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.itinerary-circuit-presentation__stop-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ds-semantic-space-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.itinerary-circuit-presentation__stop {
+  min-width: 0;
+  padding: var(--ds-semantic-space-md);
+  border: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  border-radius: var(--ds-semantic-radius-md);
+  background: var(--ds-semantic-color-surface-soft);
+}
+.itinerary-circuit-presentation__stop-header {
+  display: grid;
+  gap: var(--ds-semantic-space-2xs);
+  margin-bottom: var(--ds-semantic-space-md);
+}
+.itinerary-circuit-presentation__attractions {
+  min-width: 0;
+}
+@media (max-width: 900px) {
+  .itinerary-circuit-presentation__route-heading,
+  .itinerary-circuit-presentation__section-heading {
+    display: grid;
+    align-items: start;
+  }
+  .itinerary-circuit-presentation__route-heading > span {
+    text-align: start;
+  }
+}
+@media (max-width: 760px) {
+  .itinerary-circuit-presentation__route-nodes,
+  .itinerary-circuit-presentation__stop-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .itinerary-circuit-presentation__route-node {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    align-items: center;
+    justify-items: start;
+    text-align: start;
+  }
+  .itinerary-circuit-presentation__route-node:not(:last-child)::after {
+    top: auto;
+    bottom: calc(-1 * var(--ds-semantic-space-sm));
+    left: var(--ds-semantic-space-md);
+    width: var(--ds-semantic-border-width-strong);
+    height: var(--ds-semantic-space-md);
+  }
+  .itinerary-circuit-presentation__number {
+    grid-row: 1 / span 2;
+  }
+  .itinerary-circuit-presentation__route-node strong,
+  .itinerary-circuit-presentation__route-node small {
+    grid-column: 2;
+  }
+}

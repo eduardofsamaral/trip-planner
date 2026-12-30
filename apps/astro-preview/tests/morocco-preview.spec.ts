@@ -90,7 +90,26 @@ test.describe("Morocco Astro preview", () => {
       await page.locator('[data-tab-trigger="atlas-sahara"]').click();
       await expect(page.locator("#city-base-panel-atlas-sahara")).toBeVisible();
       await expect(page.locator("#city-base-panel-atlas-sahara").getByTestId("circuit-editorial-content")).toBeVisible();
-      await expect(page.locator("#city-base-panel-atlas-sahara").getByTestId("editorial-card-AttractionEditorial")).toHaveCount(11);
+      const circuitPanel = page.locator("#city-base-panel-atlas-sahara");
+      await expect(circuitPanel.getByTestId("itinerary-circuit-header")).toBeVisible();
+      await expect(circuitPanel.getByTestId("itinerary-circuit-header")).toContainText("5 dias · 4 noites");
+      await expect(circuitPanel.getByTestId("itinerary-circuit-header")).toContainText("Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez");
+      await expect(circuitPanel.getByTestId("itinerary-circuit-details")).toBeVisible();
+      await expect(circuitPanel.getByTestId("circuit-route-path").locator('[data-route-kind="base"]')).toHaveCount(2);
+      await expect(circuitPanel.getByTestId("circuit-route-path").locator('[data-route-kind="stop"]')).toHaveCount(8);
+      await expect(circuitPanel.getByTestId("circuit-stop")).toHaveCount(8);
+      await expect(circuitPanel.locator('[data-stop-id="place:region:dades-ouarzazate"]')).toHaveCount(1);
+      await expect(circuitPanel.locator('[data-stop-id="place:other:dades-valley"]')).toHaveCount(1);
+      await expect(circuitPanel.getByTestId("circuit-stop").filter({ hasText: "Merzouga" })).toHaveCount(1);
+      await expect(circuitPanel.getByTestId("circuit-stop").filter({ hasText: "Midelt" })).toHaveCount(1);
+      await expect(circuitPanel.locator('[data-stop-id="place:city:marrakech"]')).toHaveCount(0);
+      await expect(circuitPanel.locator('[data-stop-id="place:city:fez"]')).toHaveCount(0);
+      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Palácio Bahia" })).toHaveCount(0);
+      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Palácio El Badi" })).toHaveCount(0);
+      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Jardim Majorelle" })).toHaveCount(0);
+      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Museu Al Batha" })).toHaveCount(0);
+      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Bou Inania" })).toHaveCount(0);
+      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial")).toContainText("Dunas de Erg Chebbi");
       await expect(page.locator("#city-base-panel-fez").getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(0);
       await expect(page.getByTestId("excursion-card")).toHaveCount(2);
       await expect(page.locator("#city-base-panel-fez").getByTestId("excursion-card")).toHaveCount(2);
@@ -108,7 +127,9 @@ test.describe("Morocco Astro preview", () => {
 
   test("attraction inventory remains independent from other editorial domains", async ({ page }) => {
     await openMoroccoPreview(page);
-      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(27);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(17);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Meknes (Volubilis opcional)" })).toHaveCount(1);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(1);
 
       await expect(page.getByRole("heading", { name: "Atrações e experiências", exact: true }).first()).toBeVisible();
   });
@@ -170,7 +191,8 @@ test.describe("Morocco Astro preview", () => {
   test("page sections, gallery, pending migration and content hygiene", async ({ page }) => {
     await openMoroccoPreview(page);
       await expect(page.locator('.trip-city-section:not(#city-base-panel-atlas-sahara) > .trip-city-chapter')).toHaveCount(4);
-      await expect(page.locator("#city-base-panel-atlas-sahara > .trip-city-chapter")).toHaveCount(1);
+      await expect(page.locator("#city-base-panel-atlas-sahara > .itinerary-circuit-header")).toHaveCount(1);
+      await expect(page.locator("#city-base-panel-atlas-sahara > .trip-city-chapter")).toHaveCount(0);
       await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(5);
       const routeCards = page.locator('[data-testid="intercity-route"] > .trip-base');
       await expect(routeCards).toHaveCount(5);
