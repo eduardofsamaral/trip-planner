@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.17  
+**Versão:** 2.18  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -118,7 +118,9 @@ Se a atração tiver duas ou mais imagens relevantes, usar uma galeria compacta 
 
 As fotografias das fichas de atrações devem ser específicas do local ou da experiência retratada. Não reutilizar nelas imagens da galeria de abertura nem imagens-resumo de cidades-base ou circuitos. Da mesma forma, a fotografia usada para representar uma cidade-base ou circuito não substitui a imagem própria da atração.
 
-Cada imagem deve ter origem, autoria, licença e texto alternativo verificados individualmente. Se não houver imagem adequada e reutilizável, manter a ficha sem fotografia e registrar a lacuna no inventário de mídia; não preencher com imagem genérica ou repetida.
+**Atrativo turístico é requisito editorial, não preferência estética.** A imagem deve mostrar o elemento que justifica a visita: monumento, obra arquitetônica, detalhe histórico relevante, paisagem natural marcante, espaço cultural ou experiência característica. Deve ser visualmente atraente e permitir reconhecer o valor turístico do local. Uma fotografia apenas relacionada geograficamente ao destino, como rua comercial genérica, estacionamento, infraestrutura portuária/industrial, fachada sem significado ou vista sem ponto de interesse, não é adequada só por ser diferente ou estar corretamente licenciada. Para atrações compostas, escolher o elemento mais emblemático ou a perspectiva que melhor comunica a experiência descrita.
+
+Cada imagem deve ter origem, autoria, licença e texto alternativo verificados individualmente. Se não houver imagem que cumpra simultaneamente pertinência turística, qualidade visual e proveniência verificável, manter a ficha sem fotografia e registrar a lacuna no inventário de mídia; não preencher com imagem genérica ou repetida.
 
 ### 4.2 Composição visual obrigatória do card de atração
 
