@@ -20,6 +20,7 @@ export interface EditorialLookupRecord {
   payment_methods?: unknown;
   specialties?: unknown;
   where_to_find?: EditorialLookupReference[];
+  price_refs?: EditorialLookupReference[];
   subject_refs?: EditorialLookupReference[];
   subjectRefs?: EditorialLookupReference[];
 }
