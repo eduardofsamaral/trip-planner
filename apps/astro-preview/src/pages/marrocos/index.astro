@@ -251,10 +251,16 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
     ? [
         { label: "Modalidade", value: modeLabels[String(leg.mode)] ?? String(leg.mode) },
         typeof leg.distance_km === "number"
-          ? { label: "Distância", value: `${new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 }).format(leg.distance_km)} km` }
+          ? {
+              label: "Distância",
+              value: `${new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 }).format(leg.distance_km)} km`,
+            }
           : undefined,
         formatRouteDuration(leg.segment_duration_minutes ?? leg.duration_minutes)
-          ? { label: "Duração do trecho", value: formatRouteDuration(leg.segment_duration_minutes ?? leg.duration_minutes)! }
+          ? {
+              label: "Duração do trecho",
+              value: formatRouteDuration(leg.segment_duration_minutes ?? leg.duration_minutes)!,
+            }
           : undefined,
       ].filter((fact): fact is { label: string; value: string } => Boolean(fact))
     : [];
@@ -265,7 +271,20 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
       id: stage.id,
       title: `${stage.from.name} → ${stage.to.name}`,
       route: `${stage.from.name} → ${stage.to.name}`,
-      icon: leg ? ({ train: "🚆", bus: "🚌", car: "🚗", flight: "✈️", ferry: "⛴️", boat: "🛥️", walk: "🚶", transfer: "🚐" } as Record<string, string>)[String(leg.mode)] : undefined,
+      icon: leg
+        ? (
+            {
+              train: "🚆",
+              bus: "🚌",
+              car: "🚗",
+              flight: "✈️",
+              ferry: "⛴️",
+              boat: "🛥️",
+              walk: "🚶",
+              transfer: "🚐",
+            } as Record<string, string>
+          )[String(leg.mode)]
+        : undefined,
       facts,
     },
   ];
