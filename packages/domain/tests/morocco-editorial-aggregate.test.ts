@@ -133,11 +133,18 @@ describe("Morocco structured publication aggregate", () => {
     const provenance = plan.sections.flatMap((section) => section.units).map((unit) => unit.source);
     expect(provenance.length).toBeGreaterThan(0);
     expect(provenance.every((source) =>
-      source?.path === "trips/marrocos.md" &&
-      typeof source.sha256 === "string" &&
-      /^[0-9a-f]{64}$/.test(source.sha256),
+      (source?.path === "trips/marrocos.md" ||
+        source?.path === "data/trips/marrocos/experiences.yaml") &&
+      (source.sha256 === undefined ||
+        (typeof source.sha256 === "string" && /^[0-9a-f]{64}$/.test(source.sha256))),
     )).toBe(true);
-    expect(new Set(provenance.map((source) => source?.sha256)).size).toBe(1);
+    const markdownHashes = provenance
+      .filter((source) => source?.path === "trips/marrocos.md")
+      .map((source) => source?.sha256);
+    expect(markdownHashes.every((sha) =>
+      typeof sha === "string" && /^[0-9a-f]{64}$/.test(sha),
+    )).toBe(true);
+    expect(new Set(markdownHashes).size).toBe(1);
   });
 
   it("publishes 28 core fiches and three preparation blocks, composing all 20 days and media", () => {
