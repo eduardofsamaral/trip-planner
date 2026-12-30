@@ -7,7 +7,15 @@ interface Props {
     title: string;
     localDate?: string;
     summary?: string;
-    entries: Array<Record<string, any>>;
+    entries: Array<{
+      kind: "activity" | "transport" | "excursion";
+      id: string;
+      title: string;
+      mode?: string;
+      transportMode?: string;
+      mobilityModes?: string[];
+      destinations?: Array<{ name: string }>;
+    }>;
     base?: { name: string };
     overnightPlace?: { name: string };
   }>;
@@ -15,47 +23,47 @@ interface Props {
   transportModeLabel: (value?: string) => string;
 }
 const { days, formatDate, transportModeLabel } = Astro.props;
+const mobilityLabels: Record<string, string> = {
+  flight: "Aéreo",
+  train: "Trem",
+  tram: "Tramway",
+  bus: "Ônibus",
+  car: "Carro / táxi",
+  ferry: "Balsa",
+  boat: "Barco",
+  walk: "A pé",
+  transfer: "Transfer",
+  other: "Outro modal",
+};
+const mobilityIcons: Record<string, string> = {
+  flight: "✈️",
+  train: "🚆",
+  tram: "🚊",
+  bus: "🚌",
+  car: "🚗",
+  ferry: "⛴️",
+  boat: "🚤",
+  walk: "🚶",
+  transfer: "🚐",
+  other: "↔️",
+};
 const mobilityLegend = (day: Props["days"][number]) =>
   day.entries.flatMap((entry) => {
-    if (entry.kind === "transport") {
-      const mode = transportModeLabel(entry.mode);
-      const route =
-        typeof entry.title === "string" && entry.title !== day.title ? ` · ${entry.title}` : "";
-      return [`${mode === "Aéreo" ? "Voo" : "Transporte"} ${mode.toLowerCase()}${route}`];
-    }
-    if (entry.kind === "excursion") {
-      const destinations = Array.isArray(entry.destinations)
-        ? entry.destinations
-            .map((place: Record<string, any>) => place.name)
-            .filter(Boolean)
-            .join(", ")
-        : "";
-      return [
-        `Excursão de ${transportModeLabel(entry.transportMode).toLowerCase()}${destinations ? ` · ${destinations}` : ""}`,
-      ];
-    }
-    if (
-      typeof entry.notes === "string" &&
-      /^(?:Modalidade indicada|Transporte):\s*/.test(entry.notes)
-    ) {
-      const note = entry.notes.replace(/^(?:Modalidade indicada|Transporte):\s*/, "").trim();
-      const label = note.match(/^[^.!?]+[.!?]?/)?.[0]?.trim() ?? note;
-      return label ? [label.charAt(0).toLocaleUpperCase("pt-BR") + label.slice(1)] : [];
-    }
-    return [];
+    const modes = entry.kind === "activity"
+      ? entry.mobilityModes ?? []
+      : entry.kind === "transport"
+        ? (entry.mode ? [entry.mode] : [])
+        : (entry.transportMode ? [entry.transportMode] : []);
+    const uniqueModes = [...new Set(modes)].filter((mode) => mobilityLabels[mode]);
+    if (uniqueModes.length === 0) return [];
+    const destinations = entry.kind === "excursion"
+      ? entry.destinations?.map((place) => place.name).filter(Boolean).join(", ")
+      : "";
+    const label = entry.kind === "excursion"
+      ? `Excursão · ${uniqueModes.map((mode) => mobilityLabels[mode].toLowerCase()).join(" + ")}${destinations ? ` · ${destinations}` : ""}`
+      : uniqueModes.map((mode) => mobilityLabels[mode]).join(" · ");
+    return [{ label, icons: uniqueModes.map((mode) => mobilityIcons[mode]) }];
   });
-const mobilityIcon = (label: string) =>
-  /voo|aéreo|avião/i.test(label)
-    ? "✈️"
-    : /trem|oncf|ferrovi/i.test(label)
-      ? "🚆"
-      : /barco|barca|philae|balsa|ferry/i.test(label)
-        ? "⛴️"
-        : /ônibus|excursão/i.test(label)
-          ? "🚌"
-          : /aeroporto|hospedagem|transfer|motorista|carro|veículo|4x4|camelo/i.test(label)
-            ? "🚐"
-            : "🚶";
 const baseLabel = (day: Props["days"][number]) => day.overnightPlace?.name ?? day.base?.name;
 ---
 
@@ -104,9 +112,9 @@ const baseLabel = (day: Props["days"][number]) => day.overnightPlace?.name ?? da
         {day.summary && <p class="daily-timeline__summary">{day.summary}</p>}
         {mobilityLegend(day).length > 0 && (
           <footer class="daily-timeline__logistics">
-            {mobilityLegend(day).map((label) => (
+            {mobilityLegend(day).map(({ label, icons }) => (
               <span class="daily-timeline__mobility-legend">
-                <span aria-hidden="true">{mobilityIcon(label)}</span> {label}
+                <span aria-hidden="true">{icons.join(" ")}</span> {label}
               </span>
             ))}
           </footer>
