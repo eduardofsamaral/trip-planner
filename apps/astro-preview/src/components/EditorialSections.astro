@@ -6,11 +6,9 @@ import Restaurant from "./Restaurant/Restaurant.astro";
 import StaySection from "./StaySection/StaySection.astro";
 import { composeEditorialGroups } from "../lib/editorial-groups.js";
 import { composeFoodEditorialViewModel } from "../lib/food-editorial-view-model.js";
+import { composeRestaurantEditorialViewModel } from "../lib/restaurant-editorial-view-model.js";
 import {
-  resolveAreaName,
   resolveFoodExperience,
-  resolveRelatedDomainRecord,
-  resolveRestaurantSpecialties,
   type EditorialLookupRecord,
 } from "../lib/editorial-domain-adapters.js";
 
@@ -162,47 +160,12 @@ const lookupRecords = domainRecords as EditorialLookupRecord[];
 const lookupItem = (item: Record<string, any>) => item as EditorialLookupRecord;
 const foodExperienceFor = (item: Record<string, any>) =>
   resolveFoodExperience(lookupItem(item), lookupRecords);
-const relatedDomainRecordFor = (item: Record<string, any>, type: string) =>
-  resolveRelatedDomainRecord(lookupItem(item), type, lookupRecords);
-const areaNameFor = (item: Record<string, any>) => resolveAreaName(lookupItem(item), lookupRecords);
-
 const attractionDetailsFor = (item: Record<string, any>): [string, unknown][] => [
   ...detailEntries(asRecord(item.sections)),
   ...(typeof item.best_visit_window === "string"
     ? [["best_visit_window", item.best_visit_window] as [string, unknown]]
     : []),
 ];
-
-const restaurantDetailsFor = (item: Record<string, any>): [string, unknown][] => {
-  const restaurant = relatedDomainRecordFor(item, "Restaurant");
-  const budgetDetails = Array.isArray(item.price_refs)
-    ? item.price_refs
-        .map((reference: Record<string, any>) => {
-          const budget = budgetItems.find((candidate) => candidate.id === reference.id);
-          if (!budget) return undefined;
-          const currency = typeof budget.currency === "string" ? budget.currency : "";
-          const amount =
-            typeof budget.amount_min === "number" && typeof budget.amount_max === "number"
-              ? budget.amount_min === budget.amount_max
-                ? String(budget.amount_min)
-                : `${budget.amount_min}–${budget.amount_max}`
-              : "valor não informado";
-          return `${budget.label}: ${amount} ${currency}${budget.certainty === "estimate" ? " (estimativa)" : ""}`;
-        })
-        .filter((entry): entry is string => Boolean(entry))
-    : [];
-  const domainDetails = (
-    [
-      ["opening_hours_note", restaurant?.opening_hours_note],
-      ["payment_methods", restaurant?.payment_methods],
-    ] as [string, unknown][]
-  ).filter(([, value]) => plainLines(value).length > 0);
-  return [
-    ...detailEntries(asRecord(item.sections)),
-    ...domainDetails,
-    ...(budgetDetails.length > 0 ? [["observed_prices", budgetDetails] as [string, unknown]] : []),
-  ];
-};
 
 const editorialComponents = {
   AttractionEditorial: Attraction,
@@ -333,11 +296,15 @@ const editorialComponents = {
         )}
 
         {orderedEntries.map((item) => {
+          const restaurantView =
+            group.type === "RestaurantEditorial"
+              ? composeRestaurantEditorialViewModel(lookupItem(item), lookupRecords, budgetItems)
+              : undefined;
           const props = {
             item,
             images: mediaFor(item),
-            areaName: group.type === "RestaurantEditorial" ? areaNameFor(item) : undefined,
-            specialties: resolveRestaurantSpecialties(lookupItem(item), lookupRecords),
+            areaName: restaurantView?.areaName,
+            specialties: restaurantView?.specialties ?? [],
             budgetItems,
             priority: classification(item.classification),
             summary: typeof item.summary === "string" ? item.summary : "",
@@ -345,7 +312,7 @@ const editorialComponents = {
               group.type === "AttractionEditorial"
                 ? attractionDetailsFor(item)
                 : group.type === "RestaurantEditorial"
-                  ? restaurantDetailsFor(item)
+                  ? restaurantView?.details ?? []
                   : group.type === "StayEditorial"
                     ? detailEntries(asRecord(item.sections), ["area_label"])
                     : detailEntries(asRecord(item.sections)),
