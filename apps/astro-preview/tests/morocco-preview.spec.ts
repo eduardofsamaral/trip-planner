@@ -109,6 +109,10 @@ test.describe("Morocco Astro preview", () => {
       await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Jardim Majorelle" })).toHaveCount(0);
       await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Museu Al Batha" })).toHaveCount(0);
       await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Bou Inania" })).toHaveCount(0);
+      await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(8);
+      for (const title of ["Aït Ben Haddou", "Região de Dades/Ouarzazate", "Vale do Dades", "Gargantas de Todra", "Dunas de Erg Chebbi", "Vale do Ziz", "Midelt", "Ifrane"]) {
+        await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: title })).toHaveCount(1);
+      }
       await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial")).toContainText("Dunas de Erg Chebbi");
       await expect(page.locator("#city-base-panel-fez").getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(0);
       await expect(page.getByTestId("excursion-card")).toHaveCount(2);
