@@ -2,6 +2,11 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { loadEgyptPreview } from "../../lib/egypt.js";
 import { composeVisitGroupCollections } from "../../lib/visit-group-collections.js";
+import {
+  editorialSubjectReferences,
+  isExcursionAttraction,
+  placeBelongsToBase,
+} from "../../lib/city-base-editorial-association.js";
 import EditorialSections from "../../components/EditorialSections.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
@@ -351,33 +356,24 @@ const cityBasePanels = bases.map((base) => {
   const attractions = attractionItems.filter((item) => {
     const refs = Array.isArray(item.subject_refs) ? item.subject_refs : [];
     const activityIds = refs.filter((ref) => ref.type === "Activity").map((ref) => ref.id);
+    const placeIds = refs.filter((ref) => ref.type === "Place").map((ref) => ref.id);
     const dayBaseMatch = dayPlans.some(
       (day) =>
         day.base?.id === basePlaceId && day.entries.some((entry) => activityIds.includes(entry.id)),
     );
-    const placeIds = refs.filter((ref) => ref.type === "Place").map((ref) => ref.id);
-    const parentMatch = places.some(
-      (place) => placeIds.includes(place.id) && place.parentId === basePlaceId,
+    const parentMatch = refs.some(
+      (reference) =>
+        reference.type === "Place" && placeBelongsToBase(reference.id, basePlaceId, places),
     );
     const excursionMatch = dayTrips.some(
       (group) =>
         group.parentGroupId === base.id &&
         group.places.some((place) => placeIds.includes(place.id)),
     );
-    const excursionActivity = activityIds.some((id) =>
-      domainRecords.some(
-        (record) =>
-          record.type === "Activity" && record.id === id && record.activity_type === "excursion",
-      ),
-    );
+    const excursionActivity = isExcursionAttraction(item, basePlaceId, dayPlans);
     return (dayBaseMatch || parentMatch || excursionMatch) && !excursionMatch && !excursionActivity;
   });
-  const refsOf = (candidate: Record<string, any>): Array<{ type: string; id: string }> =>
-    Array.isArray(candidate.subject_refs)
-      ? candidate.subject_refs
-      : Array.isArray(candidate.subjectRefs)
-        ? candidate.subjectRefs
-        : [];
+  const refsOf = editorialSubjectReferences;
   const localDomainItems = transversalItems.filter((item) => {
     const refs = refsOf(item);
     if (refs.some((ref) => ref.type === "Place" && ref.id === basePlaceId)) return true;
