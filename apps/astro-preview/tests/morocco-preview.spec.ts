@@ -132,8 +132,9 @@ test.describe("Morocco Astro preview", () => {
 
   test("attraction inventory remains independent from other editorial domains", async ({ page }) => {
     await openMoroccoPreview(page);
-      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(24);
-      await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Meknes (Volubilis opcional)" })).toHaveCount(1);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(25);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Meknes — cidade imperial" })).toHaveCount(1);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Volubilis — sítio arqueológico romano" })).toHaveCount(1);
       await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(1);
 
       await expect(page.getByRole("heading", { name: "Atrações e experiências", exact: true }).first()).toBeVisible();
