@@ -313,8 +313,8 @@ export function composePublicationDocument(
     optionalBudgetItems: [] as DomainRecord[],
     budgetSubtotals: [] as { currency: string; amountMin: number; amountMax: number; itemCount: number }[],
     budgetCategoryTotals: [] as PublicationBudgetCategoryTotal[],
-    editorialItems: [] as DomainRecord[],
-    editorialPreviewItems: [] as DomainRecord[],
+    editorialItems: [] as EditorialRecord[],
+    editorialPreviewItems: [] as EditorialRecord[],
     media: [] as PublicationMedia[],
     coverage: {
       ...planResult.coverage,
