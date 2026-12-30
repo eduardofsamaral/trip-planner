@@ -41,7 +41,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(routeTrack.locator(".trip-base").nth(3).getByTestId("route-transfer-caption")).not.toContainText("confirmados no bilhete");
       await expect(routeTrack.locator(".trip-base").nth(4).getByTestId("route-transfer-caption")).toContainText("92 km");
       await expect(routeTrack.locator(".trip-base").nth(4).getByTestId("route-transfer-caption")).toContainText("1h06");
-      await expect(routeTrack.locator(".trip-base__media img")).toHaveCSS("border-radius", "0px");
+      await expect.poll(() => routeTrack.locator(".trip-base__media img").evaluateAll((images) => images.map((image) => getComputedStyle(image).borderRadius))).toEqual(["0px", "0px", "0px", "0px"]);
       await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
       await expect(page.getByText("Deslocamento contínuo", { exact: true })).toHaveCount(0);
       const routeNext = page.getByRole("button", { name: "Próxima etapa" });
