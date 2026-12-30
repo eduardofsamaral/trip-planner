@@ -99,7 +99,9 @@ const circuitStopPlaceIds = new Set([
   ...directCircuitStopPlaceIds,
   ...domainRecords
     .filter(
-      (record) => record.type === "Place" && directCircuitStopPlaceIds.has(placesById.get(record.id)?.parent?.id ?? ""),
+      (record) =>
+        record.type === "Place" &&
+        directCircuitStopPlaceIds.has(placesById.get(record.id)?.parent?.id ?? ""),
     )
     .map((record) => record.id),
 ]);
@@ -109,7 +111,9 @@ const circuitEditorialPlaceIdsByStop = Object.fromEntries(
     [
       placeId,
       ...domainRecords
-        .filter((record) => record.type === "Place" && placesById.get(record.id)?.parent?.id === placeId)
+        .filter(
+          (record) => record.type === "Place" && placesById.get(record.id)?.parent?.id === placeId,
+        )
         .map((record) => record.id),
     ],
   ]),

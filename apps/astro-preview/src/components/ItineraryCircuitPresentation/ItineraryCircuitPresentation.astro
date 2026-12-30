@@ -44,7 +44,8 @@ const editorialForPlace = (placeId: string) => {
   const associatedPlaceIds = new Set(editorialPlaceIdsByStop[placeId] ?? [placeId]);
   return editorialItems.filter((item) =>
     (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
-      (ref: { type?: string; id?: string }) => ref.type === "Place" && associatedPlaceIds.has(ref.id ?? ""),
+      (ref: { type?: string; id?: string }) =>
+        ref.type === "Place" && associatedPlaceIds.has(ref.id ?? ""),
     ),
   );
 };
