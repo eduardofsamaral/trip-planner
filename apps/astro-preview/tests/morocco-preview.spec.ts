@@ -117,7 +117,8 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator("#city-base-panel-rabat").getByTestId("excursion-card")).toHaveCount(0);
       await expect(page.getByTestId("excursion-card").first().getByTestId("excursion-place")).toHaveCount(1);
       await expect(page.getByTestId("excursion-card").first()).toContainText("Meknes");
-      const meknesCard = page.locator("#city-base-panel-fez").getByTestId("excursion-card").filter({ hasText: "Meknes" }).first();
+      await page.locator('[data-tab-trigger="fez"]').click();
+      const meknesCard = page.locator('#city-base-panel-fez [data-excursion-id="morocco-2027:visit-group:meknes"]');
       await expect(meknesCard).toBeVisible();
       await expect(meknesCard).toHaveAttribute("id", "day-trip-morocco-2027:visit-group:meknes");
   });
@@ -150,8 +151,9 @@ test.describe("Morocco Astro preview", () => {
     await expect(meknesCard).toContainText("Place el-Hedim");
     await expect(meknesCard).not.toContainText("sítio arqueológico romano");
 
-    const volubilisCard = excursionCards.filter({ hasText: "Volubilis" }).first();
-    await expect(volubilisCard).toHaveAttribute("data-excursion-id", "morocco-2027:visit-group:volubilis");
+    const volubilisCard = page.locator('#city-base-panel-fez [data-excursion-id="morocco-2027:visit-group:volubilis"]');
+    await expect(volubilisCard).toHaveCount(1);
+    await expect(volubilisCard).toBeVisible();
     await expect(volubilisCard).toContainText("Extensão opcional");
     await expect(volubilisCard.getByTestId("excursion-place")).toContainText("Volubilis");
     await expect(volubilisCard.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(1);
