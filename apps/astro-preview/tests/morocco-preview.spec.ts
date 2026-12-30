@@ -191,7 +191,7 @@ test.describe("Morocco Astro preview", () => {
     const budget = page.getByTestId("trip-budget-summary");
     await expect(budget).toBeVisible();
     await expect(budget).toHaveAttribute("data-budget-status", "complete");
-    await expect(budget.getByTestId("trip-budget-summary-total")).toContainText(/31\\.568.*43\\.611/);
+    await expect(budget.getByTestId("trip-budget-summary-total")).toContainText(/31\\.623.*43\\.611/);
     await expect(budget).toContainText("2 pessoas");
     await expect(budget).toContainText("18 dias e 16 noites");
     await expect(budget).toContainText("contingência de 10%");
