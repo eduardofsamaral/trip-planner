@@ -177,7 +177,6 @@ const excursionCardItems = dayTrips.map((group) => {
     statusState: group.statusState ?? "suggestion",
   };
 });
-const intercityStages = routeStages.filter((stage) => stage.sequence > 4);
 const routeOrder = ["marrakech", "atlas-sahara", "fez", "rabat", "casablanca"];
 const routeGroups = routeOrder.flatMap((id) => {
   const group = visitGroups.find((item) => item.id.endsWith(":" + id));
@@ -196,6 +195,88 @@ const routeImageByGroup: Record<string, string> = {
   rabat: "attraction-torre-hassan-e-mausoleu-de-mohammed-v",
   casablanca: "gallery-5",
 };
+const routeEvidenceById = new Map(
+  domainRecords.filter((record) => record.type === "Evidence").map((record) => [record.id, record]),
+);
+const routeTransportLegs = domainRecords
+  .filter((record) => record.type === "TransportLeg")
+  .map((record) => {
+    const from = record.from as { id?: string } | undefined;
+    const to = record.to as { id?: string } | undefined;
+    const evidenceRefs = Array.isArray(record.evidence_refs) ? record.evidence_refs : [];
+    const evidence = evidenceRefs
+      .map((ref) => routeEvidenceById.get(String((ref as { id?: string }).id)))
+      .filter((item): item is NonNullable<typeof item> => Boolean(item));
+    const publishable = evidenceRefs.length > 0 && evidence.length === evidenceRefs.length &&
+      evidence.every((item) => ["current", "needs_reconfirmation"].includes(String(item.status)));
+    return {
+      id: String(record.id),
+      mode: String(record.mode ?? ""),
+      fromId: from?.id ?? "",
+      toId: to?.id ?? "",
+      durationMinutes: typeof record.segment_duration_minutes === "number"
+        ? record.segment_duration_minutes
+        : undefined,
+      distanceKm: typeof record.distance_km === "number" ? record.distance_km : undefined,
+      distanceBasis: typeof record.distance_basis === "string" ? record.distance_basis : undefined,
+      operator: typeof record.operator === "string" ? record.operator : undefined,
+      publishable,
+      reconfirmationRequired: evidence.some((item) => item.status === "needs_reconfirmation"),
+    };
+  });
+const formatRouteMinutes = (minutes: number) => {
+  const hours = Math.floor(minutes / 60);
+  const remaining = minutes % 60;
+  return remaining ? `${hours}h${String(remaining).padStart(2, "0")}` : `${hours}h`;
+};
+const routeModeLabels: Record<string, string> = {
+  train: "Trem ONCF",
+  transfer: "Excursão rodoviária",
+  car: "Carro",
+  bus: "Ônibus",
+  flight: "Aéreo",
+  ferry: "Balsa",
+  boat: "Barco",
+  walk: "A pé",
+  other: "Outro modal",
+};
+const routeDistanceLabels: Record<string, string> = {
+  road: "Distância rodoviária",
+  rail: "Distância ferroviária",
+  air: "Distância aérea",
+  water: "Distância aquática",
+  route: "Distância da rota",
+  straight_line: "Distância em linha reta",
+};
+const legForStage = (stage: (typeof routeStages)[number]) => {
+  const matches = routeTransportLegs.filter(
+    (leg) => leg.fromId === stage.from.id && leg.toId === stage.to.id,
+  );
+  return matches.length === 1 && matches[0].publishable ? matches[0] : undefined;
+};
+const factsForLeg = (leg: (typeof routeTransportLegs)[number]) => [
+  { label: "Modalidade", value: leg.mode === "transfer" ? "Excursão rodoviária (modalidade de referência)" : (routeModeLabels[leg.mode] ?? leg.mode) },
+  ...(leg.operator ? [{ label: "Operador", value: leg.operator }] : []),
+  ...(leg.durationMinutes !== undefined ? [{ label: "Duração do trecho", value: formatRouteMinutes(leg.durationMinutes) }] : []),
+  ...(leg.distanceKm !== undefined && leg.distanceBasis && routeDistanceLabels[leg.distanceBasis]
+    ? [{ label: routeDistanceLabels[leg.distanceBasis], value: `${new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 }).format(leg.distanceKm)} km` }]
+    : []),
+];
+const makeTransferItem = (
+  id: string,
+  route: string,
+  mode: string,
+  facts: Array<{ label: string; value: string }>,
+  detail: string,
+) => ({
+  kind: "transfer" as const,
+  id,
+  title: route,
+  route,
+  icon: mode === "train" ? "🚆" : "🚐",
+  facts,
+  detail,
+});
 const intercityRouteItems = routeGroups.flatMap((group) => {
   const isCircuit = group.groupType === "itinerary_circuit";
   const routeImageKey = routeImageByGroup[group.id.split(":").pop() ?? ""];
@@ -219,22 +300,45 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
         }
       : undefined,
   };
-  const transfer = intercityStages.find((stage) => stage.from.name === group.title);
-  return transfer
-    ? [
-        card,
-        {
-          kind: "transfer" as const,
-          id: transfer.id,
-          title: `${transfer.from.name} → ${transfer.to.name}`,
-          route: `${transfer.from.name} → ${transfer.to.name}`,
-          label: "Trem ONCF",
-          icon: "🚆",
-          detail: transfer.notes,
-          status: "Horários a confirmar",
-        },
-      ]
-    : [card];
+
+  if (isCircuit) {
+    const stages = routeStages
+      .filter((stage) => stage.groupId === group.id)
+      .sort((a, b) => a.sequence - b.sequence);
+    const legs = stages.map(legForStage);
+    const complete = stages.length === 4 && legs.every((leg) => Boolean(leg));
+    if (!complete) return [card];
+    const validLegs = legs.filter((leg): leg is NonNullable<typeof leg> => Boolean(leg));
+    const totalDistance = validLegs.reduce((sum, leg) => sum + (leg.distanceKm ?? 0), 0);
+    const totalDriving = validLegs.reduce((sum, leg) => sum + (leg.durationMinutes ?? 0), 0);
+    const facts = [
+      { label: "Modalidade", value: "Excursão rodoviária compartilhada a cotar" },
+      { label: "Condução acumulada", value: formatRouteMinutes(totalDriving) },
+      { label: "Distância rodoviária", value: `${new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 }).format(totalDistance)} km` },
+    ];
+    const transfer = makeTransferItem(
+      group.id + ":transport",
+      "Marrakech → Fez · travessia Atlas–Saara",
+      "transfer",
+      facts,
+      "Estimativa acumulada sem visitas, refeições ou pausas. Grupo compartilhado é a preferência de pesquisa; operador e serviço ainda não selecionados.",
+    );
+    return [transfer, card];
+  }
+
+  const placeId = group.places[0]?.id;
+  const nextStage = routeStages.find((stage) => stage.sequence > 4 && stage.from.id === placeId);
+  if (!nextStage) return [card];
+  const leg = legForStage(nextStage);
+  if (!leg) return [card];
+  const route = `${nextStage.from.name} → ${nextStage.to.name}`;
+  const detail = leg.reconfirmationRequired
+    ? "Referência estimada; reconfirmar duração, estação e serviço antes da viagem."
+    : "Serviço de referência.";
+  return [
+    card,
+    makeTransferItem(nextStage.id, route, leg.mode, factsForLeg(leg), detail),
+  ];
 });
 const gallery = media.filter((item) => item.role === "gallery");
 const totalNights =
