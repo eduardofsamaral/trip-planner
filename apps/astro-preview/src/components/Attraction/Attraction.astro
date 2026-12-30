@@ -84,12 +84,10 @@ const durationNote =
 const summarizeOpeningHours = (value: unknown) => {
   if (typeof value !== "string" || !value.trim()) return undefined;
   const text = value.trim();
-  const saqqara = text.match(
-    /Saqqara:\s*(\d{1,2}h\d{0,2}\s*[–-]\s*\d{1,2}h\d{0,2})/i,
-  );
+  const saqqara = text.match(/Saqqara:\s*(\d{1,2}h\d{0,2}\s*[–-]\s*\d{1,2}h\d{0,2})/i);
   if (saqqara) {
     return {
-      value: `Saqqara · ${saqqara[1].replace(/\s+/g, "")}` ,
+      value: `Saqqara · ${saqqara[1].replace(/\s+/g, "")}`,
       note: /Ramadan/i.test(text) ? "Ramadan: horário reduzido" : undefined,
     };
   }
@@ -144,9 +142,7 @@ const bestVisitWindow =
   typeof item.best_visit_window === "string" && item.best_visit_window.trim()
     ? item.best_visit_window.trim()
     : undefined;
-const primaryCost = referencedCosts.find(
-  (budget) => formatPriceAmount(budget).length > 0,
-);
+const primaryCost = referencedCosts.find((budget) => formatPriceAmount(budget).length > 0);
 const additionalCosts = referencedCosts
   .filter((budget) => budget !== primaryCost)
   .map((budget: Record<string, any>) => {
