@@ -62,7 +62,9 @@ export function composeStayEditorialViewModel(
   return {
     areaName:
       canonicalArea ??
-      (typeof editorialArea === "string" && editorialArea.trim() ? editorialArea.trim() : undefined),
+      (typeof editorialArea === "string" && editorialArea.trim()
+        ? editorialArea.trim()
+        : undefined),
     details,
   };
 }
