@@ -1,6 +1,61 @@
 schema_version: 0.1.0
 trip_id: morocco-2027
 records:
+  - id: morocco-2027:budget-summary:main
+    type: TripBudgetSummary
+    party_size: 2
+    duration_days: 18
+    duration_nights: 16
+    base_currency: BRL
+    status: incomplete
+    contingency_percent: 10
+    included_item_refs:
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-madraca-ben-youssef
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-palacio-bahia
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-palacio-el-badi
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-tumulos-saadianos
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-jardim-majorelle
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-madraca-al-attarine
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-museu-al-batha-de-artes-islamicas
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-madraca-bou-inania
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-chellah-sitio-arqueologico-de-rabat
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-mesquita-hassan-ii
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:restaurant-argana-tajine
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:restaurant-argana-tanjia
+    optional_item_refs: []
+    missing_categories:
+      - international_airfare
+      - accommodation
+      - meals
+      - internal_transport
+      - excursions
+      - visas
+      - travel_insurance
+      - other_expenses
   - id: morocco-2027:budget:admission-madraca-ben-youssef
     type: BudgetItem
     label: Ingresso · Madraça Ben Youssef — Marrakech
@@ -199,9 +254,9 @@ records:
         type: Evidence
         id: morocco-2027:evidence:restaurant-argana
     booking_status: not_booked
-  - id: morocco-2027:budget:trip-total
+  - id: morocco-2027:budget:trip-total-reference
     type: BudgetItem
-    label: Orçamento total preliminar · duas pessoas · inclui contingência de 10%
+    label: Faixa histórica do orçamento preliminar · não consolidada · duas pessoas · contingência de 10%
     amount_min: 31600
     amount_max: 41500
     currency: BRL
