@@ -10,7 +10,7 @@ Esta auditoria confronta o modelo realmente carregado, validado e consumido pelo
 
 A #651 governa a auditoria do domínio e a separação entre domínio e apresentação. A #641 governa a arquitetura de composição e a evolução dos componentes. A #323 e os contratos vigentes governam semântica editorial. As três frentes devem convergir em uma única arquitetura; não serão criados modelos paralelos.
 
-Esta fase não altera decisões de viagem, conteúdo editorial, custos, rotas ou estados de reserva. Não inicia novas migrações de roteiros. A PR #650 permanece trabalho relacionado, mas ainda aberta e não integrada à main; seu estado não será tratado como autoridade canônica até revisão e validação.
+Esta fase não altera decisões de viagem, conteúdo editorial, custos, rotas ou estados de reserva. Não inicia novas migrações de roteiros. A PR #650 foi integrada à main pelo merge commit `b8f7779c9e6d6e998a2493a827cbe39604893423161aaac2cbbceeef00ae3d82`. A migração de transporte local de Marrocos agora faz parte do baseline, mas não resolve por si só as causas arquiteturais investigadas nesta auditoria.
 
 ## 2. Arquitetura-alvo a verificar
 
@@ -86,7 +86,7 @@ Regras:
 
 1. Formato físico inconsistente: manifesto e Publication Plan do Egito são YAML; os equivalentes de Marrocos são JSON. Aceitar apenas se loaders normalizam e a regra for intencional/documentada.
 2. Versão do Publication Plan: Egito declara 1.0.0; Marrocos 0.1.0. Confirmar se são versões do mesmo contrato.
-3. Transporte local: main mantém representação legada em CityEditorial para Marrocos enquanto Egito usa LocalTransportEditorial estruturado.
+3. Transporte local: a PR #650 foi integrada à main (`b8f7779c9e6d6e998a2493a827cbe39604893423161aaac2cbbceeef00ae3d82`), migrando Marrocos para registros `LocalTransportEditorial`. A auditoria deve verificar a implementação integrada, seus testes e os consumidores; a divergência pontual foi tratada, mas a separação domínio/apresentação e a tipagem forte permanecem em aberto.
 4. Cidade editorial: Marrocos usa summary e sections além de about; Egito distribui conteúdo de outra forma. Determinar se as diferenças são conteúdo, propriedade ou duplicação.
 5. Fronteira de apresentação: componentes centrais aceitam Record<string, any> e convertem valores em runtime. A separação não é garantida por tipos/compilação.
 6. Composição: páginas de Egito e Marrocos têm transformação/composição extensas. #641 será tratada em conjunto, por famílias e adaptadores, não por reescrita indivisível.
@@ -120,7 +120,7 @@ O Egito é o baseline visual inicial porque sua página já está implementada e
 
 ## 8. Fontes normativas consultadas
 
-Referência main: bc8235daed5adc1abefd95a7053f3d33256d50d54a73b93fa4b8f1557778cbd3.
+Referência inicial da auditoria: `bc8235daed5adc1abefd95a7053f3d33256d50d54a73b93fa4b8f1557778cbd3`. Baseline atual confirmado em 30/12/2026: `main` = `b8f7779c9e6d6e998a2493a827cbe39604893423161aaac2cbbceeef00ae3d82` (merge da PR #650). A consulta do protocolo na main atual confirmou versão 1.1; SHA do arquivo `668c97b252c40934c4a86562b3d7ee24187c30352bb4a72c888258ed0211ede5`.
 
 - docs/Protocolo_Obrigatorio_de_Execucao_das_Skills.md — v1.1.
 - docs/Arquitetura_Dados_e_Migracao_Astro.md.
@@ -129,8 +129,8 @@ Referência main: bc8235daed5adc1abefd95a7053f3d33256d50d54a73b93fa4b8f1557778cb
 - docs/Skill_Apresentacao_Editorial_de_Roteiros.md — v6.32.
 - docs/Skill_Sistema_de_Design.md — v3.6.
 - packages/domain/schemas/domain/*.schema.json.
-- Issues #651, #641 e #323; PR #650 consultada como trabalho relacionado ainda não integrado.
+- Issues #651, #641 e #323; PR #650 integrada, consultada para confirmar o estado e a alteração de transporte local.
 
 ## 9. Limitações desta revisão
 
-Este documento registra inventário inicial baseado em main, não conclusão da auditoria. Faltam validação automatizada de todos os datasets, inventário completo de tipos/imports, comparação campo a campo, inspeção de todas as seções das páginas, catálogo/Design Tokens, comentários e branches/PRs relacionadas, testes de paridade e inspeção visual desktop/mobile. Nenhuma migração de dados foi feita nesta fase.
+Este documento registra inventário inicial baseado em main, não conclusão da auditoria. Faltam validação automatizada de todos os datasets, inventário completo de tipos/imports, comparação campo a campo, inspeção de todas as seções das páginas, catálogo/Design Tokens, comentários e branches/PRs relacionadas, testes de paridade e inspeção visual desktop/mobile. O baseline foi atualizado para a main posterior à integração da PR #650; o inventário restante ainda precisa ser refeito/confirmado sobre esse SHA. Nenhuma migração de dados foi feita nesta fase.
