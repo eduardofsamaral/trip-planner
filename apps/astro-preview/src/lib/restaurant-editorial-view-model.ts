@@ -28,7 +28,10 @@ function plainLines(value: unknown): string[] {
   }
   if (value && typeof value === "object") {
     return Object.entries(value as Record<string, unknown>)
-      .filter(([key, entry]) => !key.endsWith("_refs") && typeof entry === "string" && Boolean(entry.trim()))
+      .filter(
+        ([key, entry]) =>
+          !key.endsWith("_refs") && typeof entry === "string" && Boolean(entry.trim()),
+      )
       .map(([, entry]) => entry as string);
   }
   return [];

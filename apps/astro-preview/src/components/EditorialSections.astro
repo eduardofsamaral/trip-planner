@@ -312,7 +312,7 @@ const editorialComponents = {
               group.type === "AttractionEditorial"
                 ? attractionDetailsFor(item)
                 : group.type === "RestaurantEditorial"
-                  ? restaurantView?.details ?? []
+                  ? (restaurantView?.details ?? [])
                   : group.type === "StayEditorial"
                     ? detailEntries(asRecord(item.sections), ["area_label"])
                     : detailEntries(asRecord(item.sections)),
