@@ -224,7 +224,11 @@ test.describe("Morocco Astro preview", () => {
     await expect(returning.locator('[data-flight-option="cmn-mad-rec"]')).toContainText("10h20");
     await expect(returning.locator('[data-flight-support="return-buffer"]')).toBeVisible();
 
-    await expect(flights.locator('[data-flight-booking-status="Não reservado"]')).toHaveCount(4);
+    await expect(flights.locator('[data-flight-booking-status="Não reservado"]')).toHaveCount(6);
+    await expect(returning.locator('[data-flight-option="cmn-cape-verde-rec"]')).toContainText("7h55");
+    await expect(returning.locator('[data-flight-option="cmn-cape-verde-rec"]')).toContainText("Condicional");
+    await expect(returning.locator('[data-flight-option="cmn-sal-rec"]')).toContainText("8h00");
+    await expect(returning.locator('[data-flight-option="cmn-sal-rec"]')).toContainText("sazonal");
     await expect(flights).not.toContainText("voo direto confirmado");
   });
 
