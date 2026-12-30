@@ -25,7 +25,8 @@ import type { RegionEditorial } from "../../../../../packages/domain/src/editori
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places, budgetItems } =
   document;
-const { bases, itineraryCircuits, dayTrips } = composeVisitGroupCollections(visitGroups);
+const { bases, itineraryCircuits, dayTrips, transitConnections } =
+  composeVisitGroupCollections(visitGroups);
 const passageStops = visitGroups.filter((item) => item.groupType === "passage_stop");
 const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
 const seasonalComparison = domainRecords.find((record) => record.type === "SeasonalComparison");
@@ -160,7 +161,6 @@ const excursionCardItems = dayTrips.map((group) => {
     statusState: group.statusState ?? "suggestion",
   };
 });
-const { transitConnections } = composeVisitGroupCollections(visitGroups);
 const hero = media.find((item) => item.id === "egypt-2027:media-usage:cover");
 const gallery = media
   .filter((item) => item.role === "gallery" && (item.position ?? 0) > 1)
