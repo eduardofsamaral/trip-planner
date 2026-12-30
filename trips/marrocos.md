@@ -1883,12 +1883,12 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 <div class="trip-budget-grid">
 {% include trip/budget-category.html label="Voos internacionais" value="R$ 13.000–18.000" note="REC–RAK / CMN–REC · faixa proxy multi-city para duas pessoas" icon="route.svg" %}
 {% include trip/budget-category.html label="Hospedagem" value="R$ 4.899–8.138" note="12 noites fora do circuito · quarto duplo confortável" icon="bed.svg" %}
-{% include trip/budget-category.html label="Alimentação" value="R$ 3.266–4.362" note="Duas pessoas · refeições não incluídas no circuito" icon="utensils.svg" %}
 {% include trip/budget-category.html label="Transporte interno" value="R$ 803–1.329" note="Trens, bate-volta Meknes, mobilidade urbana, táxis e traslados" icon="train.svg" %}
 {% include trip/budget-category.html label="Excursões" value="R$ 4.724" note="Circuito compartilhado Marrakech–Saara–Fez · 5 dias / 4 noites" icon="car.svg" %}
+{% include trip/budget-category.html label="Alimentação" value="R$ 3.266–4.362" note="Duas pessoas · refeições não incluídas no circuito" icon="utensils.svg" %}
 {% include trip/budget-category.html label="Atrações" value="R$ 963" note="Dez ingressos principais para duas pessoas" icon="ticket.svg" %}
-{% include trip/budget-category.html label="Vistos" value="R$ 0" note="Brasileiros dispensados para turismo; reconfirmar regra oficial" icon="clipboard-check.svg" %}
 {% include trip/budget-category.html label="Seguro-viagem" value="R$ 650–1.300" note="Duas pessoas · provisão sujeita à idade e cobertura" icon="shield-check.svg" %}
+{% include trip/budget-category.html label="Vistos" value="R$ 0" note="Brasileiros dispensados para turismo; reconfirmar regra oficial" icon="clipboard-check.svg" %}
 {% include trip/budget-category.html label="Outras despesas" value="R$ 443–830" note="Taxas turísticas, gorjetas e conectividade" icon="credit-card.svg" %}
 </div></div>
 
@@ -1915,7 +1915,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Previsão de orçamento</h4></div>
-  <p><strong>R$ 31.623–43.611.</strong> Estimativa preliminar com contingência de 10%; suplemento da categoria superior do circuito ainda sujeito a confirmação.</p>
+  <p><strong>R$ 31.623–43.611.</strong> Estimativa de planejamento com contingência de 10%; tarifas multi-city e hospedagens precisam ser cotadas para as datas.</p>
   <span class="seasonal-comparison__tag seasonal-comparison__tag--warning">Reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
@@ -1942,7 +1942,7 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 </div>
 <div class="seasonal-comparison__item">
   <div class="seasonal-comparison__item-heading"><img src="{{ '/assets/icons/price-tag.svg' | relative_url }}" alt="" aria-hidden="true"><h4>Previsão de orçamento</h4></div>
-  <p><strong>R$ 31.623–43.611.</strong> Faixa-base de planejamento; o suplemento da categoria superior pode alterar o total.</p>
+  <p><strong>R$ 31.623–43.611.</strong> Faixa de planejamento com contingência de 10%; reconfirmar voos, hospedagens e seguro.</p>
   <span class="seasonal-comparison__tag seasonal-comparison__tag--warning">Reconfirmar</span>
 </div>
 <div class="seasonal-comparison__item">
@@ -1966,11 +1966,11 @@ Classificação preliminar com base na rota e nos acessos descritos neste docume
 %}
 
 #### Pontos pendentes para fechar o orçamento
-- Cotar o bilhete único multi-city REC–RAK / CMN–REC para datas definidas; a faixa de R$ 13.000–17.000 é provisão, não tarifa emitida.
-- Solicitar proposta para o circuito compartilhado superior de 5 dias/4 noites com banheiro privativo; comparar com a referência-base de R$ 2.900–3.500 para duas pessoas.
-- Confirmar a contratação do motorista privado para Meknes + Volubilis (Volubilis opcional) ou atualizar a estimativa se for escolhida a alternativa trem + táxi/transfer.
-- Confirmar por escrito cafés da manhã, jantares, almoços, transporte, bagagem, gorjetas, ingressos e política de cancelamento do circuito.
-- Reconfirmar as 12 noites de hospedagem fora do pacote, alimentação, mobilidade e cobertura do seguro; recalcular se as cotações divergirem materialmente das provisões.
+- Cotar o bilhete único multi-city REC–RAK / CMN–REC para datas definidas; a faixa de R$ 13.000–18.000 é proxy de planejamento, não tarifa emitida.
+- Confirmar o circuito compartilhado de 5 dias/4 noites, categoria superior, inclusões, quatro hospedagens, banheiro privativo, refeições e cancelamento; a referência publicada de €390/pessoa foi convertida em R$ 4.724 para duas pessoas.
+- Confirmar a logística do bate-volta a Meknes; a provisão de transporte interno inclui trem/traslado e mobilidade local. Volubilis continua opcional e exige confirmar o transporte rural.
+- Confirmar por escrito os quatro cafés da manhã e dois jantares incluídos, almoços, transporte, bagagem, gorjetas, ingressos e política de cancelamento do circuito.
+- Reconfirmar as 12 noites de hospedagem fora do pacote, alimentação, mobilidade, taxas turísticas, conectividade e cobertura do seguro; recalcular se as cotações divergirem materialmente das provisões.
 
 <!-- PUBLIC:END -->
 
