@@ -333,12 +333,12 @@ records:
       - https://www.oncf-voyages.ma/
       - https://ctm.ma/
     notes: Duração de referência do trem de aproximadamente 1h06; ônibus tem referência secundária de 1h–1h20 e desde 35 MAD, sujeito a confirmação.
-- id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026
+  - id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026
     type: Evidence
     claim: "Pesquisa da malha REC–RAK e CMN–REC: não foram identificados voos diretos. Na ida, as rotas de referência incluem Lisboa (9h05), Porto (9h55) e Madri (10h10). Na volta, incluem Praia (7h55) e Ilha do Sal (8h00), com operação sazonal indicada até outubro, além de Lisboa (9h25), Porto (9h55) e Madri (10h20). Os tempos são soma dos trechos no ar e excluem a espera; a operação no outono de 2027 não está confirmada."
     status: needs_reconfirmation
     certainty: estimate
-    observed_at: 2026-12-29T00:00:00Z
+    observed_at: "2026-12-29T00:00:00Z"
     sources:
       - https://www.flightconnections.com/flights-from-rec-to-rak
       - https://www.flightconnections.com/flights-from-cmn-to-rec
