@@ -67,7 +67,6 @@ const cityBasePanels = bases.map((base) => {
   );
   const localItems = editorialItems.filter((item) => {
     if (
-      item === city ||
       item.type === "CityEditorial" ||
       item.type === "FoodEditorial" ||
       item.type === "RegionEditorial"
@@ -92,7 +91,7 @@ const cityBasePanels = bases.map((base) => {
     }
     return true;
   });
-  return { ...base, editorialItems: [...(city ? [city] : []), ...localItems], regions };
+  return { ...base, cityEditorial: city, editorialItems: localItems, regions };
 });
 const basePlaceIds = new Set(bases.flatMap((base) => base.places.map((place) => place.id)));
 const directCircuitStopPlaceIds = new Set(
@@ -495,7 +494,7 @@ const cultureSafetyTopics = domainRecords
           <div>
             <h2 id="bases-title">Cidades-base</h2>
             <p>
-              Selecione uma cidade-base para consultar seu contexto, atrações e experiências,
+              Selecione uma cidade-base para consultar suas atrações e experiências,
               incluindo os bate-voltas que partem dela.
             </p>
           </div>
@@ -558,10 +557,26 @@ const cultureSafetyTopics = domainRecords
                     <div class="trip-city-chapter__identity">
                       <div class="trip-city-chapter__copy">
                         <h3>{base.title}</h3>
-                        <p>{base.notes}</p>
+                        <p>{base.cityEditorial?.sections?.profile ?? base.notes}</p>
                       </div>
                     </div>
                   </header>
+                  {base.cityEditorial && (
+                    <section
+                      class="trip-route"
+                      aria-labelledby={`city-about-${tabId}`}
+                      data-testid="city-about"
+                    >
+                      <div class="catalog-heading">
+                        <div>
+                          <h2 id={`city-about-${tabId}`}>Sobre a Cidade</h2>
+                        </div>
+                      </div>
+                      <div class="trip-city-section__editorial city-editorial-context">
+                        <p>{base.cityEditorial.about}</p>
+                      </div>
+                    </section>
+                  )}
                   {base.editorialItems.length > 0 && (
                     <div data-testid="editorial-content">
                       <EditorialSections
