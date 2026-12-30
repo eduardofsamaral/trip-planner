@@ -117,9 +117,6 @@
 }
 .daily-timeline__entry {
   min-width: 0;
-  padding: var(--ds-semantic-space-sm) 0 0 var(--ds-semantic-space-md);
-  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
-  border-left: var(--ds-semantic-border-width-accent) solid var(--ds-semantic-color-border-subtle);
   color: var(--ds-semantic-color-text-secondary);
   font-size: var(--ds-semantic-font-size-body);
   line-height: var(--ds-semantic-line-height-body);
