@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.30
+**Versão:** 6.31
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -43,6 +43,19 @@ Critérios de revisão e teste:
 - não alterar o schema para tornar obrigatórios campos que o domínio mantém opcionais, nem inventar um segundo registro editorial para substituir o manifesto.
 
 Qualquer mudança no contrato de propriedade desses campos deve atualizar, na mesma PR, schema, tipos, composição, loaders, páginas, testes e esta Skill. A alteração de redação isolada atualiza o manifesto e os testes de conteúdo; não exige mudança de schema.
+
+## Política de imagens por contexto editorial
+
+A galeria de abertura, os cards de percurso/deslocamento e as fichas de atrações cumprem funções distintas e devem usar conjuntos de imagens próprios.
+
+- **Galeria de abertura:** apresenta a identidade e a variedade da viagem; não deve ser reutilizada nos cards das cidades-base ou circuitos.
+- **Percurso e etapas:** cada cidade-base ou circuito itinerante deve ter imagem própria, escolhida para representar a paisagem, o contexto urbano ou a experiência característica daquele agrupamento. Não repetir a mesma imagem entre agrupamentos diferentes.
+- **Atrações:** usar imagens específicas da atração, distintas da galeria de abertura e das imagens-resumo das etapas.
+- **Deslocamentos:** quando houver imagem associada a um trecho ou etapa, priorizar o trajeto, a paisagem percorrida ou o meio de transporte. Não usar fotografia genérica da cidade como substituta de uma imagem do deslocamento.
+- **Sem imagem adequada:** omitir a imagem ou manter o fallback visual previsto pelo componente; não reutilizar outra fotografia apenas para preencher o espaço.
+- **Dados e proveniência:** registrar cada arquivo como `MediaAsset` e cada aplicação contextual como `MediaUsage`, com sujeito tipado, texto alternativo, crédito, licença e origem verificáveis. Não duplicar o arquivo sob outro ID para contornar a regra de não reutilização.
+
+A validação deve comparar os ativos efetivamente renderizados: imagens da galeria não podem aparecer no percurso; imagens de etapas devem ser distintas entre si e das imagens das atrações; imagens de deslocamento devem ter pertinência visual para o trecho representado. A regra vale para os 16 roteiros, não apenas para os pilotos.
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 
