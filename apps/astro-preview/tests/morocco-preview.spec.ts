@@ -11,6 +11,8 @@ test.describe("Morocco Astro preview", () => {
     await openMoroccoPreview(page);
       await expect(page).toHaveTitle(/Marrocos — Preview Astro/);
       await expect(page.getByRole("heading", { name: "Marrocos", level: 1 })).toBeVisible();
+      await expect(page.locator(".trip-hero__subtitle")).toHaveText("Entre o Atlas, as medinas e as dunas do Saara");
+      await expect(page.locator(".trip-hero__summary")).toHaveText("Uma jornada pelo Marrocos que combina a atmosfera vibrante de Marrakech, as paisagens monumentais do Alto Atlas e a imensidão do Saara, antes de seguir pelas antigas cidades imperiais de Fez e Rabat até a cosmopolita Casablanca. Ao longo do percurso, arquitetura, história, tradições e cenários contrastantes revelam diferentes facetas do país, em uma viagem que conecta montanhas, deserto e cidades marcadas por séculos de cultura.");
       await expect(page.getByTestId("morocco-preview")).toHaveAttribute("data-testid", "morocco-preview");
       await expect(page.locator('[data-template-section="opening"]')).toBeVisible();
       await expect(page.locator('[data-template-section="route"]')).toBeVisible();
