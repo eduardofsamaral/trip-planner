@@ -461,7 +461,12 @@ test.describe("Morocco Astro preview", () => {
       await expect.poll(() => routeCards.locator(".trip-base__media img").evaluateAll((images) =>
         images.length === 5 && images.every((image) => (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 0),
       )).toBe(true);
-      await expect.poll(() => page.getByTestId("morocco-gallery").locator("img").evaluateAll((images) =>
+      const galleryImages = page.getByTestId("morocco-gallery").locator("img");
+      for (let index = 0; index < 5; index += 1) {
+        await galleryImages.nth(index).scrollIntoViewIfNeeded();
+      }
+      await expect.poll(() => galleryImages.evaluateAll((images) =>
+        images.length === 5 &&
         images.every((image) => (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 0),
       )).toBe(true);
       await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");

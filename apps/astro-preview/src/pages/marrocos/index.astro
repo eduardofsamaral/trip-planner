@@ -588,23 +588,7 @@ const cultureSafetyTopics = domainRecords
                   <CityBase
                     base={base}
                     editorialItems={base.editorialItems}
-                    regions={base.regions.map((region) => ({
-                      id: region.id,
-                      name: String(region.title),
-                      role: String(region.role) as
-                        | "primary"
-                        | "alternative"
-                        | "conditional"
-                        | "not_recommended"
-                        | "experience",
-                      area: String(region.area),
-                      profile: String(region.profile),
-                      summary: String(region.summary),
-                      access: String(region.access),
-                      convenience: String(region.convenience),
-                      tradeoff: String(region.tradeoff),
-                      ...(typeof region.details === "string" ? { details: region.details } : {}),
-                    }))}
+                    regions={base.regions}
                     excursions={excursionCardItems.filter(
                       (item) => item.originId === base.places[0]?.id,
                     )}
