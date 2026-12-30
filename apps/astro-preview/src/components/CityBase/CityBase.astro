@@ -21,16 +21,8 @@ interface Props {
   }>;
 }
 
-const {
-  base,
-  editorialItems,
-  regions,
-  excursions,
-  domainRecords,
-  media,
-  budgetItems,
-  sections,
-} = Astro.props as Props;
+const { base, editorialItems, regions, excursions, domainRecords, media, budgetItems, sections } =
+  Astro.props as Props;
 
 const itemsOf = (type: string) => editorialItems.filter((item) => item.type === type);
 const cityEditorial = itemsOf("CityEditorial");
@@ -151,7 +143,9 @@ const sectionFor = (id: string) => sections.filter((section) => section.id === i
     <section class="city-base__local-transport" data-testid="city-local-transport">
       <h4>Transporte local</h4>
       <ul>
-        {localTransport.map((line) => <li>{String(line)}</li>)}
+        {localTransport.map((line) => (
+          <li>{String(line)}</li>
+        ))}
       </ul>
     </section>
   )}
