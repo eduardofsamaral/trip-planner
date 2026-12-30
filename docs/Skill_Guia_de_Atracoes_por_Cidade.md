@@ -6,7 +6,7 @@ permalink: /metodo/atracoes/
 
 # Skill — Guia de Atrações por Cidade
 
-**Versão:** 2.16  
+**Versão:** 2.17  
 **Finalidade:** pesquisar, selecionar, classificar e documentar atrações culturais, históricas, arquitetônicas, naturais e de lazer de qualquer cidade, com informação prática verificável.
 
 > Skill independente e reutilizável. Pode ser usada isoladamente ou como fonte de pesquisa para uma Skill de planejamento de viagens. Não pressupõe que exista uma viagem, roteiro ou reserva.
@@ -113,6 +113,12 @@ A pesquisa de sazonalidade por atração é obrigatória quando houver indícios
 #### Quando houver mais de uma fotografia
 
 Se a atração tiver duas ou mais imagens relevantes, usar uma galeria compacta com uma fotografia protagonista e miniaturas complementares clicáveis. Priorizar 2–4 imagens que mostrem perspectivas ou partes diferentes da visita. A protagonista fica em destaque; as miniaturas ficam em coluna lateral no desktop e abaixo dela em telas estreitas. Cada fotografia precisa de legenda, autoria, origem e licença próprias. Os links devem permitir abrir a imagem em resolução maior ou acessar sua página original. A galeria fica entre o cabeçalho e a descrição; não mover imagens para dentro dos cards de detalhamento. Com uma única fotografia, manter o formato simples, sem galeria vazia.
+
+#### Separação das imagens de atrações e etapas
+
+As fotografias das fichas de atrações devem ser específicas do local ou da experiência retratada. Não reutilizar nelas imagens da galeria de abertura nem imagens-resumo de cidades-base ou circuitos. Da mesma forma, a fotografia usada para representar uma cidade-base ou circuito não substitui a imagem própria da atração.
+
+Cada imagem deve ter origem, autoria, licença e texto alternativo verificados individualmente. Se não houver imagem adequada e reutilizável, manter a ficha sem fotografia e registrar a lacuna no inventário de mídia; não preencher com imagem genérica ou repetida.
 
 ### 4.2 Composição visual obrigatória do card de atração
 

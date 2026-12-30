@@ -367,3 +367,17 @@
     flex-basis: min(21rem, 88%);
   }
 }
+
+.astro-transport-comparison__list {
+  display: grid;
+  gap: var(--ds-semantic-space-xs);
+  margin: 0;
+  padding-inline-start: var(--ds-semantic-space-lg);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+  line-height: var(--ds-semantic-line-height-body);
+}
+.astro-transport-comparison__list li {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

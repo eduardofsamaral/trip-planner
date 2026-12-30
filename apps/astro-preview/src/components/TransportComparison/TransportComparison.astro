@@ -39,16 +39,18 @@ type TransportOption = {
 interface Props {
   title?: string;
   context?: string;
-  options: TransportOption[];
+  options?: TransportOption[];
+  items?: string[];
   ariaLabel?: string;
   titleLevel?: "h3" | "h4" | "h5" | "h6";
   includeAdvancedCriteria?: boolean;
-  presentation?: "table" | "cards" | "carousel";
+  presentation?: "table" | "cards" | "carousel" | "list";
 }
 const {
   title = "Comparativo de transporte",
   context,
-  options,
+  options = [],
+  items = [],
   ariaLabel = "Opções de transporte",
   titleLevel = "h3",
   includeAdvancedCriteria = false,
@@ -95,7 +97,7 @@ const modeIcons: Record<string, string> = {
 };
 ---
 
-{options.length > 0 && (
+{(options.length > 0 || (presentation === "list" && items.length > 0)) && (
   <section
     class="astro-transport-comparison"
     aria-label={ariaLabel}
@@ -108,7 +110,13 @@ const modeIcons: Record<string, string> = {
         {context && <p>{context}</p>}
       </div>
     </header>
-    {presentation === "cards" || presentation === "carousel" ? (
+    {presentation === "list" ? (
+      <ul class="astro-transport-comparison__list">
+        {items.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    ) : presentation === "cards" || presentation === "carousel" ? (
       <div
         class:list={[
           "astro-transport-comparison__cards",

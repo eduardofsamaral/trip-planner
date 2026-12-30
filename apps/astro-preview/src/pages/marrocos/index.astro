@@ -199,11 +199,11 @@ const routeIconByCity: Record<string, string> = {
   Casablanca: "🕌",
 };
 const routeImageByGroup: Record<string, string> = {
-  marrakech: "gallery-1",
-  "atlas-sahara": "gallery-3",
-  fez: "gallery-4",
-  rabat: "attraction-torre-hassan-e-mausoleu-de-mohammed-v",
-  casablanca: "gallery-5",
+  marrakech: "route-marrakech",
+  "atlas-sahara": "route-atlas-sahara",
+  fez: "route-fez",
+  rabat: "route-rabat",
+  casablanca: "route-casablanca",
 };
 const referenceId = (value: unknown): string | undefined => {
   if (!value || typeof value !== "object" || !("id" in value)) return undefined;
