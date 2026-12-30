@@ -1,0 +1,53 @@
+import { describe, expect, it } from "vitest";
+import {
+  editorialRecordTypes,
+  isEditorialRecordType,
+  type EditorialRecord,
+} from "../src/editorial-records.js";
+
+describe("discriminated editorial record contracts", () => {
+  it("declares the eight editorial schema discriminators exactly once", () => {
+    expect([...editorialRecordTypes].sort()).toEqual([
+      "AttractionEditorial",
+      "CityEditorial",
+      "FoodEditorial",
+      "LocalTransportEditorial",
+      "NarrativeBlock",
+      "RegionEditorial",
+      "RestaurantEditorial",
+      "StayEditorial",
+    ].sort());
+  });
+
+  it("narrows only known editorial discriminators", () => {
+    expect(isEditorialRecordType("CityEditorial")).toBe(true);
+    expect(isEditorialRecordType("LocalTransportEditorial")).toBe(true);
+    expect(isEditorialRecordType("TransportLeg")).toBe(false);
+    expect(isEditorialRecordType("UnknownEditorial")).toBe(false);
+  });
+
+  it("keeps the union discriminated at compile time", () => {
+    const city = {
+      id: "trip:city-editorial:sample",
+      type: "CityEditorial",
+      title: "Sample city",
+      about: "Editorial context",
+      subject_refs: [{ scope: "trip", type: "VisitGroup", id: "trip:visit-group:sample" }],
+    } satisfies EditorialRecord;
+
+    const narrative = {
+      id: "trip:narrative-block:sample",
+      type: "NarrativeBlock",
+      kind: "culture",
+      title: "Cultural context",
+      guidance: ["Respect local customs."],
+      sources: [{ label: "Official source", url: "https://example.org/source" }],
+      verification_date: "2026-01-01",
+      source_status: "current",
+      reconfirmation: "Check before travel.",
+    } satisfies EditorialRecord;
+
+    expect(city.type).toBe("CityEditorial");
+    expect(narrative.type).toBe("NarrativeBlock");
+  });
+});
