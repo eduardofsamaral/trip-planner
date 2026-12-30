@@ -526,21 +526,6 @@ records:
       type: VisitGroup
       id: morocco-2027:visit-group:fez
     notes: Extensão rural opcional do bate-volta de Meknes. Não integra o percurso-base; incluir apenas após confirmar transporte de ida e volta, duração e acesso ao sítio arqueológico.
-  - id: morocco-2027:visit-group:volubilis-pending
-    type: VisitGroup
-    group_type: day_trip
-    title: Localidade sem ficha editorial (teste de pendência)
-    status_state: optional
-    places:
-      - scope: shared
-        type: Place
-        id: place:other:volubilis-pending
-    overnight_count: 0
-    parent_group:
-      scope: trip
-      type: VisitGroup
-      id: morocco-2027:visit-group:fez
-    notes: Registro de teste para assegurar que destinos sem atração canônica permaneçam identificados como pendentes.
   - id: morocco-2027:route-stage:atlas-dades
     type: RouteStage
     sequence: 1
