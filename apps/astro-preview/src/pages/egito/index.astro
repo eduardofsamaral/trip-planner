@@ -356,6 +356,7 @@ const cityBasePanels = bases.map((base) => {
   const attractions = attractionItems.filter((item) => {
     const refs = Array.isArray(item.subject_refs) ? item.subject_refs : [];
     const activityIds = refs.filter((ref) => ref.type === "Activity").map((ref) => ref.id);
+    const placeIds = refs.filter((ref) => ref.type === "Place").map((ref) => ref.id);
     const dayBaseMatch = dayPlans.some(
       (day) =>
         day.base?.id === basePlaceId && day.entries.some((entry) => activityIds.includes(entry.id)),
