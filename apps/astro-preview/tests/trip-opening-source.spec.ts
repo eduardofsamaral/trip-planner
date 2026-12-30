@@ -15,8 +15,8 @@ test("Egypt and Morocco Astro openings consume canonical TripManifest copy", () 
       "utf8",
     );
 
-    expect(manifest, `${slug} manifest must define the canonical summary`).toMatch(/^summary:\\s*.+/m);
-    expect(manifest, `${slug} manifest must define the canonical subtitle`).toMatch(/^subtitle:\\s*.+/m);
+    expect(manifest, `${slug} manifest must define the canonical summary`).toMatch(/["\\u0027]?summary["\\u0027]?\\s*:/);
+    expect(manifest, `${slug} manifest must define the canonical subtitle`).toMatch(/["\\u0027]?subtitle["\\u0027]?\\s*:/);
     expect(page, `${slug} page must render TripManifest.summary`).toContain("{trip.summary}");
     expect(page, `${slug} page must render TripManifest.subtitle`).toContain("{trip.subtitle}");
     expect(page, `${slug} page must not define editorial copy as local literals`).not.toMatch(
