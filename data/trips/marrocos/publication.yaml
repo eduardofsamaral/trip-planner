@@ -3,7 +3,7 @@
   "trip_id": "morocco-2027",
   "scope": "editorial",
   "inventory_status": "complete",
-  "inventory_note": "As 28 fichas editoriais públicas previstas estão migradas com referências tipadas e proveniência. Foram também estruturados três blocos públicos de preparação (cultura, etiqueta e segurança), além de visto, contatos de emergência e comparações de transporte. Dados operacionais, horários, valores variáveis, operadores e contatos sujeitos a atualização continuam identificados como referências a reconfirmar; a conclusão do inventário editorial não equivale a reserva ou confirmação operacional.",
+  "inventory_note": "As 35 fichas editoriais públicas previstas estão migradas com referências tipadas e proveniência. Foram também estruturados três blocos públicos de preparação (cultura, etiqueta e segurança), além de visto, contatos de emergência e comparações de transporte. Dados operacionais, horários, valores variáveis, operadores e contatos sujeitos a atualização continuam identificados como referências a reconfirmar; a conclusão do inventário editorial não equivale a reserva ou confirmação operacional.",
   "sections": [
     {
       "id": "city-context",
@@ -337,6 +337,111 @@
             "path": "trips/marrocos.md",
             "heading": "##### Arquitetura Art Déco e centro histórico — Casablanca",
             "sha256": "ac1cff2bf8b0f5a72fedbcd642172e9a5810fabe6b9ac87de0bf92db69bc3b34"
+          }
+        },
+        {
+          "id": "attraction-ait-ben-haddou",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-ait-ben-haddou"
+          },
+          "source": {
+            "path": "data/trips/marrocos/experiences.yaml",
+            "heading": "Aït Ben Haddou — ksar histórico"
+          }
+        },
+        {
+          "id": "attraction-dades-ouarzazate",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-dades-ouarzazate"
+          },
+          "source": {
+            "path": "data/trips/marrocos/experiences.yaml",
+            "heading": "Região de Dades/Ouarzazate — paisagem e pernoite"
+          }
+        },
+        {
+          "id": "attraction-dades-valley",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-dades-valley"
+          },
+          "source": {
+            "path": "data/trips/marrocos/experiences.yaml",
+            "heading": "Vale do Dades — estrada panorâmica e formações rochosas"
+          }
+        },
+        {
+          "id": "attraction-todra-gorges",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-todra-gorges"
+          },
+          "source": {
+            "path": "data/trips/marrocos/experiences.yaml",
+            "heading": "Gargantas de Todra — cânion e caminhada curta"
+          }
+        },
+        {
+          "id": "attraction-ziz-valley",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-ziz-valley"
+          },
+          "source": {
+            "path": "data/trips/marrocos/experiences.yaml",
+            "heading": "Vale do Ziz — palmeiral e mirantes"
+          }
+        },
+        {
+          "id": "attraction-midelt",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-midelt"
+          },
+          "source": {
+            "path": "data/trips/marrocos/experiences.yaml",
+            "heading": "Midelt — pausa de descanso no Médio Atlas"
+          }
+        },
+        {
+          "id": "attraction-ifrane",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-ifrane"
+          },
+          "source": {
+            "path": "data/trips/marrocos/experiences.yaml",
+            "heading": "Ifrane — parada urbana no Médio Atlas"
           }
         },
         {
