@@ -49,19 +49,29 @@ const mobilityIcons: Record<string, string> = {
 };
 const mobilityLegend = (day: Props["days"][number]) =>
   day.entries.flatMap((entry) => {
-    const modes = entry.kind === "activity"
-      ? entry.mobilityModes ?? []
-      : entry.kind === "transport"
-        ? (entry.mode ? [entry.mode] : [])
-        : (entry.transportMode ? [entry.transportMode] : []);
+    const modes =
+      entry.kind === "activity"
+        ? (entry.mobilityModes ?? [])
+        : entry.kind === "transport"
+          ? entry.mode
+            ? [entry.mode]
+            : []
+          : entry.transportMode
+            ? [entry.transportMode]
+            : [];
     const uniqueModes = [...new Set(modes)].filter((mode) => mobilityLabels[mode]);
     if (uniqueModes.length === 0) return [];
-    const destinations = entry.kind === "excursion"
-      ? entry.destinations?.map((place) => place.name).filter(Boolean).join(", ")
-      : "";
-    const label = entry.kind === "excursion"
-      ? `Excursão · ${uniqueModes.map((mode) => mobilityLabels[mode].toLowerCase()).join(" + ")}${destinations ? ` · ${destinations}` : ""}`
-      : uniqueModes.map((mode) => mobilityLabels[mode]).join(" · ");
+    const destinations =
+      entry.kind === "excursion"
+        ? entry.destinations
+            ?.map((place) => place.name)
+            .filter(Boolean)
+            .join(", ")
+        : "";
+    const label =
+      entry.kind === "excursion"
+        ? `Excursão · ${uniqueModes.map((mode) => mobilityLabels[mode].toLowerCase()).join(" + ")}${destinations ? ` · ${destinations}` : ""}`
+        : uniqueModes.map((mode) => mobilityLabels[mode]).join(" · ");
     return [{ label, icons: uniqueModes.map((mode) => mobilityIcons[mode]) }];
   });
 const baseLabel = (day: Props["days"][number]) => day.overnightPlace?.name ?? day.base?.name;
