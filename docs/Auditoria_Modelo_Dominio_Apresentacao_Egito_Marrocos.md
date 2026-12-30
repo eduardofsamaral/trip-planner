@@ -134,3 +134,23 @@ Referência inicial da auditoria: `bc8235daed5adc1abefd95a7053f3d33256d50d54a73b
 ## 9. Limitações desta revisão
 
 Este documento registra inventário inicial baseado em main, não conclusão da auditoria. Faltam validação automatizada de todos os datasets, inventário completo de tipos/imports, comparação campo a campo, inspeção de todas as seções das páginas, catálogo/Design Tokens, comentários e branches/PRs relacionadas, testes de paridade e inspeção visual desktop/mobile. O baseline foi atualizado para a main posterior à integração da PR #650; o inventário restante ainda precisa ser refeito/confirmado sobre esse SHA. Nenhuma migração de dados foi feita nesta fase.
+
+## 10. Evidências adicionais verificadas na main após a PR #650
+
+**Baseline:** `main` em `b8f7779c9e6d6e998a2493a827cbe39604893423161aaac2cbbceeef00ae3d82` (30/12/2026). A árvore contém 30 schemas em `packages/domain/schemas/domain/`, além dos schemas de manifesto, Publication Plan e estruturas comuns.
+
+### 10.1 Dados e Publication Plans
+- Manifesto Egito: `data/trips/egito/manifest.yaml`; Marrocos: `data/trips/marrocos/manifest.yaml` em JSON. Ambos declaram `schema_version: 0.1.0`. O loader comum recebe `manifestYaml` e usa parser YAML; JSON é compatível com a sintaxe YAML 1.2. A diferença de formatação/extensão não comprova divergência de contrato por si só.
+- Publication Plan Egito declara `1.0.0`; Marrocos declara `0.1.0`. O schema aceita versões semânticas genéricas, sem impor uma versão única. A diferença requer decisão de versionamento e validação de compatibilidade, não normalização automática.
+- Inventários declaram 51 fichas editoriais no Egito e 36 no Marrocos. Os totais não são diretamente comparáveis como defeito, pois refletem escopos e conteúdo diferentes; validar cobertura e integridade por seção/unidade.
+- Transporte local estruturado em Marrocos foi integrado pela PR #650. Entretanto, `packages/domain/schemas/domain/editorial-city.schema.json` ainda permite `sections.local_transport` como array de strings. O schema mantém uma forma paralela permitida mesmo após a migração dos dados. A remoção só poderá ocorrer após busca de todos os registros e consumidores e confirmação de preservação do conteúdo.
+
+### 10.2 Tipagem e fronteiras
+- `packages/domain/src/semantic-validation.ts`: `DomainRecord` mantém index signature `[key: string]: unknown`.
+- `packages/domain/src/dataset-loader.ts`: valida envelopes, mas normaliza registros a partir de `id` e `type` e os converte para `DomainRecord`; a saída não é uma união discriminada por schema.
+- `packages/domain/src/publication-composition.ts`: composição consome `DomainRecord`, faz guards/coerções em runtime e contém fallback de nome de Place para o ID. Classificar cada fallback como regra semântica legítima ou mascaramento de dado inválido.
+- `CityBase.astro`: props incluem `Array<Record<string, any>>`; ordenação e projeção do transporte local ocorrem dentro do componente, incluindo conversões `String(...)`. Confirma necessidade de view model e adapter explícitos.
+- As páginas Astro de Egito e Marrocos ainda realizam projeções e associações de dados para circuitos/excursões/transporte, com lógica não idêntica. A matriz deverá separar lógica semântica de composição de view model e apresentação.
+
+### 10.3 Limites desta evidência
+Esta inspeção confirma pontos concretos, mas ainda não comprova que todos os registros validam, que todas as referências resolvem, nem que os dois loaders publicam cobertura equivalente. Não foram executados comandos de teste/build nesta etapa; nenhuma alteração de schema/dado foi feita.
