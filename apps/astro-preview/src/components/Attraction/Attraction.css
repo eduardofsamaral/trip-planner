@@ -450,7 +450,7 @@
   opacity: 0.86;
 }
 
-/* Attraction controls the collection: sparse groups expand instead of leaving empty columns. */
+/* Attraction distribui os indicadores: grupos pequenos usam toda a largura útil. */
 .experience-card__stats:has(> .atlas-indicator:only-child) {
   grid-template-columns: minmax(0, 1fr);
 }
