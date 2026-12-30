@@ -3,21 +3,8 @@ import EditorialSections from "../EditorialSections.astro";
 import RegionSection from "../RegionSection/RegionSection.astro";
 import ExcursionCards from "../ExcursionCards/ExcursionCards.astro";
 import TransportComparison from "../TransportComparison/TransportComparison.astro";
-import type { EditorialRecord } from "../../../../../packages/domain/src/editorial-records.js";
+import type { EditorialRecord, RegionEditorial } from "../../../../../packages/domain/src/editorial-records.js";
 
-type RegionRole = "primary" | "alternative" | "conditional" | "not_recommended" | "experience";
-type Region = {
-  id: string;
-  name: string;
-  role: RegionRole;
-  area?: string;
-  profile?: string;
-  summary?: string;
-  access?: string;
-  convenience?: string;
-  tradeoff?: string;
-  details?: string;
-};
 type Excursion = {
   id: string;
   title: string;
@@ -41,7 +28,7 @@ type CityBaseRecord = {
 interface Props {
   base: CityBaseRecord;
   editorialItems: EditorialRecord[];
-  regions: Region[];
+  regions: RegionEditorial[];
   excursions: Excursion[];
   domainRecords: Array<Record<string, any>>;
   media: Array<Record<string, any>>;
