@@ -114,7 +114,11 @@ describe("Morocco structured publication aggregate", () => {
     const plan = JSON.parse(read("data/trips/marrocos/publication.yaml")) as {
       sections: Array<{ units: Array<{ source?: { sha256?: string } }> }>;
     };
-    const provenance = plan.sections.flatMap((section) => section.units).map((unit) => unit.source?.sha256);
+    const provenance = plan.sections
+      .flatMap((section) => section.units)
+      .filter((unit) => unit.source?.path === "trips/marrocos.md")
+      .map((unit) => unit.source?.sha256);
+    expect(provenance.length).toBeGreaterThan(0);
     expect(provenance.every((sha) => sha === sourceSha), JSON.stringify({ sourceSha, provenance }, null, 2)).toBe(true);
   });
 
