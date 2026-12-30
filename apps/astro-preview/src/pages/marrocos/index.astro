@@ -197,10 +197,17 @@ const routeImageByGroup: Record<string, string> = {
   rabat: "attraction-torre-hassan-e-mausoleu-de-mohammed-v",
   casablanca: "gallery-5",
 };
+const referenceId = (value: unknown): string | undefined => {
+  if (!value || typeof value !== "object" || !("id" in value)) return undefined;
+  const id = (value as { id?: unknown }).id;
+  return typeof id === "string" ? id : undefined;
+};
 const transportLegByStage = new Map(
   intercityStages.map((stage) => {
+    const fromId = referenceId(stage.from);
+    const toId = referenceId(stage.to);
     const matches = transportLegs.filter(
-      (leg) => leg.from?.id === stage.from.id && leg.to?.id === stage.to.id,
+      (leg) => referenceId(leg.from) === fromId && referenceId(leg.to) === toId,
     );
     return [stage.id, matches.length === 1 ? matches[0] : undefined];
   }),
