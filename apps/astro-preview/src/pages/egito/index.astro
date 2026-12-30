@@ -1099,16 +1099,6 @@ const formatBudgetRange = (min: unknown, max: unknown) => {
 const budgetLabel = budget
   ? `${formatBudgetRange(budget.amount_min, budget.amount_max)} · ${budgetPartySize ?? "grupo"}`
   : "Não consolidado";
-const transportModeLabel = (value?: string) =>
-  ({
-    flight: "Aéreo",
-    bus: "Ônibus",
-    train: "Trem",
-    car: "Carro",
-    ferry: "Barco",
-  })[value ?? ""] ??
-  value ??
-  "";
 ---
 
 <BaseLayout
@@ -1434,7 +1424,6 @@ const transportModeLabel = (value?: string) =>
             <DailyTimeline
               days={dayPlans}
               formatDate={formatDate}
-              transportModeLabel={transportModeLabel}
             />
             <TransportExecutionSection stages={routeStages} groups={transportOptionGroups} />
           </section>
