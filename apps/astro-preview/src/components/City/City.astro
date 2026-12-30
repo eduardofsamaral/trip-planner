@@ -8,11 +8,20 @@ interface Props {
   titleFor: (key: string) => string;
   plainLines: (value: unknown) => string[];
   detailEntries: (value: Record<string, unknown>, excluded?: string[]) => [string, unknown][];
+  excludedSections?: string[];
 }
 
-const { item, compact = false, title, titleFor, plainLines, detailEntries } = Astro.props;
+const {
+  item,
+  compact = false,
+  title,
+  titleFor,
+  plainLines,
+  detailEntries,
+  excludedSections = [],
+} = Astro.props;
 
-const citySections = detailEntries(item.sections ?? {}, ["context"]);
+const citySections = detailEntries(item.sections ?? {}, ["context", ...excludedSections]);
 ---
 
 <section class="trip-route" aria-label={title} data-testid="editorial-group-CityEditorial">

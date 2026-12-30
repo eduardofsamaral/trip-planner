@@ -20,7 +20,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator('[data-template-section="budget"]')).toBeVisible();
       await expect(page.getByTestId("migration-coverage")).toContainText("38 unidades públicas previstas");
       await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
-      await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("editorial-content")).toBeVisible();
+      await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("city-base")).toBeVisible();
   });
 
   test("base route and intercity carousel behavior", async ({ page }) => {
@@ -137,6 +137,42 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(1);
 
       await expect(page.getByRole("heading", { name: "Atrações e experiências", exact: true }).first()).toBeVisible();
+  });
+
+  test("city introductions are titled and scoped to their corresponding base tabs", async ({ page }) => {
+    await openMoroccoPreview(page);
+    const expectedCities = [
+      { id: "marrakech", introduction: "Entre os souks, os pátios dos palácios" },
+      { id: "fez", introduction: "Entre os labirintos de Fez el-Bali" },
+      { id: "rabat", introduction: "Capital marroquina de amplas avenidas e jardins" },
+      { id: "casablanca", introduction: "Entre a arquitetura art déco, a vida portuária" },
+    ];
+
+    for (const city of expectedCities) {
+      await page.locator(`[data-tab-trigger="${city.id}"]`).click();
+      const panel = page.locator(`#city-base-panel-${city.id}`);
+      await expect(panel).toBeVisible();
+      const cityEditorial = panel.getByTestId("editorial-group-CityEditorial");
+      await expect(cityEditorial).toHaveCount(1);
+      await expect(cityEditorial.getByRole("heading", { name: "Sobre a Cidade", exact: true })).toBeVisible();
+      await expect(cityEditorial.locator(".city-editorial-context > p").first()).toContainText(city.introduction);
+      await expect(cityEditorial).toContainText("Chegada e circulação");
+      await expect(panel.getByTestId("city-local-transport")).toContainText("Transporte local");
+      await expect(panel.getByTestId("city-base")).toHaveCount(1);
+      await expect(cityEditorial.locator(".info-section").first()).toContainText("noites como base");
+      await expect(panel.locator(".trip-city-chapter__copy")).not.toContainText("noites como base");
+      await expect(panel.locator(".trip-city-chapter__copy")).not.toContainText(city.introduction);
+      const baseContentOrder = await panel.locator(".city-base > [data-testid]").evaluateAll((nodes) =>
+        nodes.map((node) => node.getAttribute("data-testid")),
+      );
+      const transportIndex = baseContentOrder.indexOf("city-local-transport");
+      expect(transportIndex).toBe(baseContentOrder.length - 1);
+    }
+
+    await expect(page.getByRole("heading", { name: "Contexto das cidades-base", exact: true })).toHaveCount(0);
+    await expect(page.getByRole("heading", { name: "Contexto da Cidade", exact: true })).toHaveCount(0);
+    await expect(page.locator("#city-base-panel-atlas-sahara").getByTestId("editorial-group-CityEditorial")).toHaveCount(0);
+    await expect(page.getByTestId("editorial-group-CityEditorial")).toHaveCount(4);
   });
 
   test("attraction indicators follow semantic data and responsive width contracts", async ({ page }) => {
@@ -261,9 +297,9 @@ test.describe("Morocco Astro preview", () => {
 
   test("page sections, gallery, pending migration and content hygiene", async ({ page }) => {
     await openMoroccoPreview(page);
-      await expect(page.locator('.trip-city-section:not(#city-base-panel-atlas-sahara) > .trip-city-chapter')).toHaveCount(4);
+      await expect(page.locator('.trip-city-section:not(#city-base-panel-atlas-sahara) .city-base > .trip-city-chapter')).toHaveCount(4);
       await expect(page.locator("#city-base-panel-atlas-sahara > .itinerary-circuit-header")).toHaveCount(1);
-      await expect(page.locator("#city-base-panel-atlas-sahara > .trip-city-chapter")).toHaveCount(0);
+      await expect(page.locator("#city-base-panel-atlas-sahara .city-base > .trip-city-chapter")).toHaveCount(0);
       await expect(page.getByTestId("morocco-gallery").locator("img")).toHaveCount(5);
       const routeCards = page.locator('[data-testid="intercity-route"] > .trip-base');
       await expect(routeCards).toHaveCount(5);

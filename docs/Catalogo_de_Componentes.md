@@ -718,6 +718,17 @@ No cartão de item `kind="circuit"`, apresentar `VisitGroup.route_label` em uma 
 
 O componente oferece somente o carrossel horizontal navegável; não há prop `presentation` nem variante vertical/sequence. O breadcrumb do circuito é apresentado dentro do cartão do circuito, abaixo da descrição.
 
+### CityBase — apresentação da cidade-base
+
+- **Implementação Astro:** `apps/astro-preview/src/components/CityBase/CityBase.astro`.
+- **Estilos:** `CityBase.css`, importado pelo próprio componente.
+- **Responsabilidade:** apresentar um `VisitGroup(group_type=base)` dentro do painel de navegação de etapas, controlando a identidade da cidade-base e a ordem dos blocos editoriais locais.
+- **Ordem obrigatória:** cabeçalho da base; introdução `CityEditorial` (“Sobre a Cidade”); atrações e experiências; bate-voltas e excursões; gastronomia; restaurantes; bairros e regiões; hospedagem; transporte local.
+- **API:** recebe a cidade-base e as fichas editoriais já alocadas, regiões, excursões e os registros necessários à composição de `EditorialSections`. Não consulta fontes nem resolve relações por título.
+- **Semântica:** `about` é a apresentação curta da cidade; `profile` descreve o papel da base e a organização da estadia; não são intercambiáveis. Transporte local é apresentado no final, mesmo quando sua informação canônica está em `CityEditorial.sections.local_transport`.
+- **Limites:** não decide a sequência global das etapas, não apresenta conteúdo de circuito e não altera dados, estados de recomendação ou reservas. O componente de navegação externo mantém a ordem geográfica de cidades-base e circuitos.
+- **Responsividade:** composição vertical com espaçamento por tokens semânticos; estilos permanecem locais ao componente.
+
 ### ItineraryCircuitPresentation — conteúdo do circuito itinerante
 
 - **Implementação Astro:** `apps/astro-preview/src/components/ItineraryCircuitPresentation/ItineraryCircuitPresentation.astro`.

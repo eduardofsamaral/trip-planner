@@ -11,6 +11,7 @@ interface Props {
   media: Array<Record<string, any>>;
   budgetItems?: Array<Record<string, any>>;
   compactCityHeader?: boolean;
+  cityExcludedSections?: string[];
   sections: Array<{
     id: string;
     title: string;
@@ -33,6 +34,7 @@ const {
   budgetItems = [],
   sections,
   compactCityHeader = false,
+  cityExcludedSections = [],
 } = Astro.props;
 
 const groups = [...sections]
@@ -369,6 +371,7 @@ const editorialComponents = {
           plainLines,
           detailEntries,
           classification,
+          excludedSections: cityExcludedSections,
         };
 
         return <City {...props} title={group.title} compact={compactCityHeader} />;
