@@ -481,3 +481,67 @@ Foram inventariados os 30 arquivos de `packages/domain/schemas/domain/`. O resul
 Arquivos inspecionados diretamente: os 30 schemas em `packages/domain/schemas/domain/`; `semantic-validation.ts`; `dataset-loader.ts`; `publication-composition.ts`; `semantic-adapter.ts`; `publication-plan.ts`; `apps/astro-preview/src/lib/egypt.ts`; `apps/astro-preview/src/lib/morocco.ts`; `apps/astro-preview/src/components/CityBase/CityBase.astro`.
 
 Esta é uma matriz estrutural do contrato disponível e dos pontos de consumo identificados. Ainda não é uma matriz campo a campo de todos os schemas: propriedades aninhadas, required de subobjetos, limites numéricos, padrões, condicionais, referências e enums aninhados precisam de extração automatizada. A busca completa de consumidores por propriedade e a comparação dos adapters de todas as famílias editoriais também permanecem pendentes. Nenhum schema, tipo, registro editorial ou componente foi alterado nesta etapa.
+
+
+## 17. Matriz de propriedades, estruturas aninhadas e referências
+
+**Escopo desta rodada:** leitura dos 29 schemas que representam registros e do schema agregador editorial; inspeção dos schemas comuns de ID/referência, validação semântica e testes de integração. A matriz abaixo complementa a seção 16 e registra restrições efetivamente presentes no JSON Schema. Não equivale ainda à equivalência executável com tipos TypeScript.
+
+### 17.1 Contrato comum de identidade e referência
+
+- `common/id.schema.json`: string com padrão de identificador namespaced `namespace:type:identifier`.
+- `common/reference.schema.json`: objeto fechado (`additionalProperties: false`) com `scope` (`shared | trip`), `type` (string não vazia) e `id` (ID namespaced).
+- O campo `type` de uma referência comum é string livre no schema comum. Schemas de propriedades específicas às vezes o restringem com `const` ou enum; outros aceitam a referência genérica e dependem da validação semântica.
+- `TypedReference.type` também é string, não união discriminada. `validateReferences` localiza candidatos por `scope + id` e só depois compara `type`; isso detecta incompatibilidade, mas não fornece ao compilador um tipo de destino específico.
+- A coleta recursiva de referências em `semantic-validation.ts` reconhece qualquer objeto com propriedades `scope`, `type` e `id`. A validade estrutural desses objetos depende da validação Ajv anterior; a coleta semântica não substitui o schema.
+
+### 17.2 Propriedades aninhadas e restrições relevantes por família
+
+| Família | Estruturas aninhadas/restrições efetivas | Consequência para tipos e adapters |
+|---|---|---|
+| Activity / DayPlan | Activity tem `activity_type` enum, modos de mobilidade, horários locais, duração inteira não negativa e `crosses_midnight`. DayPlan exige entradas ordenadas; cada entrada tem sequência positiva e `item_ref` com `oneOf` para Activity, TransportLeg ou Excursion; janelas usam formato time. | Criar união discriminada para `item_ref`; não representar entradas como objeto genérico. Testar relação entre `crosses_midnight`, datas e fusos sem apagar campos legados antes da decisão. |
+| BudgetItem / TripBudgetSummary | Valores não negativos, moedas, cost_scope, quantidades, categorias textuais e referências de evidência. Resumo inclui contagens, contingência 0–100, referências incluídas/opcionais e taxas com origem, destino, valor, timestamp e Evidence. | Valores monetários precisam de tipos próprios e distinção de escopo; validar moedas/taxas e garantir que referências de orçamento não sejam confundidas com totais calculados. |
+| Decision / Evidence | Datas ISO date/date-time; Evidence tem status, certainty, validade, reconfirmação e fontes URI. | Separar status de evidência de certainty e modelar temporalidade como tipos semânticos, sem inferir confirmação a partir de status isolado. |
+| Editorial* | Famílias têm seções específicas, referências a mídia/evidência e classificação própria. Attraction inclui duração mínima/máxima/unidade/escopo; Region exige role e campos de comparação; LocalTransport tem opções aninhadas; NarrativeBlock exige fontes, data, estado e reconfirmação. | Não usar uma única interface editorial com todos os campos opcionais. Criar união por discriminador e tipos específicos de sections/options; preservar evidências e referências de mídia. |
+| Excursion / VisitGroup / RouteStage | Referências Place e VisitGroup; group_type e transport_mode fechados; F04 aparece como enum; etapas têm sequência e alocação de pernoites por data. | Criar tipos específicos de referências e de exceção. O campo `VisitGroup.exception_justification` está atualmente modelado como enum F04, enquanto Excursion separa `exception_code` enum e `exception_justification` string; confirmar semântica antes de harmonizar. |
+| FoodExperience / Restaurant / Stay | Ingredientes/alergênicos e períodos de refeição; restaurante com preço, especialidades, meios de pagamento e Place; hospedagem com datas, preço, moeda, prioridade e Place. | Tipar categorias e referências de localização; não misturar entidades operacionais com conteúdo editorial que as referencia. |
+| MediaAsset / MediaUsage | URI, tipo MIME, crédito, licença, origem; uso aponta para asset e pode apontar para subject, com role, posição e visibilidade. | Adapter de mídia precisa preservar proveniência, crédito, licença, alt, posição, subject e visibilidade; ausência não pode ser preenchida por fallback inventado. |
+| TransportLeg / TransportOptionGroup | TransportLeg inclui datas/horas, duração por escopo, custo com amount/currency/scope, distância, paradas intermediárias, status de reserva, checklist e evidências. Grupo de opções tem opções aninhadas com duração segment/porta-a-porta/jornada, custo, conforto, frequência, risco, evidências e seções de apoio. | Distinguir duração, custo e estado de reserva por contrato. Não reduzir opções a um único texto de duração/custo no adapter. |
+| VisaRequirement / EmergencyContact | Visto inclui nacionalidade, estado, modalidade de aplicação, custo, prazo, validade, documentos e regras de conexão aninhadas. Contato inclui canais, jurisdição, disponibilidade, idiomas e fontes. | Tipos discriminados para estado de requisito, modalidade, canal e disponibilidade; fontes verificáveis e datas devem chegar à apresentação sem perda. |
+| Place / SeasonalComparison | Place inclui coordenadas limitadas a latitude −90..90 e longitude −180..180. Comparação sazonal exige escopo, períodos, critérios, decisão, limitações e reconfirmação; duração máxima de 30 dias. | Tipar coordenadas e período/critério; respeitar o limite de duração como invariante de domínio, além do schema. |
+
+### 17.3 Pontos de atenção identificados — sem alteração automática
+
+1. **Referência comum pouco restritiva:** `reference.schema.json` permite qualquer string não vazia em `type`. A restrição real depende do campo consumidor e da validação semântica. Avaliar catálogo de tipos gerado a partir dos schemas, sem duplicar manualmente uma lista.
+2. **Polimorfismo explícito apenas em pontos específicos:** DayPlan.entries.item_ref usa `oneOf`; o modelo TS ainda não possui a união correspondente no registro canônico.
+3. **Vocabulários próximos, mas não idênticos:** `TransportLeg.booking_status` e `TransportOptionGroup.options[].booking_status` têm conjuntos diferentes; o primeiro inclui `contracted`, o segundo `booked`. Não normalizar sem investigar usos e significado de estado.
+4. **Exceções de deslocamento:** Excursion separa código F04 e justificativa textual; VisitGroup tem `exception_justification` como enum F04. O nome e a forma do campo sugerem possível desalinhamento semântico, mas os dados e consumidores precisam ser inspecionados antes de qualquer mudança.
+5. **Transporte local editorial:** `options[].mode` e `cost_scope` são strings, enquanto status é enum. Identificar valores reais usados nos dois roteiros antes de decidir se o vocabulário deve ser fechado.
+6. **Campos de duração e custo:** existem modelos aninhados e campos legados/derivados em TransportLeg. Não consolidar nem remover propriedades sem provar quais são fontes canônicas e quais são projeções.
+7. **Schema editorial agregador:** `editorial-content.schema.json` usa `oneOf` para as oito famílias editoriais; não é uma entidade adicional nem deve gerar um décimo tipo de registro.
+
+### 17.4 Lacunas de teste e sincronização
+
+A suíte de domínio carrega Egito e Marrocos, verifica ausência de issues blocking, referências ausentes/ambíguas/incompatíveis e cobertura dos Publication Plans. O pacote executa `vitest run` e `tsc --noEmit`. Porém, os testes inspecionados não demonstram ainda:
+- correspondência automatizada entre todos os `const type` dos schemas e membros de uma união TS;
+- igualdade entre `required` do schema e propriedades obrigatórias TypeScript;
+- correspondência de enums, formatos, limites numéricos e estruturas aninhadas;
+- fixtures negativas específicas para cada família e cada referência tipada;
+- preservação integral de todas as propriedades durante cada adapter domínio → view model;
+- cobertura de cada renderer/editorial adapter para os oito tipos editoriais.
+
+### 17.5 Critérios técnicos derivados para a etapa de implementação
+
+1. Definir uma fonte única ou um teste de sincronização para o catálogo de schemas e discriminadores; evitar manter listas manuais divergentes.
+2. Introduzir tipos de referência parametrizados/discriminados por tipo de entidade, mantendo validação runtime na fronteira.
+3. Representar os 29 registros em união discriminada; excluir o schema agregador `EditorialContent` como entidade.
+4. Gerar ou testar equivalência de required, tipos primitivos, enum, formatos, limites e propriedades aninhadas.
+5. Criar fixtures positivas e negativas por família, incluindo referências com scope/type/id incorretos.
+6. Definir contratos específicos de view model e testes de preservação para mídia, evidências, custos, duração e status.
+7. Fazer a vertical slice em família de baixo risco após aprovação dos contratos, sem migrar ou reescrever em massa Egito/Marrocos.
+
+### 17.6 Evidência e limites
+
+Schemas consultados: todos os arquivos em `packages/domain/schemas/domain/`, além de `common/reference.schema.json` e `common/id.schema.json`. Código consultado: `semantic-validation.ts`, `references.ts`, `schema-validation.ts`, `publication-composition.ts`, `semantic-adapter.ts`, loaders Egito/Marrocos, `CityBase.astro`, `EditorialSections.astro` e `TransportComparison.astro`. Testes consultados: `structured-trip-data.test.ts` e script do pacote `packages/domain/package.json`.
+
+A extração desta seção foi estrutural, baseada no conteúdo dos schemas. Não foi criada ferramenta automatizada de equivalência nem executada uma análise exaustiva de todas as instâncias de cada propriedade nos dados. Nenhum registro, schema, tipo ou componente foi modificado.
