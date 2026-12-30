@@ -84,7 +84,9 @@ const durationNote =
 const summarizeOpeningHours = (value: unknown) => {
   if (typeof value !== "string" || !value.trim()) return undefined;
   const text = value.trim();
-  const saqqara = text.match(/Saqqara:\s*(\d{1,2}h\d{0,2}\s*[–-]\s*\d{1,2}h\d{0,2})/i);
+  const saqqara = text.match(
+    /Saqqara:\s*(\d{1,2}h\d{0,2}\s*[–-]\s*\d{1,2}h\d{0,2})/i,
+  );
   if (saqqara) {
     return {
       value: `Saqqara · ${saqqara[1].replace(/\s+/g, "")}` ,
