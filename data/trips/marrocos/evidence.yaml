@@ -345,7 +345,7 @@ records:
       - https://www.flytap.com/pt_br/passagens-para-marrocos
       - https://www.iberia.com/br/voos-baratos/Recife-Marrakech/
     notes: "Pesquisa da malha consultada em 29/12/2026. Tempos representam soma dos trechos no ar, sem espera, acesso aos aeroportos ou eventual pernoite. As ligações via Praia e Ilha do Sal são sazonais e a fonte indica término em outubro; não presumir operação em novembro. Reconfirmar malha para a data exata, bilhete único, proteção de conexão, bagagem, terminais, tarifa final e regras de trânsito antes da emissão."
-- id: morocco-2027:evidence:budget-cost-estimates-2026-12-30
+  - id: morocco-2027:evidence:budget-cost-estimates-2026-12-30
     type: Evidence
     claim: Estimativas de planejamento para as nove categorias do orçamento de Marrocos, dimensionadas para duas pessoas, 18 dias e 16 noites, com contingência global de 10%.
     status: needs_reconfirmation
