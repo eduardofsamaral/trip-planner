@@ -56,7 +56,7 @@ describe("Morocco structured publication aggregate", () => {
     });
     expect(meknesEditorial?.subject_refs).toEqual([
       { scope: "shared", type: "Place", id: "place:city:meknes" },
-      { scope: "trip", type: "Excursion", id: "morocco-2027:excursion:meknes" },
+      { scope: "trip", type: "Activity", id: "morocco-2027:activity:day-12" },
     ]);
     const volubilisEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-volubilis");
     expect(volubilisEditorial).toMatchObject({
@@ -66,7 +66,7 @@ describe("Morocco structured publication aggregate", () => {
     });
     expect(volubilisEditorial?.subject_refs).toEqual([
       { scope: "shared", type: "Place", id: "place:other:volubilis" },
-      { scope: "trip", type: "Excursion", id: "morocco-2027:excursion:volubilis" },
+      { scope: "trip", type: "Activity", id: "morocco-2027:activity:day-12" },
     ]);
     expect(records.filter((record) => record.type === "Excursion")).toHaveLength(2);
     const attractionEditorials = records.filter((record) => record.type === "AttractionEditorial");
