@@ -123,13 +123,9 @@ const circuitEditorialItems = editorialItems.filter(
 const excursionCardItems = dayTrips.map((group) => {
   const base = bases.find((candidate) => candidate.id === group.parentGroupId);
   const basePlaceId = base?.places[0]?.id ?? "";
-  const activityIds = dayPlans
-    .filter((day) => day.base?.id === basePlaceId && day.kind === "excursion")
-    .flatMap((day) =>
-      day.entries
-        .filter((entry) => entry.kind === "activity" && entry.activityType === "excursion")
-        .map((entry) => entry.id),
-    );
+  const activityIds = domainRecords
+    .filter((record) => record.type === "Activity" && record.activity_type === "excursion")
+    .map((record) => record.id);
   const destinations = group.places.map((place) => ({
     id: place.id,
     name: place.name,
