@@ -186,6 +186,21 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
   });
 
+  test("renders canonical incomplete budget summary without treating the legacy range as a total", async ({ page }) => {
+    await openMoroccoPreview(page);
+    const budget = page.getByTestId("trip-budget-summary");
+    await expect(budget).toBeVisible();
+    await expect(budget).toHaveAttribute("data-budget-status", "incomplete");
+    await expect(budget.getByTestId("trip-budget-summary-total")).toHaveText("Não consolidado");
+    await expect(budget).toContainText("2 pessoas");
+    await expect(budget).toContainText("18 dias e 16 noites");
+    await expect(budget).toContainText("contingência de 10%");
+    await expect(budget.locator('[data-budget-category="attractions"]')).toBeVisible();
+    await expect(budget.locator('[data-budget-category="international_airfare"]')).toContainText("A cotar");
+    await expect(page.getByTestId("legacy-budget-reference")).toContainText("R$ 31.600–41.500");
+    await expect(page.getByTestId("budget-items").locator("li")).toHaveCount(12);
+  });
+
   test("page sections, gallery, pending migration and content hygiene", async ({ page }) => {
     await openMoroccoPreview(page);
       await expect(page.locator('.trip-city-section:not(#city-base-panel-atlas-sahara) > .trip-city-chapter')).toHaveCount(4);
@@ -203,7 +218,8 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
       await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
 
-      await expect(page.getByRole("heading", { name: "Orçamento e ingressos estruturados" })).toBeVisible();
+      await expect(page.getByRole("heading", { name: "Orçamento" })).toBeVisible();
+      await expect(page.getByRole("heading", { name: "Itens de orçamento pesquisados" })).toBeVisible();
 
       const bodyText = await page.locator("body").innerText();
       expect(bodyText).not.toContain("Gastronomia egípcia");
