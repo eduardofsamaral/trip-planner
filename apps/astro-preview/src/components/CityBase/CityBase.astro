@@ -3,6 +3,7 @@ import EditorialSections from "../EditorialSections.astro";
 import RegionSection from "../RegionSection/RegionSection.astro";
 import ExcursionCards from "../ExcursionCards/ExcursionCards.astro";
 import TransportComparison from "../TransportComparison/TransportComparison.astro";
+import { composeCityBaseLocalTransport } from "../../lib/city-base-local-transport.js";
 import type {
   EditorialRecord,
   RegionEditorial,
@@ -74,42 +75,7 @@ const gastronomy = itemsOf("FoodEditorial");
 const restaurants = itemsOf("RestaurantEditorial");
 const accommodation = itemsOf("StayEditorial");
 const localTransportRecords = itemsOf("LocalTransportEditorial");
-const transportStatusRank: Record<string, number> = {
-  preferred: 0,
-  reference: 1,
-  alternative: 2,
-  conditional: 3,
-  unconfirmed: 4,
-  not_recommended: 5,
-  not_approved: 6,
-};
-const localTransport = localTransportRecords
-  .filter((item) => item.subject_refs.some((ref) => ref.id === base.id))
-  .flatMap((record) => record.options)
-  .map((option, index) => ({ option, index }))
-  .sort(
-    (a, b) =>
-      (transportStatusRank[String(a.option.status)] ?? 99) -
-        (transportStatusRank[String(b.option.status)] ?? 99) || a.index - b.index,
-  )
-  .map(({ option }) => ({
-    id: option.id,
-    mode: option.mode,
-    status: option.status,
-    label: option.label,
-    whenToUse: option.when_to_use,
-    description: option.description,
-    ...(typeof option.duration === "string" ? { duration: option.duration } : {}),
-    ...(typeof option.cost === "string" ? { cost: option.cost } : {}),
-    ...(typeof option.currency === "string" ? { currency: option.currency } : {}),
-    ...(typeof option.cost_scope === "string" ? { costScope: option.cost_scope } : {}),
-    ...(typeof option.comfort === "string" ? { comfort: option.comfort } : {}),
-    ...(typeof option.frequency === "string" ? { frequency: option.frequency } : {}),
-    ...(typeof option.connection_risk === "string"
-      ? { connectionRisk: option.connection_risk }
-      : {}),
-    ...(typeof option.limitations === "string" ? { limitations: option.limitations } : {}),
-  }));
+const localTransport = composeCityBaseLocalTransport(localTransportRecords, base.id);
 const sectionFor = (id: string) => sections.filter((section) => section.id === id);
 ---
 
