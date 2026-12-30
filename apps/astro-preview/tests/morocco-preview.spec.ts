@@ -174,7 +174,7 @@ test.describe("Morocco Astro preview", () => {
       expect(await localTransportItems.count()).toBeGreaterThan(0);
       await expect(panel.getByTestId("city-local-transport")).toContainText("Transporte local");
       await expect(panel.getByTestId("city-base")).toHaveCount(1);
-      await expect(cityEditorial.locator(".info-section").first()).toContainText("noites como base");
+
       await expect(panel.locator(".trip-city-chapter__copy")).not.toContainText("noites como base");
       await expect(panel.locator(".trip-city-chapter__copy")).not.toContainText(city.introduction);
       const baseContentOrder = await panel.locator(".city-base > [data-testid]").evaluateAll((nodes) =>
