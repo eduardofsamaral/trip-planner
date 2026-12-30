@@ -36,9 +36,9 @@ const mobilityLegend = (day: Props["days"][number]) =>
     }
     if (
       typeof entry.notes === "string" &&
-      /^(?:Modalidade indicada|Transporte):\\s*/.test(entry.notes)
+      /^(?:Modalidade indicada|Transporte):\s*/.test(entry.notes)
     ) {
-      const note = entry.notes.replace(/^(?:Modalidade indicada|Transporte):\\s*/, "").trim();
+      const note = entry.notes.replace(/^(?:Modalidade indicada|Transporte):\s*/, "").trim();
       const label = note.match(/^[^.!?]+[.!?]?/)?.[0]?.trim() ?? note;
       return label ? [label.charAt(0).toLocaleUpperCase("pt-BR") + label.slice(1)] : [];
     }
