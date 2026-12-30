@@ -6,21 +6,24 @@ interface CircuitPlace {
   id: string;
   name: string;
 }
-interface EditorialItem {
-  subject_refs?: Array<{ type: string; id: string }>;
-}
 interface Props {
   id: string;
   title: string;
   durationLabel?: string;
   places: CircuitPlace[];
   basePlaceIds: string[];
-  editorialItems: EditorialItem[];
+  editorialItems: Array<Record<string, any>>;
   editorialPlaceIdsByStop: Record<string, string[]>;
   domainRecords: Array<Record<string, any>>;
   media: Array<Record<string, any>>;
   budgetItems: Array<Record<string, any>>;
-  sections: Array<Record<string, any>>;
+  sections: Array<{
+    id: string;
+    title: string;
+    sequence: number;
+    content_type: string;
+    units: Array<{ reference?: { scope: string; type: string; id: string } }>;
+  }>;
 }
 const {
   id,
@@ -40,7 +43,9 @@ const routeStops = places.filter((place) => !baseIds.has(place.id));
 const editorialForPlace = (placeId: string) => {
   const associatedPlaceIds = new Set(editorialPlaceIdsByStop[placeId] ?? [placeId]);
   return editorialItems.filter((item) =>
-    (item.subject_refs ?? []).some((ref) => ref.type === "Place" && associatedPlaceIds.has(ref.id)),
+    (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
+      (ref: { type?: string; id?: string }) => ref.type === "Place" && associatedPlaceIds.has(ref.id ?? ""),
+    ),
   );
 };
 ---
