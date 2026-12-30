@@ -203,100 +203,44 @@ records:
     alt_default: Esplanada e arquitetura da Mesquita Hassan II à beira-mar em Casablanca
   - id: morocco-2027:media-asset:route-marrakech
     type: MediaAsset
-    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Jemaa_el-Fnaa_%287160846079%29.jpg/960px-Jemaa_el-Fnaa_%287160846079%29.jpg
+    uri: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bab_Agnaou_Marrakech_1989.jpg/960px-Bab_Agnaou_Marrakech_1989.jpg
     media_type: image
-    credit: Jorge Láscar · CC BY 2.0
-    license: CC BY 2.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Jemaa_el-Fnaa_%287160846079%29.jpg
-    alt_default: Praça Jemaa el-Fna ao entardecer, com o movimento da medina de Marrakech
+    credit: JopkeB · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Bab_Agnaou_Marrakech_1989.jpg
+    alt_default: Portal monumental de Bab Agnaou, uma das portas históricas de Marrakech
   - id: morocco-2027:media-asset:route-atlas-sahara
     type: MediaAsset
-    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Atlas_Mountains_-_P4030534_%2826496166051%29.jpg/960px-Atlas_Mountains_-_P4030534_%2826496166051%29.jpg
+    uri: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/The_zigzagging_road_of_the_Dades_Gorge_in_southern_Morocco.jpg/960px-The_zigzagging_road_of_the_Dades_Gorge_in_southern_Morocco.jpg
     media_type: image
-    credit: t_y_l · CC BY-SA 2.0
-    license: CC BY-SA 2.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Atlas_Mountains_-_P4030534_(26496166051).jpg
-    alt_default: Paisagem rochosa das montanhas do Alto Atlas na passagem Tizi n'Tichka
+    credit: Nawfal Kharbach · CC BY-SA 4.0
+    license: CC BY-SA 4.0
+    source_uri: https://commons.wikimedia.org/wiki/File:The_zigzagging_road_of_the_Dades_Gorge_in_southern_Morocco.jpg
+    alt_default: Estrada sinuosa entre paredões rochosos no desfiladeiro de Dadès, no sul do Marrocos
   - id: morocco-2027:media-asset:route-fez
     type: MediaAsset
-    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Panorama_of_Street_Scene_-_Medina_%28Old_City%29_-_Fez_-_Morocco.jpg/960px-Panorama_of_Street_Scene_-_Medina_%28Old_City%29_-_Fez_-_Morocco.jpg
+    uri: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Fez_Chouara_Tannery_%2854238811661%29.jpg/960px-Fez_Chouara_Tannery_%2854238811661%29.jpg
     media_type: image
-    credit: Adam Jones, Ph.D. · CC BY-SA 3.0
-    license: CC BY-SA 3.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Panorama_of_Street_Scene_-_Medina_(Old_City)_-_Fez_-_Morocco.jpg
-    alt_default: Panorama de uma rua da medina antiga de Fez
+    credit: Jorge Franganillo · CC BY 2.0
+    license: CC BY 2.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Fez_Chouara_Tannery_(54238811661).jpg
+    alt_default: Tanques de tingimento do curtume Chouara, com trabalhador na medina de Fez
   - id: morocco-2027:media-asset:route-rabat
     type: MediaAsset
-    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Kasbah_of_the_Udayas%2C_Rabat_-_mouth_of_bouregreg.jpg/960px-Kasbah_of_the_Udayas%2C_Rabat_-_mouth_of_bouregreg.jpg
+    uri: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Ruelle_bleue%2C_Kasbah_des_Oudayas_%28Rabat%2C_Maroc%29_%2815561666480%29.jpg/960px-Ruelle_bleue%2C_Kasbah_des_Oudayas_%28Rabat%2C_Maroc%29_%2815561666480%29.jpg
     media_type: image
-    credit: Aemazy · CC BY-SA 4.0
-    license: CC BY-SA 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Kasbah_of_the_Udayas,_Rabat_-_mouth_of_bouregreg.jpg
-    alt_default: Vista do estuário do Bouregreg a partir das muralhas da Kasbah dos Oudaias, em Rabat
+    credit: Carlos ZGZ · CC0 1.0
+    license: CC0 1.0
+    source_uri: https://commons.wikimedia.org/wiki/File:Ruelle_bleue,_Kasbah_des_Oudayas_(Rabat,_Maroc)_(15561666480).jpg
+    alt_default: Beco de paredes brancas e azuis na Kasbah dos Oudaias, em Rabat
   - id: morocco-2027:media-asset:route-casablanca
     type: MediaAsset
-    uri: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Casablanca-port.jpg/960px-Casablanca-port.jpg
+    uri: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.jpg/960px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.jpg
     media_type: image
-    credit: Niels Johannes · CC BY-SA 4.0
-    license: CC BY-SA 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Casablanca-port.jpg
-    alt_default: Embarcações no porto de Casablanca
-  - id: morocco-2027:media-asset:attraction-ait-ben-haddou
-    type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Ksar_of_A%C3%AFt_Ben_Haddou.jpg?width=960
-    media_type: image
-    credit: Nawfal Kharbach
-    license: CC BY-SA 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Ksar_of_A%C3%AFt_Ben_Haddou.jpg
-    alt_default: Ksar fortificado de Aït Ben Haddou, com construções de terra na encosta do vale do Ounila
-  - id: morocco-2027:media-asset:attraction-dades-ouarzazate
-    type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Skoura_Oasis%2C_Draa-Tafilalet%2C_Morocco.jpg?width=960
-    media_type: image
-    credit: IceBerries420
-    license: CC0 1.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Skoura_Oasis,_Draa-Tafilalet,_Morocco.jpg
-    alt_default: Oásis de Skoura, na região de Ouarzazate, com palmeiras e montanhas ao fundo
-  - id: morocco-2027:media-asset:attraction-dades-valley
-    type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Monkey_Fingers_Dades_Gorge.jpg?width=960
-    media_type: image
-    credit: Elena Tatiana Chis
-    license: CC BY-SA 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Monkey_Fingers_Dades_Gorge.jpg
-    alt_default: Formações rochosas conhecidas como Monkey Fingers na Garganta do Dades, Marrocos
-  - id: morocco-2027:media-asset:attraction-todra-gorges
-    type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Todra_Gorge.jpg?width=960
-    media_type: image
-    credit: Jon Lean
-    license: CC BY-SA 2.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Todra_Gorge.jpg
-    alt_default: Paredões de arenito e passagem do rio na Garganta de Todra, perto de Tinerhir
-  - id: morocco-2027:media-asset:attraction-ziz-valley
-    type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Ziz_Valley_%2854243669083%29.jpg?width=960
-    media_type: image
-    credit: Jorge Franganillo
-    license: CC BY 2.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Ziz_Valley_(54243669083).jpg
-    alt_default: Palmeiral e relevo do Vale do Ziz em Ouled Chaker, Marrocos
-  - id: morocco-2027:media-asset:attraction-midelt
-    type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/View_of_the_City_of_Midelt.jpg?width=960
-    media_type: image
-    credit: RACHID BAYA
+    credit: RIM 75 · CC BY 4.0
     license: CC BY 4.0
-    source_uri: https://commons.wikimedia.org/wiki/File:View_of_the_City_of_Midelt.jpg
-    alt_default: Vista da cidade de Midelt com as montanhas ao fundo
-  - id: morocco-2027:media-asset:attraction-ifrane
-    type: MediaAsset
-    uri: https://commons.wikimedia.org/wiki/Special:FilePath/Ifrane_city_center.jpg?width=960
-    media_type: image
-    credit: Mounir Neddi
-    license: CC0 1.0
-    source_uri: https://commons.wikimedia.org/wiki/File:Ifrane_city_center.jpg
-    alt_default: Centro urbano de Ifrane com praça arborizada e edifícios de telhados inclinados
+    source_uri: https://commons.wikimedia.org/wiki/File:مسجد_الحسن_الثاني.jpg
+    alt_default: Mesquita Hassan II junto ao Atlântico durante o crepúsculo, em Casablanca
   - id: morocco-2027:media-usage:attraction-madraca-ben-youssef
     type: MediaUsage
     asset:
@@ -662,7 +606,7 @@ records:
       id: morocco-2027:visit-group:marrakech
     role: thumbnail
     position: 30
-    alt: Praça Jemaa el-Fna ao entardecer, com o movimento da medina de Marrakech
+    alt: Portal monumental de Bab Agnaou, uma das portas históricas de Marrakech
     visibility: public
   - id: morocco-2027:media-usage:route-atlas-sahara
     type: MediaUsage
@@ -676,7 +620,7 @@ records:
       id: morocco-2027:visit-group:atlas-sahara
     role: thumbnail
     position: 31
-    alt: Paisagem rochosa das montanhas do Alto Atlas na passagem Tizi n'Tichka
+    alt: Estrada sinuosa entre paredões rochosos no desfiladeiro de Dadès, no sul do Marrocos
     visibility: public
   - id: morocco-2027:media-usage:route-fez
     type: MediaUsage
@@ -690,7 +634,7 @@ records:
       id: morocco-2027:visit-group:fez
     role: thumbnail
     position: 32
-    alt: Panorama de uma rua da medina antiga de Fez
+    alt: Tanques de tingimento do curtume Chouara, com trabalhador na medina de Fez
     visibility: public
   - id: morocco-2027:media-usage:route-rabat
     type: MediaUsage
@@ -704,7 +648,7 @@ records:
       id: morocco-2027:visit-group:rabat
     role: thumbnail
     position: 33
-    alt: Vista do estuário do Bouregreg a partir das muralhas da Kasbah dos Oudaias, em Rabat
+    alt: Beco de paredes brancas e azuis na Kasbah dos Oudaias, em Rabat
     visibility: public
   - id: morocco-2027:media-usage:route-casablanca
     type: MediaUsage
@@ -718,7 +662,7 @@ records:
       id: morocco-2027:visit-group:casablanca
     role: thumbnail
     position: 34
-    alt: Embarcações no porto de Casablanca
+    alt: Mesquita Hassan II junto ao Atlântico durante o crepúsculo, em Casablanca
     visibility: public
   - id: morocco-2027:media-usage:attraction-ait-ben-haddou
     type: MediaUsage
