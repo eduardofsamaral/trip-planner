@@ -605,3 +605,49 @@ Nenhuma perda foi classificada automaticamente como defeito funcional; algumas e
 ### 18.6 Vertical slice proposta
 
 A primeira vertical slice recomendada é **Place → PublicationPlace → view model de cidade-base**, por ser dependência comum de VisitGroup, RouteStage, DayPlan e Excursion. Deve introduzir tipos canônicos discriminados, resolução estrita scope/type/id, view model explícito, props estritas em CityBase e testes positivos/negativos de referência e preservação. Comparar Egito e Marrocos sem migrar registros editoriais. Esta proposta ainda não foi implementada.
+
+
+## 19. Gate de entrada da vertical slice Place → CityBase
+
+**Fontes normativas consultadas na main** (commit `b8f7779c9e6d6e998a2493a827cbe39604893423161aaac2cbbceeef00ae3d82`):
+- `docs/Protocolo_Obrigatorio_de_Execucao_das_Skills.md`, v1.1, blob `668c97b252c40934c4a86562b3d7ee24187c30352bb4a72c888258ed0211ede5`: seções 1–7, especialmente consulta de consumidores e critérios prévios.
+- `docs/Skill_Apresentacao_Editorial_de_Roteiros.md`, v6.32, blob `42ba93dba2ee8108c25f12cabe44719ee37a122cd121a310871b205f69e33c2b`: Publication Plan governa seleção/ordem/visibilidade; componentes não reinterpretam Markdown.
+- `docs/Contrato_Template_Editorial_Astro.md`, v2.1, blob `5dc346504eaf6a986f126a73e26a794236b9d2bdf1410011db3d02d7ebdfa4e5`: composição compartilhada e fronteiras do template.
+- `docs/Contratos_Semanticos_Componentes.md`, v3.2, blob `ac99ce0988c0524693f9cd3c0c5b5d9fbf37caec78749f00907fd179f3165ada`: campos semânticos, referências tipadas e ausência de fallbacks entre campos distintos.
+- `docs/Skill_Sistema_de_Design.md`, v3.6, blob `10f7b904390d9ba5cbaa557ba7f85e416c15d608077b050ad00c6581eba06650`: componentes de domínio mantêm interpretação; CSS fica no arquivo correspondente; validar todos os consumidores.
+- `docs/Design_Tokens.md`, v3.8, blob `ac7d5ac4e3503805c96ce1bc319df2a065971fe87a710f279ff65236086df13e`: consumir tokens semânticos existentes, sem criar tokens para geometria isolada.
+- `docs/Catalogo_de_Componentes.md`, v4.11, blob `566fcaba1fe363e4b6c2c927728525a52be29c59c497e232a38919c1421807a3`: taxonomia e contratos de componentes.
+- `docs/Avaliacao_Biblioteca_Componentes.md`, blob `dfce5878e1cdcd41a7368a8e2d8b2be71064a39ce338452226f693af34bca6c1`: separar tokens, componentes visuais, componentes de domínio e padrões.
+- `docs/Arquitetura_Dados_e_Migracao_Astro.md`, blob `1ce1e58b7516a0da069408db55b6242a0a58458be612347f0953def7e813307b`: propriedade canônica e separação domínio/editorial/apresentação.
+
+### 19.1 Evidência de implementação e consumidores
+
+- `packages/domain/schemas/domain/place.schema.json` exige `id`, `type: Place`, `name` e `place_type`; `coordinates`, `parent`, `country_code`, `timezone`, `address` e `postal_code` são opcionais.
+- `PublicationPlace` atualmente projeta somente `id`, `name`, `placeType`, `countryCode`, `parentId` e `coordinates`. Não é um tipo canônico completo de Place.
+- `toPlace` aplica fallback `name ?? id`. Como o schema exige nome, esse fallback deve ser removido ou substituído por falha explícita no adapter; não criar fallback de apresentação para ocultar dados inválidos.
+- `resolvePlace` usa chave composta scope/type/id, mas `validateReferences` valida primeiro por scope/id e só depois compara type. A chave composta da composição é mais estrita; a validação de referências deve ser alinhada em etapa própria, com testes para colisões e type mismatch.
+- `CityBase.astro` recebe `base` e várias coleções como tipos locais/genéricos. Também filtra famílias editoriais, resolve transporte local por subject_refs, ordena opções por status e projeta campos de transporte em strings. Isso ultrapassa a responsabilidade de renderização.
+- O arquivo `apps/astro-preview/src/pages/marrocos/index.astro` é o único consumidor direto de `CityBase` encontrado na árvore Astro consultada. Ele constrói props de regiões com `String(...)` e casts locais e fornece arrays genéricos de domínio/mídia/orçamento.
+- A página `apps/astro-preview/src/pages/egito/index.astro` não consome `CityBase`; portanto, uma alteração isolada em CityBase não comprovaria paridade Egito/Marrocos nem resolveria a duplicação de composição das cidades-base.
+- O schema Place e o PublicationPlace são conhecidos, mas o view model necessário à página precisa refletir as necessidades reais de ambos os pilotos. Não se deve ampliar PublicationPlace com todos os campos do schema sem evidência de uso.
+
+### 19.2 Decisão de escopo antes de codificar
+
+A proposta anterior de vertical slice precisa ser refinada. A primeira implementação deve separar dois resultados:
+1. **Adapter de Place/VisitGroup**, responsável por resolver identidade e projetar somente os dados necessários à identidade/cabeçalho de cidade-base.
+2. **Adapter de CityBase editorial**, responsável por compor coleções e transporte local a partir do Publication Plan e referências tipadas, sem regras de seleção ou ordenação dentro do Astro component.
+
+O primeiro slice pode substituir o caminho de Marrocos, mas a validação de paridade deve comparar explicitamente a composição equivalente de Egito, que atualmente usa outro componente/caminho. Não declarar componente compartilhado universal até que o consumidor Egito seja mapeado e uma migração coordenada seja aprovada.
+
+### 19.3 Critérios de aceitação prévios
+
+- Adapter rejeita Place sem name/place_type; não usa ID como nome.
+- Referências são resolvidas por scope + type + id; IDs coincidentes em escopos diferentes não cruzam.
+- View model de cidade-base tem interface própria e campos mínimos comprovados por consumidores.
+- Seleção, ordenação e associação de LocalTransportEditorial acontecem fora do componente visual; a ordem de publicação respeita Publication Plan e a ordenação de status respeita o contrato semântico de transporte local.
+- CityBase recebe props específicas, sem `Record<string, any>` e sem casts locais para contornar schema.
+- Testes incluem dados válidos, referências ausentes/incompatíveis, colisões de ID, ausência de campos obrigatórios e preservação de conteúdo.
+- Playwright compara a renderização de Marrocos antes/depois e registra explicitamente que Egito permanece em seu renderer atual até a etapa de paridade coordenada.
+- Nenhum dado editorial, Publication Plan, schema ou decisão de viagem é alterado neste slice.
+
+**Status:** gate documental concluído; implementação ainda não iniciada. O consumidor único e a diferença de caminho entre os pilotos tornam inseguro tratar CityBase como componente universal nesta etapa.
