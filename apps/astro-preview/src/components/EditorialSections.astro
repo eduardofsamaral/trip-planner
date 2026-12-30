@@ -5,6 +5,12 @@ import Food from "./Food/Food.astro";
 import Restaurant from "./Restaurant/Restaurant.astro";
 import StaySection from "./StaySection/StaySection.astro";
 import { composeEditorialGroups } from "../lib/editorial-groups.js";
+import {
+  resolveAreaName,
+  resolveFoodExperience,
+  resolveRelatedDomainRecord,
+  type EditorialLookupRecord,
+} from "../lib/editorial-domain-adapters.js";
 
 interface Props {
   items: Array<Record<string, any>>;
@@ -150,52 +156,13 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
     ([key, value]) => !excluded.includes(key) && plainLines(value).length > 0,
   );
 
-const subjectRefsFor = (item: Record<string, any>) =>
-  Array.isArray(item.subject_refs)
-    ? item.subject_refs
-    : Array.isArray(item.subjectRefs)
-      ? item.subjectRefs
-      : [];
-
-const domainRecordFor = (reference: Record<string, any> | undefined) => {
-  if (!reference || typeof reference.id !== "string") return undefined;
-  const matches = domainRecords.filter(
-    (record) =>
-      record.id === reference.id &&
-      (!reference.type || record.type === reference.type) &&
-      (!reference.scope || !record.scope || record.scope === reference.scope),
-  );
-  if (matches.length === 1) return matches[0];
-  const byId = domainRecords.filter((record) => record.id === reference.id);
-  return byId.length === 1 ? byId[0] : undefined;
-};
-
-const uniqueDomainRecordByName = (item: Record<string, any>, type: string) => {
-  const matches = domainRecords.filter(
-    (record) =>
-      record.type === type && typeof record.name === "string" && record.name === item.title,
-  );
-  return matches.length === 1 ? matches[0] : undefined;
-};
-
+const lookupRecords = domainRecords as EditorialLookupRecord[];
+const lookupItem = (item: Record<string, any>) => item as EditorialLookupRecord;
 const foodExperienceFor = (item: Record<string, any>) =>
-  domainRecordFor(
-    subjectRefsFor(item).find(
-      (reference: Record<string, any>) => reference.type === "FoodExperience",
-    ),
-  ) ?? uniqueDomainRecordByName(item, "FoodExperience");
-
+  resolveFoodExperience(lookupItem(item), lookupRecords);
 const relatedDomainRecordFor = (item: Record<string, any>, type: string) =>
-  domainRecordFor(
-    subjectRefsFor(item).find((reference: Record<string, any>) => reference.type === type),
-  ) ?? uniqueDomainRecordByName(item, type);
-
-const areaNameFor = (item: Record<string, any>) => {
-  const entity = relatedDomainRecordFor(item, "Restaurant");
-  const area = entity?.area;
-  if (!area || typeof area !== "object") return undefined;
-  return domainRecordFor(area as Record<string, any>)?.name;
-};
+  resolveRelatedDomainRecord(lookupItem(item), type, lookupRecords);
+const areaNameFor = (item: Record<string, any>) => resolveAreaName(lookupItem(item), lookupRecords);
 
 const foodCategoryFor = (item: Record<string, any>) =>
   foodExperienceFor(item)?.category ?? item.category;
