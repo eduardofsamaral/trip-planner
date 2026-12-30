@@ -154,3 +154,29 @@ Este documento registra inventário inicial baseado em main, não conclusão da 
 
 ### 10.3 Limites desta evidência
 Esta inspeção confirma pontos concretos, mas ainda não comprova que todos os registros validam, que todas as referências resolvem, nem que os dois loaders publicam cobertura equivalente. Não foram executados comandos de teste/build nesta etapa; nenhuma alteração de schema/dado foi feita.
+
+
+## 11. Inventário dos schemas de domínio — cobertura estrutural
+
+A árvore da main foi enumerada e os schemas abaixo foram inspecionados em grupos. Este inventário registra famílias e relações principais; ainda não equivale à comparação campo a campo dos registros reais.
+
+| Família | Schemas identificados | Foco da próxima comparação |
+|---|---|---|
+| Agrupamentos e itinerário | `visit-group`, `route-stage`, `day-plan`, `activity`, `excursion` | Tipos de agrupamento, continuidade, sequência, base de origem, referências e exceções |
+| Lugares e mobilidade | `place`, `transport-leg`, `transit-connection`, `transport-option-group`, `editorial-local-transport` | Referências Place/VisitGroup, modos, duração, custo, estado e evidências |
+| Editorial de cidade e experiências | `editorial-city`, `editorial-attraction`, `editorial-food`, `editorial-restaurant`, `editorial-stay`, `editorial-region`, `editorial-content`, `food-experience`, `narrative-block` | Subject refs, conteúdo obrigatório/opcional, seções livres/fechadas e distribuição entre conceitos |
+| Orçamento e sazonalidade | `trip-budget-summary`, `budget-item`, `seasonal-comparison` | Escopo de custo, moeda, totais, contingência, evidências e duração |
+| Preparação e governança | `visa-requirement`, `emergency-contact`, `decision`, `evidence` | Estados, proveniência, verificação temporal, fontes e decisões |
+| Mídia | `media-asset`, `media-usage` | Separação asset/uso, papel, posição, visibilidade, alt, crédito e licença |
+
+Os schemas editoriais compartilham campos como `id`, `type`, `title`, `summary`, `subject_refs`, `media_refs` e `evidence_refs`, mas não todos os campos são obrigatórios nem os tipos de referência são iguais. `editorial-content.schema.json` usa `oneOf` para as famílias editoriais. `additionalProperties: false` é aplicado amplamente, mas `CityEditorial.sections.local_transport` continua permitindo strings, criando sobreposição semântica com `LocalTransportEditorial`.
+
+Outros pontos a validar:
+- `LocalTransportEditorial` exige opções, status, limitações e referências de evidência; o modo ainda é string livre, enquanto outros schemas usam enums fechados.
+- `RegionEditorial` torna obrigatórios vários campos descritivos e de comparação; verificar se todos os registros dos dois pilotos conseguem representar ausência legítima sem conteúdo artificial.
+- `NarrativeBlock` exige fontes, data de verificação, status e reconfirmação, enquanto `Evidence` usa estrutura própria de claim/source/status. Verificar se os vínculos e responsabilidades estão coerentes.
+- `MediaAsset` guarda crédito/licença/source URI e `MediaUsage` guarda papel/posição/alt/visibilidade; a auditoria dos registros deve garantir que a projeção não perca os metadados.
+- `TripManifest` e `PublicationPlan` aceitam versões semânticas por padrão, sem política explícita de compatibilidade/precedência entre versões.
+
+### Limitação
+Os 30 schemas de domínio foram enumerados e os principais contratos estruturais foram inspecionados, mas ainda faltam extração sistemática de todos os campos/enums/required/refs para a matriz, validação dos registros completos e comparação com os tipos TypeScript. Não se considera o inventário de conformidade concluído.
