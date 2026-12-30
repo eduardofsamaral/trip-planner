@@ -62,8 +62,9 @@ function fixtureDataset(): DomainDataset {
         { scope: "trip", type: "BudgetItem", id: "budget:local" },
         { scope: "trip", type: "BudgetItem", id: "budget:visa" },
       ], optional_item_refs: [{ scope: "trip", type: "BudgetItem", id: "budget:optional-ticket" }], missing_categories: ["international_airfare"], exchange_rates: [{ from_currency: "USD", to_currency: "BRL", rate: 5.65, observed_at: "2026-12-27T00:00:00Z", evidence_ref: { scope: "trip", type: "Evidence", id: "fx:usd-brl" } }] },
-      { scope: "trip", id: "editorial:city", type: "CityEditorial", title: "Destino", subject_refs: [{ scope: "shared", type: "Place", id: "place:city:destination" }] },
+      { scope: "trip", id: "editorial:city", type: "CityEditorial", title: "Destino", about: "Contexto editorial da cidade.", subject_refs: [{ scope: "shared", type: "Place", id: "place:city:destination" }] },
     ],
+    editorialRecords: [{ scope: "trip", id: "editorial:city", type: "CityEditorial", title: "Destino", about: "Contexto editorial da cidade.", subject_refs: [{ scope: "shared", type: "Place", id: "place:city:destination" }] }],
   };
 }
 
@@ -263,10 +264,11 @@ describe("composePublicationDocument", () => {
       verification_date: "2026-12-28",
       source_status: "current",
       reconfirmation: "Reconfirmar antes da visita.",
-    };
+    } satisfies import("../src/editorial-records.js").NarrativeBlock;
     const dataset: DomainDataset = {
       ...baseDataset,
       records: [...baseDataset.records, narrative],
+      editorialRecords: [...(baseDataset.editorialRecords ?? []), narrative],
     };
     const basePlan = plan();
     const publicationPlan = plan({
