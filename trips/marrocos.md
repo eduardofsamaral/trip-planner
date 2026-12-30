@@ -19,7 +19,7 @@ summary: "Marrakech, travessia do Atlas e Saara, Fez, Rabat e Casablanca em uma 
 editorial_title: "Marrocos"
 editorial_subtitle: "Entre o Atlas, as medinas e as dunas do Saara"
 editorial_summary: >-
-  Marrakech, a travessia de cinco dias pelo Alto Atlas e Saara, Fez, Rabat e Casablanca em uma rota contínua. Essaouira e Chefchaouen permanecem extensões opcionais, fora do percurso-base.
+  Uma jornada pelo Marrocos que combina a atmosfera vibrante de Marrakech, as paisagens monumentais do Alto Atlas e a imensidão do Saara, antes de seguir pelas antigas cidades imperiais de Fez e Rabat até a cosmopolita Casablanca. Ao longo do percurso, arquitetura, história, tradições e cenários contrastantes revelam diferentes facetas do país, em uma viagem que conecta montanhas, deserto e cidades marcadas por séculos de cultura.
 status_label: "Roteiro principal definido · operador e reservas pendentes"
 budget_note: "Estimativa preliminar de R$ 31.600–41.500 para duas pessoas, com contingência de 10%; padrão superior do circuito a confirmar."
 transport_summary:

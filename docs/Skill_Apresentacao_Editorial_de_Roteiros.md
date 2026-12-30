@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.29
+**Versão:** 6.30
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -22,6 +22,27 @@ Durante a migração:
 - os marcadores existentes continuam intactos enquanto o Jekyll publicado depender deles. Não removê-los durante a migração do conteúdo.
 
 As seções desta Skill que descrevem includes, Liquid, HTML híbrido e marcadores são regras de manutenção do site legado, não a arquitetura-alvo. Em caso de conflito, prevalecem o Contrato Editorial atualizado e a [ADR de Publicação Estruturada](./ADR_Publicacao_Estruturada_Independente_do_Markdown.md).
+
+## Abertura Astro: fonte canônica e prevenção de conteúdo hardcoded
+
+Na publicação Astro, título, subtítulo e síntese da abertura pertencem ao `TripManifest`, não ao arquivo de página, ao Markdown legado nem a um cast local criado no consumidor. A fonte canônica é `data/trips/<slug>/manifest.yaml`; os campos são `title`, `subtitle` e `summary`, conforme `packages/domain/schemas/trip-manifest.schema.json` e a interface `TripManifest` em `packages/domain/src/semantic-validation.ts`.
+
+Fluxo obrigatório:
+1. Declarar ou revisar `title`, `subtitle` e `summary` no manifesto estruturado da viagem. `subtitle` e `summary` são opcionais no schema; se a abertura exigir um deles, preencher a fonte canônica, não criar fallback editorial hardcoded.
+2. O `loadTripDataset` valida o manifesto; `composePublicationDocument` projeta os campos em `document.trip`. O loader da viagem deve preservar esse fluxo e não ler `trips/*.md` para obter conteúdo da abertura.
+3. A página Astro consome diretamente `trip.title`, `trip.subtitle` e `trip.summary`. Não duplicar a redação em JSX/HTML, constantes locais, props default ou componentes específicos do destino.
+4. O Markdown legado pode continuar contendo conteúdo equivalente enquanto o site legado depender dele, mas não é a fonte do renderer Astro. Registrar a distinção na PR e evitar sincronização manual como mecanismo de publicação.
+5. Ao migrar ou alterar a abertura, verificar Egito e Marrocos como casos de paridade, sem inferir que um deles define exceção para os demais roteiros.
+
+Critérios de revisão e teste:
+- confirmar que o manifesto contém os campos editoriais usados e passa pelo schema vigente;
+- confirmar que `TripManifest` e `PublicationDocument.trip` tipam os campos sem casts ad hoc;
+- confirmar que a página não contém a redação do resumo/subtítulo e lê os campos projetados;
+- testar o conteúdo renderizado para os dois roteiros, incluindo ausência de campo opcional quando aplicável;
+- falhar a validação quando uma abertura Astro reintroduzir texto editorial duplicado fora do manifesto;
+- não alterar o schema para tornar obrigatórios campos que o domínio mantém opcionais, nem inventar um segundo registro editorial para substituir o manifesto.
+
+Qualquer mudança no contrato de propriedade desses campos deve atualizar, na mesma PR, schema, tipos, composição, loaders, páginas, testes e esta Skill. A alteração de redação isolada atualiza o manifesto e os testes de conteúdo; não exige mudança de schema.
 
 ## Contrato universal — aplicação obrigatória em todos os roteiros
 

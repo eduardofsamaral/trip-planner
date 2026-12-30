@@ -411,11 +411,8 @@ const cultureSafetyTopics = domainRecords
     <Fragment slot="opening-copy">
       <p class="trip-hero__eyebrow">Atlas pessoal de viagens · Norte da África · Outono de 2027</p>
       <h1 id="trip-title">{trip.title}</h1>
-      <p class="trip-hero__subtitle">Entre o Atlas, as medinas e as dunas do Saara</p>
-      <p class="trip-hero__summary">
-        Marrakech, travessia de cinco dias pelo Alto Atlas e Saara, Fez, Rabat e Casablanca em uma
-        rota contínua. Essaouira e Chefchaouen permanecem extensões opcionais fora do percurso-base.
-      </p>
+      {trip.subtitle && <p class="trip-hero__subtitle">{trip.subtitle}</p>}
+      {trip.summary && <p class="trip-hero__summary">{trip.summary}</p>}
       <div class="trip-summary-chips" aria-label="Resumo da viagem">
         <Chip
           summaryKind="period"

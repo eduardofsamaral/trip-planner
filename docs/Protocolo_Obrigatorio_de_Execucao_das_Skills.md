@@ -6,7 +6,7 @@ permalink: /metodo/protocolo-obrigatorio-skills/
 
 # Protocolo Obrigatório de Execução das Skills
 
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Escopo:** toda tarefa que analise, planeje, edite, migre, corrija, teste ou publique conteúdo, componentes, estilos, dados ou documentação do Planejador de Viagens.
 
 ## 1. Regra de bloqueio
@@ -89,6 +89,18 @@ Testes obsoletos devem ser corrigidos, com justificativa. Não degradar o conte�
 - Quando alterar componentes compartilhados, revisar todos os consumidores reais e contratos de entrada.
 - Quando alterar conteúdo de viagem, atualizar o Atlas somente se houver impacto em índice, estado, agrupamento, duração ou decisão transversal.
 - Não misturar correções independentes em uma PR apenas para reduzir o número de PRs.
+
+### Gate específico para abertura Astro
+
+Quando a alteração afetar a abertura de uma página Astro, incluir obrigatoriamente no mapa de causa-raiz e nos critérios de aceitação:
+- campo e registro canônico responsáveis por título, subtítulo e resumo;
+- schema e tipo que validam esses campos;
+- caminho de dados completo: manifesto → `loadTripDataset` → `composePublicationDocument` → loader da viagem → página/componente;
+- confirmação de que o consumidor não contém cópia editorial, fallback textual específico do destino ou cast local para contornar o contrato;
+- teste estrutural que detecte regressão para texto hardcoded e teste de renderização que confirme a saída derivada do manifesto;
+- verificação de paridade em todos os roteiros Astro ativos afetados pelo componente/contrato compartilhado, no mínimo Egito e Marrocos quando ambos estiverem publicados pelo mesmo template.
+
+Não considerar alinhamento visual ou igualdade de redação entre Markdown e Astro como prova de fonte canônica. Se o campo não existir, consultar primeiro schema, tipo, composição e manifesto; não criar propriedade por suposição. Se o fluxo atual não projetar o campo, corrigir a camada responsável em vez de adicionar conteúdo à página.
 
 ## 7. Validação final obrigatória
 
