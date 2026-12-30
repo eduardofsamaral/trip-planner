@@ -404,3 +404,80 @@ A validação também fiscaliza IDs e sequências duplicados, referências repet
 ### 15.4 Limitações remanescentes
 
 Esta execução comprova a integridade referencial segundo o conjunto de campos que `validateDomain` reconhece como referências tipadas e a cobertura semântica segundo as regras atuais de `validatePublicationPlan`. Não comprova equivalência completa entre JSON Schemas e tipos TypeScript, nem que todos os tipos de referência possíveis estejam declarados corretamente nos schemas. A auditoria de matriz schema × tipo × consumidor, a validação de todos os ramos com fixtures positivas/negativas e a confirmação da proteção efetiva da branch permanecem pendentes.
+
+
+## 16. Matriz schema × TypeScript × consumidores — inventário estrutural
+
+**Referência de código:** branch `architecture/domain-presentation-audit`, head `c4dd7d5a19a62d911b4285e62f5b456e6e53286f80bf1518ee033dcf0ed8d827`. A branch `main` foi consultada novamente e permanece em `b8f7779c9e6d6e998a2493a827cbe39604893423161aaac2cbbceeef00ae3d82`.
+
+### 16.1 Resultado do inventário
+
+Foram inventariados os 30 arquivos de `packages/domain/schemas/domain/`. O resultado distingue o schema editorial agregador dos schemas de registros. A coluna TypeScript descreve o contrato canônico disponível na fronteira do loader, não apenas interfaces de projeção de publicação.
+
+| Schema | Campos obrigatórios principais | Enum/vocabulário explícito | Representação TypeScript canônica no loader |
+|---|---|---|---|
+| activity | id, type, title, activity_type | activity_type, certainty | DomainRecord genérico |
+| budget-item | id, type, label, amount_min, amount_max, currency, cost_scope, certainty | cost_scope, certainty, booking_status | DomainRecord genérico |
+| day-plan | id, type, day_number, entries | kind | DomainRecord genérico; projeção PublicationDayPlan posterior |
+| decision | id, type, subject, decision, decided_at | status | DomainRecord genérico |
+| editorial-attraction | id, type, title, subject_refs | classification | DomainRecord genérico |
+| editorial-city | id, type, title, subject_refs, about | — | DomainRecord genérico |
+| editorial-content | schema de composição com oneOf | discriminador por tipo | Não é registro; não requer interface de entidade |
+| editorial-food | id, type, title, subject_refs | — | DomainRecord genérico |
+| editorial-local-transport | id, type, title, subject_refs, options, evidence_refs | vocabulário interno de options | DomainRecord genérico |
+| editorial-region | id, type, title, subject_refs, area, profile, summary, role, access, convenience, tradeoff, evidence_refs | role | DomainRecord genérico |
+| editorial-restaurant | id, type, title, subject_refs | classification | DomainRecord genérico |
+| editorial-stay | id, type, title, subject_refs | classification | DomainRecord genérico |
+| emergency-contact | id, type, service_type, name, contact_kind, channels, jurisdiction | service_type, contact_kind | DomainRecord genérico |
+| evidence | id, type, claim, status, sources | status, certainty | DomainRecord genérico |
+| excursion | id, type, title, departure_base, destinations, transport_mode | transport_mode, exception_code, certainty | DomainRecord genérico; projeção parcial PublicationExcursionEntry |
+| food-experience | id, type, name, category | meal_period, category | DomainRecord genérico |
+| media-asset | id, type, uri, media_type | media_type | DomainRecord genérico |
+| media-usage | id, type, asset, role | role, visibility | DomainRecord genérico; projeção PublicationMedia agrega dados do asset |
+| narrative-block | id, type, kind, title, guidance, sources, verification_date, source_status, reconfirmation | kind, safety_level, source_status | DomainRecord genérico |
+| place | id, type, name, place_type | place_type | DomainRecord genérico; projeção PublicationPlace |
+| restaurant | id, type, name, place | price_level, certainty | DomainRecord genérico |
+| route-stage | id, type, sequence, from, to | — | DomainRecord genérico; projeção PublicationRouteStage |
+| seasonal-comparison | id, type, title, comparison_scope, periods, decision, limitations, reconfirmation | estruturas internas | DomainRecord genérico |
+| stay | id, type, name, place, stay_type | stay_type, certainty, priority | DomainRecord genérico |
+| transit-connection | id, type, place, arrival_leg, departure_leg | — | DomainRecord genérico |
+| transport-leg | id, type, mode, from, to | mode, duration_scope, certainty, distance_basis, booking_status | DomainRecord genérico; projeção parcial PublicationTransportEntry |
+| transport-option-group | id, type, kind, origin, destination, comparison_date, evidence_refs, options | kind, direction | DomainRecord genérico |
+| trip-budget-summary | id, type, party_size, duration_days, duration_nights, base_currency, status, contingency_percent, included_item_refs, optional_item_refs, missing_categories | status | DomainRecord genérico |
+| visa-requirement | id, type, destination, nationality, requirement_state, visa_type, purpose, entry_count, application, evidence_refs, verification_date, reconfirmation | requirement_state, visa_type, entry_count | DomainRecord genérico |
+| visit-group | id, type, group_type, title, places | group_type, exception_justification, status_state | DomainRecord genérico; projeção PublicationVisitGroup |
+
+### 16.2 Interpretação correta da matriz
+
+1. **Não existe uma união discriminada canônica dos registros.** `DomainRecord` é a representação comum aceita pelo loader e pela validação semântica. A presença de JSON Schemas estritos não transforma essa interface em tipos TypeScript equivalentes.
+2. **Há tipos de saída, mas eles não fecham a lacuna da entrada.** `publication-composition.ts` define projeções específicas para Place, VisitGroup, RouteStage, DayPlan e entradas de dia; outras coleções continuam como `DomainRecord[]`, inclusive editorial e orçamento. As projeções são parciais e não substituem tipos canônicos por schema.
+3. **Há uma união discriminada local para entradas do dia.** `PublicationDayEntry` distingue activity, transport e excursion. Ela é um modelo de publicação derivado, não uma união completa dos 29 tipos de registros.
+4. **A enumeração editorial de `EditorialRecordType` em `publication-plan.ts` restringe famílias publicáveis, mas não descreve suas propriedades.** Não deve ser contabilizada como sincronização schema ↔ TypeScript.
+5. **O adapter semântico mantém um mapa manual type → schema e trabalha com envelopes/manifests genéricos.** Esse mapa pode divergir dos schemas disponíveis se não houver teste que percorra todos os tipos e prove correspondência bidirecional.
+
+### 16.3 Consumidores e pontos de perda de tipo
+
+| Camada/arquivo | Entrada observada | Responsabilidade atual | Risco contratual |
+|---|---|---|---|
+| `dataset-loader.ts` | YAML/Markdown como dados não confiáveis | valida envelopes e normaliza registros | converte para DomainRecord genérico após a validação |
+| `semantic-validation.ts` | DomainDataset / DomainRecord | valida referências e invariantes por type/guards | index signature e coerções permitem campos sem contrato estático |
+| `publication-composition.ts` | DomainDataset / DomainRecord | resolve referências e constrói PublicationDocument | mantém editorial e orçamento genéricos; usa helpers de coerção e fallback de nome para ID em Place |
+| `semantic-adapter.ts` | plano/envelopes genéricos | mapeia origem híbrida para registros e valida schemas | mapa manual de schemas e Record<string, unknown> |
+| `apps/astro-preview/src/lib/egypt.ts` e `morocco.ts` | PublicationDocument + dataset | carrega e compõe cada viagem | duplicação da infraestrutura de carregamento; devolve domainRecords genéricos |
+| `CityBase.astro` | `Array<Record<string, any>>` para editorial, domínio, mídia e orçamento | seleciona famílias, filtra transporte local, ordena status e projeta opções | componente executa semântica e coerção; não recebe view models estritos |
+
+### 16.4 Critérios para a próxima etapa
+
+- Criar uma matriz de tipos discriminados para todos os schemas que representam registros; excluir explicitamente `editorial-content.schema.json`, que é um schema agregador.
+- Derivar ou testar sincronização entre `type` do schema, discriminador TypeScript, campos obrigatórios, enums e referências. A matriz deve falhar quando um schema for adicionado/removido sem correspondência.
+- Manter o loader como fronteira de validação de `unknown`, mas fazê-lo retornar uma união discriminada validada, sem cast genérico como representação final.
+- Refatorar validação semântica e composição para consumir tipos específicos; guards devem estreitar tipos, não substituir a validação de schema.
+- Criar adapters explícitos de domínio para view models; preservar proveniência, evidências, créditos/licenças e estados de ausência.
+- Retirar seleção por `type`, ordenação semântica e coerções de `CityBase.astro`; essas operações devem ocorrer antes da apresentação.
+- Não iniciar migração dos registros nem remover campos/legados nesta etapa. Primeiro adicionar contratos, fixtures positivas/negativas e validar equivalência sem alterar os dados existentes.
+
+### 16.5 Evidências e limites
+
+Arquivos inspecionados diretamente: os 30 schemas em `packages/domain/schemas/domain/`; `semantic-validation.ts`; `dataset-loader.ts`; `publication-composition.ts`; `semantic-adapter.ts`; `publication-plan.ts`; `apps/astro-preview/src/lib/egypt.ts`; `apps/astro-preview/src/lib/morocco.ts`; `apps/astro-preview/src/components/CityBase/CityBase.astro`.
+
+Esta é uma matriz estrutural do contrato disponível e dos pontos de consumo identificados. Ainda não é uma matriz campo a campo de todos os schemas: propriedades aninhadas, required de subobjetos, limites numéricos, padrões, condicionais, referências e enums aninhados precisam de extração automatizada. A busca completa de consumidores por propriedade e a comparação dos adapters de todas as famílias editoriais também permanecem pendentes. Nenhum schema, tipo, registro editorial ou componente foi alterado nesta etapa.
