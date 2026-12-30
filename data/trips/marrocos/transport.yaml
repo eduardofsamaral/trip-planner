@@ -117,3 +117,72 @@ records:
           - scope: trip
             type: Evidence
             id: morocco-2027:evidence:transport-rabat-casablanca
+
+  - id: morocco-2027:transport-leg:atlas-dades
+    type: TransportLeg
+    mode: transfer
+    from: { scope: shared, type: Place, id: place:city:marrakech }
+    to: { scope: shared, type: Place, id: place:region:dades-ouarzazate }
+    segment_duration_minutes: 390
+    distance_km: 330
+    distance_basis: road
+    certainty: estimate
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: morocco-2027:evidence:route-atlas-sahara }
+  - id: morocco-2027:transport-leg:dades-merzouga
+    type: TransportLeg
+    mode: transfer
+    from: { scope: shared, type: Place, id: place:region:dades-ouarzazate }
+    to: { scope: shared, type: Place, id: place:city:merzouga }
+    segment_duration_minutes: 270
+    distance_km: 280
+    distance_basis: road
+    certainty: estimate
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: morocco-2027:evidence:route-atlas-sahara }
+  - id: morocco-2027:transport-leg:merzouga-midelt
+    type: TransportLeg
+    mode: transfer
+    from: { scope: shared, type: Place, id: place:city:merzouga }
+    to: { scope: shared, type: Place, id: place:city:midelt }
+    segment_duration_minutes: 270
+    distance_km: 270
+    distance_basis: road
+    certainty: estimate
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: morocco-2027:evidence:route-atlas-sahara }
+  - id: morocco-2027:transport-leg:midelt-fez
+    type: TransportLeg
+    mode: transfer
+    from: { scope: shared, type: Place, id: place:city:midelt }
+    to: { scope: shared, type: Place, id: place:city:fez }
+    segment_duration_minutes: 210
+    distance_km: 200
+    distance_basis: road
+    certainty: estimate
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: morocco-2027:evidence:route-atlas-sahara }
+  - id: morocco-2027:transport-leg:fez-rabat
+    type: TransportLeg
+    mode: train
+    from: { scope: shared, type: Place, id: place:city:fez }
+    to: { scope: shared, type: Place, id: place:city:rabat }
+    segment_duration_minutes: 179
+    distance_km: 231
+    distance_basis: rail
+    operator: ONCF
+    certainty: estimate
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: morocco-2027:evidence:transport-fez-rabat }
+  - id: morocco-2027:transport-leg:rabat-casablanca
+    type: TransportLeg
+    mode: train
+    from: { scope: shared, type: Place, id: place:city:rabat }
+    to: { scope: shared, type: Place, id: place:city:casablanca }
+    segment_duration_minutes: 75
+    distance_km: 90
+    distance_basis: rail
+    operator: ONCF
+    certainty: estimate
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: morocco-2027:evidence:transport-rabat-casablanca }
