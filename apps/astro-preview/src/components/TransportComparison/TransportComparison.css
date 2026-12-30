@@ -368,7 +368,6 @@
   }
 }
 
-
 .astro-transport-comparison__list {
   display: grid;
   gap: var(--ds-semantic-space-xs);

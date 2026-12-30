@@ -112,7 +112,9 @@ const modeIcons: Record<string, string> = {
     </header>
     {presentation === "list" ? (
       <ul class="astro-transport-comparison__list">
-        {items.map((item) => <li>{item}</li>)}
+        {items.map((item) => (
+          <li>{item}</li>
+        ))}
       </ul>
     ) : presentation === "cards" || presentation === "carousel" ? (
       <div
