@@ -15,14 +15,17 @@ test("Egypt and Morocco Astro openings consume canonical TripManifest copy", () 
       "utf8",
     );
 
-    expect(manifest, \`\${slug} manifest must define the canonical summary\`).toMatch(/["']?summary["']?\s*:/);
-    expect(manifest, \`\${slug} manifest must define the canonical subtitle\`).toMatch(/["']?subtitle["']?\s*:/);
-    expect(page, \`\${slug} page must render TripManifest.summary\`).toContain("{trip.summary}");
-    expect(page, \`\${slug} page must render TripManifest.subtitle\`).toContain("{trip.subtitle}");
-    expect(page, \`\${slug} page must not hardcode editorial summary copy\`).not.toContain(
+    expect(manifest, slug + " manifest must define the canonical summary").toMatch(/["']?summary["']?\s*:/);
+    expect(manifest, slug + " manifest must define the canonical subtitle").toMatch(/["']?subtitle["']?\s*:/);
+    expect(page, slug + " page must render TripManifest.summary").toContain("{trip.summary}");
+    expect(page, slug + " page must render TripManifest.subtitle").toContain("{trip.subtitle}");
+    expect(page, slug + " page must not hardcode Morocco summary copy").not.toContain(
       "Uma jornada pelo Marrocos que combina",
     );
-    expect(page, \`\${slug} page must not hardcode editorial subtitle copy\`).not.toContain(
+    expect(page, slug + " page must not hardcode Egypt summary copy").not.toContain(
+      "Das pirâmides de Gizé aos templos do Alto Egito",
+    );
+    expect(page, slug + " page must not hardcode editorial subtitle copy").not.toContain(
       "Entre as pirâmides e o Vale do Nilo",
     );
   }
