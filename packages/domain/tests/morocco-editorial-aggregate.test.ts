@@ -193,7 +193,7 @@ describe("Morocco structured publication aggregate", () => {
       description: "Uma jornada por paisagens em transformação: passagens do Alto Atlas, kasbahs de terra, vales e gargantas do sul, oásis e dunas do Saara, seguindo pelo Médio Atlas até Fez.",
       routeLabel: "Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez",
     });
-    expect(publication.media).toHaveLength(25);
+    expect(publication.media).toHaveLength(30);
     expect(publication.budgetSummary).toMatchObject({
       type: "TripBudgetSummary",
       status: "complete",
