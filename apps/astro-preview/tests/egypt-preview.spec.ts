@@ -656,7 +656,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Atração" })).toHaveCount(0);
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Sugestão" })).toHaveCount(0);
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: /Aéreo|Ônibus|Transporte|Excursão/ })).toHaveCount(0);
-  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: "Aéreo" })).toHaveCount(2);
+  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: "Aéreo" })).toHaveCount(4);
   await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: "Excursão · ônibus · Abu Simbel" })).toBeVisible();
   await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: "Transfer" })).toBeVisible();
   for (const dayNumber of [7, 9, 14]) {
