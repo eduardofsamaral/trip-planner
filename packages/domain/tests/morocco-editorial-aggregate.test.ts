@@ -47,7 +47,7 @@ describe("Morocco structured publication aggregate", () => {
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.profile === "string")).toBe(true);
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.arrival_and_mobility === "string")).toBe(true);
     expect(cityEditorial.every((record) => Array.isArray((record.sections as Record<string, unknown>)?.local_transport) && ((record.sections as Record<string, unknown>).local_transport as unknown[]).length > 0)).toBe(true);
-    expect(records.filter((record) => record.type === "Evidence")).toHaveLength(26);
+    expect(records.filter((record) => record.type === "Evidence")).toHaveLength(27);
     expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(17);
     const meknesEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-meknes-volubilis");
     expect(meknesEditorial).toMatchObject({
@@ -152,14 +152,14 @@ describe("Morocco structured publication aggregate", () => {
     expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "complete",
-      publicEditorialUnitCount: 31,
-      migratedEditorialUnitCount: 31,
+      publicEditorialUnitCount: 38,
+      migratedEditorialUnitCount: 38,
       pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 31,
+      editorialRecordCount: 38,
     });
-    expect(publication.editorialItems).toHaveLength(31);
+    expect(publication.editorialItems).toHaveLength(38);
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.dayPlans).toHaveLength(20);
     expect(publication.dayPlans.map((day) => day.dayNumber)).toEqual(Array.from({ length: 20 }, (_, index) => index + 1));
