@@ -711,7 +711,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(firstDay.locator(".daily-timeline__summary")).toContainText("Data operacional de referência");
   await expect(firstDay.locator(".daily-timeline__summary")).not.toContainText(/voo internacional/i);
   await expect(firstDay.locator(".daily-timeline__entry p").filter({ hasText: "Saída de Recife (REC)" })).toHaveCount(0);
-  await expect(firstDay.locator(".daily-timeline__mobility-legend")).toContainText(/voo internacional/i);
+  await expect(firstDay.locator(".daily-timeline__mobility-legend")).toContainText(/aéreo/i);
   await expect(firstDay.locator(".daily-timeline__entry-label")).toHaveCount(0);
 
   const cairoAswanDay = page.getByTestId("day-card").nth(6);
