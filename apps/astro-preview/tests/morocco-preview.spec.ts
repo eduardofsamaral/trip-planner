@@ -218,7 +218,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
       await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
 
-      await expect(page.getByRole("heading", { name: "Orçamento" })).toBeVisible();
+      await expect(page.getByRole("heading", { name: "Orçamento", exact: true })).toBeVisible();
       await expect(page.getByRole("heading", { name: "Itens de orçamento pesquisados" })).toBeVisible();
 
       const bodyText = await page.locator("body").innerText();
