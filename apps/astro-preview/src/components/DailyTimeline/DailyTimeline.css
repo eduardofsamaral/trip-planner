@@ -1,41 +1,14 @@
 .daily-timeline {
+  position: relative;
   display: grid;
   gap: var(--ds-semantic-space-md);
   width: 100%;
   max-width: none;
   margin: var(--ds-semantic-space-lg) auto var(--ds-semantic-space-xl);
-}
-.daily-timeline__legend {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: var(--ds-semantic-space-xs) var(--ds-semantic-space-md);
-  padding: var(--ds-semantic-space-sm) 0;
-  color: var(--ds-semantic-color-text-secondary);
-  font-size: var(--ds-semantic-font-size-sm);
-}
-.daily-timeline__legend-title {
-  color: var(--ds-semantic-color-text-primary);
-  font-weight: var(--ds-semantic-font-weight-bold);
-}
-.daily-timeline__legend-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--ds-semantic-space-xs) var(--ds-semantic-space-md);
-  margin: 0;
   padding: 0;
   list-style: none;
 }
-.daily-timeline__list {
-  position: relative;
-  display: grid;
-  gap: var(--ds-semantic-space-md);
-  width: 100%;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.daily-timeline__list::before {
+.daily-timeline::before {
   position: absolute;
   top: var(--ds-semantic-space-lg);
   bottom: var(--ds-semantic-space-lg);
@@ -163,6 +136,19 @@
   color: var(--ds-semantic-color-text-primary);
   font-weight: var(--ds-semantic-font-weight-semibold);
 }
+.daily-timeline__logistics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-semantic-space-xs) var(--ds-semantic-space-md);
+  margin-top: var(--ds-semantic-space-md);
+  padding-top: var(--ds-semantic-space-sm);
+  border-top: var(--ds-semantic-border-width) solid var(--ds-semantic-color-border-subtle);
+  color: var(--ds-semantic-color-text-secondary);
+  font-size: var(--ds-semantic-font-size-sm);
+}
+.daily-timeline__logistics strong {
+  color: var(--ds-semantic-color-text-primary);
+}
 .daily-timeline__mobility-legend {
   display: inline-flex;
   align-items: center;
@@ -181,14 +167,14 @@
   background: var(--ds-semantic-color-surface-soft);
 }
 @media (max-width: 720px) {
-  .daily-timeline__list {
+  .daily-timeline {
     gap: var(--ds-semantic-space-sm);
   }
   .daily-timeline__item {
     grid-template-columns: 1.6rem minmax(0, 1fr);
     gap: var(--ds-semantic-space-sm);
   }
-  .daily-timeline__list::before {
+  .daily-timeline::before {
     left: 0.8rem;
   }
   .daily-timeline__marker {

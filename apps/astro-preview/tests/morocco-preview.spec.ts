@@ -57,24 +57,6 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator(".daily-timeline__item")).toHaveCount(20);
   });
 
-  test("daily timeline presents transport once in a shared legend", async ({ page }) => {
-    await openMoroccoPreview(page);
-    const timeline = page.locator(".daily-timeline");
-    const legend = page.getByTestId("mobility-legend");
-
-    await expect(timeline).toHaveAttribute("role", "region");
-    await expect(timeline).toHaveAttribute("aria-label", "Calendário diário da viagem");
-    await expect(page.getByTestId("day-card")).toHaveCount(20);
-    await expect(legend).toHaveCount(1);
-    await expect(legend).toContainText("Excursão de outro meio");
-    await expect(legend).toContainText("Meknes");
-    await expect(page.locator(".daily-timeline__card .daily-timeline__mobility-legend")).toHaveCount(0);
-    await expect(page.locator(".daily-timeline__logistics")).toHaveCount(0);
-
-    const excursionDay = page.getByTestId("day-card").nth(11);
-    await expect(excursionDay).toContainText("Meknes (Volubilis opcional)");
-  });
-
   test("visit-group inventory and excursion navigation", async ({ page }) => {
     await openMoroccoPreview(page);
       await expect(page.getByTestId("excursion-overview")).toBeVisible();
