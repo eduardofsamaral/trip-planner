@@ -606,7 +606,6 @@ records:
       type: Place
       id: place:city:rabat
     overnights: 0
-    notes: Trem ONCF preferencial; estação, horário, duração e tarifa devem ser confirmados no bilhete.
   - id: morocco-2027:route-stage:rabat-casablanca
     type: RouteStage
     sequence: 6
@@ -619,4 +618,3 @@ records:
       type: Place
       id: place:city:casablanca
     overnights: 0
-    notes: Trem ONCF preferencial; confirmar estação de chegada, horário e ligação à hospedagem.

@@ -178,6 +178,7 @@ const excursionCardItems = dayTrips.map((group) => {
   };
 });
 const intercityStages = routeStages.filter((stage) => stage.sequence > 4);
+const transportLegs = domainRecords.filter((record) => record.type === "TransportLeg");
 const routeOrder = ["marrakech", "atlas-sahara", "fez", "rabat", "casablanca"];
 const routeGroups = routeOrder.flatMap((id) => {
   const group = visitGroups.find((item) => item.id.endsWith(":" + id));
@@ -196,6 +197,20 @@ const routeImageByGroup: Record<string, string> = {
   rabat: "attraction-torre-hassan-e-mausoleu-de-mohammed-v",
   casablanca: "gallery-5",
 };
+const transportLegByStage = new Map(
+  intercityStages.map((stage) => {
+    const matches = transportLegs.filter(
+      (leg) => leg.from?.id === stage.from.id && leg.to?.id === stage.to.id,
+    );
+    return [stage.id, matches.length === 1 ? matches[0] : undefined];
+  }),
+);
+const formatRouteDuration = (minutes: unknown) => {
+  if (typeof minutes !== "number" || minutes <= 0) return undefined;
+  const hours = Math.floor(minutes / 60);
+  const rest = minutes % 60;
+  return rest ? `${hours}h${String(rest).padStart(2, "0")}` : `${hours}h`;
+};
 const intercityRouteItems = routeGroups.flatMap((group) => {
   const isCircuit = group.groupType === "itinerary_circuit";
   const routeImageKey = routeImageByGroup[group.id.split(":").pop() ?? ""];
@@ -207,7 +222,6 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
     id: group.id,
     title: group.title,
     meta: isCircuit ? group.durationLabel : `${group.overnightCount ?? 0} noites`,
-    description: isCircuit ? group.description : group.notes,
     breadcrumb: isCircuit ? group.routeLabel : undefined,
     icon: isCircuit ? "🧭" : (routeIconByCity[group.title] ?? "📍"),
     image: routeImage
@@ -219,22 +233,42 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
         }
       : undefined,
   };
-  const transfer = intercityStages.find((stage) => stage.from.name === group.title);
-  return transfer
+  const stage = intercityStages.find((item) => item.from.id === group.places[0]?.id);
+  const leg = stage ? transportLegByStage.get(stage.id) : undefined;
+  if (!stage) return [card];
+  const modeLabels: Record<string, string> = {
+    flight: "Aéreo",
+    train: "Trem",
+    bus: "Ônibus",
+    car: "Carro",
+    ferry: "Balsa",
+    boat: "Barco",
+    walk: "A pé",
+    transfer: "Transfer",
+    other: "Outro",
+  };
+  const facts = leg
     ? [
-        card,
-        {
-          kind: "transfer" as const,
-          id: transfer.id,
-          title: `${transfer.from.name} → ${transfer.to.name}`,
-          route: `${transfer.from.name} → ${transfer.to.name}`,
-          label: "Trem ONCF",
-          icon: "🚆",
-          detail: transfer.notes,
-          status: "Horários a confirmar",
-        },
-      ]
-    : [card];
+        { label: "Modalidade", value: modeLabels[String(leg.mode)] ?? String(leg.mode) },
+        typeof leg.distance_km === "number"
+          ? { label: "Distância", value: `${new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 }).format(leg.distance_km)} km` }
+          : undefined,
+        formatRouteDuration(leg.segment_duration_minutes ?? leg.duration_minutes)
+          ? { label: "Duração do trecho", value: formatRouteDuration(leg.segment_duration_minutes ?? leg.duration_minutes)! }
+          : undefined,
+      ].filter((fact): fact is { label: string; value: string } => Boolean(fact))
+    : [];
+  return [
+    card,
+    {
+      kind: "transfer" as const,
+      id: stage.id,
+      title: `${stage.from.name} → ${stage.to.name}`,
+      route: `${stage.from.name} → ${stage.to.name}`,
+      icon: leg ? ({ train: "🚆", bus: "🚌", car: "🚗", flight: "✈️", ferry: "⛴️", boat: "🛥️", walk: "🚶", transfer: "🚐" } as Record<string, string>)[String(leg.mode)] : undefined,
+      facts,
+    },
+  ];
 });
 const gallery = media.filter((item) => item.role === "gallery");
 const totalNights =
