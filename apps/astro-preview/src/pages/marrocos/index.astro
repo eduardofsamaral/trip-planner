@@ -563,14 +563,7 @@ const cultureSafetyTopics = domainRecords
                     <div class="trip-city-chapter__identity">
                       <div class="trip-city-chapter__copy">
                         <h3>{base.title}</h3>
-                        <p>
-                          {String(
-                            (base.cityEditorial?.sections as Record<string, unknown> | undefined)
-                              ?.profile ??
-                              base.notes ??
-                              "",
-                          )}
-                        </p>
+
                       </div>
                     </div>
                   </header>
@@ -583,7 +576,7 @@ const cultureSafetyTopics = domainRecords
                         budgetItems={budgetItems as Array<Record<string, any>>}
                         sections={publicationPlan.sections}
                         compactCityHeader={true}
-                        cityExcludedSections={["route_role", "profile"]}
+                        cityExcludedSections={["route_role"]}
                       />
                     </div>
                   )}
