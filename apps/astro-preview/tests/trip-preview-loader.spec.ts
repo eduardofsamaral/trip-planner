@@ -16,6 +16,14 @@ test("shared preview loader preserves Morocco publication coverage and domain re
 
   expect(result.document.status).toBe("ready");
   expect(result.document.editorialItems).toHaveLength(43);
-  expect(result.publicationPlan.sections).toHaveLength(0);
+  expect(result.publicationPlan.sections.map((section) => section.id)).toEqual([
+    "city-context",
+    "attractions",
+    "gastronomy",
+    "restaurants",
+    "stay-regions",
+    "local-transport",
+    "preparation",
+  ]);
   expect(result.domainRecords.length).toBeGreaterThan(0);
 });
