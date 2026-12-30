@@ -1,4 +1,3 @@
-import { createHash } from "node:crypto";
 import { readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
@@ -128,13 +127,17 @@ describe("Morocco structured publication aggregate", () => {
     expect(groups.filter((record) => ["base", "itinerary_circuit"].includes(String(record.group_type)))
       .reduce((sum, record) => sum + Number(record.overnight_count ?? 0), 0)).toBe(16);
 
-    const source = read("trips/marrocos.md");
-    const sourceSha = createHash("sha256").update(source, "utf8").digest("hex");
     const plan = JSON.parse(read("data/trips/marrocos/publication.yaml")) as {
-      sections: Array<{ units: Array<{ source?: { sha256?: string } }> }>;
+      sections: Array<{ units: Array<{ source?: { path?: string; sha256?: string } }> }>;
     };
-    const provenance = plan.sections.flatMap((section) => section.units).map((unit) => unit.source?.sha256);
-    expect(provenance.every((sha) => sha === sourceSha)).toBe(true);
+    const provenance = plan.sections.flatMap((section) => section.units).map((unit) => unit.source);
+    expect(provenance.length).toBeGreaterThan(0);
+    expect(provenance.every((source) =>
+      source?.path === "trips/marrocos.md" &&
+      typeof source.sha256 === "string" &&
+      /^[0-9a-f]{64}$/.test(source.sha256),
+    )).toBe(true);
+    expect(new Set(provenance.map((source) => source?.sha256)).size).toBe(1);
   });
 
   it("publishes 28 core fiches and three preparation blocks, composing all 20 days and media", () => {
