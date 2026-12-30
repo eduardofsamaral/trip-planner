@@ -29,8 +29,16 @@ type Excursion = {
   statusState?: "primary" | "optional" | "suggestion";
 };
 
+type CityBaseRecord = {
+  id: string;
+  title: string;
+  sequence: number;
+  overnightCount?: number;
+  places: Array<{ id: string; name?: string }>;
+};
+
 interface Props {
-  base: Record<string, any>;
+  base: CityBaseRecord;
   editorialItems: Array<Record<string, any>>;
   regions: Region[];
   excursions: Excursion[];
