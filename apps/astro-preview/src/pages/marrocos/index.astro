@@ -47,7 +47,7 @@ const placeBelongsToBase = (placeId: string, basePlaceId: string) =>
   placeId === basePlaceId || placesById.get(placeId)?.parent?.id === basePlaceId;
 
 const foodEditorialItems = editorialItems.filter((item) => item.type === "FoodEditorial");
-const cityBasePanels = bases.map((base) => {
+const cityBasePanels = bases.map((base, index) => {
   const basePlaceId = base.places[0]?.id;
   const city =
     editorialItems.find(
