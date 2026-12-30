@@ -16,6 +16,7 @@ export interface EditorialLookupRecord {
   ingredients?: unknown;
   allergens?: unknown;
   area?: EditorialLookupReference;
+  place?: EditorialLookupReference;
   opening_hours_note?: unknown;
   payment_methods?: unknown;
   specialties?: unknown;
