@@ -20,7 +20,7 @@ export interface ComposedEditorialGroup<T> {
   id: string;
   type: string;
   title: string;
-  entries: EditorialRecord[];
+  entries: T[];
 }
 
 /**
