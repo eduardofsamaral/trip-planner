@@ -333,3 +333,16 @@ records:
       - https://www.oncf-voyages.ma/
       - https://ctm.ma/
     notes: Duração de referência do trem de aproximadamente 1h06; ônibus tem referência secundária de 1h–1h20 e desde 35 MAD, sujeito a confirmação.
+- id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026
+    type: Evidence
+    claim: "Pesquisa da malha REC–RAK e CMN–REC: não foram identificados voos diretos; há rotas de referência com uma escala via Lisboa e Madri. Os tempos publicados de voo somado são 9h05/10h10 na ida e 9h25/10h20 na volta, excluindo a espera da conexão. Operação e disponibilidade para o outono de 2027 não estão confirmadas."
+    status: needs_reconfirmation
+    certainty: estimate
+    observed_at: 2026-12-29T00:00:00Z
+    sources:
+      - https://www.flightconnections.com/flights-from-rec-to-rak
+      - https://www.flightconnections.com/flights-from-cmn-to-rec
+      - https://www.flytap.com/pt_br/passagens-para-marrocos
+      - https://www.iberia.com/br/voos-baratos/Recife-Marrakech/
+    notes: "Tempos representam soma dos trechos no ar, sem espera, acesso aos aeroportos ou eventual pernoite. Reconfirmar malha sazonal de outubro/2027, bilhete único, proteção de conexão, bagagem, terminais, tarifa final e regras de trânsito antes da emissão."
+
