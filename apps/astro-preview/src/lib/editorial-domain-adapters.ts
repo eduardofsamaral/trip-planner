@@ -56,7 +56,8 @@ export function resolveUniqueDomainRecordByName(
   records: readonly EditorialLookupRecord[],
 ): EditorialLookupRecord | undefined {
   const matches = records.filter(
-    (record) => record.type === type && typeof record.name === "string" && record.name === item.title,
+    (record) =>
+      record.type === type && typeof record.name === "string" && record.name === item.title,
   );
   return matches.length === 1 ? matches[0] : undefined;
 }
@@ -67,7 +68,9 @@ export function resolveRelatedDomainRecord(
   records: readonly EditorialLookupRecord[],
 ): EditorialLookupRecord | undefined {
   const reference = subjectReferencesFor(item).find((candidate) => candidate.type === type);
-  return resolveDomainRecord(reference, records) ?? resolveUniqueDomainRecordByName(item, type, records);
+  return (
+    resolveDomainRecord(reference, records) ?? resolveUniqueDomainRecordByName(item, type, records)
+  );
 }
 
 export function resolveFoodExperience(
