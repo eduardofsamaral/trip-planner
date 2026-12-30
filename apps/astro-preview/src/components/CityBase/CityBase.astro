@@ -42,7 +42,6 @@ const localTransport = cityEditorial.flatMap((item) =>
   Array.isArray(item.sections?.local_transport) ? item.sections.local_transport : [],
 );
 const sectionFor = (id: string) => sections.filter((section) => section.id === id);
-const basePlaceId = base.places?.[0]?.id ?? "";
 ---
 
 <div class="city-base" data-testid="city-base" data-city-base-id={base.id}>
