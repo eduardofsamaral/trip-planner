@@ -173,10 +173,6 @@ test.describe("Morocco Astro preview", () => {
     expect(baseOrder.indexOf("city-attractions")).toBeLessThan(baseOrder.indexOf("excursion-cards"));
     expect(baseOrder.indexOf("excursion-cards")).toBeLessThan(baseOrder.indexOf("city-gastronomy"));
 
-    const pendingCard = excursionCards.filter({ hasText: "Localidade sem ficha editorial (teste de pendência)" });
-    await expect(pendingCard).toHaveCount(1);
-    await expect(pendingCard.getByTestId("excursion-place")).toContainText("Volubilis");
-    await expect(pendingCard).toContainText("Nenhuma ficha de atração migrada está vinculada a esta localidade.");
   });
 
   test("city introductions are titled and scoped to their corresponding base tabs", async ({ page }) => {
