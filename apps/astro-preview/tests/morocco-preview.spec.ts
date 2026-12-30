@@ -337,6 +337,25 @@ test.describe("Morocco Astro preview", () => {
       await expect(routeCards).toHaveCount(5);
       await expect(routeCards.locator(".trip-base__media img")).toHaveCount(5);
       await expect(routeCards.locator(".trip-base__media--fallback")).toHaveCount(0);
+      const routeImageSources = await routeCards.locator(".trip-base__media img").evaluateAll((images) =>
+        images.map((image) => (image as HTMLImageElement).currentSrc || (image as HTMLImageElement).src),
+      );
+      const galleryImageSources = await page.getByTestId("morocco-gallery").locator("img").evaluateAll((images) =>
+        images.map((image) => (image as HTMLImageElement).currentSrc || (image as HTMLImageElement).src),
+      );
+      const attractionImageSources = await page.locator(".experience-card__photo img").evaluateAll((images) =>
+        images.map((image) => (image as HTMLImageElement).currentSrc || (image as HTMLImageElement).src),
+      );
+      expect(routeImageSources).toHaveLength(5);
+      expect(new Set(routeImageSources).size).toBe(5);
+      expect(routeImageSources.some((source) => galleryImageSources.includes(source))).toBe(false);
+      expect(routeImageSources.some((source) => attractionImageSources.includes(source))).toBe(false);
+      await expect.poll(() => routeCards.locator(".trip-base__media img").evaluateAll((images) =>
+        images.length === 5 && images.every((image) => (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 0),
+      )).toBe(true);
+      await expect.poll(() => page.getByTestId("morocco-gallery").locator("img").evaluateAll((images) =>
+        images.every((image) => (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 0),
+      )).toBe(true);
       await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
       await expect(page.getByTestId("region-section")).toHaveCount(4);
       await expect(page.getByTestId("region-card")).toHaveCount(4);
