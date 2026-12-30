@@ -25,7 +25,8 @@ test.describe("Morocco Astro preview", () => {
 
   test("city context hides base profile and arrival sections", async ({ page }) => {
     await openMoroccoPreview(page);
-    const fezPanel = page.getByRole("tabpanel", { name: "Fez" });
+    await page.locator('[data-tab-trigger="fez"]').click();
+    const fezPanel = page.locator("#city-base-panel-fez");
     const cityContext = fezPanel.getByTestId("city-context");
     await expect(cityContext).toBeVisible();
     await expect(cityContext.getByRole("heading", { name: "Perfil da base", exact: true })).toHaveCount(0);
@@ -165,7 +166,8 @@ test.describe("Morocco Astro preview", () => {
       await expect(cityEditorial).toHaveCount(1);
       await expect(cityEditorial.getByRole("heading", { name: "Sobre a Cidade", exact: true })).toBeVisible();
       await expect(cityEditorial.locator(".city-editorial-context > p").first()).toContainText(city.introduction);
-      await expect(cityEditorial).toContainText("Chegada e circulação");
+      await expect(cityEditorial.getByRole("heading", { name: "Chegada e circulação", exact: true })).toHaveCount(0);
+      await expect(cityEditorial.getByRole("heading", { name: "Perfil da base", exact: true })).toHaveCount(0);
       await expect(panel.getByTestId("city-local-transport")).toContainText("Transporte local");
       await expect(panel.getByTestId("city-base")).toHaveCount(1);
       await expect(cityEditorial.locator(".info-section").first()).toContainText("noites como base");
@@ -301,7 +303,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="drink"]').first()).toBeVisible();
       await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="dish"]').first().locator(".food-card__eyebrow").getByText("Prato", { exact: true })).toBeVisible();
       await expect(page.locator('[data-testid="editorial-card-FoodEditorial"][data-category="drink"]').first().locator(".food-card__eyebrow").getByText("Bebida", { exact: true })).toBeVisible();
-      await expect(page.getByText("Jemaa el-Fna").first()).toBeVisible();
+      await expect(foodCarousel.getByText("Jemaa el-Fna")).toBeVisible();
 
       await expect(page.getByRole("heading", { name: "Gastronomia local", exact: true }).first()).toBeVisible();
   });
