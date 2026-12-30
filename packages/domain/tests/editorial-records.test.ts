@@ -1,9 +1,12 @@
+import { readFileSync, readdirSync } from "node:fs";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   editorialRecordTypes,
   isEditorialRecordType,
   type EditorialRecord,
 } from "../src/editorial-records.js";
+import { schemaDirectoryPath } from "../src/schema-validation.js";
 
 describe("discriminated editorial record contracts", () => {
   it("declares the eight editorial schema discriminators exactly once", () => {
@@ -17,6 +20,18 @@ describe("discriminated editorial record contracts", () => {
       "RestaurantEditorial",
       "StayEditorial",
     ].sort());
+  });
+
+  it("matches the discriminator set declared by the editorial JSON Schemas", () => {
+    const directory = join(schemaDirectoryPath(), "domain");
+    const schemaTypes = readdirSync(directory)
+      .filter((name) => name.startsWith("editorial-") && name.endsWith(".schema.json"))
+      .map((name) => JSON.parse(readFileSync(join(directory, name), "utf8")) as { properties?: { type?: { const?: string } } })
+      .map((schema) => schema.properties?.type?.const)
+      .filter((value): value is string => typeof value === "string")
+      .sort();
+
+    expect(schemaTypes).toEqual([...editorialRecordTypes].sort());
   });
 
   it("narrows only known editorial discriminators", () => {
