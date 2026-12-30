@@ -1,6 +1,7 @@
 import { parse as parseYaml } from "yaml";
 import type { ValidateFunction } from "ajv";
 import type { DomainDataset, DomainRecord } from "./semantic-validation.js";
+import type { EditorialRecord } from "./editorial-records.js";
 
 export type PublicationUnitStatus = "migrated" | "pending" | "excluded";
 export type PublicationVisibility = "public" | "internal";
@@ -61,8 +62,8 @@ export interface PublicationPlanIssue {
 
 export interface PublicationPlanValidation {
   issues: PublicationPlanIssue[];
-  editorialItems: DomainRecord[];
-  previewItems: DomainRecord[];
+  editorialItems: EditorialRecord[];
+  previewItems: EditorialRecord[];
   coverage: {
     inventoryStatus: PublicationPlan["inventory_status"];
     publicEditorialUnitCount: number;
@@ -98,8 +99,9 @@ export function validatePublicationPlan(
   const sectionSequences = new Set<number>();
   const unitIds = new Set<string>();
   const usedReferences = new Set<string>();
-  const editorialItems: DomainRecord[] = [];
-  const previewItems: DomainRecord[] = [];
+  const editorialItems: EditorialRecord[] = [];
+  const previewItems: EditorialRecord[] = [];
+  const editorialIndex = new Map((dataset.editorialRecords ?? []).map((record) => [keyOfRecord(record), record]));
   const coverage = {
     inventoryStatus: plan.inventory_status,
     publicEditorialUnitCount: 0,
@@ -174,8 +176,13 @@ export function validatePublicationPlan(
         continue;
       }
       if (!resolvedRecord) continue;
-      if (unit.status === "migrated") editorialItems.push(resolvedRecord);
-      if (unit.status === "pending") previewItems.push(resolvedRecord);
+      const typedEditorialRecord = editorialIndex.get(keyOfRecord(resolvedRecord));
+      if (!typedEditorialRecord) {
+        issues.push({ code: "publication-editorial-record-unvalidated", message: "Registro editorial resolvido não possui validação de schema tipada na fronteira do dataset.", path: unitPath });
+        continue;
+      }
+      if (unit.status === "migrated") editorialItems.push(typedEditorialRecord);
+      if (unit.status === "pending") previewItems.push(typedEditorialRecord);
     }
   }
 
