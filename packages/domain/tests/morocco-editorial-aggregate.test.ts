@@ -148,7 +148,8 @@ describe("Morocco structured publication aggregate", () => {
     expect(provenance.length).toBeGreaterThan(0);
     expect(provenance.every((source) =>
       (source?.path === "trips/marrocos.md" ||
-        source?.path === "data/trips/marrocos/experiences.yaml") &&
+        source?.path === "data/trips/marrocos/experiences.yaml" ||
+        (typeof source?.path === "string" && /^editorial\/trips\/morocco-2027\/destinations\/place-city-[a-z-]+\.md$/.test(source.path))) &&
       (source.sha256 === undefined ||
         (typeof source.sha256 === "string" && /^[0-9a-f]{64}$/.test(source.sha256))),
     )).toBe(true);
@@ -200,7 +201,7 @@ describe("Morocco structured publication aggregate", () => {
       description: "Uma jornada por paisagens em transformação: passagens do Alto Atlas, kasbahs de terra, vales e gargantas do sul, oásis e dunas do Saara, seguindo pelo Médio Atlas até Fez.",
       routeLabel: "Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez",
     });
-    expect(publication.media).toHaveLength(30);
+    expect(publication.media).toHaveLength(37);
     expect(publication.budgetSummary).toMatchObject({
       type: "TripBudgetSummary",
       status: "complete",
