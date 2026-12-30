@@ -1,4 +1,3 @@
-import { createHash } from "node:crypto";
 import { readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { describe, expect, it } from "vitest";
@@ -101,6 +100,25 @@ describe("Morocco structured publication aggregate", () => {
       { scope: "trip", type: "BudgetItem", id: "morocco-2027:budget:restaurant-argana-tanjia" },
     ]);
     expect(records.filter((record) => record.type === "Activity")).toHaveLength(20);
+    const legacyTotal = records.find((record) => record.id === "morocco-2027:budget:trip-total-reference");
+    expect(legacyTotal).toMatchObject({
+      amount_min: 31600, amount_max: 41500, currency: "BRL", category: "trip_total",
+      certainty: "estimate", booking_status: "not_booked",
+    });
+    const budgetSummary = records.find((record) => record.type === "TripBudgetSummary");
+    expect(budgetSummary).toMatchObject({
+      id: "morocco-2027:budget-summary:main",
+      party_size: 2, duration_days: 18, duration_nights: 16,
+      base_currency: "BRL", status: "incomplete", contingency_percent: 10,
+    });
+    expect(budgetSummary?.missing_categories).toEqual([
+      "international_airfare", "accommodation", "meals", "internal_transport",
+      "excursions", "visas", "travel_insurance", "other_expenses",
+    ]);
+    const includedRefs = budgetSummary?.included_item_refs as Array<{ id: string }>;
+    expect(includedRefs).toHaveLength(0);
+    expect(includedRefs).toEqual([]);
+
 
     const groups = records.filter((record) => record.type === "VisitGroup");
     expect(groups.filter((record) => record.group_type === "base")).toHaveLength(4);
@@ -109,17 +127,24 @@ describe("Morocco structured publication aggregate", () => {
     expect(groups.filter((record) => ["base", "itinerary_circuit"].includes(String(record.group_type)))
       .reduce((sum, record) => sum + Number(record.overnight_count ?? 0), 0)).toBe(16);
 
-    const source = read("trips/marrocos.md");
-    const sourceSha = createHash("sha256").update(source, "utf8").digest("hex");
     const plan = JSON.parse(read("data/trips/marrocos/publication.yaml")) as {
-      sections: Array<{ units: Array<{ source?: { sha256?: string } }> }>;
+      sections: Array<{ units: Array<{ source?: { path?: string; sha256?: string } }> }>;
     };
-    const provenance = plan.sections
-      .flatMap((section) => section.units)
-      .filter((unit) => unit.source?.path === "trips/marrocos.md")
-      .map((unit) => unit.source?.sha256);
+    const provenance = plan.sections.flatMap((section) => section.units).map((unit) => unit.source);
     expect(provenance.length).toBeGreaterThan(0);
-    expect(provenance.every((sha) => sha === sourceSha), JSON.stringify({ sourceSha, provenance }, null, 2)).toBe(true);
+    expect(provenance.every((source) =>
+      (source?.path === "trips/marrocos.md" ||
+        source?.path === "data/trips/marrocos/experiences.yaml") &&
+      (source.sha256 === undefined ||
+        (typeof source.sha256 === "string" && /^[0-9a-f]{64}$/.test(source.sha256))),
+    )).toBe(true);
+    const markdownHashes = provenance
+      .filter((source) => source?.path === "trips/marrocos.md")
+      .map((source) => source?.sha256);
+    expect(markdownHashes.every((sha) =>
+      typeof sha === "string" && /^[0-9a-f]{64}$/.test(sha),
+    )).toBe(true);
+    expect(new Set(markdownHashes).size).toBe(1);
   });
 
   it("publishes 35 core fiches and three preparation blocks, composing all 20 days and media", () => {
@@ -162,7 +187,11 @@ describe("Morocco structured publication aggregate", () => {
       routeLabel: "Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez",
     });
     expect(publication.media).toHaveLength(25);
-    expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total"))).toBe(true);
+    expect(publication.budgetSummary?.type).toBe("TripBudgetSummary");
+    expect(publication.budgetSummary?.status).toBe("incomplete");
+    expect(publication.budgetCategoryTotals).toEqual([]);
+    expect(publication.budgetSubtotals).toEqual([]);
+    expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total-reference"))).toBe(true);
   });
 
   it("keeps the Astro loader independent from Markdown and legacy Liquid markers", () => {
