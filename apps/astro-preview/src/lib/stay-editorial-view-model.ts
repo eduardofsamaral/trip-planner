@@ -38,14 +38,7 @@ function resolveStayAreaName(
   const stayArea = stay?.area ? resolveDomainRecord(stay.area, records) : undefined;
   if (typeof stayArea?.name === "string" && stayArea.name.trim()) return stayArea.name;
 
-  const stayPlace = stay?.place ? resolveDomainRecord(stay.place, records) : undefined;
-  if (typeof stayPlace?.name === "string" && stayPlace.name.trim()) return stayPlace.name;
-
-  const placeReference = subjectReferencesFor(item).find((reference) => reference.type === "Place");
-  const editorialPlace = placeReference ? resolveDomainRecord(placeReference, records) : undefined;
-  return typeof editorialPlace?.name === "string" && editorialPlace.name.trim()
-    ? editorialPlace.name
-    : undefined;
+  return undefined;
 }
 
 export function composeStayEditorialViewModel(
