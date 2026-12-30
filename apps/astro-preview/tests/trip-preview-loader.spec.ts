@@ -7,7 +7,7 @@ test("shared preview loader preserves Egypt publication coverage and domain reco
 
   expect(result.document.status).toBe("ready");
   expect(result.document.editorialItems).toHaveLength(54);
-  expect(result.publicationPlan.sections).toHaveLength(0);
+  expect(result.publicationPlan.sections.length).toBeGreaterThan(0);
   expect(result.domainRecords.length).toBeGreaterThan(0);
 });
 
