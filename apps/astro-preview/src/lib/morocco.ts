@@ -4,7 +4,6 @@ import { loadTripPreview } from "./trip-preview-loader.js";
 export function loadMoroccoPreview() {
   return loadTripPreview({
     tripName: "Morocco",
-    tripId: "morocco-2027",
     dataDirectory: "data/trips/marrocos",
     editorialDirectory: "editorial/trips/morocco-2027",
     aggregateFiles: [
