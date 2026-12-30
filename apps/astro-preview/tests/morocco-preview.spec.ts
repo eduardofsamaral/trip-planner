@@ -210,8 +210,10 @@ test.describe("Morocco Astro preview", () => {
       await expect(rabatTransfer).toContainText("Trem ONCF");
       await expect(rabatTransfer).toContainText("1h15");
       await expect(rabatTransfer).toContainText("90 km");
-      await expect(routeCards.locator(".trip-base__media img")).toHaveCSS("border-radius", "0px");
       await expect(routeCards.locator(".trip-base__media img")).toHaveCount(5);
+      await expect
+        .poll(() => routeCards.locator(".trip-base__media img").evaluateAll((images) => images.map((image) => getComputedStyle(image).borderRadius)))
+        .toEqual(["0px", "0px", "0px", "0px", "0px"]);
       await expect(routeCards.locator(".trip-base__media--fallback")).toHaveCount(0);
       await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
       await expect(page.getByTestId("region-section")).toHaveCount(4);
