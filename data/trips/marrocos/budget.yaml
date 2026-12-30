@@ -218,7 +218,7 @@ records:
         type: Evidence
         id: morocco-2027:evidence:restaurant-argana
     booking_status: not_booked
-  - id: morocco-2027:budget:trip-total-reference-reference
+  - id: morocco-2027:budget:trip-total-reference
     type: BudgetItem
     label: Faixa histórica do orçamento preliminar · não consolidada · duas pessoas · contingência de 10%
     amount_min: 31600
