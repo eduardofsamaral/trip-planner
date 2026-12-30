@@ -67,7 +67,8 @@ function formatPriceAmount(budget: DataRecord): string {
     typeof budget.amount_min !== "number" ||
     typeof budget.amount_max !== "number" ||
     typeof budget.currency !== "string"
-  ) return "";
+  )
+    return "";
   const amount =
     budget.amount_min === budget.amount_max
       ? String(budget.amount_min)
@@ -150,39 +151,47 @@ export function composeAttractionIndicators(
   const durationValue = formatDuration(duration);
   return [
     ...(durationValue
-      ? [{
-          id: "duration",
-          label: "Duração estimada",
-          value: durationValue,
-          note: durationNote || undefined,
-          icon: "/trip-planner/assets/icons/timer.svg",
-        }]
+      ? [
+          {
+            id: "duration",
+            label: "Duração estimada",
+            value: durationValue,
+            note: durationNote || undefined,
+            icon: "/trip-planner/assets/icons/timer.svg",
+          },
+        ]
       : []),
     ...(hours?.value
-      ? [{
-          id: "opening_hours",
-          label: "Funcionamento",
-          value: hours.value,
-          note: hours.note || undefined,
-          icon: "/trip-planner/assets/icons/clock.svg",
-        }]
+      ? [
+          {
+            id: "opening_hours",
+            label: "Funcionamento",
+            value: hours.value,
+            note: hours.note || undefined,
+            icon: "/trip-planner/assets/icons/clock.svg",
+          },
+        ]
       : []),
     ...(bestVisitWindow
-      ? [{
-          id: "best_time",
-          label: "Quando visitar",
-          value: bestVisitWindow,
-          icon: "/trip-planner/assets/icons/sunrise.svg",
-        }]
+      ? [
+          {
+            id: "best_time",
+            label: "Quando visitar",
+            value: bestVisitWindow,
+            icon: "/trip-planner/assets/icons/sunrise.svg",
+          },
+        ]
       : []),
     ...(primaryCost
-      ? [{
-          id: "admission",
-          label: "Ingresso",
-          value: `${formatPriceAmount(primaryCost)}${shortTicketType(primaryCost.label) ? ` · ${shortTicketType(primaryCost.label)}` : ""}`,
-          note: costNote || undefined,
-          icon: "/trip-planner/assets/icons/ticket.svg",
-        }]
+      ? [
+          {
+            id: "admission",
+            label: "Ingresso",
+            value: `${formatPriceAmount(primaryCost)}${shortTicketType(primaryCost.label) ? ` · ${shortTicketType(primaryCost.label)}` : ""}`,
+            note: costNote || undefined,
+            icon: "/trip-planner/assets/icons/ticket.svg",
+          },
+        ]
       : []),
   ];
 }
