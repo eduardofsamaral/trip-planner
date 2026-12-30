@@ -6,6 +6,7 @@ on:
     paths:
       - "packages/domain/**"
       - ".github/workflows/poc-domain-validation.yml"
+      - "docs/Auditoria_Modelo_Dominio_Apresentacao_Egito_Marrocos.md"
 
 permissions:
   contents: read
