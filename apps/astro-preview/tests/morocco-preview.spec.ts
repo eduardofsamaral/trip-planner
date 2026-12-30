@@ -169,13 +169,13 @@ test.describe("Morocco Astro preview", () => {
     const meknes = attractions.filter({ hasText: "Meknes (Volubilis opcional)" }).first();
     const meknesStats = meknes.locator(".experience-card__stats");
     await expect(meknes.locator('[data-indicator="best_time"] .atlas-indicator__label')).toHaveText("Quando visitar");
-    const desktopColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\\s+/).length);
+    const desktopColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/).length);
     expect(desktopColumns).toBe(4);
     await page.setViewportSize({ width: 800, height: 1000 });
-    const tabletColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\\s+/).length);
+    const tabletColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/).length);
     expect(tabletColumns).toBe(2);
     await page.setViewportSize({ width: 390, height: 844 });
-    const mobileColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\\s+/).length);
+    const mobileColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/).length);
     expect(mobileColumns).toBe(1);
   });
 

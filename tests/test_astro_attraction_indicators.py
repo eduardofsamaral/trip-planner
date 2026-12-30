@@ -44,12 +44,14 @@ def test_attraction_indicators_follow_semantic_order_and_omit_incomplete_values(
     assert 'label: "Funcionamento"' in ATTRACTION
     assert 'label: "Quando visitar"' in ATTRACTION
     assert 'label: "Ingresso"' in ATTRACTION
+    assert ATTRACTION.index('id: "duration"') < ATTRACTION.index('id: "opening_hours"') < ATTRACTION.index('id: "best_time"') < ATTRACTION.index('id: "admission"')
     assert "const durationValue = formatDuration(duration);" in ATTRACTION
     assert "...(durationValue" in ATTRACTION
     assert "...(hours?.value" in ATTRACTION
     assert "...(bestVisitWindow" in ATTRACTION
     assert "formatPriceAmount(budget).length > 0" in ATTRACTION
     assert 'value: "Consultar horário"' not in ATTRACTION
+    assert 'value: "Consultar valor"' not in ATTRACTION
     assert 'return "";' in ATTRACTION
 
 def test_morocco_admission_prices_resolve_through_budget_item_place_relations():

@@ -264,6 +264,7 @@ test("renders canonical Egypt data using the existing site design system", async
     .filter({ hasText: "Mênfis (Mit Rahina)" })).toHaveCount(0);
   await expect(saqqaraCard.locator('[data-indicator="opening_hours"] .atlas-indicator__value')).toHaveText("Saqqara · 08h–16h");
   await expect(saqqaraCard.locator('[data-indicator="opening_hours"] .atlas-indicator__note')).toHaveText("Ramadan: horário reduzido");
+  await expect(saqqaraCard.locator('[data-indicator="best_time"] .atlas-indicator__label')).toHaveText("Quando visitar");
   await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 600 · geral");
   await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("inclusivo: EGP 1400");
   await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("Estacionamento: EGP 25");

@@ -96,13 +96,13 @@ const summarizeOpeningHours = (value: unknown) => {
   const lastEntry = text.match(/última entrada às (\d{1,2}h\d{0,2})/i);
   if (daily && closing) {
     return {
-      value: `Diariamente · ${daily[1]}–${closing[1]}` ,
+      value: `Diariamente · ${daily[1]}–${closing[1]}`,
       note: lastEntry ? `Última entrada: ${lastEntry[1]}` : undefined,
     };
   }
   if (closing) {
     return {
-      value: `Fechamento às ${closing[1]}` ,
+      value: `Fechamento às ${closing[1]}`,
       note: lastEntry ? `Última entrada: ${lastEntry[1]}` : undefined,
     };
   }
@@ -115,8 +115,16 @@ const summarizeOpeningHours = (value: unknown) => {
     : undefined;
 };
 const formatPriceAmount = (budget: Record<string, any>) => {
-  if (typeof budget.amount_min !== "number" || typeof budget.amount_max !== "number" || typeof budget.currency !== "string") return "";
-  const amount = budget.amount_min === budget.amount_max ? String(budget.amount_min) : `${budget.amount_min}–${budget.amount_max}`;
+  if (
+    typeof budget.amount_min !== "number" ||
+    typeof budget.amount_max !== "number" ||
+    typeof budget.currency !== "string"
+  )
+    return "";
+  const amount =
+    budget.amount_min === budget.amount_max
+      ? String(budget.amount_min)
+      : `${budget.amount_min}–${budget.amount_max}`;
   return `${budget.currency} ${amount}`;
 };
 const shortTicketType = (label: unknown) => {
@@ -134,7 +142,9 @@ const bestVisitWindow =
   typeof item.best_visit_window === "string" && item.best_visit_window.trim()
     ? item.best_visit_window.trim()
     : undefined;
-const primaryCost = referencedCosts.find((budget) => formatPriceAmount(budget).length > 0);
+const primaryCost = referencedCosts.find(
+  (budget) => formatPriceAmount(budget).length > 0,
+);
 const additionalCosts = referencedCosts
   .filter((budget) => budget !== primaryCost)
   .map((budget: Record<string, any>) => {
@@ -190,7 +200,9 @@ const indicators = [
         {
           id: "admission",
           label: "Ingresso",
-          value: `${formatPriceAmount(primaryCost)}${shortTicketType(primaryCost.label) ? ` · ${shortTicketType(primaryCost.label)}` : ""}`,
+          value: `${formatPriceAmount(primaryCost)}${
+            shortTicketType(primaryCost.label) ? ` · ${shortTicketType(primaryCost.label)}` : ""
+          }`,
           note: costNote || undefined,
           icon: "/trip-planner/assets/icons/ticket.svg",
         },
