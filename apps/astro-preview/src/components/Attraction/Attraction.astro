@@ -216,10 +216,19 @@ const indicators = [
   {images[0] && (
     <figure class="experience-card__photo experience-card__photo--wide">
       <img src={images[0].uri} alt={images[0].alt ?? item.title} loading="lazy" />
-      {(images[0].caption || images[0].credit) && (
+      {(images[0].caption || images[0].credit || images[0].license || images[0].source_uri) && (
         <figcaption>
           {images[0].caption}
           {images[0].credit ? ` · ${images[0].credit}` : ""}
+          {images[0].license ? ` · ${images[0].license}` : ""}
+          {images[0].source_uri && (
+            <>
+              {" · "}
+              <a href={images[0].source_uri} target="_blank" rel="noopener noreferrer">
+                Fonte da imagem
+              </a>
+            </>
+          )}
         </figcaption>
       )}
     </figure>
@@ -315,10 +324,19 @@ const indicators = [
       {images.slice(1).map((asset) => (
         <figure class="experience-card__photo">
           <img src={asset.uri} alt={asset.alt ?? item.title} loading="lazy" />
-          {asset.caption && (
+          {(asset.caption || asset.credit || asset.license || asset.source_uri) && (
             <figcaption>
               {asset.caption}
               {asset.credit ? ` · ${asset.credit}` : ""}
+              {asset.license ? ` · ${asset.license}` : ""}
+              {asset.source_uri && (
+                <>
+                  {" · "}
+                  <a href={asset.source_uri} target="_blank" rel="noopener noreferrer">
+                    Fonte da imagem
+                  </a>
+                </>
+              )}
             </figcaption>
           )}
         </figure>
