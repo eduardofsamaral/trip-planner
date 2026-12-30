@@ -186,6 +186,7 @@ const excursionCardItems = dayTrips.map((group) => {
   };
 });
 const intercityStages = routeStages.filter((stage) => stage.sequence > 4);
+const transportLegs = domainRecords.filter((record) => record.type === "TransportLeg");
 const routeOrder = ["marrakech", "atlas-sahara", "fez", "rabat", "casablanca"];
 const routeGroups = routeOrder.flatMap((id) => {
   const group = visitGroups.find((item) => item.id.endsWith(":" + id));
@@ -204,6 +205,27 @@ const routeImageByGroup: Record<string, string> = {
   rabat: "attraction-torre-hassan-e-mausoleu-de-mohammed-v",
   casablanca: "gallery-5",
 };
+const referenceId = (value: unknown): string | undefined => {
+  if (!value || typeof value !== "object" || !("id" in value)) return undefined;
+  const id = (value as { id?: unknown }).id;
+  return typeof id === "string" ? id : undefined;
+};
+const transportLegByStage = new Map(
+  intercityStages.map((stage) => {
+    const fromId = referenceId(stage.from);
+    const toId = referenceId(stage.to);
+    const matches = transportLegs.filter(
+      (leg) => referenceId(leg.from) === fromId && referenceId(leg.to) === toId,
+    );
+    return [stage.id, matches.length === 1 ? matches[0] : undefined];
+  }),
+);
+const formatRouteDuration = (minutes: unknown) => {
+  if (typeof minutes !== "number" || minutes <= 0) return undefined;
+  const hours = Math.floor(minutes / 60);
+  const rest = minutes % 60;
+  return rest ? `${hours}h${String(rest).padStart(2, "0")}` : `${hours}h`;
+};
 const intercityRouteItems = routeGroups.flatMap((group) => {
   const isCircuit = group.groupType === "itinerary_circuit";
   const routeImageKey = routeImageByGroup[group.id.split(":").pop() ?? ""];
@@ -215,7 +237,6 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
     id: group.id,
     title: group.title,
     meta: isCircuit ? group.durationLabel : `${group.overnightCount ?? 0} noites`,
-    description: isCircuit ? group.description : group.notes,
     breadcrumb: isCircuit ? group.routeLabel : undefined,
     icon: isCircuit ? "🧭" : (routeIconByCity[group.title] ?? "📍"),
     image: routeImage
@@ -227,31 +248,67 @@ const intercityRouteItems = routeGroups.flatMap((group) => {
         }
       : undefined,
   };
-  const transfer = intercityStages.find((stage) => stage.from.name === group.title);
-  return transfer
+  const stage = intercityStages.find((item) => item.from.id === group.places[0]?.id);
+  const leg = stage ? transportLegByStage.get(stage.id) : undefined;
+  if (!stage) return [card];
+  const modeLabels: Record<string, string> = {
+    flight: "Aéreo",
+    train: "Trem",
+    bus: "Ônibus",
+    car: "Carro",
+    ferry: "Balsa",
+    boat: "Barco",
+    walk: "A pé",
+    transfer: "Transfer",
+    other: "Outro",
+  };
+  const facts = leg
     ? [
-        card,
-        {
-          kind: "transfer" as const,
-          id: transfer.id,
-          title: `${transfer.from.name} → ${transfer.to.name}`,
-          route: `${transfer.from.name} → ${transfer.to.name}`,
-          label: "Trem ONCF",
-          icon: "🚆",
-          detail: transfer.notes,
-          status: "Horários a confirmar",
-        },
-      ]
-    : [card];
+        { label: "Modalidade", value: modeLabels[String(leg.mode)] ?? String(leg.mode) },
+        typeof leg.distance_km === "number"
+          ? {
+              label: "Distância",
+              value: `${new Intl.NumberFormat("pt-BR", { maximumFractionDigits: 0 }).format(leg.distance_km)} km`,
+            }
+          : undefined,
+        formatRouteDuration(leg.segment_duration_minutes ?? leg.duration_minutes)
+          ? {
+              label: "Duração do trecho",
+              value: formatRouteDuration(leg.segment_duration_minutes ?? leg.duration_minutes)!,
+            }
+          : undefined,
+      ].filter((fact): fact is { label: string; value: string } => Boolean(fact))
+    : [];
+  return [
+    card,
+    {
+      kind: "transfer" as const,
+      id: stage.id,
+      title: `${stage.from.name} → ${stage.to.name}`,
+      route: `${stage.from.name} → ${stage.to.name}`,
+      icon: leg
+        ? (
+            {
+              train: "🚆",
+              bus: "🚌",
+              car: "🚗",
+              flight: "✈️",
+              ferry: "⛴️",
+              boat: "🛥️",
+              walk: "🚶",
+              transfer: "🚐",
+            } as Record<string, string>
+          )[String(leg.mode)]
+        : undefined,
+      facts,
+    },
+  ];
 });
 const gallery = media.filter((item) => item.role === "gallery");
 const totalNights =
   bases.reduce((sum, item) => sum + (item.overnightCount ?? 0), 0) + (circuit?.overnightCount ?? 0);
 const contingencyDays = dayPlans.filter((day) => day.dayNumber > 18).length;
 const baseDays = dayPlans.length - contingencyDays;
-const admissionItems = budgetItems.filter(
-  (item) => item.category === "attraction_admission" || item.category === "dining",
-);
 const pendingUnits = publicationPlan.sections.flatMap((section) =>
   section.units
     .filter((unit) => unit.status === "pending")
@@ -654,13 +711,7 @@ const cultureSafetyTopics = domainRecords
           </div>
         </div>
         <DailyTimeline
-          days={dayPlans.map((day) => ({
-            ...day,
-            entries: day.entries.map((entry) => ({
-              ...entry,
-              transportMode: entry.kind === "excursion" ? entry.transportMode : undefined,
-            })),
-          }))}
+          days={dayPlans}
           formatDate={(value) =>
             value
               ? new Intl.DateTimeFormat("pt-BR", { dateStyle: "medium", timeZone: "UTC" }).format(
@@ -669,18 +720,18 @@ const cultureSafetyTopics = domainRecords
               : ""
           }
           transportModeLabel={(mode) =>
-            (
-              ({
-                plane: "Aéreo",
-                train: "Trem",
-                bus: "Ônibus",
-                car: "Carro",
-                boat: "Barco",
-                walking: "A pé",
-              }) as Record<string, string>
-            )[mode ?? ""] ??
-            mode ??
-            "Não informado"
+            ({
+              flight: "Aéreo",
+              train: "Trem",
+              tram: "Tramway",
+              bus: "Ônibus",
+              car: "Carro / táxi",
+              ferry: "Balsa",
+              boat: "Barco",
+              walk: "A pé",
+              transfer: "Transfer",
+              other: "Outro modal",
+            })[mode ?? ""] ?? "Não informado"
           }
         />
       </section>
@@ -695,38 +746,6 @@ const cultureSafetyTopics = domainRecords
       {budgetSummary && (
         <TripBudgetSummary summary={budgetSummary as any} categoryTotals={budgetCategoryTotals} />
       )}
-      <section class="trip-route" aria-labelledby="budget-items-title">
-        <div class="catalog-heading">
-          <div>
-            <h2 id="budget-items-title">Itens de orçamento pesquisados</h2>
-            <p>
-              Valores individuais preservados por moeda e escopo. Não representam reservas ou
-              compras; não há conversão implícita para a moeda-base.
-            </p>
-          </div>
-        </div>
-        <ul class="trip-budget-list" data-testid="budget-items">
-          {admissionItems.map((item) => (
-            <li>
-              <span>{String(item.label)}</span>
-              <strong>
-                {new Intl.NumberFormat("pt-BR", {
-                  style: "currency",
-                  currency: String(item.currency),
-                  maximumFractionDigits: 0,
-                }).formatRange(Number(item.amount_min), Number(item.amount_max))}
-              </strong>
-            </li>
-          ))}
-        </ul>
-        {budgetItems.some((item) => item.id.endsWith(":trip-total-reference")) && (
-          <p data-testid="legacy-budget-reference">
-            Faixa histórica preservada em BRL: R$ 31.600–41.500 para duas pessoas, com contingência
-            de 10%. Não consolidada: os custos detalhados ainda não cobrem todas as categorias da
-            viagem.
-          </p>
-        )}
-      </section>
     </Fragment>
     <Fragment slot="preparation-visa">
       {visaRequirement && (

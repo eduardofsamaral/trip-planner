@@ -132,7 +132,7 @@ test('Egypt and Morocco: all six trip indicators and public budget summaries are
     },
     {
       path: moroccoPath,
-      budget: 'R$ 31.600–41.500',
+      budget: 'R$ 31.623–43.611',
       categories: 9,
       values: [
         '18 dias-base · até 20 com margens',
@@ -140,7 +140,7 @@ test('Egypt and Morocco: all six trip indicators and public budget summaries are
         '4 bases',
         'Outono de 2027',
         'Recife (REC)',
-        'R$ 31.600–41.500',
+        'R$ 31.623–43.611',
       ],
     },
   ];

@@ -30,13 +30,29 @@ const {
 } = Astro.props;
 
 const sections = item.sections ?? {};
-const referencedCosts = Array.isArray(item.cost_refs)
+const itemPlaceRefs = Array.isArray(item.subject_refs)
+  ? item.subject_refs.filter((reference: Record<string, any>) => reference.type === "Place")
+  : [];
+const explicitCosts = Array.isArray(item.cost_refs)
   ? item.cost_refs
       .map((reference: Record<string, any>) =>
         budgetItems.find((budget) => budget.id === reference.id),
       )
       .filter((budget): budget is Record<string, any> => Boolean(budget))
   : [];
+const relatedPlaceCosts = budgetItems.filter((budget) => {
+  const relatedEntity = budget.related_entity;
+  return (
+    budget.category === "attraction_admission" &&
+    relatedEntity?.type === "Place" &&
+    itemPlaceRefs.some(
+      (reference: Record<string, any>) =>
+        reference.id === relatedEntity.id &&
+        (!reference.scope || !relatedEntity.scope || reference.scope === relatedEntity.scope),
+    )
+  );
+});
+const referencedCosts = explicitCosts.length > 0 ? explicitCosts : relatedPlaceCosts;
 const duration = item.typical_visit_duration;
 const formatDuration = (value: Record<string, any> | undefined) => {
   if (!value || typeof value.minimum !== "number" || typeof value.maximum !== "number") return "";
@@ -68,34 +84,35 @@ const durationNote =
 const summarizeOpeningHours = (value: unknown) => {
   if (typeof value !== "string" || !value.trim()) return undefined;
   const text = value.trim();
-  const saqqara = text.match(/Saqqara:\s*(\d{2}h[–-]\d{2}h)/i);
+  const saqqara = text.match(/Saqqara:\s*(\d{1,2}h\d{0,2}\s*[–-]\s*\d{1,2}h\d{0,2})/i);
   if (saqqara) {
     return {
-      value: `Saqqara · ${saqqara[1]}`,
-      note: /Ramadan/i.test(text) ? "Ramadan: horário reduzido" : "Horário sujeito à temporada",
+      value: `Saqqara · ${saqqara[1].replace(/\s+/g, "")}`,
+      note: /Ramadan/i.test(text) ? "Ramadan: horário reduzido" : undefined,
     };
   }
-  const daily = text.match(/Diariamente a partir das (\d{2}h)/i);
-  const closing = text.match(/fechamento às (\d{2}h)/i);
-  const lastEntry = text.match(/última entrada às (\d{2}h)/i);
+  const daily = text.match(/Diariamente a partir das (\d{1,2}h\d{0,2})/i);
+  const closing = text.match(/fechamento às (\d{1,2}h\d{0,2})/i);
+  const lastEntry = text.match(/última entrada às (\d{1,2}h\d{0,2})/i);
   if (daily && closing) {
     return {
       value: `Diariamente · ${daily[1]}–${closing[1]}`,
-      note: lastEntry ? `Última entrada: ${lastEntry[1]}` : "Confirmar horário de entrada",
+      note: lastEntry ? `Última entrada: ${lastEntry[1]}` : undefined,
     };
   }
   if (closing) {
     return {
       value: `Fechamento às ${closing[1]}`,
-      note: lastEntry
-        ? `Última entrada: ${lastEntry[1]}`
-        : "Abertura e última entrada variam; reconfirmar",
+      note: lastEntry ? `Última entrada: ${lastEntry[1]}` : undefined,
     };
   }
-  const range = text.match(/(\d{2}h[–-]\d{2}h)/);
+  const range = text.match(/(\d{1,2}h\d{0,2}\s*[–-]\s*\d{1,2}h\d{0,2})/i);
   return range
-    ? { value: range[1], note: "Consultar variações sazonais" }
-    : { value: "Consultar horário", note: "" };
+    ? {
+        value: range[1].replace(/\s*[-–]\s*/, "–"),
+        note: lastEntry ? `Última entrada: ${lastEntry[1]}` : undefined,
+      }
+    : undefined;
 };
 const formatPriceAmount = (budget: Record<string, any>) => {
   if (
@@ -103,7 +120,7 @@ const formatPriceAmount = (budget: Record<string, any>) => {
     typeof budget.amount_max !== "number" ||
     typeof budget.currency !== "string"
   )
-    return "Consultar valor";
+    return "";
   const amount =
     budget.amount_min === budget.amount_max
       ? String(budget.amount_min)
@@ -121,48 +138,70 @@ const shortTicketType = (label: unknown) => {
   return "";
 };
 const hours = summarizeOpeningHours(sections.opening_hours);
-const primaryCost = referencedCosts[0];
-const additionalCosts = referencedCosts.slice(1).map((budget: Record<string, any>) => {
-  const type = shortTicketType(budget.label);
-  return `${type ? `${type}: ` : ""}${formatPriceAmount(budget)}`;
-});
+const bestVisitWindow =
+  typeof item.best_visit_window === "string" && item.best_visit_window.trim()
+    ? item.best_visit_window.trim()
+    : undefined;
+const primaryCost = referencedCosts.find((budget) => formatPriceAmount(budget).length > 0);
+const additionalCosts = referencedCosts
+  .filter((budget) => budget !== primaryCost)
+  .map((budget: Record<string, any>) => {
+    const amount = formatPriceAmount(budget);
+    if (!amount) return "";
+    const type = shortTicketType(budget.label);
+    return `${type ? `${type}: ` : ""}${amount}`;
+  })
+  .filter(Boolean);
 const costNote = additionalCosts.length
   ? additionalCosts.join(" · ")
   : primaryCost?.cost_scope === "per_person"
     ? "Adulto estrangeiro · por pessoa"
     : primaryCost?.certainty === "estimate"
       ? "Estimativa"
-      : "Adulto estrangeiro";
+      : "";
+const durationValue = formatDuration(duration);
 const indicators = [
-  ...(duration
+  ...(durationValue
     ? [
         {
-          key: "duration",
+          id: "duration",
           label: "Duração estimada",
-          value: formatDuration(duration),
-          note: durationNote,
+          value: durationValue,
+          note: durationNote || undefined,
           icon: "/trip-planner/assets/icons/timer.svg",
         },
       ]
     : []),
-  ...(hours
+  ...(hours?.value
     ? [
         {
-          key: "hours",
-          label: "Horários",
+          id: "opening_hours",
+          label: "Funcionamento",
           value: hours.value,
-          note: hours.note,
+          note: hours.note || undefined,
           icon: "/trip-planner/assets/icons/clock.svg",
+        },
+      ]
+    : []),
+  ...(bestVisitWindow
+    ? [
+        {
+          id: "best_time",
+          label: "Quando visitar",
+          value: bestVisitWindow,
+          icon: "/trip-planner/assets/icons/sunrise.svg",
         },
       ]
     : []),
   ...(primaryCost
     ? [
         {
-          key: "admission",
+          id: "admission",
           label: "Ingresso",
-          value: `${formatPriceAmount(primaryCost)}${shortTicketType(primaryCost.label) ? ` · ${shortTicketType(primaryCost.label)}` : ""}`,
-          note: costNote,
+          value: `${formatPriceAmount(primaryCost)}${
+            shortTicketType(primaryCost.label) ? ` · ${shortTicketType(primaryCost.label)}` : ""
+          }`,
+          note: costNote || undefined,
           icon: "/trip-planner/assets/icons/ticket.svg",
         },
       ]
@@ -212,7 +251,7 @@ const indicators = [
           value={indicator.value}
           icon={indicator.icon}
           note={indicator.note}
-          indicator={indicator.key}
+          indicator={indicator.id}
           testId="attraction-indicator"
         />
       ))}

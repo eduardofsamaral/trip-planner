@@ -211,19 +211,19 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".experience-card")).toHaveCount(13);
   const gemAttraction = page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Grande Museu Egípcio" }).first();
   await expect(gemAttraction.locator('[data-indicator="duration"]')).toContainText("Duração estimada");
-  await expect(gemAttraction.locator('[data-indicator="hours"]')).toContainText("Horários");
+  await expect(gemAttraction.locator('[data-indicator="opening_hours"]')).toContainText("Funcionamento");
   const gemAdmission = gemAttraction.locator('[data-indicator="admission"]');
   await expect(gemAdmission).toHaveCount(1);
   await expect(gemAdmission).toContainText("EGP");
   await expect(gemAdmission.locator(".atlas-indicator__label")).toHaveText("Ingresso");
   await expect(page.locator(".emergency-contact-card__icon").first()).toHaveAttribute("src", /shield-alert\.svg$/);
-  await expect(gemAttraction.locator('[data-indicator="hours"] .atlas-indicator__value')).not.toContainText("Ministério");
-  await expect(gemAttraction.locator('[data-indicator="hours"] .atlas-indicator__note')).not.toContainText("planejar a sequência");
+  await expect(gemAttraction.locator('[data-indicator="opening_hours"] .atlas-indicator__value')).not.toContainText("Ministério");
+  await expect(gemAttraction.locator('[data-indicator="opening_hours"] .atlas-indicator__note')).toHaveCount(0);
   const abuSimbel = page.getByTestId("excursion-cards").getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Abu Simbel" });
   await expect(abuSimbel).toHaveCount(1);
   await expect(page.getByTestId("city-attractions").getByText("Abu Simbel")).toHaveCount(0);
-  await expect(abuSimbel.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Diariamente · 06h–17h");
-  await expect(abuSimbel.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Última entrada: 16h");
+  await expect(abuSimbel.locator('[data-indicator="opening_hours"] .atlas-indicator__value')).toHaveText("Diariamente · 06h–17h");
+  await expect(abuSimbel.locator('[data-indicator="opening_hours"] .atlas-indicator__note')).toHaveText("Última entrada: 16h");
   await expect(abuSimbel.locator('[data-indicator="duration"] .atlas-indicator__value')).toHaveText("1h30–2h");
   await expect(abuSimbel.locator('[data-indicator="admission"] .atlas-indicator__label')).toHaveText("Ingresso");
   const luxorExcursionCards = page.locator("#city-base-panel-luxor").getByTestId("excursion-cards");
@@ -239,8 +239,8 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(denderaAdmissionNote).toContainText("Panorama do teto");
   await expect(denderaAdmissionNote).toContainText("Catacumbas/serdab");
   await expect(denderaAdmissionNote).toContainText("Estacionamento");
-  await expect(denderaAttraction.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Diariamente · 07h–17h");
-  await expect(denderaAttraction.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Última entrada: 16h");
+  await expect(denderaAttraction.locator('[data-indicator="opening_hours"] .atlas-indicator__value')).toHaveText("Diariamente · 07h–17h");
+  await expect(denderaAttraction.locator('[data-indicator="opening_hours"] .atlas-indicator__note')).toHaveText("Última entrada: 16h");
   await expect(denderaAttraction.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 300 · geral");
   const luxorDayTrip = page.locator("#city-base-panel-luxor").getByTestId("excursion-card");
   await expect(luxorDayTrip).toContainText("5–6 h porta a porta");
@@ -262,18 +262,19 @@ test("renders canonical Egypt data using the existing site design system", async
     .filter({ hasText: "Necrópole de Saqqara" })).toHaveCount(0);
   await expect(localCairoAttractions.getByTestId("editorial-card-AttractionEditorial")
     .filter({ hasText: "Mênfis (Mit Rahina)" })).toHaveCount(0);
-  await expect(saqqaraCard.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Saqqara · 08h–16h");
-  await expect(saqqaraCard.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Ramadan: horário reduzido");
+  await expect(saqqaraCard.locator('[data-indicator="opening_hours"] .atlas-indicator__value')).toHaveText("Saqqara · 08h–16h");
+  await expect(saqqaraCard.locator('[data-indicator="opening_hours"] .atlas-indicator__note')).toHaveText("Ramadan: horário reduzido");
+  await expect(saqqaraCard.locator('[data-indicator="best_time"] .atlas-indicator__label')).toHaveText("Quando visitar");
   await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 600 · geral");
   await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("inclusivo: EGP 1400");
   await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("Estacionamento: EGP 25");
-  await expect(memphisCard.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("09h–15h");
+  await expect(memphisCard.locator('[data-indicator="opening_hours"] .atlas-indicator__value')).toHaveText("09h–15h");
   await expect(memphisCard.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 200 · Mênfis");
   await expect(memphisCard.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("Mênfis: EGP 25");
   await expect(memphisCard.locator(".experience-card__photo img")).toHaveAttribute("src", /Memphis%20open%20air%20museum/);
   await expect(saqqaraCard.locator('[data-indicator="admission"] .atlas-indicator__note')).not.toContainText("Mênfis");
-  await expect(saqqaraCard.getByTestId("attraction-indicator")).toHaveCount(3);
-  await expect(memphisCard.getByTestId("attraction-indicator")).toHaveCount(3);
+  await expect(saqqaraCard.getByTestId("attraction-indicator")).toHaveCount(4);
+  await expect(memphisCard.getByTestId("attraction-indicator")).toHaveCount(4);
   await expect(gemAttraction).not.toContainText("Estimated Duration");
   await expect(gemAttraction).not.toContainText("access:");
   await expect(gemAttraction).not.toContainText("notes:");
@@ -656,9 +657,9 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Atração" })).toHaveCount(0);
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: "Sugestão" })).toHaveCount(0);
   await expect(page.locator(".daily-timeline__entry-label").filter({ hasText: /Aéreo|Ônibus|Transporte|Excursão/ })).toHaveCount(0);
-  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /Voo aéreo.*Cairo\/Gizé.*Aswan/ })).toBeVisible();
-  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /Excursão de ônibus.*Abu Simbel/ })).toBeVisible();
-  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: /^\s*🚐\s*Aeroporto → hospedagem/i })).toBeVisible();
+  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: "Aéreo" })).toHaveCount(4);
+  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: "Excursão · ônibus · Abu Simbel" })).toBeVisible();
+  await expect(page.locator(".daily-timeline__mobility-legend").filter({ hasText: "Transfer" })).toHaveCount(3);
   for (const dayNumber of [7, 9, 14]) {
     const day = page.getByTestId("day-card").nth(dayNumber - 1);
     await expect(day.locator(".daily-timeline__mobility-legend")).toHaveCount(1);
@@ -711,7 +712,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(firstDay.locator(".daily-timeline__summary")).toContainText("Data operacional de referência");
   await expect(firstDay.locator(".daily-timeline__summary")).not.toContainText(/voo internacional/i);
   await expect(firstDay.locator(".daily-timeline__entry p").filter({ hasText: "Saída de Recife (REC)" })).toHaveCount(0);
-  await expect(firstDay.locator(".daily-timeline__mobility-legend")).toContainText(/voo internacional/i);
+  await expect(firstDay.locator(".daily-timeline__mobility-legend")).toContainText(/aéreo/i);
   await expect(firstDay.locator(".daily-timeline__entry-label")).toHaveCount(0);
 
   const cairoAswanDay = page.getByTestId("day-card").nth(6);
@@ -727,7 +728,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(luxorCairoDay.locator(".daily-timeline__summary")).not.toContainText(/voo doméstico/i);
   const returnDay = page.getByTestId("day-card").nth(14);
   await expect(returnDay.locator(".daily-timeline__summary")).not.toContainText(/voo internacional de retorno/i);
-  await expect(returnDay.locator(".daily-timeline__mobility-legend")).toContainText(/voo internacional/i);
+  await expect(returnDay.locator(".daily-timeline__mobility-legend")).toContainText("Aéreo");
   await expect(page.getByRole("heading", { name: "Orçamento", exact: true })).toBeVisible();
   const cityNames = await page.locator("#city-base-panel-cairo-gize .trip-city-chapter h3, #city-base-panel-aswan .trip-city-chapter h3, #city-base-panel-luxor .trip-city-chapter h3").allTextContents();
   expect(cityNames).toHaveLength(3);
@@ -1243,8 +1244,8 @@ test("shows Dendera as an optional excursion inside Luxor without duplicating it
   await expect(denderaAttraction).toBeVisible();
   await expect(denderaAttraction.locator(".experience-card__photo--wide img")).toHaveCount(1);
   await expect(denderaAttraction.locator(".experience-card__gallery img")).toHaveCount(2);
-  await expect(denderaAttraction.locator('[data-indicator="hours"] .atlas-indicator__value')).toHaveText("Diariamente · 07h–17h");
-  await expect(denderaAttraction.locator('[data-indicator="hours"] .atlas-indicator__note')).toHaveText("Última entrada: 16h");
+  await expect(denderaAttraction.locator('[data-indicator="opening_hours"] .atlas-indicator__value')).toHaveText("Diariamente · 07h–17h");
+  await expect(denderaAttraction.locator('[data-indicator="opening_hours"] .atlas-indicator__note')).toHaveText("Última entrada: 16h");
   await expect(denderaAttraction.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("EGP 300 · geral");
   await expect(denderaAttraction.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("Panorama do teto");
   await expect(denderaAttraction.locator('[data-indicator="admission"] .atlas-indicator__note')).toContainText("Catacumbas/serdab");

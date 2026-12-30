@@ -35,6 +35,13 @@ test.describe("Morocco Astro preview", () => {
       await expect(routeTrack.locator(".trip-base").first().getByTestId("route-transfer-caption")).toHaveCount(0);
       await expect(routeTrack.locator(".trip-base").nth(3).getByTestId("route-transfer-caption")).toContainText("Fez → Rabat");
       await expect(routeTrack.locator(".trip-base").nth(3).locator(".trip-base__transfer-icon")).toContainText("🚆");
+      await expect(routeTrack.locator(".trip-base").nth(3).getByTestId("route-transfer-caption")).toContainText("202 km");
+      await expect(routeTrack.locator(".trip-base").nth(3).getByTestId("route-transfer-caption")).toContainText("2h59");
+      await expect(routeTrack.locator(".trip-base").nth(3).getByTestId("route-transfer-caption")).not.toContainText("preferencial");
+      await expect(routeTrack.locator(".trip-base").nth(3).getByTestId("route-transfer-caption")).not.toContainText("confirmados no bilhete");
+      await expect(routeTrack.locator(".trip-base").nth(4).getByTestId("route-transfer-caption")).toContainText("92 km");
+      await expect(routeTrack.locator(".trip-base").nth(4).getByTestId("route-transfer-caption")).toContainText("1h06");
+      await expect.poll(() => routeTrack.locator(".trip-base__media img").evaluateAll((images) => images.length > 0 && images.every((image) => getComputedStyle(image).borderRadius === "0px"))).toBe(true);
       await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
       await expect(page.getByText("Deslocamento contínuo", { exact: true })).toHaveCount(0);
       const routeNext = page.getByRole("button", { name: "Próxima etapa" });
@@ -168,6 +175,53 @@ test.describe("Morocco Astro preview", () => {
     await expect(page.getByTestId("editorial-group-CityEditorial")).toHaveCount(4);
   });
 
+  test("attraction indicators follow semantic data and responsive width contracts", async ({ page }) => {
+    await openMoroccoPreview(page);
+    const attractions = page.getByTestId("editorial-card-AttractionEditorial");
+    const rendered = await attractions.evaluateAll((cards) =>
+      cards.map((card) => {
+        const indicatorElements = Array.from(
+          card.querySelectorAll<HTMLElement>(".experience-card__stats > .atlas-indicator"),
+        );
+        return {
+          hasStats: Boolean(card.querySelector(".experience-card__stats")),
+          count: indicatorElements.length,
+          ids: indicatorElements.map((element) => element.dataset.indicator ?? ""),
+          labels: indicatorElements.map((element) => element.querySelector(".atlas-indicator__label")?.textContent?.trim() ?? ""),
+          values: indicatorElements.map((element) => element.querySelector(".atlas-indicator__value")?.textContent?.trim() ?? ""),
+        };
+      }),
+    );
+    const order = ["duration", "opening_hours", "best_time", "admission", "access", "physical_effort"];
+    expect(new Set(rendered.map((item) => item.count)).size).toBeGreaterThan(1);
+    expect(rendered.some((item) => item.count === 2)).toBe(true);
+    expect(rendered.some((item) => item.count >= 3)).toBe(true);
+    for (const item of rendered) {
+      expect(item.hasStats).toBe(item.count > 0);
+      expect(item.ids).toEqual([...item.ids].sort((left, right) => order.indexOf(left) - order.indexOf(right)));
+      expect(item.labels.every((label) => label.length > 0)).toBe(true);
+      expect(item.values.every((value) => value.length > 0)).toBe(true);
+    }
+
+    const bahia = attractions.filter({ hasText: "Palácio Bahia" }).first();
+    await expect(bahia.locator('[data-indicator="duration"] .atlas-indicator__value')).toHaveText("1h–1h30");
+    await expect(bahia.locator('[data-indicator="opening_hours"] .atlas-indicator__value')).toHaveText("09h–17h");
+    await expect(bahia.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("MAD 100");
+
+    await page.locator('[data-tab-trigger="fez"]').click();
+    const meknes = attractions.filter({ hasText: "Meknes (Volubilis opcional)" }).first();
+    const meknesStats = meknes.locator(".experience-card__stats");
+    await expect(meknes.locator('[data-indicator="best_time"] .atlas-indicator__label')).toHaveText("Quando visitar");
+    const desktopColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/).length);
+    expect(desktopColumns).toBe(4);
+    await page.setViewportSize({ width: 800, height: 1000 });
+    const tabletColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/).length);
+    expect(tabletColumns).toBe(2);
+    await page.setViewportSize({ width: 390, height: 844 });
+    const mobileColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/).length);
+    expect(mobileColumns).toBe(1);
+  });
+
   test("gastronomy inventory, carousel interaction and dish classification", async ({ page }) => {
     await openMoroccoPreview(page);
       await expect(page.locator(".food-card")).toHaveCount(2);
@@ -222,19 +276,23 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByTestId("editorial-card-RestaurantEditorial")).toHaveCount(1);
   });
 
-  test("renders canonical incomplete budget summary without treating the legacy range as a total", async ({ page }) => {
+  test("renders the recalculated budget without the researched item catalog", async ({ page }) => {
     await openMoroccoPreview(page);
     const budget = page.getByTestId("trip-budget-summary");
     await expect(budget).toBeVisible();
-    await expect(budget).toHaveAttribute("data-budget-status", "incomplete");
-    await expect(budget.getByTestId("trip-budget-summary-total")).toHaveText("Não consolidado");
+    await expect(budget).toHaveAttribute("data-budget-status", "complete");
+    await expect(budget.getByTestId("trip-budget-summary-total")).toContainText(/31\.623.*43\.611/);
     await expect(budget).toContainText("2 pessoas");
     await expect(budget).toContainText("18 dias e 16 noites");
     await expect(budget).toContainText("contingência de 10%");
-    await expect(budget.locator('[data-budget-category="attractions"]')).toBeVisible();
-    await expect(budget.locator('[data-budget-category="international_airfare"]')).toContainText("A cotar");
-    await expect(page.getByTestId("legacy-budget-reference")).toContainText("R$ 31.600–41.500");
-    await expect(page.getByTestId("budget-items").locator("li")).toHaveCount(12);
+    await expect(budget.locator('[data-budget-category="international_airfare"]')).toContainText("R$ 13.000");
+    await expect(budget.locator('[data-budget-category="international_airfare"]')).toContainText("R$ 18.000");
+    await expect(budget.locator('[data-budget-category="attractions"]')).toContainText("R$ 963");
+    await expect(budget.locator('[data-budget-category="visas"]')).toContainText("R$ 0");
+    await expect(budget.getByText("A cotar")).toHaveCount(0);
+    await expect(page.getByRole("heading", { name: "Itens de orçamento pesquisados", exact: true })).toHaveCount(0);
+    await expect(page.getByTestId("legacy-budget-reference")).toHaveCount(0);
+    await expect(page.getByTestId("budget-items")).toHaveCount(0);
   });
 
   test("page sections, gallery, pending migration and content hygiene", async ({ page }) => {
@@ -255,7 +313,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByRole("heading", { name: "Calendário da viagem" })).toBeVisible();
 
       await expect(page.getByRole("heading", { name: "Orçamento", exact: true })).toBeVisible();
-      await expect(page.getByRole("heading", { name: "Itens de orçamento pesquisados" })).toBeVisible();
+      await expect(page.getByRole("heading", { name: "Itens de orçamento pesquisados", exact: true })).toHaveCount(0);
 
       const bodyText = await page.locator("body").innerText();
       expect(bodyText).not.toContain("Gastronomia egípcia");
@@ -336,4 +394,24 @@ test.describe("Morocco Astro preview", () => {
       expect(results.violations).toEqual([]);
   });
 
+
+  test("daily timeline mobility legend uses canonical typed modes", async ({ page }) => {
+    await openMoroccoPreview(page);
+    const rabatToCasablanca = page
+      .locator(".daily-timeline__card")
+      .filter({ hasText: "Rabat → Casablanca e passeio leve" });
+    await expect(rabatToCasablanca.locator(".daily-timeline__mobility-legend")).toContainText(
+      "Trem · Tramway · Carro / táxi · A pé",
+    );
+    await expect(rabatToCasablanca.locator(".daily-timeline__mobility-legend")).toContainText("🚆");
+    await expect(rabatToCasablanca.locator(".daily-timeline__mobility-legend")).toContainText("🚊");
+    await expect(rabatToCasablanca).not.toContainText("A transferência ocorre depois do dia completo em Rabat");
+    const outboundFlight = page
+      .locator(".daily-timeline__card")
+      .filter({ hasText: "Recife → Marrakech" });
+    await expect(outboundFlight.locator(".daily-timeline__mobility-legend")).toContainText("Aéreo");
+    await expect(outboundFlight.locator(".daily-timeline__mobility-legend")).toContainText("✈️");
+    const meknes = page.locator(".daily-timeline__card").filter({ hasText: "Meknes (Volubilis opcional)" });
+    await expect(meknes.locator(".daily-timeline__mobility-legend")).toHaveCount(0);
+  });
 });

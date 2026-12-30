@@ -242,12 +242,12 @@ class VisitGroupTabsTests(unittest.TestCase):
         self.assertNotIn('title="Sítio arqueológico de Volubilis"', self.trip)
         self.assertNotIn("Volubilis no Dia 11", self.trip)
 
-    def test_pilot_scope_preserves_route_nights_and_budget_suspension(self):
+    def test_pilot_scope_preserves_route_nights_and_recalculated_budget(self):
         self.assertEqual(len(re.findall(r"(?m)^  - day: \d+$", self.trip)), 20)
         self.assertIn("16 noites no destino", self.trip)
         self.assertIn("18 dias-base", self.trip)
         self.assertIn("dias 19–20 são contingências opcionais", self.trip)
-        self.assertIn("Estimativa preliminar de R$ 31.600–41.500 para duas pessoas", self.trip)
+        self.assertIn("Estimativa de planejamento de R$ 31.623–43.611 para duas pessoas", self.trip)
         self.assertIn("Orçamento anterior suspenso até cotação", self.trip)
         self.assertNotIn("Orçamento-base pendente de revisão", self.trip)
 

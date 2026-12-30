@@ -60,7 +60,6 @@ records:
       - scope: shared
         type: Place
         id: place:city:meknes
-    transport_mode: other
     certainty: suggestion
   - id: morocco-2027:excursion:volubilis
     type: Excursion

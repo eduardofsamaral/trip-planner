@@ -270,3 +270,30 @@ records:
         evidence_refs:
           - { scope: trip, type: Evidence, id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026 }
 
+
+  - id: morocco-2027:transport-leg:fez-rabat
+    type: TransportLeg
+    mode: train
+    from: { scope: shared, type: Place, id: place:city:fez }
+    to: { scope: shared, type: Place, id: place:city:rabat }
+    operator: ONCF
+    segment_duration_minutes: 179
+    distance_km: 202
+    distance_basis: rail
+    certainty: estimate
+    booking_status: not_booked
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: morocco-2027:evidence:transport-fez-rabat }
+  - id: morocco-2027:transport-leg:rabat-casablanca
+    type: TransportLeg
+    mode: train
+    from: { scope: shared, type: Place, id: place:city:rabat }
+    to: { scope: shared, type: Place, id: place:city:casablanca }
+    operator: ONCF
+    segment_duration_minutes: 66
+    distance_km: 92
+    distance_basis: rail
+    certainty: estimate
+    booking_status: not_booked
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: morocco-2027:evidence:transport-rabat-casablanca }
