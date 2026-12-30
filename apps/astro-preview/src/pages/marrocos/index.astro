@@ -731,8 +731,8 @@ const cultureSafetyTopics = domainRecords
           <div>
             <h2 id="budget-items-title">Itens de orçamento pesquisados</h2>
             <p>
-              Referências individuais preservadas por moeda e escopo. Valores não representam
-              reservas ou compras; itens opcionais não integram o resumo-base.
+              Valores individuais preservados por moeda e escopo. Não representam reservas ou
+              compras; não há conversão implícita para a moeda-base.
             </p>
           </div>
         </div>
@@ -750,7 +750,7 @@ const cultureSafetyTopics = domainRecords
         {budgetItems.some((item) => item.id.endsWith(":trip-total-reference")) && (
           <p data-testid="legacy-budget-reference">
             Faixa histórica preservada em BRL: R$ 31.600–41.500 para duas pessoas, com contingência de 10%.
-            Não consolidada: a composição original por categoria ainda não permite validar esse total.
+            Não consolidada: os custos detalhados ainda não cobrem todas as categorias da viagem.
           </p>
         )}
       </section>
