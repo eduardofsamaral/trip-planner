@@ -256,8 +256,11 @@ const budgetLabel =
   budgetSummary?.status === "complete" &&
   typeof budgetSummary.amount_min === "number" &&
   typeof budgetSummary.amount_max === "number"
-    ? new Intl.NumberFormat("pt-BR", { style: "currency", currency: budgetSummary.base_currency, maximumFractionDigits: 0 })
-        .formatRange(budgetSummary.amount_min, budgetSummary.amount_max)
+    ? new Intl.NumberFormat("pt-BR", {
+        style: "currency",
+        currency: budgetSummary.base_currency,
+        maximumFractionDigits: 0,
+      }).formatRange(budgetSummary.amount_min, budgetSummary.amount_max)
     : "Não consolidado";
 const pendingLabels: Record<string, string> = {
   "attraction-meknes-volubilis": "Ficha editorial do bate-volta Meknes / Volubilis",
@@ -721,10 +724,7 @@ const cultureSafetyTopics = domainRecords
     </Fragment>
     <Fragment slot="budget">
       {budgetSummary && (
-        <TripBudgetSummary
-          summary={budgetSummary as any}
-          categoryTotals={budgetCategoryTotals}
-        />
+        <TripBudgetSummary summary={budgetSummary as any} categoryTotals={budgetCategoryTotals} />
       )}
       <section class="trip-route" aria-labelledby="budget-items-title">
         <div class="catalog-heading">
@@ -741,16 +741,20 @@ const cultureSafetyTopics = domainRecords
             <li>
               <span>{String(item.label)}</span>
               <strong>
-                {new Intl.NumberFormat("pt-BR", { style: "currency", currency: String(item.currency), maximumFractionDigits: 0 })
-                  .formatRange(Number(item.amount_min), Number(item.amount_max))}
+                {new Intl.NumberFormat("pt-BR", {
+                  style: "currency",
+                  currency: String(item.currency),
+                  maximumFractionDigits: 0,
+                }).formatRange(Number(item.amount_min), Number(item.amount_max))}
               </strong>
             </li>
           ))}
         </ul>
         {budgetItems.some((item) => item.id.endsWith(":trip-total-reference")) && (
           <p data-testid="legacy-budget-reference">
-            Faixa histórica preservada em BRL: R$ 31.600–41.500 para duas pessoas, com contingência de 10%.
-            Não consolidada: os custos detalhados ainda não cobrem todas as categorias da viagem.
+            Faixa histórica preservada em BRL: R$ 31.600–41.500 para duas pessoas, com contingência
+            de 10%. Não consolidada: os custos detalhados ainda não cobrem todas as categorias da
+            viagem.
           </p>
         )}
       </section>
