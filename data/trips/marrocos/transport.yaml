@@ -197,6 +197,42 @@ records:
           - id: airport-access
             description: "Calcular o acesso da hospedagem ao Aeroporto Mohammed V considerando trânsito, horário do voo e margem para check-in."
     options:
+      - id: cmn-cape-verde-rec
+        mode: flight
+        status: conditional
+        label: Condicional · via Cabo Verde
+        certainty: estimate
+        booking_status: not_booked
+        operator: Royal Air Maroc / Cabo Verde Airlines · combinação e emissão a confirmar
+        route: [CMN, RAI, REC]
+        connections: [RAI · Praia]
+        journey_duration: { min_minutes: 475 }
+        comfort: Menor tempo de voo somado, mas exige combinação de companhias e depende de operação sazonal.
+        frequency: A malha consultada indica serviço sazonal com término em outubro; não presumir operação durante todo o outono de 2027.
+        connection_risk: Alto até confirmar bilhete único, proteção da conexão e bagagem transferida entre companhias.
+        description: "Referência de 7h55 de voo somado via Praia, sem incluir espera. A ligação CMN–RAI é indicada como sazonal e termina em outubro na malha consultada."
+        when_to_use: "Somente se a data exata estiver dentro da janela operacional e houver emissão única com conexão protegida."
+        limitations: "Não tratar como opção disponível para novembro/2027 nem aceitar self-transfer. Confirmar operação, tarifa, bagagem e proteção."
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026 }
+      - id: cmn-sal-rec
+        mode: flight
+        status: conditional
+        label: Condicional · via Ilha do Sal
+        certainty: estimate
+        booking_status: not_booked
+        operator: Royal Air Maroc / Cabo Verde Airlines · combinação e emissão a confirmar
+        route: [CMN, SID, REC]
+        connections: [SID · Ilha do Sal]
+        journey_duration: { min_minutes: 480 }
+        comfort: Alternativa de menor tempo de voo somado, sujeita a sazonalidade e integração entre companhias.
+        frequency: A malha consultada indica serviço sazonal com término em outubro; confirmar datas e frequência.
+        connection_risk: Alto até confirmar bilhete único, conexão protegida e bagagem transferida.
+        description: "Referência de 8h00 de voo somado via Ilha do Sal, sem incluir espera. A ligação CMN–SID é indicada como sazonal."
+        when_to_use: "Comparar apenas se a operação coincidir com a data exata e houver proteção integral da conexão."
+        limitations: "Não presumir disponibilidade no outono inteiro; confirmar operação, tarifa, bagagem e emissão antes de considerar."
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026 }
       - id: cmn-lis-rec
         mode: flight
         status: preferred
