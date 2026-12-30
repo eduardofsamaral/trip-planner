@@ -45,7 +45,14 @@ describe("Morocco structured publication aggregate", () => {
     expect(cityEditorial.every((record) => typeof record.about === "string" && record.about.length > 0)).toBe(true);
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.profile === "string")).toBe(true);
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.arrival_and_mobility === "string")).toBe(true);
-    expect(cityEditorial.every((record) => Array.isArray((record.sections as Record<string, unknown>)?.local_transport) && ((record.sections as Record<string, unknown>).local_transport as unknown[]).length > 0)).toBe(true);
+    // Local transport is a dedicated editorial record, not a required CityEditorial section.
+    const localTransportEditorials = records.filter((record) => record.type === "LocalTransportEditorial");
+    expect(localTransportEditorials).toHaveLength(4);
+    expect(localTransportEditorials.every((record) =>
+      Array.isArray(record.subject_refs) &&
+      (record.subject_refs as Array<{ type?: string }>).length === 1 &&
+      (record.subject_refs as Array<{ type?: string }>)[0]?.type === "VisitGroup",
+    )).toBe(true);
     expect(records.filter((record) => record.type === "Evidence")).toHaveLength(29);
     expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(25);
     const meknesEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-meknes");
@@ -141,7 +148,8 @@ describe("Morocco structured publication aggregate", () => {
     expect(provenance.length).toBeGreaterThan(0);
     expect(provenance.every((source) =>
       (source?.path === "trips/marrocos.md" ||
-        source?.path === "data/trips/marrocos/experiences.yaml") &&
+        source?.path === "data/trips/marrocos/experiences.yaml" ||
+        (typeof source?.path === "string" && /^editorial\/trips\/morocco-2027\/destinations\/place-city-[a-z-]+\.md$/.test(source.path))) &&
       (source.sha256 === undefined ||
         (typeof source.sha256 === "string" && /^[0-9a-f]{64}$/.test(source.sha256))),
     )).toBe(true);
@@ -154,7 +162,7 @@ describe("Morocco structured publication aggregate", () => {
     expect(new Set(markdownHashes).size).toBe(1);
   });
 
-  it("publishes 36 core fiches and three preparation blocks, composing all 20 days and media", () => {
+  it("publishes all 43 planned editorial units, composing all 20 days and media", () => {
     const loaded = load();
     expect(loaded.dataset).toBeTruthy();
     const validators = createDomainSchemaValidators();
@@ -169,14 +177,14 @@ describe("Morocco structured publication aggregate", () => {
     expect(publication.status).toBe("ready");
     expect(publication.coverage).toMatchObject({
       inventoryStatus: "complete",
-      publicEditorialUnitCount: 39,
-      migratedEditorialUnitCount: 39,
+      publicEditorialUnitCount: 43,
+      migratedEditorialUnitCount: 43,
       pendingEditorialUnitCount: 0,
       excludedEditorialUnitCount: 0,
       internalEditorialUnitCount: 0,
-      editorialRecordCount: 39,
+      editorialRecordCount: 43,
     });
-    expect(publication.editorialItems).toHaveLength(39);
+    expect(publication.editorialItems).toHaveLength(43);
     expect(publication.editorialPreviewItems).toHaveLength(0);
     expect(publication.dayPlans).toHaveLength(20);
     expect(publication.dayPlans.map((day) => day.dayNumber)).toEqual(Array.from({ length: 20 }, (_, index) => index + 1));
@@ -193,7 +201,7 @@ describe("Morocco structured publication aggregate", () => {
       description: "Uma jornada por paisagens em transformação: passagens do Alto Atlas, kasbahs de terra, vales e gargantas do sul, oásis e dunas do Saara, seguindo pelo Médio Atlas até Fez.",
       routeLabel: "Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez",
     });
-    expect(publication.media).toHaveLength(30);
+    expect(publication.media).toHaveLength(37);
     expect(publication.budgetSummary).toMatchObject({
       type: "TripBudgetSummary",
       status: "complete",
