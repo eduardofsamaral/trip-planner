@@ -9,6 +9,7 @@ import {
   resolveAreaName,
   resolveFoodExperience,
   resolveRelatedDomainRecord,
+  resolveRestaurantSpecialties,
   type EditorialLookupRecord,
 } from "../lib/editorial-domain-adapters.js";
 
@@ -408,7 +409,7 @@ const editorialComponents = {
             item,
             images: mediaFor(item),
             areaName: group.type === "RestaurantEditorial" ? areaNameFor(item) : undefined,
-            specialties: relatedDomainRecordFor(item, "Restaurant")?.specialties,
+            specialties: resolveRestaurantSpecialties(lookupItem(item), lookupRecords),
             budgetItems,
             priority: classification(item.classification),
             summary: typeof item.summary === "string" ? item.summary : "",
