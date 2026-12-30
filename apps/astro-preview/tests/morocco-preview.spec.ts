@@ -217,6 +217,35 @@ test.describe("Morocco Astro preview", () => {
       await page.screenshot({ path: "test-results/morocco-desktop.png", fullPage: true });
   });
 
+  test("renders canonical international flight groups for Morocco", async ({ page }) => {
+    await openMoroccoPreview(page);
+    const flights = page.getByTestId("international-flights");
+    await expect(flights).toBeVisible();
+    await expect(flights.locator(".international-flights__leg")).toHaveCount(2);
+
+    const outbound = flights.locator('[data-flight-direction="outbound"]');
+    await expect(outbound).toContainText("Recife (REC)");
+    await expect(outbound).toContainText("Marrakech (RAK)");
+    await expect(outbound.locator('[data-flight-option="rec-lis-rak"]')).toContainText("9h05");
+    await expect(outbound.locator('[data-flight-option="rec-lis-rak"]')).toContainText("TAP Air Portugal");
+    await expect(outbound.locator('[data-flight-option="rec-mad-rak"]')).toContainText("10h10");
+    await expect(outbound.locator('[data-flight-support="arrival-logistics"]')).toBeVisible();
+
+    const returning = flights.locator('[data-flight-direction="return"]');
+    await expect(returning).toContainText("Casablanca (CMN)");
+    await expect(returning).toContainText("Recife (REC)");
+    await expect(returning.locator('[data-flight-option="cmn-lis-rec"]')).toContainText("9h25");
+    await expect(returning.locator('[data-flight-option="cmn-mad-rec"]')).toContainText("10h20");
+    await expect(returning.locator('[data-flight-support="return-buffer"]')).toBeVisible();
+
+    await expect(flights.locator('[data-flight-booking-status="Não reservado"]')).toHaveCount(6);
+    await expect(returning.locator('[data-flight-option="cmn-cape-verde-rec"]')).toContainText("7h55");
+    await expect(returning.locator('[data-flight-option="cmn-cape-verde-rec"]')).toContainText("Condicional");
+    await expect(returning.locator('[data-flight-option="cmn-sal-rec"]')).toContainText("8h00");
+    await expect(returning.locator('[data-flight-option="cmn-sal-rec"]')).toContainText("sazonal");
+    await expect(flights).not.toContainText("voo direto confirmado");
+  });
+
   test("canonical preparation, emergency contacts and transport sections", async ({ page }) => {
     await openMoroccoPreview(page);
     await expect(page.locator('[data-template-section="preparation"]')).toBeVisible();

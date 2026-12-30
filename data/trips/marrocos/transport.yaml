@@ -117,3 +117,156 @@ records:
           - scope: trip
             type: Evidence
             id: morocco-2027:evidence:transport-rabat-casablanca
+  - id: morocco-2027:transport-options:international-outbound
+    type: TransportOptionGroup
+    kind: international_flight
+    direction: outbound
+    origin: { label: Recife, code: REC, airport: Guararapes }
+    destination: { label: Marrakech, code: RAK, airport: Menara }
+    comparison_date: "2026-12-29"
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026 }
+    notes: "Preferir bilhete multi-city REC–RAK / CMN–REC. Não há voo direto identificado. Os tempos apresentados são soma dos trechos no ar e excluem a espera em Lisboa ou Madri; não representam duração porta a porta nem horários para outubro/2027."
+    supporting_sections:
+      - id: arrival-logistics
+        title: Logística de chegada
+        presentation: bullets
+        items:
+          - id: protected-ticket
+            description: "Priorizar emissão única com conexão protegida e bagagem etiquetada até RAK. Confirmar operador de cada segmento, tempo mínimo de conexão e eventual troca de terminal."
+          - id: arrival-transfer
+            description: "Organizar previamente o traslado do Aeroporto Menara até a hospedagem em Marrakech; confirmar ponto de encontro, tarifa, pagamento e horário de chegada."
+          - id: transit-rules
+            description: "Reconfirmar as regras de trânsito em Portugal ou Espanha para passaporte brasileiro e para a configuração exata do bilhete antes da emissão."
+    options:
+      - id: rec-lis-rak
+        mode: flight
+        status: preferred
+        label: Preferência de pesquisa · via Lisboa
+        certainty: estimate
+        booking_status: not_booked
+        operator: TAP Air Portugal · segmentos e emissão a confirmar
+        route: [REC, LIS, RAK]
+        connections: [LIS · Lisboa]
+        journey_duration: { min_minutes: 545 }
+        comfort: Uma escala e um único hub de conexão; conforto final depende da espera, dos terminais e da franquia de bagagem.
+        frequency: A malha consultada apresenta ligação via Lisboa; dias e horários para outubro/2027 devem ser reconfirmados.
+        connection_risk: Médio até confirmar bilhete único, proteção da conexão, tempo mínimo e bagagem etiquetada até RAK.
+        description: "Menor tempo de voo somado entre as rotas de uma escala comparadas: aproximadamente 9h05, sem incluir a espera em Lisboa."
+        when_to_use: "Primeira opção para cotar, somente se a combinação estiver disponível em bilhete único com conexão protegida."
+        limitations: "A amostra de malha não confirma horário, tarifa nem disponibilidade para as datas do roteiro. Não aceitar self-transfer como equivalente."
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026 }
+      - id: rec-mad-rak
+        mode: flight
+        status: alternative
+        label: Alternativa · via Madri
+        certainty: estimate
+        booking_status: not_booked
+        operator: Iberia · combinação e emissão a confirmar
+        route: [REC, MAD, RAK]
+        connections: [MAD · Madrid-Barajas]
+        journey_duration: { min_minutes: 610 }
+        comfort: Uma escala; comparar tempo de espera, terminal, franquia e condições da tarifa com a rota via Lisboa.
+        frequency: A malha consultada apresenta ligação via Madri; operação do trecho MAD–RAK é sazonal e deve ser reconfirmada.
+        connection_risk: Médio até confirmar emissão única e conexão protegida; alto se os segmentos forem bilhetes separados.
+        description: "Tempo de voo somado de referência de aproximadamente 10h10, sem incluir a espera em Madri."
+        when_to_use: "Comparar se houver vantagem de tarifa, horário ou proteção de conexão em relação à opção via Lisboa."
+        limitations: "A operação sazonal e a combinação de segmentos para outubro/2027 não estão confirmadas. Não aceitar self-transfer como equivalente."
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026 }
+  - id: morocco-2027:transport-options:international-return
+    type: TransportOptionGroup
+    kind: international_flight
+    direction: return
+    origin: { label: Casablanca, code: CMN, airport: Mohammed V }
+    destination: { label: Recife, code: REC, airport: Guararapes }
+    comparison_date: 2026-12-29
+    evidence_refs:
+      - { scope: trip, type: Evidence, id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026 }
+    notes: "Retorno planejado a partir de Casablanca, preservando o percurso contínuo. Não há voo direto identificado; tempos publicados excluem a espera na conexão e não são horários para outubro/2027."
+    supporting_sections:
+      - id: return-buffer
+        title: Margem antes do retorno
+        presentation: bullets
+        items:
+          - id: final-casablanca-night
+            description: "Manter a última noite em Casablanca e evitar deslocamento longo desde Rabat ou outra cidade no mesmo dia do voo internacional."
+          - id: protected-return
+            description: "Priorizar bilhete único CMN–REC, conexão protegida e bagagem etiquetada até Recife. Conferir tempo mínimo, terminal e horário de chegada."
+          - id: airport-access
+            description: "Calcular o acesso da hospedagem ao Aeroporto Mohammed V considerando trânsito, horário do voo e margem para check-in."
+    options:
+      - id: cmn-cape-verde-rec
+        mode: flight
+        status: conditional
+        label: Condicional · via Cabo Verde
+        certainty: estimate
+        booking_status: not_booked
+        operator: Royal Air Maroc / Cabo Verde Airlines · combinação e emissão a confirmar
+        route: [CMN, RAI, REC]
+        connections: [RAI · Praia]
+        journey_duration: { min_minutes: 475 }
+        comfort: Menor tempo de voo somado, mas exige combinação de companhias e depende de operação sazonal.
+        frequency: A malha consultada indica serviço sazonal com término em outubro; não presumir operação durante todo o outono de 2027.
+        connection_risk: Alto até confirmar bilhete único, proteção da conexão e bagagem transferida entre companhias.
+        description: "Referência de 7h55 de voo somado via Praia, sem incluir espera. A ligação CMN–RAI é indicada como sazonal e termina em outubro na malha consultada."
+        when_to_use: "Somente se a data exata estiver dentro da janela operacional e houver emissão única com conexão protegida."
+        limitations: "Não tratar como opção disponível para novembro/2027 nem aceitar self-transfer. Confirmar operação, tarifa, bagagem e proteção."
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026 }
+      - id: cmn-sal-rec
+        mode: flight
+        status: conditional
+        label: Condicional · via Ilha do Sal
+        certainty: estimate
+        booking_status: not_booked
+        operator: Royal Air Maroc / Cabo Verde Airlines · combinação e emissão a confirmar
+        route: [CMN, SID, REC]
+        connections: [SID · Ilha do Sal]
+        journey_duration: { min_minutes: 480 }
+        comfort: Alternativa de menor tempo de voo somado, sujeita a sazonalidade e integração entre companhias.
+        frequency: A malha consultada indica serviço sazonal com término em outubro; confirmar datas e frequência.
+        connection_risk: Alto até confirmar bilhete único, conexão protegida e bagagem transferida.
+        description: "Referência de 8h00 de voo somado via Ilha do Sal, sem incluir espera. A ligação CMN–SID é indicada como sazonal."
+        when_to_use: "Comparar apenas se a operação coincidir com a data exata e houver proteção integral da conexão."
+        limitations: "Não presumir disponibilidade no outono inteiro; confirmar operação, tarifa, bagagem e emissão antes de considerar."
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026 }
+      - id: cmn-lis-rec
+        mode: flight
+        status: preferred
+        label: Preferência preliminar · via Lisboa
+        certainty: estimate
+        booking_status: not_booked
+        operator: TAP Air Portugal · segmentos e emissão a confirmar
+        route: [CMN, LIS, REC]
+        connections: [LIS · Lisboa]
+        journey_duration: { min_minutes: 565 }
+        comfort: Uma escala; a conexão em Lisboa simplifica a comparação do bilhete multi-city com a ida.
+        frequency: A malha consultada apresenta ligações via Lisboa; dias e horários para outubro/2027 devem ser reconfirmados.
+        connection_risk: Médio até confirmar bilhete único, proteção da conexão, tempo mínimo e bagagem até REC.
+        description: "Tempo de voo somado de referência de aproximadamente 9h25, sem incluir a espera em Lisboa."
+        when_to_use: "Primeira opção para cotar em conjunto com a ida, desde que a tarifa multi-city e a conexão protegida sejam adequadas."
+        limitations: "Não há cotação ou disponibilidade confirmada para as datas do roteiro. Não aceitar self-transfer como equivalente."
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026 }
+      - id: cmn-mad-rec
+        mode: flight
+        status: alternative
+        label: Alternativa · via Madri
+        certainty: estimate
+        booking_status: not_booked
+        operator: Iberia · combinação e emissão a confirmar
+        route: [CMN, MAD, REC]
+        connections: [MAD · Madrid-Barajas]
+        journey_duration: { min_minutes: 620 }
+        comfort: Uma escala; comparar espera, terminais e franquia com a opção via Lisboa.
+        frequency: A malha consultada apresenta ligação via Madri; horários e combinação de segmentos devem ser reconfirmados.
+        connection_risk: Médio até confirmar bilhete único e proteção; alto se os segmentos forem bilhetes separados.
+        description: "Tempo de voo somado de referência de aproximadamente 10h20, sem incluir a espera em Madri."
+        when_to_use: "Comparar se oferecer melhor tarifa, horário ou condições de emissão para o retorno."
+        limitations: "A amostra de malha não confirma disponibilidade, tarifa nem horário para outubro/2027. Não aceitar self-transfer como equivalente."
+        evidence_refs:
+          - { scope: trip, type: Evidence, id: morocco-2027:evidence:international-flights-rec-rak-cmn-rec-dec-2026 }
+
