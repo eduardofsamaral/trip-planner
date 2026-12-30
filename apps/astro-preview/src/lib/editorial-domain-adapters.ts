@@ -12,6 +12,8 @@ export interface EditorialLookupRecord {
   title?: string;
   category?: string;
   meal_period?: string;
+  ingredients?: unknown;
+  allergens?: unknown;
   area?: EditorialLookupReference;
   opening_hours_note?: unknown;
   payment_methods?: unknown;
