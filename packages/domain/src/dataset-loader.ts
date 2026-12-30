@@ -1,6 +1,7 @@
 import { parse } from "yaml";
 import type { ValidateFunction } from "ajv";
 import { createDomainSchemaValidators } from "./schema-validation.js";
+import { isEditorialRecordType, type EditorialRecord } from "./editorial-records.js";
 import { validateDomain, type DomainDataset, type DomainIssue, type DomainRecord, type TripManifest } from "./semantic-validation.js";
 
 export interface TripDatasetInput {
@@ -130,7 +131,10 @@ export function loadTripDataset(input: TripDatasetInput, validators: Map<string,
     records.push(...normalizeEditorialMarkdown(source, tripId, "editorialMarkdowns[" + index + "]", validators, issues));
   }
   if (issues.some((item) => item.severity === "blocking")) return { issues };
-  const dataset: DomainDataset = { manifest: manifest as unknown as TripManifest, sharedRecords, records };
+  // Ajv has validated each editorial payload against the schema selected by its discriminator.
+  // This is the single serialization-to-domain typing boundary; no consumer performs a cast.
+  const editorialRecords = records.filter((record) => isEditorialRecordType(record.type)) as unknown as EditorialRecord[];
+  const dataset: DomainDataset = { manifest: manifest as unknown as TripManifest, sharedRecords, records, editorialRecords };
   issues.push(...validateDomain(dataset, asOf));
   return { dataset, issues };
 }
