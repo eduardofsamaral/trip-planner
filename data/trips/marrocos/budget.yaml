@@ -7,19 +7,84 @@ records:
     duration_days: 18
     duration_nights: 16
     base_currency: BRL
-    status: incomplete
+    status: complete
+    amount_min: 31568
+    amount_max: 43611
     contingency_percent: 10
-    included_item_refs: []
+    included_item_refs:
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-madraca-ben-youssef
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-palacio-bahia
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-palacio-el-badi
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-tumulos-saadianos
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-jardim-majorelle
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-madraca-al-attarine
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-museu-al-batha-de-artes-islamicas
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-madraca-bou-inania
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-chellah-sitio-arqueologico-de-rabat
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:admission-mesquita-hassan-ii
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:international-airfare-estimate
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:accommodation-estimate
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:meals-estimate
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:internal-transport-estimate
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:sahara-shared-tour-estimate
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:visa-exemption
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:travel-insurance-estimate
+      - scope: trip
+        type: BudgetItem
+        id: morocco-2027:budget:other-expenses-estimate
     optional_item_refs: []
-    missing_categories:
-      - international_airfare
-      - accommodation
-      - meals
-      - internal_transport
-      - excursions
-      - visas
-      - travel_insurance
-      - other_expenses
+    missing_categories: []
+    exchange_rates:
+      - from_currency: EUR
+        to_currency: BRL
+        rate: 6.0564
+        observed_at: "2026-12-29T00:00:00Z"
+        evidence_ref:
+          scope: trip
+          type: Evidence
+          id: morocco-2027:evidence:budget-fx-rates-2026-12-30
+      - from_currency: MAD
+        to_currency: BRL
+        rate: 0.55360146
+        observed_at: "2026-12-30T00:00:00Z"
+        evidence_ref:
+          scope: trip
+          type: Evidence
+          id: morocco-2027:evidence:budget-fx-rates-2026-12-30
   - id: morocco-2027:budget:admission-madraca-ben-youssef
     type: BudgetItem
     label: Ingresso · Madraça Ben Youssef — Marrakech
@@ -27,6 +92,7 @@ records:
     amount_max: 50
     currency: MAD
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -45,6 +111,7 @@ records:
     amount_max: 100
     currency: MAD
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -63,6 +130,7 @@ records:
     amount_max: 100
     currency: MAD
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -81,6 +149,7 @@ records:
     amount_max: 100
     currency: MAD
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -99,6 +168,7 @@ records:
     amount_max: 170
     currency: MAD
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -117,6 +187,7 @@ records:
     amount_max: 60
     currency: MAD
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -135,6 +206,7 @@ records:
     amount_max: 60
     currency: MAD
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -153,6 +225,7 @@ records:
     amount_max: 20
     currency: MAD
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -171,6 +244,7 @@ records:
     amount_max: 70
     currency: MAD
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -189,6 +263,7 @@ records:
     amount_max: 140
     currency: MAD
     cost_scope: per_person
+    quantity: 2
     certainty: fact
     category: attraction_admission
     related_entity:
@@ -218,16 +293,6 @@ records:
         type: Evidence
         id: morocco-2027:evidence:restaurant-argana
     booking_status: not_booked
-  - id: morocco-2027:budget:trip-total-reference
-    type: BudgetItem
-    label: Faixa histórica do orçamento preliminar · não consolidada · duas pessoas · contingência de 10%
-    amount_min: 31600
-    amount_max: 41500
-    currency: BRL
-    cost_scope: per_group
-    certainty: estimate
-    category: trip_total
-    booking_status: not_booked
   - id: morocco-2027:budget:restaurant-argana-tanjia
     type: BudgetItem
     label: Tanjia marrakchia · Restaurant Argana
@@ -246,3 +311,124 @@ records:
         type: Evidence
         id: morocco-2027:evidence:restaurant-argana
     booking_status: not_booked
+
+  - id: morocco-2027:budget:international-airfare-estimate
+    type: BudgetItem
+    label: Voos internacionais multi-city · REC–RAK / CMN–REC · duas pessoas
+    amount_min: 13000
+    amount_max: 18000
+    currency: BRL
+    cost_scope: per_group
+    quantity: 1
+    certainty: estimate
+    category: international_airfare
+    booking_status: not_booked
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:budget-cost-estimates-2026-12-30
+  - id: morocco-2027:budget:accommodation-estimate
+    type: BudgetItem
+    label: Hospedagem confortável · 12 noites em quarto duplo fora do circuito
+    amount_min: 8850
+    amount_max: 14700
+    currency: MAD
+    cost_scope: per_group
+    quantity: 1
+    certainty: estimate
+    category: accommodation
+    booking_status: not_booked
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:budget-cost-estimates-2026-12-30
+  - id: morocco-2027:budget:meals-estimate
+    type: BudgetItem
+    label: Alimentação · duas pessoas · 18 dias, descontadas refeições incluídas no circuito
+    amount_min: 5900
+    amount_max: 7880
+    currency: MAD
+    cost_scope: per_group
+    quantity: 1
+    certainty: estimate
+    category: meals
+    booking_status: not_booked
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:budget-cost-estimates-2026-12-30
+  - id: morocco-2027:budget:internal-transport-estimate
+    type: BudgetItem
+    label: Transporte interno · trens, transporte urbano, táxis e traslados
+    amount_min: 1100
+    amount_max: 1800
+    currency: MAD
+    cost_scope: per_group
+    quantity: 1
+    certainty: estimate
+    category: internal_transport
+    booking_status: not_booked
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:budget-cost-estimates-2026-12-30
+  - id: morocco-2027:budget:sahara-shared-tour-estimate
+    type: BudgetItem
+    label: Circuito compartilhado Marrakech–Saara–Fez · 5 dias / 4 noites · categoria superior
+    amount_min: 390
+    amount_max: 390
+    currency: EUR
+    cost_scope: per_person
+    quantity: 2
+    certainty: estimate
+    category: excursions
+    booking_status: not_booked
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:budget-cost-estimates-2026-12-30
+  - id: morocco-2027:budget:visa-exemption
+    type: BudgetItem
+    label: Visto de turismo · brasileiros dispensados conforme referência oficial consultada
+    amount_min: 0
+    amount_max: 0
+    currency: BRL
+    cost_scope: per_person
+    quantity: 2
+    certainty: fact
+    category: visa
+    booking_status: not_booked
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:visa-brazil-tourism
+  - id: morocco-2027:budget:travel-insurance-estimate
+    type: BudgetItem
+    label: Seguro viagem · duas pessoas · 18 dias
+    amount_min: 650
+    amount_max: 1300
+    currency: BRL
+    cost_scope: per_group
+    quantity: 1
+    certainty: estimate
+    category: travel_insurance
+    booking_status: not_booked
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:budget-cost-estimates-2026-12-30
+  - id: morocco-2027:budget:other-expenses-estimate
+    type: BudgetItem
+    label: Outras despesas · taxas turísticas, gorjetas e conectividade
+    amount_min: 800
+    amount_max: 1500
+    currency: MAD
+    cost_scope: per_group
+    quantity: 1
+    certainty: estimate
+    category: other_expenses
+    booking_status: not_booked
+    evidence_refs:
+      - scope: trip
+        type: Evidence
+        id: morocco-2027:evidence:budget-cost-estimates-2026-12-30
