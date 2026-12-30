@@ -314,7 +314,7 @@ records:
 
   - id: morocco-2027:budget:international-airfare-estimate
     type: BudgetItem
-    label: Voos internacionais multi-city · REC–RAK / CMN–REC · duas pessoas
+    label: Voos internacionais · estimativa proxy para multi-city REC–RAK / CMN–REC · duas pessoas
     amount_min: 13000
     amount_max: 18000
     currency: BRL
