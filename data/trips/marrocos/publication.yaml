@@ -445,19 +445,33 @@
           }
         },
         {
-          "id": "attraction-meknes-volubilis",
+          "id": "attraction-meknes",
           "kind": "editorial_record",
           "visibility": "public",
           "status": "migrated",
           "source": {
-            "path": "trips/marrocos.md",
-            "heading": "##### Meknes (Volubilis opcional)",
-            "sha256": "1bb20d925c7988e751aca729b3629e9e833a57a0861bcc4a5c01f2dc7e449ec3"
+            "path": "data/trips/marrocos/experiences.yaml",
+            "heading": "Meknes — cidade imperial"
           },
           "reference": {
             "scope": "trip",
             "type": "AttractionEditorial",
-            "id": "morocco-2027:editorial:attraction-meknes-volubilis"
+            "id": "morocco-2027:editorial:attraction-meknes"
+          }
+        },
+        {
+          "id": "attraction-volubilis",
+          "kind": "editorial_record",
+          "visibility": "public",
+          "status": "migrated",
+          "source": {
+            "path": "data/trips/marrocos/experiences.yaml",
+            "heading": "Volubilis — sítio arqueológico romano"
+          },
+          "reference": {
+            "scope": "trip",
+            "type": "AttractionEditorial",
+            "id": "morocco-2027:editorial:attraction-volubilis"
           }
         }
       ]
