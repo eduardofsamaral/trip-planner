@@ -54,11 +54,12 @@ def test_indicator_styles_are_not_duplicated_in_global_editorial_contracts():
 
 def test_attraction_collection_layout_remains_owned_by_attraction():
     assert ".experience-card__stats {" in ATTRACTION_CSS
-    assert ".experience-card__stats:has(> .atlas-indicator:only-child)" in ATTRACTION_CSS
-    assert ".experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child)" in ATTRACTION_CSS
-    assert "grid-template-columns: repeat(4, minmax(0, 1fr));" in ATTRACTION_CSS
+    assert ".experience-card__stats:has(> .atlas-indicator:only-child) {" in ATTRACTION_CSS
+    assert ".experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) {" in ATTRACTION_CSS
+    assert "grid-template-columns: minmax(0, 1fr);" in ATTRACTION_CSS
     assert "grid-template-columns: repeat(2, minmax(0, 1fr));" in ATTRACTION_CSS
     assert "grid-template-columns: 1fr;" in ATTRACTION_CSS
+    assert "grid-template-columns: repeat(4, minmax(0, 1fr));" not in ATTRACTION_CSS
     assert ATTRACTION_CSS.count(".experience-card__stats {") == 4
     assert ".experience-card__stats {" not in SHARED_CSS
 
