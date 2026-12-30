@@ -67,7 +67,7 @@ function normalizeRecords(value: unknown, scope: "shared" | "trip", path: string
       return [];
     }
     const normalized = { ...record, scope };
-    if (scope === "trip" && !validateEditorialRecord(normalized, path + ".records[" + index + "]", validators, issues)) return [];
+    if (scope === "trip" && !validateEditorialRecord(record, path + ".records[" + index + "]", validators, issues)) return [];
     return [normalized as DomainRecord];
   });
 }
@@ -95,7 +95,7 @@ function normalizeEditorialMarkdown(source: string, tripId: unknown, path: strin
       return [];
     }
     const normalized = { ...record, scope: "trip" };
-    if (!validateEditorialRecord(normalized, path + ".records[" + index + "]", validators, issues)) return [];
+    if (!validateEditorialRecord(record, path + ".records[" + index + "]", validators, issues)) return [];
     return [normalized as DomainRecord];
   });
 }
