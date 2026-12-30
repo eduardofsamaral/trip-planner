@@ -26,8 +26,8 @@ records:
         type: Place
         id: place:city:meknes
       - scope: trip
-        type: Excursion
-        id: morocco-2027:excursion:meknes
+        type: Activity
+        id: morocco-2027:activity:day-12
     classification: recommended
     typical_visit_duration:
       minimum: 1
@@ -58,8 +58,8 @@ records:
         type: Place
         id: place:other:volubilis
       - scope: trip
-        type: Excursion
-        id: morocco-2027:excursion:volubilis
+        type: Activity
+        id: morocco-2027:activity:day-12
     classification: complementary
     typical_visit_duration:
       minimum: 1
