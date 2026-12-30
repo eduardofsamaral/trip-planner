@@ -19,8 +19,8 @@ records:
         type: MediaUsage
         id: morocco-2027:media-usage:attraction-dunas-de-erg-chebbi
     typical_visit_duration:
-      minimum: 5
-      maximum: 5
+      minimum: 1
+      maximum: 2
       unit: days
       scope: full_experience
     sections:
