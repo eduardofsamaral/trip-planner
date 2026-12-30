@@ -74,3 +74,31 @@ test("stay view model falls back to editorial area label and omits empty details
     details: [["limitations", ["Sem elevador."]]],
   });
 });
+
+test("stay view model preserves a specific editorial neighborhood over a city-level Place", () => {
+  const item: EditorialLookupRecord = {
+    scope: "trip",
+    type: "StayEditorial",
+    id: "stay-editorial-tahrir",
+    title: "Tahrir Plaza Suites",
+    subject_refs: [{ scope: "shared", type: "Stay", id: "tahrir-stay" }],
+    sections: {
+      area_label: "Tahrir / Downtown",
+      profile: "Hospedagem no setor central do Cairo.",
+    },
+  };
+  const records: EditorialLookupRecord[] = [
+    {
+      scope: "shared",
+      type: "Stay",
+      id: "tahrir-stay",
+      place: { scope: "shared", type: "Place", id: "cairo" },
+    },
+    { scope: "shared", type: "Place", id: "cairo", name: "Cairo / Gizé" },
+  ];
+
+  expect(composeStayEditorialViewModel(item, records)).toEqual({
+    areaName: "Tahrir / Downtown",
+    details: [["profile", "Hospedagem no setor central do Cairo."]],
+  });
+});
