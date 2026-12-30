@@ -25,7 +25,7 @@ describe("discriminated editorial record contracts", () => {
   it("matches the discriminator set declared by the editorial JSON Schemas", () => {
     const directory = join(schemaDirectoryPath(), "schemas", "domain");
     const schemaTypes = readdirSync(directory)
-      .filter((name) => name.startsWith("editorial-") && name.endsWith(".schema.json"))
+      .filter((name) => (name.startsWith("editorial-") || name === "narrative-block.schema.json") && name.endsWith(".schema.json"))
       .map((name) => JSON.parse(readFileSync(join(directory, name), "utf8")) as { properties?: { type?: { const?: string } } })
       .map((schema) => schema.properties?.type?.const)
       .filter((value): value is string => typeof value === "string")
