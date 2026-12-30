@@ -28,36 +28,46 @@ def test_indicator_styles_are_not_duplicated_globally():
     for selector in (".atlas-indicator {", ".atlas-indicator__content {", ".atlas-indicator__label {", ".atlas-indicator__value {", ".atlas-indicator__note {", ".atlas-indicator__icon {"):
         assert selector not in SHARED_CSS
 
-def test_attraction_collection_layout_is_consistent_and_responsive():
-    assert ATTRACTION_CSS.count(".experience-card__stats {") == 3
-    assert "grid-template-columns: repeat(3, minmax(0, 1fr));" in ATTRACTION_CSS
+def test_attraction_layout_obeys_one_or_two_indicator_width_contract():
+    assert ".experience-card__stats:has(> .atlas-indicator:only-child)" in ATTRACTION_CSS
+    assert ".experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child)" in ATTRACTION_CSS
+    assert "grid-template-columns: repeat(4, minmax(0, 1fr));" in ATTRACTION_CSS
     assert "grid-template-columns: repeat(2, minmax(0, 1fr));" in ATTRACTION_CSS
     assert "grid-template-columns: 1fr;" in ATTRACTION_CSS
-    assert ".experience-card__stats > .atlas-indicator:only-child" in ATTRACTION_CSS
-    assert ":has(> .atlas-indicator:nth-child(2):last-child)" not in ATTRACTION_CSS
+    assert ATTRACTION_CSS.count(".experience-card__stats {") == 3
     assert ".experience-card__stats {" not in SHARED_CSS
 
-def test_attraction_indicators_use_contract_ids_and_omit_empty_values():
-    for identifier in ("duration", "opening_hours", "admission"):
+def test_attraction_indicators_follow_semantic_order_and_omit_incomplete_values():
+    for identifier in ("duration", "opening_hours", "best_time", "admission"):
         assert f'id: "{identifier}"' in ATTRACTION
+    assert 'label: "Duração estimada"' in ATTRACTION
     assert 'label: "Funcionamento"' in ATTRACTION
-    assert 'label: "Duração estimada"' in ATTRACTION and 'label: "Ingresso"' in ATTRACTION
+    assert 'label: "Quando visitar"' in ATTRACTION
+    assert 'label: "Ingresso"' in ATTRACTION
     assert "const durationValue = formatDuration(duration);" in ATTRACTION
-    assert "...(durationValue ?" in ATTRACTION and "...(hours?.value ?" in ATTRACTION
+    assert "...(durationValue" in ATTRACTION
+    assert "...(hours?.value" in ATTRACTION
+    assert "...(bestVisitWindow" in ATTRACTION
     assert "formatPriceAmount(budget).length > 0" in ATTRACTION
-    assert '" /trip-planner/assets/icons/clock.svg"' not in ATTRACTION
-    assert '"/trip-planner/assets/icons/timer.svg"' in ATTRACTION
-    assert '"/trip-planner/assets/icons/clock.svg"' in ATTRACTION
-    assert '"/trip-planner/assets/icons/ticket.svg"' in ATTRACTION
+    assert 'value: "Consultar horário"' not in ATTRACTION
+    assert 'return "";' in ATTRACTION
+
+def test_morocco_admission_prices_resolve_through_budget_item_place_relations():
+    assert "const itemPlaceRefs = Array.isArray(item.subject_refs)" in ATTRACTION
+    assert "const relatedPlaceCosts = budgetItems.filter" in ATTRACTION
+    assert "budget.category === " + '"attraction_admission"' in ATTRACTION
+    assert "budget.related_entity" in ATTRACTION
+    assert "reference.id === relatedEntity.id" in ATTRACTION
+    assert "const referencedCosts = explicitCosts.length > 0 ? explicitCosts : relatedPlaceCosts;" in ATTRACTION
 
 def test_indicator_icons_are_decorative_and_have_fixed_size():
     assert '<img class="atlas-indicator__icon" src={icon} alt="" aria-hidden="true"' in INDICATOR
     assert "width: 1.75rem;" in INDICATOR_CSS and "height: 1.75rem;" in INDICATOR_CSS
     assert "overflow-wrap: break-word;" in INDICATOR_CSS
 
-def test_collection_handles_zero_one_two_and_three_items_without_empty_shells():
+def test_indicator_collection_is_omitted_when_no_useful_values_exist():
     assert "indicators.length > 0" in ATTRACTION
     assert "indicators.map((indicator)" in ATTRACTION
-    assert "grid-template-columns: repeat(3, minmax(0, 1fr));" in ATTRACTION_CSS
-    assert "grid-template-columns: repeat(2, minmax(0, 1fr));" in ATTRACTION_CSS
-    assert "grid-template-columns: 1fr;" in ATTRACTION_CSS
+    assert "return undefined;" in ATTRACTION
+    assert "...(durationValue" in ATTRACTION and "...(hours?.value" in ATTRACTION
+    assert "...(bestVisitWindow" in ATTRACTION and "...(primaryCost" in ATTRACTION

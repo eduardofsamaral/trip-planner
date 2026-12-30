@@ -414,19 +414,6 @@
   
 @media (max-width: 480px) {
   
-@media (max-width: 900px) {
-  .experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator {
-    max-width: 50%;
-  }
-}
-
-@media (max-width: 640px) {
-  .experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator {
-    max-width: 100%;
-  }
-}
-
-
 @media (max-width: 720px) {
   
 @media (max-width: 440px) {
@@ -448,27 +435,41 @@
 
 .experience-card__stats {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
   align-items: stretch;
   gap: var(--ds-semantic-space-sm);
   margin: var(--ds-semantic-space-lg) 0;
 }
 
 @media (max-width: 900px) {
-  .experience-card__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .experience-card__stats > .atlas-indicator:only-child {
-    grid-column: 1 / -1;
-    max-width: calc(50% - var(--ds-semantic-space-sm) / 2);
+  .experience-card__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 440px) {
+  .experience-card__stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+.experience-card__stats:has(> .atlas-indicator:only-child),
+.experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 900px) {
+  .experience-card__stats:has(> .atlas-indicator:only-child),
+  .experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 640px) {
-  .experience-card__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .experience-card__stats > .atlas-indicator:only-child { max-width: none; }
-}
-
-@media (max-width: 440px) {
-  .experience-card__stats { grid-template-columns: 1fr; }
+  .experience-card__stats:has(> .atlas-indicator:only-child),
+  .experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Cards com imagem protagonista começam no topo; os paddings laterais e inferior permanecem. */
