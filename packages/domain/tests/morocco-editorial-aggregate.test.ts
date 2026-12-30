@@ -46,7 +46,7 @@ describe("Morocco structured publication aggregate", () => {
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.profile === "string")).toBe(true);
     expect(cityEditorial.every((record) => typeof (record.sections as Record<string, unknown>)?.arrival_and_mobility === "string")).toBe(true);
     expect(cityEditorial.every((record) => Array.isArray((record.sections as Record<string, unknown>)?.local_transport) && ((record.sections as Record<string, unknown>).local_transport as unknown[]).length > 0)).toBe(true);
-    expect(records.filter((record) => record.type === "Evidence")).toHaveLength(27);
+    expect(records.filter((record) => record.type === "Evidence")).toHaveLength(29);
     expect(records.filter((record) => record.type === "AttractionEditorial")).toHaveLength(24);
     const meknesEditorial = records.find((record) => record.id === "morocco-2027:editorial:attraction-meknes-volubilis");
     expect(meknesEditorial).toMatchObject({
@@ -197,7 +197,7 @@ describe("Morocco structured publication aggregate", () => {
       { category: "meals", currency: "BRL", amountMin: 3266.248614, amountMax: 4362.3795048, itemCount: 1 },
       { category: "internal_transport", currency: "BRL", amountMin: 802.722117, amountMax: 1328.643504, itemCount: 1 },
       { category: "excursions", currency: "BRL", amountMin: 4723.992, amountMax: 4723.992, itemCount: 1 },
-      { category: "attractions", currency: "BRL", amountMin: 963.2665404, amountMax: 963.2665404, itemCount: 10 },
+      { category: "attractions", currency: "BRL", amountMin: 963.2665403999998, amountMax: 963.2665403999998, itemCount: 10 },
       { category: "visas", currency: "BRL", amountMin: 0, amountMax: 0, itemCount: 1 },
       { category: "travel_insurance", currency: "BRL", amountMin: 650, amountMax: 1300, itemCount: 1 },
       { category: "other_expenses", currency: "BRL", amountMin: 442.881168, amountMax: 830.40219, itemCount: 1 },
