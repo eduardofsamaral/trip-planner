@@ -139,6 +139,53 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByRole("heading", { name: "Atrações e experiências", exact: true }).first()).toBeVisible();
   });
 
+  test("attraction indicators follow semantic data and responsive width contracts", async ({ page }) => {
+    await openMoroccoPreview(page);
+    const attractions = page.getByTestId("editorial-card-AttractionEditorial");
+    const rendered = await attractions.evaluateAll((cards) =>
+      cards.map((card) => {
+        const indicatorElements = Array.from(
+          card.querySelectorAll<HTMLElement>(".experience-card__stats > .atlas-indicator"),
+        );
+        return {
+          hasStats: Boolean(card.querySelector(".experience-card__stats")),
+          count: indicatorElements.length,
+          ids: indicatorElements.map((element) => element.dataset.indicator ?? ""),
+          labels: indicatorElements.map((element) => element.querySelector(".atlas-indicator__label")?.textContent?.trim() ?? ""),
+          values: indicatorElements.map((element) => element.querySelector(".atlas-indicator__value")?.textContent?.trim() ?? ""),
+        };
+      }),
+    );
+    const order = ["duration", "opening_hours", "best_time", "admission", "access", "physical_effort"];
+    expect(new Set(rendered.map((item) => item.count)).size).toBeGreaterThan(1);
+    expect(rendered.some((item) => item.count === 2)).toBe(true);
+    expect(rendered.some((item) => item.count >= 3)).toBe(true);
+    for (const item of rendered) {
+      expect(item.hasStats).toBe(item.count > 0);
+      expect(item.ids).toEqual([...item.ids].sort((left, right) => order.indexOf(left) - order.indexOf(right)));
+      expect(item.labels.every((label) => label.length > 0)).toBe(true);
+      expect(item.values.every((value) => value.length > 0)).toBe(true);
+    }
+
+    const bahia = attractions.filter({ hasText: "Palácio Bahia" }).first();
+    await expect(bahia.locator('[data-indicator="duration"] .atlas-indicator__value')).toHaveText("1h–1h30");
+    await expect(bahia.locator('[data-indicator="opening_hours"] .atlas-indicator__value')).toHaveText("09h–17h");
+    await expect(bahia.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("MAD 100");
+
+    await page.locator('[data-tab-trigger="fez"]').click();
+    const meknes = attractions.filter({ hasText: "Meknes (Volubilis opcional)" }).first();
+    const meknesStats = meknes.locator(".experience-card__stats");
+    await expect(meknes.locator('[data-indicator="best_time"] .atlas-indicator__label')).toHaveText("Quando visitar");
+    const desktopColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/).length);
+    expect(desktopColumns).toBe(4);
+    await page.setViewportSize({ width: 800, height: 1000 });
+    const tabletColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/).length);
+    expect(tabletColumns).toBe(2);
+    await page.setViewportSize({ width: 390, height: 844 });
+    const mobileColumns = await meknesStats.evaluate((element) => getComputedStyle(element).gridTemplateColumns.trim().split(/\s+/).length);
+    expect(mobileColumns).toBe(1);
+  });
+
   test("gastronomy inventory, carousel interaction and dish classification", async ({ page }) => {
     await openMoroccoPreview(page);
       await expect(page.locator(".food-card")).toHaveCount(2);

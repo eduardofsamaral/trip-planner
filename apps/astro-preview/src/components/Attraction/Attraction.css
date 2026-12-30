@@ -284,7 +284,8 @@
 
 .experience-card__stats {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 185px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  align-items: stretch;
   gap: var(--ds-semantic-space-sm);
   margin: var(--ds-semantic-space-lg) 0;
 }
@@ -406,17 +407,6 @@
   }
 }
 
-@media (max-width: 420px) {
-  .experience-card__header {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .experience-card__stats {
-    grid-template-columns: 1fr;
-  }
-}
-
 @media (max-width: 640px) {
   .experience-card img {
     float: none;
@@ -432,46 +422,14 @@
   }
 }
 
-@media (max-width: 720px) {
-  .experience-card__stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+@media (max-width: 420px) {
+  .experience-card__header {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }
 
 @media (max-width: 480px) {
-  .experience-card__stats {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 900px) {
-  .experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator {
-    max-width: 50%;
-  }
-}
-
-@media (max-width: 640px) {
-  .experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator {
-    max-width: 100%;
-  }
-}
-
-.experience-card__stats {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
-  align-items: stretch;
-  gap: var(--ds-semantic-space-sm);
-  margin: var(--ds-semantic-space-lg) 0;
-}
-
-@media (max-width: 720px) {
-  .experience-card__stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--ds-semantic-space-xs);
-  }
-}
-
-@media (max-width: 440px) {
   .experience-card__stats {
     grid-template-columns: 1fr;
   }
@@ -493,29 +451,22 @@
 }
 
 /* O componente Indicator controla o cartão individual; Attraction controla a coleção. */
-.experience-card__stats > .atlas-indicator:only-child {
-  width: 100%;
-  max-width: 25%;
-  justify-self: start;
-}
-
-.experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator {
-  width: 100%;
-  max-width: 25%;
-  justify-self: start;
+.experience-card__stats:has(> .atlas-indicator:only-child),
+.experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 @media (max-width: 900px) {
-  .experience-card__stats > .atlas-indicator:only-child,
-  .experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator {
-    max-width: 50%;
+  .experience-card__stats:has(> .atlas-indicator:only-child),
+  .experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 640px) {
-  .experience-card__stats > .atlas-indicator:only-child,
-  .experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) > .atlas-indicator {
-    max-width: 100%;
+  .experience-card__stats:has(> .atlas-indicator:only-child),
+  .experience-card__stats:has(> .atlas-indicator:nth-child(2):last-child) {
+    grid-template-columns: 1fr;
   }
 }
 
