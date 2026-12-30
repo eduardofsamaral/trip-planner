@@ -14,12 +14,15 @@ import VisaCard from "../../components/VisaCard/VisaCard.astro";
 import CultureSafety from "../../components/CultureSafety/CultureSafety.astro";
 import EmergencyContacts from "../../components/EmergencyContacts.astro";
 import TransportExecutionSection from "../../components/TransportExecutionSection/TransportExecutionSection.astro";
+import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSummary.astro";
 import ItineraryCircuitHeader from "../../components/ItineraryCircuitHeader/ItineraryCircuitHeader.astro";
 import ItineraryCircuitPresentation from "../../components/ItineraryCircuitPresentation/ItineraryCircuitPresentation.astro";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
 const { trip, visitGroups, routeStages, dayPlans, budgetItems, editorialItems, media, coverage } =
   document;
+const budgetSummary = document.budgetSummary as Record<string, any> | undefined;
+const budgetCategoryTotals = document.budgetCategoryTotals;
 const hero = media.find((item) => item.role === "hero");
 const bases = visitGroups.filter((item) => item.groupType === "base");
 const circuit = visitGroups.find((item) => item.groupType === "itinerary_circuit");
@@ -241,8 +244,6 @@ const totalNights =
   bases.reduce((sum, item) => sum + (item.overnightCount ?? 0), 0) + (circuit?.overnightCount ?? 0);
 const contingencyDays = dayPlans.filter((day) => day.dayNumber > 18).length;
 const baseDays = dayPlans.length - contingencyDays;
-const totalBudget = budgetItems.find((item) => item.id.endsWith(":trip-total")) as
-  Record<string, unknown> | undefined;
 const admissionItems = budgetItems.filter(
   (item) => item.category === "attraction_admission" || item.category === "dining",
 );
@@ -251,16 +252,13 @@ const pendingUnits = publicationPlan.sections.flatMap((section) =>
     .filter((unit) => unit.status === "pending")
     .map((unit) => ({ section: section.title, id: unit.id })),
 );
-const formatMoney = (min: unknown, max: unknown, currency: unknown) => {
-  if (typeof min !== "number" || typeof max !== "number" || typeof currency !== "string")
-    return "Não informado";
-  const fmt = new Intl.NumberFormat("pt-BR", {
-    style: "currency",
-    currency,
-    maximumFractionDigits: 0,
-  });
-  return min === max ? fmt.format(min) : fmt.format(min) + "–" + fmt.format(max);
-};
+const budgetLabel =
+  budgetSummary?.status === "complete" &&
+  typeof budgetSummary.amount_min === "number" &&
+  typeof budgetSummary.amount_max === "number"
+    ? new Intl.NumberFormat("pt-BR", { style: "currency", currency: budgetSummary.base_currency, maximumFractionDigits: 0 })
+        .formatRange(budgetSummary.amount_min, budgetSummary.amount_max)
+    : "Não consolidado";
 const pendingLabels: Record<string, string> = {
   "attraction-meknes-volubilis": "Ficha editorial do bate-volta Meknes / Volubilis",
   "stay-region-marrakech": "Orientação territorial de hospedagem · Marrakech",
@@ -452,11 +450,7 @@ const cultureSafetyTopics = domainRecords
         <Chip
           summaryKind="budget"
           icon="/trip-planner/assets/icons/price-tag.svg"
-          value={
-            totalBudget
-              ? formatMoney(totalBudget.amount_min, totalBudget.amount_max, totalBudget.currency)
-              : "A confirmar"
-          }
+          value={budgetLabel}
         />
       </div>
     </Fragment>
@@ -726,34 +720,39 @@ const cultureSafetyTopics = domainRecords
       />
     </Fragment>
     <Fragment slot="budget">
-      <section class="trip-route" aria-labelledby="budget-title">
+      {budgetSummary && (
+        <TripBudgetSummary
+          summary={budgetSummary as any}
+          categoryTotals={budgetCategoryTotals}
+        />
+      )}
+      <section class="trip-route" aria-labelledby="budget-items-title">
         <div class="catalog-heading">
           <div>
-            <h2 id="budget-title">Orçamento e ingressos estruturados</h2>
+            <h2 id="budget-items-title">Itens de orçamento pesquisados</h2>
             <p>
-              Valores preservados como estimativas ou referências publicadas; não representam
-              reservas ou compras.
+              Referências individuais preservadas por moeda e escopo. Valores não representam
+              reservas ou compras; itens opcionais não integram o resumo-base.
             </p>
           </div>
         </div>
-        {totalBudget && (
-          <article class="trip-fact">
-            <div class="trip-fact__content">
-              <span class="trip-fact__label">{String(totalBudget.label)}</span>
-              <strong class="trip-fact__value">
-                {formatMoney(totalBudget.amount_min, totalBudget.amount_max, totalBudget.currency)}
-              </strong>
-            </div>
-          </article>
-        )}
         <ul class="trip-budget-list" data-testid="budget-items">
           {admissionItems.map((item) => (
             <li>
               <span>{String(item.label)}</span>
-              <strong>{formatMoney(item.amount_min, item.amount_max, item.currency)}</strong>
+              <strong>
+                {new Intl.NumberFormat("pt-BR", { style: "currency", currency: String(item.currency), maximumFractionDigits: 0 })
+                  .formatRange(Number(item.amount_min), Number(item.amount_max))}
+              </strong>
             </li>
           ))}
         </ul>
+        {budgetItems.some((item) => item.id.endsWith(":trip-total-reference")) && (
+          <p data-testid="legacy-budget-reference">
+            Faixa histórica preservada em BRL: R$ 31.600–41.500 para duas pessoas, com contingência de 10%.
+            Não consolidada: a composição original por categoria ainda não permite validar esse total.
+          </p>
+        )}
       </section>
     </Fragment>
     <Fragment slot="preparation-visa">
