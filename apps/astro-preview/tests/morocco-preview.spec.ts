@@ -132,6 +132,25 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.getByRole("heading", { name: "Atrações e experiências", exact: true }).first()).toBeVisible();
   });
 
+  test("city-base tabs present their own canonical city introduction without duplication", async ({ page }) => {
+    await openMoroccoPreview(page);
+    const expectedCities = ["Marrakech", "Fez", "Rabat", "Casablanca"];
+    for (const city of expectedCities) {
+      const panel = page.locator(`#city-base-panel-${city.toLowerCase()}`);
+      const about = panel.getByTestId("city-about");
+      await expect(about).toHaveCount(1);
+      await expect(about.getByRole("heading", { name: "Sobre a Cidade", exact: true })).toBeVisible();
+      await expect(about.locator("p")).not.toBeEmpty();
+      const aboutText = (await about.locator("p").innerText()).trim();
+      await expect(panel.locator(".trip-city-chapter__copy")).not.toContainText(aboutText);
+      await expect(panel.locator(".trip-city-chapter__copy")).toContainText("noites como base");
+    }
+    await expect(page.getByText("Contexto das cidades-base", { exact: true })).toHaveCount(0);
+    await expect(page.getByText("Contexto da Cidade", { exact: true })).toHaveCount(0);
+    await expect(page.locator("#city-base-panel-atlas-sahara [data-testid='city-about']")).toHaveCount(0);
+    await expect(page.locator('[data-testid="editorial-group-CityEditorial"]')).toHaveCount(0);
+  });
+
   test("gastronomy inventory, carousel interaction and dish classification", async ({ page }) => {
     await openMoroccoPreview(page);
       await expect(page.locator(".food-card")).toHaveCount(2);
