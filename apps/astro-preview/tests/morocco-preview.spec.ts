@@ -149,7 +149,8 @@ test.describe("Morocco Astro preview", () => {
       await expect(cityEditorial.locator(".city-editorial-context > p").first()).toContainText(city.introduction);
       await expect(cityEditorial).toContainText("Chegada e circulação");
       await expect(cityEditorial).toContainText("Transporte local");
-      await expect(panel.locator(".trip-city-chapter__copy")).toContainText("noites como base");
+      await expect(cityEditorial.locator(".info-section")).toContainText("noites como base");
+      await expect(panel.locator(".trip-city-chapter__copy")).not.toContainText("noites como base");
       await expect(panel.locator(".trip-city-chapter__copy")).not.toContainText(city.introduction);
     }
 
