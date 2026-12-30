@@ -17,38 +17,70 @@ records:
     description: "Bebida associada à hospitalidade e ao convívio; a doçura e a forma de servir variam. Atay b’nana: chá verde (frequentemente gunpowder), folhas de hortelã, água e açúcar; proporções variam por casa e região. A infusão é servida quente, frequentemente vertida de certa altura para formar espuma; o sabor é herbal, adstringente e muitas vezes doce."
     meal_period: any
     category: drink
-  - id: morocco-2027:editorial:attraction-meknes-volubilis
+  - id: morocco-2027:editorial:attraction-meknes
     type: AttractionEditorial
-    title: "Meknes (Volubilis opcional)"
-    summary: "Bate-volta prioritário de dia inteiro a partir de Fez para conhecer a cidade imperial de Meknes. Volubilis pode ser acrescentada como extensão opcional, somente se houver interesse, tempo suficiente e transporte rural de ida e volta previamente confirmado."
+    title: "Meknes — cidade imperial"
+    summary: "Bate-volta principal desde Fez para explorar o núcleo monumental da antiga capital imperial, com foco em Bab Mansour, Place el-Hedim e no centro histórico."
     subject_refs:
       - scope: shared
         type: Place
         id: place:city:meknes
       - scope: trip
-        type: Activity
-        id: morocco-2027:activity:day-12
+        type: Excursion
+        id: morocco-2027:excursion:meknes
     classification: recommended
     typical_visit_duration:
       minimum: 1
       maximum: 1
       unit: days
       scope: full_experience
-    best_visit_window: "Reservar um dia inteiro desde Fez; confirmar horários de visita e transporte antes de definir a sequência."
+    best_visit_window: "Reservar um dia inteiro; começar pela área de Bab Mansour e Place el-Hedim e confirmar previamente os horários de monumentos e museus."
     sections:
-      observation: "Meknes é a visita principal e permite conhecer Bab Mansour, Place el-Hedim e o centro histórico. Volubilis é uma extensão separada, não uma parada obrigatória nem uma condição para realizar o bate-volta."
+      observation: "Meknes reúne um conjunto urbano imperial de muralhas, portões monumentais, praças e edifícios históricos. Bab Mansour é o marco visual mais reconhecível; a Place el-Hedim organiza o eixo de visita do centro histórico."
       experience:
-        - "Explorar Bab Mansour, Place el-Hedim e o conjunto histórico de Meknes."
-        - "Se a logística permitir, seguir de carro até o sítio arqueológico de Volubilis e reservar tempo próprio para a visita."
-        - "Retornar à mesma hospedagem em Fez, sem troca de hotel."
+        - "Começar pela Bab Mansour e pela Place el-Hedim, observando o portão monumental e a relação entre a praça e a antiga estrutura urbana."
+        - "Percorrer o entorno histórico e selecionar monumentos ou museus efetivamente abertos no dia, sem transformar a visita em uma lista rígida de interiores."
+        - "Reservar tempo para almoço e pausas no centro antes do retorno a Fez."
       access_and_cost:
-        access: "Alternativas: motorista privado com espera; ou trem ONCF Fez–Meknes e táxi/transfer local. O trem não chega a Volubilis, que exige trecho rodoviário rural previamente combinado."
-        notes: "A fonte legada registra 35–45 minutos entre estações Fez–Meknes e estimativas maiores para a ligação a Volubilis; são referências de pesquisa, não tempos porta a porta nem horários atuais. Confirmar grade, tarifa, último retorno e custo total na data. Não há operador ou serviço reservado."
+        access: "Desde Fez, as alternativas de referência são trem ONCF até Meknes com deslocamento local, ou motorista privado. A circulação entre os pontos centrais pode ser feita a pé, conforme distância, calor e condições do piso."
+        notes: "A tarifa ferroviária, os horários, os custos de táxi e os ingressos de monumentos não estão fixados nesta ficha. Consultar ONCF e os canais oficiais de cada local para a data escolhida; não presumir ingresso combinado."
       precautions:
-        - "Não combinar com outro deslocamento intermunicipal ou voo no mesmo dia."
-        - "Só incluir Volubilis com transporte rural de ida e volta, espera e horário de retorno previamente acordados."
-        - "Confirmar tarifas e horários oficiais de cada atração; não presumir ingresso combinado."
-      itinerary_integration: "Dia 12 do calendário-base: Fez → Meknes → Fez. Volubilis permanece opcional. Preservar as quatro noites em Fez."
+        - "Confirmar horários de visita e eventuais fechamentos antes de definir a ordem dos monumentos."
+        - "Usar calçado confortável para pisos irregulares e caminhadas no centro histórico."
+        - "Não combinar o bate-volta com outro deslocamento intermunicipal ou voo no mesmo dia."
+      itinerary_integration: "Dia 12 do calendário-base: Fez → Meknes → Fez. É o passeio principal; Volubilis não é condição para realizar a visita."
+  - id: morocco-2027:editorial:attraction-volubilis
+    type: AttractionEditorial
+    title: "Volubilis — sítio arqueológico romano"
+    summary: "Extensão arqueológica opcional do bate-volta desde Fez, dedicada às ruínas da antiga cidade romana e aos seus mosaicos, arcos e traçado urbano."
+    subject_refs:
+      - scope: shared
+        type: Place
+        id: place:other:volubilis
+      - scope: trip
+        type: Excursion
+        id: morocco-2027:excursion:volubilis
+    classification: complementary
+    typical_visit_duration:
+      minimum: 1
+      maximum: 2
+      unit: hours
+      scope: on_site
+    best_visit_window: "Preferir período diurno com tempo suficiente para percorrer o sítio; confirmar horário sazonal e condições de acesso antes de sair de Fez."
+    sections:
+      observation: "Volubilis preserva vestígios de uma cidade romana, com estruturas públicas, vias, colunas e mosaicos. A visita é predominantemente ao ar livre, em área arqueológica extensa e exposta ao sol."
+      experience:
+        - "Percorrer o eixo de visita entre as ruínas, observando o arco monumental, a basílica, o Capitólio e os mosaicos acessíveis no percurso aberto."
+        - "Reservar tempo para compreender o traçado urbano e os vestígios residenciais, sem presumir que todos os setores estarão abertos."
+        - "Retornar a Fez após a visita; a parada só deve ser acrescentada ao dia de Meknes se a logística e o tempo permitirem."
+      access_and_cost:
+        access: "Volubilis exige trecho rodoviário rural desde Meknes ou Fez; não há estação ferroviária no sítio. A extensão depende de carro/motorista ou táxi/transfer previamente combinado, incluindo espera e retorno."
+        notes: "Preço de entrada, horário, disponibilidade de guias e condições de acesso devem ser confirmados nos canais oficiais ou no local antes da viagem. Não há transporte rural nem serviço reservado."
+      precautions:
+        - "Levar água, proteção solar e calçado aderente; boa parte da visita ocorre ao ar livre sobre piso irregular."
+        - "Confirmar transporte de ida e volta, tempo de espera e horário de retorno antes de incluir a extensão."
+        - "Não acrescentar Volubilis se isso reduzir excessivamente a visita a Meknes ou provocar retorno tardio a Fez."
+      itinerary_integration: "Extensão opcional do dia 12, separada do bate-volta principal de Meknes. Só incluir após confirmar interesse, tempo disponível e transporte rural de ida e volta."
   - id: morocco-2027:excursion:meknes
     type: Excursion
     title: "Bate-volta a Meknes desde Fez"
