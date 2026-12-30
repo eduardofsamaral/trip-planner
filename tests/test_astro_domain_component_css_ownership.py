@@ -225,20 +225,8 @@ class DomainComponentCssOwnershipTests(unittest.TestCase):
         self.assertIn('import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";', egypt)
         self.assertIn("<DailyTimeline", morocco)
         self.assertIn("<DailyTimeline", egypt)
-        for selector in (
-            ".daily-timeline {",
-            ".daily-timeline__list {",
-            ".daily-timeline__list::before {",
-            ".daily-timeline__item {",
-            ".daily-timeline__card {",
-            ".daily-timeline__legend {",
-            ".daily-timeline__legend-list {",
-        ):
+        for selector in (".daily-timeline {", ".daily-timeline__item {", ".daily-timeline__card {", ".daily-timeline__logistics {"):
             self.assertIn(selector, timeline_css)
-        self.assertIn('data-testid="mobility-legend"', timeline)
-        self.assertIn('aria-label="Legenda de modalidades de transporte"', timeline)
-        self.assertNotIn("daily-timeline__logistics", timeline)
-        self.assertNotIn("daily-timeline__logistics", timeline_css)
         self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.trip-timeline(?:[-_:#. >~+\\[]|\\s|\\{)")
         self.assertNotRegex(EDITORIAL_CSS, r"(?m)^\\s*\\.daily-timeline(?:[-_:#. >~+\\[]|\\s|\\{)")
 

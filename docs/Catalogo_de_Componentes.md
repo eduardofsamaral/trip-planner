@@ -701,13 +701,12 @@ Os componentes gerais (hero, catálogo, fatos, mapa, timeline, transporte, capí
 
 - **Implementação Astro:** `apps/astro-preview/src/components/DailyTimeline/DailyTimeline.astro`.
 - **Estilos:** `DailyTimeline.css`, importado pelo componente.
-- **Responsabilidade:** apresentar dias em sequência, com marcador numerado, tipo de dia, título, data, resumo, pernoite e entradas editoriais. Modalidades são consolidadas em uma única legenda antes da lista, sem blocos repetidos nos cartões.
+- **Responsabilidade:** apresentar dias em sequência, com marcador numerado, tipo de dia, título, data, resumo, pernoite, entradas editoriais e legenda logística.
 - **API:** `days` recebe planos diários; `formatDate` e `transportModeLabel` são funções fornecidas pelo consumidor para manter formatação e vocabulário sob controle da página.
-- **Legenda:** deriva os rótulos dos `entries` originais (transporte, excursão e modalidade indicada), deduplica rótulos iguais e os apresenta uma única vez no componente. A associação semântica dia/etapa permanece nos dados de origem; o componente não altera o modelo DayPlan.
 - **Consumidores:** páginas Astro do Egito e de Marrocos. O consumidor fornece os dados e adaptações de domínio; o componente não importa dados nem regras de viagem.
-- **Semântica:** lista ordenada com rótulo acessível; a legenda usa `aside` com nome acessível e lista; datas usam `time` e `datetime`; o marcador numérico identifica o dia.
-- **Responsividade:** trilha, legenda e cartões possuem regras locais com breakpoints em 720px e 520px.
-- **Limites:** não substitui IntercityRoute, TransportExecutionSection ou componentes de circuito/bate-volta, que apresentam conexões geográficas e alternativas operacionais; não duplica esses dados nem altera o conteúdo do calendário.
+- **Semântica:** lista ordenada com rótulo acessível; datas usam `time` e `datetime`; o marcador numérico identifica o dia.
+- **Responsividade:** trilha e cartões possuem regras locais com breakpoints em 720px e 520px.
+- **Limites:** não substitui CircuitStages, que apresenta sequência geográfica de cidades-base e deslocamentos; não altera o modelo de DayPlan nem o conteúdo do calendário.
 
 
 ### IntercityRoute — breadcrumb de circuito
