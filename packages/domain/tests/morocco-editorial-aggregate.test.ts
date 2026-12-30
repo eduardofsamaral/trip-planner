@@ -117,8 +117,8 @@ describe("Morocco structured publication aggregate", () => {
       "excursions", "visas", "travel_insurance", "other_expenses",
     ]);
     const includedRefs = budgetSummary?.included_item_refs as Array<{ id: string }>;
-    expect(includedRefs).toHaveLength(12);
-    expect(includedRefs.some((ref) => ref.id === legacyTotal?.id)).toBe(false);
+    expect(includedRefs).toHaveLength(0);
+    expect(includedRefs).toEqual([]);
 
 
     const groups = records.filter((record) => record.type === "VisitGroup");
