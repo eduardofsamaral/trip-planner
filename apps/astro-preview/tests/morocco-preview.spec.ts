@@ -165,6 +165,7 @@ test.describe("Morocco Astro preview", () => {
     await expect(bahia.locator('[data-indicator="opening_hours"] .atlas-indicator__value')).toHaveText("09h–17h");
     await expect(bahia.locator('[data-indicator="admission"] .atlas-indicator__value')).toHaveText("MAD 100");
 
+    await page.locator('[data-tab-trigger="fez"]').click();
     const meknes = attractions.filter({ hasText: "Meknes (Volubilis opcional)" }).first();
     const meknesStats = meknes.locator(".experience-card__stats");
     await expect(meknes.locator('[data-indicator="best_time"] .atlas-indicator__label')).toHaveText("Quando visitar");
