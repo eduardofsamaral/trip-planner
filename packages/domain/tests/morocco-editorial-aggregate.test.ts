@@ -184,11 +184,26 @@ describe("Morocco structured publication aggregate", () => {
       routeLabel: "Marrakech → Alto Atlas → Dades/Todra → Merzouga → Fez",
     });
     expect(publication.media).toHaveLength(25);
-    expect(publication.budgetSummary?.type).toBe("TripBudgetSummary");
-    expect(publication.budgetSummary?.status).toBe("incomplete");
-    expect(publication.budgetCategoryTotals).toEqual([]);
-    expect(publication.budgetSubtotals).toEqual([]);
-    expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total-reference"))).toBe(true);
+    expect(publication.budgetSummary).toMatchObject({
+      type: "TripBudgetSummary",
+      status: "complete",
+      amount_min: 31568,
+      amount_max: 43611,
+    });
+    expect(publication.budgetCategoryTotals).toHaveLength(9);
+    expect(publication.budgetCategoryTotals).toMatchObject([
+      { category: "international_airfare", currency: "BRL", amountMin: 13000, amountMax: 18000, itemCount: 1 },
+      { category: "accommodation", currency: "BRL", amountMin: 4899.3729, amountMax: 8137.9415, itemCount: 1 },
+      { category: "meals", currency: "BRL", amountMin: 3266.2486, amountMax: 4362.3795, itemCount: 1 },
+      { category: "internal_transport", currency: "BRL", amountMin: 608.9616, amountMax: 996.4826, itemCount: 1 },
+      { category: "excursions", currency: "BRL", amountMin: 4723.992, amountMax: 4723.992, itemCount: 1 },
+      { category: "attractions", currency: "BRL", amountMin: 963.2665, amountMax: 963.2665, itemCount: 10 },
+      { category: "visas", currency: "BRL", amountMin: 0, amountMax: 0, itemCount: 1 },
+      { category: "travel_insurance", currency: "BRL", amountMin: 650, amountMax: 1300, itemCount: 1 },
+      { category: "other_expenses", currency: "BRL", amountMin: 442.8812, amountMax: 830.4022, itemCount: 1 },
+    ]);
+    expect(publication.budgetSubtotals.map((item) => item.currency)).toEqual(["BRL", "EUR", "MAD"]);
+    expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total-reference"))).toBe(false);
   });
 
   it("keeps the Astro loader independent from Markdown and legacy Liquid markers", () => {
