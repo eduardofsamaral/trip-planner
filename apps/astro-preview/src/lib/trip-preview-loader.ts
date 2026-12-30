@@ -10,7 +10,6 @@ const repositoryRoot = resolve(process.cwd(), "../..");
 
 export interface TripPreviewLoaderConfig {
   tripName: string;
-  tripId: string;
   dataDirectory: string;
   editorialDirectory: string;
   aggregateFiles: readonly string[];
