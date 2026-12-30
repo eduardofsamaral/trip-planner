@@ -5,7 +5,7 @@ import { loadTripDataset } from "../src/dataset-loader.js";
 import { composePublicationDocument } from "../src/publication-composition.js";
 import { createDomainSchemaValidators } from "../src/schema-validation.js";
 import { parsePublicationPlan, validatePublicationPlan } from "../src/publication-plan.js";
-import { isEditorialRecordType, type EditorialRecord } from "../src/editorial-records.js";
+import { isEditorialRecordType } from "../src/editorial-records.js";
 
 const root = new URL("../../../", import.meta.url);
 const read = (path: string) => readFileSync(fileURLToPath(new URL(path, root)), "utf8");
@@ -92,9 +92,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
       expect(editorial.length).toBeGreaterThan(0);
       for (const record of editorial) {
         expect(isEditorialRecordType(record.type)).toBe(true);
-        // Compile-time exhaustiveness check for the discriminated type union.
-        const discriminator: EditorialRecord["type"] = record.type as EditorialRecord["type"];
-        expect(discriminator).toBe(record.type);
+        expect(record.scope).toBe("trip");
       }
     }
   });
