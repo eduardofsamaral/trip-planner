@@ -16,7 +16,7 @@ test.describe("Morocco Astro preview", () => {
       await expect(page.locator('[data-template-section="route"]')).toBeVisible();
       await expect(page.locator('[data-template-section="groups"]')).toBeVisible();
       await expect(page.locator('[data-template-section="budget"]')).toBeVisible();
-      await expect(page.getByTestId("migration-coverage")).toContainText("31 unidades públicas previstas");
+      await expect(page.getByTestId("migration-coverage")).toContainText("38 unidades públicas previstas");
       await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
       await expect(page.getByRole("tabpanel", { name: "Marrakech" }).getByTestId("editorial-content")).toBeVisible();
   });
@@ -100,8 +100,8 @@ test.describe("Morocco Astro preview", () => {
       await expect(circuitPanel.getByTestId("circuit-stop")).toHaveCount(8);
       await expect(circuitPanel.locator('[data-stop-id="place:region:dades-ouarzazate"]')).toHaveCount(1);
       await expect(circuitPanel.locator('[data-stop-id="place:other:dades-valley"]')).toHaveCount(1);
-      await expect(circuitPanel.getByTestId("circuit-stop").filter({ hasText: "Merzouga" })).toHaveCount(1);
-      await expect(circuitPanel.getByTestId("circuit-stop").filter({ hasText: "Midelt" })).toHaveCount(1);
+      await expect(circuitPanel.locator('[data-stop-id="place:city:merzouga"]')).toHaveCount(1);
+      await expect(circuitPanel.locator('[data-stop-id="place:city:midelt"]')).toHaveCount(1);
       await expect(circuitPanel.locator('[data-stop-id="place:city:marrakech"]')).toHaveCount(0);
       await expect(circuitPanel.locator('[data-stop-id="place:city:fez"]')).toHaveCount(0);
       await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Palácio Bahia" })).toHaveCount(0);
@@ -131,7 +131,7 @@ test.describe("Morocco Astro preview", () => {
 
   test("attraction inventory remains independent from other editorial domains", async ({ page }) => {
     await openMoroccoPreview(page);
-      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(17);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(24);
       await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Meknes (Volubilis opcional)" })).toHaveCount(1);
       await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(1);
 
