@@ -7,9 +7,7 @@ interface RouteTransfer {
   title: string;
   icon?: string;
   route?: string;
-  detail?: string;
   facts?: Array<{ label: string; value: string }>;
-  status?: string;
   alert?: string;
   evidenceStatus?: string;
 }
@@ -23,9 +21,7 @@ interface RouteItem {
   icon?: string;
   label?: string;
   route?: string;
-  detail?: string;
   facts?: Array<{ label: string; value: string }>;
-  status?: string;
   alert?: string;
   evidenceStatus?: string;
   image?: { src: string; alt: string; credit?: string; sourceUri?: string };
@@ -60,10 +56,6 @@ const transferDuration = (transfer?: RouteItem) =>
   transfer?.facts?.find((fact) => fact.label === "Duração porta a porta") ??
   transfer?.facts?.find((fact) => fact.label === "Duração estimada com paradas") ??
   transfer?.facts?.find((fact) => fact.label === "Duração do trecho");
-const transferSubtitle = (transfer?: RouteItem) => {
-  const mode = transfer?.facts?.find((fact) => fact.label === "Modalidade")?.value;
-  return [mode, transfer?.status].filter(Boolean).join(" · ");
-};
 const transferFactsFor = (item: DisplayRouteItem) => {
   const facts = item.incomingTransfer?.facts ?? [];
   if (item.kind !== "circuit") return facts;
@@ -147,7 +139,6 @@ const transferFactsFor = (item: DisplayRouteItem) => {
                 )}
                 {item.incomingTransfer.route ?? item.incomingTransfer.title}
               </strong>
-              {item.incomingTransfer.detail && <span>{item.incomingTransfer.detail}</span>}
               {transferFactsFor(item).length > 0 && (
                 <dl class="trip-base__transfer-facts">
                   {transferFactsFor(item).map((fact) => (

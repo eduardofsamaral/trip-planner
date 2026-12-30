@@ -35,6 +35,13 @@ test.describe("Morocco Astro preview", () => {
       await expect(routeTrack.locator(".trip-base").first().getByTestId("route-transfer-caption")).toHaveCount(0);
       await expect(routeTrack.locator(".trip-base").nth(3).getByTestId("route-transfer-caption")).toContainText("Fez → Rabat");
       await expect(routeTrack.locator(".trip-base").nth(3).locator(".trip-base__transfer-icon")).toContainText("🚆");
+      await expect(routeTrack.locator(".trip-base").nth(3).getByTestId("route-transfer-caption")).toContainText("202 km");
+      await expect(routeTrack.locator(".trip-base").nth(3).getByTestId("route-transfer-caption")).toContainText("2h59");
+      await expect(routeTrack.locator(".trip-base").nth(3).getByTestId("route-transfer-caption")).not.toContainText("preferencial");
+      await expect(routeTrack.locator(".trip-base").nth(3).getByTestId("route-transfer-caption")).not.toContainText("confirmados no bilhete");
+      await expect(routeTrack.locator(".trip-base").nth(4).getByTestId("route-transfer-caption")).toContainText("92 km");
+      await expect(routeTrack.locator(".trip-base").nth(4).getByTestId("route-transfer-caption")).toContainText("1h06");
+      await expect.poll(() => routeTrack.locator(".trip-base__media img").evaluateAll((images) => images.length > 0 && images.every((image) => getComputedStyle(image).borderRadius === "0px"))).toBe(true);
       await expect(page.getByRole("heading", { name: "Deslocamento entre etapas", exact: true })).toBeVisible();
       await expect(page.getByText("Deslocamento contínuo", { exact: true })).toHaveCount(0);
       const routeNext = page.getByRole("button", { name: "Próxima etapa" });
