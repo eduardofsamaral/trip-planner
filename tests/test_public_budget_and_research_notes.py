@@ -79,10 +79,10 @@ class PublicBudgetAndResearchNotesTests(unittest.TestCase):
             self.assertNotIn(phrase, egypt_budget)
             self.assertIn(phrase, internal_content(egypt_source))
 
-        self.assertIn("R$ 31.600–41.500", morocco_budget)
+        self.assertIn("R$ 31.623–43.611", morocco_budget)
         self.assertIn("contingência de 10%", morocco_budget)
-        self.assertIn("categoria superior com banheiro privativo", morocco_budget)
-        self.assertIn("cafés da manhã pagos à parte", morocco_budget)
+        self.assertIn("voo multi-city REC–RAK / CMN–REC ainda não foi cotado", morocco_budget)
+        self.assertIn("desconta quatro cafés da manhã e dois jantares incluídos no circuito", morocco_budget)
         for phrase in ("Como interpretar a faixa:", "estimada a partir de referências diárias"):
             self.assertNotIn(phrase, morocco_budget)
             self.assertIn(phrase, internal_content(morocco_source))
@@ -104,12 +104,12 @@ class PublicBudgetAndResearchNotesTests(unittest.TestCase):
                 ("Voos internacionais", "route.svg"),
                 ("Hospedagem", "bed.svg"),
                 ("Transporte interno", "train.svg"),
-                ("Circuito compartilhado", "car.svg"),
+                ("Excursões", "car.svg"),
                 ("Alimentação", "utensils.svg"),
-                ("Atrações e excursões", "ticket.svg"),
-                ("Bate-volta Meknes + Volubilis", "map-pin.svg"),
+                ("Atrações", "ticket.svg"),
                 ("Seguro-viagem", "shield-check.svg"),
-                ("Despesas diversas", "credit-card.svg"),
+                ("Vistos", "clipboard-check.svg"),
+                ("Outras despesas", "credit-card.svg"),
             ],
         }
 
@@ -128,9 +128,8 @@ class PublicBudgetAndResearchNotesTests(unittest.TestCase):
             "Hospedagem",
             "Transporte interno",
             "Alimentação",
-            "Atrações e excursões",
             "Seguro-viagem",
-            "Despesas diversas",
+            "Vistos",
         ]
         for destination in expected:
             labels = [label for label, _ in expected[destination]]
@@ -153,22 +152,23 @@ class PublicBudgetAndResearchNotesTests(unittest.TestCase):
         )
         self.assertIn("Manter o outono de 2027 como período principal", morocco_public)
 
-    def test_morocco_budget_sources_are_in_the_sources_section(self):
-        _, public = source_and_public(ROOT / "trips/marrocos.md")
-        sources = section_between(
-            public,
-            "### Fontes consultadas e itens a reconfirmar",
-            "### Pendências, alternativas e decisões",
-        )
+    def test_morocco_budget_sources_are_recorded_in_canonical_evidence(self):
+        evidence = (ROOT / "data/trips/marrocos/evidence.yaml").read_text(encoding="utf-8")
         for url in (
-            "bestsaharatours.com/en/5-days-marrakech-to-fes-desert-tour",
-            "elwakiliberktours.com/5-days-tour-from-marrakech",
+            "kayak.com.br/voos/Recife-Guararapes-Intl-REC/Marrakech-Menara-RAK",
+            "destination.ma/guides/riad-or-hotel-in-morocco",
+            "budgetyourtrip.com/morocco/fez",
+            "budgetyourtrip.com/morocco/rabat",
+            "budgetyourtrip.com/morocco/casablanca",
             "doitinmorocco.com/where-to-eat/food-budget",
-            "taxi-fes-airport.com/taxi-fes-meknes-volubilis",
-            "karimtransport.fesriad.site/service/daytripmeknes",
+            "moroccopulsetravel.com/en/tours/marrakech-group-shared-sahara-5-days",
+            "oncf-voyages.ma",
+            "hellosafe.com.br/seguro-viagem/europa",
+            "ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates",
+            "wise.com/us/currency-converter/eur-to-mad-rate/history",
         ):
-            self.assertIn(url, sources)
-        self.assertIn("data individual de consulta", sources)
+            self.assertIn(url, evidence)
+        self.assertIn("observed_at: \"2026-12-30T00:00:00Z\"", evidence)
 
 
 if __name__ == "__main__":
