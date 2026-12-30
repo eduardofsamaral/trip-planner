@@ -19,8 +19,8 @@ records:
         type: MediaUsage
         id: morocco-2027:media-usage:attraction-dunas-de-erg-chebbi
     typical_visit_duration:
-      minimum: 5
-      maximum: 5
+      minimum: 1
+      maximum: 2
       unit: days
       scope: full_experience
     sections:
@@ -35,7 +35,7 @@ records:
         notes: Imperdível — principal experiência de dunas do Saara nesta rota, distinta da paisagem árida de Agafay.
       precautions:
         - Evitar calor extremo do verão; primavera e outono são janelas geralmente mais confortáveis. Vento, tempestades de areia e temperaturas noturnas podem alterar a experiência. Confirmar banheiro, água, roupa de cama, refeições e transfer.
-      itinerary_integration: Visita no circuito itinerante de cinco dias/4 noites Marrakech–Fez; não é bate-volta desde Marrakech ou Fez.
+      itinerary_integration: Experiência distribuída pelas duas noites previstas em Merzouga no circuito Marrakech–Fez; não é uma visita de cinco dias nem um bate-volta desde Marrakech ou Fez.
     classification: must_see
 ---
 
@@ -69,4 +69,4 @@ Visita no circuito itinerante de cinco dias/4 noites Marrakech–Fez; não é ba
 
 ### Estimated Duration
 
-Circuito de 5 dias
+1–2 dias para a experiência local em Merzouga/Erg Chebbi, conforme o programa do operador; os cinco dias correspondem ao circuito completo, não à duração da atração.

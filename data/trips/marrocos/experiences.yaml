@@ -75,3 +75,225 @@ records:
         id: place:other:volubilis
     transport_mode: car
     certainty: suggestion
+
+  - id: morocco-2027:editorial:attraction-ait-ben-haddou
+    type: AttractionEditorial
+    title: "Aït Ben Haddou — ksar histórico"
+    summary: "Ksar de arquitetura em terra no percurso entre Marrakech e a região de Ouarzazate; a visita funciona como pausa cultural e paisagística durante a travessia do Alto Atlas."
+    subject_refs:
+      - scope: shared
+        type: Place
+        id: place:other:ait-ben-haddou
+      - scope: trip
+        type: Activity
+        id: morocco-2027:activity:day-05
+    classification: must_see
+    typical_visit_duration:
+      minimum: 1
+      maximum: 2
+      unit: hours
+      scope: on_site
+    best_visit_window: "Durante a travessia diurna; reservar tempo para caminhar pelo ksar e observar o conjunto a partir dos acessos e mirantes."
+    sections:
+      observation: "Conjunto histórico de construções em terra, integrado à paisagem do vale. A visita envolve circulação a pé por caminhos irregulares e trechos inclinados."
+      experience:
+        - "Percorrer as vielas e passagens do ksar, respeitando áreas habitadas e sinalização local."
+        - "Observar a implantação do conjunto na paisagem e os detalhes construtivos em terra."
+        - "Fazer a pausa sem comprometer a chegada ao alojamento da região de Dades/Ouarzazate."
+      access_and_cost:
+        access: "Acesso rodoviário durante a etapa Marrakech–Alto Atlas–Aït Ben Haddou–Dades; a chegada ao núcleo histórico é feita a pé."
+        notes: "Não há tarifa nem horário fixados nesta ficha. Confirmar eventuais áreas pagas, condições de acesso e tempo disponível com o operador antes da saída."
+      precautions:
+        - "Levar calçado com boa aderência; o piso pode ser irregular."
+        - "Levar água e proteção solar; a exposição ao sol pode ser intensa."
+        - "Não tratar a visita como passeio isolado: ela integra um dia longo de estrada."
+      itinerary_integration: "Dia 5: parada cultural na ligação entre Marrakech e a região de pernoite em Dades/Ouarzazate."
+  - id: morocco-2027:editorial:attraction-dades-ouarzazate
+    type: AttractionEditorial
+    title: "Região de Dades/Ouarzazate — paisagem e pernoite"
+    summary: "Área de transição entre o Alto Atlas e os vales do sul, prevista como região de pernoite após a travessia desde Marrakech; o alojamento exato ainda precisa ser definido."
+    subject_refs:
+      - scope: shared
+        type: Place
+        id: place:region:dades-ouarzazate
+      - scope: trip
+        type: Activity
+        id: morocco-2027:activity:day-05
+    classification: complementary
+    typical_visit_duration:
+      minimum: 1
+      maximum: 1
+      unit: days
+      scope: full_experience
+    best_visit_window: "Fim da tarde e manhã seguinte, conforme o ponto real de hospedagem e a luz disponível."
+    sections:
+      observation: "Esta parada representa uma região de passagem e pernoite, não um único monumento. A experiência depende da localização escolhida para dormir e das condições da estrada."
+      experience:
+        - "Chegar ao alojamento com margem para descanso após a travessia do Alto Atlas."
+        - "Aproveitar, se houver tempo e luz, a paisagem próxima ao alojamento sem acrescentar um desvio longo."
+        - "Preparar a saída do dia seguinte em direção ao Vale do Dades, às Gargantas de Todra e a Merzouga."
+      access_and_cost:
+        access: "Acesso rodoviário pela rota do circuito; o ponto exato de hospedagem ainda não está definido."
+        notes: "Não há estabelecimento, tarifa ou serviço de hospedagem confirmado. Definir a localidade e validar o tempo de condução porta a porta antes de contratar o circuito."
+      precautions:
+        - "Evitar acrescentar atrações distantes no fim do primeiro dia de estrada."
+        - "Confirmar endereço, horário de check-in, jantar e condições de chegada com o alojamento escolhido."
+      itinerary_integration: "Primeira noite do circuito, na região de Dades/Ouarzazate; localização e propriedade permanecem pendentes."
+  - id: morocco-2027:editorial:attraction-dades-valley
+    type: AttractionEditorial
+    title: "Vale do Dades — estrada panorâmica e formações rochosas"
+    summary: "Trecho de paisagem do sul marroquino marcado por vales, povoados e formações rochosas; a visita deve acompanhar o deslocamento, sem transformar cada mirante em desvio independente."
+    subject_refs:
+      - scope: shared
+        type: Place
+        id: place:other:dades-valley
+      - scope: trip
+        type: Activity
+        id: morocco-2027:activity:day-06
+    classification: recommended
+    typical_visit_duration:
+      minimum: 1
+      maximum: 3
+      unit: hours
+      scope: on_site
+    best_visit_window: "Pela manhã, integrado à etapa rodoviária em direção às Gargantas de Todra e Merzouga."
+    sections:
+      observation: "O Vale do Dades é uma experiência de percurso e observação da paisagem, não uma atração com entrada única. O tempo disponível depende das paradas e do ritmo da condução."
+      experience:
+        - "Observar o contraste entre o vale cultivado, os povoados e as encostas rochosas."
+        - "Selecionar poucos pontos de parada seguros e acessíveis ao longo da rota."
+        - "Manter tempo suficiente para seguir até Todra e depois Merzouga."
+      access_and_cost:
+        access: "Percurso rodoviário integrado à etapa Dades–Todra–Merzouga."
+        notes: "Mirantes, acessos e eventuais serviços variam conforme o trajeto escolhido; não há ingresso único ou tarifa consolidada."
+      precautions:
+        - "Parar apenas em locais seguros, fora da faixa de circulação."
+        - "Evitar caminhada longa ou trilha sem confirmação de tempo, condições e orientação local."
+        - "Considerar calor, vento e exposição solar."
+      itinerary_integration: "Dia 6: trecho panorâmico antes da visita às Gargantas de Todra e da continuação até Merzouga."
+  - id: morocco-2027:editorial:attraction-todra-gorges
+    type: AttractionEditorial
+    title: "Gargantas de Todra — cânion e caminhada curta"
+    summary: "Passagem estreita entre paredões rochosos que permite uma pausa a pé durante a ligação entre o Vale do Dades e Merzouga."
+    subject_refs:
+      - scope: shared
+        type: Place
+        id: place:other:todra-gorges
+      - scope: trip
+        type: Activity
+        id: morocco-2027:activity:day-06
+    classification: recommended
+    typical_visit_duration:
+      minimum: 45
+      maximum: 90
+      unit: minutes
+      scope: on_site
+    best_visit_window: "Durante o dia, integrado ao deslocamento para Merzouga; evitar depender de uma visita demorada."
+    sections:
+      observation: "A experiência principal é caminhar por um trecho acessível do cânion e observar a escala dos paredões. O local também pode receber visitantes e veículos em áreas próximas."
+      experience:
+        - "Percorrer a área acessível junto ao cânion, conforme as condições locais."
+        - "Observar os paredões e a transição entre o vale e a garganta."
+        - "Fazer uma pausa breve antes de continuar a viagem para Merzouga."
+      access_and_cost:
+        access: "Acesso rodoviário pela etapa Dades–Todra–Merzouga; a exploração habitual da área acessível é feita a pé."
+        notes: "Não presumir taxa, estacionamento ou serviço incluído; confirmar condições locais no dia."
+      precautions:
+        - "Usar calçado aderente e respeitar áreas interditadas."
+        - "Não entrar em trechos de leito ou trilha se houver risco de cheia, chuva ou instabilidade."
+        - "Manter a parada compatível com a longa etapa rodoviária."
+      itinerary_integration: "Dia 6: parada curta entre o Vale do Dades e Merzouga."
+  - id: morocco-2027:editorial:attraction-ziz-valley
+    type: AttractionEditorial
+    title: "Vale do Ziz — palmeiral e mirantes"
+    summary: "Paisagem de vale e palmeiral no percurso de Merzouga para Midelt, adequada a uma ou poucas paradas panorâmicas ao longo da estrada."
+    subject_refs:
+      - scope: shared
+        type: Place
+        id: place:other:ziz-valley-errachidia
+      - scope: trip
+        type: Activity
+        id: morocco-2027:activity:day-08
+    classification: recommended
+    typical_visit_duration:
+      minimum: 20
+      maximum: 60
+      unit: minutes
+      scope: on_site
+    best_visit_window: "Durante o deslocamento diurno entre Merzouga e Midelt."
+    sections:
+      observation: "O Vale do Ziz é uma paisagem de passagem; o valor da parada está na vista do vale, do palmeiral e do contraste com o relevo árido."
+      experience:
+        - "Fazer uma pausa em mirante ou ponto de observação seguro escolhido pelo motorista."
+        - "Observar o palmeiral e a ocupação do vale sem acrescentar um circuito local extenso."
+        - "Retomar a estrada com tempo para chegar a Midelt e descansar."
+      access_and_cost:
+        access: "Parada rodoviária integrada à etapa Merzouga–Midelt."
+        notes: "Não há ingresso ou custo de visita estabelecido; eventuais serviços locais devem ser confirmados no momento."
+      precautions:
+        - "Não parar em acostamentos inseguros."
+        - "Levar água e proteção solar."
+        - "Evitar desvios que comprometam a chegada diurna a Midelt."
+      itinerary_integration: "Dia 8: parada panorâmica no Vale do Ziz durante o deslocamento para Midelt."
+  - id: morocco-2027:editorial:attraction-midelt
+    type: AttractionEditorial
+    title: "Midelt — pausa de descanso no Médio Atlas"
+    summary: "Parada de pernoite que divide a longa travessia entre Merzouga e Fez; o principal objetivo é descansar e evitar completar a rota em um único dia excessivo."
+    subject_refs:
+      - scope: shared
+        type: Place
+        id: place:city:midelt
+      - scope: trip
+        type: Activity
+        id: morocco-2027:activity:day-08
+    classification: complementary
+    typical_visit_duration:
+      minimum: 1
+      maximum: 1
+      unit: days
+      scope: full_experience
+    best_visit_window: "Chegada no fim da tarde e manhã seguinte, mantendo a noite como prioridade."
+    sections:
+      observation: "Midelt funciona neste roteiro como cidade de apoio e pernoite, não como um dia de atrações obrigatório."
+      experience:
+        - "Chegar, fazer check-in e reservar tempo para refeição e descanso."
+        - "Aproveitar uma caminhada curta nas proximidades apenas se houver disposição e luz."
+        - "Organizar a saída do dia seguinte pelo Médio Atlas em direção a Ifrane e Fez."
+      access_and_cost:
+        access: "Acesso rodoviário desde Merzouga, com paradas no Vale do Ziz."
+        notes: "A hospedagem e os serviços não estão definidos; selecionar propriedade com acesso simples à rota e confirmar refeições e horário de chegada."
+      precautions:
+        - "Não acrescentar passeio longo após o deslocamento."
+        - "Confirmar hospedagem e condições de check-in antes de sair de Merzouga."
+      itinerary_integration: "Dia 8: chegada e pernoite em Midelt; Dia 9: continuação para Ifrane e Fez."
+  - id: morocco-2027:editorial:attraction-ifrane
+    type: AttractionEditorial
+    title: "Ifrane — parada urbana no Médio Atlas"
+    summary: "Parada opcional e breve no percurso entre Midelt e Fez, para observar a paisagem urbana e o ambiente montanhoso antes da chegada à cidade-base."
+    subject_refs:
+      - scope: shared
+        type: Place
+        id: place:city:ifrane
+      - scope: trip
+        type: Activity
+        id: morocco-2027:activity:day-09
+    classification: complementary
+    typical_visit_duration:
+      minimum: 30
+      maximum: 60
+      unit: minutes
+      scope: on_site
+    best_visit_window: "Durante o dia, apenas se as condições da estrada e o horário de chegada a Fez permitirem."
+    sections:
+      observation: "Ifrane é apresentada como pausa urbana e paisagística, não como visita que exija pernoite ou um desvio longo."
+      experience:
+        - "Fazer uma breve caminhada pelo centro e observar a arquitetura e os espaços públicos."
+        - "Usar a parada como intervalo no deslocamento pelo Médio Atlas."
+        - "Seguir para Fez sem acrescentar compromissos após a chegada."
+      access_and_cost:
+        access: "Parada rodoviária integrada à etapa Midelt–Ifrane–Fez."
+        notes: "Não há ingresso previsto para a pausa urbana; eventuais atrações específicas não estão incluídas nesta proposta."
+      precautions:
+        - "A parada depende do tempo disponível, do clima e das condições da estrada."
+        - "Não sacrificar a chegada a Fez em horário confortável para prolongar a visita."
+      itinerary_integration: "Dia 9: parada opcional entre Midelt e Fez, condicionada ao tempo de percurso."
