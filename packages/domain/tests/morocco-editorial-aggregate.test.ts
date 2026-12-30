@@ -206,6 +206,16 @@ describe("Morocco structured publication aggregate", () => {
     expect(publication.budgetItems.some((item) => item.id.endsWith(":trip-total-reference"))).toBe(false);
   });
 
+  it("keeps the legacy Jekyll public budget aligned while preserving internal history", () => {
+    const markdown = read("trips/marrocos.md");
+    const publicContent = markdown.split("<!-- INTERNAL:START -->")[0];
+    expect(publicContent).toContain("R$ 31.623–43.611");
+    expect(publicContent).not.toContain("R$ 31.600–41.500");
+    expect(publicContent).toContain('label="Excursões" value="R$ 4.724"');
+    expect(publicContent).toContain('label="Vistos" value="R$ 0"');
+    expect(markdown.slice(markdown.indexOf("<!-- INTERNAL:START -->"))).toContain("R$ 31.600–41.500");
+  });
+
   it("keeps the Astro loader independent from Markdown and legacy Liquid markers", () => {
     const loader = read("apps/astro-preview/src/lib/morocco.ts");
     expect(loader).not.toContain("trips/marrocos.md");
