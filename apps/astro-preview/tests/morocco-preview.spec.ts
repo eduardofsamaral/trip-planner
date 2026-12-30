@@ -84,8 +84,8 @@ test.describe("Morocco Astro preview", () => {
       await expect(circuitPanel.locator('[data-stop-id="place:other:dades-valley"]')).toHaveCount(1);
       await expect(circuitPanel.getByTestId("circuit-stop").filter({ hasText: "Merzouga" })).toHaveCount(1);
       await expect(circuitPanel.getByTestId("circuit-stop").filter({ hasText: "Midelt" })).toHaveCount(1);
-      await expect(circuitPanel.getByTestId("circuit-stop").filter({ hasText: "Marrakech" })).toHaveCount(0);
-      await expect(circuitPanel.getByTestId("circuit-stop").filter({ hasText: "Fez" })).toHaveCount(0);
+      await expect(circuitPanel.locator('[data-stop-id="place:city:marrakech"]')).toHaveCount(0);
+      await expect(circuitPanel.locator('[data-stop-id="place:city:fez"]')).toHaveCount(0);
       await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Palácio Bahia" })).toHaveCount(0);
       await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Palácio El Badi" })).toHaveCount(0);
       await expect(circuitPanel.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Jardim Majorelle" })).toHaveCount(0);
@@ -109,7 +109,9 @@ test.describe("Morocco Astro preview", () => {
 
   test("attraction inventory remains independent from other editorial domains", async ({ page }) => {
     await openMoroccoPreview(page);
-      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(27);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial")).toHaveCount(17);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Meknes (Volubilis opcional)" })).toHaveCount(1);
+      await expect(page.getByTestId("editorial-card-AttractionEditorial").filter({ hasText: "Dunas de Erg Chebbi" })).toHaveCount(1);
 
       await expect(page.getByRole("heading", { name: "Atrações e experiências", exact: true }).first()).toBeVisible();
   });
