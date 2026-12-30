@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { loadTripDataset } from "../src/dataset-loader.js";
 import { composePublicationDocument } from "../src/publication-composition.js";
 import { createDomainSchemaValidators } from "../src/schema-validation.js";
-import { parsePublicationPlan } from "../src/publication-plan.js";
+import { parsePublicationPlan, validatePublicationPlan } from "../src/publication-plan.js";
 
 const root = new URL("../../../", import.meta.url);
 const read = (path: string) => readFileSync(fileURLToPath(new URL(path, root)), "utf8");
@@ -39,6 +39,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     const result = load("egito", "egypt-2027");
     const blocking = result.issues.filter((item) => item.severity === "blocking");
     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
+    expect(result.issues.filter((item) => ["missing-reference", "ambiguous-reference", "type-mismatch"].includes(item.code))).toEqual([]);
     expect(result.dataset?.manifest.trip_id).toBe("egypt-2027");
     const records = result.dataset?.records ?? [];
     const sharedRecords = result.dataset?.sharedRecords ?? [];
@@ -64,6 +65,7 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     const result = load("marrocos", "morocco-2027");
     const blocking = result.issues.filter((item) => item.severity === "blocking");
     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
+    expect(result.issues.filter((item) => ["missing-reference", "ambiguous-reference", "type-mismatch"].includes(item.code))).toEqual([]);
     expect(result.dataset?.manifest.trip_id).toBe("morocco-2027");
     const records = result.dataset?.records ?? [];
     const sharedRecords = result.dataset?.sharedRecords ?? [];
@@ -84,6 +86,9 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     const validators = createDomainSchemaValidators();
     const parsed = parsePublicationPlan(read("data/trips/egito/publication.yaml"), validators.get("https://trip-planner.local/schemas/publication-plan.schema.json"));
     expect(parsed.issues).toEqual([]);
+    const validation = validatePublicationPlan(parsed.plan!, result.dataset!);
+    expect(validation.issues, JSON.stringify(validation.issues, null, 2)).toEqual([]);
+    expect(validation.coverage).toMatchObject({ publicEditorialUnitCount: 54, migratedEditorialUnitCount: 54, pendingEditorialUnitCount: 0, excludedEditorialUnitCount: 0, internalEditorialUnitCount: 0 });
     const publication = composePublicationDocument(result.dataset!, parsed.plan!);
     expect(publication.status).toBe("ready");
     expect(publication.editorialItems).toHaveLength(54);
@@ -95,6 +100,9 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
     const validators = createDomainSchemaValidators();
     const parsed = parsePublicationPlan(read("data/trips/marrocos/publication.yaml"), validators.get("https://trip-planner.local/schemas/publication-plan.schema.json"));
     expect(parsed.issues).toEqual([]);
+    const validation = validatePublicationPlan(parsed.plan!, result.dataset!);
+    expect(validation.issues, JSON.stringify(validation.issues, null, 2)).toEqual([]);
+    expect(validation.coverage).toMatchObject({ publicEditorialUnitCount: 43, migratedEditorialUnitCount: 43, pendingEditorialUnitCount: 0, excludedEditorialUnitCount: 0, internalEditorialUnitCount: 0 });
     const publication = composePublicationDocument(result.dataset!, parsed.plan!);
     expect(publication.status).toBe("ready");
     expect(publication.editorialItems).toHaveLength(43);
