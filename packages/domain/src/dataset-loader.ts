@@ -36,7 +36,7 @@ function validateWithSchema(value: unknown, validator: ValidateFunction | undefi
   }
   return false;
 }
-const editorialSchemaByType: Readonly<Record<string, string>> = {
+const editorialSchemaByType: Readonly<Record<EditorialRecord["type"], string>> = {
   AttractionEditorial: "https://trip-planner.local/schemas/domain/editorial-attraction.schema.json",
   CityEditorial: "https://trip-planner.local/schemas/domain/editorial-city.schema.json",
   FoodEditorial: "https://trip-planner.local/schemas/domain/editorial-food.schema.json",
@@ -47,13 +47,24 @@ const editorialSchemaByType: Readonly<Record<string, string>> = {
   NarrativeBlock: "https://trip-planner.local/schemas/domain/narrative-block.schema.json",
 };
 
-function validateEditorialRecord(record: JsonObject, path: string, validators: Map<string, ValidateFunction>, issues: DomainIssue[]): boolean {
-  const schemaId = editorialSchemaByType[String(record.type)];
-  if (!schemaId) return true;
-  return validateWithSchema(record, validators.get(schemaId), path, issues);
+/**
+ * The only serialized-editorial -> domain-type assertion.
+ * The discriminator selects an exhaustive schema mapping; Ajv validates the
+ * complete payload before the normalized trip-scoped value enters the union.
+ */
+function parseEditorialRecord(
+  record: JsonObject,
+  path: string,
+  validators: Map<string, ValidateFunction>,
+  issues: DomainIssue[],
+): EditorialRecord | undefined {
+  if (!isEditorialRecordType(record.type)) return undefined;
+  const schemaId = editorialSchemaByType[record.type];
+  if (!validateWithSchema(record, validators.get(schemaId), path, issues)) return undefined;
+  return { ...record, scope: "trip" } as unknown as EditorialRecord;
 }
 
-function normalizeRecords(value: unknown, scope: "shared" | "trip", path: string, validators: Map<string, ValidateFunction>, issues: DomainIssue[]): DomainRecord[] {
+function normalizeRecords(value: unknown, scope: "shared" | "trip", path: string, validators: Map<string, ValidateFunction>, editorialRecords: EditorialRecord[], issues: DomainIssue[]): DomainRecord[] {
   if (!isObject(value) || !Array.isArray(value.records)) {
     issues.push(issue("aggregate-records-required", "blocking", path, "Envelope deve conter uma lista records."));
     return [];
@@ -68,11 +79,15 @@ function normalizeRecords(value: unknown, scope: "shared" | "trip", path: string
       return [];
     }
     const normalized = { ...record, scope };
-    if (scope === "trip" && !validateEditorialRecord(record, path + ".records[" + index + "]", validators, issues)) return [];
+    if (scope === "trip" && isEditorialRecordType(record.type)) {
+      const editorial = parseEditorialRecord(record, path + ".records[" + index + "]", validators, issues);
+      if (!editorial) return [];
+      editorialRecords.push(editorial);
+    }
     return [normalized as DomainRecord];
   });
 }
-function normalizeEditorialMarkdown(source: string, tripId: unknown, path: string, validators: Map<string, ValidateFunction>, issues: DomainIssue[]): DomainRecord[] {
+function normalizeEditorialMarkdown(source: string, tripId: unknown, path: string, validators: Map<string, ValidateFunction>, editorialRecords: EditorialRecord[], issues: DomainIssue[]): DomainRecord[] {
   const match = source.match(/^---\s*\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/);
   if (!match) {
     issues.push(issue("editorial-frontmatter-required", "blocking", path, "Documento editorial precisa declarar frontmatter YAML."));
@@ -96,7 +111,11 @@ function normalizeEditorialMarkdown(source: string, tripId: unknown, path: strin
       return [];
     }
     const normalized = { ...record, scope: "trip" };
-    if (!validateEditorialRecord(record, path + ".records[" + index + "]", validators, issues)) return [];
+    if (isEditorialRecordType(record.type)) {
+      const editorial = parseEditorialRecord(record, path + ".records[" + index + "]", validators, issues);
+      if (!editorial) return [];
+      editorialRecords.push(editorial);
+    }
     return [normalized as DomainRecord];
   });
 }
@@ -110,12 +129,13 @@ export function loadTripDataset(input: TripDatasetInput, validators: Map<string,
   const tripValidator = validators.get("https://trip-planner.local/schemas/common/trip-aggregate-envelope.schema.json");
   const sharedRecords: DomainRecord[] = [];
   const records: DomainRecord[] = [];
+  const editorialRecords: EditorialRecord[] = [];
   const tripId = manifest.trip_id;
   for (const [index, source] of (input.sharedAggregateYamls ?? []).entries()) {
     const path = "sharedAggregates[" + index + "]";
     const envelope = parseYamlDocument(source, path, issues);
     if (!validateWithSchema(envelope, sharedValidator, path, issues) || !isObject(envelope)) continue;
-    sharedRecords.push(...normalizeRecords(envelope, "shared", path, validators, issues));
+    sharedRecords.push(...normalizeRecords(envelope, "shared", path, validators, editorialRecords, issues));
   }
   for (const [index, source] of input.aggregateYamls.entries()) {
     const path = "aggregates[" + index + "]";
@@ -125,15 +145,12 @@ export function loadTripDataset(input: TripDatasetInput, validators: Map<string,
       issues.push(issue("aggregate-trip-id-mismatch", "blocking", path + ".trip_id", "Envelope declara trip_id diferente do manifesto."));
       continue;
     }
-    records.push(...normalizeRecords(envelope, "trip", path, validators, issues));
+    records.push(...normalizeRecords(envelope, "trip", path, validators, editorialRecords, issues));
   }
   for (const [index, source] of (input.editorialMarkdowns ?? []).entries()) {
-    records.push(...normalizeEditorialMarkdown(source, tripId, "editorialMarkdowns[" + index + "]", validators, issues));
+    records.push(...normalizeEditorialMarkdown(source, tripId, "editorialMarkdowns[" + index + "]", validators, editorialRecords, issues));
   }
   if (issues.some((item) => item.severity === "blocking")) return { issues };
-  // Ajv has validated each editorial payload against the schema selected by its discriminator.
-  // This is the single serialization-to-domain typing boundary; no consumer performs a cast.
-  const editorialRecords = records.filter((record) => isEditorialRecordType(record.type)) as unknown as EditorialRecord[];
   const dataset: DomainDataset = { manifest: manifest as unknown as TripManifest, sharedRecords, records, editorialRecords };
   issues.push(...validateDomain(dataset, asOf));
   return { dataset, issues };
