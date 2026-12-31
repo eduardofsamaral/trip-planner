@@ -41,6 +41,15 @@ const narrative = (id: string): NarrativeBlock => ({
   reconfirmation: "Reconfirmar antes da viagem.",
 });
 
+function assertReadonlyCollectionContract(collections: ReturnType<typeof composeCityBaseEditorialCollections>) {
+  if (false) {
+    // @ts-expect-error presentation collections are immutable after composition
+    collections.city.push(city("mutated"));
+    // @ts-expect-error presentation collections are immutable after composition
+    collections.regions.push(region);
+  }
+}
+
 test("city base editorial collections group typed records and preserve source order", () => {
   const first = city("city-first");
   const second = city("city-second");
@@ -51,7 +60,7 @@ test("city base editorial collections group typed records and preserve source or
     second,
   ]);
 
-  expect(result.city).toEqual([first, second]);
+  assertReadonlyCollectionContract(result);\n  expect(result.city).toEqual([first, second]);
   expect(result.regions).toEqual([region]);
   expect(result.attractions).toEqual([]);
   expect(result.gastronomy).toEqual([]);
