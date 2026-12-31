@@ -27,6 +27,8 @@ import ItineraryCircuitPanel from "../../components/ItineraryCircuitPanel/Itiner
 import ItineraryCircuitHeader from "../../components/ItineraryCircuitHeader/ItineraryCircuitHeader.astro";
 import SeasonalComparison from "../../components/SeasonalComparison/SeasonalComparison.astro";
 import type { RegionEditorial } from "../../../../../packages/domain/src/editorial-records.js";
+import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
+import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places, budgetItems } =
@@ -1128,8 +1130,8 @@ const transportModeLabel = (value?: string) =>
                             items={base.editorialItems.filter(
                               (item) => item.type === "CityEditorial",
                             )}
-                            media={media as Array<Record<string, any>>}
-                            budgetItems={budgetItems as Array<Record<string, any>>}
+                            media={media as PublicationMedia[]}
+                            budgetItems={budgetItems as DomainRecord[]}
                             sections={publicationPlan.sections.filter(
                               (section) => section.id === "city-context",
                             )}
@@ -1144,8 +1146,8 @@ const transportModeLabel = (value?: string) =>
                             items={base.editorialItems.filter(
                               (item) => item.type === "AttractionEditorial",
                             )}
-                            media={media as Array<Record<string, any>>}
-                            budgetItems={budgetItems as Array<Record<string, any>>}
+                            media={media as PublicationMedia[]}
+                            budgetItems={budgetItems as DomainRecord[]}
                             sections={publicationPlan.sections.filter(
                               (section) => section.id === "attractions",
                             )}
@@ -1159,8 +1161,8 @@ const transportModeLabel = (value?: string) =>
                           items={excursionCardItems.filter(
                             (item) => item.originId === base.places[0]?.id,
                           )}
-                          media={media as Array<Record<string, any>>}
-                          budgetItems={budgetItems as Array<Record<string, any>>}
+                          media={media as PublicationMedia[]}
+                          budgetItems={budgetItems as DomainRecord[]}
                           sections={publicationPlan.sections.filter(
                             (section) => section.id === "attractions",
                           )}
@@ -1173,8 +1175,8 @@ const transportModeLabel = (value?: string) =>
                             items={base.editorialItems.filter(
                               (item) => item.type === "FoodEditorial",
                             )}
-                            media={media as Array<Record<string, any>>}
-                            budgetItems={budgetItems as Array<Record<string, any>>}
+                            media={media as PublicationMedia[]}
+                            budgetItems={budgetItems as DomainRecord[]}
                             sections={publicationPlan.sections.filter(
                               (section) => section.id === "gastronomy",
                             )}
@@ -1189,8 +1191,8 @@ const transportModeLabel = (value?: string) =>
                             items={base.editorialItems.filter(
                               (item) => item.type === "RestaurantEditorial",
                             )}
-                            media={media as Array<Record<string, any>>}
-                            budgetItems={budgetItems as Array<Record<string, any>>}
+                            media={media as PublicationMedia[]}
+                            budgetItems={budgetItems as DomainRecord[]}
                             sections={publicationPlan.sections.filter(
                               (section) => section.id === "restaurants",
                             )}
@@ -1223,8 +1225,8 @@ const transportModeLabel = (value?: string) =>
                             items={base.editorialItems.filter(
                               (item) => item.type === "StayEditorial",
                             )}
-                            media={media as Array<Record<string, any>>}
-                            budgetItems={budgetItems as Array<Record<string, any>>}
+                            media={media as PublicationMedia[]}
+                            budgetItems={budgetItems as DomainRecord[]}
                             sections={publicationPlan.sections.filter(
                               (section) => section.id === "accommodation",
                             )}
