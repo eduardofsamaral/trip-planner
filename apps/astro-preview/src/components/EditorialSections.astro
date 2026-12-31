@@ -54,7 +54,9 @@ const asRecord = (value: unknown): Record<string, any> =>
 
 const mediaFor = (item: EditorialRecord) =>
   ("media_refs" in item && Array.isArray(item.media_refs) ? item.media_refs : [])
-    .map((reference: { id: string }) => media.find((asset: PublicationMedia) => asset.id === reference.id))
+    .map((reference: { id: string }) =>
+      media.find((asset: PublicationMedia) => asset.id === reference.id),
+    )
     .filter((asset): asset is PublicationMedia => Boolean(asset));
 
 const sectionTitles: Record<string, string> = {
