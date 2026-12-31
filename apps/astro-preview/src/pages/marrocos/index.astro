@@ -29,7 +29,10 @@ import type {
 } from "../../../../../packages/domain/src/editorial-records.js";
 import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
-import { editorialDomainRecords, type BudgetItemRecord } from "../../lib/editorial-domain-adapters.js";
+import {
+  editorialDomainRecords,
+  type BudgetItemRecord,
+} from "../../lib/editorial-domain-adapters.js";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
 const {
