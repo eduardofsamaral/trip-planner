@@ -14,7 +14,7 @@ function plainLines(value: unknown): string[] {
   return [];
 }
 function observedPrices(item: RestaurantEditorial, budgetItems: readonly BudgetItemRecord[]): string[] {
-  return item.price_refs.flatMap(reference => {
+  return (item.price_refs ?? []).flatMap(reference => {
     if (reference.type !== "BudgetItem") return [];
     const matches = budgetItems.filter(candidate => candidate.scope === reference.scope && candidate.id === reference.id);
     if (matches.length !== 1) return [];
