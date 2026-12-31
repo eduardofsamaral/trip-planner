@@ -16,7 +16,7 @@ records:
       - scope: trip
         type: VisitGroup
         id: egypt-2027:visit-group:cairo-gize
-    about: Cairo é a capital política e cultural do Egito e uma das grandes metrópoles históricas do mundo árabe. Às margens do Nilo, reúne camadas de história islâmica, copta e moderna; ao lado, Gizé amplia esse contexto com a paisagem monumental da antiga realeza egípcia.
+    about: "Cairo é o centro político, econômico e cultural do Egito e uma metrópole formada por camadas históricas que se estendem muito além de um único centro monumental. A cidade histórica reúne heranças islâmicas e coptas, mercados, mesquitas, igrejas e bairros de diferentes períodos, enquanto o Nilo estrutura a geografia e os deslocamentos urbanos. Na margem oeste, Gizé integra a região metropolitana, mas apresenta outra escala e outra relação com o território: o planalto das pirâmides e a necrópole real pertencem à paisagem da antiga realeza egípcia. Tratar Cairo e Gizé como um único bloco de visita exige reconhecer as distâncias, o trânsito e a diferença entre a metrópole contemporânea e o sítio arqueológico."
   - id: egypt-2027:editorial:koshari
     type: FoodEditorial
     title: Koshari (كشري)
@@ -210,7 +210,7 @@ records:
 
 ## Cairo/Gizé
 
-Cairo é a capital política e cultural do Egito e uma das grandes metrópoles históricas do mundo árabe. Às margens do Nilo, reúne camadas de história islâmica, copta e moderna; ao lado, Gizé amplia esse contexto com a paisagem monumental da antiga realeza egípcia.
+Cairo é o centro político, econômico e cultural do Egito e uma metrópole formada por camadas históricas que se estendem muito além de um único centro monumental. A cidade histórica reúne heranças islâmicas e coptas, mercados, mesquitas, igrejas e bairros de diferentes períodos, enquanto o Nilo estrutura a geografia e os deslocamentos urbanos. Na margem oeste, Gizé integra a região metropolitana, mas apresenta outra escala e outra relação com o território: o planalto das pirâmides e a necrópole real pertencem à paisagem da antiga realeza egípcia. Tratar Cairo e Gizé como um único bloco de visita exige reconhecer as distâncias, o trânsito e a diferença entre a metrópole contemporânea e o sítio arqueológico.
 
 ## Koshari (كشري)
 

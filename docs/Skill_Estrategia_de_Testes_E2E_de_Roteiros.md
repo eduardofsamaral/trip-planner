@@ -6,7 +6,7 @@ permalink: /metodo/skill-estrategia-testes-e2e-roteiros/
 
 # Skill — Estratégia de Testes E2E de Roteiros
 
-**Versão:** 1.0  
+**Versão:** 1.1  
 **Status:** normativa  
 **Escopo:** todos os roteiros publicados ou em prévia Astro, novos ou legados, e toda migração que altere sua apresentação.  
 **Aplicação:** obrigatória para criação, refatoração, correção ou ampliação de testes de páginas de viagem.
@@ -145,3 +145,14 @@ Esta Skill complementa e não substitui:
 - `apps/astro-preview/tests/README.md` — convenções operacionais da suíte E2E Astro.
 
 Em caso de conflito, aplicar a matriz de autoridade do Protocolo. Esta Skill governa a estratégia de testes de roteiros; não autoriza alterar dados, decisões ou conteúdo de viagem.
+
+## Testes de composição compartilhada e atualização editorial
+
+Quando um componente compartilhado substitui composição inline de página, os testes devem acompanhar o contrato novo, não preservar a árvore DOM anterior como requisito. Validar a ordem funcional dentro do componente compartilhado, usando seletores semânticos/estáveis do próprio componente; não exigir que os blocos permaneçam filhos diretos do painel de tabs se agora estão encapsulados por um componente de composição.
+
+Quando um campo editorial canônico é separado de outro (por exemplo, `VisitGroup.subtitle` no cabeçalho e `CityEditorial.about` em “Sobre a cidade”), testar ambos nos respectivos locais e atualizar fixtures/assertions com os valores vigentes. Não manter textos históricos hardcoded em testes depois que o conteúdo editorial for revisado.
+
+Testes de mídia devem separar invariantes determinísticas (presença do ativo, alt, legenda, crédito, licença, URL de origem, unicidade e não reutilização entre contextos) de disponibilidade remota. Não condicionar a aprovação de um teste editorial a uma requisição de terceiros quando o objetivo do teste é proveniência e distinção dos ativos. Verificação de carregamento remoto deve ser um teste de integração dedicado, com política de retry/timeout e classificação explícita de indisponibilidade externa, sem mascarar erros locais de URL ou de markup.
+
+Testes de ownership de CSS devem verificar o stylesheet real do componente Astro e a ausência de seletores no CSS global. Não exigir que seletores legados continuem existindo em arquivos Liquid/Jekyll depois de removidos ou migrados; a presença de CSS legado só pode ser afirmada quando o arquivo ainda for consumidor ativo e isso fizer parte do escopo testado.
+

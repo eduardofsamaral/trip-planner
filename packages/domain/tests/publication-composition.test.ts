@@ -41,7 +41,7 @@ function fixtureDataset(): DomainDataset {
       { scope: "shared", id: "place:city:destination", type: "Place", name: "Destino", place_type: "city" },
     ],
     records: [
-      { scope: "trip", id: "group:base", type: "VisitGroup", group_type: "base", title: "Destino", places: [{ scope: "shared", type: "Place", id: "place:city:destination" }], overnight_count: 2 },
+      { scope: "trip", id: "group:base", type: "VisitGroup", group_type: "base", title: "Destino", subtitle: "Contexto editorial da cidade-base.", places: [{ scope: "shared", type: "Place", id: "place:city:destination" }], overnight_count: 2 },
       { scope: "trip", id: "route:01", type: "RouteStage", sequence: 1, from: { scope: "shared", type: "Place", id: "place:city:origin" }, to: { scope: "shared", type: "Place", id: "place:city:destination" }, overnights: 2 },
       { scope: "trip", id: "activity:01", type: "Activity", title: "Atividade de chegada", activity_type: "transfer", certainty: "suggestion", notes: "Detalhe de transporte." },
       { scope: "trip", id: "transport:01", type: "TransportLeg", mode: "flight", from: { scope: "shared", type: "Place", id: "place:city:origin" }, to: { scope: "shared", type: "Place", id: "place:city:destination" }, certainty: "suggestion", notes: "Voo previsto." },

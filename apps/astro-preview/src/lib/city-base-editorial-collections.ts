@@ -19,7 +19,7 @@ export interface CityBaseEditorialCollections {
  * title, changes their order, or invents missing content.
  */
 export function composeCityBaseEditorialCollections(
-  items: readonly EditorialRecord[],
+  items: readonly (EditorialRecord | RegionEditorial)[],
 ): CityBaseEditorialCollections {
   return {
     city: items.filter(

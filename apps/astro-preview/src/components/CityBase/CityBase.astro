@@ -26,6 +26,7 @@ type CityBaseRecord = {
   title: string;
   sequence: number;
   overnightCount?: number;
+  subtitle: string;
   places: Array<{ id: string; name?: string }>;
 };
 
@@ -68,6 +69,7 @@ const sectionFor = (id: string) => sections.filter((section) => section.id === i
     <div class="trip-city-chapter__identity">
       <div class="trip-city-chapter__copy">
         <h3>{base.title}</h3>
+        <p>{base.subtitle}</p>
       </div>
     </div>
   </header>
@@ -176,6 +178,7 @@ const sectionFor = (id: string) => sections.filter((section) => section.id === i
       <TransportComparison
         title="Transporte local"
         titleLevel="h4"
+        context="Modalidades para deslocamentos urbanos e acesso às atrações."
         presentation="table"
         options={localTransport}
         ariaLabel={`Opções de transporte local em ${base.title}`}

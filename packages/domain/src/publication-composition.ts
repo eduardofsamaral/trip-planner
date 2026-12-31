@@ -24,6 +24,7 @@ export interface PublicationVisitGroup {
   durationLabel?: string;
   description?: string;
   routeLabel?: string;
+  subtitle?: string;
   notes?: string;
 }
 
@@ -340,9 +341,18 @@ export function composePublicationDocument(
       resolvePlace(reference, index, `VisitGroup[${record.id}].places[${position}]`, issues),
     ).filter((place): place is PublicationPlace => place !== undefined);
     const parent = asReference(record.parent_group);
+    const groupType = asString(record.group_type) ?? "unclassified";
+    const subtitle = asString(record.subtitle);
+    if (groupType === "base" && !subtitle) {
+      issues.push({
+        code: "publication-visit-group-subtitle-required",
+        message: "Toda cidade-base publicada precisa de um subtítulo editorial.",
+        path: `VisitGroup[${record.id}].subtitle`,
+      });
+    }
     return {
       id: record.id,
-      groupType: asString(record.group_type) ?? "unclassified",
+      groupType,
       title: asString(record.title) ?? record.id,
       places: resolved,
       ...(asNumber(record.overnight_count) !== undefined ? { overnightCount: asNumber(record.overnight_count) } : {}),
@@ -352,6 +362,7 @@ export function composePublicationDocument(
       ...(asString(record.duration_label) ? { durationLabel: asString(record.duration_label) } : {}),
       ...(asString(record.description) ? { description: asString(record.description) } : {}),
       ...(asString(record.route_label) ? { routeLabel: asString(record.route_label) } : {}),
+      ...(subtitle ? { subtitle } : {}),
       ...(asString(record.notes) ? { notes: asString(record.notes) } : {}),
     };
   });

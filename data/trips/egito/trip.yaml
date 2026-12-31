@@ -11,7 +11,7 @@ records:
         type: Place
         id: place:city:cairo-giza
     overnight_count: 5
-    notes: Entre as pirâmides de Gizé, os grandes museus e as margens do Nilo, Cairo revela os contrastes do Egito contemporâneo e a escala extraordinária de sua história antiga.
+    subtitle: Entre as pirâmides de Gizé, os grandes museus e as margens do Nilo, Cairo revela os contrastes do Egito contemporâneo e a escala extraordinária de sua história antiga.
   - id: egypt-2027:visit-group:aswan
     type: VisitGroup
     group_type: base
@@ -22,7 +22,7 @@ records:
         type: Place
         id: place:city:aswan
     overnight_count: 4
-    notes: Às margens do Nilo, Aswan combina paisagens de ilhas e cataratas, patrimônio núbio, templos históricos e uma atmosfera mais tranquila que marca o sul do Egito.
+    subtitle: Às margens do Nilo, Aswan combina paisagens de ilhas e cataratas, patrimônio núbio, templos históricos e uma atmosfera mais tranquila que marca o sul do Egito.
   - id: egypt-2027:visit-group:luxor
     type: VisitGroup
     group_type: base
@@ -33,7 +33,7 @@ records:
         type: Place
         id: place:city:luxor
     overnight_count: 3
-    notes: Luxor reúne alguns dos mais impressionantes testemunhos do Egito faraônico, entre templos monumentais, tumbas reais e sítios arqueológicos distribuídos pelas duas margens do Nilo.
+    subtitle: Luxor reúne alguns dos mais impressionantes testemunhos do Egito faraônico, entre templos monumentais, tumbas reais e sítios arqueológicos distribuídos pelas duas margens do Nilo.
   - id: egypt-2027:visit-group:cairo-connection
     type: VisitGroup
     group_type: transit_connection

@@ -31,15 +31,15 @@ test("TransportComparison owns its Astro structure and CSS", async () => {
 
 test("TransportComparison legacy selectors stay out of Astro global CSS", async () => {
   const globalCss = await readFile("src/styles/editorial-contracts.css", "utf8");
-  const legacyCss = await readFile("../../assets/main.scss", "utf8");
-  const egyptPage = await readFile("src/pages/egito/index.astro", "utf8");
+  const componentCss = await readFile("src/components/TransportComparison/TransportComparison.css", "utf8");
+  const cityBase = await readFile("src/components/CityBase/CityBase.astro", "utf8");
 
-  expect(egyptPage).toContain('import TransportComparison from "../../components/TransportComparison/TransportComparison.astro";');
-  expect(egyptPage).toContain("<TransportComparison");
+  expect(cityBase).toContain('import TransportComparison from "../TransportComparison/TransportComparison.astro";');
+  expect(cityBase).toContain("<TransportComparison");
   expect(globalCss).not.toMatch(/\.transport-card(?:__[-\w]+)?\b|\.transport-options\b|\.transport-option(?:[-_][\w-]+)?\b/);
-  expect(legacyCss).toContain(".transport-card {");
-  expect(legacyCss).toContain(".transport-options {");
-  expect(legacyCss).toContain(".transport-option {");
+  expect(componentCss).toContain(".astro-transport-comparison");
+  expect(componentCss).toContain(".astro-transport-option-card");
+  expect(componentCss).not.toContain(".transport-card");
 });
 
 test("legacy budget selectors stay out of Astro global CSS", async () => {

@@ -9,8 +9,8 @@ records:
   - id: morocco-2027:editorial:city-marrakech
     type: CityEditorial
     title: Marrakech
-    about: Entre os souks, os pátios dos palácios, os jardins e a energia da medina, Marrakech revela uma das faces mais vibrantes do Marrocos, marcada pela arquitetura, pela cultura e pela gastronomia.
-    summary: Entre os souks, os pátios dos palácios, os jardins e a energia da medina, Marrakech revela uma das faces mais vibrantes do Marrocos, marcada pela arquitetura, pela cultura e pela gastronomia.
+    about: "Marrakech cresceu como centro político e comercial nas rotas que ligavam o Magrebe, o Atlas e as regiões saariana e subsaariana. Sua identidade urbana se organiza em torno da medina histórica, dos souks e de grandes conjuntos palacianos e religiosos, enquanto bairros mais recentes ampliam a cidade para além das muralhas. A praça Jemaa el-Fna funciona como espaço público de encontro e expressão cultural, com atividades que mudam ao longo do dia. No roteiro, Marrakech oferece a introdução à história urbana marroquina e o contraste entre patrimônio, vida cotidiana e expansão contemporânea."
+    summary: "Marrakech cresceu como centro político e comercial nas rotas que ligavam o Magrebe, o Atlas e as regiões saariana e subsaariana. Sua identidade urbana se organiza em torno da medina histórica, dos souks e de grandes conjuntos palacianos e religiosos, enquanto bairros mais recentes ampliam a cidade para além das muralhas. A praça Jemaa el-Fna funciona como espaço público de encontro e expressão cultural, com atividades que mudam ao longo do dia. No roteiro, Marrakech oferece a introdução à história urbana marroquina e o contraste entre patrimônio, vida cotidiana e expansão contemporânea."
     subject_refs:
       - scope: shared
         type: Place
@@ -109,7 +109,7 @@ records:
 
 ## Marrakech
 
-Entre os souks, os pátios dos palácios, os jardins e a energia da medina, Marrakech revela uma das faces mais vibrantes do Marrocos, marcada pela arquitetura, pela cultura e pela gastronomia.
+Marrakech cresceu como centro político e comercial nas rotas que ligavam o Magrebe, o Atlas e as regiões saariana e subsaariana. Sua identidade urbana se organiza em torno da medina histórica, dos souks e de grandes conjuntos palacianos e religiosos, enquanto bairros mais recentes ampliam a cidade para além das muralhas. A praça Jemaa el-Fna funciona como espaço público de encontro e expressão cultural, com atividades que mudam ao longo do dia. No roteiro, Marrakech oferece a introdução à história urbana marroquina e o contraste entre patrimônio, vida cotidiana e expansão contemporânea.
 
 ### Route Role
 

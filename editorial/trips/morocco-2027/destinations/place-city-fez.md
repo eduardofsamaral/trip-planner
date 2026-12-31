@@ -9,8 +9,8 @@ records:
   - id: morocco-2027:editorial:city-fez
     type: CityEditorial
     title: Fez
-    about: Entre os labirintos de Fez el-Bali, as madraças históricas, os ofícios artesanais e os aromas da cozinha tradicional, Fez revela uma das expressões culturais mais marcantes do Marrocos.
-    summary: Entre os labirintos de Fez el-Bali, as madraças históricas, os ofícios artesanais e os aromas da cozinha tradicional, Fez revela uma das expressões culturais mais marcantes do Marrocos.
+    about: "Fez foi fundada no início do período islâmico do Marrocos e se consolidou como centro dinástico, religioso, intelectual e artesanal. Fez el-Bali preserva uma malha urbana histórica extensa, formada por ruas estreitas, mercados, fundações religiosas, madraças e oficinas, cuja escala se compreende melhor caminhando por setores. Fez el-Jdid e a Ville Nouvelle revelam outras fases da expansão da cidade e ajudam a perceber que o destino não se resume à medina. Sua importância cultural está ligada tanto ao patrimônio construído quanto à continuidade de atividades comerciais, educativas e artesanais."
+    summary: "Fez foi fundada no início do período islâmico do Marrocos e se consolidou como centro dinástico, religioso, intelectual e artesanal. Fez el-Bali preserva uma malha urbana histórica extensa, formada por ruas estreitas, mercados, fundações religiosas, madraças e oficinas, cuja escala se compreende melhor caminhando por setores. Fez el-Jdid e a Ville Nouvelle revelam outras fases da expansão da cidade e ajudam a perceber que o destino não se resume à medina. Sua importância cultural está ligada tanto ao patrimônio construído quanto à continuidade de atividades comerciais, educativas e artesanais."
     subject_refs:
       - scope: shared
         type: Place
@@ -78,7 +78,7 @@ records:
 
 ## Fez
 
-Entre os labirintos de Fez el-Bali, as madraças históricas, os ofícios artesanais e os aromas da cozinha tradicional, Fez revela uma das expressões culturais mais marcantes do Marrocos.
+Fez foi fundada no início do período islâmico do Marrocos e se consolidou como centro dinástico, religioso, intelectual e artesanal. Fez el-Bali preserva uma malha urbana histórica extensa, formada por ruas estreitas, mercados, fundações religiosas, madraças e oficinas, cuja escala se compreende melhor caminhando por setores. Fez el-Jdid e a Ville Nouvelle revelam outras fases da expansão da cidade e ajudam a perceber que o destino não se resume à medina. Sua importância cultural está ligada tanto ao patrimônio construído quanto à continuidade de atividades comerciais, educativas e artesanais.
 
 ### Route Role
 

@@ -9,10 +9,11 @@ import {
   placeBelongsToBase,
 } from "../../lib/city-base-editorial-association.js";
 import EditorialSections from "../../components/EditorialSections.astro";
+import CityBase from "../../components/CityBase/CityBase.astro";
+import { composeCityBaseEditorialCollections } from "../../lib/city-base-editorial-collections.js";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
 import RegionSection from "../../components/RegionSection/RegionSection.astro";
-import TransportComparison from "../../components/TransportComparison/TransportComparison.astro";
 import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSummary.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
@@ -1100,6 +1101,9 @@ const transportModeLabel = (value?: string) =>
                 if (item.kind === "base") {
                   const base = cityBasePanels.find((candidate) => candidate.id === item.id);
                   if (!base) return null;
+                  const baseExcursions = excursionCardItems.filter(
+                    (excursion) => excursion.originId === base.places[0]?.id,
+                  );
                   return (
                     <section
                       class="trip-city-section tabs__panel"
@@ -1108,144 +1112,33 @@ const transportModeLabel = (value?: string) =>
                       data-tab-panel={tabId}
                       aria-labelledby={`city-base-tab-${tabId}`}
                     >
-                      <header class="trip-city-chapter">
-                        <div class="trip-city-chapter__topline">
-                          <p class="trip-city-chapter__eyebrow">
-                            Cidade-base · {String(index + 1).padStart(2, "0")}
-                          </p>
-                          <span class="trip-city-chapter__nights">
-                            {base.overnightCount ?? 0} noites
-                          </span>
-                        </div>
-                        <div class="trip-city-chapter__identity">
-                          <div class="trip-city-chapter__copy">
-                            <h3>{base.title}</h3>
-                            <p>{base.notes}</p>
-                          </div>
-                        </div>
-                      </header>
-                      {base.editorialItems.some((item) => item.type === "CityEditorial") && (
-                        <div data-testid="city-context">
-                          <EditorialSections
-                            items={base.editorialItems.filter(
-                              (item) => item.type === "CityEditorial",
-                            )}
-                            media={media as PublicationMedia[]}
-                            budgetItems={budgetItems as DomainRecord[]}
-                            sections={publicationPlan.sections.filter(
-                              (section) => section.id === "city-context",
-                            )}
-                            domainRecords={domainRecords}
-                            compactCityHeader={true}
-                          />
-                        </div>
-                      )}
-                      {base.editorialItems.some((item) => item.type === "AttractionEditorial") && (
-                        <div data-testid="city-attractions">
-                          <EditorialSections
-                            items={base.editorialItems.filter(
-                              (item) => item.type === "AttractionEditorial",
-                            )}
-                            media={media as PublicationMedia[]}
-                            budgetItems={budgetItems as DomainRecord[]}
-                            sections={publicationPlan.sections.filter(
-                              (section) => section.id === "attractions",
-                            )}
-                            domainRecords={domainRecords}
-                            compactCityHeader={true}
-                          />
-                        </div>
-                      )}
-                      {excursionCardItems.some((item) => item.originId === base.places[0]?.id) && (
-                        <ExcursionCards
-                          items={excursionCardItems.filter(
-                            (item) => item.originId === base.places[0]?.id,
-                          )}
-                          media={media as PublicationMedia[]}
-                          budgetItems={budgetItems as DomainRecord[]}
-                          sections={publicationPlan.sections.filter(
-                            (section) => section.id === "attractions",
-                          )}
-                          domainRecords={domainRecords}
-                        />
-                      )}
-                      {base.editorialItems.some((item) => item.type === "FoodEditorial") && (
-                        <div data-testid="city-gastronomy">
-                          <EditorialSections
-                            items={base.editorialItems.filter(
-                              (item) => item.type === "FoodEditorial",
-                            )}
-                            media={media as PublicationMedia[]}
-                            budgetItems={budgetItems as DomainRecord[]}
-                            sections={publicationPlan.sections.filter(
-                              (section) => section.id === "gastronomy",
-                            )}
-                            domainRecords={domainRecords}
-                            compactCityHeader={true}
-                          />
-                        </div>
-                      )}
-                      {base.editorialItems.some((item) => item.type === "RestaurantEditorial") && (
-                        <div data-testid="city-restaurants">
-                          <EditorialSections
-                            items={base.editorialItems.filter(
-                              (item) => item.type === "RestaurantEditorial",
-                            )}
-                            media={media as PublicationMedia[]}
-                            budgetItems={budgetItems as DomainRecord[]}
-                            sections={publicationPlan.sections.filter(
-                              (section) => section.id === "restaurants",
-                            )}
-                            domainRecords={domainRecords}
-                            compactCityHeader={true}
-                          />
-                        </div>
-                      )}
-                      {base.regions.length > 0 && (
-                        <div data-testid="city-regions">
-                          <RegionSection
-                            regions={base.regions.map((region) => ({
-                              id: region.id,
-                              name: region.title,
-                              role: region.role,
-                              area: region.area,
-                              profile: region.profile,
-                              summary: region.summary,
-                              access: region.access,
-                              convenience: region.convenience,
-                              tradeoff: region.tradeoff,
-                              details: region.details,
-                            }))}
-                          />
-                        </div>
-                      )}
-                      {base.editorialItems.some((item) => item.type === "StayEditorial") && (
-                        <div data-testid="city-accommodation">
-                          <EditorialSections
-                            items={base.editorialItems.filter(
-                              (item) => item.type === "StayEditorial",
-                            )}
-                            media={media as PublicationMedia[]}
-                            budgetItems={budgetItems as DomainRecord[]}
-                            sections={publicationPlan.sections.filter(
-                              (section) => section.id === "accommodation",
-                            )}
-                            domainRecords={domainRecords}
-                            compactCityHeader={true}
-                          />
-                        </div>
-                      )}
-                      {base.localTransport.length > 0 && (
-                        <div data-testid="city-local-transport">
-                          <TransportComparison
-                            title="Transporte local"
-                            titleLevel="h4"
-                            context="Modalidades para deslocamentos urbanos e acesso às atrações."
-                            options={base.localTransport}
-                            ariaLabel={`Opções de transporte local em ${base.title}`}
-                          />
-                        </div>
-                      )}
+                      <CityBase
+                        base={{
+                          id: base.id,
+                          title: base.title,
+                          sequence: index + 1,
+                          overnightCount: base.overnightCount,
+                          places: base.places,
+                          subtitle: base.subtitle ?? "",
+                        }}
+                        editorial={composeCityBaseEditorialCollections([
+                          ...base.editorialItems,
+                          ...base.regions,
+                          ...editorialItems.filter(
+                            (item) =>
+                              item.type === "LocalTransportEditorial" &&
+                              item.subject_refs.some(
+                                (reference) =>
+                                  reference.type === "VisitGroup" && reference.id === base.id,
+                              ),
+                          ),
+                        ])}
+                        excursions={baseExcursions}
+                        media={media as PublicationMedia[]}
+                        budgetItems={budgetItems as DomainRecord[]}
+                        domainRecords={domainRecords}
+                        sections={publicationPlan.sections}
+                      />
                     </section>
                   );
                 }

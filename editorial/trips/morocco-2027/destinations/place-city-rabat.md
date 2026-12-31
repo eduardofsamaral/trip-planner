@@ -9,8 +9,8 @@ records:
   - id: morocco-2027:editorial:city-rabat
     type: CityEditorial
     title: Rabat
-    about: Capital marroquina de amplas avenidas e jardins, Rabat combina patrimônio histórico, muralhas, kasbahs e uma relação singular com o Atlântico, em um ritmo distinto das antigas cidades imperiais.
-    summary: Capital marroquina de amplas avenidas e jardins, Rabat combina patrimônio histórico, muralhas, kasbahs e uma relação singular com o Atlântico, em um ritmo distinto das antigas cidades imperiais.
+    about: "Rabat se desenvolveu na foz do rio Bou Regreg, em posição estratégica diante do Atlântico, e reúne vestígios de diferentes fases de ocupação, da antiga Sala e dos núcleos medievais à cidade administrativa moderna. A capital combina a medina, a Kasbah dos Oudaias, conjuntos históricos e áreas institucionais com avenidas, jardins e bairros residenciais planejados. A proximidade com Salé, do outro lado do rio, dá à região metropolitana uma dimensão urbana compartilhada. Rabat permite observar uma face do Marrocos em que patrimônio, funções de capital e vida costeira coexistem em escala relativamente tranquila."
+    summary: "Rabat se desenvolveu na foz do rio Bou Regreg, em posição estratégica diante do Atlântico, e reúne vestígios de diferentes fases de ocupação, da antiga Sala e dos núcleos medievais à cidade administrativa moderna. A capital combina a medina, a Kasbah dos Oudaias, conjuntos históricos e áreas institucionais com avenidas, jardins e bairros residenciais planejados. A proximidade com Salé, do outro lado do rio, dá à região metropolitana uma dimensão urbana compartilhada. Rabat permite observar uma face do Marrocos em que patrimônio, funções de capital e vida costeira coexistem em escala relativamente tranquila."
     subject_refs:
       - scope: shared
         type: Place
@@ -78,7 +78,7 @@ records:
 
 ## Rabat
 
-Capital marroquina de amplas avenidas e jardins, Rabat combina patrimônio histórico, muralhas, kasbahs e uma relação singular com o Atlântico, em um ritmo distinto das antigas cidades imperiais.
+Rabat se desenvolveu na foz do rio Bou Regreg, em posição estratégica diante do Atlântico, e reúne vestígios de diferentes fases de ocupação, da antiga Sala e dos núcleos medievais à cidade administrativa moderna. A capital combina a medina, a Kasbah dos Oudaias, conjuntos históricos e áreas institucionais com avenidas, jardins e bairros residenciais planejados. A proximidade com Salé, do outro lado do rio, dá à região metropolitana uma dimensão urbana compartilhada. Rabat permite observar uma face do Marrocos em que patrimônio, funções de capital e vida costeira coexistem em escala relativamente tranquila.
 
 ### Route Role
 
