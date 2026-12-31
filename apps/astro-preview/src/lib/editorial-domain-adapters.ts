@@ -1,4 +1,4 @@
-import type { EditorialRecord, FoodEditorial, RestaurantEditorial, StayEditorial } from "../../../../packages/domain/src/editorial-records.js";
+import type { FoodEditorial, RestaurantEditorial, StayEditorial } from "../../../../packages/domain/src/editorial-records.js";
 import type { ReferenceScope, TypedReference } from "../../../../packages/domain/src/references.js";
 
 export type FoodCategory = "dish" | "drink" | "dessert" | "snack" | "street_food" | "bread" | "sauce" | "ingredient" | "meal" | "culinary_experience" | "other";
@@ -41,27 +41,70 @@ export type EditorialDomainRecord = FoodExperienceRecord | RestaurantRecord | St
 export type EditorialDomainRecordType = EditorialDomainRecord["type"];
 export type EditorialResolution<T> =
   | { status: "resolved"; record: T }
-  | { status: "missing"; reference: TypedReference }
+  | { status: "missing"; reference?: TypedReference }
   | { status: "ambiguous"; reference: TypedReference; matches: number }
   | { status: "type-mismatch"; reference: TypedReference; actualType: string };
 
+const isObject = (value: unknown): value is Record<string, unknown> =>
+  typeof value === "object" && value !== null && !Array.isArray(value);
+const isString = (value: unknown): value is string => typeof value === "string";
+const isNumber = (value: unknown): value is number => typeof value === "number" && Number.isFinite(value);
+const isStringArray = (value: unknown): value is string[] => Array.isArray(value) && value.every(isString);
+const oneOf = <T extends string>(value: unknown, values: readonly T[]): value is T =>
+  typeof value === "string" && (values as readonly string[]).includes(value);
+const isTypedReference = (value: unknown): value is TypedReference =>
+  isObject(value) && (value.scope === "shared" || value.scope === "trip") && isString(value.type) && isString(value.id);
+const isReferenceArray = (value: unknown): value is TypedReference[] =>
+  Array.isArray(value) && value.every(isTypedReference);
+const foodCategories = ["dish", "drink", "dessert", "snack", "street_food", "bread", "sauce", "ingredient", "meal", "culinary_experience", "other"] as const;
+const mealPeriods = ["breakfast", "lunch", "dinner", "snack", "any"] as const;
+const certainties = ["fact", "estimate", "suggestion", "confirmed"] as const;
+
 export function isEditorialDomainRecord(value: unknown): value is EditorialDomainRecord {
-  if (!value || typeof value !== "object" || Array.isArray(value)) return false;
-  const record = value as Record<string, unknown>;
-  if ((record.scope !== "shared" && record.scope !== "trip") || typeof record.id !== "string") return false;
-  switch (record.type) {
-    case "FoodExperience": return typeof record.name === "string" && typeof record.category === "string";
-    case "Restaurant": return typeof record.name === "string" && isTypedReference(record.place);
-    case "Stay": return typeof record.name === "string" && isTypedReference(record.place) && typeof record.stay_type === "string";
-    case "Place": return typeof record.name === "string" && typeof record.place_type === "string";
-    case "BudgetItem": return typeof record.label === "string" && typeof record.amount_min === "number" && typeof record.amount_max === "number" && typeof record.currency === "string" && typeof record.cost_scope === "string" && typeof record.certainty === "string";
+  if (!isObject(value) || (value.scope !== "shared" && value.scope !== "trip") || !isString(value.id)) return false;
+  switch (value.type) {
+    case "FoodExperience":
+      return isString(value.name) && oneOf(value.category, foodCategories) &&
+        (value.description === undefined || isString(value.description)) &&
+        (value.ingredients === undefined || isStringArray(value.ingredients)) &&
+        (value.allergens === undefined || isStringArray(value.allergens)) &&
+        (value.where_to_find === undefined || isReferenceArray(value.where_to_find)) &&
+        (value.meal_period === undefined || oneOf(value.meal_period, mealPeriods));
+    case "Restaurant":
+      return isString(value.name) && isTypedReference(value.place) &&
+        (value.area === undefined || isTypedReference(value.area)) &&
+        (value.specialties === undefined || isStringArray(value.specialties)) &&
+        (value.opening_hours_note === undefined || isString(value.opening_hours_note)) &&
+        (value.payment_methods === undefined || isStringArray(value.payment_methods)) &&
+        (value.certainty === undefined || oneOf(value.certainty, certainties)) &&
+        (value.phone === undefined || isString(value.phone));
+    case "Stay":
+      return isString(value.name) && isTypedReference(value.place) &&
+        oneOf(value.stay_type, ["hotel", "hostel", "guesthouse", "apartment", "camp", "other"] as const) &&
+        (value.area === undefined || isTypedReference(value.area)) &&
+        (value.check_in === undefined || isString(value.check_in)) &&
+        (value.check_out === undefined || isString(value.check_out)) &&
+        (value.price === undefined || isNumber(value.price)) &&
+        (value.currency === undefined || isString(value.currency)) &&
+        (value.certainty === undefined || oneOf(value.certainty, certainties));
+    case "Place":
+      return isString(value.name) &&
+        oneOf(value.place_type, ["country", "region", "city", "airport", "station", "terminal", "attraction", "other", "district", "neighborhood", "locality"] as const) &&
+        (value.parent === undefined || isTypedReference(value.parent)) &&
+        (value.country_code === undefined || isString(value.country_code)) &&
+        (value.timezone === undefined || isString(value.timezone)) &&
+        (value.address === undefined || isString(value.address)) &&
+        (value.postal_code === undefined || isString(value.postal_code));
+    case "BudgetItem":
+      return isString(value.label) && isNumber(value.amount_min) && isNumber(value.amount_max) &&
+        isString(value.currency) && oneOf(value.cost_scope, ["per_person", "per_group", "per_night", "per_day", "per_item"] as const) &&
+        oneOf(value.certainty, certainties) &&
+        (value.quantity === undefined || isNumber(value.quantity)) &&
+        (value.category === undefined || isString(value.category)) &&
+        (value.related_entity === undefined || isTypedReference(value.related_entity)) &&
+        (value.evidence_refs === undefined || isReferenceArray(value.evidence_refs));
     default: return false;
   }
-}
-function isTypedReference(value: unknown): value is TypedReference {
-  if (!value || typeof value !== "object" || Array.isArray(value)) return false;
-  const ref = value as Record<string, unknown>;
-  return (ref.scope === "shared" || ref.scope === "trip") && typeof ref.type === "string" && typeof ref.id === "string";
 }
 export function editorialDomainRecords(records: readonly unknown[]): EditorialDomainRecord[] {
   return records.filter(isEditorialDomainRecord);
@@ -74,7 +117,7 @@ export function resolveDomainRecord<T extends EditorialDomainRecordType>(
   type: T,
   records: readonly EditorialDomainRecord[],
 ): EditorialResolution<Extract<EditorialDomainRecord, { type: T }>> {
-  if (!reference) return { status: "missing", reference: { scope: "trip", type, id: "" } };
+  if (!reference) return { status: "missing" };
   const identityMatches = records.filter(record => record.scope === reference.scope && record.id === reference.id);
   if (identityMatches.length === 0) return { status: "missing", reference };
   if (identityMatches.length > 1) return { status: "ambiguous", reference, matches: identityMatches.length };
@@ -87,8 +130,7 @@ export function resolveRelatedDomainRecord<T extends EditorialDomainRecordType>(
   type: T,
   records: readonly EditorialDomainRecord[],
 ): EditorialResolution<Extract<EditorialDomainRecord, { type: T }>> {
-  const reference = item.subject_refs.find(candidate => candidate.type === type);
-  return resolveDomainRecord(reference, type, records);
+  return resolveDomainRecord(item.subject_refs.find(candidate => candidate.type === type), type, records);
 }
 export function resolveFoodExperience(item: FoodEditorial, records: readonly EditorialDomainRecord[]) {
   return resolveRelatedDomainRecord(item, "FoodExperience", records);
@@ -103,7 +145,3 @@ export function resolveRestaurantSpecialties(item: RestaurantEditorial, records:
   const restaurant = resolveRelatedDomainRecord(item, "Restaurant", records);
   return restaurant.status === "resolved" ? restaurant.record.specialties ?? [] : [];
 }
-export function resolutionStatus<T>(resolution: EditorialResolution<T>): EditorialResolution<T>["status"] {
-  return resolution.status;
-}
-export type { EditorialRecord };
