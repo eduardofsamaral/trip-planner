@@ -9,7 +9,7 @@ import {
   type EditorialPublicationSection,
 } from "../lib/editorial-groups.js";
 import type { DomainRecord } from "../../../../packages/domain/src/semantic-validation.js";
-import type { EditorialRecord } from "../../../../packages/domain/src/editorial-records.js";
+import type { EditorialRecord, FoodEditorial, StayEditorial, RestaurantEditorial } from "../../../../packages/domain/src/editorial-records.js";
 import type { PublicationMedia } from "../../../../packages/domain/src/publication-composition.js";
 import { composeFoodEditorialViewModel } from "../lib/food-editorial-view-model.js";
 import { composeRestaurantEditorialViewModel } from "../lib/restaurant-editorial-view-model.js";
@@ -225,9 +225,9 @@ const editorialComponents = {
             data-testid="food-carousel"
           >
             <div class="food-carousel__track">
-              {entries.map((item) => {
+              {entries.filter((item): item is FoodEditorial => item.type === "FoodEditorial").map((item) => {
                 const foodView = composeFoodEditorialViewModel(
-                  item as import("../../../../packages/domain/src/editorial-records.js").FoodEditorial,
+                  item,
                   lookupRecords,
                 );
                 const props = {
@@ -265,9 +265,9 @@ const editorialComponents = {
     }
 
     if (group.type === "StayEditorial") {
-      const stays = orderedEntries.map((item) => {
+      const stays = orderedEntries.filter((item): item is StayEditorial => item.type === "StayEditorial").map((item) => {
         const stayView = composeStayEditorialViewModel(
-          item as import("../../../../packages/domain/src/editorial-records.js").StayEditorial,
+          item,
           lookupRecords,
         );
         return {
@@ -302,9 +302,9 @@ const editorialComponents = {
 
         {orderedEntries.map((item) => {
           const restaurantView =
-            group.type === "RestaurantEditorial"
+            group.type === "RestaurantEditorial" && item.type === "RestaurantEditorial"
               ? composeRestaurantEditorialViewModel(
-                  item as import("../../../../packages/domain/src/editorial-records.js").RestaurantEditorial,
+                  item,
                   lookupRecords,
                   typedBudgetItems,
                 )
