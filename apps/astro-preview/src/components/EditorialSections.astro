@@ -6,7 +6,7 @@ import Restaurant from "./Restaurant/Restaurant.astro";
 import StaySection from "./StaySection/StaySection.astro";
 import { composeEditorialGroups } from "../lib/editorial-groups.js";
 import type { DomainRecord } from "../../../../packages/domain/src/semantic-validation.js";
-import type { EditorialRecord } from "../../../../../packages/domain/src/editorial-records.js";
+import type { EditorialRecord } from "../../../../packages/domain/src/editorial-records.js";
 import type { PublicationMedia } from "../../../../packages/domain/src/publication-composition.js";
 import { composeFoodEditorialViewModel } from "../lib/food-editorial-view-model.js";
 import { composeRestaurantEditorialViewModel } from "../lib/restaurant-editorial-view-model.js";
@@ -54,7 +54,7 @@ const asRecord = (value: unknown): Record<string, any> =>
 
 const mediaFor = (item: EditorialRecord) =>
   ("media_refs" in item && Array.isArray(item.media_refs) ? item.media_refs : [])
-    .map((reference: Record<string, any>) => media.find((asset) => asset.id === reference.id))
+    .map((reference: { id: string }) => media.find((asset: PublicationMedia) => asset.id === reference.id))
     .filter((asset): asset is PublicationMedia => Boolean(asset));
 
 const sectionTitles: Record<string, string> = {
@@ -162,8 +162,6 @@ const typedBudgetItems = editorialDomainRecords(budgetItems).filter(
   (record): record is BudgetItemRecord => record.type === "BudgetItem",
 );
 const sectionsFor = (item: EditorialRecord) => ("sections" in item ? asRecord(item.sections) : {});
-const classificationFor = (item: EditorialRecord) =>
-  "classification" in item ? classification(item.classification) : undefined;
 const attractionDetailsFor = (item: EditorialRecord): [string, unknown][] => [
   ...detailEntries(sectionsFor(item)),
   ...("best_visit_window" in item && typeof item.best_visit_window === "string"
