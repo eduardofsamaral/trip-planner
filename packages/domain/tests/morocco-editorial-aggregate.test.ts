@@ -239,6 +239,8 @@ describe("Morocco structured publication aggregate", () => {
     expect(loader).not.toContain("trips/marrocos.md");
     expect(loader).not.toContain("parseHybridSource");
     expect(loader).not.toContain("stageMarkedPublication");
-    expect(loader).toContain("data/trips/marrocos/publication.yaml");
+    expect(loader).toContain('dataDirectory: "data/trips/marrocos"');
+    const sharedLoader = read("apps/astro-preview/src/lib/trip-preview-loader.ts");
+    expect(sharedLoader).toContain('readRepositoryFile(dataPath("publication.yaml"))');
   });
 });
