@@ -553,7 +553,7 @@ const cultureSafetyTopics = domainRecords
                   data-testid="city-base-panel"
                 >
                   <CityBase
-                    base={base}
+                    base={{ ...base, subtitle: base.subtitle ?? "" }}
                     editorial={base.editorial}
                     excursions={excursionCardItems.filter(
                       (item) => item.originId === base.places[0]?.id,
