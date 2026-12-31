@@ -47,7 +47,7 @@ const transport: LocalTransportEditorial = {
   subject_refs: [{ scope: "trip", type: "VisitGroup", id: base.id }],
   options: [
     { id: "alternative", mode: "Táxi", status: "alternative", label: "Táxi", when_to_use: "Quando necessário", description: "Táxi", limitations: "Disponibilidade variável", evidence_refs: [] },
-    { id: "preferred", mode: "Aplicativo", status: "preferred", label: "Aplicativo", when_to_use: "Uso geral", description: "Aplicativo", limitations: "Cobertura depende da região", evidence_refs: [] },
+    { id: "preferred", mode: "Aplicativo", status: "preferred", label: "Aplicativo", when_to_use: "Uso geral", description: "Aplicativo", duration: "15–30 min", comfort: "Médio", frequency: "Alta", connection_risk: "Baixo", cost: "R$ 20–40", currency: "EGP", cost_scope: "por trajeto", limitations: "Cobertura depende da região", evidence_refs: [] },
   ],
   evidence_refs: [],
 };
@@ -71,10 +71,32 @@ test("associates Egypt city and region by VisitGroup and keeps title fallback", 
 });
 
 test("keeps local transport ordered by status and filters unrelated records", () => {
-  const result = composeEgyptCityBasePanel(base, [city, region, transport], [], [], base.places, []);
+  const unrelatedTransport: LocalTransportEditorial = {
+    ...transport,
+    id: "transport-aswan",
+    subject_refs: [{ scope: "trip", type: "VisitGroup", id: "trip:VisitGroup:aswan" }],
+  };
+  const result = composeEgyptCityBasePanel(
+    base,
+    [city, region, transport, unrelatedTransport],
+    [],
+    [],
+    base.places,
+    [],
+  );
   expect(result.cityEditorial?.id).toBe("city-cairo");
   expect(result.regions.map((item) => item.id)).toEqual(["region-giza"]);
   expect(result.localTransport.map((item) => item.id)).toEqual(["preferred", "alternative"]);
+  expect(result.localTransport[0]).toMatchObject({
+    duration: "15–30 min",
+    comfort: "Médio",
+    frequency: "Alta",
+    connectionRisk: "Baixo",
+    cost: "R$ 20–40",
+    currency: "EGP",
+    costScope: "por trajeto",
+    limitations: "Cobertura depende da região",
+  });
   expect(result.editorialItems.map((item) => item.id)).toEqual(["city-cairo"]);
 });
 
