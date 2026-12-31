@@ -56,6 +56,21 @@ test("attraction indicators compose duration, hours, visit window and explicit t
   ]);
 });
 
+test("attraction visit window omits the note when no complementary narrative exists", () => {
+  const indicators = composeAttractionIndicators({
+    best_visit_window: "Outubro–março",
+  });
+
+  expect(indicators).toEqual([
+    {
+      id: "best_time",
+      label: "Quando visitar",
+      value: "Outubro–março",
+      icon: "/trip-planner/assets/icons/sunrise.svg",
+    },
+  ]);
+});
+
 test("attraction indicators fall back to related Place admission costs when explicit costs are absent", () => {
   const indicators = composeAttractionIndicators(
     {
