@@ -11,6 +11,8 @@ test("attraction indicators compose duration, hours, visit window and explicit t
     },
     [
       {
+        scope: "trip",
+        type: "BudgetItem",
         id: "ticket-1",
         amount_min: 25,
         amount_max: 25,
@@ -59,6 +61,8 @@ test("attraction indicators fall back to related Place admission costs when expl
     },
     [
       {
+        scope: "trip",
+        type: "BudgetItem",
         id: "giza-ticket",
         category: "attraction_admission",
         related_entity: { scope: "trip", type: "Place", id: "giza" },
