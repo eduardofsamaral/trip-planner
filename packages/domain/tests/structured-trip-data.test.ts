@@ -96,6 +96,20 @@ describe("Responsibility-split trip datasets and editorial Markdown", () => {
       }
     }
   });
+  it("exposes schema-validated editorial records in source order for both pilots", () => {
+    for (const [folder, tripId] of [["egito", "egypt-2027"], ["marrocos", "morocco-2027"]] as const) {
+      const result = load(folder, tripId);
+      expect(result.dataset).toBeTruthy();
+      const expected = (result.dataset?.records ?? []).filter(
+        (record) => typeof record.type === "string" && isEditorialRecordType(record.type),
+      );
+      const typed = result.dataset?.editorialRecords ?? [];
+      expect(typed.map(({ scope, type, id }) => ({ scope, type, id }))).toEqual(
+        expected.map(({ scope, type, id }) => ({ scope, type, id })),
+      );
+      expect(typed.every((record) => record.scope === "trip")).toBe(true);
+    }
+  });
   it("composes Egypt with its expanded publication plan", () => {
     const result = load("egito", "egypt-2027");
     expect(result.dataset).toBeTruthy();
