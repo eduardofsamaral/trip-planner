@@ -9,7 +9,12 @@ import {
   type EditorialPublicationSection,
 } from "../lib/editorial-groups.js";
 import type { DomainRecord } from "../../../../packages/domain/src/semantic-validation.js";
-import type { EditorialRecord, FoodEditorial, StayEditorial, RestaurantEditorial } from "../../../../packages/domain/src/editorial-records.js";
+import type {
+  EditorialRecord,
+  FoodEditorial,
+  StayEditorial,
+  RestaurantEditorial,
+} from "../../../../packages/domain/src/editorial-records.js";
 import type { PublicationMedia } from "../../../../packages/domain/src/publication-composition.js";
 import { composeFoodEditorialViewModel } from "../lib/food-editorial-view-model.js";
 import { composeRestaurantEditorialViewModel } from "../lib/restaurant-editorial-view-model.js";
@@ -225,28 +230,27 @@ const editorialComponents = {
             data-testid="food-carousel"
           >
             <div class="food-carousel__track">
-              {entries.filter((item): item is FoodEditorial => item.type === "FoodEditorial").map((item) => {
-                const foodView = composeFoodEditorialViewModel(
-                  item,
-                  lookupRecords,
-                );
-                const props = {
-                  item,
-                  category: foodView.category,
-                  profile: foodView.profile,
-                  mealPeriod: foodView.mealPeriod,
-                  images: mediaFor(item),
-                  priority: classificationFor(item),
-                  summary: typeof item.summary === "string" ? item.summary : "",
-                  details: foodView.details,
-                  titleFor,
-                  plainLines,
-                  detailEntries,
-                  classification,
-                };
+              {entries
+                .filter((item): item is FoodEditorial => item.type === "FoodEditorial")
+                .map((item) => {
+                  const foodView = composeFoodEditorialViewModel(item, lookupRecords);
+                  const props = {
+                    item,
+                    category: foodView.category,
+                    profile: foodView.profile,
+                    mealPeriod: foodView.mealPeriod,
+                    images: mediaFor(item),
+                    priority: classificationFor(item),
+                    summary: typeof item.summary === "string" ? item.summary : "",
+                    details: foodView.details,
+                    titleFor,
+                    plainLines,
+                    detailEntries,
+                    classification,
+                  };
 
-                return <Food {...props} />;
-              })}
+                  return <Food {...props} />;
+                })}
             </div>
           </div>
           <nav
@@ -265,23 +269,22 @@ const editorialComponents = {
     }
 
     if (group.type === "StayEditorial") {
-      const stays = orderedEntries.filter((item): item is StayEditorial => item.type === "StayEditorial").map((item) => {
-        const stayView = composeStayEditorialViewModel(
-          item,
-          lookupRecords,
-        );
-        return {
-          item,
-          images: mediaFor(item),
-          priority: classificationFor(item),
-          summary: typeof item.summary === "string" ? item.summary : "",
-          details: stayView.details,
-          areaName: stayView.areaName,
-          titleFor,
-          plainLines,
-          classification,
-        };
-      });
+      const stays = orderedEntries
+        .filter((item): item is StayEditorial => item.type === "StayEditorial")
+        .map((item) => {
+          const stayView = composeStayEditorialViewModel(item, lookupRecords);
+          return {
+            item,
+            images: mediaFor(item),
+            priority: classificationFor(item),
+            summary: typeof item.summary === "string" ? item.summary : "",
+            details: stayView.details,
+            areaName: stayView.areaName,
+            titleFor,
+            plainLines,
+            classification,
+          };
+        });
 
       return <StaySection title={group.title} stays={stays} />;
     }
@@ -303,11 +306,7 @@ const editorialComponents = {
         {orderedEntries.map((item) => {
           const restaurantView =
             group.type === "RestaurantEditorial" && item.type === "RestaurantEditorial"
-              ? composeRestaurantEditorialViewModel(
-                  item,
-                  lookupRecords,
-                  typedBudgetItems,
-                )
+              ? composeRestaurantEditorialViewModel(item, lookupRecords, typedBudgetItems)
               : undefined;
           const props = {
             item,
