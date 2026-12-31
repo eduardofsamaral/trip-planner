@@ -3,22 +3,10 @@ import EditorialSections from "../EditorialSections.astro";
 import "./ExcursionCards.css";
 import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
-import type { EditorialRecord } from "../../../../../packages/domain/src/editorial-records.js";
+import type { ExcursionCardItem } from "../../lib/excursion-card-contract.js";
 import type { EditorialPublicationSection } from "../../lib/editorial-groups.js";
-type PlaceGroup = { id: string; name: string; attractions: EditorialRecord[] };
-type Item = {
-  id: string;
-  title: string;
-  origin: string;
-  originId: string;
-  destinations: PlaceGroup[];
-  durationLabel?: string;
-  transportLabel?: string;
-  summary?: string;
-  statusState?: "primary" | "optional" | "suggestion";
-};
 interface Props {
-  items: Item[];
+  items: ExcursionCardItem[];
   media: readonly PublicationMedia[];
   budgetItems: readonly DomainRecord[];
   sections: readonly EditorialPublicationSection[];
