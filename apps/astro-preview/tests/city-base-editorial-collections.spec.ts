@@ -42,12 +42,10 @@ const narrative = (id: string): NarrativeBlock => ({
 });
 
 function assertReadonlyCollectionContract(collections: ReturnType<typeof composeCityBaseEditorialCollections>) {
-  if (false) {
-    // @ts-expect-error presentation collections are immutable after composition
-    collections.city.push(city("mutated"));
-    // @ts-expect-error presentation collections are immutable after composition
-    collections.regions.push(region);
-  }
+  // @ts-expect-error presentation collections are immutable after composition
+  collections.city.push(city("mutated"));
+  // @ts-expect-error presentation collections are immutable after composition
+  collections.regions.push(region);
 }
 
 test("city base editorial collections group typed records and preserve source order", () => {
