@@ -1,4 +1,7 @@
-import type { EditorialRecord, RegionEditorial } from "../../../../packages/domain/src/editorial-records.js";
+import type {
+  EditorialRecord,
+  RegionEditorial,
+} from "../../../../packages/domain/src/editorial-records.js";
 import type {
   PublicationDayPlan,
   PublicationPlace,
@@ -17,7 +20,14 @@ export interface EgyptCityBasePanel {
   localTransport: Array<{
     id: string;
     mode: string;
-    status: "preferred" | "reference" | "alternative" | "conditional" | "unconfirmed" | "not_recommended" | "not_approved";
+    status:
+      | "preferred"
+      | "reference"
+      | "alternative"
+      | "conditional"
+      | "unconfirmed"
+      | "not_recommended"
+      | "not_approved";
     label: string;
     whenToUse: string;
     description: string;
@@ -93,8 +103,7 @@ export function composeEgyptCityBasePanel(
     .sort(
       (a, b) =>
         (transportStatusRank[a.option.status] ?? 99) -
-          (transportStatusRank[b.option.status] ?? 99) ||
-        a.index - b.index,
+          (transportStatusRank[b.option.status] ?? 99) || a.index - b.index,
     )
     .map(({ option }) => ({
       id: option.id,
@@ -106,7 +115,9 @@ export function composeEgyptCityBasePanel(
       ...(typeof option.duration === "string" ? { duration: option.duration } : {}),
       ...(typeof option.comfort === "string" ? { comfort: option.comfort } : {}),
       ...(typeof option.frequency === "string" ? { frequency: option.frequency } : {}),
-      ...(typeof option.connection_risk === "string" ? { connectionRisk: option.connection_risk } : {}),
+      ...(typeof option.connection_risk === "string"
+        ? { connectionRisk: option.connection_risk }
+        : {}),
       ...(typeof option.limitations === "string" ? { limitations: option.limitations } : {}),
       ...(typeof option.cost === "string" &&
       typeof option.currency === "string" &&
@@ -124,16 +135,16 @@ export function composeEgyptCityBasePanel(
     const activityIds = refs
       .filter((reference) => reference.type === "Activity")
       .map((reference) => reference.id);
-    const placeIds = refs.filter((reference) => reference.type === "Place").map((reference) => reference.id);
+    const placeIds = refs
+      .filter((reference) => reference.type === "Place")
+      .map((reference) => reference.id);
     const dayBaseMatch = dayPlans.some(
       (day) =>
-        day.base?.id === basePlaceId &&
-        day.entries.some((entry) => activityIds.includes(entry.id)),
+        day.base?.id === basePlaceId && day.entries.some((entry) => activityIds.includes(entry.id)),
     );
     const parentMatch = refs.some(
       (reference) =>
-        reference.type === "Place" &&
-        placeBelongsToBase(reference.id, basePlaceId ?? "", places),
+        reference.type === "Place" && placeBelongsToBase(reference.id, basePlaceId ?? "", places),
     );
     const excursionMatch = dayTrips.some(
       (group) =>
@@ -159,9 +170,7 @@ export function composeEgyptCityBasePanel(
 
     const foodRef = refs.find((reference) => reference.type === "FoodExperience");
     const byReference = foodRef
-      ? domainRecords.find(
-          (record) => record.type === "FoodExperience" && record.id === foodRef.id,
-        )
+      ? domainRecords.find((record) => record.type === "FoodExperience" && record.id === foodRef.id)
       : undefined;
     const foodByName = domainRecords.filter(
       (record) => record.type === "FoodExperience" && record.name === item.title,
@@ -169,8 +178,14 @@ export function composeEgyptCityBasePanel(
     const food = byReference ?? (foodByName.length === 1 ? foodByName[0] : undefined);
     const whereToFind = Array.isArray(food?.where_to_find) ? food.where_to_find : [];
     const restaurantIds = whereToFind
-      .filter((reference) => typeof reference === "object" && reference !== null &&
-        "type" in reference && reference.type === "Restaurant" && "id" in reference)
+      .filter(
+        (reference) =>
+          typeof reference === "object" &&
+          reference !== null &&
+          "type" in reference &&
+          reference.type === "Restaurant" &&
+          "id" in reference,
+      )
       .map((reference) => String((reference as { id: unknown }).id));
     return editorialItems.some((candidate) => {
       if (candidate.type !== "RestaurantEditorial") return false;
