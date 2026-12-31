@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { resolveAreaName, resolveDomainRecord, resolveFoodExperience, resolveRelatedDomainRecord, type EditorialDomainRecord } from "../src/lib/editorial-domain-adapters.js";
-import type { FoodEditorial, RestaurantEditorial } from "../../../../packages/domain/src/editorial-records.js";
+import type { FoodEditorial, RestaurantEditorial } from "../../../packages/domain/src/editorial-records.js";
 
 const food: EditorialDomainRecord = { scope: "trip", type: "FoodExperience", id: "food-1", name: "Cuscuz", category: "dish" };
 const restaurant: EditorialDomainRecord = { scope: "trip", type: "Restaurant", id: "restaurant-1", name: "Mercado", place: { scope: "trip", type: "Place", id: "area-1" }, area: { scope: "trip", type: "Place", id: "area-1" } };
