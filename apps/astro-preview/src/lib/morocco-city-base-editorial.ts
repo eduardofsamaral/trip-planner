@@ -71,15 +71,12 @@ export function composeMoroccoCityBasePanelEditorial(
 
     const placeReferences = references.filter((reference) => reference.type === "Place");
     if (
-      !placeReferences.some((reference) =>
-        placeBelongsToBase(reference.id, basePlaceId, places),
-      )
+      !placeReferences.some((reference) => placeBelongsToBase(reference.id, basePlaceId, places))
     ) {
       return false;
     }
 
-    if (item.type === "AttractionEditorial" &&
-      isExcursionAttraction(item, basePlaceId, dayPlans)) {
+    if (item.type === "AttractionEditorial" && isExcursionAttraction(item, basePlaceId, dayPlans)) {
       return false;
     }
 
