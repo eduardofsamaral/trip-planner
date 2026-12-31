@@ -7,7 +7,10 @@ import type {
   PublicationPlace,
   PublicationVisitGroup,
 } from "../../../../packages/domain/src/publication-composition.js";
-import type { EditorialDomainRecord } from "./editorial-domain-adapters.js";
+import type {
+  EditorialDomainRecord,
+  FoodExperienceRecord,
+} from "./editorial-domain-adapters.js";
 import {
   editorialSubjectReferences,
   isExcursionAttraction,
@@ -114,17 +117,15 @@ export function composeEgyptCityBasePanel(
     if (item.type !== "FoodEditorial") return false;
 
     const foodRef = refs.find((reference) => reference.type === "FoodExperience");
+    const foodRecords = domainRecords.filter(
+      (record): record is FoodExperienceRecord => record.type === "FoodExperience",
+    );
     const byReference = foodRef
-      ? domainRecords.find(
-          (record) =>
-            record.type === "FoodExperience" &&
-            record.scope === foodRef.scope &&
-            record.id === foodRef.id,
+      ? foodRecords.find(
+          (record) => record.scope === foodRef.scope && record.id === foodRef.id,
         )
       : undefined;
-    const foodByName = domainRecords.filter(
-      (record) => record.type === "FoodExperience" && record.name === item.title,
-    );
+    const foodByName = foodRecords.filter((record) => record.name === item.title);
     const food = byReference ?? (foodByName.length === 1 ? foodByName[0] : undefined);
     const restaurantIds =
       food?.where_to_find
