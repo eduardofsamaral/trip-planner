@@ -9,8 +9,9 @@ import { composeFoodEditorialViewModel } from "../lib/food-editorial-view-model.
 import { composeRestaurantEditorialViewModel } from "../lib/restaurant-editorial-view-model.js";
 import { composeStayEditorialViewModel } from "../lib/stay-editorial-view-model.js";
 import {
-  resolveFoodExperience,
-  type EditorialLookupRecord,
+  editorialDomainRecords,
+  type BudgetItemRecord,
+  type EditorialDomainRecord,
 } from "../lib/editorial-domain-adapters.js";
 
 interface Props {
@@ -157,10 +158,10 @@ const detailEntries = (sections: Record<string, unknown>, excluded: string[] = [
     ([key, value]) => !excluded.includes(key) && plainLines(value).length > 0,
   );
 
-const lookupRecords = domainRecords as EditorialLookupRecord[];
-const lookupItem = (item: Record<string, any>) => item as EditorialLookupRecord;
-const foodExperienceFor = (item: Record<string, any>) =>
-  resolveFoodExperience(lookupItem(item), lookupRecords);
+const lookupRecords = editorialDomainRecords(domainRecords);
+const typedBudgetItems = editorialDomainRecords(budgetItems).filter(
+  (record): record is BudgetItemRecord => record.type === "BudgetItem",
+);
 const attractionDetailsFor = (item: Record<string, any>): [string, unknown][] => [
   ...detailEntries(asRecord(item.sections)),
   ...(typeof item.best_visit_window === "string"
@@ -232,7 +233,7 @@ const editorialComponents = {
           >
             <div class="food-carousel__track">
               {entries.map((item) => {
-                const foodView = composeFoodEditorialViewModel(lookupItem(item), lookupRecords);
+                const foodView = composeFoodEditorialViewModel(item as import("../../../../packages/domain/src/editorial-records.js").FoodEditorial, lookupRecords);
                 const props = {
                   item,
                   category: foodView.category,
@@ -269,7 +270,7 @@ const editorialComponents = {
 
     if (group.type === "StayEditorial") {
       const stays = orderedEntries.map((item) => {
-        const stayView = composeStayEditorialViewModel(lookupItem(item), lookupRecords);
+        const stayView = composeStayEditorialViewModel(item as import("../../../../packages/domain/src/editorial-records.js").StayEditorial, lookupRecords);
         return {
           item,
           images: mediaFor(item),
@@ -303,7 +304,7 @@ const editorialComponents = {
         {orderedEntries.map((item) => {
           const restaurantView =
             group.type === "RestaurantEditorial"
-              ? composeRestaurantEditorialViewModel(lookupItem(item), lookupRecords, budgetItems)
+              ? composeRestaurantEditorialViewModel(item as import("../../../../packages/domain/src/editorial-records.js").RestaurantEditorial, lookupRecords, typedBudgetItems)
               : undefined;
           const props = {
             item,
