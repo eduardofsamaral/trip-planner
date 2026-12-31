@@ -16,7 +16,7 @@ records:
       - scope: trip
         type: VisitGroup
         id: egypt-2027:visit-group:aswan
-    about: Situada no sul do Egito, às margens do Nilo e próxima à antiga fronteira da Núbia, Aswan teve papel estratégico nas rotas comerciais e na circulação entre o vale do Nilo e o território núbio. A paisagem fluvial, as ilhas e a presença cultural núbia dão à cidade uma identidade própria no percurso egípcio.
+    about: "Aswan ocupa uma posição histórica no extremo sul do vale egípcio do Nilo, próxima à antiga região da Baixa Núbia e a rotas que conectavam o Egito ao interior africano. O rio, as ilhas graníticas e a antiga área das cataratas moldam uma paisagem distinta da região de Cairo e Luxor. A presença núbia é parte central da identidade cultural local, expressa em comunidades, arquitetura, línguas, artesanato e tradições alimentares; não deve ser tratada apenas como atração turística. Aswan também foi importante para a circulação de pessoas e mercadorias e para o acesso a pedreiras e monumentos do sul. No roteiro, a cidade oferece uma pausa de escala menor e uma leitura do Egito ligada ao Nilo, à Núbia e às paisagens fluviais."
   - id: egypt-2027:editorial:obelisk-nile-hotel
     type: StayEditorial
     title: Obelisk Nile Hotel
@@ -214,7 +214,7 @@ records:
 
 ## Aswan
 
-Situada no sul do Egito, às margens do Nilo e próxima à antiga fronteira da Núbia, Aswan teve papel estratégico nas rotas comerciais e na circulação entre o vale do Nilo e o território núbio. A paisagem fluvial, as ilhas e a presença cultural núbia dão à cidade uma identidade própria no percurso egípcio.
+Aswan ocupa uma posição histórica no extremo sul do vale egípcio do Nilo, próxima à antiga região da Baixa Núbia e a rotas que conectavam o Egito ao interior africano. O rio, as ilhas graníticas e a antiga área das cataratas moldam uma paisagem distinta da região de Cairo e Luxor. A presença núbia é parte central da identidade cultural local, expressa em comunidades, arquitetura, línguas, artesanato e tradições alimentares; não deve ser tratada apenas como atração turística. Aswan também foi importante para a circulação de pessoas e mercadorias e para o acesso a pedreiras e monumentos do sul. No roteiro, a cidade oferece uma pausa de escala menor e uma leitura do Egito ligada ao Nilo, à Núbia e às paisagens fluviais.
 
 ## Obelisk Nile Hotel
 
