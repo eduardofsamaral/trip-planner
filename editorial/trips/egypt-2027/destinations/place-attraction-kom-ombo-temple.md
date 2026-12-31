@@ -30,7 +30,8 @@ records:
       maximum: 75
       unit: minutes
       scope: on_site
-    best_visit_window: "Visitar na primeira parte do percurso, mantendo margem para Edfu, cujo fechamento publicado é mais cedo."
+    best_visit_window: "Durante a etapa Aswan–Luxor"
+    best_visit_window_note: "Visitar na primeira parte do percurso, mantendo margem para Edfu, cujo fechamento publicado é mais cedo."
     cost_refs:
       - scope: trip
         type: BudgetItem
