@@ -9,7 +9,7 @@ import type { PublicationMedia } from "../../../../../packages/domain/src/public
 import type { ExcursionCardItem } from "../../lib/excursion-card-contract.js";
 import type { EditorialPublicationSection } from "../../lib/editorial-groups.js";
 interface Props {
-  items: ExcursionCardItem[];
+  items: readonly ExcursionCardItem[];
   media: readonly PublicationMedia[];
   budgetItems: readonly BudgetItemRecord[];
   sections: readonly EditorialPublicationSection[];

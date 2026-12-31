@@ -17,10 +17,10 @@ interface Props {
   id: string;
   title: string;
   durationLabel?: string;
-  places: CircuitPlace[];
-  basePlaceIds: string[];
-  editorialItems: EditorialRecord[];
-  editorialPlaceIdsByStop: Record<string, string[]>;
+  places: readonly CircuitPlace[];
+  basePlaceIds: readonly string[];
+  editorialItems: readonly EditorialRecord[];
+  editorialPlaceIdsByStop: Readonly<Record<string, readonly string[]>>;
   domainRecords: readonly EditorialDomainRecord[];
   media: readonly PublicationMedia[];
   budgetItems: readonly BudgetItemRecord[];
@@ -38,7 +38,7 @@ const {
   media,
   budgetItems,
   sections,
-} = Astro.props as Props;
+} = Astro.props;
 const baseIds = new Set(basePlaceIds);
 const routeStops = places.filter((place) => !baseIds.has(place.id));
 const editorialForPlace = (placeId: string) => {
