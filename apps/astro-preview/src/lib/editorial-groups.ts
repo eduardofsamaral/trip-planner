@@ -16,7 +16,13 @@ export interface EditorialPublicationSection {
   units: EditorialPublicationUnit[];
 }
 
-export interface ComposedEditorialGroup<T> {
+export interface EditorialRecordIdentity {
+  scope: string;
+  type: string;
+  id: string;
+}
+
+export interface ComposedEditorialGroup<T extends EditorialRecordIdentity> {
   id: string;
   type: string;
   title: string;
@@ -26,20 +32,16 @@ export interface ComposedEditorialGroup<T> {
 /**
  * Resolves Publication Plan sections into ordered, deduplicated editorial groups.
  * The Publication Plan remains the authority for section order and membership.
+ * Only records matching both the section type and the exact referenced identity
+ * are included; unrelated records cannot leak into a group's presentation.
  */
-export function composeEditorialGroups<T extends Record<string, any>>(
+export function composeEditorialGroups<T extends EditorialRecordIdentity>(
   sections: readonly EditorialPublicationSection[],
   records: readonly T[],
 ): ComposedEditorialGroup<T>[] {
   const recordsByIdentity = new Map<string, T>();
   for (const record of records) {
-    if (
-      typeof record.scope === "string" &&
-      typeof record.type === "string" &&
-      typeof record.id === "string"
-    ) {
-      recordsByIdentity.set(`${record.scope}:${record.type}:${record.id}`, record);
-    }
+    recordsByIdentity.set(`${record.scope}:${record.type}:${record.id}`, record);
   }
 
   return [...sections]
@@ -50,7 +52,7 @@ export function composeEditorialGroups<T extends Record<string, any>>(
 
       for (const unit of section.units) {
         const reference = unit.reference;
-        if (!reference) continue;
+        if (!reference || reference.type !== section.content_type) continue;
 
         const identity = `${reference.scope}:${reference.type}:${reference.id}`;
         if (seen.has(identity)) continue;
