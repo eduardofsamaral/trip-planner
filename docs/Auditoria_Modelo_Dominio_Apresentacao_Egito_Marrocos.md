@@ -900,3 +900,31 @@ A tipagem readonly não encerra a auditoria. Permanecem pendentes, entre outros 
 6. completar a matriz Egito × Marrocos com evidência por família editorial, dados reais, Publication Plan, consumidores e testes; a matriz da seção 24 é um baseline histórico parcial, não o resultado final.
 
 **Direção preservada:** não criar um segundo compositor CityBase nem uniformizar artificialmente as políticas contextuais dos dois roteiros. A próxima etapa deve fechar contratos de domínio e referências nas regras de associação, com testes unitários de casos válidos, ausentes e ambíguos, antes de remover qualquer fallback legado.
+
+
+## 26. Contrato discriminado na associação editorial do Egito — próxima vertical slice
+
+**Baseline consultado:** `main`, commit `6f99e389c35be7f5392aa1c8b7a1b0e0e67a5a7bc945a01089276f490ae8bd1c` (31/12/2026), após o merge da PR #687.  
+**Fontes consultadas:** Protocolo Obrigatório de Execução das Skills v1.1; Skill de Apresentação Editorial v6.34; Contrato do Template Editorial Astro v2.1; Contrato Editorial dos Roteiros v3.3; Skill de Estratégia de Testes E2E v1.1; Guia de Gastronomia Local v3.32.
+
+### 26.1 Estado após a PR #687
+
+A PR #687 foi integrada à main pelo merge commit `6f99e389c35be7f5392aa1c8b7a1b0e0e67a5a7bc945a01089276f490ae8bd1c`. Os contratos de coleções de apresentação foram restringidos a `readonly`, incluindo os slots de `CityBaseEditorialCollections`, as coleções de excursões e os grupos editoriais compostos. O teste de imutabilidade permanece como verificação de compilação e não executa mutações inválidas em runtime.
+
+### 26.2 Alteração desta vertical slice
+
+- `composeEgyptCityBasePanel` deixa de receber `DomainRecord[]` e passa a receber `EditorialDomainRecord[]`, união discriminada já definida no adapter de domínio editorial.
+- A página do Egito encaminha `typedDomainRecords`, produzido pela função `editorialDomainRecords`, em vez da coleção genérica.
+- A resolução referenciada de `FoodExperience` passa a comparar escopo, tipo e ID. Isso evita que um registro de outro escopo com o mesmo ID seja associado.
+- `FoodExperience.where_to_find` é consumido como coleção de referências tipadas; foram removidos os testes estruturais em runtime e o cast de referência para extrair IDs de restaurantes.
+- A política contextual de associação gastronômica do Egito e o fallback legado por nome permanecem inalterados nesta fatia. Não foram alterados dados, Publication Plans, schemas, conteúdo ou a política transversal de gastronomia de Marrocos.
+
+### 26.3 Critérios e limites
+
+1. O compositor de cidade-base do Egito não recebe mais `DomainRecord[]` genérico.
+2. A associação por referência de FoodExperience considera `scope`, `type` e `id`.
+3. As referências `where_to_find` são percorridas com o tipo declarado no contrato.
+4. Teste cobre colisão de ID entre escopos e preserva a associação FoodEditorial → FoodExperience → RestaurantEditorial → Place.
+5. Typecheck, testes de domínio, E2E Egito/Marrocos e workflows aplicáveis devem passar no SHA exato da PR antes de sua aprovação.
+
+**Limitações preservadas para próximas fatias:** `EditorialDomainRecord` é uma união TypeScript explícita validada por predicate no adapter, mas sua equivalência campo a campo com os JSON Schemas ainda precisa ser demonstrada ou gerada; `editorialDomainRecords` ainda filtra registros não reconhecidos; o fallback por título/nome permanece; outros consumidores das páginas ainda usam `DomainRecord` para famílias fora do escopo desta associação. Portanto, esta alteração fecha somente a fronteira do compositor Egito e não declara concluída a tipagem forte de domínio de ponta a ponta.
