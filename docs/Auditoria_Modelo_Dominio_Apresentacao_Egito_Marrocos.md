@@ -782,3 +782,41 @@ A inspeção da main no SHA acima confirma que etapas antes listadas como penden
 Assim, o gate da seção 21 deve ser lido com esta atualização: união discriminada e projeção tipada de publicação não são mais trabalho futuro. A lacuna em avaliação é a robustez da conversão serializado → domínio no loader (PR #672), seguida das lacunas remanescentes de view models/props estritas, migração do Egito para a composição compartilhada e validação de equivalência dos dois pilotos.
 
 **Próxima sequência recomendada:** concluir a revisão/CI da PR #672 sem mesclar automaticamente; depois atualizar a matriz de conformidade com evidências atuais de #669–#672 e continuar apenas nas lacunas ainda demonstradas. Não criar outro adapter CityBase em paralelo.
+
+## 22. Vertical slice — fronteira runtime dos registros editoriais
+
+**Baseline consultado:** `main` no commit `b50096fd070c0063485656d1bc72d1fd50524dee56300033ba834849fe8c94e6`, após o merge da PR #671.
+
+### 22.1 Evidência atualizada
+
+A inspeção do baseline confirma que parte do gate da seção 21 já existe:
+- `EditorialRecord` é uma união discriminada das oito famílias editoriais.
+- `DomainDataset.editorialRecords`, `PublicationPlanValidation.editorialItems` e `PublicationDocument.editorialItems` já expõem essa união.
+- `publication-plan.ts` resolve as unidades editoriais por índice tipado e preserva a seleção/ordem do Publication Plan.
+
+A lacuna remanescente está na fronteira serializada:
+- `dataset-loader.ts` valida os registros com Ajv, mas guarda os registros gerais como `DomainRecord[]`.
+- A coleção editorial era reconstruída no final por filtro do discriminante seguido de `as unknown as EditorialRecord[]`.
+- O mapa `editorialSchemaByType` era `Record<string, string>`; portanto, o compilador não garantia correspondência exaustiva entre os oito discriminantes e seus schemas.
+- O fluxo não acumulava a união editorial no mesmo ponto em que o payload era validado.
+
+### 22.2 Alteração proposta nesta vertical slice
+
+- Tornar o mapa de schemas exaustivo em relação a `EditorialRecord["type"]`.
+- Centralizar a validação e a conversão para a união discriminada em `parseEditorialRecord`, após a validação Ajv do schema selecionado.
+- Acumular `editorialRecords` durante a normalização dos agregados e do frontmatter editorial, preservando ordem e escopo.
+- Remover o filtro/cast final da coleção editorial.
+- Manter `DomainRecord[]` para os registros de domínio que ainda não possuem união discriminada completa; esta fatia não declara resolvida a tipagem geral do domínio nem altera schemas/dados.
+- Adicionar teste de paridade de identidade, tipo, escopo e ordem entre registros serializados reconhecidos e a coleção editorial tipada dos dois pilotos.
+- Atualizar os testes de loader de Egito e Marrocos para verificar a configuração por `dataDirectory` e a leitura compartilhada de `publication.yaml`, sem exigir caminhos absolutos nas wrappers específicas.
+
+### 22.3 Critérios de aceitação
+
+1. O mapa de schema cobre todos os membros de `EditorialRecord["type"]` em compilação.
+2. Nenhum registro editorial inválido entra em `DomainDataset.editorialRecords`.
+3. A coleção tipada preserva identidade, discriminante, escopo e ordem dos registros dos dois pilotos.
+4. `PublicationDocument.editorialItems` continua tipado e recebe a coleção sem novo narrowing genérico.
+5. Nenhum conteúdo, schema, Publication Plan, mídia ou decisão de viagem é alterado.
+6. Typecheck, testes de domínio e workflows aplicáveis passam no SHA exato da PR.
+
+**Limite:** a conversão final ainda usa uma única asserção localizada após validação de schema, pois Ajv não fornece narrowing TypeScript a partir de JSON Schema. A correspondência exaustiva do mapa impede ausência silenciosa de schema; uma futura geração de tipos diretamente dos schemas pode eliminar essa asserção, mas não faz parte desta fatia. A união discriminada completa dos registros não editoriais permanece trabalho posterior da auditoria #651.
