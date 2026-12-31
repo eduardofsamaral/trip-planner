@@ -5,6 +5,8 @@ import ExcursionCards from "../ExcursionCards/ExcursionCards.astro";
 import TransportComparison from "../TransportComparison/TransportComparison.astro";
 import { composeCityBaseLocalTransport } from "../../lib/city-base-local-transport.js";
 import type { CityBaseEditorialCollections } from "../../lib/city-base-editorial-collections.js";
+import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
+import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
 
 type Excursion = {
   id: string;
@@ -30,9 +32,9 @@ interface Props {
   base: CityBaseRecord;
   editorial: CityBaseEditorialCollections;
   excursions: Excursion[];
-  domainRecords: Array<Record<string, any>>;
-  media: Array<Record<string, any>>;
-  budgetItems: Array<Record<string, any>>;
+  domainRecords: readonly DomainRecord[];
+  media: readonly PublicationMedia[];
+  budgetItems: readonly DomainRecord[];
   sections: Array<{
     id: string;
     title: string;
