@@ -764,6 +764,7 @@ A lacuna remanescente está na fronteira serializada:
 - Remover o filtro/cast final da coleção editorial.
 - Manter `DomainRecord[]` para os registros de domínio que ainda não possuem união discriminada completa; esta fatia não declara resolvida a tipagem geral do domínio nem altera schemas/dados.
 - Adicionar teste de paridade de identidade, tipo, escopo e ordem entre registros serializados reconhecidos e a coleção editorial tipada dos dois pilotos.
+- Atualizar os testes de loader de Egito e Marrocos para verificar a configuração por `dataDirectory` e a leitura compartilhada de `publication.yaml`, sem exigir caminhos absolutos nas wrappers específicas.
 
 ### 22.3 Critérios de aceitação
 
