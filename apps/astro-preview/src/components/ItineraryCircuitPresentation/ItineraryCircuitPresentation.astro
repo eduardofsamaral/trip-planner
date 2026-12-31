@@ -4,6 +4,7 @@ import EditorialSections from "../EditorialSections.astro";
 import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
 import type { EditorialRecord } from "../../../../../packages/domain/src/editorial-records.js";
+import type { EditorialPublicationSection } from "../../lib/editorial-groups.js";
 
 interface CircuitPlace {
   id: string;
@@ -20,13 +21,7 @@ interface Props {
   domainRecords: readonly DomainRecord[];
   media: readonly PublicationMedia[];
   budgetItems: readonly DomainRecord[];
-  sections: Array<{
-    id: string;
-    title: string;
-    sequence: number;
-    content_type: string;
-    units: Array<{ reference?: { scope: string; type: string; id: string } }>;
-  }>;
+  sections: readonly EditorialPublicationSection[];
 }
 const {
   id,
