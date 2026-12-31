@@ -136,7 +136,7 @@ test("associates city and region by typed VisitGroup and preserves title fallbac
     places,
     [],
   );
-  expect(fallback.city?.id).toBe("city-fez");
+  expect(fallback.editorial.city[0]?.id).toBe("city-fez");
 });
 
 test("keeps local attraction, restaurant and VisitGroup transport while excluding food and excursion attraction", () => {
@@ -167,7 +167,7 @@ test("does not associate records from another base by unrelated place or VisitGr
 
   expect(result.editorial.city).toEqual([]);
   expect(result.editorial.regions).toEqual([]);
-  expect(expect(result.editorial.attractions).toEqual([]);
+  expect(result.editorial.attractions).toEqual([]);
   expect(result.editorial.restaurants).toEqual([]);
   expect(result.editorial.localTransport).toEqual([]);
 });
