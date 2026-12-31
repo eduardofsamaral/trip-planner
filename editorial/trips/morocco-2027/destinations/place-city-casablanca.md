@@ -9,8 +9,8 @@ records:
   - id: morocco-2027:editorial:city-casablanca
     type: CityEditorial
     title: Casablanca
-    about: Entre a arquitetura art déco, a vida portuária e a monumental Mesquita Hassan II à beira do Atlântico, Casablanca apresenta a face mais cosmopolita e contemporânea do Marrocos.
-    summary: Entre a arquitetura art déco, a vida portuária e a monumental Mesquita Hassan II à beira do Atlântico, Casablanca apresenta a face mais cosmopolita e contemporânea do Marrocos.
+    about: "Casablanca se expandiu como porto atlântico e centro econômico, tornando-se a maior metrópole do Marrocos e um polo de comércio, indústria, serviços e cultura. Sua paisagem urbana combina edifícios administrativos e residenciais do período do Protetorado, exemplares de art déco e arquitetura moderna, bairros comerciais densos e grandes eixos viários. A Mesquita Hassan II, junto ao oceano, tornou-se um marco monumental da cidade, mas não resume sua identidade: Casablanca é sobretudo uma metrópole de trabalho, mobilidade e vida cotidiana. O contraste entre o centro histórico-comercial, os bairros modernos e a Corniche ajuda a entender sua escala."
+    summary: "Casablanca se expandiu como porto atlântico e centro econômico, tornando-se a maior metrópole do Marrocos e um polo de comércio, indústria, serviços e cultura. Sua paisagem urbana combina edifícios administrativos e residenciais do período do Protetorado, exemplares de art déco e arquitetura moderna, bairros comerciais densos e grandes eixos viários. A Mesquita Hassan II, junto ao oceano, tornou-se um marco monumental da cidade, mas não resume sua identidade: Casablanca é sobretudo uma metrópole de trabalho, mobilidade e vida cotidiana. O contraste entre o centro histórico-comercial, os bairros modernos e a Corniche ajuda a entender sua escala."
     subject_refs:
       - scope: shared
         type: Place
@@ -78,7 +78,7 @@ records:
 
 ## Casablanca
 
-Entre a arquitetura art déco, a vida portuária e a monumental Mesquita Hassan II à beira do Atlântico, Casablanca apresenta a face mais cosmopolita e contemporânea do Marrocos.
+Casablanca se expandiu como porto atlântico e centro econômico, tornando-se a maior metrópole do Marrocos e um polo de comércio, indústria, serviços e cultura. Sua paisagem urbana combina edifícios administrativos e residenciais do período do Protetorado, exemplares de art déco e arquitetura moderna, bairros comerciais densos e grandes eixos viários. A Mesquita Hassan II, junto ao oceano, tornou-se um marco monumental da cidade, mas não resume sua identidade: Casablanca é sobretudo uma metrópole de trabalho, mobilidade e vida cotidiana. O contraste entre o centro histórico-comercial, os bairros modernos e a Corniche ajuda a entender sua escala.
 
 ### Route Role
 
