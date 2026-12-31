@@ -46,8 +46,8 @@ const transport: LocalTransportEditorial = {
   title: "Transporte local",
   subject_refs: [{ scope: "trip", type: "VisitGroup", id: base.id }],
   options: [
-    { id: "alternative", mode: "Táxi", status: "alternative", label: "Táxi", when_to_use: "Quando necessário", description: "Táxi", evidence_refs: [] },
-    { id: "preferred", mode: "Aplicativo", status: "preferred", label: "Aplicativo", when_to_use: "Uso geral", description: "Aplicativo", evidence_refs: [] },
+    { id: "alternative", mode: "Táxi", status: "alternative", label: "Táxi", when_to_use: "Quando necessário", description: "Táxi", limitations: "Disponibilidade variável", evidence_refs: [] },
+    { id: "preferred", mode: "Aplicativo", status: "preferred", label: "Aplicativo", when_to_use: "Uso geral", description: "Aplicativo", limitations: "Cobertura depende da região", evidence_refs: [] },
   ],
   evidence_refs: [],
 };
