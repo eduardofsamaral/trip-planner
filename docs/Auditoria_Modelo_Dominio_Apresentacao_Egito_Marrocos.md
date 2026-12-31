@@ -863,3 +863,40 @@ A próxima PR deve tratar a fronteira **EditorialSections/view models**, não cr
 5. Só depois dessa fronteira estar estrita, migrar o compositor do Egito ao `CityBase.astro` compartilhado e tipar o contrato de excursões/mídia/orçamento, em fatias independentes.
 
 **Não incluído nesta etapa:** alteração de conteúdo, schemas, Publication Plans, associações de viagem ou apresentação visual. Nenhuma política de associação deve ser removida até que testes comprovem equivalência e cobertura integral dos dois pilotos.
+
+
+## 25. Baseline após as PRs #685 e #686 — fronteiras de apresentação
+
+**Baseline consultado:** `main`, commit `e072d2ebd3cd2e26780f99e90923a923cd745e68f54ddcfbdc3388aa0b922e10` (31/12/2026). Esta seção atualiza as evidências anteriores; quando houver divergência, prevalece a inspeção deste baseline.
+
+### 25.1 Correções já integradas
+
+- **PR #685:** a projeção de registros de domínio foi movida para a fronteira das páginas e os componentes `EditorialSections`, `CityBase`, `ExcursionCards` e `ItineraryCircuitPresentation` passaram a receber os contratos discriminados `EditorialDomainRecord` e `BudgetItemRecord`, além de `PublicationMedia`.
+- **PR #686:** `CityBase`, `ExcursionCards` e `ItineraryCircuitPresentation` passaram a declarar coleções recebidas como `readonly`; foram removidos casts explícitos de `Astro.props` em `CityBase` e `ItineraryCircuitPresentation`.
+- **Composição de cidade-base do Egito:** a página vigente `apps/astro-preview/src/pages/egito/index.astro` importa e renderiza o componente compartilhado `CityBase.astro`. A afirmação da seção 24 de que o Egito ainda não usa esse componente está superada e não deve orientar trabalho futuro.
+- **Composição de Marrocos:** continua usando o mesmo `CityBase.astro`, com o compositor de associação próprio do roteiro. A existência de compositores distintos não é, isoladamente, divergência: suas políticas de associação devem permanecer separadas enquanto as regras e os dados justificarem comportamentos diferentes.
+
+### 25.2 Lacunas de mutabilidade ainda demonstradas
+
+A revisão do baseline identificou coleções de apresentação que ainda eram mutáveis, embora seus consumidores apenas as leiam:
+
+- `EditorialSections.astro` declarava `items: EditorialRecord[]` e `cityExcludedSections?: string[]`, enquanto as demais coleções da prop já eram readonly.
+- `CityBaseEditorialCollections` expunha arrays mutáveis em todos os slots semânticos, apesar de serem resultado de composição e entrada somente de leitura para `CityBase`.
+- `ExcursionPlaceCard.attractions` e `ExcursionCardItem.destinations` eram arrays mutáveis, embora `ExcursionCards` apenas os apresente.
+- `EgyptCityBasePanel` expunha `regions`, `editorialItems` e `dayTrips` como arrays mutáveis.
+- `ComposedEditorialGroup.entries` era mutável, embora a composição seja consumida como coleção de apresentação.
+
+A vertical slice aberta após a PR #686 restringe esses contratos a coleções readonly e adiciona uma verificação de compilação para impedir mutação dos slots de `CityBaseEditorialCollections`. A mudança não altera seleção, associação, ordem, conteúdo, schemas ou Publication Plans.
+
+### 25.3 Próximas lacunas arquiteturais
+
+A tipagem readonly não encerra a auditoria. Permanecem pendentes, entre outros pontos já demonstrados no código:
+
+1. eliminar a dependência residual de `DomainRecord` genérico em regras de associação do compositor do Egito, após definir contratos discriminados para os registros de domínio efetivamente consultados;
+2. substituir a correspondência de `CityEditorial` por título nos compositores de Egito e Marrocos somente após corrigir/provar as referências canônicas dos registros e testar ausência/ambiguidade;
+3. revisar a regra de FoodEditorial do Egito, que ainda admite associação por nome de FoodExperience, e preservar sua política contextual sem fallback silencioso;
+4. tipar estritamente os contratos internos de excursões, incluindo os view models aninhados e suas referências;
+5. auditar casts e coerções restantes nas páginas de Egito e Marrocos, separando os que estão em fronteiras validadas dos que mascaram incompatibilidades;
+6. completar a matriz Egito × Marrocos com evidência por família editorial, dados reais, Publication Plan, consumidores e testes; a matriz da seção 24 é um baseline histórico parcial, não o resultado final.
+
+**Direção preservada:** não criar um segundo compositor CityBase nem uniformizar artificialmente as políticas contextuais dos dois roteiros. A próxima etapa deve fechar contratos de domínio e referências nas regras de associação, com testes unitários de casos válidos, ausentes e ambíguos, antes de remover qualquer fallback legado.
