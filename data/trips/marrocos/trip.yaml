@@ -10,7 +10,7 @@ records:
         type: Place
         id: place:city:marrakech
     overnight_count: 3
-    notes: Entre os souks, os pátios dos palácios, os jardins e a energia da medina, Marrakech revela uma das faces mais vibrantes do Marrocos, marcada pela arquitetura, pela cultura e pela gastronomia.
+    subtitle: "Cidade de contrastes entre a medina histórica, os palácios e jardins, com a praça Jemaa el-Fna como centro da vida pública e cultural."
   - id: morocco-2027:visit-group:fez
     type: VisitGroup
     group_type: base
@@ -20,7 +20,7 @@ records:
         type: Place
         id: place:city:fez
     overnight_count: 4
-    notes: Entre os labirintos de Fez el-Bali, as madraças históricas, os ofícios artesanais e os aromas da cozinha tradicional, Fez revela uma das expressões culturais mais marcantes do Marrocos.
+    subtitle: "Uma das grandes referências da herança urbana e intelectual marroquina, com uma medina histórica viva, madraças e ofícios artesanais tradicionais."
   - id: morocco-2027:visit-group:rabat
     type: VisitGroup
     group_type: base
@@ -30,7 +30,7 @@ records:
         type: Place
         id: place:city:rabat
     overnight_count: 3
-    notes: Capital marroquina de amplas avenidas e jardins, Rabat combina patrimônio histórico, muralhas, kasbahs e uma relação singular com o Atlântico, em um ritmo distinto das antigas cidades imperiais.
+    subtitle: "Capital política e administrativa do país, onde sítios históricos, kasbahs e jardins se articulam com a orla atlântica e uma atmosfera mais tranquila."
   - id: morocco-2027:visit-group:casablanca
     type: VisitGroup
     group_type: base
@@ -40,7 +40,7 @@ records:
         type: Place
         id: place:city:casablanca
     overnight_count: 2
-    notes: Entre a arquitetura art déco, a vida portuária e a monumental Mesquita Hassan II à beira do Atlântico, Casablanca apresenta a face mais cosmopolita e contemporânea do Marrocos.
+    subtitle: "Principal metrópole econômica do Marrocos, marcada pela arquitetura do século XX, pela vida urbana atlântica e pela Mesquita Hassan II."
   - id: morocco-2027:visit-group:atlas-sahara
     type: VisitGroup
     group_type: itinerary_circuit
