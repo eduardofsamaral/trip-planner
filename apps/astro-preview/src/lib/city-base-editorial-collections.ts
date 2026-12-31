@@ -1,4 +1,7 @@
-import type { EditorialRecord, RegionEditorial } from "../../../../packages/domain/src/editorial-records.js";
+import type {
+  EditorialRecord,
+  RegionEditorial,
+} from "../../../../packages/domain/src/editorial-records.js";
 
 export interface CityBaseEditorialCollections {
   city: Extract<EditorialRecord, { type: "CityEditorial" }>[];
@@ -27,9 +30,7 @@ export function composeCityBaseEditorialCollections(
       (item): item is Extract<EditorialRecord, { type: "AttractionEditorial" }> =>
         item.type === "AttractionEditorial",
     ),
-    regions: items.filter(
-      (item): item is RegionEditorial => item.type === "RegionEditorial",
-    ),
+    regions: items.filter((item): item is RegionEditorial => item.type === "RegionEditorial"),
     gastronomy: items.filter(
       (item): item is Extract<EditorialRecord, { type: "FoodEditorial" }> =>
         item.type === "FoodEditorial",
