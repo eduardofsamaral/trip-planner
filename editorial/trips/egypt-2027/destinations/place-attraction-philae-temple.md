@@ -30,7 +30,8 @@ records:
       maximum: 3
       unit: hours
       scope: full_experience
-    best_visit_window: Outubro–março; preferir manhã ou fim da tarde.
+    best_visit_window: "Outubro–março"
+    best_visit_window_note: "Preferir manhã ou fim da tarde."
     cost_refs:
       - scope: trip
         type: BudgetItem
