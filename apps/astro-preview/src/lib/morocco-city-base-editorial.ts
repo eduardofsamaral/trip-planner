@@ -42,7 +42,7 @@ export function composeMoroccoCityBasePanelEditorial(
         (editorialReferencesVisitGroup(item, base.id) ||
           editorialSubjectReferences(item).some(
             (reference) => reference.type === "Place" && reference.id === basePlaceId,
-          ),
+          )),
     ) ??
     editorialItems.find(
       (item): item is Extract<EditorialRecord, { type: "CityEditorial" }> =>
