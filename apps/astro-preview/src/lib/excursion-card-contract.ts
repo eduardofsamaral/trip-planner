@@ -3,7 +3,7 @@ import type { AttractionEditorial } from "../../../../packages/domain/src/editor
 export interface ExcursionPlaceCard {
   id: string;
   name: string;
-  attractions: AttractionEditorial[];
+  attractions: readonly AttractionEditorial[];
 }
 
 export interface ExcursionCardItem {
@@ -11,7 +11,7 @@ export interface ExcursionCardItem {
   title: string;
   origin: string;
   originId: string;
-  destinations: ExcursionPlaceCard[];
+  destinations: readonly ExcursionPlaceCard[];
   durationLabel?: string;
   transportLabel?: string;
   summary?: string;
