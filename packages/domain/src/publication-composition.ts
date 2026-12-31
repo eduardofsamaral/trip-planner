@@ -24,7 +24,7 @@ export interface PublicationVisitGroup {
   durationLabel?: string;
   description?: string;
   routeLabel?: string;
-  notes?: string;
+  subtitle: string;
 }
 
 export interface PublicationRouteStage {
@@ -352,7 +352,7 @@ export function composePublicationDocument(
       ...(asString(record.duration_label) ? { durationLabel: asString(record.duration_label) } : {}),
       ...(asString(record.description) ? { description: asString(record.description) } : {}),
       ...(asString(record.route_label) ? { routeLabel: asString(record.route_label) } : {}),
-      ...(asString(record.notes) ? { notes: asString(record.notes) } : {}),
+      subtitle: asString(record.subtitle) ?? "",
     };
   });
 
