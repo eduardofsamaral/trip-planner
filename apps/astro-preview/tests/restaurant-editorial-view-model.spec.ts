@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { composeRestaurantEditorialViewModel } from "../src/lib/restaurant-editorial-view-model.js";
 import type { EditorialDomainRecord, BudgetItemRecord } from "../src/lib/editorial-domain-adapters.js";
-import type { RestaurantEditorial } from "../../../../packages/domain/src/editorial-records.js";
+import type { RestaurantEditorial } from "../../../packages/domain/src/editorial-records.js";
 
 test("restaurant view model composes typed area, specialties, practical details and observed prices", () => {
   const records: EditorialDomainRecord[] = [
