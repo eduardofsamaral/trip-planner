@@ -42,7 +42,8 @@ records:
       maximum: 2
       unit: hours
       scope: on_site
-    best_visit_window: "Chegar próximo à abertura, a partir das 07h, para aproveitar temperaturas mais amenas e margem antes da última entrada publicada às 16h. Confirmar funcionamento e eventuais alterações na data."
+    best_visit_window: "Na abertura (a partir das 07h)"
+    best_visit_window_note: "Aproveitar temperaturas mais amenas e manter margem antes da última entrada publicada às 16h. Confirmar funcionamento e eventuais alterações na data."
     cost_refs:
       - scope: trip
         type: BudgetItem
