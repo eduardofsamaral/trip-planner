@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { composeStayEditorialViewModel } from "../src/lib/stay-editorial-view-model.js";
 import type { EditorialDomainRecord } from "../src/lib/editorial-domain-adapters.js";
-import type { StayEditorial } from "../../../../packages/domain/src/editorial-records.js";
+import type { StayEditorial } from "../../../packages/domain/src/editorial-records.js";
 
 test("stay view model resolves canonical area and preserves structured details", () => {
   const records: EditorialDomainRecord[] = [
