@@ -7,7 +7,10 @@ interface Props {
   title: string;
   titleFor: (key: string) => string;
   plainLines: (value: unknown) => string[];
-  detailEntries: (value: Record<string, unknown>, excluded?: readonly string[]) => [string, unknown][];
+  detailEntries: (
+    value: Record<string, unknown>,
+    excluded?: readonly string[],
+  ) => [string, unknown][];
   excludedSections?: readonly string[];
 }
 
