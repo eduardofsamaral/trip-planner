@@ -1,4 +1,5 @@
 ---
+import type { PublicationMedia } from "../../../../packages/domain/src/publication-composition.js";
 import "./Food.css";
 import InfoSection from "../InfoSection/InfoSection.astro";
 import Chip from "../Chip/Chip.astro";
@@ -7,7 +8,7 @@ import ClassificationBadge from "../ClassificationBadge/ClassificationBadge.astr
 interface Props {
   item: Record<string, any>;
   category?: string;
-  images: Record<string, any>[];
+  images: PublicationMedia[];
   priority?: Record<string, any>;
   summary: string;
   details: [string, unknown][];
