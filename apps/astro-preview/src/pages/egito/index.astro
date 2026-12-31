@@ -1125,7 +1125,14 @@ const transportModeLabel = (value?: string) =>
                         editorial={composeCityBaseEditorialCollections([
                           ...base.editorialItems,
                           ...base.regions,
-                          ...base.localTransport,
+                          ...editorialItems.filter(
+                            (item) =>
+                              item.type === "LocalTransportEditorial" &&
+                              item.subject_refs.some(
+                                (reference) =>
+                                  reference.type === "VisitGroup" && reference.id === base.id,
+                              ),
+                          ),
                         ])}
                         excursions={baseExcursions}
                         media={media as PublicationMedia[]}
