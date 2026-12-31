@@ -317,12 +317,7 @@ const editorialComponents = {
           const props = {
             item,
             images: mediaFor(item),
-            budgetItems:
-              group.type === "AttractionEditorial"
-                ? editorialDomainRecords(budgetItems).filter(
-                    (record): record is BudgetItemRecord => record.type === "BudgetItem",
-                  )
-                : undefined,
+            budgetItems: group.type === "AttractionEditorial" ? typedBudgetItems : undefined,
             areaName: restaurantView?.areaName,
             specialties: restaurantView?.specialties ?? [],
             priority: classification(item.classification),
