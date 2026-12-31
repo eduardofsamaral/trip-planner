@@ -166,7 +166,14 @@ export function isEditorialDomainRecord(value: unknown): value is EditorialDomai
         isString(value.name) &&
         isTypedReference(value.place) &&
         (value.area === undefined || isTypedReference(value.area)) &&
-        (value.price_level === undefined || oneOf(value.price_level, ["budget", "moderate", "expensive", "luxury", "unknown"] as const)) &&
+        (value.price_level === undefined ||
+          oneOf(value.price_level, [
+            "budget",
+            "moderate",
+            "expensive",
+            "luxury",
+            "unknown",
+          ] as const)) &&
         (value.specialties === undefined || isStringArray(value.specialties)) &&
         (value.opening_hours_note === undefined || isString(value.opening_hours_note)) &&
         (value.payment_methods === undefined || isStringArray(value.payment_methods)) &&
@@ -211,7 +218,14 @@ export function isEditorialDomainRecord(value: unknown): value is EditorialDomai
         (value.parent === undefined || isTypedReference(value.parent)) &&
         (value.country_code === undefined || isString(value.country_code)) &&
         (value.timezone === undefined || isString(value.timezone)) &&
-        (value.coordinates === undefined || (isObject(value.coordinates) && isNumber(value.coordinates.latitude) && value.coordinates.latitude >= -90 && value.coordinates.latitude <= 90 && isNumber(value.coordinates.longitude) && value.coordinates.longitude >= -180 && value.coordinates.longitude <= 180)) &&
+        (value.coordinates === undefined ||
+          (isObject(value.coordinates) &&
+            isNumber(value.coordinates.latitude) &&
+            value.coordinates.latitude >= -90 &&
+            value.coordinates.latitude <= 90 &&
+            isNumber(value.coordinates.longitude) &&
+            value.coordinates.longitude >= -180 &&
+            value.coordinates.longitude <= 180)) &&
         (value.address === undefined || isString(value.address)) &&
         (value.postal_code === undefined || isString(value.postal_code))
       );
