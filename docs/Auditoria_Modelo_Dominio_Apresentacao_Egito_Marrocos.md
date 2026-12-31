@@ -760,7 +760,7 @@ Essas entregas consolidam uma parte relevante da composição compartilhada. Nã
 
 ### 23.3 Fronteira runtime dos registros editoriais — PR #672
 
-A PR #672 (`architecture/editorial-record-runtime-boundary`) está aberta e **não integrada** no momento desta atualização. Ela não refaz o adapter CityBase. Seu escopo é a fronteira serializada do loader:
+A PR #672 (`architecture/editorial-record-runtime-boundary`) foi **mesclada** na main em 31/12/2026, merge commit `be32c2f45a8582aa72b48290616f9fc2d4bd72aac60163c9728d5316ff13dcd7`. Ela não refaz o adapter CityBase. Seu escopo é a fronteira serializada do loader:
 
 - tornar `editorialSchemaByType` exaustivo em relação a `EditorialRecord["type"]`;
 - validar e converter registros editoriais em uma função localizada após validação Ajv;
@@ -768,7 +768,7 @@ A PR #672 (`architecture/editorial-record-runtime-boundary`) está aberta e **n�
 - testar identidade, discriminante, escopo e ordem nos dois pilotos;
 - atualizar testes de loader que ainda pressupunham caminhos absolutos nas wrappers específicas.
 
-A conversão ainda contém uma asserção localizada `as unknown as EditorialRecord` após a validação Ajv. Portanto, esta PR reduz a fragilidade da fronteira, mas não elimina toda coerção nem conclui a tipagem forte de todos os registros de domínio. Os resultados de CI devem ser avaliados no SHA atual da PR antes de qualquer conclusão.
+A conversão ainda contém uma asserção localizada `as unknown as EditorialRecord` após a validação Ajv. Portanto, esta PR reduz a fragilidade da fronteira, mas não elimina toda coerção nem conclui a tipagem forte de todos os registros de domínio. A integração confirma a entrega de código; os checks associados ao merge commit foram consultados e ainda estavam em execução no momento desta revisão. Não atribuir aprovação final aos workflows sem consultar suas conclusões.
 
 ### 23.4 Estado revisado do gate arquitetural
 
@@ -781,7 +781,7 @@ A inspeção da main no SHA acima confirma que etapas antes listadas como penden
 
 Assim, o gate da seção 21 deve ser lido com esta atualização: união discriminada e projeção tipada de publicação não são mais trabalho futuro. A lacuna em avaliação é a robustez da conversão serializado → domínio no loader (PR #672), seguida das lacunas remanescentes de view models/props estritas, migração do Egito para a composição compartilhada e validação de equivalência dos dois pilotos.
 
-**Próxima sequência recomendada:** concluir a revisão/CI da PR #672 sem mesclar automaticamente; depois atualizar a matriz de conformidade com evidências atuais de #669–#672 e continuar apenas nas lacunas ainda demonstradas. Não criar outro adapter CityBase em paralelo.
+**Próxima sequência recomendada:** atualizar a matriz de conformidade com evidências atuais de #669–#672 e continuar apenas nas lacunas ainda demonstradas. Não criar outro adapter CityBase em paralelo.
 
 ## 22. Vertical slice — fronteira runtime dos registros editoriais
 
@@ -820,3 +820,46 @@ A lacuna remanescente está na fronteira serializada:
 6. Typecheck, testes de domínio e workflows aplicáveis passam no SHA exato da PR.
 
 **Limite:** a conversão final ainda usa uma única asserção localizada após validação de schema, pois Ajv não fornece narrowing TypeScript a partir de JSON Schema. A correspondência exaustiva do mapa impede ausência silenciosa de schema; uma futura geração de tipos diretamente dos schemas pode eliminar essa asserção, mas não faz parte desta fatia. A união discriminada completa dos registros não editoriais permanece trabalho posterior da auditoria #651.
+
+
+## 24. Matriz de conformidade atualizada após a PR #672
+
+**Baseline:** `main` no merge commit da PR #672, `be32c2f45a8582aa72b48290616f9fc2d4bd72aac60163c9728d5316ff13dcd7`.
+
+A matriz abaixo registra o que foi comprovado no código vigente. “Parcial” significa que existe uma implementação tipada ou compartilhada, mas ainda há uma fronteira genérica, regra paralela ou consumidor que impede considerar o conceito conforme de ponta a ponta.
+
+| Conceito | Egito — implementação vigente | Marrocos — implementação vigente | Contrato/consumidor canônico | Estado e tratamento |
+|---|---|---|---|---|
+| Registros editoriais | `EditorialRecord[]` carregado e usado pelo compositor Egito | `EditorialRecord[]` carregado e usado pelo compositor Marrocos | União discriminada em `packages/domain/src/editorial-records.ts`; loader Ajv em `dataset-loader.ts` | **Parcialmente conforme.** #672 tornou o mapa de schemas exaustivo, centralizou parse pós-Ajv e acumula a coleção tipada. Permanece uma asserção localizada após validação. |
+| Publicação e ordem | Publication Plan validado e composição de publicação tipada | Mesmo fluxo compartilhado | `PublicationPlanValidation.editorialItems` e `PublicationDocument.editorialItems` | **Conforme no limite editorial publicado.** Seleção e ordem pertencem ao Publication Plan; não devem ser refeitas nos componentes. |
+| Cidade-base | `composeEgyptCityBasePanel` produz `editorialItems`, regiões, transporte e day trips; ainda não entrega a coleção diretamente ao `CityBase.astro` compartilhado | `composeMoroccoCityBasePanelEditorial` produz coleção `CityBaseEditorialCollections` e a página entrega `base.editorial` ao componente | `CityBaseEditorialCollections` + `CityBase.astro` | **Parcialmente conforme.** #669–#671 implementaram os compositores; falta migrar Egito ao consumidor compartilhado sem apagar suas regras de associação legítimas. |
+| Atrações e experiências | Associação por Place/Activity, planos diários e exclusão de atrações de excursões no compositor Egito | Associação por hierarquia de Place e exclusão de atividades de excursão no compositor Marrocos | `AttractionEditorial`, referências tipadas e view model de atração | **Parcialmente conforme.** Políticas distintas têm justificativa contextual, mas precisam de testes explícitos e contrato de saída estrito. |
+| Bate-voltas e excursões | `PublicationVisitGroup[]` filtrado por `parentGroupId` e separado das fichas editoriais | Grupos/etapas do circuito tratados separadamente das fichas editoriais | Modelo de agrupamento/publicação e apresentação de excursões | **Variante de domínio preservada.** Não converter excursões em `EditorialRecord`. O contrato de apresentação ainda usa `Record<string, any>` para atrações aninhadas e precisa ser tipado. |
+| Gastronomia | FoodEditorial pode ser associado localmente quando referências a FoodExperience e Restaurant demonstram vínculo com a base | FoodEditorial permanece transversal no compositor de Marrocos | `FoodEditorial` + `FoodExperience` + relações com Restaurant/Place | **Diferença legítima, mas parcialmente tipada.** Preservar a política; não forçar gastronomia transversal para uma base. O adapter atual usa `EditorialLookupRecord` genérico. |
+| Restaurantes | Associação local por Place e referências de Restaurant | Associação local por Place e referências de Restaurant | `RestaurantEditorial` + registro de domínio Restaurant | **Parcialmente conforme.** View model existe, mas lookup e budget ainda aceitam registros genéricos e strings abertas. |
+| Hospedagem | Associação local por Place/Stay | Associação local por Place/Stay | `StayEditorial` + registro de domínio Stay | **Parcialmente conforme.** View model existe; lookup permanece baseado em `EditorialLookupRecord` e fallback editorial. |
+| Regiões/bairros | `RegionEditorial[]` associado ao VisitGroup no compositor Egito | `RegionEditorial[]` associado ao VisitGroup e incluído na coleção Marrocos | `RegionEditorial` + `CityBaseEditorialCollections.regions` + `RegionSection` | **Parcialmente conforme.** Tipos e slot compartilhados existem; validar paridade de projeção e remover apenas fallbacks comprovadamente obsoletos. |
+| Transporte local | `composeCityBaseLocalTransport` compartilhado e consumido pelo compositor Egito | Mesmo projetor compartilhado dentro da coleção editorial | `LocalTransportEditorial` e `TransportComparison` | **Compartilhado.** #670 consolidou a projeção; manter evidências de equivalência sem apagar diferenças de conteúdo. |
+| Mídia e orçamento | Encaminhados como coleções genéricas para `EditorialSections` e `ExcursionCards` | Mesmo componente compartilhado | `PublicationMedia[]`, registros de orçamento e referências editoriais | **Não conforme na fronteira de apresentação.** `CityBase.astro`, `EditorialSections.astro` e `ExcursionCards.astro` ainda expõem `Record<string, any>[]`/contratos estruturais abertos. |
+| Componentes de apresentação | Compositor próprio, mas não usa ainda o `CityBase.astro` comum | Usa `CityBase.astro` compartilhado | Props estritas e view models específicos | **Não conforme de ponta a ponta.** O componente comum ainda declara tipos locais permissivos, inclusive excursões e seções com discriminantes `string`. |
+
+### 24.1 Evidências técnicas e limites
+
+- `CityBase.astro` declara `domainRecords`, `media` e `budgetItems` como `Array<Record<string, any>>`; a interface local de excursão contém `attractions: Array<Record<string, any>>`.
+- `EditorialSections.astro` repete `Array<Record<string, any>>` para `items`, `domainRecords`, `media` e `budgetItems`, converte itens em `EditorialLookupRecord` e realiza composição/lookup no próprio componente.
+- `ExcursionCards.astro` também usa `Record<string, any>[]` para atrações, mídia, orçamento e registros de domínio.
+- `editorial-domain-adapters.ts` define `EditorialLookupRecord` com discriminantes/referências opcionais e strings abertas; `resolveDomainRecord` tenta resolver por ID e, quando faltam discriminantes, aceita fallback por ID único; `resolveRelatedDomainRecord` também admite fallback por nome. Isso é uma fronteira de apresentação permissiva e precisa ser substituída por referências e registros tipados, com ambiguidade/ausência explícita.
+- Os view models de Food, Restaurant e Stay existem, mas ainda recebem `EditorialLookupRecord`; sua existência não equivale a contratos estritos.
+- O compositor de Egito tem uma regra de associação de FoodEditorial via FoodExperience → Restaurant → Place e fallback por título único. O compositor de Marrocos mantém FoodEditorial transversal. Essas políticas não devem ser colapsadas numa regra única.
+
+### 24.2 Próxima vertical slice recomendada
+
+A próxima PR deve tratar a fronteira **EditorialSections/view models**, não criar outro compositor CityBase:
+
+1. Definir tipos de entrada estritos para registros de domínio efetivamente consultados pelos view models (FoodExperience, Restaurant, Stay, Place e registros de orçamento), derivados dos schemas ou com equivalência schema↔TypeScript testada.
+2. Fazer os adapters resolverem apenas referências tipadas com `scope`, `type` e `id`; ausência e ambiguidade devem ser estados explícitos. Não usar título/nome como fallback silencioso.
+3. Tipar os view models de Food, Restaurant e Stay e a API de `EditorialSections`, preservando a composição visual atual e os dados.
+4. Atualizar testes unitários/contratuais para referência válida, referência ausente, referência ambígua e variantes reais de Egito/Marrocos.
+5. Só depois dessa fronteira estar estrita, migrar o compositor do Egito ao `CityBase.astro` compartilhado e tipar o contrato de excursões/mídia/orçamento, em fatias independentes.
+
+**Não incluído nesta etapa:** alteração de conteúdo, schemas, Publication Plans, associações de viagem ou apresentação visual. Nenhuma política de associação deve ser removida até que testes comprovem equivalência e cobertura integral dos dois pilotos.
