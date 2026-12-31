@@ -7,6 +7,7 @@ import type {
   PublicationPlace,
   PublicationVisitGroup,
 } from "../../../../packages/domain/src/publication-composition.js";
+import { composeCityBaseEditorialCollections } from "./city-base-editorial-collections.js";
 import {
   editorialReferencesVisitGroup,
   editorialSubjectReferences,
@@ -15,9 +16,7 @@ import {
 } from "./city-base-editorial-association.js";
 
 export interface CityBasePanelEditorial {
-  city?: Extract<EditorialRecord, { type: "CityEditorial" }>;
-  regions: RegionEditorial[];
-  editorialItems: EditorialRecord[];
+  editorial: ReturnType<typeof composeCityBaseEditorialCollections>;
 }
 
 /**
@@ -84,8 +83,10 @@ export function composeMoroccoCityBasePanelEditorial(
   });
 
   return {
-    ...(city ? { city } : {}),
-    regions,
-    editorialItems: [...(city ? [city] : []), ...localItems],
+    editorial: composeCityBaseEditorialCollections([
+      ...(city ? [city] : []),
+      ...regions,
+      ...localItems,
+    ]),
   };
 }

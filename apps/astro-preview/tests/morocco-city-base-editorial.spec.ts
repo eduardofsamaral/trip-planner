@@ -127,8 +127,8 @@ test("associates city and region by typed VisitGroup and preserves title fallbac
     [],
   );
 
-  expect(result.city?.id).toBe("city-marrakech");
-  expect(result.regions.map((item) => item.id)).toEqual(["region-medina"]);
+  expect(result.editorial.city[0]?.id).toBe("city-marrakech");
+  expect(result.editorial.regions.map((item) => item.id)).toEqual(["region-medina"]);
 
   const fallback = composeMoroccoCityBasePanelEditorial(
     { ...base, title: "Fez", places: [{ id: "place:fez", name: "Fez" }] },
@@ -136,7 +136,7 @@ test("associates city and region by typed VisitGroup and preserves title fallbac
     places,
     [],
   );
-  expect(fallback.city?.id).toBe("city-fez");
+  expect(fallback.editorial.city[0]?.id).toBe("city-fez");
 });
 
 test("keeps local attraction, restaurant and VisitGroup transport while excluding food and excursion attraction", () => {
@@ -149,7 +149,7 @@ test("keeps local attraction, restaurant and VisitGroup transport while excludin
     days,
   );
 
-  expect(result.editorialItems.map((item) => item.id)).toEqual([
+  expect([...result.editorial.attractions, ...result.editorial.restaurants, ...result.editorial.localTransport].map((item) => item.id)).toEqual([
     "attraction-local",
     "restaurant-local",
     "transport-marrakech",
@@ -165,7 +165,9 @@ test("does not associate records from another base by unrelated place or VisitGr
     [],
   );
 
-  expect(result.city).toBeUndefined();
-  expect(result.regions).toEqual([]);
-  expect(result.editorialItems).toEqual([]);
+  expect(result.editorial.city).toEqual([]);
+  expect(result.editorial.regions).toEqual([]);
+  expect(result.editorial.attractions).toEqual([]);
+  expect(result.editorial.restaurants).toEqual([]);
+  expect(result.editorial.localTransport).toEqual([]);
 });
