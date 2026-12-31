@@ -5,6 +5,7 @@ import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 import { composeVisitGroupCollections } from "../../lib/visit-group-collections.js";
 import { composeCityBaseEditorialCollections } from "../../lib/city-base-editorial-collections.js";
+import { composeMoroccoCityBasePanelEditorial } from "../../lib/morocco-city-base-editorial.js";
 import {
   editorialReferencesVisitGroup,
   editorialSubjectReferences,
@@ -46,43 +47,13 @@ const refsOf = editorialSubjectReferences;
 
 const foodEditorialItems = editorialItems.filter((item) => item.type === "FoodEditorial");
 const cityBasePanels = bases.map((base, index) => {
-  const basePlaceId = base.places[0]?.id;
-  const city =
-    editorialItems.find(
-      (item) =>
-        item.type === "CityEditorial" &&
-        (editorialReferencesVisitGroup(item, base.id) ||
-          refsOf(item).some((ref) => ref.type === "Place" && ref.id === basePlaceId)),
-    ) ?? editorialItems.find((item) => item.type === "CityEditorial" && item.title === base.title);
-  const regions = editorialItems.filter(
-    (item): item is RegionEditorial =>
-      item.type === "RegionEditorial" && editorialReferencesVisitGroup(item, base.id),
-  );
-  const localItems = editorialItems.filter((item) => {
-    if (
-      item === city ||
-      item.type === "CityEditorial" ||
-      item.type === "FoodEditorial" ||
-      item.type === "RegionEditorial"
-    )
-      return false;
-    const refs = refsOf(item);
-    if (item.type === "LocalTransportEditorial") {
-      return editorialReferencesVisitGroup(item, base.id);
-    }
-    const placeRefs = refs.filter((ref) => ref.type === "Place");
-    if (!placeRefs.some((ref) => placeBelongsToBase(ref.id, basePlaceId, places))) return false;
-    if (item.type === "AttractionEditorial") {
-      if (isExcursionAttraction(item, basePlaceId, dayPlans)) return false;
-    }
-    return true;
-  });
+  const editorial = composeMoroccoCityBasePanelEditorial(base, editorialItems, places, dayPlans);
   return {
     ...base,
     sequence: index + 1 + (circuit && index > 0 ? 1 : 0),
-    cityEditorial: city,
-    editorialItems: [...(city ? [city] : []), ...localItems],
-    regions,
+    cityEditorial: editorial.city,
+    editorialItems: editorial.editorialItems,
+    regions: editorial.regions,
   };
 });
 const basePlaceIds = new Set(bases.flatMap((base) => base.places.map((place) => place.id)));
