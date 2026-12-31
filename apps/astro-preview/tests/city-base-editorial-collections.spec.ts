@@ -11,7 +11,6 @@ const city = (id: string): CityEditorial => ({
   about: "Contexto da cidade.",
 });
 
-
 const region: RegionEditorial = {
   scope: "trip",
   type: "RegionEditorial",
@@ -41,6 +40,13 @@ const narrative = (id: string): NarrativeBlock => ({
   reconfirmation: "Reconfirmar antes da viagem.",
 });
 
+function assertReadonlyCollectionContract(collections: ReturnType<typeof composeCityBaseEditorialCollections>) {
+  // @ts-expect-error presentation collections are immutable after composition
+  collections.city.push(city("mutated"));
+  // @ts-expect-error presentation collections are immutable after composition
+  collections.regions.push(region);
+}
+
 test("city base editorial collections group typed records and preserve source order", () => {
   const first = city("city-first");
   const second = city("city-second");
@@ -50,6 +56,11 @@ test("city base editorial collections group typed records and preserve source or
     region,
     second,
   ]);
+
+  // Compile-time contract assertion only; never execute the invalid mutations.
+  if (false) {
+    assertReadonlyCollectionContract(result);
+  }
 
   expect(result.city).toEqual([first, second]);
   expect(result.regions).toEqual([region]);

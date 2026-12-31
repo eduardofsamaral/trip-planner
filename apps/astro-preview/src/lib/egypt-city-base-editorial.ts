@@ -18,11 +18,11 @@ import { composeCityBaseEditorialCollections } from "./city-base-editorial-colle
 
 export interface EgyptCityBasePanel {
   cityEditorial?: Extract<EditorialRecord, { type: "CityEditorial" }>;
-  regions: RegionEditorial[];
+  regions: readonly RegionEditorial[];
   localTransport: ReturnType<typeof composeCityBaseLocalTransport>;
-  editorialItems: EditorialRecord[];
+  editorialItems: readonly EditorialRecord[];
   editorial: ReturnType<typeof composeCityBaseEditorialCollections>;
-  dayTrips: PublicationVisitGroup[];
+  dayTrips: readonly PublicationVisitGroup[];
 }
 
 /**
