@@ -247,7 +247,7 @@ test.describe("Morocco Astro preview", () => {
       { id: "marrakech", introduction: "Marrakech cresceu como centro político e comercial" },
       { id: "fez", introduction: "Fez foi fundada no início do período islâmico do Marrocos" },
       { id: "rabat", introduction: "Rabat se desenvolveu na foz do rio Bou Regreg" },
-      { id: "casablanca", introduction: "Casablanca cresceu como porto atlântico" },
+      { id: "casablanca", introduction: "Casablanca se expandiu como porto atlântico" },
     ];
 
     for (const city of expectedCities) {
