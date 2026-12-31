@@ -26,7 +26,7 @@ import TransportExecutionSection from "../../components/TransportExecutionSectio
 import ItineraryCircuitPanel from "../../components/ItineraryCircuitPanel/ItineraryCircuitPanel.astro";
 import ItineraryCircuitHeader from "../../components/ItineraryCircuitHeader/ItineraryCircuitHeader.astro";
 import SeasonalComparison from "../../components/SeasonalComparison/SeasonalComparison.astro";
-import type { RegionEditorial } from "../../../../../packages/domain/src/editorial-records.js";
+import type { EditorialRecord, RegionEditorial } from "../../../../../packages/domain/src/editorial-records.js";
 import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
 
@@ -36,7 +36,10 @@ const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places,
 const { bases, itineraryCircuits, dayTrips, transitConnections } =
   composeVisitGroupCollections(visitGroups);
 const passageStops = visitGroups.filter((item) => item.groupType === "passage_stop");
-const attractionItems = editorialItems.filter((item) => item.type === "AttractionEditorial");
+const attractionItems = editorialItems.filter(
+  (item): item is Extract<EditorialRecord, { type: "AttractionEditorial" }> =>
+    item.type === "AttractionEditorial",
+);
 const seasonalComparison = domainRecords.find((record) => record.type === "SeasonalComparison");
 const seasonalEvidenceIds = new Set(
   (Array.isArray(seasonalComparison?.periods) ? seasonalComparison.periods : []).flatMap(
