@@ -13,33 +13,12 @@ import {
   isExcursionAttraction,
   placeBelongsToBase,
 } from "./city-base-editorial-association.js";
+import { composeCityBaseLocalTransport } from "./city-base-local-transport.js";
 
 export interface EgyptCityBasePanel {
   cityEditorial?: Extract<EditorialRecord, { type: "CityEditorial" }>;
   regions: RegionEditorial[];
-  localTransport: Array<{
-    id: string;
-    mode: string;
-    status:
-      | "preferred"
-      | "reference"
-      | "alternative"
-      | "conditional"
-      | "unconfirmed"
-      | "not_recommended"
-      | "not_approved";
-    label: string;
-    whenToUse: string;
-    description: string;
-    duration?: string;
-    comfort?: string;
-    frequency?: string;
-    connectionRisk?: string;
-    limitations?: string;
-    cost?: string;
-    currency?: string;
-    costScope?: string;
-  }>;
+  localTransport: ReturnType<typeof composeCityBaseLocalTransport>;
   editorialItems: EditorialRecord[];
   dayTrips: PublicationVisitGroup[];
 }
@@ -82,49 +61,13 @@ export function composeEgyptCityBasePanel(
       ),
   );
 
-  const localTransportRecord = editorialItems.find(
-    (item): item is Extract<EditorialRecord, { type: "LocalTransportEditorial" }> =>
-      item.type === "LocalTransportEditorial" &&
-      editorialSubjectReferences(item).some(
-        (reference) => reference.type === "VisitGroup" && reference.id === base.id,
-      ),
+  const localTransport = composeCityBaseLocalTransport(
+    editorialItems.filter(
+      (item): item is Extract<EditorialRecord, { type: "LocalTransportEditorial" }> =>
+        item.type === "LocalTransportEditorial",
+    ),
+    base.id,
   );
-  const transportStatusRank: Record<string, number> = {
-    preferred: 0,
-    reference: 1,
-    alternative: 2,
-    conditional: 3,
-    unconfirmed: 4,
-    not_recommended: 5,
-    not_approved: 6,
-  };
-  const localTransport = [...(localTransportRecord?.options ?? [])]
-    .map((option, index) => ({ option, index }))
-    .sort(
-      (a, b) =>
-        (transportStatusRank[a.option.status] ?? 99) -
-          (transportStatusRank[b.option.status] ?? 99) || a.index - b.index,
-    )
-    .map(({ option }) => ({
-      id: option.id,
-      mode: option.mode,
-      status: option.status,
-      label: option.label,
-      whenToUse: option.when_to_use,
-      description: option.description,
-      ...(typeof option.duration === "string" ? { duration: option.duration } : {}),
-      ...(typeof option.comfort === "string" ? { comfort: option.comfort } : {}),
-      ...(typeof option.frequency === "string" ? { frequency: option.frequency } : {}),
-      ...(typeof option.connection_risk === "string"
-        ? { connectionRisk: option.connection_risk }
-        : {}),
-      ...(typeof option.limitations === "string" ? { limitations: option.limitations } : {}),
-      ...(typeof option.cost === "string" &&
-      typeof option.currency === "string" &&
-      typeof option.cost_scope === "string"
-        ? { cost: option.cost, currency: option.currency, costScope: option.cost_scope }
-        : {}),
-    }));
 
   const attractionItems = editorialItems.filter(
     (item): item is Extract<EditorialRecord, { type: "AttractionEditorial" }> =>
