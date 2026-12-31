@@ -739,6 +739,50 @@ A consulta atual da main (SHA `b8f7779c9e6d6e998a2493a827cbe39604893423161aaac2c
 **Conclusão:** a próxima implementação deve começar pela união discriminada dos registros editoriais e sua projeção tipada no PublicationDocument. A extração visual de CityBase vem depois; fazê-la antes perpetuaria a fragilidade atual em outra camada.
 
 
+## 23. Atualização do baseline após as PRs #669–#671 e estado da PR #672
+
+**Baseline da main consultado:** `b50096fd070c0063485656d1bc72d1fd50524dee56300033ba834849fe8c94e6` (após o merge da PR #671). Esta seção registra implementações já integradas; não deve ser interpretada como conclusão da auditoria completa.
+
+### 23.1 Trabalho já integrado
+
+- **PR #669 — compositor de cidade-base do Egito:** introduziu a composição editorial de CityBase do Egito, estabelecendo uma etapa explícita entre os registros editoriais e a apresentação.
+- **PR #670 — transporte local compartilhado:** extraiu `composeCityBaseLocalTransport` para reutilizar a projeção de transporte local entre Egito e Marrocos, removendo a duplicação correspondente no compositor do Egito.
+- **PR #671 — coleção editorial local canônica de Marrocos:** ampliou `CityBaseEditorialCollections` para incluir `regions`; `composeMoroccoCityBasePanelEditorial` passou a devolver uma coleção única já associada à cidade-base; `CityBase.astro` consome regiões por `editorial.regions`, sem prop paralela; a página de Marrocos entrega `base.editorial` diretamente, sem recompor coleções no call site.
+
+Essas entregas consolidam uma parte relevante da composição compartilhada. Não significam que os dois roteiros já usam integralmente o mesmo componente: Egito ainda não foi migrado para o `CityBase.astro` compartilhado. Também permanecem props genéricas no contrato do componente, incluindo coleções como `domainRecords`, `media` e `budgetItems`; isso deve ser tratado como lacuna de tipagem/apresentação, não como motivo para refazer o trabalho já integrado.
+
+### 23.2 Limites e decisões preservadas
+
+- Excursions continuam em view model próprio, fora da coleção `EditorialRecord`; não devem ser forçadas para dentro de EditorialRecord sem decisão de domínio que justifique essa mudança.
+- `FoodEditorial` permanece transversal enquanto não houver associação local comprovada com uma cidade-base.
+- As diferenças legítimas de conteúdo e contexto entre Egito e Marrocos devem ser preservadas.
+- A implementação do compositor de Egito e a coleção editorial de Marrocos não autorizam migração ampla nem alteração de dados, Publication Plans ou decisões de viagem.
+
+### 23.3 Fronteira runtime dos registros editoriais — PR #672
+
+A PR #672 (`architecture/editorial-record-runtime-boundary`) está aberta e **não integrada** no momento desta atualização. Ela não refaz o adapter CityBase. Seu escopo é a fronteira serializada do loader:
+
+- tornar `editorialSchemaByType` exaustivo em relação a `EditorialRecord["type"]`;
+- validar e converter registros editoriais em uma função localizada após validação Ajv;
+- acumular a coleção tipada durante a normalização, em vez de reconstruí-la ao final por filtro e cast;
+- testar identidade, discriminante, escopo e ordem nos dois pilotos;
+- atualizar testes de loader que ainda pressupunham caminhos absolutos nas wrappers específicas.
+
+A conversão ainda contém uma asserção localizada `as unknown as EditorialRecord` após a validação Ajv. Portanto, esta PR reduz a fragilidade da fronteira, mas não elimina toda coerção nem conclui a tipagem forte de todos os registros de domínio. Os resultados de CI devem ser avaliados no SHA atual da PR antes de qualquer conclusão.
+
+### 23.4 Estado revisado do gate arquitetural
+
+A inspeção da main no SHA acima confirma que etapas antes listadas como pendentes na seção 21 já foram implementadas em grande parte:
+
+1. A união discriminada `EditorialRecord` já existe.
+2. `DomainDataset.editorialRecords`, `PublicationPlanValidation.editorialItems` e `PublicationDocument.editorialItems` já usam `EditorialRecord[]`.
+3. O Publication Plan resolve registros editoriais por índice tipado e preserva seleção e ordem.
+4. A composição de publicação recebe e expõe a coleção editorial tipada.
+
+Assim, o gate da seção 21 deve ser lido com esta atualização: união discriminada e projeção tipada de publicação não são mais trabalho futuro. A lacuna em avaliação é a robustez da conversão serializado → domínio no loader (PR #672), seguida das lacunas remanescentes de view models/props estritas, migração do Egito para a composição compartilhada e validação de equivalência dos dois pilotos.
+
+**Próxima sequência recomendada:** concluir a revisão/CI da PR #672 sem mesclar automaticamente; depois atualizar a matriz de conformidade com evidências atuais de #669–#672 e continuar apenas nas lacunas ainda demonstradas. Não criar outro adapter CityBase em paralelo.
+
 ## 22. Vertical slice — fronteira runtime dos registros editoriais
 
 **Baseline consultado:** `main` no commit `b50096fd070c0063485656d1bc72d1fd50524dee56300033ba834849fe8c94e6`, após o merge da PR #671.
