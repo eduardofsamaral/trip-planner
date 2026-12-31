@@ -7,10 +7,7 @@ import type {
   PublicationPlace,
   PublicationVisitGroup,
 } from "../../../../packages/domain/src/publication-composition.js";
-import type {
-  EditorialDomainRecord,
-  FoodExperienceRecord,
-} from "./editorial-domain-adapters.js";
+import type { EditorialDomainRecord, FoodExperienceRecord } from "./editorial-domain-adapters.js";
 import {
   editorialSubjectReferences,
   isExcursionAttraction,
@@ -121,9 +118,7 @@ export function composeEgyptCityBasePanel(
       (record): record is FoodExperienceRecord => record.type === "FoodExperience",
     );
     const byReference = foodRef
-      ? foodRecords.find(
-          (record) => record.scope === foodRef.scope && record.id === foodRef.id,
-        )
+      ? foodRecords.find((record) => record.scope === foodRef.scope && record.id === foodRef.id)
       : undefined;
     const foodByName = foodRecords.filter((record) => record.name === item.title);
     const food = byReference ?? (foodByName.length === 1 ? foodByName[0] : undefined);
