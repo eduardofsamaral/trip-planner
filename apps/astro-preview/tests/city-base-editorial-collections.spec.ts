@@ -58,7 +58,8 @@ test("city base editorial collections group typed records and preserve source or
     second,
   ]);
 
-  assertReadonlyCollectionContract(result);\n  expect(result.city).toEqual([first, second]);
+  assertReadonlyCollectionContract(result);
+  expect(result.city).toEqual([first, second]);
   expect(result.regions).toEqual([region]);
   expect(result.attractions).toEqual([]);
   expect(result.gastronomy).toEqual([]);
