@@ -6,6 +6,7 @@ test("editorial groups follow Publication Plan sequence and deduplicate exact re
     { scope: "trip", type: "AttractionEditorial", id: "attraction-a", title: "Atração A" },
     { scope: "trip", type: "AttractionEditorial", id: "attraction-b", title: "Atração B" },
     { scope: "trip", type: "FoodEditorial", id: "food-a", title: "Comida A" },
+    { scope: "trip", type: "RestaurantEditorial", id: "restaurant-a", title: "Restaurante A" },
   ];
   const groups = composeEditorialGroups(
     [
@@ -16,6 +17,7 @@ test("editorial groups follow Publication Plan sequence and deduplicate exact re
         content_type: "FoodEditorial",
         units: [
           { reference: { scope: "trip", type: "FoodEditorial", id: "food-a" } },
+          { reference: { scope: "trip", type: "RestaurantEditorial", id: "restaurant-a" } },
           { reference: { scope: "trip", type: "FoodEditorial", id: "food-a" } },
         ],
       },
@@ -39,4 +41,5 @@ test("editorial groups follow Publication Plan sequence and deduplicate exact re
     ["attraction-a", "attraction-b"],
     ["food-a"],
   ]);
+  expect(groups.every((group) => group.entries.every((entry) => entry.type === group.type))).toBe(true);
 });
