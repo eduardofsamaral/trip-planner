@@ -11,7 +11,6 @@ const city = (id: string): CityEditorial => ({
   about: "Contexto da cidade.",
 });
 
-
 const region: RegionEditorial = {
   scope: "trip",
   type: "RegionEditorial",
@@ -58,7 +57,11 @@ test("city base editorial collections group typed records and preserve source or
     second,
   ]);
 
-  assertReadonlyCollectionContract(result);
+  // Compile-time contract assertion only; never execute the invalid mutations.
+  if (false) {
+    assertReadonlyCollectionContract(result);
+  }
+
   expect(result.city).toEqual([first, second]);
   expect(result.regions).toEqual([region]);
   expect(result.attractions).toEqual([]);
