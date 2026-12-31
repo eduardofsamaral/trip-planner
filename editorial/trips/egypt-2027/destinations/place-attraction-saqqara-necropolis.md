@@ -33,7 +33,8 @@ records:
       maximum: 4
       unit: hours
       scope: on_site
-    best_visit_window: Outubro–março, preferencialmente no início da manhã, para reduzir a exposição ao calor nas áreas externas.
+    best_visit_window: "Outubro–março"
+    best_visit_window_note: "Preferencialmente no início da manhã, para reduzir a exposição ao calor nas áreas externas."
     cost_refs:
       - scope: trip
         type: BudgetItem
