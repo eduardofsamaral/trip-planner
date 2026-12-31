@@ -136,6 +136,10 @@ export function composeAttractionIndicators(
     typeof item.best_visit_window === "string" && item.best_visit_window.trim()
       ? item.best_visit_window.trim()
       : undefined;
+  const bestVisitWindowNote =
+    typeof item.best_visit_window_note === "string" && item.best_visit_window_note.trim()
+      ? item.best_visit_window_note.trim()
+      : undefined;
   const costs = referencedCosts(item, budgetItems);
   const primaryCost = costs.find((budget) => formatPriceAmount(budget).length > 0);
   const additionalCosts = costs
@@ -184,6 +188,7 @@ export function composeAttractionIndicators(
             id: "best_time",
             label: "Quando visitar",
             value: bestVisitWindow,
+            note: bestVisitWindowNote,
             icon: "/trip-planner/assets/icons/sunrise.svg",
           },
         ]
