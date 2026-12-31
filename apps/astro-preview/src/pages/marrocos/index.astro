@@ -23,7 +23,7 @@ import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSumm
 import ItineraryCircuitHeader from "../../components/ItineraryCircuitHeader/ItineraryCircuitHeader.astro";
 import ItineraryCircuitPresentation from "../../components/ItineraryCircuitPresentation/ItineraryCircuitPresentation.astro";
 import CityBase from "../../components/CityBase/CityBase.astro";
-import type { RegionEditorial } from "../../../../../packages/domain/src/editorial-records.js";
+import type { EditorialRecord, RegionEditorial } from "../../../../../packages/domain/src/editorial-records.js";
 import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
 
@@ -101,7 +101,7 @@ const excursionCardItems = dayTrips.map((group) => {
     id: place.id,
     name: place.name,
     attractions: editorialItems.filter(
-      (item) =>
+      (item): item is Extract<EditorialRecord, { type: "AttractionEditorial" }> =>
         item.type === "AttractionEditorial" &&
         refsOf(item).some((ref) => ref.type === "Place" && ref.id === place.id) &&
         refsOf(item).some((ref) => ref.type === "Activity" && activityIds.includes(ref.id)),
