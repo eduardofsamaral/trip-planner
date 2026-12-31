@@ -1122,7 +1122,13 @@ const transportModeLabel = (value?: string) =>
                           places: base.places,
                           notes: base.notes,
                         }}
-                        editorial={composeCityBaseEditorialCollections(base.editorialItems)}
+                        editorial={
+                          composeCityBaseEditorialCollections([
+                            ...base.editorialItems,
+                            ...base.regions,
+                            ...base.localTransport,
+                          ])
+                        }
                         excursions={baseExcursions}
                         media={media as PublicationMedia[]}
                         budgetItems={budgetItems as DomainRecord[]}
