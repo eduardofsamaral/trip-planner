@@ -4,13 +4,13 @@ import type {
 } from "../../../../packages/domain/src/editorial-records.js";
 
 export interface CityBaseEditorialCollections {
-  city: Extract<EditorialRecord, { type: "CityEditorial" }>[];
-  attractions: Extract<EditorialRecord, { type: "AttractionEditorial" }>[];
-  gastronomy: Extract<EditorialRecord, { type: "FoodEditorial" }>[];
-  regions: RegionEditorial[];
-  restaurants: Extract<EditorialRecord, { type: "RestaurantEditorial" }>[];
-  accommodation: Extract<EditorialRecord, { type: "StayEditorial" }>[];
-  localTransport: Extract<EditorialRecord, { type: "LocalTransportEditorial" }>[];
+  city: readonly Extract<EditorialRecord, { type: "CityEditorial" }>[];
+  attractions: readonly Extract<EditorialRecord, { type: "AttractionEditorial" }>[];
+  gastronomy: readonly Extract<EditorialRecord, { type: "FoodEditorial" }>[];
+  regions: readonly RegionEditorial[];
+  restaurants: readonly Extract<EditorialRecord, { type: "RestaurantEditorial" }>[];
+  accommodation: readonly Extract<EditorialRecord, { type: "StayEditorial" }>[];
+  localTransport: readonly Extract<EditorialRecord, { type: "LocalTransportEditorial" }>[];
 }
 
 /**
