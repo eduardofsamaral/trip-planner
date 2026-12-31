@@ -4,7 +4,6 @@ import EditorialSections from "../../components/EditorialSections.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 import { composeVisitGroupCollections } from "../../lib/visit-group-collections.js";
-import { composeCityBaseEditorialCollections } from "../../lib/city-base-editorial-collections.js";
 import { composeMoroccoCityBasePanelEditorial } from "../../lib/morocco-city-base-editorial.js";
 import {
   editorialReferencesVisitGroup,
@@ -51,9 +50,7 @@ const cityBasePanels = bases.map((base, index) => {
   return {
     ...base,
     sequence: index + 1 + (circuit && index > 0 ? 1 : 0),
-    cityEditorial: editorial.city,
-    editorialItems: editorial.editorialItems,
-    regions: editorial.regions,
+    editorial: editorial.editorial,
   };
 });
 const basePlaceIds = new Set(bases.flatMap((base) => base.places.map((place) => place.id)));
@@ -555,8 +552,7 @@ const cultureSafetyTopics = domainRecords
                 >
                   <CityBase
                     base={base}
-                    editorial={composeCityBaseEditorialCollections(base.editorialItems)}
-                    regions={base.regions}
+                    editorial={base.editorial}
                     excursions={excursionCardItems.filter(
                       (item) => item.originId === base.places[0]?.id,
                     )}
