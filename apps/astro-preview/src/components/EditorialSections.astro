@@ -151,9 +151,7 @@ const detailEntries = (sections: object | undefined, excluded: readonly string[]
   );
 
 const lookupRecords = domainRecords;
-const typedBudgetItems = editorialDomainRecords(budgetItems).filter(
-  (record): record is BudgetItemRecord => record.type === "BudgetItem",
-);
+const typedBudgetItems = budgetItems;
 const sectionsFor = (item: EditorialRecord) => ("sections" in item ? item.sections : undefined);
 const classificationFor = (item: EditorialRecord) =>
   classification("classification" in item ? item.classification : undefined);
