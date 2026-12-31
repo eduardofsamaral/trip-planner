@@ -19,21 +19,20 @@ type CityBaseRecord = {
   sequence: number;
   overnightCount?: number;
   subtitle: string;
-  places: Array<{ id: string; name?: string }>;
+  places: readonly { id: string; name?: string }[];
 };
 
 interface Props {
   base: CityBaseRecord;
   editorial: CityBaseEditorialCollections;
-  excursions: ExcursionCardItem[];
+  excursions: readonly ExcursionCardItem[];
   domainRecords: readonly EditorialDomainRecord[];
   media: readonly PublicationMedia[];
   budgetItems: readonly BudgetItemRecord[];
   sections: readonly EditorialPublicationSection[];
 }
 
-const { base, editorial, excursions, domainRecords, media, budgetItems, sections } =
-  Astro.props as Props;
+const { base, editorial, excursions, domainRecords, media, budgetItems, sections } = Astro.props;
 
 const cityEditorial = editorial.city;
 const attractions = editorial.attractions;
