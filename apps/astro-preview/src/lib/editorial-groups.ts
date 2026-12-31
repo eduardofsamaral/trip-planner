@@ -1,4 +1,5 @@
 import type { EditorialRecord } from "../../../../packages/domain/src/editorial-records.js";
+import type { ReferenceScope } from "../../../../packages/domain/src/references.js";
 import type {
   PublicationReference,
   PublicationSection,
@@ -11,7 +12,7 @@ export type EditorialPublicationUnit = PublicationUnit;
 export type EditorialPublicationSection = PublicationSection;
 
 export interface EditorialRecordIdentity {
-  scope: string;
+  scope: ReferenceScope;
   type: EditorialRecord["type"];
   id: string;
 }
