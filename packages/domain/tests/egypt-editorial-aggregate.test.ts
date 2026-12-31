@@ -266,7 +266,9 @@ describe("Egypt typed editorial aggregate", () => {
     expect(loader).not.toContain("trips/egito.md");
     expect(loader).not.toContain("parseHybridSource");
     expect(loader).not.toContain("stageMarkedPublication");
-    expect(loader).toContain("data/trips/egito/publication.yaml");
+    expect(loader).toContain('dataDirectory: "data/trips/egito"');
+    const sharedLoader = read("apps/astro-preview/src/lib/trip-preview-loader.ts");
+    expect(sharedLoader).toContain('readRepositoryFile(dataPath("publication.yaml"))');
   });
 
   it("reports all five PUBLIC blocks as fully structured", () => {
