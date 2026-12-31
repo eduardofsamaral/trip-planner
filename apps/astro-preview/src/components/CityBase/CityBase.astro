@@ -141,7 +141,7 @@ const sectionFor = (id: string) => sections.filter((section) => section.id === i
         ariaLabel={`Bairros e regiões para hospedagem em ${base.title}`}
         regions={editorial.regions.map((region) => ({
           id: region.id,
-          name: "title" in region ? region.title : region.name,
+          name: region.title,
           role: region.role,
           area: region.area,
           profile: region.profile,
