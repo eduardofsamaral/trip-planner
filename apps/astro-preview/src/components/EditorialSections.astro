@@ -163,10 +163,10 @@ const typedBudgetItems = editorialDomainRecords(budgetItems).filter(
 );
 const sectionsFor = (item: EditorialRecord) => ("sections" in item ? asRecord(item.sections) : {});
 const classificationFor = (item: EditorialRecord) =>
-  "classification" in item ? classificationFor(item) : undefined;
+  "classification" in item ? classification(item.classification) : undefined;
 const attractionDetailsFor = (item: EditorialRecord): [string, unknown][] => [
   ...detailEntries(sectionsFor(item)),
-  ...(typeof item.best_visit_window === "string"
+  ...("best_visit_window" in item && typeof item.best_visit_window === "string"
     ? [["best_visit_window", item.best_visit_window] as [string, unknown]]
     : []),
 ];
@@ -190,7 +190,7 @@ const editorialComponents = {
               const index = priority.indexOf(String(value ?? ""));
               return index < 0 ? priority.length : index;
             };
-            return rank(a.classification) - rank(b.classification);
+            return rank("classification" in a ? a.classification : undefined) - rank("classification" in b ? b.classification : undefined);
           })
         : entries;
 
