@@ -87,6 +87,9 @@ test("keeps local transport ordered by status and filters unrelated records", ()
   expect(result.cityEditorial?.id).toBe("city-cairo");
   expect(result.regions.map((item) => item.id)).toEqual(["region-giza"]);
   expect(result.localTransport.map((item) => item.id)).toEqual(["preferred", "alternative"]);
+  expect(result.editorial.city.map((item) => item.id)).toEqual(["city-cairo"]);
+  expect(result.editorial.regions.map((item) => item.id)).toEqual(["region-giza"]);
+  expect(result.editorial.localTransport.map((item) => item.id)).toEqual(["transport-cairo"]);
   expect(result.localTransport[0]).toMatchObject({
     duration: "15–30 min",
     comfort: "Médio",
