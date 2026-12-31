@@ -14,12 +14,14 @@ import {
   placeBelongsToBase,
 } from "./city-base-editorial-association.js";
 import { composeCityBaseLocalTransport } from "./city-base-local-transport.js";
+import { composeCityBaseEditorialCollections } from "./city-base-editorial-collections.js";
 
 export interface EgyptCityBasePanel {
   cityEditorial?: Extract<EditorialRecord, { type: "CityEditorial" }>;
   regions: RegionEditorial[];
   localTransport: ReturnType<typeof composeCityBaseLocalTransport>;
   editorialItems: EditorialRecord[];
+  editorial: ReturnType<typeof composeCityBaseEditorialCollections>;
   dayTrips: PublicationVisitGroup[];
 }
 
@@ -142,11 +144,26 @@ export function composeEgyptCityBasePanel(
     });
   });
 
+  const associatedTransport = editorialItems.filter(
+    (item): item is Extract<EditorialRecord, { type: "LocalTransportEditorial" }> =>
+      item.type === "LocalTransportEditorial" &&
+      item.subject_refs.some(
+        (reference) => reference.type === "VisitGroup" && reference.id === base.id,
+      ),
+  );
+  const associatedEditorialItems = [...(city ? [city] : []), ...attractions, ...localDomainItems];
+  const editorial = composeCityBaseEditorialCollections([
+    ...associatedEditorialItems,
+    ...regions,
+    ...associatedTransport,
+  ]);
+
   return {
     ...(city ? { cityEditorial: city } : {}),
     regions,
     localTransport,
-    editorialItems: [...(city ? [city] : []), ...attractions, ...localDomainItems],
+    editorialItems: associatedEditorialItems,
+    editorial,
     dayTrips: dayTrips.filter((group) => group.parentGroupId === base.id),
   };
 }
