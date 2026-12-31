@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import type { CityEditorial, NarrativeBlock } from "../../../packages/domain/src/editorial-records.js";
+import type { CityEditorial, NarrativeBlock, RegionEditorial } from "../../../packages/domain/src/editorial-records.js";
 import { composeCityBaseEditorialCollections } from "../src/lib/city-base-editorial-collections.js";
 
 const city = (id: string): CityEditorial => ({
@@ -10,6 +10,23 @@ const city = (id: string): CityEditorial => ({
   subject_refs: [{ scope: "trip", type: "VisitGroup", id: "base-a" }],
   about: "Contexto da cidade.",
 });
+
+
+const region: RegionEditorial = {
+  scope: "trip",
+  type: "RegionEditorial",
+  id: "region-a",
+  title: "Centro",
+  subject_refs: [{ scope: "trip", type: "VisitGroup", id: "base-a" }],
+  area: "Centro",
+  profile: "Histórico",
+  summary: "Área central.",
+  role: "primary",
+  access: "A pé",
+  convenience: "Boa",
+  tradeoff: "Movimento",
+  evidence_refs: [],
+};
 
 const narrative = (id: string): NarrativeBlock => ({
   scope: "trip",
@@ -30,10 +47,12 @@ test("city base editorial collections group typed records and preserve source or
   const result = composeCityBaseEditorialCollections([
     first,
     narrative("narrative"),
+    region,
     second,
   ]);
 
   expect(result.city).toEqual([first, second]);
+  expect(result.regions).toEqual([region]);
   expect(result.attractions).toEqual([]);
   expect(result.gastronomy).toEqual([]);
   expect(result.restaurants).toEqual([]);
