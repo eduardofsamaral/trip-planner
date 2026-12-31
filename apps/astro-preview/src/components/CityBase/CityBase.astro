@@ -7,20 +7,8 @@ import { composeCityBaseLocalTransport } from "../../lib/city-base-local-transpo
 import type { CityBaseEditorialCollections } from "../../lib/city-base-editorial-collections.js";
 import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
-import type { EditorialRecord } from "../../../../../packages/domain/src/editorial-records.js";
+import type { ExcursionCardItem } from "../../lib/excursion-card-contract.js";
 import type { EditorialPublicationSection } from "../../lib/editorial-groups.js";
-
-type Excursion = {
-  id: string;
-  title: string;
-  origin: string;
-  originId: string;
-  destinations: Array<{ id: string; name: string; attractions: EditorialRecord[] }>;
-  durationLabel?: string;
-  transportLabel?: string;
-  summary?: string;
-  statusState?: "primary" | "optional" | "suggestion";
-};
 
 type CityBaseRecord = {
   id: string;
@@ -34,7 +22,7 @@ type CityBaseRecord = {
 interface Props {
   base: CityBaseRecord;
   editorial: CityBaseEditorialCollections;
-  excursions: Excursion[];
+  excursions: ExcursionCardItem[];
   domainRecords: readonly DomainRecord[];
   media: readonly PublicationMedia[];
   budgetItems: readonly DomainRecord[];
