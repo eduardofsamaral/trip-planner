@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.33
+**Versão:** 6.34
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -607,6 +607,21 @@ A unidade principal de navegação do roteiro é o **agrupamento de visita**. Ci
 - A navegação deve continuar compreensível em telas estreitas, sem truncar rótulos nem depender de hover.
 
 #### Cabeçalho compartilhado e dados específicos
+
+### Subtítulo do cabeçalho de cidade-base e narrativa “Sobre a cidade”
+
+O cabeçalho da cidade-base possui um campo próprio `VisitGroup.subtitle`, obrigatório e não vazio para toda cidade-base publicada. Esse texto é curto, complementar ao título e comunica o caráter/recorte turístico da base. Não é o resumo desenvolvido da cidade nem substitui `CityEditorial.about`.
+
+`CityEditorial.about` permanece como conteúdo narrativo independente, em um único parágrafo, apresentado na seção “Sobre a cidade”. Não copiar o subtítulo para `about`, não derivar um campo do outro e não usar `VisitGroup.notes` como substituto. `notes` continua disponível para observações de outros tipos de VisitGroup e não deve ser renomeado ou descartado em circuitos, bate-voltas, conexões ou paradas.
+
+A composição de publicação valida a presença de `subtitle` em todo `VisitGroup` com `group_type: base`, emitindo erro/issue de domínio quando ausente ou vazio. O componente compartilhado de cidade-base recebe o subtítulo como propriedade obrigatória e o renderiza no cabeçalho; páginas não devem introduzir fallback textual específico do destino. Egito e Marrocos usam o mesmo contrato. Circuitos itinerantes e agrupamentos regionais mantêm seus próprios campos e composição, sem receber semântica de cidade-base.
+
+Critérios de validação:
+- toda cidade-base publicada tem `subtitle` explícito e não vazio no dado canônico;
+- `CityBase` recebe e apresenta `subtitle` sem cast ou fallback editorial local;
+- `CityEditorial.about` continua presente e independente quando houver ficha de cidade;
+- `notes` de agrupamentos não-base é preservado;
+- testes verificam a estrutura compartilhada e a separação dos dois textos nos pilotos e em fixtures sintéticas.
 
 Cidade-base e circuito itinerante compartilham a mesma identidade de capítulo: número/posição no percurso, título, descrição/função e um metadado de permanência ou percurso. O padrão de cabeçalho é visualmente semelhante, mas não exige os mesmos campos.
 
