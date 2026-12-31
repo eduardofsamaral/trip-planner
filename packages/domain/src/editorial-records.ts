@@ -47,6 +47,7 @@ export interface AttractionEditorial extends EditorialRecordBase {
     scope: "on_site" | "door_to_door" | "full_experience";
   };
   best_visit_window?: string;
+  best_visit_window_note?: string;
   cost_refs?: TypedReference[];
 }
 

@@ -212,7 +212,13 @@
     },
     "best_visit_window": {
       "type": "string",
-      "minLength": 1
+      "minLength": 1,
+      "description": "Período ou momento objetivo recomendado; não incluir justificativa narrativa neste campo."
+    },
+    "best_visit_window_note": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Complemento subjetivo breve que explica a recomendação; renderizado em tipografia secundária."
     },
     "cost_refs": {
       "type": "array",

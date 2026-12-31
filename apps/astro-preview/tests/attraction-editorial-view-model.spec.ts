@@ -6,7 +6,8 @@ test("attraction indicators compose duration, hours, visit window and explicit t
     {
       typical_visit_duration: { minimum: 2, maximum: 3, unit: "hours", scope: "on_site" },
       sections: { opening_hours: "Diariamente a partir das 8h até fechamento às 17h, última entrada às 16h." },
-      best_visit_window: "Início da manhã",
+      best_visit_window: "Outubro–março",
+      best_visit_window_note: "Preferencialmente no início da manhã; evite as tardes mais quentes.",
       cost_refs: [{ scope: "trip", type: "BudgetItem", id: "ticket-1" }],
     },
     [
@@ -41,7 +42,8 @@ test("attraction indicators compose duration, hours, visit window and explicit t
     {
       id: "best_time",
       label: "Quando visitar",
-      value: "Início da manhã",
+      value: "Outubro–março",
+      note: "Preferencialmente no início da manhã; evite as tardes mais quentes.",
       icon: "/trip-planner/assets/icons/sunrise.svg",
     },
     {
@@ -50,6 +52,21 @@ test("attraction indicators compose duration, hours, visit window and explicit t
       value: "EGP 25 · geral",
       note: "Adulto estrangeiro · por pessoa",
       icon: "/trip-planner/assets/icons/ticket.svg",
+    },
+  ]);
+});
+
+test("attraction visit window omits the note when no complementary narrative exists", () => {
+  const indicators = composeAttractionIndicators({
+    best_visit_window: "Outubro–março",
+  });
+
+  expect(indicators).toEqual([
+    {
+      id: "best_time",
+      label: "Quando visitar",
+      value: "Outubro–março",
+      icon: "/trip-planner/assets/icons/sunrise.svg",
     },
   ]);
 });

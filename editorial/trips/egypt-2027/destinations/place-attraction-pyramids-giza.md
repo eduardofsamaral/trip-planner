@@ -39,7 +39,8 @@ records:
       maximum: 5
       unit: hours
       scope: on_site
-    best_visit_window: Na abertura, preferencialmente pela manhã cedo. Fevereiro–março tende a ser mais ameno que o verão.
+    best_visit_window: "Na abertura"
+    best_visit_window_note: "Preferencialmente pela manhã cedo. Fevereiro–março tende a ser mais ameno que o verão."
     cost_refs:
       - scope: trip
         type: BudgetItem

@@ -30,7 +30,8 @@ records:
       maximum: 3
       unit: hours
       scope: on_site
-    best_visit_window: Outubro–março, preferencialmente no início da manhã; tardes de abril a setembro são menos favoráveis.
+    best_visit_window: "Outubro–março"
+    best_visit_window_note: "Preferencialmente no início da manhã; tardes de abril a setembro são menos favoráveis."
     cost_refs:
       - scope: trip
         type: BudgetItem

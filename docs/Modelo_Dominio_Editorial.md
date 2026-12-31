@@ -20,7 +20,8 @@ Cada fato tem uma única fonte de verdade. Entidades de domínio guardam identid
 | Preços observados de restaurantes | `BudgetItem` + `RestaurantEditorial.price_refs` | Não armazenar faixa monetária em `sections.price_range` |
 | Preços observados | `BudgetItem` | Referenciar por `price_refs`, com moeda, escopo e evidência |
 | Duração típica da visita | `AttractionEditorial.typical_visit_duration` | Atributo estruturado fora de `sections`; distinto de `Activity.duration_minutes` |
-| Melhor janela de visita | `AttractionEditorial.best_visit_window` | Atributo fora de `sections` |
+| Melhor janela de visita | `AttractionEditorial.best_visit_window` | Atributo objetivo fora de `sections`; não concatenar justificativa narrativa |
+| Justificativa da janela de visita | `AttractionEditorial.best_visit_window_note` | Nota editorial complementar, exibida em hierarquia tipográfica secundária |
 | Contexto, experiência, cuidados e adequação | Registro editorial | Permanecem em `sections` quando narrativos |
 
 ## Contrato por família

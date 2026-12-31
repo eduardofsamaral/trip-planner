@@ -30,7 +30,8 @@ records:
       maximum: 1.5
       unit: hours
       scope: on_site
-    best_visit_window: "Chegar com ampla margem antes da última entrada; o fechamento publicado é mais cedo que o de Kom Ombo."
+    best_visit_window: "Durante a etapa Aswan–Luxor"
+    best_visit_window_note: "Chegar com ampla margem antes da última entrada; o fechamento publicado é mais cedo que o de Kom Ombo."
     cost_refs:
       - scope: trip
         type: BudgetItem
