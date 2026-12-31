@@ -3,7 +3,8 @@ import EditorialSections from "../EditorialSections.astro";
 import "./ExcursionCards.css";
 import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
-type PlaceGroup = { id: string; name: string; attractions: Record<string, any>[] };
+import type { EditorialRecord } from "../../../../../packages/domain/src/editorial-records.js";
+type PlaceGroup = { id: string; name: string; attractions: EditorialRecord[] };
 type Item = {
   id: string;
   title: string;

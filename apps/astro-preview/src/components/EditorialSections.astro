@@ -6,6 +6,7 @@ import Restaurant from "./Restaurant/Restaurant.astro";
 import StaySection from "./StaySection/StaySection.astro";
 import { composeEditorialGroups } from "../lib/editorial-groups.js";
 import type { DomainRecord } from "../../../../packages/domain/src/semantic-validation.js";
+import type { EditorialRecord } from "../../../../packages/domain/src/editorial-records.js";
 import type { PublicationMedia } from "../../../../packages/domain/src/publication-composition.js";
 import { composeFoodEditorialViewModel } from "../lib/food-editorial-view-model.js";
 import { composeRestaurantEditorialViewModel } from "../lib/restaurant-editorial-view-model.js";
@@ -13,7 +14,7 @@ import { composeStayEditorialViewModel } from "../lib/stay-editorial-view-model.
 import { editorialDomainRecords, type BudgetItemRecord } from "../lib/editorial-domain-adapters.js";
 
 interface Props {
-  items: Array<Record<string, any>>;
+  items: EditorialRecord[];
   domainRecords?: readonly DomainRecord[];
   media: readonly PublicationMedia[];
   budgetItems?: readonly DomainRecord[];
@@ -51,9 +52,11 @@ const asRecord = (value: unknown): Record<string, any> =>
     ? (value as Record<string, any>)
     : {};
 
-const mediaFor = (item: Record<string, any>) =>
-  (Array.isArray(item.media_refs) ? item.media_refs : [])
-    .map((reference: Record<string, any>) => media.find((asset) => asset.id === reference.id))
+const mediaFor = (item: EditorialRecord) =>
+  ("media_refs" in item && Array.isArray(item.media_refs) ? item.media_refs : [])
+    .map((reference: { id: string }) =>
+      media.find((asset: PublicationMedia) => asset.id === reference.id),
+    )
     .filter((asset): asset is PublicationMedia => Boolean(asset));
 
 const sectionTitles: Record<string, string> = {
@@ -160,9 +163,12 @@ const lookupRecords = editorialDomainRecords(domainRecords);
 const typedBudgetItems = editorialDomainRecords(budgetItems).filter(
   (record): record is BudgetItemRecord => record.type === "BudgetItem",
 );
-const attractionDetailsFor = (item: Record<string, any>): [string, unknown][] => [
-  ...detailEntries(asRecord(item.sections)),
-  ...(typeof item.best_visit_window === "string"
+const sectionsFor = (item: EditorialRecord) => ("sections" in item ? asRecord(item.sections) : {});
+const classificationFor = (item: EditorialRecord) =>
+  classification("classification" in item ? item.classification : undefined);
+const attractionDetailsFor = (item: EditorialRecord): [string, unknown][] => [
+  ...detailEntries(sectionsFor(item)),
+  ...("best_visit_window" in item && typeof item.best_visit_window === "string"
     ? [["best_visit_window", item.best_visit_window] as [string, unknown]]
     : []),
 ];
@@ -186,7 +192,10 @@ const editorialComponents = {
               const index = priority.indexOf(String(value ?? ""));
               return index < 0 ? priority.length : index;
             };
-            return rank(a.classification) - rank(b.classification);
+            return (
+              rank("classification" in a ? a.classification : undefined) -
+              rank("classification" in b ? b.classification : undefined)
+            );
           })
         : entries;
 
@@ -195,9 +204,9 @@ const editorialComponents = {
         const props = {
           item,
           images: mediaFor(item),
-          priority: classification(item.classification),
+          priority: classificationFor(item),
           summary: typeof item.summary === "string" ? item.summary : "",
-          details: detailEntries(asRecord(item.sections)),
+          details: detailEntries(sectionsFor(item)),
           titleFor,
           plainLines,
           detailEntries,
@@ -241,7 +250,7 @@ const editorialComponents = {
                   profile: foodView.profile,
                   mealPeriod: foodView.mealPeriod,
                   images: mediaFor(item),
-                  priority: classification(item.classification),
+                  priority: classificationFor(item),
                   summary: typeof item.summary === "string" ? item.summary : "",
                   details: foodView.details,
                   titleFor,
@@ -278,7 +287,7 @@ const editorialComponents = {
         return {
           item,
           images: mediaFor(item),
-          priority: classification(item.classification),
+          priority: classificationFor(item),
           summary: typeof item.summary === "string" ? item.summary : "",
           details: stayView.details,
           areaName: stayView.areaName,
@@ -320,7 +329,7 @@ const editorialComponents = {
             budgetItems: group.type === "AttractionEditorial" ? typedBudgetItems : undefined,
             areaName: restaurantView?.areaName,
             specialties: restaurantView?.specialties ?? [],
-            priority: classification(item.classification),
+            priority: classificationFor(item),
             summary: typeof item.summary === "string" ? item.summary : "",
             details:
               group.type === "AttractionEditorial"
@@ -328,8 +337,8 @@ const editorialComponents = {
                 : group.type === "RestaurantEditorial"
                   ? (restaurantView?.details ?? [])
                   : group.type === "StayEditorial"
-                    ? detailEntries(asRecord(item.sections), ["area_label"])
-                    : detailEntries(asRecord(item.sections)),
+                    ? detailEntries(sectionsFor(item), ["area_label"])
+                    : detailEntries(sectionsFor(item)),
             titleFor,
             plainLines,
             detailEntries,

@@ -3,6 +3,7 @@ import "./ItineraryCircuitPresentation.css";
 import EditorialSections from "../EditorialSections.astro";
 import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
+import type { EditorialRecord } from "../../../../../packages/domain/src/editorial-records.js";
 
 interface CircuitPlace {
   id: string;
@@ -14,7 +15,7 @@ interface Props {
   durationLabel?: string;
   places: CircuitPlace[];
   basePlaceIds: string[];
-  editorialItems: Array<Record<string, any>>;
+  editorialItems: EditorialRecord[];
   editorialPlaceIdsByStop: Record<string, string[]>;
   domainRecords: readonly DomainRecord[];
   media: readonly PublicationMedia[];
@@ -45,7 +46,7 @@ const routeStops = places.filter((place) => !baseIds.has(place.id));
 const editorialForPlace = (placeId: string) => {
   const associatedPlaceIds = new Set(editorialPlaceIdsByStop[placeId] ?? [placeId]);
   return editorialItems.filter((item) =>
-    (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
+    ("subject_refs" in item && Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
       (ref: { type?: string; id?: string }) =>
         ref.type === "Place" && associatedPlaceIds.has(ref.id ?? ""),
     ),
