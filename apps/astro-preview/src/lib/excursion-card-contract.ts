@@ -1,9 +1,9 @@
-import type { EditorialRecord } from "../../../../packages/domain/src/editorial-records.js";
+import type { AttractionEditorial } from "../../../../packages/domain/src/editorial-records.js";
 
 export interface ExcursionPlaceCard {
   id: string;
   name: string;
-  attractions: EditorialRecord[];
+  attractions: AttractionEditorial[];
 }
 
 export interface ExcursionCardItem {
