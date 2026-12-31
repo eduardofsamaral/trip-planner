@@ -265,10 +265,10 @@ test.describe("Morocco Astro preview", () => {
       await expect(cityEditorial.getByRole("heading", { name: "Chegada e circulação", exact: true })).toHaveCount(0);
       await expect(cityEditorial.getByRole("heading", { name: "Perfil da base", exact: true })).toHaveCount(0);
       const localTransport = panel.getByTestId("city-local-transport").getByTestId("transport-comparison");
-      await expect(localTransport).toHaveAttribute("data-presentation", "cards");
-      const localTransportCards = localTransport.getByTestId("transport-option-card");
-      await expect(localTransportCards.first()).toBeVisible();
-      expect(await localTransportCards.count()).toBeGreaterThan(0);
+      await expect(localTransport).toHaveAttribute("data-presentation", "table");
+      const localTransportRows = localTransport.locator("[data-transport-option]");
+      await expect(localTransportRows.first()).toBeVisible();
+      expect(await localTransportRows.count()).toBeGreaterThan(0);
       await expect(panel.getByTestId("city-local-transport")).toContainText("Transporte local");
       await expect(panel.getByTestId("city-base")).toHaveCount(1);
 
@@ -532,7 +532,7 @@ test.describe("Morocco Astro preview", () => {
     await expect(page.getByTestId("intercity-transport-card")).toHaveCount(2);
     await expect(page.getByTestId("intercity-transport-card").nth(0)).toContainText("Fez → Rabat");
     await expect(page.getByTestId("intercity-transport-card").nth(1)).toContainText("Rabat → Casablanca");
-    await expect(page.locator("#city-base-panel-marrakech").getByTestId("transport-option-card")).toHaveCount(3);
+    await expect(page.locator("#city-base-panel-marrakech").locator("[data-transport-option]")).toHaveCount(3);
     await expect(page.locator("#city-base-panel-fez").getByTestId("transport-option-card")).toHaveCount(3);
     await expect(page.locator("#city-base-panel-rabat").getByTestId("transport-option-card")).toHaveCount(3);
     await expect(page.locator("#city-base-panel-casablanca").getByTestId("transport-option-card")).toHaveCount(3);
