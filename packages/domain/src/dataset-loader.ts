@@ -58,7 +58,7 @@ function parseEditorialRecord(
   validators: Map<string, ValidateFunction>,
   issues: DomainIssue[],
 ): EditorialRecord | undefined {
-  if (!isEditorialRecordType(record.type)) return undefined;
+  if (typeof record.type !== "string" || !isEditorialRecordType(record.type)) return undefined;
   const schemaId = editorialSchemaByType[record.type];
   if (!validateWithSchema(record, validators.get(schemaId), path, issues)) return undefined;
   return { ...record, scope: "trip" } as unknown as EditorialRecord;
@@ -79,7 +79,7 @@ function normalizeRecords(value: unknown, scope: "shared" | "trip", path: string
       return [];
     }
     const normalized = { ...record, scope };
-    if (scope === "trip" && isEditorialRecordType(record.type)) {
+    if (scope === "trip" && typeof record.type === "string" && isEditorialRecordType(record.type)) {
       const editorial = parseEditorialRecord(record, path + ".records[" + index + "]", validators, issues);
       if (!editorial) return [];
       editorialRecords.push(editorial);
@@ -111,7 +111,7 @@ function normalizeEditorialMarkdown(source: string, tripId: unknown, path: strin
       return [];
     }
     const normalized = { ...record, scope: "trip" };
-    if (isEditorialRecordType(record.type)) {
+    if (typeof record.type === "string" && isEditorialRecordType(record.type)) {
       const editorial = parseEditorialRecord(record, path + ".records[" + index + "]", validators, issues);
       if (!editorial) return [];
       editorialRecords.push(editorial);
