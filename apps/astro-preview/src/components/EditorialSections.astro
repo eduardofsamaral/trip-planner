@@ -8,7 +8,7 @@ import {
   composeEditorialGroups,
   type EditorialPublicationSection,
 } from "../lib/editorial-groups.js";
-import type { DomainRecord } from "../../../../packages/domain/src/semantic-validation.js";
+import type { EditorialDomainRecord, BudgetItemRecord } from "../lib/editorial-domain-adapters.js";
 import type {
   EditorialRecord,
   FoodEditorial,
@@ -19,13 +19,12 @@ import type { PublicationMedia } from "../../../../packages/domain/src/publicati
 import { composeFoodEditorialViewModel } from "../lib/food-editorial-view-model.js";
 import { composeRestaurantEditorialViewModel } from "../lib/restaurant-editorial-view-model.js";
 import { composeStayEditorialViewModel } from "../lib/stay-editorial-view-model.js";
-import { editorialDomainRecords, type BudgetItemRecord } from "../lib/editorial-domain-adapters.js";
 
 interface Props {
   items: EditorialRecord[];
-  domainRecords?: readonly DomainRecord[];
+  domainRecords: readonly EditorialDomainRecord[];
   media: readonly PublicationMedia[];
-  budgetItems?: readonly DomainRecord[];
+  budgetItems: readonly BudgetItemRecord[];
   compactCityHeader?: boolean;
   cityExcludedSections?: string[];
   sections: readonly EditorialPublicationSection[];
@@ -33,9 +32,9 @@ interface Props {
 
 const {
   items,
-  domainRecords = [],
+  domainRecords,
   media,
-  budgetItems = [],
+  budgetItems,
   sections,
   compactCityHeader = false,
   cityExcludedSections = [],
@@ -150,10 +149,8 @@ const detailEntries = (sections: object | undefined, excluded: readonly string[]
     ([key, value]) => !excluded.includes(key) && plainLines(value).length > 0,
   );
 
-const lookupRecords = editorialDomainRecords(domainRecords);
-const typedBudgetItems = editorialDomainRecords(budgetItems).filter(
-  (record): record is BudgetItemRecord => record.type === "BudgetItem",
-);
+const lookupRecords = domainRecords;
+const typedBudgetItems = budgetItems;
 const sectionsFor = (item: EditorialRecord) => ("sections" in item ? item.sections : undefined);
 const classificationFor = (item: EditorialRecord) =>
   classification("classification" in item ? item.classification : undefined);

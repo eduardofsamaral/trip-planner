@@ -5,7 +5,10 @@ import ExcursionCards from "../ExcursionCards/ExcursionCards.astro";
 import TransportComparison from "../TransportComparison/TransportComparison.astro";
 import { composeCityBaseLocalTransport } from "../../lib/city-base-local-transport.js";
 import type { CityBaseEditorialCollections } from "../../lib/city-base-editorial-collections.js";
-import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
+import type {
+  EditorialDomainRecord,
+  BudgetItemRecord,
+} from "../../lib/editorial-domain-adapters.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
 import type { ExcursionCardItem } from "../../lib/excursion-card-contract.js";
 import type { EditorialPublicationSection } from "../../lib/editorial-groups.js";
@@ -23,9 +26,9 @@ interface Props {
   base: CityBaseRecord;
   editorial: CityBaseEditorialCollections;
   excursions: ExcursionCardItem[];
-  domainRecords: readonly DomainRecord[];
+  domainRecords: readonly EditorialDomainRecord[];
   media: readonly PublicationMedia[];
-  budgetItems: readonly DomainRecord[];
+  budgetItems: readonly BudgetItemRecord[];
   sections: readonly EditorialPublicationSection[];
 }
 

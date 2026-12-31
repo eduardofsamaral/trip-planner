@@ -32,6 +32,10 @@ import type {
 } from "../../../../../packages/domain/src/editorial-records.js";
 import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
+import {
+  editorialDomainRecords,
+  type BudgetItemRecord,
+} from "../../lib/editorial-domain-adapters.js";
 
 const { document, publicationPlan, domainRecords } = loadEgyptPreview();
 const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places, budgetItems } =
@@ -39,6 +43,10 @@ const { trip, visitGroups, routeStages, dayPlans, editorialItems, media, places,
 const { bases, itineraryCircuits, dayTrips, transitConnections } =
   composeVisitGroupCollections(visitGroups);
 const passageStops = visitGroups.filter((item) => item.groupType === "passage_stop");
+const typedDomainRecords = editorialDomainRecords(domainRecords);
+const typedBudgetItems = editorialDomainRecords(budgetItems).filter(
+  (record): record is BudgetItemRecord => record.type === "BudgetItem",
+);
 const attractionItems = editorialItems.filter(
   (item): item is Extract<EditorialRecord, { type: "AttractionEditorial" }> =>
     item.type === "AttractionEditorial",
@@ -1130,8 +1138,8 @@ const transportModeLabel = (value?: string) =>
                         editorial={base.editorial}
                         excursions={baseExcursions}
                         media={media as PublicationMedia[]}
-                        budgetItems={budgetItems as DomainRecord[]}
-                        domainRecords={domainRecords}
+                        budgetItems={typedBudgetItems}
+                        domainRecords={typedDomainRecords}
                         sections={publicationPlan.sections}
                       />
                     </section>

@@ -87,7 +87,7 @@ function shortTicketType(label: unknown): string {
   return "";
 }
 
-function referencedCosts(item: DataRecord, budgetItems: DataRecord[]): DataRecord[] {
+function referencedCosts(item: DataRecord, budgetItems: readonly DataRecord[]): DataRecord[] {
   const itemPlaceRefs = Array.isArray(item.subject_refs)
     ? item.subject_refs.filter((reference: DataRecord) => reference.type === "Place")
     : [];
@@ -119,7 +119,7 @@ function referencedCosts(item: DataRecord, budgetItems: DataRecord[]): DataRecor
 
 export function composeAttractionIndicators(
   item: DataRecord,
-  budgetItems: DataRecord[] = [],
+  budgetItems: readonly DataRecord[] = [],
 ): AttractionIndicatorViewModel[] {
   const sections = item.sections ?? {};
   const duration = item.typical_visit_duration;

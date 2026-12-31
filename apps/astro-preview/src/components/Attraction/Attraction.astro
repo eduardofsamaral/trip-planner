@@ -14,7 +14,7 @@ interface Props {
   titleTag?: "h4" | "h5";
   titleFor: (key: string) => string;
   plainLines: (value: unknown) => string[];
-  budgetItems?: Record<string, any>[];
+  budgetItems?: readonly Record<string, any>[];
 }
 
 const {

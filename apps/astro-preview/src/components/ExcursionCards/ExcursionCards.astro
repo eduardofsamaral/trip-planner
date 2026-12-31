@@ -1,16 +1,19 @@
 ---
 import EditorialSections from "../EditorialSections.astro";
 import "./ExcursionCards.css";
-import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
+import type {
+  EditorialDomainRecord,
+  BudgetItemRecord,
+} from "../../lib/editorial-domain-adapters.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
 import type { ExcursionCardItem } from "../../lib/excursion-card-contract.js";
 import type { EditorialPublicationSection } from "../../lib/editorial-groups.js";
 interface Props {
   items: ExcursionCardItem[];
   media: readonly PublicationMedia[];
-  budgetItems: readonly DomainRecord[];
+  budgetItems: readonly BudgetItemRecord[];
   sections: readonly EditorialPublicationSection[];
-  domainRecords: readonly DomainRecord[];
+  domainRecords: readonly EditorialDomainRecord[];
   title?: string;
   label?: string;
 }
