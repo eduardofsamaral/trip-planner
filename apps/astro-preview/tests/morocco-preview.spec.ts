@@ -533,9 +533,9 @@ test.describe("Morocco Astro preview", () => {
     await expect(page.getByTestId("intercity-transport-card").nth(0)).toContainText("Fez → Rabat");
     await expect(page.getByTestId("intercity-transport-card").nth(1)).toContainText("Rabat → Casablanca");
     await expect(page.locator("#city-base-panel-marrakech").locator("[data-transport-option]")).toHaveCount(3);
-    await expect(page.locator("#city-base-panel-fez").getByTestId("transport-option-card")).toHaveCount(3);
-    await expect(page.locator("#city-base-panel-rabat").getByTestId("transport-option-card")).toHaveCount(3);
-    await expect(page.locator("#city-base-panel-casablanca").getByTestId("transport-option-card")).toHaveCount(3);
+    await expect(page.locator("#city-base-panel-fez").locator("[data-transport-option]")).toHaveCount(3);
+    await expect(page.locator("#city-base-panel-rabat").locator("[data-transport-option]")).toHaveCount(3);
+    await expect(page.locator("#city-base-panel-casablanca").locator("[data-transport-option]")).toHaveCount(3);
     await expect(page.locator('[data-template-section="sources"] a')).toHaveCount(6);
     await expect(page.locator('.emergency-contact-card').filter({ hasText: '190' })).toBeVisible();
     await expect(page.locator('.emergency-contact-card').filter({ hasText: '150' })).toBeVisible();
