@@ -93,7 +93,14 @@ function referencedCosts(item: DataRecord, budgetItems: DataRecord[]): DataRecor
     : [];
   const explicitCosts = Array.isArray(item.cost_refs)
     ? item.cost_refs
-        .map((reference: DataRecord) => budgetItems.find((budget) => budget.id === reference.id))
+        .map((reference: DataRecord) =>
+          budgetItems.find(
+            (budget) =>
+              budget.scope === reference.scope &&
+              budget.type === reference.type &&
+              budget.id === reference.id,
+          ),
+        )
         .filter((budget): budget is DataRecord => Boolean(budget))
     : [];
   const relatedPlaceCosts = budgetItems.filter((budget) => {
@@ -103,8 +110,8 @@ function referencedCosts(item: DataRecord, budgetItems: DataRecord[]): DataRecor
       relatedEntity?.type === "Place" &&
       itemPlaceRefs.some(
         (reference: DataRecord) =>
-          reference.id === relatedEntity.id &&
-          (!reference.scope || !relatedEntity.scope || reference.scope === relatedEntity.scope),
+          reference.scope === relatedEntity.scope &&
+          reference.id === relatedEntity.id,
       )
     );
   });
