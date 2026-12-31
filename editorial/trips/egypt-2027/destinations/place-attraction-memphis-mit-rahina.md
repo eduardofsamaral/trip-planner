@@ -30,7 +30,8 @@ records:
       maximum: 1.25
       unit: hours
       scope: on_site
-    best_visit_window: Visita possível durante todo o ano; pela exposição ao ar livre, prefira o início da manhã e confirme o horário sazonal vigente.
+    best_visit_window: "Todo o ano"
+    best_visit_window_note: "Pela exposição ao ar livre, prefira o início da manhã e confirme o horário sazonal vigente."
     cost_refs:
       - scope: trip
         type: BudgetItem

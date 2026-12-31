@@ -6,7 +6,7 @@ permalink: /metodo/apresentacao-editorial/
 
 # Skill — Apresentação Editorial de Roteiros
 
-**Versão:** 6.32
+**Versão:** 6.33
 
 ## Diretriz de migração para a publicação estruturada
 
@@ -1275,6 +1275,7 @@ Os componentes mantêm identidades próprias e pesos visuais distintos. Esta reg
 - Informar caminhada, escadas, inclinações, tipo de piso, exposição climática e acessibilidade na nota do indicador ou nas informações complementares. Não usar avaliação genérica sem base; quando a intensidade não puder ser estimada, preferir descrição objetiva do percurso.
 - Não repetir no disclosure o valor e a nota já apresentados no indicador. Detalhes adicionais sobre percurso, barreiras e acessibilidade podem permanecer nas subseções quando acrescentarem contexto relevante.
 - Distinguir duração da visita, horário de funcionamento e janela sazonal. Não usar ícones visualmente equivalentes para conceitos diferentes.
+- **Quando visitar:** apresentar `best_visit_window` como valor principal, curto e objetivo (período sazonal ou momento recomendado). Quando houver justificativa, nuance ou orientação subjetiva, armazená-la separadamente em `best_visit_window_note` e apresentá-la como nota complementar em tipografia menor. Não concatenar período e narrativa no valor principal, não inferir um período a partir de texto livre e não inventar período quando a fonte não o sustentar. Se o registro ainda não tiver complemento, exibir apenas o valor objetivo; registros com narrativa sem período objetivo devem ser revisados na fonte editorial, não resolvidos por heurística no renderer.
 - Links de operação devem ser identificados com precisão: “Site oficial”, “Ingressos oficiais” ou “Visitação oficial”. Não chamar agregador, diretório ou OTA de fonte oficial.
 
 ### Gastronomia — pratos e bebidas compactos

@@ -1,68 +1,41 @@
+import type { StayEditorial } from "../../../../packages/domain/src/editorial-records.js";
 import {
   resolveDomainRecord,
   resolveRelatedDomainRecord,
-  subjectReferencesFor,
-  type EditorialLookupRecord,
+  type EditorialDomainRecord,
 } from "./editorial-domain-adapters.js";
 
 export interface StayEditorialViewModel {
   areaName?: string;
+  resolution: "resolved" | "missing" | "ambiguous" | "type-mismatch";
   details: [string, unknown][];
 }
-
-function asRecord(value: unknown): Record<string, unknown> {
-  return typeof value === "object" && value !== null && !Array.isArray(value)
-    ? (value as Record<string, unknown>)
-    : {};
-}
-
 function hasEditorialValue(value: unknown): boolean {
   if (typeof value === "string") return Boolean(value.trim());
-  if (Array.isArray(value)) {
+  if (Array.isArray(value))
     return value.some((entry) => typeof entry === "string" && Boolean(entry.trim()));
-  }
-  if (value && typeof value === "object") {
-    return Object.entries(value as Record<string, unknown>).some(
-      ([key, entry]) =>
-        !key.endsWith("_refs") && typeof entry === "string" && Boolean(entry.trim()),
-    );
-  }
   return false;
 }
-
-function resolveStayAreaName(
-  item: EditorialLookupRecord,
-  records: readonly EditorialLookupRecord[],
-): string | undefined {
-  const stay = resolveRelatedDomainRecord(item, "Stay", records);
-  const stayArea = stay?.area ? resolveDomainRecord(stay.area, records) : undefined;
-  if (typeof stayArea?.name === "string" && stayArea.name.trim()) return stayArea.name;
-
-  return undefined;
-}
-
 export function composeStayEditorialViewModel(
-  item: EditorialLookupRecord,
-  records: readonly EditorialLookupRecord[],
+  item: StayEditorial,
+  records: readonly EditorialDomainRecord[],
 ): StayEditorialViewModel {
-  const sections = asRecord(item.sections);
+  const stayResolution = resolveRelatedDomainRecord(item, "Stay", records);
+  const stay = stayResolution.status === "resolved" ? stayResolution.record : undefined;
+  const sections = item.sections ?? {};
   const details = Object.entries(sections).filter(
     ([key, value]) => key !== "area_label" && hasEditorialValue(value),
   );
-
-  const canonicalArea = resolveStayAreaName(item, records);
-  const editorialArea = sections.area_label;
-  const stay = resolveRelatedDomainRecord(item, "Stay", records);
+  const areaReference = stay?.area;
+  const area = areaReference ? resolveDomainRecord(areaReference, "Place", records) : undefined;
   const placeReference =
-    stay?.place ?? subjectReferencesFor(item).find((reference) => reference.type === "Place");
-  const place = placeReference ? resolveDomainRecord(placeReference, records) : undefined;
-  const placeName = typeof place?.name === "string" && place.name.trim() ? place.name : undefined;
+    stay?.place ?? item.subject_refs.find((reference) => reference.type === "Place");
+  const place = placeReference ? resolveDomainRecord(placeReference, "Place", records) : undefined;
+  const canonicalArea = area?.status === "resolved" ? area.record.name : undefined;
+  const placeName = place?.status === "resolved" ? place.record.name : undefined;
   return {
-    areaName:
-      canonicalArea ??
-      (typeof editorialArea === "string" && editorialArea.trim()
-        ? editorialArea.trim()
-        : placeName),
+    areaName: canonicalArea ?? (sections.area_label?.trim() || placeName),
+    resolution: stayResolution.status,
     details,
   };
 }

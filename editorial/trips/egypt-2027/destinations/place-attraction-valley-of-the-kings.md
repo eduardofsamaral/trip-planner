@@ -36,7 +36,8 @@ records:
       maximum: 5
       unit: hours
       scope: on_site
-    best_visit_window: Outubro–março, com saída cedo; abril avançado e verão são menos confortáveis.
+    best_visit_window: "Outubro–março"
+    best_visit_window_note: "Saída cedo; abril avançado e verão são menos confortáveis."
     cost_refs:
       - scope: trip
         type: BudgetItem

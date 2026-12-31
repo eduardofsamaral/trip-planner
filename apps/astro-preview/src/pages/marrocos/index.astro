@@ -24,6 +24,8 @@ import ItineraryCircuitHeader from "../../components/ItineraryCircuitHeader/Itin
 import ItineraryCircuitPresentation from "../../components/ItineraryCircuitPresentation/ItineraryCircuitPresentation.astro";
 import CityBase from "../../components/CityBase/CityBase.astro";
 import type { RegionEditorial } from "../../../../../packages/domain/src/editorial-records.js";
+import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
+import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
 const {
@@ -557,8 +559,8 @@ const cultureSafetyTopics = domainRecords
                       (item) => item.originId === base.places[0]?.id,
                     )}
                     domainRecords={domainRecords}
-                    media={media as Array<Record<string, any>>}
-                    budgetItems={budgetItems as Array<Record<string, any>>}
+                    media={media as PublicationMedia[]}
+                    budgetItems={budgetItems as DomainRecord[]}
                     sections={publicationPlan.sections}
                   />
                 </section>
@@ -587,8 +589,8 @@ const cultureSafetyTopics = domainRecords
                       editorialPlaceIdsByStop={circuitEditorialPlaceIdsByStop}
                       editorialItems={circuitEditorialItems}
                       domainRecords={domainRecords}
-                      media={media as Array<Record<string, any>>}
-                      budgetItems={budgetItems as Array<Record<string, any>>}
+                      media={media as PublicationMedia[]}
+                      budgetItems={budgetItems as DomainRecord[]}
                       sections={publicationPlan.sections}
                     />
                   </section>
@@ -615,8 +617,8 @@ const cultureSafetyTopics = domainRecords
           <EditorialSections
             items={foodEditorialItems}
             domainRecords={domainRecords}
-            media={media as Array<Record<string, any>>}
-            budgetItems={budgetItems as Array<Record<string, any>>}
+            media={media as PublicationMedia[]}
+            budgetItems={budgetItems as DomainRecord[]}
             sections={publicationPlan.sections.filter((section) => section.id === "gastronomy")}
           />
         </section>

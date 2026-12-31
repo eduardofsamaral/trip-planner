@@ -6,11 +6,14 @@ test("attraction indicators compose duration, hours, visit window and explicit t
     {
       typical_visit_duration: { minimum: 2, maximum: 3, unit: "hours", scope: "on_site" },
       sections: { opening_hours: "Diariamente a partir das 8h até fechamento às 17h, última entrada às 16h." },
-      best_visit_window: "Início da manhã",
+      best_visit_window: "Outubro–março",
+      best_visit_window_note: "Preferencialmente no início da manhã; evite as tardes mais quentes.",
       cost_refs: [{ scope: "trip", type: "BudgetItem", id: "ticket-1" }],
     },
     [
       {
+        scope: "trip",
+        type: "BudgetItem",
         id: "ticket-1",
         amount_min: 25,
         amount_max: 25,
@@ -39,7 +42,8 @@ test("attraction indicators compose duration, hours, visit window and explicit t
     {
       id: "best_time",
       label: "Quando visitar",
-      value: "Início da manhã",
+      value: "Outubro–março",
+      note: "Preferencialmente no início da manhã; evite as tardes mais quentes.",
       icon: "/trip-planner/assets/icons/sunrise.svg",
     },
     {
@@ -52,6 +56,21 @@ test("attraction indicators compose duration, hours, visit window and explicit t
   ]);
 });
 
+test("attraction visit window omits the note when no complementary narrative exists", () => {
+  const indicators = composeAttractionIndicators({
+    best_visit_window: "Outubro–março",
+  });
+
+  expect(indicators).toEqual([
+    {
+      id: "best_time",
+      label: "Quando visitar",
+      value: "Outubro–março",
+      icon: "/trip-planner/assets/icons/sunrise.svg",
+    },
+  ]);
+});
+
 test("attraction indicators fall back to related Place admission costs when explicit costs are absent", () => {
   const indicators = composeAttractionIndicators(
     {
@@ -59,6 +78,8 @@ test("attraction indicators fall back to related Place admission costs when expl
     },
     [
       {
+        scope: "trip",
+        type: "BudgetItem",
         id: "giza-ticket",
         category: "attraction_admission",
         related_entity: { scope: "trip", type: "Place", id: "giza" },
@@ -89,4 +110,27 @@ test("attraction indicators omit incomplete values instead of inventing them", (
       sections: {},
     }),
   ).toEqual([]);
+});
+
+test("attraction cost references do not resolve an item with the same id in another scope", () => {
+  const indicators = composeAttractionIndicators(
+    {
+      cost_refs: [{ scope: "trip", type: "BudgetItem", id: "ticket-1" }],
+    },
+    [
+      {
+        scope: "shared",
+        type: "BudgetItem",
+        id: "ticket-1",
+        amount_min: 25,
+        amount_max: 25,
+        currency: "EGP",
+        cost_scope: "per_person",
+        certainty: "fact",
+        label: "Entrada geral",
+      },
+    ],
+  );
+
+  expect(indicators).toEqual([]);
 });

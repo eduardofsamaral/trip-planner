@@ -1,4 +1,5 @@
 ---
+import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
 import ComparisonCard from "../ComparisonCard/ComparisonCard.astro";
 import InfoSection from "../InfoSection/InfoSection.astro";
 import ClassificationBadge from "../ClassificationBadge/ClassificationBadge.astro";
@@ -6,7 +7,7 @@ import "./Stay.css";
 
 interface Props {
   item: Record<string, any>;
-  images: Record<string, any>[];
+  images: PublicationMedia[];
   priority?: Record<string, any>;
   summary: string;
   details: [string, unknown][];

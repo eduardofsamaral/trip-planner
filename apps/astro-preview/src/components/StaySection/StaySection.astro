@@ -1,11 +1,12 @@
 ---
+import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
 import Stay from "../Stay/Stay.astro";
 import SectionHeading from "../SectionHeading/SectionHeading.astro";
 import "./StaySection.css";
 
 interface StayEntry {
   item: Record<string, any>;
-  images: Record<string, any>[];
+  images: PublicationMedia[];
   priority?: Record<string, any>;
   summary: string;
   details: [string, unknown][];

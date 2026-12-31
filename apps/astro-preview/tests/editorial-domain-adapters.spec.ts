@@ -1,67 +1,28 @@
 import { expect, test } from "@playwright/test";
-import {
-  resolveAreaName,
-  resolveDomainRecord,
-  resolveFoodExperience,
-  resolveRelatedDomainRecord,
-  subjectReferencesFor,
-  type EditorialLookupRecord,
-} from "../src/lib/editorial-domain-adapters.js";
+import { resolveAreaName, resolveDomainRecord, resolveFoodExperience, resolveRelatedDomainRecord, type EditorialDomainRecord } from "../src/lib/editorial-domain-adapters.js";
+import type { FoodEditorial, RestaurantEditorial } from "../../../packages/domain/src/editorial-records.js";
 
-test("editorial adapters resolve domain relationships by typed references", () => {
-  const records: EditorialLookupRecord[] = [
-    { scope: "trip", type: "FoodExperience", id: "food-1", name: "Cuscuz", category: "dish" },
-    { scope: "trip", type: "Restaurant", id: "restaurant-1", name: "Mercado", area: { scope: "trip", type: "Place", id: "area-1" } },
-    { scope: "trip", type: "Place", id: "area-1", name: "Centro" },
-  ];
-  const item: EditorialLookupRecord = {
-    scope: "trip",
-    type: "FoodEditorial",
-    id: "editorial-food-1",
-    title: "Cuscuz",
-    subject_refs: [{ scope: "trip", type: "FoodExperience", id: "food-1" }],
-  };
+const food: EditorialDomainRecord = { scope: "trip", type: "FoodExperience", id: "food-1", name: "Cuscuz", category: "dish" };
+const restaurant: EditorialDomainRecord = { scope: "trip", type: "Restaurant", id: "restaurant-1", name: "Mercado", place: { scope: "trip", type: "Place", id: "area-1" }, area: { scope: "trip", type: "Place", id: "area-1" } };
+const area: EditorialDomainRecord = { scope: "trip", type: "Place", id: "area-1", name: "Centro", place_type: "district" };
+const foodEditorial: FoodEditorial = { scope: "trip", type: "FoodEditorial", id: "editorial-food-1", title: "Cuscuz", subject_refs: [{ scope: "trip", type: "FoodExperience", id: "food-1" }] };
+const restaurantEditorial: RestaurantEditorial = { scope: "trip", type: "RestaurantEditorial", id: "editorial-restaurant-1", title: "Mercado", subject_refs: [{ scope: "trip", type: "Restaurant", id: "restaurant-1" }] };
 
-  expect(subjectReferencesFor(item)).toEqual(item.subject_refs);
-  expect(resolveDomainRecord(item.subject_refs?.[0], records)?.id).toBe("food-1");
-  expect(resolveFoodExperience(item, records)?.category).toBe("dish");
-  expect(resolveRelatedDomainRecord(
-    { scope: "trip", type: "RestaurantEditorial", id: "restaurant-editorial-1", title: "Mercado", subject_refs: [{ scope: "trip", type: "Restaurant", id: "restaurant-1" }] },
-    "Restaurant",
-    records,
-  )?.id).toBe("restaurant-1");
-  expect(resolveAreaName(
-    { scope: "trip", type: "RestaurantEditorial", id: "restaurant-editorial-1", title: "Mercado", subject_refs: [{ scope: "trip", type: "Restaurant", id: "restaurant-1" }] },
-    records,
-  )).toBe("Centro");
+test("resolves domain records by complete scope, type and id references", () => {
+  expect(resolveDomainRecord(foodEditorial.subject_refs[0], "FoodExperience", [food, restaurant, area])).toMatchObject({ status: "resolved", record: { id: "food-1" } });
+  expect(resolveFoodExperience(foodEditorial, [food, restaurant, area])).toMatchObject({ status: "resolved", record: { category: "dish" } });
+  expect(resolveRelatedDomainRecord(restaurantEditorial, "Restaurant", [food, restaurant, area])).toMatchObject({ status: "resolved", record: { id: "restaurant-1" } });
+  expect(resolveAreaName(restaurantEditorial, [food, restaurant, area])).toBe("Centro");
 });
 
-test("editorial adapter does not resolve ambiguous name-only fallback", () => {
-  const records: EditorialLookupRecord[] = [
-    { scope: "trip", type: "FoodExperience", id: "food-1", name: "Cuscuz" },
-    { scope: "trip", type: "FoodExperience", id: "food-2", name: "Cuscuz" },
-  ];
-  const item: EditorialLookupRecord = {
-    scope: "trip",
-    type: "FoodEditorial",
-    id: "editorial-food-1",
-    title: "Cuscuz",
-  };
-
-  expect(resolveFoodExperience(item, records)).toBeUndefined();
+test("reports missing, ambiguous and type-mismatched references explicitly", () => {
+  const missing = { scope: "trip", type: "FoodExperience", id: "absent" } as const;
+  expect(resolveDomainRecord(missing, "FoodExperience", [food]).status).toBe("missing");
+  expect(resolveDomainRecord({ scope: "trip", type: "FoodExperience", id: "food-1" }, "FoodExperience", [food, food]).status).toBe("ambiguous");
+  expect(resolveDomainRecord({ scope: "trip", type: "FoodExperience", id: "food-1" }, "FoodExperience", [{ ...food, type: "Place", place_type: "city" } as EditorialDomainRecord]).status).toBe("type-mismatch");
 });
 
-test("editorial adapter rejects explicit type or scope mismatches", () => {
-  const records: EditorialLookupRecord[] = [
-    { scope: "trip-a", type: "Restaurant", id: "shared-id", name: "Mercado" },
-  ];
-
-  expect(resolveDomainRecord(
-    { scope: "trip-a", type: "FoodExperience", id: "shared-id" },
-    records,
-  )).toBeUndefined();
-  expect(resolveDomainRecord(
-    { scope: "trip-b", type: "Restaurant", id: "shared-id" },
-    records,
-  )).toBeUndefined();
+test("does not use editorial titles as a fallback for missing typed references", () => {
+  const item: FoodEditorial = { scope: "trip", type: "FoodEditorial", id: "editorial-food-2", title: "Cuscuz", subject_refs: [{ scope: "trip", type: "FoodExperience", id: "not-the-existing-id" }] };
+  expect(resolveFoodExperience(item, [food]).status).toBe("missing");
 });

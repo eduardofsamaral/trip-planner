@@ -93,7 +93,14 @@ function referencedCosts(item: DataRecord, budgetItems: DataRecord[]): DataRecor
     : [];
   const explicitCosts = Array.isArray(item.cost_refs)
     ? item.cost_refs
-        .map((reference: DataRecord) => budgetItems.find((budget) => budget.id === reference.id))
+        .map((reference: DataRecord) =>
+          budgetItems.find(
+            (budget) =>
+              budget.scope === reference.scope &&
+              budget.type === reference.type &&
+              budget.id === reference.id,
+          ),
+        )
         .filter((budget): budget is DataRecord => Boolean(budget))
     : [];
   const relatedPlaceCosts = budgetItems.filter((budget) => {
@@ -103,8 +110,7 @@ function referencedCosts(item: DataRecord, budgetItems: DataRecord[]): DataRecor
       relatedEntity?.type === "Place" &&
       itemPlaceRefs.some(
         (reference: DataRecord) =>
-          reference.id === relatedEntity.id &&
-          (!reference.scope || !relatedEntity.scope || reference.scope === relatedEntity.scope),
+          reference.scope === relatedEntity.scope && reference.id === relatedEntity.id,
       )
     );
   });
@@ -129,6 +135,10 @@ export function composeAttractionIndicators(
   const bestVisitWindow =
     typeof item.best_visit_window === "string" && item.best_visit_window.trim()
       ? item.best_visit_window.trim()
+      : undefined;
+  const bestVisitWindowNote =
+    typeof item.best_visit_window_note === "string" && item.best_visit_window_note.trim()
+      ? item.best_visit_window_note.trim()
       : undefined;
   const costs = referencedCosts(item, budgetItems);
   const primaryCost = costs.find((budget) => formatPriceAmount(budget).length > 0);
@@ -178,6 +188,7 @@ export function composeAttractionIndicators(
             id: "best_time",
             label: "Quando visitar",
             value: bestVisitWindow,
+            note: bestVisitWindowNote,
             icon: "/trip-planner/assets/icons/sunrise.svg",
           },
         ]
