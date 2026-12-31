@@ -43,7 +43,6 @@ type CityBaseRecord = {
 interface Props {
   base: CityBaseRecord;
   editorial: CityBaseEditorialCollections;
-  regions: Array<RegionEditorial | RegionCardData>;
   excursions: Excursion[];
   domainRecords: Array<Record<string, any>>;
   media: Array<Record<string, any>>;
@@ -57,7 +56,7 @@ interface Props {
   }>;
 }
 
-const { base, editorial, regions, excursions, domainRecords, media, budgetItems, sections } =
+const { base, editorial, excursions, domainRecords, media, budgetItems, sections } =
   Astro.props as Props;
 
 const cityEditorial = editorial.city;
@@ -149,12 +148,12 @@ const sectionFor = (id: string) => sections.filter((section) => section.id === i
     </div>
   )}
 
-  {regions.length > 0 && (
+  {editorial.regions.length > 0 && (
     <div data-testid="city-regions">
       <RegionSection
         title="Bairros e regiões para hospedagem"
         ariaLabel={`Bairros e regiões para hospedagem em ${base.title}`}
-        regions={regions.map((region) => ({
+        regions={editorial.regions.map((region) => ({
           id: region.id,
           name: "title" in region ? region.title : region.name,
           role: region.role,
