@@ -84,7 +84,7 @@ test("renders canonical Egypt data using the existing site design system", async
   await expect(cairoBase.getByTestId("city-regions")).toBeVisible();
   await expect(cairoBase.getByTestId("city-accommodation")).toBeVisible();
   await expect(cairoBase.getByTestId("city-local-transport")).toBeVisible();
-  const citySectionOrder = await cairoBase.locator(":scope > [data-testid]").evaluateAll((nodes) =>
+  const citySectionOrder = await cairoBase.getByTestId("city-base").locator(":scope > [data-testid]").evaluateAll((nodes) =>
     nodes.map((node) => node.getAttribute("data-testid"))
   );
   expect(citySectionOrder).toEqual(["city-context", "city-attractions", "excursion-cards", "city-gastronomy", "city-restaurants", "city-regions", "city-accommodation", "city-local-transport"]);
