@@ -118,6 +118,7 @@ export function resolveDomainRecord<T extends EditorialDomainRecordType>(
   records: readonly EditorialDomainRecord[],
 ): EditorialResolution<Extract<EditorialDomainRecord, { type: T }>> {
   if (!reference) return { status: "missing" };
+  if (reference.type !== type) return { status: "type-mismatch", reference, actualType: reference.type };
   const identityMatches = records.filter(record => record.scope === reference.scope && record.id === reference.id);
   if (identityMatches.length === 0) return { status: "missing", reference };
   if (identityMatches.length > 1) return { status: "ambiguous", reference, matches: identityMatches.length };
@@ -130,7 +131,9 @@ export function resolveRelatedDomainRecord<T extends EditorialDomainRecordType>(
   type: T,
   records: readonly EditorialDomainRecord[],
 ): EditorialResolution<Extract<EditorialDomainRecord, { type: T }>> {
-  return resolveDomainRecord(item.subject_refs.find(candidate => candidate.type === type), type, records);
+  const references = item.subject_refs.filter(candidate => candidate.type === type);
+  if (references.length > 1) return { status: "ambiguous", reference: references[0]!, matches: references.length };
+  return resolveDomainRecord(references[0], type, records);
 }
 export function resolveFoodExperience(item: FoodEditorial, records: readonly EditorialDomainRecord[]) {
   return resolveRelatedDomainRecord(item, "FoodExperience", records);
