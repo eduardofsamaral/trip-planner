@@ -164,6 +164,8 @@ const typedBudgetItems = editorialDomainRecords(budgetItems).filter(
   (record): record is BudgetItemRecord => record.type === "BudgetItem",
 );
 const sectionsFor = (item: EditorialRecord) => ("sections" in item ? asRecord(item.sections) : {});
+const classificationFor = (item: EditorialRecord) =>
+  classification("classification" in item ? item.classification : undefined);
 const attractionDetailsFor = (item: EditorialRecord): [string, unknown][] => [
   ...detailEntries(sectionsFor(item)),
   ...("best_visit_window" in item && typeof item.best_visit_window === "string"
@@ -202,7 +204,7 @@ const editorialComponents = {
         const props = {
           item,
           images: mediaFor(item),
-          priority: classification(item.classification),
+          priority: classificationFor(item),
           summary: typeof item.summary === "string" ? item.summary : "",
           details: detailEntries(sectionsFor(item)),
           titleFor,
@@ -248,7 +250,7 @@ const editorialComponents = {
                   profile: foodView.profile,
                   mealPeriod: foodView.mealPeriod,
                   images: mediaFor(item),
-                  priority: classification(item.classification),
+                  priority: classificationFor(item),
                   summary: typeof item.summary === "string" ? item.summary : "",
                   details: foodView.details,
                   titleFor,
@@ -285,7 +287,7 @@ const editorialComponents = {
         return {
           item,
           images: mediaFor(item),
-          priority: classification(item.classification),
+          priority: classificationFor(item),
           summary: typeof item.summary === "string" ? item.summary : "",
           details: stayView.details,
           areaName: stayView.areaName,
@@ -327,7 +329,7 @@ const editorialComponents = {
             budgetItems: group.type === "AttractionEditorial" ? typedBudgetItems : undefined,
             areaName: restaurantView?.areaName,
             specialties: restaurantView?.specialties ?? [],
-            priority: classification(item.classification),
+            priority: classificationFor(item),
             summary: typeof item.summary === "string" ? item.summary : "",
             details:
               group.type === "AttractionEditorial"
@@ -336,7 +338,7 @@ const editorialComponents = {
                   ? (restaurantView?.details ?? [])
                   : group.type === "StayEditorial"
                     ? detailEntries(sectionsFor(item), ["area_label"])
-                    : detailEntries(asRecord(item.sections)),
+                    : detailEntries(sectionsFor(item)),
             titleFor,
             plainLines,
             detailEntries,
