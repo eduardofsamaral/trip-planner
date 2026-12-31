@@ -13,7 +13,6 @@ import { composeStayEditorialViewModel } from "../lib/stay-editorial-view-model.
 import {
   editorialDomainRecords,
   type BudgetItemRecord,
-  type EditorialDomainRecord,
 } from "../lib/editorial-domain-adapters.js";
 
 interface Props {
@@ -58,7 +57,7 @@ const asRecord = (value: unknown): Record<string, any> =>
 const mediaFor = (item: Record<string, any>) =>
   (Array.isArray(item.media_refs) ? item.media_refs : [])
     .map((reference: Record<string, any>) => media.find((asset) => asset.id === reference.id))
-    .filter((asset): asset is Record<string, any> => Boolean(asset));
+    .filter((asset): asset is PublicationMedia => Boolean(asset));
 
 const sectionTitles: Record<string, string> = {
   experiences: "Experiências",
