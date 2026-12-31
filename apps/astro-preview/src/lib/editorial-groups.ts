@@ -1,20 +1,13 @@
-export interface EditorialPublicationUnitReference {
-  scope: string;
-  type: string;
-  id: string;
-}
+import type {
+  PublicationReference,
+  PublicationSection,
+  PublicationUnit,
+} from "../../../../packages/domain/src/publication-plan.js";
 
-export interface EditorialPublicationUnit {
-  reference?: EditorialPublicationUnitReference;
-}
-
-export interface EditorialPublicationSection {
-  id: string;
-  title: string;
-  sequence: number;
-  content_type: string;
-  units: EditorialPublicationUnit[];
-}
+/** Compatibility names for the canonical Publication Plan contracts. */
+export type EditorialPublicationUnitReference = PublicationReference;
+export type EditorialPublicationUnit = PublicationUnit;
+export type EditorialPublicationSection = PublicationSection;
 
 export interface EditorialRecordIdentity {
   scope: string;
