@@ -94,3 +94,26 @@ test("attraction indicators omit incomplete values instead of inventing them", (
     }),
   ).toEqual([]);
 });
+
+test("attraction cost references do not resolve an item with the same id in another scope", () => {
+  const indicators = composeAttractionIndicators(
+    {
+      cost_refs: [{ scope: "trip", type: "BudgetItem", id: "ticket-1" }],
+    },
+    [
+      {
+        scope: "shared",
+        type: "BudgetItem",
+        id: "ticket-1",
+        amount_min: 25,
+        amount_max: 25,
+        currency: "EGP",
+        cost_scope: "per_person",
+        certainty: "fact",
+        label: "Entrada geral",
+      },
+    ],
+  );
+
+  expect(indicators).toEqual([]);
+});
