@@ -110,8 +110,7 @@ function referencedCosts(item: DataRecord, budgetItems: DataRecord[]): DataRecor
       relatedEntity?.type === "Place" &&
       itemPlaceRefs.some(
         (reference: DataRecord) =>
-          reference.scope === relatedEntity.scope &&
-          reference.id === relatedEntity.id,
+          reference.scope === relatedEntity.scope && reference.id === relatedEntity.id,
       )
     );
   });
