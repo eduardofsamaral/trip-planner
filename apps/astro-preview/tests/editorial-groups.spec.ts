@@ -7,7 +7,7 @@ test("editorial groups follow Publication Plan sequence and deduplicate exact re
     { scope: "trip", type: "AttractionEditorial", id: "attraction-b", title: "Atração B" },
     { scope: "trip", type: "FoodEditorial", id: "food-a", title: "Comida A" },
     { scope: "trip", type: "RestaurantEditorial", id: "restaurant-a", title: "Restaurante A" },
-  ];
+  ] as const;
   const groups = composeEditorialGroups(
     [
       {

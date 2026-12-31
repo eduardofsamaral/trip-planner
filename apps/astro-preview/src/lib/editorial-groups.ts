@@ -1,3 +1,4 @@
+import type { EditorialRecord } from "../../../../packages/domain/src/editorial-records.js";
 import type {
   PublicationReference,
   PublicationSection,
@@ -11,13 +12,13 @@ export type EditorialPublicationSection = PublicationSection;
 
 export interface EditorialRecordIdentity {
   scope: string;
-  type: string;
+  type: EditorialRecord["type"];
   id: string;
 }
 
 export interface ComposedEditorialGroup<T extends EditorialRecordIdentity> {
   id: string;
-  type: string;
+  type: EditorialRecord["type"];
   title: string;
   entries: T[];
 }
