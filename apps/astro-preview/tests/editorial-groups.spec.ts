@@ -18,7 +18,7 @@ test("editorial groups follow Publication Plan sequence and deduplicate exact re
         units: [
           { id: "food-unit-a", kind: "editorial_record", visibility: "public", status: "migrated", reference: { scope: "trip", type: "FoodEditorial", id: "food-a" } },
           { id: "food-unit-restaurant", kind: "editorial_record", visibility: "public", status: "migrated", reference: { scope: "trip", type: "RestaurantEditorial", id: "restaurant-a" } },
-          { reference: { scope: "trip", type: "FoodEditorial", id: "food-a" } },
+          { id: "food-unit-duplicate", kind: "editorial_record", visibility: "public", status: "migrated", reference: { scope: "trip", type: "FoodEditorial", id: "food-a" } },
         ],
       },
       {
@@ -28,7 +28,7 @@ test("editorial groups follow Publication Plan sequence and deduplicate exact re
         content_type: "AttractionEditorial",
         units: [
           { id: "attraction-unit-a", kind: "editorial_record", visibility: "public", status: "migrated", reference: { scope: "trip", type: "AttractionEditorial", id: "attraction-a" } },
-          { reference: { scope: "trip", type: "AttractionEditorial", id: "attraction-a" } },
+          { id: "attraction-unit-duplicate", kind: "editorial_record", visibility: "public", status: "migrated", reference: { scope: "trip", type: "AttractionEditorial", id: "attraction-a" } },
           { id: "attraction-unit-b", kind: "editorial_record", visibility: "public", status: "migrated", reference: { scope: "trip", type: "AttractionEditorial", id: "attraction-b" } },
         ],
       },
