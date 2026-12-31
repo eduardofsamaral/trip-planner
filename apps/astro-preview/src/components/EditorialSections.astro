@@ -21,12 +21,12 @@ import { composeRestaurantEditorialViewModel } from "../lib/restaurant-editorial
 import { composeStayEditorialViewModel } from "../lib/stay-editorial-view-model.js";
 
 interface Props {
-  items: EditorialRecord[];
+  items: readonly EditorialRecord[];
   domainRecords: readonly EditorialDomainRecord[];
   media: readonly PublicationMedia[];
   budgetItems: readonly BudgetItemRecord[];
   compactCityHeader?: boolean;
-  cityExcludedSections?: string[];
+  cityExcludedSections?: readonly string[];
   sections: readonly EditorialPublicationSection[];
 }
 
