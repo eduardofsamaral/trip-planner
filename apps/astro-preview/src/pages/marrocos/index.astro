@@ -29,6 +29,7 @@ import type {
 } from "../../../../../packages/domain/src/editorial-records.js";
 import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
+import { editorialDomainRecords, type BudgetItemRecord } from "../../lib/editorial-domain-adapters.js";
 
 const { document, publicationPlan, domainRecords } = loadMoroccoPreview();
 const {
@@ -43,6 +44,10 @@ const {
   coverage,
 } = document;
 const budgetSummary = document.budgetSummary as Record<string, any> | undefined;
+const typedDomainRecords = editorialDomainRecords(domainRecords);
+const typedBudgetItems = editorialDomainRecords(budgetItems).filter(
+  (record): record is BudgetItemRecord => record.type === "BudgetItem",
+);
 const budgetCategoryTotals = document.budgetCategoryTotals;
 const hero = media.find((item) => item.role === "hero");
 const { bases, itineraryCircuits, dayTrips } = composeVisitGroupCollections(visitGroups);
@@ -561,9 +566,9 @@ const cultureSafetyTopics = domainRecords
                     excursions={excursionCardItems.filter(
                       (item) => item.originId === base.places[0]?.id,
                     )}
-                    domainRecords={domainRecords}
+                    domainRecords={typedDomainRecords}
                     media={media as PublicationMedia[]}
-                    budgetItems={budgetItems as DomainRecord[]}
+                    budgetItems={typedBudgetItems}
                     sections={publicationPlan.sections}
                   />
                 </section>
@@ -591,9 +596,9 @@ const cultureSafetyTopics = domainRecords
                       basePlaceIds={[...basePlaceIds]}
                       editorialPlaceIdsByStop={circuitEditorialPlaceIdsByStop}
                       editorialItems={circuitEditorialItems}
-                      domainRecords={domainRecords}
+                      domainRecords={typedDomainRecords}
                       media={media as PublicationMedia[]}
-                      budgetItems={budgetItems as DomainRecord[]}
+                      budgetItems={typedBudgetItems}
                       sections={publicationPlan.sections}
                     />
                   </section>
@@ -619,9 +624,9 @@ const cultureSafetyTopics = domainRecords
           </div>
           <EditorialSections
             items={foodEditorialItems}
-            domainRecords={domainRecords}
+            domainRecords={typedDomainRecords}
             media={media as PublicationMedia[]}
-            budgetItems={budgetItems as DomainRecord[]}
+            budgetItems={typedBudgetItems}
             sections={publicationPlan.sections.filter((section) => section.id === "gastronomy")}
           />
         </section>
