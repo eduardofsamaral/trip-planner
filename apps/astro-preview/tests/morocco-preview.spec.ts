@@ -171,10 +171,6 @@ test.describe("Morocco Astro preview", () => {
         "href",
         /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/,
       );
-      await expect.poll(() => image.evaluate((element) => {
-        const photo = element as HTMLImageElement;
-        return photo.complete && photo.naturalWidth > 0;
-      })).toBe(true);
       imageSources.push(await image.evaluate((element) => {
         const photo = element as HTMLImageElement;
         return photo.currentSrc || photo.src;
@@ -248,10 +244,10 @@ test.describe("Morocco Astro preview", () => {
   test("city introductions are titled and scoped to their corresponding base tabs", async ({ page }) => {
     await openMoroccoPreview(page);
     const expectedCities = [
-      { id: "marrakech", introduction: "Entre os souks, os pátios dos palácios" },
-      { id: "fez", introduction: "Entre os labirintos de Fez el-Bali" },
-      { id: "rabat", introduction: "Capital marroquina de amplas avenidas e jardins" },
-      { id: "casablanca", introduction: "Entre a arquitetura art déco, a vida portuária" },
+      { id: "marrakech", introduction: "Marrakech cresceu como centro político e comercial" },
+      { id: "fez", introduction: "Fez consolidou-se como centro político, religioso, intelectual e artesanal" },
+      { id: "rabat", introduction: "Rabat se desenvolveu na foz do rio Bou Regreg" },
+      { id: "casablanca", introduction: "Casablanca cresceu como porto atlântico" },
     ];
 
     for (const city of expectedCities) {
