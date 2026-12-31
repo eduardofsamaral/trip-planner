@@ -4,6 +4,7 @@ import EditorialSections from "../../components/EditorialSections.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 import { composeVisitGroupCollections } from "../../lib/visit-group-collections.js";
+import { composeCityBaseEditorialCollections } from "../../lib/city-base-editorial-collections.js";
 import {
   editorialReferencesVisitGroup,
   editorialSubjectReferences,
@@ -583,7 +584,7 @@ const cultureSafetyTopics = domainRecords
                 >
                   <CityBase
                     base={base}
-                    editorialItems={base.editorialItems}
+                    editorial={composeCityBaseEditorialCollections(base.editorialItems)}
                     regions={base.regions}
                     excursions={excursionCardItems.filter(
                       (item) => item.originId === base.places[0]?.id,

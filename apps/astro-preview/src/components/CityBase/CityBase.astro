@@ -4,10 +4,8 @@ import RegionSection from "../RegionSection/RegionSection.astro";
 import ExcursionCards from "../ExcursionCards/ExcursionCards.astro";
 import TransportComparison from "../TransportComparison/TransportComparison.astro";
 import { composeCityBaseLocalTransport } from "../../lib/city-base-local-transport.js";
-import type {
-  EditorialRecord,
-  RegionEditorial,
-} from "../../../../../packages/domain/src/editorial-records.js";
+import type { CityBaseEditorialCollections } from "../../lib/city-base-editorial-collections.js";
+import type { RegionEditorial } from "../../../../../packages/domain/src/editorial-records.js";
 
 type Excursion = {
   id: string;
@@ -44,7 +42,7 @@ type CityBaseRecord = {
 
 interface Props {
   base: CityBaseRecord;
-  editorialItems: EditorialRecord[];
+  editorial: CityBaseEditorialCollections;
   regions: Array<RegionEditorial | RegionCardData>;
   excursions: Excursion[];
   domainRecords: Array<Record<string, any>>;
@@ -59,23 +57,15 @@ interface Props {
   }>;
 }
 
-const { base, editorialItems, regions, excursions, domainRecords, media, budgetItems, sections } =
+const { base, editorial, regions, excursions, domainRecords, media, budgetItems, sections } =
   Astro.props as Props;
 
-function itemsOf<T extends EditorialRecord["type"]>(
-  type: T,
-): Extract<EditorialRecord, { type: T }>[] {
-  return editorialItems.filter(
-    (item): item is Extract<EditorialRecord, { type: T }> => item.type === type,
-  );
-}
-const cityEditorial = itemsOf("CityEditorial");
-const attractions = itemsOf("AttractionEditorial");
-const gastronomy = itemsOf("FoodEditorial");
-const restaurants = itemsOf("RestaurantEditorial");
-const accommodation = itemsOf("StayEditorial");
-const localTransportRecords = itemsOf("LocalTransportEditorial");
-const localTransport = composeCityBaseLocalTransport(localTransportRecords, base.id);
+const cityEditorial = editorial.city;
+const attractions = editorial.attractions;
+const gastronomy = editorial.gastronomy;
+const restaurants = editorial.restaurants;
+const accommodation = editorial.accommodation;
+const localTransport = composeCityBaseLocalTransport(editorial.localTransport, base.id);
 const sectionFor = (id: string) => sections.filter((section) => section.id === id);
 ---
 
