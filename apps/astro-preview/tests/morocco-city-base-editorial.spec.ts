@@ -157,7 +157,7 @@ test("keeps local attraction, restaurant and VisitGroup transport while excludin
 });
 
 test("does not associate records from another base by unrelated place or VisitGroup", () => {
-  const otherBase = { ...base, id: "trip:VisitGroup:fez", title: "Fez", places: [{ id: "place:fez" }] };
+  const otherBase = { ...base, id: "trip:VisitGroup:fez", title: "Fez", places: [{ id: "place:fez", name: "Fez" }] };
   const result = composeMoroccoCityBasePanelEditorial(
     otherBase,
     [city, region, restaurant, transport],
