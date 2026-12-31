@@ -5,6 +5,8 @@ import Food from "./Food/Food.astro";
 import Restaurant from "./Restaurant/Restaurant.astro";
 import StaySection from "./StaySection/StaySection.astro";
 import { composeEditorialGroups } from "../lib/editorial-groups.js";
+import type { DomainRecord } from "../../../../packages/domain/src/semantic-validation.js";
+import type { PublicationMedia } from "../../../../packages/domain/src/publication-composition.js";
 import { composeFoodEditorialViewModel } from "../lib/food-editorial-view-model.js";
 import { composeRestaurantEditorialViewModel } from "../lib/restaurant-editorial-view-model.js";
 import { composeStayEditorialViewModel } from "../lib/stay-editorial-view-model.js";
@@ -16,9 +18,9 @@ import {
 
 interface Props {
   items: Array<Record<string, any>>;
-  domainRecords?: Array<Record<string, any>>;
-  media: Array<Record<string, any>>;
-  budgetItems?: Array<Record<string, any>>;
+  domainRecords?: readonly DomainRecord[];
+  media: readonly PublicationMedia[];
+  budgetItems?: readonly DomainRecord[];
   compactCityHeader?: boolean;
   cityExcludedSections?: string[];
   sections: Array<{
