@@ -16,7 +16,7 @@ records:
       - scope: trip
         type: VisitGroup
         id: egypt-2027:visit-group:luxor
-    about: Luxor ocupa parte do território da antiga Tebas, capital religiosa e política do Egito em períodos decisivos do Império Novo. A cidade e as margens do Nilo concentram um dos mais importantes conjuntos arqueológicos do país, articulando áreas de culto, necrópoles e paisagens monumentais.
+    about: "Luxor se encontra no território da antiga Tebas, que teve papel central na vida política e religiosa do Egito, sobretudo durante o Império Novo. O Nilo divide a visita entre a margem leste, associada à cidade atual e a grandes complexos de templos, e a margem oeste, onde se distribuem necrópoles, tumbas e templos funerários em uma paisagem mais árida. Essa separação não é apenas geográfica: reflete diferentes funções religiosas e funerárias na antiga Tebas e determina a logística contemporânea das visitas. Luxor é uma cidade habitada, com mercados, bairros e serviços, ao lado de um conjunto arqueológico de escala excepcional; compreender essa convivência ajuda a organizar os dias sem reduzir o destino a uma sequência de monumentos."
   - id: egypt-2027:editorial:aracan-eatabe-luxor
     type: StayEditorial
     title: Aracan Eatabe Luxor Hotel
@@ -149,7 +149,7 @@ records:
 
 ## Luxor
 
-Luxor ocupa parte do território da antiga Tebas, capital religiosa e política do Egito em períodos decisivos do Império Novo. A cidade e as margens do Nilo concentram um dos mais importantes conjuntos arqueológicos do país, articulando áreas de culto, necrópoles e paisagens monumentais.
+Luxor se encontra no território da antiga Tebas, que teve papel central na vida política e religiosa do Egito, sobretudo durante o Império Novo. O Nilo divide a visita entre a margem leste, associada à cidade atual e a grandes complexos de templos, e a margem oeste, onde se distribuem necrópoles, tumbas e templos funerários em uma paisagem mais árida. Essa separação não é apenas geográfica: reflete diferentes funções religiosas e funerárias na antiga Tebas e determina a logística contemporânea das visitas. Luxor é uma cidade habitada, com mercados, bairros e serviços, ao lado de um conjunto arqueológico de escala excepcional; compreender essa convivência ajuda a organizar os dias sem reduzir o destino a uma sequência de monumentos.
 
 ## Aracan Eatabe Luxor Hotel
 
