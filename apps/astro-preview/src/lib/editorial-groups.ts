@@ -21,7 +21,7 @@ export interface ComposedEditorialGroup<T extends EditorialRecordIdentity> {
   id: string;
   type: EditorialRecord["type"];
   title: string;
-  entries: T[];
+  entries: readonly T[];
 }
 
 /**
