@@ -295,13 +295,11 @@ const editorialComponents = {
         aria-label={group.title}
         data-testid={`editorial-group-${group.type}`}
       >
-        {group.type !== "CityEditorial" && (
-          <div class="catalog-heading">
-            <div>
-              <h2>{group.title}</h2>
-            </div>
+        <div class="catalog-heading">
+          <div>
+            <h2>{group.title}</h2>
           </div>
-        )}
+        </div>
 
         {orderedEntries.map((item) => {
           const restaurantView =
