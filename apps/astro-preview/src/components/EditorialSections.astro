@@ -190,7 +190,10 @@ const editorialComponents = {
               const index = priority.indexOf(String(value ?? ""));
               return index < 0 ? priority.length : index;
             };
-            return rank("classification" in a ? a.classification : undefined) - rank("classification" in b ? b.classification : undefined);
+            return (
+              rank("classification" in a ? a.classification : undefined) -
+              rank("classification" in b ? b.classification : undefined)
+            );
           })
         : entries;
 
