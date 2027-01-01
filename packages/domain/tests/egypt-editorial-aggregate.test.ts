@@ -45,6 +45,9 @@ describe("Egypt typed editorial aggregate", () => {
       "place:attraction:great-sphinx",
     ].sort());
     expect(attractionPlaces.every((record) => (record.parent as { id?: string } | undefined)?.id === "place:city:cairo-giza")).toBe(true);
+    const dayTrips = loaded.dataset!.records.filter((record) => record.type === "VisitGroup" && record.group_type === "day_trip");
+    expect(dayTrips).toHaveLength(3);
+    expect(dayTrips.every((group) => Array.isArray(group.excursion_refs) && group.excursion_refs.length === 1 && (group.excursion_refs[0] as { type?: string }).type === "Excursion")).toBe(true);
     const cityEditorial = loaded.dataset!.records.filter((record) => record.type === "CityEditorial");
     expect(cityEditorial.map((record) => record.id).sort()).toEqual([
       "egypt-2027:editorial:cairo-gize",
