@@ -58,12 +58,17 @@ const transport: LocalTransportEditorial = {
   evidence_refs: [],
 };
 
-test("associates Egypt city and region by VisitGroup and keeps title fallback", () => {
-  const fallback: CityEditorial = {
+test("associates Egypt city by canonical VisitGroup/Place references and rejects title-only matches", () => {
+  const canonicalAswan: CityEditorial = {
     ...city,
     id: "city-aswan",
     title: "Aswan",
     subject_refs: [{ scope: "shared", type: "Place", id: "place:aswan" }],
+  };
+  const unrelatedSameTitle: CityEditorial = {
+    ...canonicalAswan,
+    id: "city-aswan-unrelated",
+    subject_refs: [{ scope: "shared", type: "Place", id: "place:other-aswan" }],
   };
   const aswan: PublicationVisitGroup = {
     ...base,
@@ -71,9 +76,25 @@ test("associates Egypt city and region by VisitGroup and keeps title fallback", 
     title: "Aswan",
     places: [{ id: "place:aswan", name: "Aswan" }],
   };
-  const result = composeEgyptCityBasePanel(aswan, [city, fallback, region], [], [], aswan.places, []);
+  const result = composeEgyptCityBasePanel(
+    aswan,
+    [city, unrelatedSameTitle, canonicalAswan, region],
+    [],
+    [],
+    aswan.places,
+    [],
+  );
   expect(result.cityEditorial?.id).toBe("city-aswan");
   expect(result.regions).toEqual([]);
+  const noReferenceMatch = composeEgyptCityBasePanel(
+    aswan,
+    [city, unrelatedSameTitle],
+    [],
+    [],
+    aswan.places,
+    [],
+  );
+  expect(noReferenceMatch.cityEditorial).toBeUndefined();
 });
 
 test("keeps local transport ordered by status and filters unrelated records", () => {
