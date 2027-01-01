@@ -37,7 +37,7 @@ interface VisitGroupCommon extends IndexedRecord {
 
 type NonDayTripVisitGroup = Omit<VisitGroupCommon, "group_type"> & {
   group_type: Exclude<VisitGroupType, "day_trip">;
-  excursion_refs?: ExcursionReference[];
+  excursion_refs?: [ExcursionReference];
 };
 
 export type VisitGroupRecord =
