@@ -157,7 +157,8 @@ export function composeExcursionCards(
     }
 
     const explicitExcursionReferences = references(groupRecord.excursion_refs);
-    if (explicitExcursionReferences.length !== 1 || explicitExcursionReferences[0]?.type !== "Excursion") {
+    const excursionReference = explicitExcursionReferences[0];
+    if (explicitExcursionReferences.length !== 1 || !excursionReference || excursionReference.type !== "Excursion") {
       issues.push({
         code: explicitExcursionReferences.length > 1 ? "excursion-ambiguous" : "excursion-missing",
         visitGroupId: group.id,
@@ -165,7 +166,6 @@ export function composeExcursionCards(
       });
       continue;
     }
-    const excursionReference = explicitExcursionReferences[0];
     const excursionRecord = resolveRecord(excursionReference, domainRecords);
     if (!excursionRecord) {
       issues.push({
