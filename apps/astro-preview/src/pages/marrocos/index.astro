@@ -7,9 +7,7 @@ import { composeVisitGroupCollections } from "../../lib/visit-group-collections.
 import { composeExcursionCards } from "../../lib/excursion-card-composer.js";
 import { composeMoroccoCityBasePanelEditorial } from "../../lib/morocco-city-base-editorial.js";
 import {
-  editorialReferencesVisitGroup,
   editorialSubjectReferences,
-  placeBelongsToBase,
 } from "../../lib/city-base-editorial-association.js";
 import TripGallery from "../../components/TripGallery/TripGallery.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
@@ -23,11 +21,6 @@ import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSumm
 import ItineraryCircuitHeader from "../../components/ItineraryCircuitHeader/ItineraryCircuitHeader.astro";
 import ItineraryCircuitPresentation from "../../components/ItineraryCircuitPresentation/ItineraryCircuitPresentation.astro";
 import CityBase from "../../components/CityBase/CityBase.astro";
-import type {
-  EditorialRecord,
-  RegionEditorial,
-} from "../../../../../packages/domain/src/editorial-records.js";
-import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
 import {
   editorialDomainRecords,
