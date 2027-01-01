@@ -101,8 +101,9 @@ describe("validateDomain — universal invariants", () => {
 
   it("accepts F04 only with four effective visit hours", () => {
     const parent = base("egypt:visit-group:base", "base");
-    const excursion = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4, access_difficulty: "Acesso remoto e logística singular" };
-    expect(validateDomain(valid([parent, excursion]))).toEqual([]);
+    const excursionRecord = { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:remote", departure_base: cairo, destinations: [cairo], transport_mode: "bus" } as DomainRecord;
+    const excursion = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, excursion_refs: [{ scope: "trip" as const, type: "Excursion", id: excursionRecord.id }], travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4, access_difficulty: "Acesso remoto e logística singular" };
+    expect(validateDomain(valid([parent, excursion, excursionRecord]))).toEqual([]);
   });
 
   it("warns when evidence is expired or superseded", () => {
