@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-chellah-sitio-arqueologico-de-rabat
     type: AttractionEditorial
-    title: Chellah — sítio arqueológico de Rabat
+    title: Chellah
     summary: Sítio arqueológico com ruínas antigas, necrópole merínida, muralhas e jardins.
     subject_refs:
       - scope: shared
@@ -46,7 +46,7 @@ records:
 
 # Chellah — sítio arqueológico de Rabat
 
-## Chellah — sítio arqueológico de Rabat
+## Chellah
 
 Sítio arqueológico com ruínas antigas, necrópole merínida, muralhas e jardins.
 

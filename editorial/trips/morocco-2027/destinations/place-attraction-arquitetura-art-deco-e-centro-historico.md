@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-arquitetura-art-deco-e-centro-historico
     type: AttractionEditorial
-    title: Arquitetura Art Déco e centro histórico — Casablanca
+    title: Arquitetura Art Déco e centro histórico
     summary: Caminhada urbana por edifícios Art Déco e espaços públicos do centro de Casablanca.
     subject_refs:
       - scope: shared
@@ -41,7 +41,7 @@ records:
 
 # Arquitetura Art Déco e centro histórico
 
-## Arquitetura Art Déco e centro histórico — Casablanca
+## Arquitetura Art Déco e centro histórico
 
 Caminhada urbana por edifícios Art Déco e espaços públicos do centro de Casablanca.
 

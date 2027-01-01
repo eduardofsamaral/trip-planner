@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-curtumes-chouara
     type: AttractionEditorial
-    title: Curtumes Chouara — Fez
+    title: Curtumes Chouara
     summary: Conjunto tradicional de curtumes da medina, com tanques de tingimento e secagem de peles.
     subject_refs:
       - scope: shared
@@ -46,7 +46,7 @@ records:
 
 # Curtumes Chouara
 
-## Curtumes Chouara — Fez
+## Curtumes Chouara
 
 Conjunto tradicional de curtumes da medina, com tanques de tingimento e secagem de peles.
 

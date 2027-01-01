@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-palacio-el-badi
     type: AttractionEditorial
-    title: Palácio El Badi — Marrakech
+    title: Palácio El Badi
     summary: Grande complexo palaciano saadiano, hoje visitado como conjunto monumental de ruínas e pátios.
     subject_refs:
       - scope: shared
@@ -46,7 +46,7 @@ records:
 
 # Palácio El Badi
 
-## Palácio El Badi — Marrakech
+## Palácio El Badi
 
 Grande complexo palaciano saadiano, hoje visitado como conjunto monumental de ruínas e pátios.
 

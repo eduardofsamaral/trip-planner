@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-jardim-majorelle
     type: AttractionEditorial
-    title: Jardim Majorelle — Marrakech
+    title: Jardim Majorelle
     summary: Jardim botânico de Jacques Majorelle, com vegetação exuberante, arquitetura colorida e caminhos de visita.
     subject_refs:
       - scope: shared
@@ -46,7 +46,7 @@ records:
 
 # Jardim Majorelle
 
-## Jardim Majorelle — Marrakech
+## Jardim Majorelle
 
 Jardim botânico de Jacques Majorelle, com vegetação exuberante, arquitetura colorida e caminhos de visita.
 

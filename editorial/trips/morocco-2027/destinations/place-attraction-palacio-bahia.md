@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-palacio-bahia
     type: AttractionEditorial
-    title: Palácio Bahia — Marrakech
+    title: Palácio Bahia
     summary: Conjunto palaciano de pátios e arquitetura marroquina, uma das visitas centrais da cidade; conferir horários e eventuais restrições.
     subject_refs:
       - scope: shared
@@ -46,7 +46,7 @@ records:
 
 # Palácio Bahia
 
-## Palácio Bahia — Marrakech
+## Palácio Bahia
 
 Conjunto palaciano de pátios e arquitetura marroquina, uma das visitas centrais da cidade; conferir horários e eventuais restrições.
 

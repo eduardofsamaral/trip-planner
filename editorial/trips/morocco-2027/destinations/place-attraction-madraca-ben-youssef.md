@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-madraca-ben-youssef
     type: AttractionEditorial
-    title: Madraça Ben Youssef — Marrakech
+    title: Madraça Ben Youssef
     summary: Um dos conjuntos arquitetônicos mais importantes da medina, com pátio central e antigas câmaras de estudantes.
     subject_refs:
       - scope: shared
@@ -46,7 +46,7 @@ records:
 
 # Madraça Ben Youssef
 
-## Madraça Ben Youssef — Marrakech
+## Madraça Ben Youssef
 
 Um dos conjuntos arquitetônicos mais importantes da medina, com pátio central e antigas câmaras de estudantes.
 

@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-dunas-de-erg-chebbi
     type: AttractionEditorial
-    title: Dunas de Erg Chebbi — Saara
+    title: Dunas de Erg Chebbi
     summary: Paisagem desértica da etapa compartilhada do Saara; a experiência depende do operador, do clima e do itinerário final do circuito.
     subject_refs:
       - scope: shared
@@ -41,7 +41,7 @@ records:
 
 # Dunas de Erg Chebbi
 
-## Dunas de Erg Chebbi — Saara
+## Dunas de Erg Chebbi
 
 Paisagem desértica da etapa compartilhada do Saara; a experiência depende do operador, do clima e do itinerário final do circuito.
 

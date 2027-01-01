@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-tumulos-saadianos
     type: AttractionEditorial
-    title: Túmulos Saadianos — Marrakech
+    title: Túmulos Saadianos
     summary: Conjunto funerário da dinastia saadiana, reconhecido pela ornamentação das salas e dos túmulos.
     subject_refs:
       - scope: shared
@@ -46,7 +46,7 @@ records:
 
 # Túmulos Saadianos
 
-## Túmulos Saadianos — Marrakech
+## Túmulos Saadianos
 
 Conjunto funerário da dinastia saadiana, reconhecido pela ornamentação das salas e dos túmulos.
 

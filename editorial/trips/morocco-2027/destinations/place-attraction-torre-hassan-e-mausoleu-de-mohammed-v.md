@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-torre-hassan-e-mausoleu-de-mohammed-v
     type: AttractionEditorial
-    title: Torre Hassan e Mausoléu de Mohammed V — Rabat
+    title: Torre Hassan e Mausoléu de Mohammed V
     summary: Conjunto monumental da esplanada Hassan, com a torre almóada e o mausoléu real.
     subject_refs:
       - scope: shared
@@ -46,7 +46,7 @@ records:
 
 # Torre Hassan e Mausoléu de Mohammed V
 
-## Torre Hassan e Mausoléu de Mohammed V — Rabat
+## Torre Hassan e Mausoléu de Mohammed V
 
 Conjunto monumental da esplanada Hassan, com a torre almóada e o mausoléu real.
 

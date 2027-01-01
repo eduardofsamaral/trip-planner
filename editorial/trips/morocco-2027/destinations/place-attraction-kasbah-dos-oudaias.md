@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-kasbah-dos-oudaias
     type: AttractionEditorial
-    title: Kasbah dos Oudaias — Rabat
+    title: Kasbah dos Oudaias
     summary: Bairro histórico fortificado com vistas para o Atlântico; visita de ritmo tranquilo integrada ao centro de Rabat.
     subject_refs:
       - scope: shared
@@ -46,7 +46,7 @@ records:
 
 # Kasbah dos Oudaias
 
-## Kasbah dos Oudaias — Rabat
+## Kasbah dos Oudaias
 
 Bairro histórico fortificado com vistas para o Atlântico; visita de ritmo tranquilo integrada ao centro de Rabat.
 
