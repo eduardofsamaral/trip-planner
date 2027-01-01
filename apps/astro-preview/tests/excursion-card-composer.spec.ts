@@ -155,3 +155,48 @@ test("rejects an Excursion whose departure Place does not match the VisitGroup p
   expect(result.items).toEqual([]);
   expect(result.issues.map((issue) => issue.code)).toEqual(["excursion-missing"]);
 });
+
+test("rejects an excursion that omits one of the VisitGroup's canonical destinations", () => {
+  const egyptBase = ref("shared", "Place", "place:city:cairo-giza");
+  const saqqara = ref("shared", "Place", "place:attraction:saqqara-necropolis");
+  const memphis = ref("shared", "Place", "place:attraction:memphis-mit-rahina");
+  const egyptBaseId = "egypt-2027:visit-group:cairo-gize";
+  const egyptGroupId = "egypt-2027:visit-group:day-trip-1";
+  const egyptExcursionId = "egypt-2027:excursion:saqqara-memphis";
+  const egyptRecords: DomainRecord[] = [
+    { scope: "shared", type: "Place", id: egyptBase.id, name: "Cairo/Gizé" },
+    { scope: "shared", type: "Place", id: saqqara.id, name: "Saqqara" },
+    { scope: "shared", type: "Place", id: memphis.id, name: "Mênfis" },
+    { scope: "trip", type: "VisitGroup", id: egyptBaseId, places: [egyptBase] },
+    {
+      scope: "trip", type: "VisitGroup", id: egyptGroupId,
+      parent_group: ref("trip", "VisitGroup", egyptBaseId),
+      places: [saqqara, memphis],
+      stage_refs: [ref("trip", "Excursion", egyptExcursionId)],
+    },
+    {
+      scope: "trip", type: "Excursion", id: egyptExcursionId,
+      departure_base: egyptBase, destinations: [saqqara],
+    },
+  ];
+  const group: PublicationVisitGroup = {
+    id: egyptGroupId,
+    groupType: "day_trip",
+    title: "Saqqara e Mênfis",
+    places: [{ id: saqqara.id, name: "Saqqara" }, { id: memphis.id, name: "Mênfis" }],
+  };
+  const result = composeExcursionCards([group], egyptRecords, [], []);
+  expect(result.items).toEqual([]);
+  expect(result.issues.map((issue) => issue.code)).toEqual(["excursion-destination-mismatch"]);
+});
+
+test("rejects a base whose origin is represented by multiple Place references", () => {
+  const duplicateOriginRecords = records().map((record) =>
+    record.type === "VisitGroup" && record.id === baseId
+      ? { ...record, places: [basePlace, ref("shared", "Place", "place:other:fez")] }
+      : record,
+  );
+  const result = composeExcursionCards([dayTrip], duplicateOriginRecords, [attraction], []);
+  expect(result.items).toEqual([]);
+  expect(result.issues.map((issue) => issue.code)).toEqual(["place-reference-unresolved"]);
+});
