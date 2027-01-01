@@ -56,9 +56,41 @@ describe("validateDomain — universal invariants", () => {
     expect(validateDomain(data).map(x => x.code)).toContain("base-place-cardinality");
   });
 
-  it("requires a parent base for a day trip", () => {
-    const data = valid([base("egypt:visit-group:abu-simbel", "day_trip")]);
-    expect(validateDomain(data).map(x => x.code)).toContain("day-trip-parent-required");
+  it("requires exactly one explicit Excursion reference for every day trip", () => {
+    const parent = base("egypt:visit-group:aswan", "base");
+    const group = {
+      ...base("egypt:visit-group:abu-simbel", "day_trip"),
+      parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id },
+    };
+    const data = valid([parent, group]);
+    expect(validateDomain(data).map(x => x.code)).toContain("day-trip-excursion-reference-cardinality");
+  });
+
+  it("accepts one typed Excursion reference for a day trip", () => {
+    const parent = base("egypt:visit-group:aswan", "base");
+    const excursion = {
+      scope: "trip" as const, type: "Excursion", id: "egypt:excursion:abu-simbel",
+      departure_base: cairo, destinations: [cairo], transport_mode: "other",
+    } as DomainRecord;
+    const group = {
+      ...base("egypt:visit-group:abu-simbel", "day_trip"),
+      parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id },
+      excursion_refs: [{ scope: "trip" as const, type: "Excursion", id: excursion.id }],
+    };
+    expect(validateDomain(valid([parent, group, excursion]))).toEqual([]);
+  });
+
+  it("blocks more than one explicit Excursion reference on a day trip", () => {
+    const parent = base("egypt:visit-group:aswan", "base");
+    const group = {
+      ...base("egypt:visit-group:abu-simbel", "day_trip"),
+      parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id },
+      excursion_refs: [
+        { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:one" },
+        { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:two" },
+      ],
+    };
+    expect(validateDomain(valid([parent, group])).map(x => x.code)).toContain("day-trip-excursion-reference-cardinality");
   });
 
   it("blocks day trips beyond three hours each way without F04", () => {
