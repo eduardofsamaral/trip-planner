@@ -80,6 +80,20 @@ describe("validateDomain — universal invariants", () => {
     expect(validateDomain(valid([parent, group, excursion]))).toEqual([]);
   });
 
+  it("blocks a day-trip Excursion whose departure differs from the parent base Place", () => {
+    const parent = base("egypt:visit-group:aswan", "base");
+    const excursion = { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:wrong-origin", departure_base: rec, destinations: [cairo], transport_mode: "other" } as DomainRecord;
+    const group = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, excursion_refs: [{ scope: "trip" as const, type: "Excursion", id: excursion.id }] };
+    expect(validateDomain(valid([parent, group, excursion])).map(x => x.code)).toContain("day-trip-excursion-origin-mismatch");
+  });
+
+  it("blocks a day-trip Place omitted from the referenced Excursion destinations", () => {
+    const parent = base("egypt:visit-group:aswan", "base");
+    const excursion = { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:wrong-destination", departure_base: cairo, destinations: [cairo], transport_mode: "other" } as DomainRecord;
+    const group = { ...base("egypt:visit-group:remote", "day_trip", [rec]), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, excursion_refs: [{ scope: "trip" as const, type: "Excursion", id: excursion.id }] };
+    expect(validateDomain(valid([parent, group, excursion])).map(x => x.code)).toContain("day-trip-excursion-destination-mismatch");
+  });
+
   it("blocks more than one explicit Excursion reference on a day trip", () => {
     const parent = base("egypt:visit-group:aswan", "base");
     const group = {
