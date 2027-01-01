@@ -1,6 +1,7 @@
 import { validateReferences, type IndexedRecord, type TypedReference } from "./references.js";
 import type { EditorialRecord } from "./editorial-records.js";
 import { isVisitGroupRecord } from "./visit-group-record.js";
+import { isRouteStageRecord, type RouteStageRecord } from "./route-stage-record.js";
 
 export type ValidationSeverity = "blocking" | "warning" | "informational";
 export interface DomainIssue {
@@ -197,9 +198,9 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     }
   }
 
-  const stages = records.filter((record) => record.type === "RouteStage");
+  const stages = records.filter(isRouteStageRecord);
   const sequences = new Set<string>();
-  const stagesByGroup = new Map<string, DomainRecord[]>();
+  const stagesByGroup = new Map<string, RouteStageRecord[]>();
   for (const stage of stages) {
     const groupId = idOf(stage.group);
     if (groupId) stagesByGroup.set(groupId, [...(stagesByGroup.get(groupId) ?? []), stage]);
