@@ -39,7 +39,7 @@ export interface TypedReference {
 
 export interface IndexedRecord {
   scope: ReferenceScope;
-  type: DomainRecordType;
+  type: string;
   id: string;
 }
 
