@@ -1026,3 +1026,26 @@ O novo teste `apps/astro-preview/tests/excursion-card-composer.spec.ts` cobre:
 5. origem divergente entre VisitGroup pai e Excursion.
 
 Nenhum dado de viagem, schema, Publication Plan, conteúdo editorial, imagem, custo ou decisão foi alterado. A fatia corrige a origem da composição dos cards e deixa explícitas as referências usadas; não declara concluída a auditoria geral de todas as associações das páginas nem a equivalência integral schema↔TypeScript.
+
+
+## 30. Contrato uniforme de associação VisitGroup → Excursion
+
+**Baseline consultado:** `main`, commit `f0dd7e0909b0cd70236711c112ba1ce03c5108d92198a4ffb7e806146770e855` (merge da PR #691).
+
+### 30.1 Divergência identificada após a PR #691
+
+A PR #691 centralizou o compositor, mas a relação de domínio continuou assimétrica: Egito usava `VisitGroup.stage_refs` e Marrocos dependia de inferência por base/origem/destinos. Além disso, `stage_refs` misturava duas relações distintas: etapas de `RouteStage` em circuitos e associação de `Excursion` em bate-voltas.
+
+### 30.2 Contrato padronizado
+
+- Criado o campo `VisitGroup.excursion_refs`, exclusivo para associação de bate-volta a excursão, com cardinalidade de exatamente uma referência tipada a `Excursion`.
+- `VisitGroup.stage_refs` permanece destinado às etapas `RouteStage` dos circuitos itinerantes.
+- Egito: Saqqara/Mênfis e Dendera passam a usar `excursion_refs`; Abu Simbel recebe a relação explícita para a excursão já referenciada pelo DayPlan, cujo registro canônico estava ausente. O registro permanece como sugestão, com transporte não especificado (`other`), sem estimar duração ou confirmar operador.
+- Marrocos: Meknes e a extensão opcional de Volubilis passam a declarar suas referências explícitas às Excursions já existentes em `experiences.yaml`. Volubilis permanece opcional e não é incorporada ao bate-volta principal de Meknes.
+- O compositor compartilhado resolve exclusivamente `scope/type/id`; ausência, múltiplas referências ou inconsistência entre base/destinos produz diagnóstico, sem inferência.
+
+### 30.3 Testes e preservação
+
+- Testes de domínio cobrem ausência, cardinalidade múltipla e referência explícita válida.
+- Testes do compositor cobrem resolução explícita nos dois roteiros, ausência de referência mesmo quando há candidata compatível, referências múltiplas, colisão de escopo, origem divergente e destinos incompletos.
+- Nenhuma noite, data, destino, preço, imagem, plano de publicação ou decisão de viagem foi alterado. O único acréscimo factual é o registro de Abu Simbel, já referenciado por um DayPlan vigente; modalidade permanece não especificada.
