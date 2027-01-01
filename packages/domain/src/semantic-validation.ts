@@ -142,6 +142,32 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
       add("visit-group-date-order", "blocking", path, "A data final do agrupamento antecede a inicial.");
   }
 
+  const referenceKey = (reference: TypedReference) => `${reference.scope}:${reference.type}:${reference.id}`;
+  const resolveUniqueReference = (reference: TypedReference | undefined) => {
+    if (!reference) return undefined;
+    const matches = allRecords.filter((record) =>
+      record.scope === reference.scope && record.type === reference.type && record.id === reference.id,
+    );
+    return matches.length === 1 ? matches[0] : undefined;
+  };
+  for (const group of groups.filter((record) => record.group_type === "day_trip")) {
+    const excursionReference = asReference(asArray(group.excursion_refs)[0]);
+    const parentReference = asReference(group.parent_group);
+    const parent = resolveUniqueReference(parentReference);
+    const excursion = resolveUniqueReference(excursionReference);
+    if (!parent || parent.type !== "VisitGroup" || !excursion || excursion.type !== "Excursion") continue;
+    const basePlaces = asArray(parent.places).map(asReference).filter((reference): reference is TypedReference => Boolean(reference));
+    const departure = asReference(excursion.departure_base);
+    if (basePlaces.length === 1 && departure && referenceKey(basePlaces[0]!) !== referenceKey(departure)) {
+      add("day-trip-excursion-origin-mismatch", "blocking", `records[${group.id}].excursion_refs`, "A origem da Excursion deve corresponder ao Place único da cidade-base pai.");
+    }
+    const visitDestinations = asArray(group.places).map(asReference).filter((reference): reference is TypedReference => Boolean(reference));
+    const excursionDestinations = asArray(excursion.destinations).map(asReference).filter((reference): reference is TypedReference => Boolean(reference));
+    if (visitDestinations.some((destination) => !excursionDestinations.some((candidate) => referenceKey(candidate) === referenceKey(destination)))) {
+      add("day-trip-excursion-destination-mismatch", "blocking", `records[${group.id}].excursion_refs`, "Todos os Places do VisitGroup devem estar incluídos nos destinos canônicos da Excursion.");
+    }
+  }
+
   const stages = records.filter((record) => record.type === "RouteStage");
   const sequences = new Set<string>();
   const stagesByGroup = new Map<string, DomainRecord[]>();
