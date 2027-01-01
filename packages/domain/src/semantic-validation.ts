@@ -1,5 +1,6 @@
 import { validateReferences, type IndexedRecord, type TypedReference } from "./references.js";
 import type { EditorialRecord } from "./editorial-records.js";
+import { isVisitGroupRecord } from "./visit-group-record.js";
 
 export type ValidationSeverity = "blocking" | "warning" | "informational";
 export interface DomainIssue {
@@ -105,7 +106,7 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
   }
 
   // Visit groups, circuit continuity and typed grouping rules.
-  const groups = records.filter((record) => record.type === "VisitGroup");
+  const groups = records.filter(isVisitGroupRecord);
   const groupById = new Map(groups.map((group) => [group.id, group]));
   for (const group of groups) {
     const path = `records[${group.id}]`;
@@ -247,8 +248,7 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
       if (typeof allocation !== "object" || allocation === null || !("date" in allocation)) continue;
       const date = String(allocation.date);
       const previous = overnightOwners.get(date);
-      if (previous) add("duplicate-overnight-allocation", "blocking", `records[${record.id}].overnight_allocations`, `A noite de ${date} já está atribuída a ${previous}.`);
-      else overnightOwners.set(date, record.id);
+      if (previous) add("duplicate-overnight-allocation", "blocking", `records[${record.id}].overnight_allocations`, `A noite de ${date} já está atribuída a ${previous}.`);      else overnightOwners.set(date, record.id);
     }
   }
 
@@ -497,8 +497,7 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     if (typeof item.amount_min === "number" && typeof item.amount_max === "number" && item.amount_min > item.amount_max) {
       add("budget-range-order", "blocking", `${path}.amount_min`, "amount_min não pode ser maior que amount_max.");
     }
-    if (typeof item.currency !== "string" || !isoCurrencies.has(item.currency)) {
-      add("budget-currency-valid", "blocking", `${path}.currency`, "Moeda deve ser um código ISO 4217 reconhecido.");
+    if (typeof item.currency !== "string" || !isoCurrencies.has(item.currency)) {      add("budget-currency-valid", "blocking", `${path}.currency`, "Moeda deve ser um código ISO 4217 reconhecido.");
     }
     if (item.quantity !== undefined && !["per_person", "per_group", "per_night", "per_day", "per_item"].includes(String(item.cost_scope))) {
       add("budget-quantity-scope", "blocking", `${path}.cost_scope`, "Quantidade só pode multiplicar uma unidade de custo explicitamente reconhecida.");
