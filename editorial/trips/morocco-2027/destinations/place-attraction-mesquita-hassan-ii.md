@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-mesquita-hassan-ii
     type: AttractionEditorial
-    title: Mesquita Hassan II — Casablanca
+    title: Mesquita Hassan II
     summary: Principal visita monumental de Casablanca; verificar antecipadamente horários e condições para visitas guiadas ao interior.
     subject_refs:
       - scope: shared
@@ -46,7 +46,7 @@ records:
 
 # Mesquita Hassan II
 
-## Mesquita Hassan II — Casablanca
+## Mesquita Hassan II
 
 Principal visita monumental de Casablanca; verificar antecipadamente horários e condições para visitas guiadas ao interior.
 
