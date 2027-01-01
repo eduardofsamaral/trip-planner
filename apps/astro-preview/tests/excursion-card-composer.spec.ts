@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
-import type { EditorialRecord, AttractionEditorial } from "../../../../packages/domain/src/editorial-records.js";
-import type { PublicationDayPlan, PublicationVisitGroup } from "../../../../packages/domain/src/publication-composition.js";
-import type { DomainRecord } from "../../../../packages/domain/src/semantic-validation.js";
+import type { EditorialRecord, AttractionEditorial } from "../../../packages/domain/src/editorial-records.js";
+import type { PublicationDayPlan, PublicationVisitGroup } from "../../../packages/domain/src/publication-composition.js";
+import type { DomainRecord } from "../../../packages/domain/src/semantic-validation.js";
 import { composeExcursionCards } from "../src/lib/excursion-card-composer.js";
 
 const ref = (scope: "shared" | "trip", type: string, id: string) => ({ scope, type, id });
