@@ -1,5 +1,10 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { isVisitGroupRecord, type VisitGroupRecord } from "../src/visit-group-record.js";
+import {
+  isVisitGroupRecord,
+  visitGroupTypes,
+  type VisitGroupRecord,
+} from "../src/visit-group-record.js";
 
 const baseGroup: VisitGroupRecord = {
   scope: "trip",
@@ -22,6 +27,13 @@ const dayTrip: VisitGroupRecord = {
 };
 
 describe("VisitGroup discriminated domain contract", () => {
+  it("keeps the TypeScript group vocabulary identical to the JSON Schema enum", () => {
+    const schema = JSON.parse(
+      readFileSync(new URL("../schemas/domain/visit-group.schema.json", import.meta.url), "utf8"),
+    ) as { properties: { group_type: { enum: string[] } } };
+    expect([...visitGroupTypes].sort()).toEqual([...schema.properties.group_type.enum].sort());
+  });
+
   it("represents base and day-trip variants with their required discriminants", () => {
     expect(baseGroup.group_type).toBe("base");
     expect(dayTrip.group_type).toBe("day_trip");
