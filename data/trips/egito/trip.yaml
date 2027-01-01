@@ -396,7 +396,11 @@ records:
       - scope: shared
         type: Place
         id: place:attraction:abu-simbel
-    transport_mode: other
+    transport_mode: bus
+    travel_hours_each_way: 3.5
+    effective_visit_hours: 4
+    exception_code: F04
+    exception_justification: Exceção previamente aprovada.
     overnight_count: 0
     certainty: suggestion
   - id: egypt-2027:excursion:dendera
