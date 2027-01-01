@@ -35,17 +35,14 @@ interface VisitGroupCommon extends IndexedRecord {
   route_label?: string;
 }
 
-type NonDayTripVisitGroup = Omit<VisitGroupCommon, "group_type"> & {
-  group_type: Exclude<VisitGroupType, "day_trip">;
-  excursion_refs?: [ExcursionReference];
-};
+type VisitGroupVariant<T extends VisitGroupType> = Omit<VisitGroupCommon, "group_type"> &
+  (T extends "day_trip"
+    ? { group_type: T; excursion_refs: [ExcursionReference] }
+    : { group_type: T; excursion_refs?: [ExcursionReference] });
 
-export type VisitGroupRecord =
-  | NonDayTripVisitGroup
-  | (Omit<VisitGroupCommon, "group_type"> & {
-      group_type: "day_trip";
-      excursion_refs: [ExcursionReference];
-    });
+export type VisitGroupRecord = {
+  [T in VisitGroupType]: VisitGroupVariant<T>;
+}[VisitGroupType];
 
 const visitGroupTypes: readonly VisitGroupType[] = [
   "base",
