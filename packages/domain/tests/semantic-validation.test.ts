@@ -94,6 +94,16 @@ describe("validateDomain — universal invariants", () => {
     expect(validateDomain(valid([parent, group, excursion])).map(x => x.code)).toContain("day-trip-excursion-destination-mismatch");
   });
 
+  it("blocks a day trip reference whose declared type is not Excursion", () => {
+    const parent = base("egypt:visit-group:aswan", "base");
+    const group = {
+      ...base("egypt:visit-group:remote", "day_trip"),
+      parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id },
+      excursion_refs: [{ scope: "trip" as const, type: "Activity", id: "egypt:activity:wrong-type" }],
+    };
+    expect(validateDomain(valid([parent, group])).map(x => x.code)).toContain("day-trip-excursion-reference-type");
+  });
+
   it("blocks more than one explicit Excursion reference on a day trip", () => {
     const parent = base("egypt:visit-group:aswan", "base");
     const group = {
