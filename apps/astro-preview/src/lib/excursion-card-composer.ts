@@ -158,11 +158,16 @@ export function composeExcursionCards(
 
     const explicitExcursionReferences = references(groupRecord.excursion_refs);
     const excursionReference = explicitExcursionReferences[0];
-    if (explicitExcursionReferences.length !== 1 || !excursionReference || excursionReference.type !== "Excursion") {
+    if (
+      explicitExcursionReferences.length !== 1 ||
+      !excursionReference ||
+      excursionReference.type !== "Excursion"
+    ) {
       issues.push({
         code: explicitExcursionReferences.length > 1 ? "excursion-ambiguous" : "excursion-missing",
         visitGroupId: group.id,
-        message: "O VisitGroup deve declarar exatamente uma referência explícita e tipada a Excursion.",
+        message:
+          "O VisitGroup deve declarar exatamente uma referência explícita e tipada a Excursion.",
       });
       continue;
     }
