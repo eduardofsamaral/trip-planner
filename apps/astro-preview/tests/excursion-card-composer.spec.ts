@@ -20,6 +20,7 @@ const records = (): DomainRecord[] => [
   {
     scope: "trip", type: "VisitGroup", id: groupId, group_type: "day_trip",
     parent_group: ref("trip", "VisitGroup", baseId), places: [meknesPlace],
+    excursion_refs: [ref("trip", "Excursion", excursionId)],
   },
   {
     scope: "trip", type: "Excursion", id: excursionId, title: "Meknes desde Fez",
@@ -85,7 +86,7 @@ test("associates a Morocco day trip through canonical parent, departure and dest
   ]);
 });
 
-test("uses explicit Egypt VisitGroup.stage_refs and preserves all Excursion destinations", () => {
+test("uses explicit Egypt VisitGroup.excursion_refs and preserves all Excursion destinations", () => {
   const egyptBase = ref("shared", "Place", "place:city:cairo-giza");
   const saqqara = ref("shared", "Place", "place:attraction:saqqara-necropolis");
   const memphis = ref("shared", "Place", "place:attraction:memphis-mit-rahina");
@@ -101,7 +102,7 @@ test("uses explicit Egypt VisitGroup.stage_refs and preserves all Excursion dest
       scope: "trip", type: "VisitGroup", id: egyptGroupId,
       parent_group: ref("trip", "VisitGroup", egyptBaseId),
       places: [saqqara],
-      stage_refs: [ref("trip", "Excursion", egyptExcursionId)],
+      excursion_refs: [ref("trip", "Excursion", egyptExcursionId)],
     },
     {
       scope: "trip", type: "Excursion", id: egyptExcursionId,
@@ -122,7 +123,7 @@ test("uses explicit Egypt VisitGroup.stage_refs and preserves all Excursion dest
   ]);
 });
 
-test("rejects ambiguous inferred Excursion records instead of choosing by ID or name", () => {
+test("rejects day trips without an explicit Excursion reference even when candidates match", () => {
   const ambiguous = [
     ...records(),
     {
@@ -130,7 +131,23 @@ test("rejects ambiguous inferred Excursion records instead of choosing by ID or 
       departure_base: basePlace, destinations: [meknesPlace],
     },
   ] as DomainRecord[];
-  const result = composeExcursionCards([dayTrip], ambiguous, [attraction], []);
+  const missingReference = records().map((record) =>
+    record.type === "VisitGroup" && record.id === groupId
+      ? { ...record, excursion_refs: undefined }
+      : record,
+  );
+  const result = composeExcursionCards([dayTrip], [...missingReference, ...ambiguous.slice(records().length)], [attraction], []);
+  expect(result.items).toEqual([]);
+  expect(result.issues.map((issue) => issue.code)).toEqual(["excursion-missing"]);
+});
+
+test("rejects multiple explicit Excursion references", () => {
+  const multiple = records().map((record) =>
+    record.type === "VisitGroup" && record.id === groupId
+      ? { ...record, excursion_refs: [ref("trip", "Excursion", excursionId), ref("trip", "Excursion", "morocco-2027:excursion:meknes-alt")] }
+      : record,
+  );
+  const result = composeExcursionCards([dayTrip], multiple, [attraction], []);
   expect(result.items).toEqual([]);
   expect(result.issues.map((issue) => issue.code)).toEqual(["excursion-ambiguous"]);
 });
@@ -172,7 +189,7 @@ test("rejects an excursion that omits one of the VisitGroup's canonical destinat
       scope: "trip", type: "VisitGroup", id: egyptGroupId,
       parent_group: ref("trip", "VisitGroup", egyptBaseId),
       places: [saqqara, memphis],
-      stage_refs: [ref("trip", "Excursion", egyptExcursionId)],
+      excursion_refs: [ref("trip", "Excursion", egyptExcursionId)],
     },
     {
       scope: "trip", type: "Excursion", id: egyptExcursionId,
