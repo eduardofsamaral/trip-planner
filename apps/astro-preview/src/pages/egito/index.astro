@@ -2,17 +2,11 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { loadEgyptPreview } from "../../lib/egypt.js";
 import { composeVisitGroupCollections } from "../../lib/visit-group-collections.js";
+import { composeExcursionCards } from "../../lib/excursion-card-composer.js";
 import { composeEgyptCityBasePanel } from "../../lib/egypt-city-base-editorial.js";
-import {
-  editorialSubjectReferences,
-  isExcursionAttraction,
-  placeBelongsToBase,
-} from "../../lib/city-base-editorial-association.js";
-import EditorialSections from "../../components/EditorialSections.astro";
 import CityBase from "../../components/CityBase/CityBase.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
-import RegionSection from "../../components/RegionSection/RegionSection.astro";
 import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSummary.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import ExcursionOverview from "../../components/ExcursionOverview/ExcursionOverview.astro";
@@ -75,113 +69,12 @@ const excursionOverviewItems = dayTrips.map((item) => ({
   statusState: item.statusState ?? "suggestion",
   href: `#day-trip-${item.id}`,
 }));
-const excursionCardItems = dayTrips.map((group) => {
-  const base = bases.find((candidate) => candidate.id === group.parentGroupId);
-  const basePlaceId = base?.places[0]?.id ?? "";
-  const relatedDays = dayPlans.filter(
-    (day) => day.base?.id === basePlaceId && day.kind === "excursion",
-  );
-  const activityIds = relatedDays.flatMap((day) =>
-    day.entries
-      .filter((entry) => entry.kind === "activity" && entry.activityType === "excursion")
-      .map((entry) => entry.id),
-  );
-  const excursionPlaceIds = relatedDays.flatMap((day) =>
-    day.entries
-      .filter((entry) => entry.kind === "excursion")
-      .flatMap((entry) => entry.destinations.map((place) => place.id)),
-  );
-  const groupRecord = domainRecords.find(
-    (record) => record.type === "VisitGroup" && record.id === group.id,
-  );
-  const excursionReference = Array.isArray(groupRecord?.stage_refs)
-    ? groupRecord.stage_refs.find((reference) => reference.type === "Excursion")
-    : undefined;
-  const excursionRecord = excursionReference
-    ? domainRecords.find(
-        (record) => record.type === "Excursion" && record.id === excursionReference.id,
-      )
-    : undefined;
-  const excursionDestinationIds = Array.isArray(excursionRecord?.destinations)
-    ? excursionRecord.destinations.map((place) => place.id)
-    : [];
-  const visitGroupPlaceIds = group.places.map((place) => place.id);
-  const relatedPlaceIds = [
-    ...new Set([...excursionPlaceIds, ...visitGroupPlaceIds, ...excursionDestinationIds]),
-  ];
-  const relatedAttractions = attractionItems.filter((item) =>
-    (Array.isArray(item.subject_refs) ? item.subject_refs : []).some(
-      (ref) =>
-        (ref.type === "Activity" && activityIds.includes(ref.id)) ||
-        (ref.type === "Place" && relatedPlaceIds.includes(ref.id)),
-    ),
-  );
-  const placeIds = [
-    ...new Set(
-      relatedAttractions.flatMap((item) =>
-        (Array.isArray(item.subject_refs) ? item.subject_refs : [])
-          .filter((ref) => ref.type === "Place")
-          .map((ref) => ref.id),
-      ),
-    ),
-  ];
-  const destinationIds = placeIds.length ? placeIds : group.places.map((place) => place.id);
-  const destinations = destinationIds
-    .map((id) => {
-      const place = places.find((candidate) => candidate.id === id);
-      const attractions = relatedAttractions.filter((item) => {
-        const itemPlaceIds = (Array.isArray(item.subject_refs) ? item.subject_refs : [])
-          .filter((ref) => ref.type === "Place")
-          .map((ref) => ref.id);
-        return itemPlaceIds[0] === id;
-      });
-      return place ? { id, name: place.name, attractions } : undefined;
-    })
-    .filter((place): place is NonNullable<typeof place> => Boolean(place));
-  const relatedEntries = relatedDays.flatMap((day) => day.entries);
-  const transportLabels: Record<string, string> = {
-    flight: "Aéreo",
-    bus: "Ônibus",
-    train: "Trem",
-    car: "Carro",
-    ferry: "Balsa",
-    boat: "Barco",
-    walk: "A pé",
-    transfer: "Transfer",
-    other: "Outro transporte",
-  };
-  const excursionTransportLabel = excursionRecord?.transport_mode
-    ? (transportLabels[String(excursionRecord.transport_mode)] ??
-      String(excursionRecord.transport_mode))
-    : undefined;
-  const transportLabel = [
-    excursionTransportLabel,
-    ...relatedEntries.map((entry) =>
-      entry.kind === "excursion"
-        ? entry.transportMode
-          ? (transportLabels[entry.transportMode] ?? entry.transportMode)
-          : undefined
-        : entry.kind === "activity" && entry.activityType === "excursion"
-          ? entry.notes
-          : undefined,
-    ),
-  ]
-    .filter(Boolean)
-    .join(" · ");
-  return {
-    id: group.id,
-    title: group.title,
-    origin: base?.title ?? group.parentGroupTitle ?? "Base de origem",
-    originId: basePlaceId,
-    destinations: destinations.length
-      ? destinations
-      : group.places.map((place) => ({ id: place.id, name: place.name, attractions: [] })),
-    durationLabel: group.durationLabel,
-    transportLabel: transportLabel || undefined,
-    summary: relatedAttractions.length ? undefined : group.notes,
-    statusState: group.statusState ?? "suggestion",
-  };
-});
+const excursionCardItems = composeExcursionCards(
+  dayTrips,
+  domainRecords,
+  editorialItems,
+  dayPlans,
+).items;
 const hero = media.find((item) => item.id === "egypt-2027:media-usage:cover");
 const gallery = media
   .filter((item) => item.role === "gallery" && (item.position ?? 0) > 1)

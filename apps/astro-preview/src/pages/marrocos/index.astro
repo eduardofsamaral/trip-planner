@@ -4,13 +4,9 @@ import EditorialSections from "../../components/EditorialSections.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 import { composeVisitGroupCollections } from "../../lib/visit-group-collections.js";
+import { composeExcursionCards } from "../../lib/excursion-card-composer.js";
 import { composeMoroccoCityBasePanelEditorial } from "../../lib/morocco-city-base-editorial.js";
-import {
-  editorialReferencesVisitGroup,
-  editorialSubjectReferences,
-  isExcursionAttraction,
-  placeBelongsToBase,
-} from "../../lib/city-base-editorial-association.js";
+import { editorialSubjectReferences } from "../../lib/city-base-editorial-association.js";
 import TripGallery from "../../components/TripGallery/TripGallery.astro";
 import DailyTimeline from "../../components/DailyTimeline/DailyTimeline.astro";
 import TripPageTemplate from "../../components/TripPageTemplate.astro";
@@ -23,11 +19,6 @@ import TripBudgetSummary from "../../components/TripBudgetSummary/TripBudgetSumm
 import ItineraryCircuitHeader from "../../components/ItineraryCircuitHeader/ItineraryCircuitHeader.astro";
 import ItineraryCircuitPresentation from "../../components/ItineraryCircuitPresentation/ItineraryCircuitPresentation.astro";
 import CityBase from "../../components/CityBase/CityBase.astro";
-import type {
-  EditorialRecord,
-  RegionEditorial,
-} from "../../../../../packages/domain/src/editorial-records.js";
-import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
 import {
   editorialDomainRecords,
@@ -102,47 +93,12 @@ const circuitEditorialItems = editorialItems.filter(
     item.type === "AttractionEditorial" &&
     refsOf(item).some((ref) => ref.type === "Place" && circuitStopPlaceIds.has(ref.id)),
 );
-const excursionCardItems = dayTrips.map((group) => {
-  const base = bases.find((candidate) => candidate.id === group.parentGroupId);
-  const basePlaceId = base?.places[0]?.id ?? "";
-  const activityIds = domainRecords
-    .filter((record) => record.type === "Activity" && record.activity_type === "excursion")
-    .map((record) => record.id);
-  const destinations = group.places.map((place) => ({
-    id: place.id,
-    name: place.name,
-    attractions: editorialItems.filter(
-      (item): item is Extract<EditorialRecord, { type: "AttractionEditorial" }> =>
-        item.type === "AttractionEditorial" &&
-        refsOf(item).some((ref) => ref.type === "Place" && ref.id === place.id) &&
-        refsOf(item).some((ref) => ref.type === "Activity" && activityIds.includes(ref.id)),
-    ),
-  }));
-  const relatedEntries = dayPlans
-    .filter((day) => day.base?.id === basePlaceId && day.kind === "excursion")
-    .flatMap((day) => day.entries);
-  const transportLabel = relatedEntries
-    .map((entry) =>
-      entry.kind === "excursion"
-        ? entry.transportMode
-        : entry.kind === "activity" && entry.activityType === "excursion"
-          ? entry.notes
-          : undefined,
-    )
-    .filter(Boolean)
-    .join(" · ");
-  return {
-    id: group.id,
-    title: group.title,
-    origin: base?.title ?? group.parentGroupTitle ?? "Base de origem",
-    originId: basePlaceId,
-    destinations,
-    durationLabel: group.durationLabel,
-    transportLabel: transportLabel || undefined,
-    summary: group.notes,
-    statusState: group.statusState ?? "suggestion",
-  };
-});
+const excursionCardItems = composeExcursionCards(
+  dayTrips,
+  domainRecords,
+  editorialItems,
+  dayPlans,
+).items;
 const intercityStages = routeStages.filter((stage) => stage.sequence > 4);
 const transportLegs = domainRecords.filter((record) => record.type === "TransportLeg");
 const routeOrder = ["marrakech", "atlas-sahara", "fez", "rabat", "casablanca"];
