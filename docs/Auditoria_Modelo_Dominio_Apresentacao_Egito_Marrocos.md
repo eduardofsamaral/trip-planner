@@ -1011,7 +1011,7 @@ Foi criado `apps/astro-preview/src/lib/excursion-card-composer.ts` como fronteir
 - Resolve VisitGroup, VisitGroup pai, Place e Excursion por referências completas `scope/type/id`, exigindo resolução única.
 - No Egito, respeita a referência explícita `VisitGroup.stage_refs → Excursion`; quando um bate-volta não possui `stage_refs`, só infere a excursão quando origem e pelo menos um destino coincidem por referências tipadas completas e a candidata é única.
 - Em Marrocos, onde os VisitGroups de bate-volta não têm `stage_refs`, a associação usa a referência canônica do VisitGroup pai, `Excursion.departure_base` e os destinos tipados. Ambiguidade não escolhe a primeira candidata.
-- Valida que a origem da Excursion corresponde ao Place da base e que seus destinos compartilham referências canônicas com o VisitGroup. Destinos adicionais da Excursion são preservados (por exemplo, Saqqara e Mênfis, embora o VisitGroup use Saqqara como destino representativo).
+- Valida que a base possui um único Place de origem, que a origem da Excursion corresponde a esse Place e que todos os destinos do VisitGroup estão contidos nos destinos canônicos da Excursion. Destinos adicionais da Excursion são preservados (por exemplo, Saqqara e Mênfis, embora o VisitGroup use Saqqara como destino representativo).
 - Associa AttractionEditorial somente por referência exata ao Place de destino, sem comparar ID isolado ou título/nome.
 - Mantém no view model as referências de VisitGroup, Excursion, origem e cada destino, além dos dados de apresentação.
 - Remove das páginas a composição inline anterior; ambas usam o mesmo compositor. Não altera políticas editoriais distintas fora desta fronteira.
