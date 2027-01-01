@@ -119,6 +119,14 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
       if (!parent) add("day-trip-parent-required", "blocking", `${path}.parent_group`, "Bate-volta precisa identificar sua cidade-base.");
       else if (groupById.get(parent.id)?.group_type !== "base")
         add("day-trip-parent-not-base", "blocking", `${path}.parent_group`, "O agrupamento-pai de um bate-volta deve ser uma cidade-base.");
+      const excursionReferences = asArray(group.excursion_refs)
+        .map(asReference)
+        .filter((reference): reference is TypedReference => reference !== undefined);
+      if (excursionReferences.length !== 1) {
+        add("day-trip-excursion-reference-cardinality", "blocking", `${path}.excursion_refs`, "Bate-volta deve declarar exatamente uma referência explícita a Excursion.");
+      } else if (excursionReferences[0]?.type !== "Excursion") {
+        add("day-trip-excursion-reference-type", "blocking", `${path}.excursion_refs`, "A referência do bate-volta deve apontar para Excursion.");
+      }
     }
     if (groupType === "itinerary_circuit" && places.length < 2)
       add("circuit-needs-multiple-places", "blocking", `${path}.places`, "Circuito itinerante precisa abranger ao menos dois lugares.");
