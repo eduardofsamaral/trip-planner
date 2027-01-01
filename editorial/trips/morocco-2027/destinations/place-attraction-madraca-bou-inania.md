@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-madraca-bou-inania
     type: AttractionEditorial
-    title: Madraça Bou Inania — Fez
+    title: Madraça Bou Inania
     summary: Madraça merínida do século XIV, com pátio e decoração em zellige, madeira e estuque.
     subject_refs:
       - scope: shared
@@ -46,7 +46,7 @@ records:
 
 # Madraça Bou Inania
 
-## Madraça Bou Inania — Fez
+## Madraça Bou Inania
 
 Madraça merínida do século XIV, com pátio e decoração em zellige, madeira e estuque.
 
