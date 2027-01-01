@@ -145,7 +145,7 @@ test("associates Egypt food through scoped typed FoodExperience and Restaurant r
     title: "Restaurante local",
     subject_refs: [
       { scope: "trip", type: "Restaurant", id: "restaurant-koshari" },
-      { scope: "trip", type: "Place", id: "place:cairo" },
+      { scope: "shared", type: "Place", id: "place:cairo" },
     ],
   };
   const sharedFood: FoodExperienceRecord = {
