@@ -9,6 +9,7 @@ export type DomainRecordType =
   | "Decision"
   | "EmergencyContact"
   | "Evidence"
+  | "EditorialContent"
   | "Excursion"
   | "FoodExperience"
   | "FoodEditorial"
