@@ -1,35 +1,38 @@
 export type ReferenceScope = "shared" | "trip";
 
-export type DomainRecordType =
-  | "Activity"
-  | "AttractionEditorial"
-  | "BudgetItem"
-  | "CityEditorial"
-  | "DayPlan"
-  | "Decision"
-  | "EmergencyContact"
-  | "Evidence"
-  | "Excursion"
-  | "FoodExperience"
-  | "FoodEditorial"
-  | "LocalTransportEditorial"
-  | "MediaAsset"
-  | "MediaUsage"
-  | "NarrativeBlock"
-  | "Place"
-  | "RegionEditorial"
-  | "Restaurant"
-  | "RestaurantEditorial"
-  | "RouteStage"
-  | "SeasonalComparison"
-  | "Stay"
-  | "StayEditorial"
-  | "TransitConnection"
-  | "TransportLeg"
-  | "TransportOptionGroup"
-  | "TripBudgetSummary"
-  | "VisaRequirement"
-  | "VisitGroup";
+export const domainRecordTypes = [
+  "Activity",
+  "AttractionEditorial",
+  "BudgetItem",
+  "CityEditorial",
+  "DayPlan",
+  "Decision",
+  "EmergencyContact",
+  "Evidence",
+  "Excursion",
+  "FoodExperience",
+  "FoodEditorial",
+  "LocalTransportEditorial",
+  "MediaAsset",
+  "MediaUsage",
+  "NarrativeBlock",
+  "Place",
+  "RegionEditorial",
+  "Restaurant",
+  "RestaurantEditorial",
+  "RouteStage",
+  "SeasonalComparison",
+  "Stay",
+  "StayEditorial",
+  "TransitConnection",
+  "TransportLeg",
+  "TransportOptionGroup",
+  "TripBudgetSummary",
+  "VisaRequirement",
+  "VisitGroup",
+] as const;
+
+export type DomainRecordType = (typeof domainRecordTypes)[number];
 
 export interface TypedReference {
   scope: ReferenceScope;
