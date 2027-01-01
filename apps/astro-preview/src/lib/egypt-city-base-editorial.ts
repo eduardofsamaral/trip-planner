@@ -118,9 +118,8 @@ export function composeEgyptCityBasePanel(
     const foodResolution = resolveFoodExperience(item, domainRecords);
     if (foodResolution.status !== "resolved") return false;
     const restaurantReferences =
-      foodResolution.record.where_to_find?.filter(
-        (reference) => reference.type === "Restaurant",
-      ) ?? [];
+      foodResolution.record.where_to_find?.filter((reference) => reference.type === "Restaurant") ??
+      [];
     return editorialItems.some((candidate) => {
       if (candidate.type !== "RestaurantEditorial") return false;
       const candidateRefs = editorialSubjectReferences(candidate);
