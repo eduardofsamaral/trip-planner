@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 3.3  
+**Versão:** 3.4  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -562,6 +562,14 @@ A autoridade do dado é o campo efetivamente consumido pelo renderer. No fluxo `
 A regra abrange todos os 16 roteiros existentes e novos roteiros. Conexões técnicas sem visita ou noite turístico são exceção e podem ser descritas pela função operacional, sem serem apresentadas como destinos.
 
 
+### 3.4 — 01/01/2027: referência canônica de excursões em bate-voltas
+
+- `VisitGroup.excursion_refs` passa a ser a relação exclusiva entre cada `VisitGroup` do tipo `day_trip` e sua `Excursion`, com exatamente uma referência tipada e resolvível.
+- `VisitGroup.stage_refs` permanece reservado às etapas `RouteStage` dos circuitos itinerantes.
+- A validação e a composição não inferem associações por base, origem, destino, título ou nome.
+- A base de partida e os destinos da `Excursion` devem ser coerentes com as referências do `VisitGroup`.
+
+
 **Vocabulário de hospedagem:** usar “noite/noites” para quantidades e indicadores (por exemplo, “5 noites em Cairo”); preservar “pernoite” quando designar o ato ou a necessidade de passar a noite em um local (por exemplo, “pernoite em Midelt”, “exige pernoite no deserto” ou “pernoite logístico”). Não substituir termos de domínio como `overnightCount` e `overnightPlace`.
 
 
@@ -587,6 +595,9 @@ As regras deste contrato são obrigatórias para todos os roteiros, independente
 - Cada atração aparece uma única vez. Não duplicar ficha, conteúdo, custos, mídias ou fontes em diferentes contextos.
 - Um bate-volta não é uma AttractionEditorial.
 - Relações entre Excursion, Place e AttractionEditorial devem ser explícitas e tipadas; nunca inferidas por títulos ou texto livre.
+- Todo `VisitGroup` com `group_type: day_trip` deve declarar exatamente uma referência tipada a `Excursion` em `excursion_refs`. A associação não pode ser inferida por `parent_group`, origem, destino, título ou coincidência de IDs.
+- `stage_refs` permanece reservado à associação de `RouteStage` em circuitos itinerantes; não representa a relação entre bate-volta e excursão.
+- `excursion_refs` deve resolver para um registro `Excursion` único no mesmo dataset, com `scope/type/id` completos. A origem da excursão deve corresponder ao único Place da cidade-base pai, e todos os Places do VisitGroup devem estar contidos nos destinos da Excursion.
 - VisitGroup, quando usado para organização editorial, não duplica os atributos canônicos da Excursion.
 
 Na migração, verificar domínio, relações, atributos estruturados, narrativa editorial, composição pública, proveniência, estados editoriais, testes e apresentação responsiva. Preservar conteúdo e decisões válidas; não criar atrações ou dados para preencher lacunas.

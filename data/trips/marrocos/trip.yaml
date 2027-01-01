@@ -105,6 +105,10 @@ records:
         type: Place
         id: place:city:meknes
     overnight_count: 0
+    excursion_refs:
+      - scope: trip
+        type: Excursion
+        id: morocco-2027:excursion:meknes
     parent_group:
       scope: trip
       type: VisitGroup
@@ -521,6 +525,10 @@ records:
         type: Place
         id: place:other:volubilis
     overnight_count: 0
+    excursion_refs:
+      - scope: trip
+        type: Excursion
+        id: morocco-2027:excursion:volubilis
     parent_group:
       scope: trip
       type: VisitGroup

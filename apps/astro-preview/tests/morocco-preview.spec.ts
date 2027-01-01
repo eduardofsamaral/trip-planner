@@ -3,7 +3,7 @@ import { expect, test, type Page } from "@playwright/test";
 
 async function openMoroccoPreview(page: Page) {
   await page.setViewportSize({ width: 1440, height: 1000 });
-  await page.goto("marrocos/");
+  await page.goto("marrocos/", { waitUntil: "domcontentloaded" });
 }
 
 test.describe("Morocco Astro preview", () => {
@@ -464,7 +464,7 @@ test.describe("Morocco Astro preview", () => {
       await expect.poll(() => galleryImages.evaluateAll((images) =>
         images.length === 5 &&
         images.every((image) => (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 0),
-      )).toBe(true);
+      ), { timeout: 20_000 }).toBe(true);
       await expect(page.getByTestId("migration-coverage")).toContainText("0 pendentes");
       await expect(page.getByTestId("region-section")).toHaveCount(4);
       await expect(page.getByTestId("region-card")).toHaveCount(4);

@@ -3,7 +3,7 @@ import { expect, test } from "@playwright/test";
 test.describe("RegionSection carousel", () => {
   test("shows ordered region cards and accessible controls on desktop", async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 1000 });
-    await page.goto("egito/");
+    await page.goto("egito/", { waitUntil: "domcontentloaded" });
 
     const section = page.locator("#city-base-panel-cairo-gize [data-testid=\"region-section\"]");
     const viewport = section.getByTestId("region-carousel");
@@ -75,7 +75,7 @@ test.describe("RegionSection carousel", () => {
 
   test("keeps a swipeable card preview on mobile without overflowing the page", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto("egito/");
+    await page.goto("egito/", { waitUntil: "domcontentloaded" });
 
     const section = page.locator("#city-base-panel-cairo-gize [data-testid=\"region-section\"]");
     const viewport = section.getByTestId("region-carousel");

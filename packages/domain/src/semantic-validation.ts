@@ -119,6 +119,14 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
       if (!parent) add("day-trip-parent-required", "blocking", `${path}.parent_group`, "Bate-volta precisa identificar sua cidade-base.");
       else if (groupById.get(parent.id)?.group_type !== "base")
         add("day-trip-parent-not-base", "blocking", `${path}.parent_group`, "O agrupamento-pai de um bate-volta deve ser uma cidade-base.");
+      const excursionReferences = asArray(group.excursion_refs)
+        .map(asReference)
+        .filter((reference): reference is TypedReference => reference !== undefined);
+      if (excursionReferences.length !== 1) {
+        add("day-trip-excursion-reference-cardinality", "blocking", `${path}.excursion_refs`, "Bate-volta deve declarar exatamente uma referência explícita a Excursion.");
+      } else if (excursionReferences[0]?.type !== "Excursion") {
+        add("day-trip-excursion-reference-type", "blocking", `${path}.excursion_refs`, "A referência do bate-volta deve apontar para Excursion.");
+      }
     }
     if (groupType === "itinerary_circuit" && places.length < 2)
       add("circuit-needs-multiple-places", "blocking", `${path}.places`, "Circuito itinerante precisa abranger ao menos dois lugares.");
@@ -132,6 +140,60 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
       add("transit-connection-not-base", "warning", `${path}.parent_group`, "Conexão de trânsito não deve ser tratada como cidade-base.");
     if (typeof group.start_date === "string" && typeof group.end_date === "string" && group.end_date < group.start_date)
       add("visit-group-date-order", "blocking", path, "A data final do agrupamento antecede a inicial.");
+  }
+
+  const referenceKey = (reference: TypedReference) =>
+    `${reference.scope}:${reference.type}:${reference.id}`;
+  const resolveUniqueReference = (reference: TypedReference | undefined) => {
+    if (!reference) return undefined;
+    const matches = allRecords.filter(
+      (record) =>
+        record.scope === reference.scope &&
+        record.type === reference.type &&
+        record.id === reference.id,
+    );
+    return matches.length === 1 ? matches[0] : undefined;
+  };
+  for (const group of groups.filter((record) => record.group_type === "day_trip")) {
+    const excursionReference = asReference(asArray(group.excursion_refs)[0]);
+    const parentReference = asReference(group.parent_group);
+    const parent = resolveUniqueReference(parentReference);
+    const excursion = resolveUniqueReference(excursionReference);
+    if (!parent || parent.type !== "VisitGroup" || !excursion || excursion.type !== "Excursion") continue;
+    const basePlaces = asArray(parent.places)
+      .map(asReference)
+      .filter((reference): reference is TypedReference => Boolean(reference));
+    const departure = asReference(excursion.departure_base);
+    if (
+      basePlaces.length === 1 &&
+      departure &&
+      referenceKey(basePlaces[0]!) !== referenceKey(departure)
+    ) {
+      add(
+        "day-trip-excursion-origin-mismatch",
+        "blocking",
+        `records[${group.id}].excursion_refs`,
+        "A origem da Excursion deve corresponder ao Place único da cidade-base pai.",
+      );
+    }
+    const visitDestinations = asArray(group.places)
+      .map(asReference)
+      .filter((reference): reference is TypedReference => Boolean(reference));
+    const excursionDestinations = asArray(excursion.destinations)
+      .map(asReference)
+      .filter((reference): reference is TypedReference => Boolean(reference));
+    if (
+      visitDestinations.some((destination) =>
+        !excursionDestinations.some((candidate) => referenceKey(candidate) === referenceKey(destination)),
+      )
+    ) {
+      add(
+        "day-trip-excursion-destination-mismatch",
+        "blocking",
+        `records[${group.id}].excursion_refs`,
+        "Todos os Places do VisitGroup devem estar incluídos nos destinos canônicos da Excursion.",
+      );
+    }
   }
 
   const stages = records.filter((record) => record.type === "RouteStage");

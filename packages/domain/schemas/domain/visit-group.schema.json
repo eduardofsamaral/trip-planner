@@ -63,6 +63,21 @@
         "$ref": "../common/reference.schema.json"
       }
     },
+    "excursion_refs": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["scope", "type", "id"],
+        "properties": {
+          "scope": { "enum": ["shared", "trip"] },
+          "type": { "const": "Excursion" },
+          "id": { "$ref": "../common/id.schema.json" }
+        }
+      }
+    },
     "travel_hours_each_way": {
       "type": "number",
       "minimum": 0
@@ -118,5 +133,19 @@
       "type": "string",
       "minLength": 1
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "group_type": { "const": "day_trip" } },
+        "required": ["group_type"]
+      },
+      "then": {
+        "properties": {
+          "excursion_refs": { "$ref": "#/properties/excursion_refs" }
+        },
+        "required": ["excursion_refs"]
+      }
+    }
+  ]
 }

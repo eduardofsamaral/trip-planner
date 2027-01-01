@@ -86,10 +86,8 @@ function transportLabel(value: unknown): string | undefined {
 
 /**
  * Composes excursion cards from canonical VisitGroup, Excursion, Place and
- * AttractionEditorial references. IDs or display names are never used to
- * infer a relationship. A Morocco day trip without stage_refs is linked only
- * when its parent base and destination references uniquely identify one
- * Excursion record.
+ * AttractionEditorial references. Every day trip must declare exactly one
+ * excursion_refs relationship; no relationship is inferred from other fields.
  */
 export function composeExcursionCards(
   dayTrips: readonly PublicationVisitGroup[],
@@ -158,58 +156,23 @@ export function composeExcursionCards(
       continue;
     }
 
-    const explicitExcursionReferences = references(groupRecord.stage_refs).filter(
-      (reference) => reference.type === "Excursion",
-    );
-    let excursionRecord: DomainRecord | undefined;
-    let excursionReference: TypedReference | undefined;
-
-    if (explicitExcursionReferences.length > 1) {
+    const explicitExcursionReferences = references(groupRecord.excursion_refs);
+    const excursionReference = explicitExcursionReferences[0];
+    if (
+      explicitExcursionReferences.length !== 1 ||
+      !excursionReference ||
+      excursionReference.type !== "Excursion"
+    ) {
       issues.push({
-        code: "excursion-ambiguous",
+        code: explicitExcursionReferences.length > 1 ? "excursion-ambiguous" : "excursion-missing",
         visitGroupId: group.id,
-        message: "O VisitGroup aponta para mais de uma Excursion; a associação não é inferida.",
+        message:
+          "O VisitGroup deve declarar exatamente uma referência explícita e tipada a Excursion.",
       });
       continue;
     }
-
-    if (explicitExcursionReferences.length === 1) {
-      excursionReference = explicitExcursionReferences[0];
-      excursionRecord = resolveRecord(excursionReference, domainRecords);
-    } else {
-      const candidates = domainRecords.filter((record) => {
-        if (record.type !== "Excursion") return false;
-        const departure = isReference(record.departure_base) ? record.departure_base : undefined;
-        const destinations = references(record.destinations);
-        return Boolean(
-          departure &&
-          basePlaceReferences.some((reference) => sameReference(reference, departure)) &&
-          destinations.some((destination) =>
-            destinationReferences.some((reference) => sameReference(reference, destination)),
-          ),
-        );
-      });
-      if (candidates.length === 1) {
-        excursionRecord = candidates[0];
-        excursionReference = {
-          scope: excursionRecord.scope,
-          type: "Excursion",
-          id: excursionRecord.id,
-        };
-      } else {
-        issues.push({
-          code: candidates.length > 1 ? "excursion-ambiguous" : "excursion-missing",
-          visitGroupId: group.id,
-          message:
-            candidates.length > 1
-              ? "Mais de uma Excursion corresponde às referências de origem e destino."
-              : "Nenhuma Excursion corresponde às referências tipadas de origem e destino.",
-        });
-        continue;
-      }
-    }
-
-    if (!excursionRecord || !excursionReference) {
+    const excursionRecord = resolveRecord(excursionReference, domainRecords);
+    if (!excursionRecord) {
       issues.push({
         code: "excursion-missing",
         visitGroupId: group.id,

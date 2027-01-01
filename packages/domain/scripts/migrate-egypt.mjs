@@ -187,11 +187,21 @@ function convert(raw) {
     const placeId = item.destination === 'Abu Simbel' ? 'place:attraction:abu-simbel' : 'place:other:' + slug(item.destination);
     if (item.destination !== 'Abu Simbel') sharedRecords.push(place(placeId, item.destination, 'other', 'EG', shared('Place', 'place:country:egypt')));
     if (!cities[item.origin]) throw new Error('Origem de bate-volta sem Place: ' + item.origin);
+    const excursionId = recordId('excursion', slug(item.destination));
+    if (!records.some((record) => record.type === 'Excursion' && record.id === excursionId)) {
+      add({
+        id: excursionId, type: 'Excursion', title: item.title + ' desde ' + item.origin,
+        departure_base: cities[item.origin], destinations: [shared('Place', placeId)],
+        transport_mode: 'other', overnight_count: 0, certainty: 'suggestion',
+      });
+    }
     add({
       id: recordId('visit-group', 'day-trip-' + (index + 1)), type: 'VisitGroup', group_type: 'day_trip',
       title: item.title, places: [shared('Place', placeId)],
+      status_state: item.status_state || 'suggestion', duration_label: item.period,
       notes: [item.summary, item.period].filter(Boolean).join(' · '),
       parent_group: groupByName.get(item.origin),
+      excursion_refs: [trip('Excursion', excursionId)],
     });
   }
 

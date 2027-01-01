@@ -45,6 +45,9 @@ describe("Egypt typed editorial aggregate", () => {
       "place:attraction:great-sphinx",
     ].sort());
     expect(attractionPlaces.every((record) => (record.parent as { id?: string } | undefined)?.id === "place:city:cairo-giza")).toBe(true);
+    const dayTrips = loaded.dataset!.records.filter((record) => record.type === "VisitGroup" && record.group_type === "day_trip");
+    expect(dayTrips).toHaveLength(3);
+    expect(dayTrips.every((group) => Array.isArray(group.excursion_refs) && group.excursion_refs.length === 1 && (group.excursion_refs[0] as { type?: string }).type === "Excursion")).toBe(true);
     const cityEditorial = loaded.dataset!.records.filter((record) => record.type === "CityEditorial");
     expect(cityEditorial.map((record) => record.id).sort()).toEqual([
       "egypt-2027:editorial:cairo-gize",
@@ -246,7 +249,7 @@ describe("Egypt typed editorial aggregate", () => {
       statusState: "suggestion",
       parentGroupId: "egypt-2027:visit-group:luxor",
     });
-    expect(find("egypt-2027:visit-group:day-trip-3")?.stage_refs).toContainEqual({
+    expect(find("egypt-2027:visit-group:day-trip-3")?.excursion_refs).toContainEqual({
       scope: "trip", type: "Excursion", id: "egypt-2027:excursion:dendera",
     });
     expect(publication.dayPlans).toHaveLength(16);
@@ -258,9 +261,10 @@ describe("Egypt typed editorial aggregate", () => {
     expect(astroPage).toContain('import { composeExcursionCards } from "../../lib/excursion-card-composer.js";');
     expect(astroPage).toContain("const excursionCardItems = composeExcursionCards(");
     const excursionComposer = read("apps/astro-preview/src/lib/excursion-card-composer.ts");
-    expect(excursionComposer).toContain("sameReference(reference, departure)");
+    expect(excursionComposer).toContain("references(groupRecord.excursion_refs)");
     expect(excursionComposer).toContain("sameReference(subject, reference)");
     expect(excursionComposer).toContain("excursion-ambiguous");
+    expect(excursionComposer).not.toContain("const candidates = domainRecords.filter");
   });
 
   it("keeps the Astro loader independent from Markdown parsing and legacy publication markers", () => {
@@ -811,7 +815,7 @@ describe("Egypt typed editorial aggregate", () => {
       overnight_count: 0,
       certainty: "suggestion",
     });
-    expect(find("egypt-2027:visit-group:day-trip-1")?.stage_refs).toContainEqual({
+    expect(find("egypt-2027:visit-group:day-trip-1")?.excursion_refs).toContainEqual({
       scope: "trip", type: "Excursion", id: "egypt-2027:excursion:saqqara-memphis",
     });
     expect(find("egypt-2027:visit-group:day-trip-1")?.places).toEqual([
