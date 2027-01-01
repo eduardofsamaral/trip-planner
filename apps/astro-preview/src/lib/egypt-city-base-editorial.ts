@@ -103,7 +103,14 @@ export function composeEgyptCityBasePanel(
   );
   const localDomainItems = transversalItems.filter((item) => {
     const refs = editorialSubjectReferences(item);
-    if (refs.some((reference) => reference.type === "Place" && reference.id === basePlaceId)) {
+    if (
+      refs.some(
+        (reference) =>
+          reference.scope === "shared" &&
+          reference.type === "Place" &&
+          reference.id === basePlaceId,
+      )
+    ) {
       return true;
     }
     if (item.type !== "FoodEditorial") return false;
