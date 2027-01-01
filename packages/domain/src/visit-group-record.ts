@@ -58,7 +58,7 @@ export const visitGroupTypes: readonly VisitGroupType[] = [
  * Narrows a record already accepted by its family JSON Schema.
  * This guard verifies the discriminants; it does not replace schema parsing.
  */
-export function isVisitGroupRecord(record: IndexedRecord): record is VisitGroupRecord {
+export function isVisitGroupRecord(record: IndexedRecord & { group_type?: unknown }): record is VisitGroupRecord {
   if (record.type !== "VisitGroup" || typeof record !== "object" || record === null) return false;
   const groupType = (record as IndexedRecord & { group_type?: unknown }).group_type;
   return typeof groupType === "string" && visitGroupTypes.includes(groupType as VisitGroupType);
