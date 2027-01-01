@@ -928,3 +928,35 @@ A PR #687 foi integrada à main pelo merge commit `6f99e389c35be7f5392aa1c8b7a1b
 5. Typecheck, testes de domínio, E2E Egito/Marrocos e workflows aplicáveis devem passar no SHA exato da PR antes de sua aprovação.
 
 **Limitações preservadas para próximas fatias:** `EditorialDomainRecord` é uma união TypeScript explícita validada por predicate no adapter, mas sua equivalência campo a campo com os JSON Schemas ainda precisa ser demonstrada ou gerada; `editorialDomainRecords` ainda filtra registros não reconhecidos; o fallback por título/nome permanece; outros consumidores das páginas ainda usam `DomainRecord` para famílias fora do escopo desta associação. Portanto, esta alteração fecha somente a fronteira do compositor Egito e não declara concluída a tipagem forte de domínio de ponta a ponta.
+
+
+## 27. Associação de CityEditorial exclusivamente por referências canônicas
+
+**Baseline consultado:** `main`, commit `5a68e617b3f21902203d764452217444685c98ac93a0a6cdb5db837a99344ad1` (merge da PR #688).
+
+### 27.1 Evidência dos dados reais
+
+A inspeção dos sete registros `CityEditorial` publicados nos dois pilotos confirmou referências canônicas em todos eles:
+
+- Egito: Cairo/Gizé, Aswan e Luxor possuem `subject_refs` para o `Place` compartilhado e para o `VisitGroup` da respectiva base.
+- Marrocos: Marrakech, Fez, Rabat e Casablanca possuem as mesmas duas relações tipadas, para `Place` e `VisitGroup`.
+
+A seleção por título não é necessária para os dados vigentes. Além de duplicar uma relação já modelada, ela pode associar uma ficha à base errada quando títulos coincidem ou referências apontam para outro lugar.
+
+### 27.2 Alteração implementada
+
+- Os compositores de Egito e Marrocos selecionam `CityEditorial` somente quando existe referência correspondente ao `VisitGroup` da base ou ao `Place` principal.
+- Removido o fallback por igualdade de título nos dois compositores.
+- Preservadas as políticas contextuais restantes de cada destino, inclusive a regra gastronômica do Egito e a alocação transversal de gastronomia de Marrocos.
+- Testes cobrem associação por referência canônica, rejeição de ficha com título coincidente mas referência não correspondente e ausência de associação quando nenhuma referência resolve.
+- Nenhum registro editorial, schema, Publication Plan, conteúdo, mídia ou decisão de viagem foi alterado.
+
+### 27.3 Critérios e limites
+
+1. As sete fichas reais de cidade-base dos pilotos possuem referências a Place e VisitGroup.
+2. Compositores não associam CityEditorial por título ou nome.
+3. Referência válida a VisitGroup ou Place continua suficiente para associar a ficha à base correspondente.
+4. Fichas com título igual, mas referências a outro Place/VisitGroup, não são associadas.
+5. Testes e workflows aplicáveis devem passar no SHA exato da PR.
+
+**Limite:** esta fatia não altera a política de associação de FoodEditorial por nome de FoodExperience do Egito, que é uma regra contextual distinta e permanece pendente de análise com os registros reais e cobertura de ambiguidade. Também não altera as associações de outras famílias editoriais.

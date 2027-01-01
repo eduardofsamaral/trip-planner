@@ -119,7 +119,7 @@ const days: PublicationDayPlan[] = [{
   }],
 }];
 
-test("associates city and region by typed VisitGroup and preserves title fallback", () => {
+test("associates Morocco city by canonical VisitGroup/Place references and rejects title-only matches", () => {
   const result = composeMoroccoCityBasePanelEditorial(
     base,
     [titleFallbackCity, city, region],
@@ -127,16 +127,34 @@ test("associates city and region by typed VisitGroup and preserves title fallbac
     [],
   );
 
-  expect(result.editorial.city[0]?.id).toBe("city-marrakech");
+  expect(result.editorial.city.map((item) => item.id)).toEqual(["city-marrakech"]);
   expect(result.editorial.regions.map((item) => item.id)).toEqual(["region-medina"]);
 
-  const fallback = composeMoroccoCityBasePanelEditorial(
-    { ...base, title: "Fez", places: [{ id: "place:fez", name: "Fez" }] },
-    [titleFallbackCity],
+  const canonicalFez: CityEditorial = {
+    ...titleFallbackCity,
+    subject_refs: [{ scope: "shared", type: "Place", id: "place:fez" }],
+  };
+  const fezBase = {
+    ...base,
+    id: "trip:VisitGroup:fez",
+    title: "Fez",
+    places: [{ id: "place:fez", name: "Fez" }],
+  };
+  const byPlaceReference = composeMoroccoCityBasePanelEditorial(
+    fezBase,
+    [canonicalFez],
     places,
     [],
   );
-  expect(fallback.editorial.city[0]?.id).toBe("city-fez");
+  expect(byPlaceReference.editorial.city.map((item) => item.id)).toEqual(["city-fez"]);
+
+  const titleOnly = composeMoroccoCityBasePanelEditorial(
+    fezBase,
+    [{ ...titleFallbackCity, subject_refs: [{ scope: "shared", type: "Place", id: "place:unrelated" }] }],
+    places,
+    [],
+  );
+  expect(titleOnly.editorial.city).toEqual([]);
 });
 
 test("keeps local attraction, restaurant and VisitGroup transport while excluding food and excursion attraction", () => {

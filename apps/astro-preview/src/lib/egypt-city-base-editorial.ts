@@ -42,18 +42,13 @@ export function composeEgyptCityBasePanel(
     (item): item is Extract<EditorialRecord, { type: "CityEditorial" }> =>
       item.type === "CityEditorial",
   );
-  const city =
-    cityEditorialItems.find((item) =>
-      editorialSubjectReferences(item).some(
-        (reference) => reference.type === "VisitGroup" && reference.id === base.id,
-      ),
-    ) ??
-    cityEditorialItems.find((item) =>
-      editorialSubjectReferences(item).some(
-        (reference) => reference.type === "Place" && reference.id === basePlaceId,
-      ),
-    ) ??
-    cityEditorialItems.find((item) => item.title === base.title);
+  const city = cityEditorialItems.find((item) =>
+    editorialSubjectReferences(item).some(
+      (reference) =>
+        (reference.type === "VisitGroup" && reference.id === base.id) ||
+        (reference.type === "Place" && reference.id === basePlaceId),
+    ),
+  );
 
   const regions = editorialItems.filter(
     (item): item is RegionEditorial =>
