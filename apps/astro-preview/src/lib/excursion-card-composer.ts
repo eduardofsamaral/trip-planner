@@ -8,9 +8,14 @@ import type { EditorialRecord } from "../../../../packages/domain/src/editorial-
 import type { ExcursionCardItem } from "./excursion-card-contract.js";
 
 export interface ExcursionAssociationIssue {
-  code: "visit-group-missing" | "parent-group-missing" | "excursion-missing" |
-    "excursion-ambiguous" | "place-reference-invalid" | "place-reference-unresolved" |
-    "excursion-destination-mismatch";
+  code:
+    | "visit-group-missing"
+    | "parent-group-missing"
+    | "excursion-missing"
+    | "excursion-ambiguous"
+    | "place-reference-invalid"
+    | "place-reference-unresolved"
+    | "excursion-destination-mismatch";
   visitGroupId: string;
   message: string;
 }
@@ -133,9 +138,7 @@ export function composeExcursionCards(
     const originReference = basePlaceReferences.find((reference) =>
       Boolean(resolvePlace(reference, domainRecords)),
     );
-    const originRecord = originReference
-      ? resolvePlace(originReference, domainRecords)
-      : undefined;
+    const originRecord = originReference ? resolvePlace(originReference, domainRecords) : undefined;
     if (!originReference || !originRecord) {
       issues.push({
         code: "place-reference-unresolved",
@@ -182,10 +185,10 @@ export function composeExcursionCards(
         const destinations = references(record.destinations);
         return Boolean(
           departure &&
-            basePlaceReferences.some((reference) => sameReference(reference, departure)) &&
-            destinations.some((destination) =>
-              destinationReferences.some((reference) => sameReference(reference, destination)),
-            ),
+          basePlaceReferences.some((reference) => sameReference(reference, departure)) &&
+          destinations.some((destination) =>
+            destinationReferences.some((reference) => sameReference(reference, destination)),
+          ),
         );
       });
       if (candidates.length === 1) {
@@ -271,9 +274,7 @@ export function composeExcursionCards(
     const relatedDays = dayPlans.filter(
       (day) =>
         day.base?.id === originRecord.id &&
-        day.entries.some(
-          (entry) => entry.kind === "excursion" && entry.id === excursionRecord?.id,
-        ),
+        day.entries.some((entry) => entry.kind === "excursion" && entry.id === excursionRecord?.id),
     );
     const dayTransport = relatedDays
       .flatMap((day) => day.entries)
