@@ -138,6 +138,8 @@ describe("Morocco structured publication aggregate", () => {
     expect(groups.filter((record) => record.group_type === "base")).toHaveLength(4);
     expect(groups.filter((record) => record.group_type === "itinerary_circuit")).toHaveLength(1);
     expect(groups.filter((record) => record.group_type === "day_trip")).toHaveLength(2);
+    const dayTrips = groups.filter((record) => record.group_type === "day_trip");
+    expect(dayTrips.every((group) => Array.isArray(group.excursion_refs) && group.excursion_refs.length === 1 && (group.excursion_refs[0] as { type?: string }).type === "Excursion")).toBe(true);
     expect(groups.filter((record) => ["base", "itinerary_circuit"].includes(String(record.group_type)))
       .reduce((sum, record) => sum + Number(record.overnight_count ?? 0), 0)).toBe(16);
 
