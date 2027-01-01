@@ -1036,6 +1036,8 @@ Nenhum dado de viagem, schema, Publication Plan, conteúdo editorial, imagem, cu
 
 A PR #691 centralizou o compositor, mas a relação de domínio continuou assimétrica: Egito usava `VisitGroup.stage_refs` e Marrocos dependia de inferência por base/origem/destinos. Além disso, `stage_refs` misturava duas relações distintas: etapas de `RouteStage` em circuitos e associação de `Excursion` em bate-voltas.
 
+**Contrato Editorial atualizado:** versão 3.4.
+
 ### 30.2 Contrato padronizado
 
 - Criado o campo `VisitGroup.excursion_refs`, exclusivo para associação de bate-volta a excursão, com cardinalidade de exatamente uma referência tipada a `Excursion`.
