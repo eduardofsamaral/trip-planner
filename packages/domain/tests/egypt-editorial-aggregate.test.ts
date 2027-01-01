@@ -255,10 +255,12 @@ describe("Egypt typed editorial aggregate", () => {
       id: "egypt-2027:editorial:dendera", type: "AttractionEditorial",
     }));
     const astroPage = read("apps/astro-preview/src/pages/egito/index.astro");
-    expect(astroPage).toContain("const visitGroupPlaceIds = group.places.map((place) => place.id);");
-    expect(astroPage).toContain("const excursionDestinationIds = Array.isArray(excursionRecord?.destinations)");
-    expect(astroPage).toContain("...new Set([...excursionPlaceIds, ...visitGroupPlaceIds, ...excursionDestinationIds])");
-    expect(astroPage).toContain("const excursionTransportLabel = excursionRecord?.transport_mode");
+    expect(astroPage).toContain('import { composeExcursionCards } from "../../lib/excursion-card-composer.js";');
+    expect(astroPage).toContain("const excursionCardItems = composeExcursionCards(");
+    const excursionComposer = read("apps/astro-preview/src/lib/excursion-card-composer.ts");
+    expect(excursionComposer).toContain("sameReference(reference, departure)");
+    expect(excursionComposer).toContain("sameReference(subject, reference)");
+    expect(excursionComposer).toContain("excursion-ambiguous");
   });
 
   it("keeps the Astro loader independent from Markdown parsing and legacy publication markers", () => {
