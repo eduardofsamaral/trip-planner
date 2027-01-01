@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-madraca-al-attarine
     type: AttractionEditorial
-    title: Madraça Al-Attarine — Fez
+    title: Madraça Al-Attarine
     summary: Construída entre 1323 e 1325 durante o período merínida, a madraça fica junto ao souk Attarine e ao complexo de Al Quaraouiyine. É uma visita de arquitetura e história da educação, marcada pela composição compacta do pátio e pela riqueza dos trabalhos artesanais.
     subject_refs:
       - scope: shared
@@ -46,7 +46,7 @@ records:
 
 # Madraça Al-Attarine
 
-## Madraça Al-Attarine — Fez
+## Madraça Al-Attarine
 
 Construída entre 1323 e 1325 durante o período merínida, a madraça fica junto ao souk Attarine e ao complexo de Al Quaraouiyine. É uma visita de arquitetura e história da educação, marcada pela composição compacta do pátio e pela riqueza dos trabalhos artesanais.
 
