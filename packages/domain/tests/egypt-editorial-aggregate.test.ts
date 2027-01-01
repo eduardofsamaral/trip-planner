@@ -258,9 +258,10 @@ describe("Egypt typed editorial aggregate", () => {
     expect(astroPage).toContain('import { composeExcursionCards } from "../../lib/excursion-card-composer.js";');
     expect(astroPage).toContain("const excursionCardItems = composeExcursionCards(");
     const excursionComposer = read("apps/astro-preview/src/lib/excursion-card-composer.ts");
-    expect(excursionComposer).toContain("sameReference(reference, departure)");
+    expect(excursionComposer).toContain("references(groupRecord.excursion_refs)");
     expect(excursionComposer).toContain("sameReference(subject, reference)");
     expect(excursionComposer).toContain("excursion-ambiguous");
+    expect(excursionComposer).not.toContain("const candidates = domainRecords.filter");
   });
 
   it("keeps the Astro loader independent from Markdown parsing and legacy publication markers", () => {
