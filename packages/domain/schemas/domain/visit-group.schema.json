@@ -140,7 +140,12 @@
         "properties": { "group_type": { "const": "day_trip" } },
         "required": ["group_type"]
       },
-      "then": { "required": ["excursion_refs"] }
+      "then": {
+        "properties": {
+          "excursion_refs": { "$ref": "#/properties/excursion_refs" }
+        },
+        "required": ["excursion_refs"]
+      }
     }
   ]
 }
