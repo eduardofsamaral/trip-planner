@@ -1,10 +1,16 @@
 import { expect, test } from "@playwright/test";
 import type {
   CityEditorial,
+  FoodEditorial,
   LocalTransportEditorial,
   RegionEditorial,
+  RestaurantEditorial,
 } from "../../../packages/domain/src/editorial-records.js";
 import type { PublicationVisitGroup } from "../../../packages/domain/src/publication-composition.js";
+import {
+  type FoodExperienceRecord,
+  type RestaurantRecord,
+} from "../src/lib/editorial-domain-adapters.js";
 import { composeEgyptCityBasePanel } from "../src/lib/egypt-city-base-editorial.js";
 
 const base: PublicationVisitGroup = {
@@ -101,6 +107,66 @@ test("keeps local transport ordered by status and filters unrelated records", ()
     limitations: "Cobertura depende da região",
   });
   expect(result.editorialItems.map((item) => item.id)).toEqual(["city-cairo"]);
+});
+
+test("associates Egypt food through scoped typed FoodExperience and Restaurant references", () => {
+  const foodEditorial: FoodEditorial = {
+    scope: "trip",
+    type: "FoodEditorial",
+    id: "food-editorial-koshari",
+    title: "Koshari",
+    subject_refs: [{ scope: "trip", type: "FoodExperience", id: "food-koshari" }],
+  };
+  const restaurantEditorial: RestaurantEditorial = {
+    scope: "trip",
+    type: "RestaurantEditorial",
+    id: "restaurant-editorial-koshari",
+    title: "Restaurante local",
+    subject_refs: [
+      { scope: "trip", type: "Restaurant", id: "restaurant-koshari" },
+      { scope: "trip", type: "Place", id: "place:cairo" },
+    ],
+  };
+  const sharedFood: FoodExperienceRecord = {
+    scope: "shared",
+    type: "FoodExperience",
+    id: "food-koshari",
+    name: "Registro de catálogo distinto",
+    category: "dish",
+  };
+  const food: FoodExperienceRecord = {
+    scope: "trip",
+    type: "FoodExperience",
+    id: "food-koshari",
+    name: "Koshari",
+    category: "dish",
+    where_to_find: [
+      { scope: "trip", type: "Restaurant", id: "restaurant-koshari" },
+    ],
+  };
+  const restaurant: RestaurantRecord = {
+    scope: "trip",
+    type: "Restaurant",
+    id: "restaurant-koshari",
+    name: "Restaurante local",
+    place: { scope: "trip", type: "Place", id: "place:cairo" },
+  };
+
+  const result = composeEgyptCityBasePanel(
+    base,
+    [city, foodEditorial, restaurantEditorial],
+    [],
+    [],
+    base.places,
+    [sharedFood, food, restaurant],
+  );
+
+  expect(result.editorial.gastronomy.map((item) => item.id)).toEqual([
+    "food-editorial-koshari",
+  ]);
+  expect(result.editorial.restaurants.map((item) => item.id)).toEqual([
+    "restaurant-editorial-koshari",
+  ]);
 });
 
 test("does not associate another base's editorial records", () => {

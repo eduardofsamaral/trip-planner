@@ -30,7 +30,6 @@ import type {
   EditorialRecord,
   RegionEditorial,
 } from "../../../../../packages/domain/src/editorial-records.js";
-import type { DomainRecord } from "../../../../../packages/domain/src/semantic-validation.js";
 import type { PublicationMedia } from "../../../../../packages/domain/src/publication-composition.js";
 import {
   editorialDomainRecords,
@@ -301,7 +300,7 @@ const cityBasePanels = bases.map((base) => {
     dayTrips,
     dayPlans,
     places,
-    domainRecords,
+    typedDomainRecords,
   );
   return {
     ...base,

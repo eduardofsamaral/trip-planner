@@ -7,7 +7,7 @@ import type {
   PublicationPlace,
   PublicationVisitGroup,
 } from "../../../../packages/domain/src/publication-composition.js";
-import type { DomainRecord } from "../../../../packages/domain/src/semantic-validation.js";
+import type { EditorialDomainRecord, FoodExperienceRecord } from "./editorial-domain-adapters.js";
 import {
   editorialSubjectReferences,
   isExcursionAttraction,
@@ -35,7 +35,7 @@ export function composeEgyptCityBasePanel(
   dayTrips: readonly PublicationVisitGroup[],
   dayPlans: readonly PublicationDayPlan[],
   places: readonly PublicationPlace[],
-  domainRecords: readonly DomainRecord[],
+  domainRecords: readonly EditorialDomainRecord[],
 ): EgyptCityBasePanel {
   const basePlaceId = base.places[0]?.id;
   const cityEditorialItems = editorialItems.filter(
@@ -114,24 +114,18 @@ export function composeEgyptCityBasePanel(
     if (item.type !== "FoodEditorial") return false;
 
     const foodRef = refs.find((reference) => reference.type === "FoodExperience");
-    const byReference = foodRef
-      ? domainRecords.find((record) => record.type === "FoodExperience" && record.id === foodRef.id)
-      : undefined;
-    const foodByName = domainRecords.filter(
-      (record) => record.type === "FoodExperience" && record.name === item.title,
+    const foodRecords = domainRecords.filter(
+      (record): record is FoodExperienceRecord => record.type === "FoodExperience",
     );
+    const byReference = foodRef
+      ? foodRecords.find((record) => record.scope === foodRef.scope && record.id === foodRef.id)
+      : undefined;
+    const foodByName = foodRecords.filter((record) => record.name === item.title);
     const food = byReference ?? (foodByName.length === 1 ? foodByName[0] : undefined);
-    const whereToFind = Array.isArray(food?.where_to_find) ? food.where_to_find : [];
-    const restaurantIds = whereToFind
-      .filter(
-        (reference) =>
-          typeof reference === "object" &&
-          reference !== null &&
-          "type" in reference &&
-          reference.type === "Restaurant" &&
-          "id" in reference,
-      )
-      .map((reference) => String((reference as { id: unknown }).id));
+    const restaurantIds =
+      food?.where_to_find
+        ?.filter((reference) => reference.type === "Restaurant")
+        .map((reference) => reference.id) ?? [];
     return editorialItems.some((candidate) => {
       if (candidate.type !== "RestaurantEditorial") return false;
       const candidateRefs = editorialSubjectReferences(candidate);
