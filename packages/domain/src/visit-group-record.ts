@@ -44,7 +44,7 @@ export type VisitGroupRecord = {
   [T in VisitGroupType]: VisitGroupVariant<T>;
 }[VisitGroupType];
 
-const visitGroupTypes: readonly VisitGroupType[] = [
+export const visitGroupTypes: readonly VisitGroupType[] = [
   "base",
   "itinerary_circuit",
   "regional_group",
