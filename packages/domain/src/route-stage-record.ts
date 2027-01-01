@@ -2,6 +2,7 @@ import type { IndexedRecord, TypedReference } from "./references.js";
 
 /** RouteStage is a domain record describing one ordered leg of an itinerary circuit. */
 export interface RouteStageRecord extends IndexedRecord {
+  [key: string]: unknown;
   type: "RouteStage";
   sequence: number;
   from: TypedReference;
