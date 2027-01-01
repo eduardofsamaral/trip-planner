@@ -6,7 +6,7 @@ permalink: /metodo/contrato-editorial-roteiros/
 
 # Contrato Editorial dos Roteiros
 
-**Versão:** 3.3  
+**Versão:** 3.4  
 **Referência de implementação:** `trips/egito.md` (tabs de cidades-base) e `trips/marrocos.md` (piloto de cidade-base + circuito itinerante)  
 **Escopo:** migração progressiva dos 16 documentos individuais do Planejador de Viagens.
 
@@ -560,6 +560,14 @@ Para circuitos itinerantes, a descrição deve apresentar a experiência da trav
 A autoridade do dado é o campo efetivamente consumido pelo renderer. No fluxo `trip/visit-group-chapter.html type="city"` → `trip/city-chapter.html` → `components/chapter-header.html`, o texto exibido é obtido de `page.bases[].role`, repassado como `description`. Um parâmetro `description` enviado à chamada externa de cidade não altera o cabeçalho se o include intermediário não o encaminhar. Em circuitos, usar o `description` encaminhado ao `chapter-header.html`.
 
 A regra abrange todos os 16 roteiros existentes e novos roteiros. Conexões técnicas sem visita ou noite turístico são exceção e podem ser descritas pela função operacional, sem serem apresentadas como destinos.
+
+
+### 3.4 — 01/01/2027: referência canônica de excursões em bate-voltas
+
+- `VisitGroup.excursion_refs` passa a ser a relação exclusiva entre cada `VisitGroup` do tipo `day_trip` e sua `Excursion`, com exatamente uma referência tipada e resolvível.
+- `VisitGroup.stage_refs` permanece reservado às etapas `RouteStage` dos circuitos itinerantes.
+- A validação e a composição não inferem associações por base, origem, destino, título ou nome.
+- A base de partida e os destinos da `Excursion` devem ser coerentes com as referências do `VisitGroup`.
 
 
 **Vocabulário de hospedagem:** usar “noite/noites” para quantidades e indicadores (por exemplo, “5 noites em Cairo”); preservar “pernoite” quando designar o ato ou a necessidade de passar a noite em um local (por exemplo, “pernoite em Midelt”, “exige pernoite no deserto” ou “pernoite logístico”). Não substituir termos de domínio como `overnightCount` e `overnightPlace`.
