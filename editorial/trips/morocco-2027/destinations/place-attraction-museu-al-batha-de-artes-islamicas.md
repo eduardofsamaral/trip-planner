@@ -8,7 +8,7 @@ destination_ref:
 records:
   - id: morocco-2027:editorial:attraction-museu-al-batha-de-artes-islamicas
     type: AttractionEditorial
-    title: Museu Al Batha de Artes Islâmicas — Fez
+    title: Museu Al Batha de Artes Islâmicas
     summary: Museu de artes islâmicas com manuscritos, têxteis, cerâmicas, objetos de metal e jardim andaluz.
     subject_refs:
       - scope: shared
@@ -46,7 +46,7 @@ records:
 
 # Museu Al Batha de Artes Islâmicas
 
-## Museu Al Batha de Artes Islâmicas — Fez
+## Museu Al Batha de Artes Islâmicas
 
 Museu de artes islâmicas com manuscritos, têxteis, cerâmicas, objetos de metal e jardim andaluz.
 
