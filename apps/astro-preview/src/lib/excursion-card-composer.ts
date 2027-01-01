@@ -1,7 +1,6 @@
 import type { TypedReference } from "../../../../packages/domain/src/references.js";
 import type {
   PublicationDayPlan,
-  PublicationPlace,
   PublicationVisitGroup,
 } from "../../../../packages/domain/src/publication-composition.js";
 import type { DomainRecord } from "../../../../packages/domain/src/semantic-validation.js";
@@ -228,7 +227,7 @@ export function composeExcursionCards(
       !departureReference ||
       !sameReference(departureReference, originReference) ||
       excursionDestinations.length === 0 ||
-      !excursionDestinations.every((destination) =>
+      !excursionDestinations.some((destination) =>
         destinationReferences.some((reference) => sameReference(reference, destination)),
       )
     ) {
