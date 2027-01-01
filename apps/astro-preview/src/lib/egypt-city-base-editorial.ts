@@ -7,7 +7,7 @@ import type {
   PublicationPlace,
   PublicationVisitGroup,
 } from "../../../../packages/domain/src/publication-composition.js";
-import type { EditorialDomainRecord, FoodExperienceRecord } from "./editorial-domain-adapters.js";
+import { resolveFoodExperience, type EditorialDomainRecord } from "./editorial-domain-adapters.js";
 import {
   editorialSubjectReferences,
   isExcursionAttraction,
@@ -108,26 +108,29 @@ export function composeEgyptCityBasePanel(
     }
     if (item.type !== "FoodEditorial") return false;
 
-    const foodRef = refs.find((reference) => reference.type === "FoodExperience");
-    const foodRecords = domainRecords.filter(
-      (record): record is FoodExperienceRecord => record.type === "FoodExperience",
-    );
-    const byReference = foodRef
-      ? foodRecords.find((record) => record.scope === foodRef.scope && record.id === foodRef.id)
-      : undefined;
-    const foodByName = foodRecords.filter((record) => record.name === item.title);
-    const food = byReference ?? (foodByName.length === 1 ? foodByName[0] : undefined);
-    const restaurantIds =
-      food?.where_to_find
-        ?.filter((reference) => reference.type === "Restaurant")
-        .map((reference) => reference.id) ?? [];
+    const foodResolution = resolveFoodExperience(item, domainRecords);
+    if (foodResolution.status !== "resolved") return false;
+    const restaurantReferences =
+      foodResolution.record.where_to_find?.filter(
+        (reference) => reference.type === "Restaurant",
+      ) ?? [];
     return editorialItems.some((candidate) => {
       if (candidate.type !== "RestaurantEditorial") return false;
       const candidateRefs = editorialSubjectReferences(candidate);
       return (
-        candidateRefs.some((reference) => restaurantIds.includes(reference.id)) &&
+        candidateRefs.some((reference) =>
+          restaurantReferences.some(
+            (restaurantReference) =>
+              reference.scope === restaurantReference.scope &&
+              reference.type === restaurantReference.type &&
+              reference.id === restaurantReference.id,
+          ),
+        ) &&
         candidateRefs.some(
-          (reference) => reference.type === "Place" && reference.id === basePlaceId,
+          (reference) =>
+            reference.type === "Place" &&
+            reference.scope === "shared" &&
+            reference.id === basePlaceId,
         )
       );
     });
