@@ -145,7 +145,7 @@ test("associates Egypt food through scoped typed FoodExperience and Restaurant r
     title: "Restaurante local",
     subject_refs: [
       { scope: "trip", type: "Restaurant", id: "restaurant-koshari" },
-      { scope: "trip", type: "Place", id: "place:cairo" },
+      { scope: "shared", type: "Place", id: "place:cairo" },
     ],
   };
   const sharedFood: FoodExperienceRecord = {
@@ -188,6 +188,82 @@ test("associates Egypt food through scoped typed FoodExperience and Restaurant r
   expect(result.editorial.restaurants.map((item) => item.id)).toEqual([
     "restaurant-editorial-koshari",
   ]);
+});
+
+test("associates Egypt food only through one unambiguous typed FoodExperience reference", () => {
+  const restaurantEditorial: RestaurantEditorial = {
+    scope: "trip",
+    type: "RestaurantEditorial",
+    id: "restaurant-editorial-koshari",
+    title: "Restaurante local",
+    subject_refs: [
+      { scope: "trip", type: "Restaurant", id: "restaurant-koshari" },
+      { scope: "shared", type: "Place", id: "place:cairo" },
+    ],
+  };
+  const restaurant: RestaurantRecord = {
+    scope: "trip",
+    type: "Restaurant",
+    id: "restaurant-koshari",
+    name: "Restaurante local",
+    place: { scope: "shared", type: "Place", id: "place:cairo" },
+  };
+  const matchingFood: FoodExperienceRecord = {
+    scope: "trip",
+    type: "FoodExperience",
+    id: "food-koshari",
+    name: "Koshari",
+    category: "dish",
+    where_to_find: [{ scope: "trip", type: "Restaurant", id: "restaurant-koshari" }],
+  };
+  const titleOnlyEditorial: FoodEditorial = {
+    scope: "trip",
+    type: "FoodEditorial",
+    id: "food-editorial-title-only",
+    title: "Koshari",
+    subject_refs: [],
+  };
+  const titleOnlyResult = composeEgyptCityBasePanel(
+    base,
+    [city, titleOnlyEditorial, restaurantEditorial],
+    [],
+    [],
+    base.places,
+    [matchingFood, restaurant],
+  );
+  expect(titleOnlyResult.editorial.gastronomy).toEqual([]);
+
+  const ambiguousEditorial: FoodEditorial = {
+    ...titleOnlyEditorial,
+    id: "food-editorial-ambiguous",
+    subject_refs: [
+      { scope: "trip", type: "FoodExperience", id: "food-koshari" },
+      { scope: "trip", type: "FoodExperience", id: "food-koshari-alternative" },
+    ],
+  };
+  const alternativeFood: FoodExperienceRecord = {
+    ...matchingFood,
+    id: "food-koshari-alternative",
+  };
+  const ambiguousResult = composeEgyptCityBasePanel(
+    base,
+    [city, ambiguousEditorial, restaurantEditorial],
+    [],
+    [],
+    base.places,
+    [matchingFood, alternativeFood, restaurant],
+  );
+  expect(ambiguousResult.editorial.gastronomy).toEqual([]);
+
+  const duplicateIdentityResult = composeEgyptCityBasePanel(
+    base,
+    [city, { ...titleOnlyEditorial, subject_refs: [{ scope: "trip", type: "FoodExperience", id: "food-koshari" }] }, restaurantEditorial],
+    [],
+    [],
+    base.places,
+    [matchingFood, { ...matchingFood, name: "Duplicado" }, restaurant],
+  );
+  expect(duplicateIdentityResult.editorial.gastronomy).toEqual([]);
 });
 
 test("does not associate another base's editorial records", () => {

@@ -960,3 +960,34 @@ A seleção por título não é necessária para os dados vigentes. Além de dup
 5. Testes e workflows aplicáveis devem passar no SHA exato da PR.
 
 **Limite:** esta fatia não altera a política de associação de FoodEditorial por nome de FoodExperience do Egito, que é uma regra contextual distinta e permanece pendente de análise com os registros reais e cobertura de ambiguidade. Também não altera as associações de outras famílias editoriais.
+
+
+## 28. Associação gastronômica do Egito exclusivamente por referências canônicas
+
+**Baseline consultado:** `main`, commit `6124c9785c30411445a0d40213d3aaad822d8f4136241df070e194881c97ec03` (merge da PR #689).
+
+### 28.1 Evidência dos registros vigentes
+
+A inspeção dos seis registros `FoodEditorial` do Egito — Koshari, Ful medames e ta’ameya, culinária núbia, karkadeh, molokhia e fatta, e hamam mahshi — confirmou que todos possuem uma referência tipada para `FoodExperience`. Os seis registros correspondentes existem em `data/trips/egito/experiences.yaml`. Não há `FoodEditorial` nos quatro arquivos de cidade-base do Marrocos; a gastronomia marroquina permanece organizada de forma transversal, sem introduzir uma ficha paralela por cidade.
+
+A associação por título/nome não é necessária para os dados atuais. Ela também pode esconder referência ausente, ambígua ou duplicada e selecionar um registro de domínio sem relação explícita.
+
+### 28.2 Alteração implementada
+
+- Removida a busca de `FoodExperience` por igualdade entre `FoodEditorial.title` e `FoodExperience.name`.
+- A associação usa `resolveFoodExperience`, exigindo uma única referência tipada e resolvida por escopo, tipo e ID.
+- Ausência de referência, múltiplas referências ou identidade duplicada não associam silenciosamente a ficha gastronômica.
+- A relação `FoodExperience.where_to_find` → `RestaurantEditorial` agora compara escopo, tipo e ID completos da referência de restaurante, além de exigir a referência ao Place compartilhado da cidade-base.
+- Mantida a regra contextual do Egito: FoodEditorial pode ser associado à base por Place direto ou pela cadeia FoodExperience → Restaurant → Place. A política transversal de Marrocos não foi alterada.
+- Nenhum registro, conteúdo, imagem, evidência, schema, Publication Plan ou decisão de viagem foi modificado.
+
+### 28.3 Critérios e limites
+
+1. Os seis FoodEditorial reais do Egito possuem referência FoodExperience tipada e resolvível.
+2. O compositor não associa FoodEditorial por igualdade de título/nome.
+3. A resolução exige referência única e identidade não ambígua por escopo, tipo e ID.
+4. A associação a restaurante exige correspondência integral da referência tipada e Place da base.
+5. Testes cobrem ausência de referência, múltiplas referências e identidade duplicada, além da cadeia positiva existente.
+6. Os workflows aplicáveis devem passar no SHA exato da PR.
+
+**Limite:** esta fatia fecha a associação gastronômica no compositor de cidade-base do Egito. Não declara concluída a equivalência geral schema↔TypeScript, a validação de todos os registros ou a matriz integral de famílias editoriais. A união discriminada e os parsers continuam sob auditoria separada.
