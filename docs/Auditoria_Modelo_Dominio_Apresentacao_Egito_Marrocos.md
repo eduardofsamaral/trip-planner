@@ -1042,7 +1042,7 @@ A PR #691 centralizou o compositor, mas a relação de domínio continuou assim�
 
 - Criado o campo `VisitGroup.excursion_refs`, exclusivo para associação de bate-volta a excursão, com cardinalidade de exatamente uma referência tipada a `Excursion`.
 - `VisitGroup.stage_refs` permanece destinado às etapas `RouteStage` dos circuitos itinerantes.
-- Egito: Saqqara/Mênfis e Dendera passam a usar `excursion_refs`; Abu Simbel recebe a relação explícita para a excursão já referenciada pelo DayPlan, cujo registro canônico estava ausente. O registro permanece como sugestão, com transporte não especificado (`other`), sem estimar duração ou confirmar operador.
+- Egito: Saqqara/Mênfis e Dendera passam a usar `excursion_refs`; Abu Simbel recebe a relação explícita para a excursão já referenciada pelo DayPlan, cujo registro canônico estava ausente. O registro permanece como sugestão e preserva o contrato F04 já exigido pelo domínio: ônibus, 3,5 h por sentido, quatro horas efetivas de visita e zero pernoites. Isso não confirma operador, reserva ou data.
 - Marrocos: Meknes e a extensão opcional de Volubilis passam a declarar suas referências explícitas às Excursions já existentes em `experiences.yaml`. Volubilis permanece opcional e não é incorporada ao bate-volta principal de Meknes.
 - O compositor compartilhado resolve exclusivamente `scope/type/id`; ausência, múltiplas referências ou inconsistência entre base/destinos produz diagnóstico, sem inferência.
 
