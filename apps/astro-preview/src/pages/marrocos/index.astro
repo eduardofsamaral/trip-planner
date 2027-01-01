@@ -4,6 +4,7 @@ import EditorialSections from "../../components/EditorialSections.astro";
 import IntercityRoute from "../../components/IntercityRoute/IntercityRoute.astro";
 import { loadMoroccoPreview } from "../../lib/morocco.js";
 import { composeVisitGroupCollections } from "../../lib/visit-group-collections.js";
+import { composeExcursionCards } from "../../lib/excursion-card-composer.js";
 import { composeMoroccoCityBasePanelEditorial } from "../../lib/morocco-city-base-editorial.js";
 import {
   editorialReferencesVisitGroup,
@@ -102,47 +103,12 @@ const circuitEditorialItems = editorialItems.filter(
     item.type === "AttractionEditorial" &&
     refsOf(item).some((ref) => ref.type === "Place" && circuitStopPlaceIds.has(ref.id)),
 );
-const excursionCardItems = dayTrips.map((group) => {
-  const base = bases.find((candidate) => candidate.id === group.parentGroupId);
-  const basePlaceId = base?.places[0]?.id ?? "";
-  const activityIds = domainRecords
-    .filter((record) => record.type === "Activity" && record.activity_type === "excursion")
-    .map((record) => record.id);
-  const destinations = group.places.map((place) => ({
-    id: place.id,
-    name: place.name,
-    attractions: editorialItems.filter(
-      (item): item is Extract<EditorialRecord, { type: "AttractionEditorial" }> =>
-        item.type === "AttractionEditorial" &&
-        refsOf(item).some((ref) => ref.type === "Place" && ref.id === place.id) &&
-        refsOf(item).some((ref) => ref.type === "Activity" && activityIds.includes(ref.id)),
-    ),
-  }));
-  const relatedEntries = dayPlans
-    .filter((day) => day.base?.id === basePlaceId && day.kind === "excursion")
-    .flatMap((day) => day.entries);
-  const transportLabel = relatedEntries
-    .map((entry) =>
-      entry.kind === "excursion"
-        ? entry.transportMode
-        : entry.kind === "activity" && entry.activityType === "excursion"
-          ? entry.notes
-          : undefined,
-    )
-    .filter(Boolean)
-    .join(" · ");
-  return {
-    id: group.id,
-    title: group.title,
-    origin: base?.title ?? group.parentGroupTitle ?? "Base de origem",
-    originId: basePlaceId,
-    destinations,
-    durationLabel: group.durationLabel,
-    transportLabel: transportLabel || undefined,
-    summary: group.notes,
-    statusState: group.statusState ?? "suggestion",
-  };
-});
+const excursionCardItems = composeExcursionCards(
+  dayTrips,
+  domainRecords,
+  editorialItems,
+  dayPlans,
+).items;
 const intercityStages = routeStages.filter((stage) => stage.sequence > 4);
 const transportLegs = domainRecords.filter((record) => record.type === "TransportLeg");
 const routeOrder = ["marrakech", "atlas-sahara", "fez", "rabat", "casablanca"];
