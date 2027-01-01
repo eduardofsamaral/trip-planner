@@ -338,7 +338,7 @@ records:
     status_state: primary
     duration_label: Dia inteiro
     notes: Circuito arqueológico desde Cairo/Gizé, com sequência Saqqara → Mênfis (Mit Rahina) e retorno à mesma hospedagem. Os sítios mantêm fichas, ingressos e evidências independentes. Dahshur não está incluída.
-    stage_refs:
+    excursion_refs:
       - scope: trip
         type: Excursion
         id: egypt-2027:excursion:saqqara-memphis
@@ -357,6 +357,10 @@ records:
     status_state: optional
     duration_label: Dia inteiro
     notes: Excursão rodoviária longa, considerada no planejamento com retorno a Aswan.
+    excursion_refs:
+      - scope: trip
+        type: Excursion
+        id: egypt-2027:excursion:abu-simbel
     parent_group:
       scope: trip
       type: VisitGroup
@@ -372,7 +376,7 @@ records:
     status_state: suggestion
     duration_label: 5–6 h porta a porta
     notes: Bate-volta opcional para o Templo de Hathor, com retorno à hospedagem em Luxor. Não integra o calendário-base; Abydos + Dendera é um circuito distinto e não recomendado para esta estadia.
-    stage_refs:
+    excursion_refs:
       - scope: trip
         type: Excursion
         id: egypt-2027:excursion:dendera
@@ -381,6 +385,20 @@ records:
       type: VisitGroup
       id: egypt-2027:visit-group:luxor
 
+  - id: egypt-2027:excursion:abu-simbel
+    type: Excursion
+    title: Abu Simbel desde Aswan
+    departure_base:
+      scope: shared
+      type: Place
+      id: place:city:aswan
+    destinations:
+      - scope: shared
+        type: Place
+        id: place:attraction:abu-simbel
+    transport_mode: other
+    overnight_count: 0
+    certainty: suggestion
   - id: egypt-2027:excursion:dendera
     type: Excursion
     title: Dendera desde Luxor
