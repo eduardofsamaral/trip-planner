@@ -1045,6 +1045,7 @@ A PR #691 centralizou o compositor, mas a relação de domínio continuou assim�
 - Egito: Saqqara/Mênfis e Dendera passam a usar `excursion_refs`; Abu Simbel passa a ligar explicitamente seu VisitGroup ao registro Excursion já existente em `itinerary.yaml` e referenciado pelo DayPlan. O registro original permanece intacto: certeza `estimate`, modalidade `bus`, zero pernoites e exceção F04, sem inventar decomposição de duração por sentido ou confirmar operador.
 - Marrocos: Meknes e a extensão opcional de Volubilis passam a declarar suas referências explícitas às Excursions já existentes em `experiences.yaml`. Volubilis permanece opcional e não é incorporada ao bate-volta principal de Meknes.
 - O compositor compartilhado resolve exclusivamente `scope/type/id`; ausência, múltiplas referências ou inconsistência entre base/destinos produz diagnóstico, sem inferência.
+- O conversor canônico `packages/domain/scripts/migrate-egypt.mjs` também emite `excursion_refs` para todos os bate-voltas gerados, preserva `status_state`/duração editorial e reutiliza a Excursion de Abu Simbel já criada a partir do DayPlan; para os demais resumos, cria somente o registro estrutural mínimo com transporte não especificado quando a fonte não informa modalidade.
 
 ### 30.3 Testes e preservação
 
