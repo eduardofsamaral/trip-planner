@@ -1,6 +1,7 @@
 import { parse as parseYaml } from "yaml";
 import type { ValidateFunction } from "ajv";
 import type { DomainDataset, DomainRecord } from "./semantic-validation.js";
+import type { DomainRecordType } from "./references.js";
 import type { EditorialRecord } from "./editorial-records.js";
 
 export type PublicationUnitStatus = "migrated" | "pending" | "excluded";
@@ -17,7 +18,7 @@ export type EditorialRecordType =
 
 export interface PublicationReference {
   scope: "shared" | "trip";
-  type: string;
+  type: DomainRecordType;
   id: string;
 }
 
