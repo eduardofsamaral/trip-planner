@@ -1,5 +1,6 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { validateReferences } from "../src/references.js";
+import { domainRecordTypes, validateReferences } from "../src/references.js";
 
 describe("validateReferences", () => {
   const records = [
@@ -41,5 +42,15 @@ describe("validateReferences", () => {
         [...records, records[1]],
       )[0]?.code,
     ).toBe("ambiguous-reference");
+  });
+});
+
+
+describe("domain reference type contract", () => {
+  it("keeps the TypeScript vocabulary identical to the shared JSON Schema enum", () => {
+    const schema = JSON.parse(readFileSync(new URL("../schemas/common/reference.schema.json", import.meta.url), "utf8")) as {
+      properties: { type: { enum: string[] } };
+    };
+    expect([...schema.properties.type.enum].sort()).toEqual([...domainRecordTypes].sort());
   });
 });
