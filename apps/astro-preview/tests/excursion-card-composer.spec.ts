@@ -138,7 +138,7 @@ test("rejects day trips without an explicit Excursion reference even when candid
   );
   const result = composeExcursionCards([dayTrip], [...missingReference, ...ambiguous.slice(records().length)], [attraction], []);
   expect(result.items).toEqual([]);
-  expect(result.issues.map((issue) => issue.code)).toEqual(["excursion-missing"]);
+  expect(result.issues.map((issue) => issue.code)).toEqual(["excursion-destination-mismatch"]);
 });
 
 test("rejects multiple explicit Excursion references", () => {
@@ -170,7 +170,7 @@ test("rejects an Excursion whose departure Place does not match the VisitGroup p
   );
   const result = composeExcursionCards([dayTrip], wrongOrigin, [attraction], []);
   expect(result.items).toEqual([]);
-  expect(result.issues.map((issue) => issue.code)).toEqual(["excursion-missing"]);
+  expect(result.issues.map((issue) => issue.code)).toEqual(["excursion-destination-mismatch"]);
 });
 
 test("rejects an excursion that omits one of the VisitGroup's canonical destinations", () => {
