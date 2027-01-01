@@ -249,7 +249,7 @@ describe("Egypt typed editorial aggregate", () => {
       statusState: "suggestion",
       parentGroupId: "egypt-2027:visit-group:luxor",
     });
-    expect(find("egypt-2027:visit-group:day-trip-3")?.stage_refs).toContainEqual({
+    expect(find("egypt-2027:visit-group:day-trip-3")?.excursion_refs).toContainEqual({
       scope: "trip", type: "Excursion", id: "egypt-2027:excursion:dendera",
     });
     expect(publication.dayPlans).toHaveLength(16);
@@ -815,7 +815,7 @@ describe("Egypt typed editorial aggregate", () => {
       overnight_count: 0,
       certainty: "suggestion",
     });
-    expect(find("egypt-2027:visit-group:day-trip-1")?.stage_refs).toContainEqual({
+    expect(find("egypt-2027:visit-group:day-trip-1")?.excursion_refs).toContainEqual({
       scope: "trip", type: "Excursion", id: "egypt-2027:excursion:saqqara-memphis",
     });
     expect(find("egypt-2027:visit-group:day-trip-1")?.places).toEqual([
