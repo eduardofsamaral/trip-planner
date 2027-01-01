@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { parseHybridSource, type SourceNode } from "../src/hybrid-source-parser.js";
 import { adaptHybridSourceToDomain, type SemanticAdapterPlan } from "../src/semantic-adapter.js";
+import type { DomainRecordType } from "../src/references.js";
 
 const source = readFileSync(new URL("../fixtures/migration/semantic-adapter-complex-synthetic.md", import.meta.url), "utf8");
 const plan = JSON.parse(
@@ -11,7 +12,7 @@ const origin = {
   sourceId: "fixture:semantic-adapter-complex-synthetic",
   logicalPath: "fixtures/migration/semantic-adapter-complex-synthetic.md",
 };
-const ref = (scope: "shared" | "trip", type: string, id: string) => ({ scope, type, id });
+const ref = (scope: "shared" | "trip", type: DomainRecordType, id: string) => ({ scope, type, id });
 const activity = ref("trip", "Activity", "synthetic-rich:activity:sample-beta");
 const excursion = ref("trip", "Excursion", "synthetic-rich:excursion:alpha-loop");
 const evidence = ref("trip", "Evidence", "synthetic-rich:evidence:site-source");

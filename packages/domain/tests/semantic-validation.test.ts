@@ -1,8 +1,9 @@
 import { describe, expect, it } from "vitest";
 import { validateDomain, type DomainDataset, type DomainRecord } from "../src/semantic-validation.js";
+import type { DomainRecordType } from "../src/references.js";
 
-const rec = { scope: "shared" as const, type: "Place", id: "place:airport:rec" };
-const cairo = { scope: "shared" as const, type: "Place", id: "place:city:cairo" };
+const rec = { scope: "shared" as const, type: "Place" as const, id: "place:airport:rec" };
+const cairo = { scope: "shared" as const, type: "Place" as const, id: "place:city:cairo" };
 const base = (id: string, group_type: string, places: unknown[] = [cairo]): DomainRecord =>
   ({ scope: "trip" as const, type: "VisitGroup", id, group_type, places } as DomainRecord);
 const valid = (records: DomainRecord[] = []): DomainDataset => ({
@@ -412,7 +413,7 @@ describe("validateDomain — negative semantic cases", () => {
 
 
 describe("validateDomain — approved Egypt cross-record contracts", () => {
-  const typed = (type: string, id: string, scope: "shared" | "trip" = "trip") => ({ scope, type, id });
+  const typed = (type: DomainRecordType, id: string, scope: "shared" | "trip" = "trip") => ({ scope, type, id });
 
   it("blocks editorial content whose subject type is incompatible with its family", () => {
     const editorial = { scope: "trip" as const, type: "FoodEditorial", id: "egypt:editorial:food", subject_refs: [typed("Restaurant", "egypt:restaurant:koshari")] };
