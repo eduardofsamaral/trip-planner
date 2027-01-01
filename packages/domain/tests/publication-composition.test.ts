@@ -7,7 +7,7 @@ import { createDomainSchemaValidators } from "../src/schema-validation.js";
 import { parsePublicationPlan, type PublicationPlan } from "../src/publication-plan.js";
 import type { DomainDataset } from "../src/semantic-validation.js";
 
-const cityReference = { scope: "trip" as const, type: "CityEditorial", id: "editorial:city" };
+const cityReference = { scope: "trip" as const, type: "CityEditorial" as const, id: "editorial:city" };
 
 function plan(overrides: Partial<PublicationPlan> = {}): PublicationPlan {
   return {
@@ -120,7 +120,7 @@ describe("composePublicationDocument", () => {
   });
 
   it("does not expose internal or explicitly excluded units", () => {
-    const internalRecord = { scope: "trip" as const, type: "CityEditorial", id: "editorial:internal" };
+    const internalRecord = { scope: "trip" as const, type: "CityEditorial" as const, id: "editorial:internal" };
     const baseDataset = fixtureDataset();
     const dataset: DomainDataset = {
       ...baseDataset,
