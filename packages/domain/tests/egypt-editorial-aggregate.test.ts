@@ -262,6 +262,7 @@ describe("Egypt typed editorial aggregate", () => {
     expect(excursionComposer).toContain("sameReference(subject, reference)");
     expect(excursionComposer).toContain("excursion-ambiguous");
     expect(excursionComposer).not.toContain("const candidates = domainRecords.filter");
+    expect(excursionComposer).not.toContain("const candidates = domainRecords.filter");
   });
 
   it("keeps the Astro loader independent from Markdown parsing and legacy publication markers", () => {
