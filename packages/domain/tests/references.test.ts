@@ -28,7 +28,7 @@ describe("validateReferences", () => {
   it("reports a type mismatch", () => {
     expect(
       validateReferences(
-        [{ scope: "shared", type: "Region", id: "place:city:cairo" }],
+        [{ scope: "shared", type: "Activity", id: "place:city:cairo" }],
         records,
       )[0]?.code,
     ).toBe("type-mismatch");
