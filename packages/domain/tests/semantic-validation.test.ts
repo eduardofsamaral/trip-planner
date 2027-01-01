@@ -69,7 +69,7 @@ describe("validateDomain — universal invariants", () => {
   it("accepts one typed Excursion reference for a day trip", () => {
     const parent = base("egypt:visit-group:aswan", "base");
     const excursion = {
-      scope: "trip" as const, type: "Excursion", id: "egypt:excursion:abu-simbel",
+      scope: "trip" as const, type: "Excursion", id: "egypt:excursion:explicit-day-trip",
       departure_base: cairo, destinations: [cairo], transport_mode: "other",
     } as DomainRecord;
     const group = {
@@ -183,14 +183,16 @@ describe("validateDomain — fixtures F01–F16", () => {
 
   it("F03 accepts a regular day trip up to three hours each way", () => {
     const parent = base("egypt:visit-group:base", "base");
-    const trip = { ...base("egypt:visit-group:nearby", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3 };
-    expect(validateDomain(valid([parent, trip]))).toEqual([]);
+    const excursion = { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:nearby", departure_base: cairo, destinations: [cairo], transport_mode: "other" } as DomainRecord;
+    const trip = { ...base("egypt:visit-group:nearby", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, excursion_refs: [{ scope: "trip" as const, type: "Excursion", id: excursion.id }], travel_hours_each_way: 3 };
+    expect(validateDomain(valid([parent, trip, excursion]))).toEqual([]);
   });
 
   it("F04 requires small excess, concrete access rationale and four effective visit hours", () => {
     const parent = base("egypt:visit-group:base", "base");
-    const trip = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4, access_difficulty: "Acesso singular por estrada remota" };
-    expect(validateDomain(valid([parent, trip]))).toEqual([]);
+    const excursion = { scope: "trip" as const, type: "Excursion", id: "egypt:excursion:remote-f04", departure_base: cairo, destinations: [cairo], transport_mode: "other" } as DomainRecord;
+    const trip = { ...base("egypt:visit-group:remote", "day_trip"), parent_group: { scope: "trip" as const, type: "VisitGroup", id: parent.id }, excursion_refs: [{ scope: "trip" as const, type: "Excursion", id: excursion.id }], travel_hours_each_way: 3.5, exception_justification: "F04", effective_visit_hours: 4, access_difficulty: "Acesso singular por estrada remota" };
+    expect(validateDomain(valid([parent, trip, excursion]))).toEqual([]);
   });
 
   it("F05 accepts a passage stop without overnight allocation", () => {
