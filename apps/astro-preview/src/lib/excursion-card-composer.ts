@@ -135,9 +135,7 @@ export function composeExcursionCards(
     const basePlaceReferences = references(parentRecord.places).filter(
       (reference) => reference.type === "Place",
     );
-    const originReference = basePlaceReferences.find((reference) =>
-      Boolean(resolvePlace(reference, domainRecords)),
-    );
+    const originReference = basePlaceReferences.length === 1 ? basePlaceReferences[0] : undefined;
     const originRecord = originReference ? resolvePlace(originReference, domainRecords) : undefined;
     if (!originReference || !originRecord) {
       issues.push({
@@ -230,8 +228,8 @@ export function composeExcursionCards(
       !departureReference ||
       !sameReference(departureReference, originReference) ||
       excursionDestinations.length === 0 ||
-      !excursionDestinations.some((destination) =>
-        destinationReferences.some((reference) => sameReference(reference, destination)),
+      !destinationReferences.every((destination) =>
+        excursionDestinations.some((reference) => sameReference(reference, destination)),
       )
     ) {
       issues.push({
