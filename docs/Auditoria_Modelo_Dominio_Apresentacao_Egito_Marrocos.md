@@ -991,3 +991,38 @@ A associação por título/nome não é necessária para os dados atuais. Ela ta
 6. Os workflows aplicáveis devem passar no SHA exato da PR.
 
 **Limite:** esta fatia fecha a associação gastronômica no compositor de cidade-base do Egito. Não declara concluída a equivalência geral schema↔TypeScript, a validação de todos os registros ou a matriz integral de famílias editoriais. A união discriminada e os parsers continuam sob auditoria separada.
+
+
+## 29. Origem das associações de excursões e destinos aninhados
+
+**Baseline consultado:** `main`, commit `1ebca55d9fda1de7650b548f1be87cad79ce1e1d9281e52aecfb0abada6235ad` (merge da PR #690).
+
+### 29.1 Defeitos identificados na origem
+
+As páginas de Egito e Marrocos montavam `ExcursionCardItem` inline com associações incompletas:
+- Egito escolhia a primeira referência de `stage_refs` cujo `type` fosse `Excursion`, sem validar escopo nem unicidade; resolvia o registro por tipo e ID, descartando o escopo.
+- A cadeia entre excursões, destinos e fichas de atração comparava apenas `type`/ `id`, ou IDs isolados. Isso permitia colisões entre escopos e relações sem vínculo canônico.
+- Marrocos reunia globalmente todas as Activities com `activity_type: excursion` e usava seus IDs para associar atrações, sem limitar a relação à origem e aos destinos da excursão exibida.
+- A interface de apresentação recebia destinos sem referência de origem, impossibilitando auditar a associação depois da composição.
+
+### 29.2 Correção da composição
+
+Foi criado `apps/astro-preview/src/lib/excursion-card-composer.ts` como fronteira única de composição para os dois roteiros:
+- Resolve VisitGroup, VisitGroup pai, Place e Excursion por referências completas `scope/type/id`, exigindo resolução única.
+- No Egito, respeita a referência explícita `VisitGroup.stage_refs → Excursion`; quando um bate-volta não possui `stage_refs`, só infere a excursão quando origem e pelo menos um destino coincidem por referências tipadas completas e a candidata é única.
+- Em Marrocos, onde os VisitGroups de bate-volta não têm `stage_refs`, a associação usa a referência canônica do VisitGroup pai, `Excursion.departure_base` e os destinos tipados. Ambiguidade não escolhe a primeira candidata.
+- Valida que a origem da Excursion corresponde ao Place da base e que seus destinos compartilham referências canônicas com o VisitGroup. Destinos adicionais da Excursion são preservados (por exemplo, Saqqara e Mênfis, embora o VisitGroup use Saqqara como destino representativo).
+- Associa AttractionEditorial somente por referência exata ao Place de destino, sem comparar ID isolado ou título/nome.
+- Mantém no view model as referências de VisitGroup, Excursion, origem e cada destino, além dos dados de apresentação.
+- Remove das páginas a composição inline anterior; ambas usam o mesmo compositor. Não altera políticas editoriais distintas fora desta fronteira.
+
+### 29.3 Testes e limites
+
+O novo teste `apps/astro-preview/tests/excursion-card-composer.spec.ts` cobre:
+1. associação marroquina por VisitGroup pai, origem e destino tipados;
+2. associação egípcia por `stage_refs` e preservação de destinos múltiplos;
+3. ambiguidade de excursões sem escolha arbitrária;
+4. colisão de ID de Place entre escopos, rejeitando associação de atração;
+5. origem divergente entre VisitGroup pai e Excursion.
+
+Nenhum dado de viagem, schema, Publication Plan, conteúdo editorial, imagem, custo ou decisão foi alterado. A fatia corrige a origem da composição dos cards e deixa explícitas as referências usadas; não declara concluída a auditoria geral de todas as associações das páginas nem a equivalência integral schema↔TypeScript.
