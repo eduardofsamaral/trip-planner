@@ -108,6 +108,12 @@ describe("TransportOptionGroup discriminated domain contract", () => {
     ].sort()).toEqual(Object.keys(schema.properties).sort());
   });
 
+  it("rejects properties outside the closed JSON Schema contract at compile time", () => {
+    // @ts-expect-error TransportOptionGroup does not declare arbitrary additional properties.
+    const unexpectedField: TransportOptionGroupRecord = { ...intercityGroup, unexpected_field: true };
+    expect(unexpectedField.type).toBe("TransportOptionGroup");
+  });
+
   it("models intercity and international-flight variants with distinct requirements", () => {
     expect(intercityGroup.kind).toBe("intercity");
     if (intercityGroup.kind === "intercity") {
