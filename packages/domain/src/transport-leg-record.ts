@@ -42,7 +42,6 @@ export interface TransportLegIntermediateStop {
 }
 
 interface TransportLegBase extends IndexedRecord {
-  [key: string]: unknown;
   scope: ReferenceScope;
   type: "TransportLeg";
   mode: TransportLegMode;
