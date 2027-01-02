@@ -88,7 +88,6 @@ export interface TransportSupportingSection {
 }
 
 interface TransportOptionGroupCommon extends IndexedRecord {
-  [key: string]: unknown;
   scope: ReferenceScope;
   type: "TransportOptionGroup";
   origin: TransportEndpoint;
