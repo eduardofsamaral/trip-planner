@@ -92,6 +92,12 @@ describe("TransportLeg typed domain contract", () => {
     expect(detailedLeg.intermediate_stops).toHaveLength(2);
   });
 
+  it("rejects properties outside the closed JSON Schema contract at compile time", () => {
+    // @ts-expect-error TransportLeg does not declare arbitrary additional properties.
+    const unexpectedField: TransportLegRecord = { ...minimalLeg, unexpected_field: true };
+    expect(unexpectedField.type).toBe("TransportLeg");
+  });
+
   it("narrows only TransportLeg records", () => {
     expect(isTransportLegRecord(minimalLeg)).toBe(true);
     expect(isTransportLegRecord(detailedLeg)).toBe(true);
