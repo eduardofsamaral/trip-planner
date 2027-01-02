@@ -198,7 +198,7 @@ export function validateDomain(dataset: DomainDataset, asOf = new Date().toISOSt
     }
   }
 
-  const stages = records.filter((record): record is RouteStageRecord => isRouteStageRecord(record));
+  const stages = records.filter(isRouteStageRecord);
   const sequences = new Set<string>();
   const stagesByGroup = new Map<string, RouteStageRecord[]>();
   for (const stage of stages) {

@@ -15,6 +15,7 @@ const routeStage: RouteStageRecord = {
   transport: { scope: "trip", type: "TransportLeg", id: "trip:transport-leg:atlas-01" },
   overnights: 0,
   group: { scope: "trip", type: "VisitGroup", id: "trip:visit-group:atlas" },
+  overnight_allocations: [{ date: "2027-10-12" }],
 };
 
 describe("RouteStage discriminated domain contract", () => {
@@ -29,11 +30,18 @@ describe("RouteStage discriminated domain contract", () => {
     ].sort()).toEqual(Object.keys(schema.properties).sort());
   });
 
-  it("accepts a schema-shaped route stage with explicit circuit references", () => {
+  it("accepts a schema-shaped route stage with explicit circuit references and overnight allocations", () => {
     expect(routeStage.type).toBe("RouteStage");
     expect(routeStage.sequence).toBe(1);
     expect(routeStage.from.type).toBe("Place");
     expect(routeStage.to.type).toBe("Place");
+    expect(routeStage.overnight_allocations?.[0]?.date).toBe("2027-10-12");
+  });
+
+  it("rejects undeclared properties at compile time", () => {
+    // @ts-expect-error RouteStage is closed to properties outside its JSON Schema.
+    const unexpectedField: RouteStageRecord = { ...routeStage, unexpected_field: true };
+    expect(unexpectedField.type).toBe("RouteStage");
   });
 
   it("narrows only RouteStage records", () => {
